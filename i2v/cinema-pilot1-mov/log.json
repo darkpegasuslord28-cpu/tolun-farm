@@ -1,0 +1,16 @@
+[
+ {
+  "id": "wide_mov",
+  "model": "wan",
+  "ok": true,
+  "sec": 4001,
+  "motion": 1.289
+ },
+ {
+  "id": "close_mov",
+  "model": "wan",
+  "ok": true,
+  "sec": 3707,
+  "motion": 3.005
+ }
+]
