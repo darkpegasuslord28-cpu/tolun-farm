@@ -262,7 +262,8 @@ for it in J["items"]:
         json.dump(log, open(f"{OUT}/log.json", "w"), indent=1); print(log[-1], flush=True); continue
     try:
         src = it["image"]; url = src if src.startswith("http") else ("https://raw.githubusercontent.com/darkpegasuslord28-cpu/tolun-farm/i2v-cache/" + src if src.startswith("i2v/") else RAW + src)
-        img = Image.open(io.BytesIO(urllib.request.urlopen(url, timeout=120).read())).convert("RGB")
+        if src.startswith("@"): img = Image.open(f"{OUT}/{src[1:]}.png").convert("RGB")   # aynı işte t2i ile üretilen görsel
+        else: img = Image.open(io.BytesIO(urllib.request.urlopen(url, timeout=120).read())).convert("RGB")
         w, h = it.get("size", J.get("size", [512, 768])); img = img.resize((w, h), Image.LANCZOS)
         p = pipe_for(kind); g = torch.Generator("cuda").manual_seed(it.get("seed", 7))
         print("GPU sayısı", torch.cuda.device_count(), flush=True)
