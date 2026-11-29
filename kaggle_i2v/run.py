@@ -99,13 +99,14 @@ if J.get("mode") == "voxcpm":   # TÜRKÇE SESLENDİRME (GPU): VoxCPM2 (OpenBMB,
     REFS = {}
     for v, V in J["voices"].items():
         if V.get("ref_url"): rp = f"/tmp/ref_{v}.wav"; urllib.request.urlretrieve(V["ref_url"], rp); REFS[v] = rp
+    REF_EN = "The evening light was fading over the water, and nobody in the crowd knew what the screen would show next. But everyone felt that something strange was about to begin."
     REF_TR = "Akşam olmuştu ve okulun uzun koridorları yavaş yavaş sessizleşiyordu. Kimse ne olacağını bilmiyordu, ama herkes bir şeylerin değişmek üzere olduğunu hissediyordu."
     for v, V in J["voices"].items():          # tasarlanan sesi BİR KEZ üret → tüm repliklerde klon referansı (karakter sesi sabit kalır)
         if v in REFS or not V.get("design"): continue
         bestr = None
         for k in range(4):
-            w = m.generate(text=f"({V['design']})" + REF_TR, cfg_value=V.get("cfg", 2.0), inference_timesteps=J.get("steps", 12)); fn = f"{OUT}/ref_{v}_t{k}.wav"; sf.write(fn, w, SR)
-            hyp = asr.transcribe(fn, language="tr", fp16=True)["text"]; er = jiwer.cer(" ".join(norm(REF_TR)), " ".join(norm(hyp)) or "-")
+            REF = REF_EN if J.get("lang") == "en" else REF_TR; w = m.generate(text=f"({V['design']})" + REF, cfg_value=V.get("cfg", 2.0), inference_timesteps=J.get("steps", 12)); fn = f"{OUT}/ref_{v}_t{k}.wav"; sf.write(fn, w, SR)
+            hyp = asr.transcribe(fn, language=J.get("lang", "tr"), fp16=True)["text"]; er = jiwer.cer(" ".join(norm(REF)), " ".join(norm(hyp)) or "-")
             if bestr is None or er < bestr[0]: bestr = (er, fn)
         os.system(f"cp {bestr[1]} {OUT}/ref_{v}.wav"); REFS[v] = f"{OUT}/ref_{v}.wav"; print("ref", v, round(bestr[0], 3), flush=True)
     for L in J["lines"]:
@@ -116,7 +117,7 @@ if J.get("mode") == "voxcpm":   # TÜRKÇE SESLENDİRME (GPU): VoxCPM2 (OpenBMB,
             if L["voice"] in REFS: kw["reference_wav_path"] = REFS[L["voice"]]
             try:
                 w = m.generate(**kw); fn = f"{OUT}/{L['id']}_t{k}.wav"; sf.write(fn, w, SR)
-                hyp = asr.transcribe(fn, language="tr", fp16=True)["text"]; er = jiwer.cer(" ".join(norm(L["text"])), " ".join(norm(hyp)) or "-")
+                hyp = asr.transcribe(fn, language=J.get("lang", "tr"), fp16=True)["text"]; er = jiwer.cer(" ".join(norm(L["text"])), " ".join(norm(hyp)) or "-")
                 dur = len(w) / SR; cps = len(L["text"]) / max(dur, 0.1); pen = 0 if 8 <= cps <= 17 else 0.05
                 try:                                                  # ifade gücü: perde + enerji değişkenliği (duygulu okuma ödüllendirilir)
                     import librosa; y16 = librosa.resample(np.asarray(w, dtype=np.float32), orig_sr=SR, target_sr=16000)
@@ -132,7 +133,7 @@ if J.get("mode") == "voxcpm":   # TÜRKÇE SESLENDİRME (GPU): VoxCPM2 (OpenBMB,
         if best:
             os.system(f"cp {best[1]} {OUT}/{L['id']}.wav")
             try:
-                wr = asr.transcribe(best[1], language="tr", fp16=True, word_timestamps=True)
+                wr = asr.transcribe(best[1], language=J.get("lang", "tr"), fp16=True, word_timestamps=True)
                 json.dump([{"w": x["word"].strip(), "s": round(x["start"], 3), "e": round(x["end"], 3)} for sg in wr["segments"] for x in sg.get("words", [])], open(f"{OUT}/{L['id']}.words.json", "w"), ensure_ascii=False)
             except Exception as e: print("kelime zamanı hatası", repr(e)[:150])
         log.append({"id": L["id"], "ok": bool(best), "cer": float(round(float(best[0]), 3)) if best else None, "asr": best[2] if best else "", "dur": best[3] if best else 0, "sec": round(time.time() - t0)})
