@@ -1,0 +1,15 @@
+{"name": "cinema-pilot1", "t2i_model": "SG161222/RealVisXL_V5.0",
+ "items": [
+  {"id": "beach_wide", "model": "t2i", "size": [1344, 768], "cands": 3, "seed": 11, "steps": 32, "cfg": 5.0,
+   "action": "crowd on a beach watching a giant glowing outdoor cinema screen by the ocean at night",
+   "prompt": "cinematic wide shot from behind a crowd of people sitting on blankets and beach chairs on a sandy beach at night, all facing a giant outdoor cinema projection screen standing near the ocean shoreline, the screen glows bright pale blue-white and lights the backs of their heads, gentle waves rolling onto the sand around the screen, moon over the sea, warm string lights, shot on 35mm film, anamorphic, realistic photo, moody, high detail",
+   "negative": "text, letters, logo, watermark, faces toward camera, cartoon, illustration, cgi, blurry, lowres, deformed, extra limbs, daytime"},
+  {"id": "beach_close", "model": "t2i", "size": [1344, 768], "cands": 3, "seed": 23, "steps": 32, "cfg": 5.0,
+   "action": "two people seen from behind on a beach blanket watching a huge glowing screen at night",
+   "prompt": "over-the-shoulder shot from behind two people sitting close together on a blanket on a beach at night, silhouetted against a huge glowing outdoor cinema screen in the distance, bluish screen light on their hair and shoulders, popcorn bucket, the ocean and breaking waves between them and the screen, cinematic, shot on 35mm film, shallow depth of field, realistic photo",
+   "negative": "text, letters, logo, watermark, faces toward camera, cartoon, illustration, cgi, blurry, lowres, deformed, extra limbs, daytime"},
+  {"id": "wide_mov", "model": "wan", "image": "@beach_wide", "size": [832, 480], "frames": 81, "steps": 30, "fps": 16, "seed": 5,
+   "prompt": "static locked-off camera on a tripod, waves gently roll onto the shore and foam slides on the sand, the audience sits still with tiny natural movements, the big screen glows steadily, string lights twinkle, realistic, smooth motion"},
+  {"id": "close_mov", "model": "wan", "image": "@beach_close", "size": [832, 480], "frames": 81, "steps": 30, "fps": 16, "seed": 5,
+   "prompt": "static camera, the two people breathe and shift slightly, one reaches into the popcorn, waves break softly in the background, screen light flickers gently on their shoulders, realistic, smooth motion"}
+ ]}
