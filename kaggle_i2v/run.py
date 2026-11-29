@@ -199,7 +199,9 @@ PIPES = {}
 def pipe_for(kind):
     if kind in PIPES: return PIPES[kind]
     for k in list(PIPES): del PIPES[k]
-    torch.cuda.empty_cache()
+    for D_ in (T2I, CLIP):   # aynı işte t2i/CLIP yüklendiyse GPU'yu boşalt (Wan iki karta dağıtılırken cihaz karışmasın)
+        for k in list(D_): del D_[k]
+    import gc; gc.collect(); torch.cuda.empty_cache()
     if kind == "wan":
         from diffusers import WanImageToVideoPipeline, AutoencoderKLWan
         mid = "Wan-AI/Wan2.2-TI2V-5B-Diffusers"
@@ -266,7 +268,7 @@ for it in J["items"]:
         if src.startswith("@"): img = Image.open(f"{OUT}/{src[1:]}.png").convert("RGB")   # aynı işte t2i ile üretilen görsel
         else: img = Image.open(io.BytesIO(urllib.request.urlopen(url, timeout=120).read())).convert("RGB")
         w, h = it.get("size", J.get("size", [512, 768])); img = img.resize((w, h), Image.LANCZOS)
-        p = pipe_for(kind); g = torch.Generator("cuda").manual_seed(it.get("seed", 7))
+        p = pipe_for(kind); g = torch.Generator("cpu").manual_seed(it.get("seed", 7))
         print("GPU sayısı", torch.cuda.device_count(), flush=True)
         kw = dict(image=img, prompt=it["prompt"], negative_prompt=NEG, width=w, height=h, num_frames=it.get("frames", J.get("frames", 97)),
                   num_inference_steps=it.get("steps", J.get("steps", 40)), guidance_scale=it.get("cfg", 3.0 if kind == "ltx" else 5.0), generator=g)
