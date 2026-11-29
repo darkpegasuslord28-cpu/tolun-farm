@@ -1,0 +1,26 @@
+[
+ {
+  "id": "a1",
+  "ok": true,
+  "cer": -0.056,
+  "asr": " Good evening. Phones down. Eyes up.",
+  "dur": 2.24,
+  "sec": 37
+ },
+ {
+  "id": "a2",
+  "ok": true,
+  "cer": -0.048,
+  "asr": " Tonight's films were not approved by anyone. Not the studio, not the ocean, not even us.",
+  "dur": 6.08,
+  "sec": 46
+ },
+ {
+  "id": "a3",
+  "ok": true,
+  "cer": -0.037,
+  "asr": " If the screen starts looking back at you, that's normal. Enjoy the show.",
+  "dur": 4.64,
+  "sec": 33
+ }
+]
