@@ -1,0 +1,36 @@
+[
+ {
+  "id": "beach_wide",
+  "model": "t2i",
+  "ok": true,
+  "sec": 156,
+  "clip": [
+   29.219,
+   29.047,
+   28.219
+  ]
+ },
+ {
+  "id": "beach_close",
+  "model": "t2i",
+  "ok": true,
+  "sec": 97,
+  "clip": [
+   22.641,
+   25.594,
+   24.938
+  ]
+ },
+ {
+  "id": "wide_mov",
+  "model": "wan",
+  "ok": false,
+  "err": "RuntimeError('Expected all tensors to be on the same device, but found at least two devices, cuda:1 and cuda:0!')"
+ },
+ {
+  "id": "close_mov",
+  "model": "wan",
+  "ok": false,
+  "err": "RuntimeError('Expected all tensors to be on the same device, but found at least two devices, cuda:1 and cuda:0!')"
+ }
+]
