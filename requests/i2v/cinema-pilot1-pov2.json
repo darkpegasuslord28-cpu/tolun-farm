@@ -1,0 +1,35 @@
+{
+ "name": "cinema-pilot1-pov2",
+ "t2i_model": "SG161222/RealVisXL_V5.0",
+ "items": [
+  {
+   "id": "pov_bed",
+   "model": "t2i",
+   "size": [
+    1344,
+    768
+   ],
+   "cands": 4,
+   "seed": 31,
+   "steps": 34,
+   "cfg": 5.0,
+   "action": "first person view lying in bed on a beach holding popcorn watching a giant glowing cinema screen",
+   "prompt": "first-person POV shot, lying back on a cozy white bed with soft pillows set on the sand of a beach at night, looking past your own legs under a blanket toward a giant glowing outdoor cinema screen standing by the ocean, your own hand in the lower foreground holding a red and white striped popcorn bucket, other guests lying on beds in rows ahead seen from behind, waves rolling in, moonlight, warm string lights, screen light spilling on the blanket, shot on 35mm film, realistic photo, cinematic, high detail",
+   "negative": "text, letters, logo, watermark, face, selfie, cartoon, illustration, cgi, blurry, lowres, deformed hands, extra fingers, extra limbs, daytime"
+  },
+  {
+   "id": "pov_mov",
+   "model": "wan",
+   "image": "@pov_bed",
+   "size": [
+    832,
+    480
+   ],
+   "frames": 81,
+   "steps": 30,
+   "fps": 16,
+   "seed": 5,
+   "prompt": "first-person view, the hand slowly reaches into the popcorn bucket and lifts a few pieces, the camera breathes gently as if lying in bed, waves roll onto the shore far ahead, the big screen glows and flickers softly, realistic, smooth natural motion"
+  }
+ ]
+}
