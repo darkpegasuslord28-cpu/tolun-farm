@@ -1,0 +1,7 @@
+{"name": "cinema-pilot1-near", "t2i_model": "SG161222/RealVisXL_V5.0", "items": [
+ {"id": "near_screen", "model": "t2i", "size": [1344, 768], "cands": 4, "seed": 41, "steps": 34, "cfg": 5.0,
+  "action": "a huge glowing cinema screen filling most of the frame on a beach at night, heads of the audience at the bottom edge",
+  "prompt": "a huge outdoor cinema screen standing on a beach at blue hour fills most of the frame, the screen is a bright evenly lit plain pale white rectangle, thin warm string lights along its frame, the dark silhouettes of the heads and shoulders of a few audience members sitting on blankets along the bottom edge of the frame, the ocean and soft breaking waves visible at both sides behind the screen, deep blue sky, shot from just behind the last row, 35mm film, realistic photo, cinematic",
+  "negative": "text, letters, logo, watermark, image on screen, picture on screen, faces toward camera, cartoon, illustration, cgi, blurry, lowres, deformed, daytime"},
+ {"id": "near_mov", "model": "wan", "image": "@near_screen", "size": [832, 480], "frames": 81, "steps": 30, "fps": 16, "seed": 5,
+  "prompt": "static locked-off camera, waves roll in at both sides behind the screen, the audience heads move very slightly, string lights twinkle, the screen stays evenly lit and still, realistic, smooth natural motion"}]}
