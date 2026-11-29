@@ -1,0 +1,7 @@
+{"name": "cinema-pilot1-vo", "mode": "voxcpm", "takes": 3, "steps": 12,
+ "voices": {"announcer": {"design": "deep warm male cinema announcer, late forties, smooth velvet voice, dramatic pauses, slightly mischievous", "cfg": 2.0}},
+ "lines": [
+  {"id": "a1", "voice": "announcer", "text": "Good evening. Phones down, eyes up."},
+  {"id": "a2", "voice": "announcer", "text": "Tonight's films were not approved by anyone. Not the studio. Not the ocean. Not even us."},
+  {"id": "a3", "voice": "announcer", "text": "If the screen starts looking back at you... that's normal. Enjoy the show."}
+ ]}
