@@ -1,0 +1,5 @@
+{"name": "cinema-pilot1-mov", "items": [
+ {"id": "wide_mov", "model": "wan", "image": "i2v/cinema-pilot1/beach_wide.png", "size": [832, 480], "frames": 81, "steps": 30, "fps": 16, "seed": 5,
+  "prompt": "static locked-off camera on a tripod, waves gently roll onto the shore and foam slides on the sand, the audience sits still with tiny natural movements, a woman tilts her head, string lights twinkle on the screen frame, realistic, smooth natural motion"},
+ {"id": "close_mov", "model": "wan", "image": "i2v/cinema-pilot1/beach_close.png", "size": [832, 480], "frames": 81, "steps": 30, "fps": 16, "seed": 5,
+  "prompt": "static camera, three people breathe and shift slightly, the woman's hair moves in the sea breeze, screen light flickers gently on their shoulders, realistic, smooth natural motion"}]}
