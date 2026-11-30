@@ -1,0 +1,29 @@
+{
+ "name": "lib-20261130-eastern",
+ "tracks": [
+  {
+   "id": "eastern_20261130_0",
+   "caption": "eastern fantasy, guzheng and taiko, misty mountains, honor, cinematic, instrumental",
+   "duration": 60,
+   "bpm": 84,
+   "keyscale": "D minor",
+   "seed": 7399500
+  },
+  {
+   "id": "eastern_20261130_1",
+   "caption": "eastern fantasy, guzheng and taiko, misty mountains, honor, cinematic, instrumental",
+   "duration": 60,
+   "bpm": 84,
+   "keyscale": "D minor",
+   "seed": 7399501
+  },
+  {
+   "id": "eastern_20261130_2",
+   "caption": "eastern fantasy, guzheng and taiko, misty mountains, honor, cinematic, instrumental",
+   "duration": 60,
+   "bpm": 84,
+   "keyscale": "D minor",
+   "seed": 7399502
+  }
+ ]
+}
