@@ -1,0 +1,32 @@
+[
+ {
+  "id": "c3_empty",
+  "model": "inpaint",
+  "ok": false,
+  "err": "OutOfMemoryError('CUDA out of memory. Tried to allocate 384.00 MiB. GPU 0 has a total capacity of 14.56 GiB of which 86.81 MiB is free. Including non-PyTorch memory, this process has 14.47 GiB memory in use. Of the allocated memory 13.85 GiB is allocated by PyTorch, and 504.95 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CON"
+ },
+ {
+  "id": "c2_person",
+  "model": "inpaint",
+  "ok": false,
+  "err": "FileNotFoundError(2, 'No such file or directory')"
+ },
+ {
+  "id": "v1_wide",
+  "model": "wan",
+  "ok": false,
+  "err": "FileNotFoundError(2, 'No such file or directory')"
+ },
+ {
+  "id": "v2_turn",
+  "model": "wan",
+  "ok": false,
+  "err": "FileNotFoundError(2, 'No such file or directory')"
+ },
+ {
+  "id": "v3_empty",
+  "model": "wan",
+  "ok": false,
+  "err": "FileNotFoundError(2, 'No such file or directory')"
+ }
+]
