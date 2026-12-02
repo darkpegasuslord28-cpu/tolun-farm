@@ -1,0 +1,23 @@
+[
+ {
+  "id": "v1_wide",
+  "model": "wan",
+  "ok": true,
+  "sec": 4255,
+  "motion": 1.464
+ },
+ {
+  "id": "v2_turn",
+  "model": "wan",
+  "ok": true,
+  "sec": 3979,
+  "motion": 1.872
+ },
+ {
+  "id": "v3_empty",
+  "model": "wan",
+  "ok": true,
+  "sec": 4022,
+  "motion": 1.39
+ }
+]
