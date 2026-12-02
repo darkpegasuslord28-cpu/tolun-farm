@@ -206,7 +206,7 @@ def pipe_for(kind):
         from diffusers import WanImageToVideoPipeline, AutoencoderKLWan
         mid = "Wan-AI/Wan2.2-TI2V-5B-Diffusers"
         vae = AutoencoderKLWan.from_pretrained(mid, subfolder="vae", torch_dtype=torch.float32)
-        if torch.cuda.device_count() > 1:   # T4 x2: bileşenleri iki karta doğrudan yükle (CPU RAM tepe yükü yok → "Killed" olmaz)
+        if torch.cuda.device_count() > 1 and not J.get("wan_single"):   # T4 x2: bileşenleri iki karta doğrudan yükle (CPU RAM tepe yükü yok → "Killed" olmaz)
             p = WanImageToVideoPipeline.from_pretrained(mid, vae=vae, torch_dtype=torch.float16, device_map="balanced"); PIPES[kind] = p; return p
         p = WanImageToVideoPipeline.from_pretrained(mid, vae=vae, torch_dtype=torch.float16, low_cpu_mem_usage=True)
     else:
