@@ -1,0 +1,36 @@
+{
+ "name": "cinema-ep001-keys",
+ "t2i_model": "SG161222/RealVisXL_V5.0",
+ "items": [
+  {
+   "id": "k1_wide",
+   "model": "t2i",
+   "size": [
+    1344,
+    768
+   ],
+   "cands": 3,
+   "seed": 909,
+   "steps": 32,
+   "cfg": 5.0,
+   "action": "wide",
+   "prompt": "wide shot from the back row, night beach, giant outdoor projection screen glowing with grey static, rows of folding chairs on the sand, motionless audience seen from behind, dark ocean waves, a single distant light on the sea, moonless overcast sky, sodium lamp, 1990s VHS camcorder footage, analog grain, realistic photo, shot on 35mm film, cinematic, high detail",
+   "negative": "text, letters, logo, watermark, cartoon, illustration, cgi, blurry face, deformed, extra limbs, gore, blood, daylight"
+  },
+  {
+   "id": "k2_empty",
+   "model": "t2i",
+   "size": [
+    1344,
+    768
+   ],
+   "cands": 3,
+   "seed": 909,
+   "steps": 32,
+   "cfg": 5.0,
+   "action": "empty seat",
+   "prompt": "close shot of one empty folding chair at the end of the last row, undisturbed smooth sand around it, no footprints, other chairs occupied by motionless people seen from behind, screen glow in background, night beach, giant outdoor projection screen glowing with grey static, rows of folding chairs on the sand, motionless audience seen from behind, dark ocean waves, a single distant light on the sea, moonless overcast sky, sodium lamp, 1990s VHS camcorder footage, analog grain, realistic photo, shot on 35mm film, cinematic, high detail",
+   "negative": "text, letters, logo, watermark, cartoon, illustration, cgi, blurry face, deformed, extra limbs, gore, blood, daylight"
+  }
+ ]
+}
