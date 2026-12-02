@@ -1,37 +1,355 @@
-[{"stream_name":"stdout","time":1.132393387,"data":"hazır ortam yok; /kaggle/input: []\n"}
-,{"stream_name":"stderr","time":24.927763483,"data":"ERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.\n"}
-,{"stream_name":"stderr","time":24.927792892,"data":"litellm 1.109.1 requires huggingface-hub\u003c2.0,\u003e=0.34.0, but you have huggingface-hub 2.5.0 which is incompatible.\n"}
-,{"stream_name":"stderr","time":24.927797031,"data":"datasets 4.8.5 requires huggingface-hub\u003c2.0,\u003e=0.25.0, but you have huggingface-hub 2.5.0 which is incompatible.\n"}
-,{"stream_name":"stderr","time":24.927799852,"data":"moviepy 1.0.3 requires decorator\u003c5.0,\u003e=4.0.2, but you have decorator 5.3.1 which is incompatible.\n"}
-,{"stream_name":"stderr","time":24.927802648,"data":"gradio 6.30.0 requires pillow\u003c13.0,\u003e=8.0, but you have pillow 13.0.0 which is incompatible.\n"}
-,{"stream_name":"stderr","time":40.426302388,"data":"Disabling torchao because diffusers requires `torchao\u003e=0.15.0` but found version 0.10.0. Upgrade it with `pip install -U 'torchao\u003e=0.15.0'`.\n"}
-,{"stream_name":"stderr","time":52.308294595,"data":"/usr/local/lib/python3.13/dist-packages/diffusers/utils/deprecation_utils.py:23: FutureWarning: `torch_dtype` is deprecated and will be removed in version 1.0.0. Please use `dtype` instead.\n"}
-,{"stream_name":"stderr","time":52.308340078,"data":"  deprecate(\"torch_dtype\", \"1.0.0\", _TORCH_DTYPE_DEPRECATION_MESSAGE)\n"}
-,{"stream_name":"stderr","time":52.660938054,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
-,{"stream_name":"stderr","time":89.956507158,"data":"\rFetching 17 files:   0%|          | 0/17 [00:00\u003c?, ?it/s]\rFetching 17 files:  18%|█▊        | 3/17 [00:00\u003c00:00, 17.77it/s]\rFetching 17 files:  71%|███████   | 12/17 [00:00\u003c00:00, 43.91it/s]\rFetching 17 files:  88%|████████▊ | 15/17 [00:19\u003c00:00, 43.91it/s]\rFetching 17 files:  94%|█████████▍| 16/17 [00:37\u003c00:03,  3.15s/it]\rFetching 17 files: 100%|██████████| 17/17 [00:37\u003c00:00,  2.19s/it]\n"}
-,{"stream_name":"stderr","time":92.232339234,"data":"\rLoading pipeline components...:   0%|          | 0/7 [00:00\u003c?, ?it/s]\rLoading pipeline components...:  29%|██▊       | 2/7 [00:01\u003c00:04,  1.09it/s]\n"}
-,{"stream_name":"stderr","time":92.306790403,"data":"\rLoading weights:   0%|          | 0/196 [00:00\u003c?, ?it/s]\u001b[A\rLoading weights: 100%|██████████| 196/196 [00:00\u003c00:00, 2640.80it/s]\n"}
-,{"stream_name":"stderr","time":92.433491467,"data":"\rLoading pipeline components...:  57%|█████▋    | 4/7 [00:02\u003c00:01,  1.89it/s]\n"}
-,{"stream_name":"stderr","time":92.534795209,"data":"\rLoading weights:   0%|          | 0/517 [00:00\u003c?, ?it/s]\u001b[A\n"}
-,{"stream_name":"stderr","time":92.629310275,"data":"\rLoading weights:  51%|█████     | 264/517 [00:00\u003c00:00, 2637.22it/s]\u001b[A\rLoading weights: 100%|██████████| 517/517 [00:00\u003c00:00, 2656.97it/s]\n"}
-,{"stream_name":"stderr","time":92.90585841,"data":"\rLoading pipeline components...:  71%|███████▏  | 5/7 [00:02\u003c00:00,  2.13it/s]\rLoading pipeline components...:  86%|████████▌ | 6/7 [00:02\u003c00:00,  2.51it/s]\rLoading pipeline components...: 100%|██████████| 7/7 [00:02\u003c00:00,  2.38it/s]\n"}
-,{"stream_name":"stderr","time":99.879276278,"data":"\r  0%|          | 0/1 [00:00\u003c?, ?it/s]\r100%|██████████| 1/1 [00:03\u003c00:00,  3.33s/it]\r100%|██████████| 1/1 [00:03\u003c00:00,  3.33s/it]\n"}
-,{"stream_name":"stderr","time":99.880606389,"data":"/usr/local/lib/python3.13/dist-packages/diffusers/pipelines/stable_diffusion_xl/pipeline_stable_diffusion_xl.py:750: FutureWarning: `upcast_vae` is deprecated and will be removed in version 1.0.0. `upcast_vae` is deprecated. Please use `pipe.vae.to(torch.float32)`. For more details, please refer to: https://github.com/huggingface/diffusers/pull/12619#issue-3606633695.\n"}
-,{"stream_name":"stderr","time":99.880620364,"data":"  deprecate(\n"}
-,{"stream_name":"stderr","time":99.880783937,"data":"There are modules in AutoencoderKL that should be kept in float32: []. Casting directly with `to()` can lead to inconsistent results; set `torch_dtype` in `from_pretrained()` instead to keep these modules in float32.\n"}
-,{"stream_name":"stderr","time":100.038118661,"data":"There are modules in AutoencoderKL that should be kept in float32: []. Casting directly with `to()` can lead to inconsistent results; set `torch_dtype` in `from_pretrained()` instead to keep these modules in float32.\n"}
-,{"stream_name":"stderr","time":101.045541524,"data":"There are modules in UNet2DConditionModel that should be kept in float32: []. Casting directly with `to()` can lead to inconsistent results; set `torch_dtype` in `from_pretrained()` instead to keep these modules in float32.\n"}
-,{"stream_name":"stderr","time":101.12586551,"data":"There are modules in AutoencoderKL that should be kept in float32: []. Casting directly with `to()` can lead to inconsistent results; set `torch_dtype` in `from_pretrained()` instead to keep these modules in float32.\n"}
-,{"stream_name":"stderr","time":101.698720645,"data":"There are modules in AutoencoderKL that should be kept in float32: []. Casting directly with `to()` can lead to inconsistent results; set `torch_dtype` in `from_pretrained()` instead to keep these modules in float32.\n"}
-,{"stream_name":"stdout","time":101.831433964,"data":"{'id': 'c3_empty', 'model': 'inpaint', 'ok': False, 'err': \"OutOfMemoryError('CUDA out of memory. Tried to allocate 384.00 MiB. GPU 0 has a total capacity of 14.56 GiB of which 86.81 MiB is free. Including non-PyTorch memory, this process has 14.47 GiB memory in use. Of the allocated memory 13.85 GiB is allocated by PyTorch, and 504.95 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CON\"}\n"}
-,{"stream_name":"stdout","time":101.831686405,"data":"{'id': 'c2_person', 'model': 'inpaint', 'ok': False, 'err': \"FileNotFoundError(2, 'No such file or directory')\"}\n"}
-,{"stream_name":"stdout","time":101.831961083,"data":"{'id': 'v1_wide', 'model': 'wan', 'ok': False, 'err': \"FileNotFoundError(2, 'No such file or directory')\"}\n"}
-,{"stream_name":"stdout","time":101.832244718,"data":"{'id': 'v2_turn', 'model': 'wan', 'ok': False, 'err': \"FileNotFoundError(2, 'No such file or directory')\"}\n"}
-,{"stream_name":"stdout","time":101.832557978,"data":"{'id': 'v3_empty', 'model': 'wan', 'ok': False, 'err': \"FileNotFoundError(2, 'No such file or directory')\"}\n"}
-,{"stream_name":"stderr","time":108.720715632,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
-,{"stream_name":"stderr","time":108.720744472,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
-,{"stream_name":"stderr","time":108.944683131,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
-,{"stream_name":"stderr","time":108.944706518,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
-,{"stream_name":"stderr","time":109.716712193,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
-,{"stream_name":"stderr","time":110.814989214,"data":"[NbConvertApp] Writing 450712 bytes to __results__.html\n"}
+[{"stream_name":"stdout","time":1.162937435,"data":"hazır ortam yok; /kaggle/input: []\n"}
+,{"stream_name":"stderr","time":32.025150291,"data":"ERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.\n"}
+,{"stream_name":"stderr","time":32.025178564,"data":"litellm 1.109.1 requires huggingface-hub\u003c2.0,\u003e=0.34.0, but you have huggingface-hub 2.5.0 which is incompatible.\n"}
+,{"stream_name":"stderr","time":32.025185396,"data":"datasets 4.8.5 requires huggingface-hub\u003c2.0,\u003e=0.25.0, but you have huggingface-hub 2.5.0 which is incompatible.\n"}
+,{"stream_name":"stderr","time":32.025191228,"data":"moviepy 1.0.3 requires decorator\u003c5.0,\u003e=4.0.2, but you have decorator 5.3.1 which is incompatible.\n"}
+,{"stream_name":"stderr","time":32.025196916,"data":"gradio 6.30.0 requires pillow\u003c13.0,\u003e=8.0, but you have pillow 13.0.0 which is incompatible.\n"}
+,{"stream_name":"stderr","time":48.640458474,"data":"Disabling torchao because diffusers requires `torchao\u003e=0.15.0` but found version 0.10.0. Upgrade it with `pip install -U 'torchao\u003e=0.15.0'`.\n"}
+,{"stream_name":"stderr","time":61.802717941,"data":"/usr/local/lib/python3.13/dist-packages/diffusers/utils/deprecation_utils.py:23: FutureWarning: `torch_dtype` is deprecated and will be removed in version 1.0.0. Please use `dtype` instead.\n"}
+,{"stream_name":"stderr","time":61.802764698,"data":"  deprecate(\"torch_dtype\", \"1.0.0\", _TORCH_DTYPE_DEPRECATION_MESSAGE)\n"}
+,{"stream_name":"stderr","time":62.149764819,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stderr","time":97.138442312,"data":"\rFetching 18 files:   0%|          | 0/18 [00:00\u003c?, ?it/s]\rFetching 18 files:  11%|█         | 2/18 [00:00\u003c00:00, 19.92it/s]\rFetching 18 files:  44%|████▍     | 8/18 [00:00\u003c00:00, 36.49it/s]\rFetching 18 files:  78%|███████▊  | 14/18 [00:00\u003c00:00, 43.77it/s]\rFetching 18 files:  83%|████████▎ | 15/18 [00:19\u003c00:00, 43.77it/s]\rFetching 18 files:  89%|████████▉ | 16/18 [00:23\u003c00:04,  2.35s/it]\rFetching 18 files:  94%|█████████▍| 17/18 [00:30\u003c00:02,  2.95s/it]\rFetching 18 files: 100%|██████████| 18/18 [00:34\u003c00:00,  1.94s/it]\n"}
+,{"stream_name":"stderr","time":97.535597737,"data":"\rLoading pipeline components...:   0%|          | 0/7 [00:00\u003c?, ?it/s]\n"}
+,{"stream_name":"stderr","time":97.63598061,"data":"\rLoading weights:   0%|          | 0/517 [00:00\u003c?, ?it/s]\u001b[A\n"}
+,{"stream_name":"stderr","time":97.735368151,"data":"\rLoading weights:  49%|████▊     | 251/517 [00:00\u003c00:00, 2505.44it/s]\u001b[A\rLoading weights: 100%|██████████| 517/517 [00:00\u003c00:00, 2590.65it/s]\n"}
+,{"stream_name":"stderr","time":100.005159292,"data":"\rLoading pipeline components...:  29%|██▊       | 2/7 [00:00\u003c00:01,  3.27it/s]\rLoading pipeline components...:  43%|████▎     | 3/7 [00:02\u003c00:03,  1.06it/s]\rLoading pipeline components...:  71%|███████▏  | 5/7 [00:02\u003c00:00,  2.17it/s]\rLoading pipeline components...:  86%|████████▌ | 6/7 [00:02\u003c00:00,  2.51it/s]\n"}
+,{"stream_name":"stderr","time":100.080097173,"data":"\rLoading weights:   0%|          | 0/196 [00:00\u003c?, ?it/s]\u001b[A\rLoading weights: 100%|██████████| 196/196 [00:00\u003c00:00, 2623.10it/s]\n"}
+,{"stream_name":"stderr","time":100.085731218,"data":"\rLoading pipeline components...: 100%|██████████| 7/7 [00:02\u003c00:00,  3.07it/s]\rLoading pipeline components...: 100%|██████████| 7/7 [00:02\u003c00:00,  2.38it/s]\n"}
+,{"stream_name":"stderr","time":103.350836998,"data":"There are modules in AutoencoderKL that should be kept in float32: []. Casting directly with `to()` can lead to inconsistent results; set `torch_dtype` in `from_pretrained()` instead to keep these modules in float32.\n"}
+,{"stream_name":"stderr","time":108.476356716,"data":"There are modules in AutoencoderKL that should be kept in float32: []. Casting directly with `to()` can lead to inconsistent results; set `torch_dtype` in `from_pretrained()` instead to keep these modules in float32.\n"}
+,{"stream_name":"stderr","time":108.503790591,"data":"There are modules in AutoencoderKL that should be kept in float32: []. Casting directly with `to()` can lead to inconsistent results; set `torch_dtype` in `from_pretrained()` instead to keep these modules in float32.\n"}
+,{"stream_name":"stderr","time":108.524940702,"data":"There are modules in AutoencoderKL that should be kept in float32: []. Casting directly with `to()` can lead to inconsistent results; set `torch_dtype` in `from_pretrained()` instead to keep these modules in float32.\n"}
+,{"stream_name":"stderr","time":139.969713798,"data":"\r  0%|          | 0/34 [00:00\u003c?, ?it/s]\r  3%|▎         | 1/34 [00:03\u003c02:09,  3.93s/it]\r  6%|▌         | 2/34 [00:04\u003c01:05,  2.05s/it]\r  9%|▉         | 3/34 [00:05\u003c00:45,  1.46s/it]\r 12%|█▏        | 4/34 [00:06\u003c00:35,  1.18s/it]\r 15%|█▍        | 5/34 [00:06\u003c00:29,  1.02s/it]\r 18%|█▊        | 6/34 [00:07\u003c00:26,  1.07it/s]\r 21%|██        | 7/34 [00:08\u003c00:23,  1.15it/s]\r 24%|██▎       | 8/34 [00:09\u003c00:21,  1.20it/s]\r 26%|██▋       | 9/34 [00:09\u003c00:20,  1.24it/s]\r 29%|██▉       | 10/34 [00:10\u003c00:19,  1.26it/s]\r 32%|███▏      | 11/34 [00:11\u003c00:17,  1.28it/s]\r 35%|███▌      | 12/34 [00:12\u003c00:17,  1.29it/s]\r 38%|███▊      | 13/34 [00:12\u003c00:16,  1.30it/s]\r 41%|████      | 14/34 [00:13\u003c00:15,  1.30it/s]\r 44%|████▍     | 15/34 [00:14\u003c00:14,  1.30it/s]\r 47%|████▋     | 16/34 [00:15\u003c00:13,  1.30it/s]\r 50%|█████     | 17/34 [00:16\u003c00:13,  1.30it/s]\r 53%|█████▎    | 18/34 [00:16\u003c00:12,  1.30it/s]\r 56%|█████▌    | 19/34 [00:17\u003c00:11,  1.30it/s]\r 59%|█████▉    | 20/34 [00:18\u003c00:10,  1.30it/s]\r 62%|██████▏   | 21/34 [00:19\u003c00:10,  1.30it/s]\r 65%|██████▍   | 22/34 [00:19\u003c00:09,  1.30it/s]\r 68%|██████▊   | 23/34 [00:20\u003c00:08,  1.29it/s]\r 71%|███████   | 24/34 [00:21\u003c00:07,  1.29it/s]\r 74%|███████▎  | 25/34 [00:22\u003c00:06,  1.29it/s]\r 76%|███████▋  | 26/34 [00:22\u003c00:06,  1.29it/s]\r 79%|███████▉  | 27/34 [00:23\u003c00:05,  1.28it/s]\r 82%|████████▏ | 28/34 [00:24\u003c00:04,  1.28it/s]\r 85%|████████▌ | 29/34 [00:25\u003c00:03,  1.28it/s]\r 88%|████████▊ | 30/34 [00:26\u003c00:03,  1.28it/s]\r 91%|█████████ | 31/34 [00:26\u003c00:02,  1.27it/s]\r 94%|█████████▍| 32/34 [00:27\u003c00:01,  1.27it/s]\r 97%|█████████▋| 33/34 [00:28\u003c00:00,  1.27it/s]\r100%|██████████| 34/34 [00:29\u003c00:00,  1.26it/s]\r100%|██████████| 34/34 [00:29\u003c00:00,  1.16it/s]\n"}
+,{"stream_name":"stderr","time":139.971288784,"data":"/usr/local/lib/python3.13/dist-packages/diffusers/pipelines/stable_diffusion_xl/pipeline_stable_diffusion_xl_inpaint.py:1003: FutureWarning: `upcast_vae` is deprecated and will be removed in version 1.0.0. `upcast_vae` is deprecated. Please use `pipe.vae.to(torch.float32)`. For more details, please refer to: https://github.com/huggingface/diffusers/pull/12619#issue-3606633695.\n"}
+,{"stream_name":"stderr","time":139.971306382,"data":"  deprecate(\n"}
+,{"stream_name":"stderr","time":139.971481522,"data":"There are modules in AutoencoderKL that should be kept in float32: []. Casting directly with `to()` can lead to inconsistent results; set `torch_dtype` in `from_pretrained()` instead to keep these modules in float32.\n"}
+,{"stream_name":"stderr","time":149.130161037,"data":"There are modules in AutoencoderKL that should be kept in float32: []. Casting directly with `to()` can lead to inconsistent results; set `torch_dtype` in `from_pretrained()` instead to keep these modules in float32.\n"}
+,{"stream_name":"stderr","time":150.343384666,"data":"There are modules in AutoencoderKL that should be kept in float32: []. Casting directly with `to()` can lead to inconsistent results; set `torch_dtype` in `from_pretrained()` instead to keep these modules in float32.\n"}
+,{"stream_name":"stderr","time":150.498681928,"data":"There are modules in AutoencoderKL that should be kept in float32: []. Casting directly with `to()` can lead to inconsistent results; set `torch_dtype` in `from_pretrained()` instead to keep these modules in float32.\n"}
+,{"stream_name":"stderr","time":152.760000441,"data":"There are modules in AutoencoderKL that should be kept in float32: []. Casting directly with `to()` can lead to inconsistent results; set `torch_dtype` in `from_pretrained()` instead to keep these modules in float32.\n"}
+,{"stream_name":"stderr","time":152.782247925,"data":"There are modules in AutoencoderKL that should be kept in float32: []. Casting directly with `to()` can lead to inconsistent results; set `torch_dtype` in `from_pretrained()` instead to keep these modules in float32.\n"}
+,{"stream_name":"stderr","time":185.366948657,"data":"\r  0%|          | 0/34 [00:00\u003c?, ?it/s]\r  3%|▎         | 1/34 [00:02\u003c01:32,  2.79s/it]\r  6%|▌         | 2/34 [00:03\u003c00:52,  1.63s/it]\r  9%|▉         | 3/34 [00:04\u003c00:38,  1.25s/it]\r 12%|█▏        | 4/34 [00:05\u003c00:32,  1.08s/it]\r 15%|█▍        | 5/34 [00:06\u003c00:28,  1.02it/s]\r 18%|█▊        | 6/34 [00:06\u003c00:25,  1.08it/s]\r 21%|██        | 7/34 [00:07\u003c00:24,  1.12it/s]\r 24%|██▎       | 8/34 [00:08\u003c00:22,  1.15it/s]\r 26%|██▋       | 9/34 [00:09\u003c00:21,  1.17it/s]\r 29%|██▉       | 10/34 [00:10\u003c00:20,  1.19it/s]\r 32%|███▏      | 11/34 [00:10\u003c00:19,  1.19it/s]\r 35%|███▌      | 12/34 [00:11\u003c00:18,  1.20it/s]\r 38%|███▊      | 13/34 [00:12\u003c00:17,  1.20it/s]\r 41%|████      | 14/34 [00:13\u003c00:16,  1.20it/s]\r 44%|████▍     | 15/34 [00:14\u003c00:15,  1.20it/s]\r 47%|████▋     | 16/34 [00:15\u003c00:15,  1.20it/s]\r 50%|█████     | 17/34 [00:15\u003c00:14,  1.20it/s]\r 53%|█████▎    | 18/34 [00:16\u003c00:13,  1.19it/s]\r 56%|█████▌    | 19/34 [00:17\u003c00:12,  1.19it/s]\r 59%|█████▉    | 20/34 [00:18\u003c00:11,  1.19it/s]\r 62%|██████▏   | 21/34 [00:19\u003c00:10,  1.18it/s]\r 65%|██████▍   | 22/34 [00:20\u003c00:10,  1.19it/s]\r 68%|██████▊   | 23/34 [00:21\u003c00:09,  1.19it/s]\r 71%|███████   | 24/34 [00:21\u003c00:08,  1.19it/s]\r 74%|███████▎  | 25/34 [00:22\u003c00:07,  1.19it/s]\r 76%|███████▋  | 26/34 [00:23\u003c00:06,  1.19it/s]\r 79%|███████▉  | 27/34 [00:24\u003c00:05,  1.19it/s]\r 82%|████████▏ | 28/34 [00:25\u003c00:05,  1.18it/s]\r 85%|████████▌ | 29/34 [00:26\u003c00:04,  1.18it/s]\r 88%|████████▊ | 30/34 [00:26\u003c00:03,  1.18it/s]\r 91%|█████████ | 31/34 [00:27\u003c00:02,  1.18it/s]\r 94%|█████████▍| 32/34 [00:28\u003c00:01,  1.18it/s]\r 97%|█████████▋| 33/34 [00:29\u003c00:00,  1.18it/s]\r100%|██████████| 34/34 [00:30\u003c00:00,  1.17it/s]\r100%|██████████| 34/34 [00:30\u003c00:00,  1.12it/s]\n"}
+,{"stream_name":"stderr","time":185.368072708,"data":"There are modules in AutoencoderKL that should be kept in float32: []. Casting directly with `to()` can lead to inconsistent results; set `torch_dtype` in `from_pretrained()` instead to keep these modules in float32.\n"}
+,{"stream_name":"stderr","time":191.837055228,"data":"There are modules in AutoencoderKL that should be kept in float32: []. Casting directly with `to()` can lead to inconsistent results; set `torch_dtype` in `from_pretrained()` instead to keep these modules in float32.\n"}
+,{"stream_name":"stderr","time":192.904736791,"data":"There are modules in AutoencoderKL that should be kept in float32: []. Casting directly with `to()` can lead to inconsistent results; set `torch_dtype` in `from_pretrained()` instead to keep these modules in float32.\n"}
+,{"stream_name":"stderr","time":193.055243333,"data":"There are modules in AutoencoderKL that should be kept in float32: []. Casting directly with `to()` can lead to inconsistent results; set `torch_dtype` in `from_pretrained()` instead to keep these modules in float32.\n"}
+,{"stream_name":"stderr","time":195.457150435,"data":"There are modules in AutoencoderKL that should be kept in float32: []. Casting directly with `to()` can lead to inconsistent results; set `torch_dtype` in `from_pretrained()` instead to keep these modules in float32.\n"}
+,{"stream_name":"stderr","time":195.479030083,"data":"There are modules in AutoencoderKL that should be kept in float32: []. Casting directly with `to()` can lead to inconsistent results; set `torch_dtype` in `from_pretrained()` instead to keep these modules in float32.\n"}
+,{"stream_name":"stderr","time":230.958226502,"data":"\r  0%|          | 0/34 [00:00\u003c?, ?it/s]\r  3%|▎         | 1/34 [00:02\u003c01:24,  2.57s/it]\r  6%|▌         | 2/34 [00:03\u003c00:50,  1.58s/it]\r  9%|▉         | 3/34 [00:04\u003c00:39,  1.26s/it]\r 12%|█▏        | 4/34 [00:05\u003c00:33,  1.12s/it]\r 15%|█▍        | 5/34 [00:06\u003c00:30,  1.04s/it]\r 18%|█▊        | 6/34 [00:07\u003c00:27,  1.01it/s]\r 21%|██        | 7/34 [00:07\u003c00:25,  1.05it/s]\r 24%|██▎       | 8/34 [00:08\u003c00:24,  1.07it/s]\r 26%|██▋       | 9/34 [00:09\u003c00:23,  1.08it/s]\r 29%|██▉       | 10/34 [00:10\u003c00:22,  1.09it/s]\r 32%|███▏      | 11/34 [00:11\u003c00:21,  1.09it/s]\r 35%|███▌      | 12/34 [00:12\u003c00:20,  1.09it/s]\r 38%|███▊      | 13/34 [00:13\u003c00:19,  1.10it/s]\r 41%|████      | 14/34 [00:14\u003c00:18,  1.10it/s]\r 44%|████▍     | 15/34 [00:15\u003c00:17,  1.10it/s]\r 47%|████▋     | 16/34 [00:16\u003c00:16,  1.09it/s]\r 50%|█████     | 17/34 [00:17\u003c00:15,  1.09it/s]\r 53%|█████▎    | 18/34 [00:17\u003c00:14,  1.09it/s]\r 56%|█████▌    | 19/34 [00:18\u003c00:13,  1.08it/s]\r 59%|█████▉    | 20/34 [00:19\u003c00:12,  1.08it/s]\r 62%|██████▏   | 21/34 [00:20\u003c00:12,  1.08it/s]\r 65%|██████▍   | 22/34 [00:21\u003c00:11,  1.08it/s]\r 68%|██████▊   | 23/34 [00:22\u003c00:10,  1.08it/s]\r 71%|███████   | 24/34 [00:23\u003c00:09,  1.07it/s]\r 74%|███████▎  | 25/34 [00:24\u003c00:08,  1.07it/s]\r 76%|███████▋  | 26/34 [00:25\u003c00:07,  1.06it/s]\r 79%|███████▉  | 27/34 [00:26\u003c00:06,  1.06it/s]\r 82%|████████▏ | 28/34 [00:27\u003c00:05,  1.06it/s]\r 85%|████████▌ | 29/34 [00:28\u003c00:04,  1.05it/s]\r 88%|████████▊ | 30/34 [00:29\u003c00:03,  1.05it/s]\r 91%|█████████ | 31/34 [00:30\u003c00:02,  1.05it/s]\r 94%|█████████▍| 32/34 [00:31\u003c00:01,  1.05it/s]\r 97%|█████████▋| 33/34 [00:32\u003c00:00,  1.04it/s]\r100%|██████████| 34/34 [00:33\u003c00:00,  1.04it/s]\r100%|██████████| 34/34 [00:33\u003c00:00,  1.03it/s]\n"}
+,{"stream_name":"stderr","time":230.959489518,"data":"There are modules in AutoencoderKL that should be kept in float32: []. Casting directly with `to()` can lead to inconsistent results; set `torch_dtype` in `from_pretrained()` instead to keep these modules in float32.\n"}
+,{"stream_name":"stderr","time":237.331202375,"data":"There are modules in AutoencoderKL that should be kept in float32: []. Casting directly with `to()` can lead to inconsistent results; set `torch_dtype` in `from_pretrained()` instead to keep these modules in float32.\n"}
+,{"stream_name":"stderr","time":249.23437254,"data":"\rLoading weights:   0%|          | 0/590 [00:00\u003c?, ?it/s]\rLoading weights:  26%|██▋       | 156/590 [00:00\u003c00:00, 1558.74it/s]\rLoading weights:  53%|█████▎    | 312/590 [00:00\u003c00:00, 1402.69it/s]\rLoading weights:  77%|███████▋  | 454/590 [00:00\u003c00:00, 1344.59it/s]\rLoading weights: 100%|██████████| 590/590 [00:00\u003c00:00, 1253.34it/s]\rLoading weights: 100%|██████████| 590/590 [00:00\u003c00:00, 1306.56it/s]\n"}
+,{"stream_name":"stdout","time":251.723600803,"data":"{'id': 'c3_empty', 'model': 'inpaint', 'ok': True, 'sec': 196, 'clip': [20.047, 21.297, 20.797]}\n"}
+,{"stream_name":"stderr","time":252.605758159,"data":"There are modules in AutoencoderKL that should be kept in float32: []. Casting directly with `to()` can lead to inconsistent results; set `torch_dtype` in `from_pretrained()` instead to keep these modules in float32.\n"}
+,{"stream_name":"stderr","time":252.753623768,"data":"There are modules in AutoencoderKL that should be kept in float32: []. Casting directly with `to()` can lead to inconsistent results; set `torch_dtype` in `from_pretrained()` instead to keep these modules in float32.\n"}
+,{"stream_name":"stderr","time":255.230406908,"data":"There are modules in AutoencoderKL that should be kept in float32: []. Casting directly with `to()` can lead to inconsistent results; set `torch_dtype` in `from_pretrained()` instead to keep these modules in float32.\n"}
+,{"stream_name":"stderr","time":255.252321991,"data":"There are modules in AutoencoderKL that should be kept in float32: []. Casting directly with `to()` can lead to inconsistent results; set `torch_dtype` in `from_pretrained()` instead to keep these modules in float32.\n"}
+,{"stream_name":"stderr","time":292.293858145,"data":"\r  0%|          | 0/34 [00:00\u003c?, ?it/s]\r  3%|▎         | 1/34 [00:03\u003c01:44,  3.18s/it]\r  6%|▌         | 2/34 [00:04\u003c00:58,  1.84s/it]\r  9%|▉         | 3/34 [00:04\u003c00:43,  1.41s/it]\r 12%|█▏        | 4/34 [00:05\u003c00:36,  1.22s/it]\r 15%|█▍        | 5/34 [00:06\u003c00:32,  1.11s/it]\r 18%|█▊        | 6/34 [00:07\u003c00:29,  1.04s/it]\r 21%|██        | 7/34 [00:08\u003c00:27,  1.00s/it]\r 24%|██▎       | 8/34 [00:09\u003c00:25,  1.02it/s]\r 26%|██▋       | 9/34 [00:10\u003c00:24,  1.04it/s]\r 29%|██▉       | 10/34 [00:11\u003c00:22,  1.05it/s]\r 32%|███▏      | 11/34 [00:12\u003c00:21,  1.06it/s]\r 35%|███▌      | 12/34 [00:13\u003c00:20,  1.06it/s]\r 38%|███▊      | 13/34 [00:14\u003c00:19,  1.06it/s]\r 41%|████      | 14/34 [00:15\u003c00:18,  1.06it/s]\r 44%|████▍     | 15/34 [00:16\u003c00:17,  1.06it/s]\r 47%|████▋     | 16/34 [00:17\u003c00:17,  1.06it/s]\r 50%|█████     | 17/34 [00:18\u003c00:16,  1.05it/s]\r 53%|█████▎    | 18/34 [00:18\u003c00:15,  1.05it/s]\r 56%|█████▌    | 19/34 [00:19\u003c00:14,  1.05it/s]\r 59%|█████▉    | 20/34 [00:20\u003c00:13,  1.04it/s]\r 62%|██████▏   | 21/34 [00:21\u003c00:12,  1.04it/s]\r 65%|██████▍   | 22/34 [00:22\u003c00:11,  1.04it/s]\r 68%|██████▊   | 23/34 [00:23\u003c00:10,  1.04it/s]\r 71%|███████   | 24/34 [00:24\u003c00:09,  1.04it/s]\r 74%|███████▎  | 25/34 [00:25\u003c00:08,  1.03it/s]\r 76%|███████▋  | 26/34 [00:26\u003c00:07,  1.03it/s]\r 79%|███████▉  | 27/34 [00:27\u003c00:06,  1.03it/s]\r 82%|████████▏ | 28/34 [00:28\u003c00:05,  1.03it/s]\r 85%|████████▌ | 29/34 [00:29\u003c00:04,  1.02it/s]\r 88%|████████▊ | 30/34 [00:30\u003c00:03,  1.02it/s]\r 91%|█████████ | 31/34 [00:31\u003c00:02,  1.02it/s]\r 94%|█████████▍| 32/34 [00:32\u003c00:01,  1.02it/s]\r 97%|█████████▋| 33/34 [00:33\u003c00:00,  1.02it/s]\r100%|██████████| 34/34 [00:34\u003c00:00,  1.02it/s]\r100%|██████████| 34/34 [00:34\u003c00:00,  1.02s/it]\n"}
+,{"stream_name":"stderr","time":292.294928026,"data":"There are modules in AutoencoderKL that should be kept in float32: []. Casting directly with `to()` can lead to inconsistent results; set `torch_dtype` in `from_pretrained()` instead to keep these modules in float32.\n"}
+,{"stream_name":"stderr","time":299.632705343,"data":"There are modules in AutoencoderKL that should be kept in float32: []. Casting directly with `to()` can lead to inconsistent results; set `torch_dtype` in `from_pretrained()` instead to keep these modules in float32.\n"}
+,{"stream_name":"stderr","time":300.628179245,"data":"There are modules in AutoencoderKL that should be kept in float32: []. Casting directly with `to()` can lead to inconsistent results; set `torch_dtype` in `from_pretrained()` instead to keep these modules in float32.\n"}
+,{"stream_name":"stderr","time":300.784866569,"data":"There are modules in AutoencoderKL that should be kept in float32: []. Casting directly with `to()` can lead to inconsistent results; set `torch_dtype` in `from_pretrained()` instead to keep these modules in float32.\n"}
+,{"stream_name":"stderr","time":303.289353171,"data":"There are modules in AutoencoderKL that should be kept in float32: []. Casting directly with `to()` can lead to inconsistent results; set `torch_dtype` in `from_pretrained()` instead to keep these modules in float32.\n"}
+,{"stream_name":"stderr","time":303.310531556,"data":"There are modules in AutoencoderKL that should be kept in float32: []. Casting directly with `to()` can lead to inconsistent results; set `torch_dtype` in `from_pretrained()` instead to keep these modules in float32.\n"}
+,{"stream_name":"stderr","time":338.54334058,"data":"\r  0%|          | 0/34 [00:00\u003c?, ?it/s]\r  3%|▎         | 1/34 [00:02\u003c01:29,  2.72s/it]\r  6%|▌         | 2/34 [00:03\u003c00:53,  1.66s/it]\r  9%|▉         | 3/34 [00:04\u003c00:40,  1.32s/it]\r 12%|█▏        | 4/34 [00:05\u003c00:34,  1.16s/it]\r 15%|█▍        | 5/34 [00:06\u003c00:31,  1.07s/it]\r 18%|█▊        | 6/34 [00:07\u003c00:28,  1.02s/it]\r 21%|██        | 7/34 [00:08\u003c00:26,  1.02it/s]\r 24%|██▎       | 8/34 [00:09\u003c00:24,  1.04it/s]\r 26%|██▋       | 9/34 [00:10\u003c00:23,  1.06it/s]\r 29%|██▉       | 10/34 [00:10\u003c00:22,  1.07it/s]\r 32%|███▏      | 11/34 [00:11\u003c00:21,  1.08it/s]\r 35%|███▌      | 12/34 [00:12\u003c00:20,  1.08it/s]\r 38%|███▊      | 13/34 [00:13\u003c00:19,  1.09it/s]\r 41%|████      | 14/34 [00:14\u003c00:18,  1.09it/s]\r 44%|████▍     | 15/34 [00:15\u003c00:17,  1.09it/s]\r 47%|████▋     | 16/34 [00:16\u003c00:16,  1.10it/s]\r 50%|█████     | 17/34 [00:17\u003c00:15,  1.10it/s]\r 53%|█████▎    | 18/34 [00:18\u003c00:14,  1.10it/s]\r 56%|█████▌    | 19/34 [00:19\u003c00:13,  1.10it/s]\r 59%|█████▉    | 20/34 [00:20\u003c00:12,  1.10it/s]\r 62%|██████▏   | 21/34 [00:20\u003c00:11,  1.10it/s]\r 65%|██████▍   | 22/34 [00:21\u003c00:10,  1.10it/s]\r 68%|██████▊   | 23/34 [00:22\u003c00:09,  1.10it/s]\r 71%|███████   | 24/34 [00:23\u003c00:09,  1.10it/s]\r 74%|███████▎  | 25/34 [00:24\u003c00:08,  1.10it/s]\r 76%|███████▋  | 26/34 [00:25\u003c00:07,  1.10it/s]\r 79%|███████▉  | 27/34 [00:26\u003c00:06,  1.10it/s]\r 82%|████████▏ | 28/34 [00:27\u003c00:05,  1.10it/s]\r 85%|████████▌ | 29/34 [00:28\u003c00:04,  1.10it/s]\r 88%|████████▊ | 30/34 [00:29\u003c00:03,  1.10it/s]\r 91%|█████████ | 31/34 [00:30\u003c00:02,  1.10it/s]\r 94%|█████████▍| 32/34 [00:30\u003c00:01,  1.10it/s]\r 97%|█████████▋| 33/34 [00:31\u003c00:00,  1.10it/s]\r100%|██████████| 34/34 [00:32\u003c00:00,  1.10it/s]\r100%|██████████| 34/34 [00:32\u003c00:00,  1.04it/s]\n"}
+,{"stream_name":"stderr","time":338.544500041,"data":"There are modules in AutoencoderKL that should be kept in float32: []. Casting directly with `to()` can lead to inconsistent results; set `torch_dtype` in `from_pretrained()` instead to keep these modules in float32.\n"}
+,{"stream_name":"stderr","time":344.843934817,"data":"There are modules in AutoencoderKL that should be kept in float32: []. Casting directly with `to()` can lead to inconsistent results; set `torch_dtype` in `from_pretrained()` instead to keep these modules in float32.\n"}
+,{"stream_name":"stderr","time":345.841709142,"data":"There are modules in AutoencoderKL that should be kept in float32: []. Casting directly with `to()` can lead to inconsistent results; set `torch_dtype` in `from_pretrained()` instead to keep these modules in float32.\n"}
+,{"stream_name":"stderr","time":345.989053948,"data":"There are modules in AutoencoderKL that should be kept in float32: []. Casting directly with `to()` can lead to inconsistent results; set `torch_dtype` in `from_pretrained()` instead to keep these modules in float32.\n"}
+,{"stream_name":"stderr","time":348.452310641,"data":"There are modules in AutoencoderKL that should be kept in float32: []. Casting directly with `to()` can lead to inconsistent results; set `torch_dtype` in `from_pretrained()` instead to keep these modules in float32.\n"}
+,{"stream_name":"stderr","time":348.476465485,"data":"There are modules in AutoencoderKL that should be kept in float32: []. Casting directly with `to()` can lead to inconsistent results; set `torch_dtype` in `from_pretrained()` instead to keep these modules in float32.\n"}
+,{"stream_name":"stderr","time":384.524758798,"data":"\r  0%|          | 0/34 [00:00\u003c?, ?it/s]\r  3%|▎         | 1/34 [00:02\u003c01:29,  2.72s/it]\r  6%|▌         | 2/34 [00:03\u003c00:52,  1.66s/it]\r  9%|▉         | 3/34 [00:04\u003c00:40,  1.31s/it]\r 12%|█▏        | 4/34 [00:05\u003c00:34,  1.16s/it]\r 15%|█▍        | 5/34 [00:06\u003c00:31,  1.07s/it]\r 18%|█▊        | 6/34 [00:07\u003c00:28,  1.02s/it]\r 21%|██        | 7/34 [00:08\u003c00:26,  1.01it/s]\r 24%|██▎       | 8/34 [00:09\u003c00:25,  1.03it/s]\r 26%|██▋       | 9/34 [00:10\u003c00:23,  1.05it/s]\r 29%|██▉       | 10/34 [00:11\u003c00:22,  1.05it/s]\r 32%|███▏      | 11/34 [00:11\u003c00:21,  1.06it/s]\r 35%|███▌      | 12/34 [00:12\u003c00:20,  1.07it/s]\r 38%|███▊      | 13/34 [00:13\u003c00:19,  1.07it/s]\r 41%|████      | 14/34 [00:14\u003c00:18,  1.07it/s]\r 44%|████▍     | 15/34 [00:15\u003c00:17,  1.07it/s]\r 47%|████▋     | 16/34 [00:16\u003c00:16,  1.07it/s]\r 50%|█████     | 17/34 [00:17\u003c00:15,  1.07it/s]\r 53%|█████▎    | 18/34 [00:18\u003c00:15,  1.07it/s]\r 56%|█████▌    | 19/34 [00:19\u003c00:14,  1.06it/s]\r 59%|█████▉    | 20/34 [00:20\u003c00:13,  1.06it/s]\r 62%|██████▏   | 21/34 [00:21\u003c00:12,  1.06it/s]\r 65%|██████▍   | 22/34 [00:22\u003c00:11,  1.06it/s]\r 68%|██████▊   | 23/34 [00:23\u003c00:10,  1.06it/s]\r 71%|███████   | 24/34 [00:24\u003c00:09,  1.06it/s]\r 74%|███████▎  | 25/34 [00:25\u003c00:08,  1.06it/s]\r 76%|███████▋  | 26/34 [00:26\u003c00:07,  1.06it/s]\r 79%|███████▉  | 27/34 [00:26\u003c00:06,  1.06it/s]\r 82%|████████▏ | 28/34 [00:27\u003c00:05,  1.06it/s]\r 85%|████████▌ | 29/34 [00:28\u003c00:04,  1.06it/s]\r 88%|████████▊ | 30/34 [00:29\u003c00:03,  1.06it/s]\r 91%|█████████ | 31/34 [00:30\u003c00:02,  1.06it/s]\r 94%|█████████▍| 32/34 [00:31\u003c00:01,  1.06it/s]\r 97%|█████████▋| 33/34 [00:32\u003c00:00,  1.06it/s]\r100%|██████████| 34/34 [00:33\u003c00:00,  1.06it/s]\r100%|██████████| 34/34 [00:33\u003c00:00,  1.01it/s]\n"}
+,{"stream_name":"stderr","time":384.525887441,"data":"There are modules in AutoencoderKL that should be kept in float32: []. Casting directly with `to()` can lead to inconsistent results; set `torch_dtype` in `from_pretrained()` instead to keep these modules in float32.\n"}
+,{"stream_name":"stderr","time":390.848936009,"data":"There are modules in AutoencoderKL that should be kept in float32: []. Casting directly with `to()` can lead to inconsistent results; set `torch_dtype` in `from_pretrained()` instead to keep these modules in float32.\n"}
+,{"stream_name":"stdout","time":391.720557862,"data":"{'id': 'c2_person', 'model': 'inpaint', 'ok': True, 'sec': 140, 'clip': [17.266, 17.266, 17.266]}\n"}
+,{"stream_name":"stderr","time":392.387244927,"data":"/usr/local/lib/python3.13/dist-packages/huggingface_hub/utils/_validators.py:205: UserWarning: The `local_dir_use_symlinks` argument is deprecated and ignored in `hf_hub_download`. Downloading to a local directory does not use symlinks anymore.\n"}
+,{"stream_name":"stderr","time":392.387293911,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":408.747733554,"data":"The config attributes {'clip_output': False} were passed to AutoencoderKLWan, but are not expected and will be ignored. Please verify your config.json configuration file.\n"}
+,{"stream_name":"stderr","time":549.122304112,"data":"\rFetching 18 files:   0%|          | 0/18 [00:00\u003c?, ?it/s]\rFetching 18 files:  17%|█▋        | 3/18 [00:00\u003c00:00, 18.70it/s]\rFetching 18 files:  33%|███▎      | 6/18 [00:00\u003c00:00, 23.84it/s]\rFetching 18 files:  50%|█████     | 9/18 [00:01\u003c00:02,  3.84it/s]\rFetching 18 files:  50%|█████     | 9/18 [00:14\u003c00:02,  3.84it/s]\rFetching 18 files:  56%|█████▌    | 10/18 [00:35\u003c00:49,  6.20s/it]\rFetching 18 files:  61%|██████    | 11/18 [00:36\u003c00:36,  5.17s/it]\rFetching 18 files:  67%|██████▋   | 12/18 [00:58\u003c00:54,  9.05s/it]\rFetching 18 files:  72%|███████▏  | 13/18 [02:19\u003c02:12, 26.58s/it]\rFetching 18 files: 100%|██████████| 18/18 [02:19\u003c00:00,  7.78s/it]\n"}
+,{"stream_name":"stderr","time":549.266818022,"data":"There are modules in WanTransformer3DModel that should be kept in float32: ['rope', 'time_embedder', 'scale_shift_table', 'norm1', 'norm2', 'norm3']. Casting directly with `to()` can lead to inconsistent results; set `torch_dtype` in `from_pretrained()` instead to keep these modules in float32.\n"}
+,{"stream_name":"stderr","time":549.852535477,"data":"\rLoading pipeline components...:   0%|          | 0/5 [00:00\u003c?, ?it/s]\n"}
+,{"stream_name":"stderr","time":568.42962232,"data":"\rLoading checkpoint shards:   0%|          | 0/5 [00:00\u003c?, ?it/s]\u001b[A\n"}
+,{"stream_name":"stderr","time":587.690184733,"data":"\rLoading checkpoint shards:  20%|██        | 1/5 [00:18\u003c01:14, 18.58s/it]\u001b[A\n"}
+,{"stream_name":"stderr","time":607.488619796,"data":"\rLoading checkpoint shards:  40%|████      | 2/5 [00:37\u003c00:56, 18.98s/it]\u001b[A\n"}
+,{"stream_name":"stderr","time":626.819782509,"data":"\rLoading checkpoint shards:  60%|██████    | 3/5 [00:57\u003c00:38, 19.35s/it]\u001b[A\n"}
+,{"stream_name":"stderr","time":628.216136987,"data":"\rLoading checkpoint shards:  80%|████████  | 4/5 [01:16\u003c00:19, 19.34s/it]\u001b[A\n"}
+,{"stream_name":"stderr","time":628.216516948,"data":"\rLoading checkpoint shards: 100%|██████████| 5/5 [01:18\u003c00:00, 12.87s/it]\u001b[A\rLoading checkpoint shards: 100%|██████████| 5/5 [01:18\u003c00:00, 15.67s/it]\n"}
+,{"stream_name":"stderr","time":630.30672373,"data":"\rLoading pipeline components...:  20%|██        | 1/5 [01:18\u003c05:14, 78.63s/it]\rLoading pipeline components...:  80%|████████  | 4/5 [01:20\u003c00:15, 15.37s/it]\n"}
+,{"stream_name":"stderr","time":630.727104927,"data":"\rLoading weights:   0%|          | 0/242 [00:00\u003c?, ?it/s]\u001b[A\n"}
+,{"stream_name":"stderr","time":631.9708661,"data":"\rLoading weights:   0%|          | 1/242 [00:00\u003c01:41,  2.38it/s]\u001b[A\n"}
+,{"stream_name":"stderr","time":632.138776488,"data":"\rLoading weights:   3%|▎         | 7/242 [00:01\u003c00:53,  4.36it/s]\u001b[A\n"}
+,{"stream_name":"stderr","time":632.430703828,"data":"\rLoading weights:   4%|▎         | 9/242 [00:01\u003c00:43,  5.38it/s]\u001b[A\n"}
+,{"stream_name":"stderr","time":633.387522128,"data":"\rLoading weights:   5%|▌         | 13/242 [00:02\u003c00:30,  7.47it/s]\u001b[A\n"}
+,{"stream_name":"stderr","time":633.490999664,"data":"\rLoading weights:   7%|▋         | 17/242 [00:03\u003c00:39,  5.69it/s]\u001b[A\n"}
+,{"stream_name":"stderr","time":633.747009351,"data":"\rLoading weights:   7%|▋         | 18/242 [00:03\u003c00:37,  6.00it/s]\u001b[A\n"}
+,{"stream_name":"stderr","time":633.888005999,"data":"\rLoading weights:   8%|▊         | 19/242 [00:03\u003c00:40,  5.55it/s]\u001b[A\n"}
+,{"stream_name":"stderr","time":634.027231944,"data":"\rLoading weights:  10%|▉         | 23/242 [00:03\u003c00:24,  8.84it/s]\u001b[A\n"}
+,{"stream_name":"stderr","time":634.942081051,"data":"\rLoading weights:  10%|█         | 25/242 [00:03\u003c00:22,  9.77it/s]\u001b[A\n"}
+,{"stream_name":"stderr","time":635.210767414,"data":"\rLoading weights:  11%|█         | 27/242 [00:04\u003c00:41,  5.12it/s]\u001b[A\n"}
+,{"stream_name":"stderr","time":635.428428984,"data":"\rLoading weights:  12%|█▏        | 29/242 [00:04\u003c00:38,  5.60it/s]\u001b[A\n"}
+,{"stream_name":"stderr","time":635.64498307,"data":"\rLoading weights:  14%|█▎        | 33/242 [00:05\u003c00:25,  8.04it/s]\u001b[A\n"}
+,{"stream_name":"stderr","time":636.406694551,"data":"\rLoading weights:  14%|█▍        | 35/242 [00:05\u003c00:24,  8.30it/s]\u001b[A\n"}
+,{"stream_name":"stderr","time":636.542127137,"data":"\rLoading weights:  15%|█▌        | 37/242 [00:06\u003c00:38,  5.36it/s]\u001b[A\n"}
+,{"stream_name":"stderr","time":636.837184064,"data":"\rLoading weights:  16%|█▌        | 38/242 [00:06\u003c00:36,  5.59it/s]\u001b[A\n"}
+,{"stream_name":"stderr","time":637.055131053,"data":"\rLoading weights:  16%|█▌        | 39/242 [00:06\u003c00:40,  5.01it/s]\u001b[A\n"}
+,{"stream_name":"stderr","time":638.104971891,"data":"\rLoading weights:  19%|█▊        | 45/242 [00:06\u003c00:19,  9.94it/s]\u001b[A\n"}
+,{"stream_name":"stderr","time":638.246785566,"data":"\rLoading weights:  19%|█▉        | 47/242 [00:07\u003c00:38,  5.11it/s]\u001b[A\n"}
+,{"stream_name":"stderr","time":638.598080156,"data":"\rLoading weights:  20%|██        | 49/242 [00:07\u003c00:31,  6.05it/s]\u001b[A\n"}
+,{"stream_name":"stderr","time":639.512856588,"data":"\rLoading weights:  22%|██▏       | 53/242 [00:08\u003c00:25,  7.48it/s]\u001b[A\n"}
+,{"stream_name":"stderr","time":640.009581454,"data":"\rLoading weights:  24%|██▎       | 57/242 [00:09\u003c00:31,  5.93it/s]\u001b[A\n"}
+,{"stream_name":"stderr","time":641.056781339,"data":"\rLoading weights:  24%|██▍       | 59/242 [00:09\u003c00:33,  5.40it/s]\u001b[A\n"}
+,{"stream_name":"stderr","time":641.34275777,"data":"\rLoading weights:  28%|██▊       | 67/242 [00:10\u003c00:27,  6.42it/s]\u001b[A\n"}
+,{"stream_name":"stderr","time":641.537392595,"data":"\rLoading weights:  28%|██▊       | 68/242 [00:11\u003c00:29,  5.98it/s]\u001b[A\n"}
+,{"stream_name":"stderr","time":642.706688224,"data":"\rLoading weights:  30%|███       | 73/242 [00:11\u003c00:19,  8.51it/s]\u001b[A\n"}
+,{"stream_name":"stderr","time":642.858532461,"data":"\rLoading weights:  32%|███▏      | 77/242 [00:12\u003c00:28,  5.84it/s]\u001b[A\n"}
+,{"stream_name":"stderr","time":643.378048126,"data":"\rLoading weights:  33%|███▎      | 79/242 [00:12\u003c00:25,  6.49it/s]\u001b[A\n"}
+,{"stream_name":"stderr","time":644.040195465,"data":"\rLoading weights:  34%|███▍      | 83/242 [00:13\u003c00:23,  6.86it/s]\u001b[A\n"}
+,{"stream_name":"stderr","time":644.613694342,"data":"\rLoading weights:  36%|███▌      | 87/242 [00:13\u003c00:23,  6.57it/s]\u001b[A\n"}
+,{"stream_name":"stderr","time":645.718062136,"data":"\rLoading weights:  37%|███▋      | 89/242 [00:14\u003c00:27,  5.63it/s]\u001b[A\n"}
+,{"stream_name":"stderr","time":645.939139814,"data":"\rLoading weights:  40%|████      | 97/242 [00:15\u003c00:22,  6.36it/s]\u001b[A\n"}
+,{"stream_name":"stderr","time":646.222452647,"data":"\rLoading weights:  40%|████      | 98/242 [00:15\u003c00:23,  6.15it/s]\u001b[A\n"}
+,{"stream_name":"stderr","time":647.299348557,"data":"\rLoading weights:  43%|████▎     | 103/242 [00:15\u003c00:17,  8.16it/s]\u001b[A\n"}
+,{"stream_name":"stderr","time":647.554238618,"data":"\rLoading weights:  44%|████▍     | 107/242 [00:16\u003c00:22,  6.00it/s]\u001b[A\n"}
+,{"stream_name":"stderr","time":647.799591813,"data":"\rLoading weights:  45%|████▌     | 109/242 [00:17\u003c00:21,  6.26it/s]\u001b[A\n"}
+,{"stream_name":"stderr","time":648.609547016,"data":"\rLoading weights:  47%|████▋     | 113/242 [00:17\u003c00:16,  7.89it/s]\u001b[A\n"}
+,{"stream_name":"stderr","time":648.935552478,"data":"\rLoading weights:  48%|████▊     | 117/242 [00:18\u003c00:18,  6.61it/s]\u001b[A\n"}
+,{"stream_name":"stderr","time":649.134947944,"data":"\rLoading weights:  49%|████▉     | 118/242 [00:18\u003c00:21,  5.90it/s]\u001b[A\n"}
+,{"stream_name":"stderr","time":649.463401699,"data":"\rLoading weights:  49%|████▉     | 119/242 [00:18\u003c00:21,  5.77it/s]\u001b[A\n"}
+,{"stream_name":"stderr","time":650.271316434,"data":"\rLoading weights:  52%|█████▏    | 125/242 [00:19\u003c00:12,  9.01it/s]\u001b[A\n"}
+,{"stream_name":"stderr","time":650.508708456,"data":"\rLoading weights:  52%|█████▏    | 127/242 [00:19\u003c00:19,  5.90it/s]\u001b[A\n"}
+,{"stream_name":"stderr","time":650.715211172,"data":"\rLoading weights:  53%|█████▎    | 128/242 [00:20\u003c00:20,  5.62it/s]\u001b[A\n"}
+,{"stream_name":"stderr","time":651.058633913,"data":"\rLoading weights:  55%|█████▍    | 133/242 [00:20\u003c00:12,  8.81it/s]\u001b[A\n"}
+,{"stream_name":"stderr","time":651.885614193,"data":"\rLoading weights:  56%|█████▌    | 135/242 [00:20\u003c00:13,  7.94it/s]\u001b[A\n"}
+,{"stream_name":"stderr","time":652.04061587,"data":"\rLoading weights:  57%|█████▋    | 137/242 [00:21\u003c00:20,  5.19it/s]\u001b[A\n"}
+,{"stream_name":"stderr","time":652.402797474,"data":"\rLoading weights:  57%|█████▋    | 139/242 [00:21\u003c00:16,  6.10it/s]\u001b[A\n"}
+,{"stream_name":"stderr","time":653.358971956,"data":"\rLoading weights:  59%|█████▉    | 143/242 [00:22\u003c00:13,  7.49it/s]\u001b[A\n"}
+,{"stream_name":"stderr","time":653.801029988,"data":"\rLoading weights:  61%|██████    | 147/242 [00:23\u003c00:16,  5.79it/s]\u001b[A\n"}
+,{"stream_name":"stderr","time":653.969251667,"data":"\rLoading weights:  62%|██████▏   | 149/242 [00:23\u003c00:17,  5.47it/s]\u001b[A\n"}
+,{"stream_name":"stderr","time":654.882478768,"data":"\rLoading weights:  64%|██████▍   | 155/242 [00:23\u003c00:09,  9.13it/s]\u001b[A\n"}
+,{"stream_name":"stderr","time":655.201425292,"data":"\rLoading weights:  65%|██████▍   | 157/242 [00:24\u003c00:14,  5.77it/s]\u001b[A\n"}
+,{"stream_name":"stderr","time":655.378220422,"data":"\rLoading weights:  66%|██████▌   | 159/242 [00:24\u003c00:14,  5.86it/s]\u001b[A\n"}
+,{"stream_name":"stderr","time":655.591803491,"data":"\rLoading weights:  67%|██████▋   | 163/242 [00:25\u003c00:09,  8.10it/s]\u001b[A\n"}
+,{"stream_name":"stderr","time":656.458654497,"data":"\rLoading weights:  68%|██████▊   | 165/242 [00:25\u003c00:09,  8.34it/s]\u001b[A\n"}
+,{"stream_name":"stderr","time":656.79149491,"data":"\rLoading weights:  69%|██████▉   | 167/242 [00:26\u003c00:14,  5.20it/s]\u001b[A\n"}
+,{"stream_name":"stderr","time":656.966306261,"data":"\rLoading weights:  70%|██████▉   | 169/242 [00:26\u003c00:13,  5.38it/s]\u001b[A\n"}
+,{"stream_name":"stderr","time":657.067770979,"data":"\rLoading weights:  71%|███████▏  | 173/242 [00:26\u003c00:08,  7.88it/s]\u001b[A\n"}
+,{"stream_name":"stderr","time":657.970325161,"data":"\rLoading weights:  72%|███████▏  | 175/242 [00:26\u003c00:07,  9.13it/s]\u001b[A\n"}
+,{"stream_name":"stderr","time":658.348818259,"data":"\rLoading weights:  73%|███████▎  | 177/242 [00:27\u003c00:12,  5.16it/s]\u001b[A\n"}
+,{"stream_name":"stderr","time":658.475764951,"data":"\rLoading weights:  74%|███████▍  | 179/242 [00:28\u003c00:12,  5.19it/s]\u001b[A\n"}
+,{"stream_name":"stderr","time":658.654627788,"data":"\rLoading weights:  76%|███████▌  | 183/242 [00:28\u003c00:07,  8.07it/s]\u001b[A\n"}
+,{"stream_name":"stderr","time":659.455557655,"data":"\rLoading weights:  76%|███████▋  | 185/242 [00:28\u003c00:06,  8.63it/s]\u001b[A\n"}
+,{"stream_name":"stderr","time":659.805182045,"data":"\rLoading weights:  77%|███████▋  | 187/242 [00:29\u003c00:10,  5.35it/s]\u001b[A\n"}
+,{"stream_name":"stderr","time":659.976227321,"data":"\rLoading weights:  78%|███████▊  | 189/242 [00:29\u003c00:09,  5.44it/s]\u001b[A\n"}
+,{"stream_name":"stderr","time":660.164164244,"data":"\rLoading weights:  80%|███████▉  | 193/242 [00:29\u003c00:06,  8.11it/s]\u001b[A\n"}
+,{"stream_name":"stderr","time":661.14441596,"data":"\rLoading weights:  81%|████████  | 195/242 [00:29\u003c00:05,  8.59it/s]\u001b[A\n"}
+,{"stream_name":"stderr","time":661.333950611,"data":"\rLoading weights:  81%|████████▏ | 197/242 [00:30\u003c00:09,  4.76it/s]\u001b[A\n"}
+,{"stream_name":"stderr","time":661.548944089,"data":"\rLoading weights:  82%|████████▏ | 199/242 [00:31\u003c00:07,  5.56it/s]\u001b[A\n"}
+,{"stream_name":"stderr","time":662.704085154,"data":"\rLoading weights:  84%|████████▍ | 203/242 [00:31\u003c00:04,  7.96it/s]\u001b[A\n"}
+,{"stream_name":"stderr","time":662.84331427,"data":"\rLoading weights:  86%|████████▌ | 207/242 [00:32\u003c00:06,  5.33it/s]\u001b[A\n"}
+,{"stream_name":"stderr","time":663.230618156,"data":"\rLoading weights:  86%|████████▋ | 209/242 [00:32\u003c00:05,  6.16it/s]\u001b[A\n"}
+,{"stream_name":"stderr","time":664.045247007,"data":"\rLoading weights:  88%|████████▊ | 213/242 [00:32\u003c00:03,  7.27it/s]\u001b[A\n"}
+,{"stream_name":"stderr","time":664.192739363,"data":"\rLoading weights:  90%|████████▉ | 217/242 [00:33\u003c00:04,  6.22it/s]\u001b[A\n"}
+,{"stream_name":"stderr","time":664.531917235,"data":"\rLoading weights:  90%|█████████ | 218/242 [00:33\u003c00:03,  6.28it/s]\u001b[A\n"}
+,{"stream_name":"stderr","time":664.73033431,"data":"\rLoading weights:  90%|█████████ | 219/242 [00:34\u003c00:04,  5.43it/s]\u001b[A\n"}
+,{"stream_name":"stderr","time":665.677152273,"data":"\rLoading weights:  93%|█████████▎| 225/242 [00:34\u003c00:01,  9.77it/s]\u001b[A\n"}
+,{"stream_name":"stderr","time":665.884745519,"data":"\rLoading weights:  94%|█████████▍| 227/242 [00:35\u003c00:02,  5.61it/s]\u001b[A\n"}
+,{"stream_name":"stderr","time":666.099942055,"data":"\rLoading weights:  95%|█████████▍| 229/242 [00:35\u003c00:02,  6.19it/s]\u001b[A\n"}
+,{"stream_name":"stderr","time":666.392124959,"data":"\rLoading weights:  96%|█████████▋| 233/242 [00:35\u003c00:01,  8.39it/s]\u001b[A\n"}
+,{"stream_name":"stderr","time":667.288446155,"data":"\rLoading weights:  97%|█████████▋| 235/242 [00:36\u003c00:00,  7.99it/s]\u001b[A\n"}
+,{"stream_name":"stderr","time":667.43093064,"data":"\rLoading weights:  98%|█████████▊| 237/242 [00:36\u003c00:01,  4.95it/s]\u001b[A\n"}
+,{"stream_name":"stderr","time":676.024134011,"data":"\rLoading weights:  99%|█████████▉| 239/242 [00:37\u003c00:00,  5.92it/s]\u001b[A\n"}
+,{"stream_name":"stderr","time":676.024476826,"data":"\rLoading weights: 100%|██████████| 242/242 [00:45\u003c00:00,  1.12s/it]\u001b[A\rLoading weights: 100%|██████████| 242/242 [00:45\u003c00:00,  5.29it/s]\n"}
+,{"stream_name":"stderr","time":676.10086489,"data":"\rLoading pipeline components...:  80%|████████  | 4/5 [02:06\u003c00:31, 31.59s/it]\n"}
+,{"stream_name":"stdout","time":676.358337,"data":"{'id': 'v1_wide', 'model': 'wan', 'ok': False, 'err': 'AttributeError(\"\\'int\\' object has no attribute \\'type\\'\")'}\n"}
+,{"stream_name":"stderr","time":677.011451505,"data":"The config attributes {'clip_output': False} were passed to AutoencoderKLWan, but are not expected and will be ignored. Please verify your config.json configuration file.\n"}
+,{"stream_name":"stderr","time":677.425251292,"data":"There are modules in WanTransformer3DModel that should be kept in float32: ['rope', 'time_embedder', 'scale_shift_table', 'norm1', 'norm2', 'norm3']. Casting directly with `to()` can lead to inconsistent results; set `torch_dtype` in `from_pretrained()` instead to keep these modules in float32.\n"}
+,{"stream_name":"stderr","time":677.769539897,"data":"\rLoading pipeline components...:   0%|          | 0/5 [00:00\u003c?, ?it/s]\n"}
+,{"stream_name":"stderr","time":691.471929929,"data":"\rLoading checkpoint shards:   0%|          | 0/5 [00:00\u003c?, ?it/s]\u001b[A\n"}
+,{"stream_name":"stderr","time":707.854553518,"data":"\rLoading checkpoint shards:  20%|██        | 1/5 [00:13\u003c00:54, 13.70s/it]\u001b[A\n"}
+,{"stream_name":"stderr","time":724.961411123,"data":"\rLoading checkpoint shards:  40%|████      | 2/5 [00:30\u003c00:45, 15.28s/it]\u001b[A\n"}
+,{"stream_name":"stderr","time":741.53299539,"data":"\rLoading checkpoint shards:  60%|██████    | 3/5 [00:47\u003c00:32, 16.11s/it]\u001b[A\n"}
+,{"stream_name":"stderr","time":742.749651788,"data":"\rLoading checkpoint shards:  80%|████████  | 4/5 [01:03\u003c00:16, 16.29s/it]\u001b[A\n"}
+,{"stream_name":"stderr","time":742.750418654,"data":"\rLoading checkpoint shards: 100%|██████████| 5/5 [01:04\u003c00:00, 10.86s/it]\u001b[A\rLoading checkpoint shards: 100%|██████████| 5/5 [01:04\u003c00:00, 13.00s/it]\n"}
+,{"stream_name":"stderr","time":744.759192934,"data":"\rLoading pipeline components...:  20%|██        | 1/5 [01:05\u003c04:20, 65.20s/it]\rLoading pipeline components...:  80%|████████  | 4/5 [01:06\u003c00:12, 12.81s/it]\n"}
+,{"stream_name":"stderr","time":745.174027505,"data":"\rLoading weights:   0%|          | 0/242 [00:00\u003c?, ?it/s]\u001b[A\n"}
+,{"stream_name":"stderr","time":746.387756262,"data":"\rLoading weights:   0%|          | 1/242 [00:00\u003c01:39,  2.41it/s]\u001b[A\n"}
+,{"stream_name":"stderr","time":746.701420594,"data":"\rLoading weights:   3%|▎         | 7/242 [00:01\u003c00:52,  4.46it/s]\u001b[A\n"}
+,{"stream_name":"stderr","time":746.842479607,"data":"\rLoading weights:   5%|▌         | 13/242 [00:01\u003c00:29,  7.82it/s]\u001b[A\n"}
+,{"stream_name":"stderr","time":747.753482535,"data":"\rLoading weights:   6%|▌         | 15/242 [00:02\u003c00:26,  8.64it/s]\u001b[A\n"}
+,{"stream_name":"stderr","time":747.990991364,"data":"\rLoading weights:   7%|▋         | 17/242 [00:02\u003c00:43,  5.14it/s]\u001b[A\n"}
+,{"stream_name":"stderr","time":748.248995431,"data":"\rLoading weights:   8%|▊         | 19/242 [00:03\u003c00:39,  5.69it/s]\u001b[A\n"}
+,{"stream_name":"stderr","time":749.113540605,"data":"\rLoading weights:  10%|▉         | 23/242 [00:03\u003c00:28,  7.72it/s]\u001b[A\n"}
+,{"stream_name":"stderr","time":749.292951074,"data":"\rLoading weights:  11%|█         | 27/242 [00:04\u003c00:34,  6.18it/s]\u001b[A\n"}
+,{"stream_name":"stderr","time":749.604225687,"data":"\rLoading weights:  12%|█▏        | 28/242 [00:04\u003c00:35,  6.10it/s]\u001b[A\n"}
+,{"stream_name":"stderr","time":749.762421202,"data":"\rLoading weights:  12%|█▏        | 29/242 [00:04\u003c00:39,  5.41it/s]\u001b[A\n"}
+,{"stream_name":"stderr","time":750.523450635,"data":"\rLoading weights:  14%|█▍        | 35/242 [00:05\u003c00:20, 10.26it/s]\u001b[A\n"}
+,{"stream_name":"stderr","time":750.901304572,"data":"\rLoading weights:  15%|█▌        | 37/242 [00:05\u003c00:32,  6.40it/s]\u001b[A\n"}
+,{"stream_name":"stderr","time":751.221553068,"data":"\rLoading weights:  16%|█▌        | 39/242 [00:06\u003c00:33,  6.10it/s]\u001b[A\n"}
+,{"stream_name":"stderr","time":752.101015124,"data":"\rLoading weights:  19%|█▊        | 45/242 [00:06\u003c00:21,  9.17it/s]\u001b[A\n"}
+,{"stream_name":"stderr","time":752.293047852,"data":"\rLoading weights:  19%|█▉        | 47/242 [00:07\u003c00:33,  5.81it/s]\u001b[A\n"}
+,{"stream_name":"stderr","time":752.522792196,"data":"\rLoading weights:  20%|██        | 49/242 [00:07\u003c00:30,  6.41it/s]\u001b[A\n"}
+,{"stream_name":"stderr","time":753.50882077,"data":"\rLoading weights:  22%|██▏       | 53/242 [00:07\u003c00:22,  8.44it/s]\u001b[A\n"}
+,{"stream_name":"stderr","time":753.871553914,"data":"\rLoading weights:  24%|██▎       | 57/242 [00:08\u003c00:30,  6.12it/s]\u001b[A\n"}
+,{"stream_name":"stderr","time":754.101334075,"data":"\rLoading weights:  24%|██▍       | 59/242 [00:09\u003c00:30,  5.98it/s]\u001b[A\n"}
+,{"stream_name":"stderr","time":754.866713089,"data":"\rLoading weights:  27%|██▋       | 65/242 [00:09\u003c00:19,  9.30it/s]\u001b[A\n"}
+,{"stream_name":"stderr","time":755.243561406,"data":"\rLoading weights:  28%|██▊       | 67/242 [00:10\u003c00:27,  6.36it/s]\u001b[A\n"}
+,{"stream_name":"stderr","time":755.628151249,"data":"\rLoading weights:  29%|██▊       | 69/242 [00:10\u003c00:28,  6.11it/s]\u001b[A\n"}
+,{"stream_name":"stderr","time":756.367725345,"data":"\rLoading weights:  31%|███       | 75/242 [00:10\u003c00:19,  8.54it/s]\u001b[A\n"}
+,{"stream_name":"stderr","time":756.502829412,"data":"\rLoading weights:  32%|███▏      | 77/242 [00:11\u003c00:26,  6.13it/s]\u001b[A\n"}
+,{"stream_name":"stderr","time":756.706899033,"data":"\rLoading weights:  32%|███▏      | 78/242 [00:11\u003c00:26,  6.25it/s]\u001b[A\n"}
+,{"stream_name":"stderr","time":756.855949059,"data":"\rLoading weights:  33%|███▎      | 79/242 [00:11\u003c00:27,  6.02it/s]\u001b[A\n"}
+,{"stream_name":"stderr","time":756.978703256,"data":"\rLoading weights:  34%|███▍      | 83/242 [00:12\u003c00:17,  9.21it/s]\u001b[A\n"}
+,{"stream_name":"stderr","time":758.027943422,"data":"\rLoading weights:  35%|███▌      | 85/242 [00:12\u003c00:15, 10.29it/s]\u001b[A\n"}
+,{"stream_name":"stderr","time":758.179414317,"data":"\rLoading weights:  36%|███▌      | 87/242 [00:13\u003c00:32,  4.83it/s]\u001b[A\n"}
+,{"stream_name":"stderr","time":758.514820745,"data":"\rLoading weights:  37%|███▋      | 89/242 [00:13\u003c00:26,  5.82it/s]\u001b[A\n"}
+,{"stream_name":"stderr","time":759.34275999,"data":"\rLoading weights:  38%|███▊      | 93/242 [00:13\u003c00:19,  7.49it/s]\u001b[A\n"}
+,{"stream_name":"stderr","time":759.457302488,"data":"\rLoading weights:  40%|████      | 97/242 [00:14\u003c00:23,  6.19it/s]\u001b[A\n"}
+,{"stream_name":"stderr","time":759.784982973,"data":"\rLoading weights:  40%|████      | 98/242 [00:14\u003c00:22,  6.41it/s]\u001b[A\n"}
+,{"stream_name":"stderr","time":759.927404028,"data":"\rLoading weights:  41%|████      | 99/242 [00:15\u003c00:25,  5.52it/s]\u001b[A\n"}
+,{"stream_name":"stderr","time":760.876252206,"data":"\rLoading weights:  43%|████▎     | 105/242 [00:15\u003c00:12, 10.69it/s]\u001b[A\n"}
+,{"stream_name":"stderr","time":761.114202516,"data":"\rLoading weights:  44%|████▍     | 107/242 [00:16\u003c00:23,  5.77it/s]\u001b[A\n"}
+,{"stream_name":"stderr","time":761.335716772,"data":"\rLoading weights:  45%|████▌     | 109/242 [00:16\u003c00:21,  6.22it/s]\u001b[A\n"}
+,{"stream_name":"stderr","time":761.539435731,"data":"\rLoading weights:  47%|████▋     | 113/242 [00:16\u003c00:15,  8.41it/s]\u001b[A\n"}
+,{"stream_name":"stderr","time":762.416934694,"data":"\rLoading weights:  48%|████▊     | 115/242 [00:16\u003c00:14,  8.68it/s]\u001b[A\n"}
+,{"stream_name":"stderr","time":762.662946682,"data":"\rLoading weights:  48%|████▊     | 117/242 [00:17\u003c00:24,  5.19it/s]\u001b[A\n"}
+,{"stream_name":"stderr","time":762.837819732,"data":"\rLoading weights:  49%|████▉     | 119/242 [00:17\u003c00:21,  5.71it/s]\u001b[A\n"}
+,{"stream_name":"stderr","time":763.975336255,"data":"\rLoading weights:  51%|█████     | 123/242 [00:18\u003c00:14,  8.36it/s]\u001b[A\n"}
+,{"stream_name":"stderr","time":764.0761646,"data":"\rLoading weights:  52%|█████▏    | 127/242 [00:19\u003c00:20,  5.51it/s]\u001b[A\n"}
+,{"stream_name":"stderr","time":764.419808751,"data":"\rLoading weights:  53%|█████▎    | 129/242 [00:19\u003c00:17,  6.50it/s]\u001b[A\n"}
+,{"stream_name":"stderr","time":765.174658052,"data":"\rLoading weights:  55%|█████▍    | 133/242 [00:19\u003c00:13,  7.80it/s]\u001b[A\n"}
+,{"stream_name":"stderr","time":765.711936233,"data":"\rLoading weights:  57%|█████▋    | 137/242 [00:20\u003c00:15,  6.69it/s]\u001b[A\n"}
+,{"stream_name":"stderr","time":766.699069304,"data":"\rLoading weights:  57%|█████▋    | 139/242 [00:20\u003c00:17,  5.77it/s]\u001b[A\n"}
+,{"stream_name":"stderr","time":767.038699321,"data":"\rLoading weights:  61%|██████    | 147/242 [00:21\u003c00:13,  6.82it/s]\u001b[A\n"}
+,{"stream_name":"stderr","time":767.167833685,"data":"\rLoading weights:  61%|██████    | 148/242 [00:22\u003c00:15,  6.12it/s]\u001b[A\n"}
+,{"stream_name":"stderr","time":767.316125316,"data":"\rLoading weights:  63%|██████▎   | 153/242 [00:22\u003c00:09,  9.03it/s]\u001b[A\n"}
+,{"stream_name":"stderr","time":768.296059777,"data":"\rLoading weights:  64%|██████▍   | 155/242 [00:22\u003c00:09,  9.60it/s]\u001b[A\n"}
+,{"stream_name":"stderr","time":768.448436226,"data":"\rLoading weights:  65%|██████▍   | 157/242 [00:23\u003c00:15,  5.47it/s]\u001b[A\n"}
+,{"stream_name":"stderr","time":768.767671423,"data":"\rLoading weights:  66%|██████▌   | 159/242 [00:23\u003c00:13,  6.30it/s]\u001b[A\n"}
+,{"stream_name":"stderr","time":769.543647614,"data":"\rLoading weights:  67%|██████▋   | 163/242 [00:24\u003c00:10,  7.82it/s]\u001b[A\n"}
+,{"stream_name":"stderr","time":770.039469534,"data":"\rLoading weights:  69%|██████▉   | 167/242 [00:24\u003c00:11,  6.60it/s]\u001b[A\n"}
+,{"stream_name":"stderr","time":770.203473181,"data":"\rLoading weights:  70%|██████▉   | 169/242 [00:25\u003c00:12,  5.84it/s]\u001b[A\n"}
+,{"stream_name":"stderr","time":771.11790323,"data":"\rLoading weights:  72%|███████▏  | 175/242 [00:25\u003c00:06,  9.61it/s]\u001b[A\n"}
+,{"stream_name":"stderr","time":771.324364056,"data":"\rLoading weights:  73%|███████▎  | 177/242 [00:26\u003c00:10,  5.94it/s]\u001b[A\n"}
+,{"stream_name":"stderr","time":771.495663513,"data":"\rLoading weights:  74%|███████▍  | 179/242 [00:26\u003c00:09,  6.46it/s]\u001b[A\n"}
+,{"stream_name":"stderr","time":771.778499493,"data":"\rLoading weights:  76%|███████▌  | 183/242 [00:26\u003c00:06,  8.82it/s]\u001b[A\n"}
+,{"stream_name":"stderr","time":772.573566877,"data":"\rLoading weights:  76%|███████▋  | 185/242 [00:27\u003c00:06,  8.39it/s]\u001b[A\n"}
+,{"stream_name":"stderr","time":772.760147051,"data":"\rLoading weights:  77%|███████▋  | 187/242 [00:27\u003c00:10,  5.46it/s]\u001b[A\n"}
+,{"stream_name":"stderr","time":773.092090385,"data":"\rLoading weights:  78%|███████▊  | 189/242 [00:28\u003c00:08,  6.21it/s]\u001b[A\n"}
+,{"stream_name":"stderr","time":774.029568316,"data":"\rLoading weights:  80%|███████▉  | 193/242 [00:28\u003c00:06,  7.77it/s]\u001b[A\n"}
+,{"stream_name":"stderr","time":774.343732138,"data":"\rLoading weights:  81%|████████▏ | 197/242 [00:29\u003c00:07,  5.95it/s]\u001b[A\n"}
+,{"stream_name":"stderr","time":774.490219524,"data":"\rLoading weights:  82%|████████▏ | 199/242 [00:29\u003c00:07,  6.04it/s]\u001b[A\n"}
+,{"stream_name":"stderr","time":775.392185627,"data":"\rLoading weights:  84%|████████▍ | 203/242 [00:29\u003c00:04,  8.52it/s]\u001b[A\n"}
+,{"stream_name":"stderr","time":775.820621649,"data":"\rLoading weights:  86%|████████▌ | 207/242 [00:30\u003c00:05,  6.45it/s]\u001b[A\n"}
+,{"stream_name":"stderr","time":776.03287205,"data":"\rLoading weights:  86%|████████▋ | 209/242 [00:31\u003c00:05,  5.99it/s]\u001b[A\n"}
+,{"stream_name":"stderr","time":776.762493465,"data":"\rLoading weights:  89%|████████▉ | 215/242 [00:31\u003c00:02,  9.41it/s]\u001b[A\n"}
+,{"stream_name":"stderr","time":777.048790484,"data":"\rLoading weights:  90%|████████▉ | 217/242 [00:32\u003c00:03,  6.55it/s]\u001b[A\n"}
+,{"stream_name":"stderr","time":777.526795919,"data":"\rLoading weights:  90%|█████████ | 219/242 [00:32\u003c00:03,  6.63it/s]\u001b[A\n"}
+,{"stream_name":"stderr","time":778.241540193,"data":"\rLoading weights:  93%|█████████▎| 225/242 [00:32\u003c00:01,  8.50it/s]\u001b[A\n"}
+,{"stream_name":"stderr","time":778.4236609,"data":"\rLoading weights:  94%|█████████▍| 227/242 [00:33\u003c00:02,  6.20it/s]\u001b[A\n"}
+,{"stream_name":"stderr","time":778.702254751,"data":"\rLoading weights:  96%|█████████▌| 232/242 [00:33\u003c00:01,  8.92it/s]\u001b[A\n"}
+,{"stream_name":"stderr","time":778.805502212,"data":"\rLoading weights:  97%|█████████▋| 234/242 [00:33\u003c00:00,  8.54it/s]\u001b[A\n"}
+,{"stream_name":"stderr","time":779.569333866,"data":"\rLoading weights:  98%|█████████▊| 236/242 [00:34\u003c00:00,  9.67it/s]\u001b[A\n"}
+,{"stream_name":"stderr","time":779.710527814,"data":"\rLoading weights:  98%|█████████▊| 238/242 [00:34\u003c00:00,  5.98it/s]\u001b[A\n"}
+,{"stream_name":"stderr","time":787.808481827,"data":"\rLoading weights:  99%|█████████▉| 240/242 [00:34\u003c00:00,  6.97it/s]\u001b[A\n"}
+,{"stream_name":"stderr","time":787.808834386,"data":"\rLoading weights: 100%|██████████| 242/242 [00:43\u003c00:00,  1.16s/it]\u001b[A\rLoading weights: 100%|██████████| 242/242 [00:43\u003c00:00,  5.62it/s]\n"}
+,{"stream_name":"stderr","time":787.901806244,"data":"\rLoading pipeline components...:  80%|████████  | 4/5 [01:50\u003c00:27, 27.55s/it]\n"}
+,{"stream_name":"stdout","time":788.125137064,"data":"{'id': 'v2_turn', 'model': 'wan', 'ok': False, 'err': 'AttributeError(\"\\'int\\' object has no attribute \\'type\\'\")'}\n"}
+,{"stream_name":"stderr","time":788.839653324,"data":"The config attributes {'clip_output': False} were passed to AutoencoderKLWan, but are not expected and will be ignored. Please verify your config.json configuration file.\n"}
+,{"stream_name":"stderr","time":789.210359907,"data":"There are modules in WanTransformer3DModel that should be kept in float32: ['rope', 'time_embedder', 'scale_shift_table', 'norm1', 'norm2', 'norm3']. Casting directly with `to()` can lead to inconsistent results; set `torch_dtype` in `from_pretrained()` instead to keep these modules in float32.\n"}
+,{"stream_name":"stderr","time":789.556973047,"data":"\rLoading pipeline components...:   0%|          | 0/5 [00:00\u003c?, ?it/s]\n"}
+,{"stream_name":"stderr","time":802.925253615,"data":"\rLoading checkpoint shards:   0%|          | 0/5 [00:00\u003c?, ?it/s]\u001b[A\n"}
+,{"stream_name":"stderr","time":818.486983541,"data":"\rLoading checkpoint shards:  20%|██        | 1/5 [00:13\u003c00:53, 13.37s/it]\u001b[A\n"}
+,{"stream_name":"stderr","time":834.737754814,"data":"\rLoading checkpoint shards:  40%|████      | 2/5 [00:28\u003c00:43, 14.66s/it]\u001b[A\n"}
+,{"stream_name":"stderr","time":850.401865293,"data":"\rLoading checkpoint shards:  60%|██████    | 3/5 [00:45\u003c00:30, 15.39s/it]\u001b[A\n"}
+,{"stream_name":"stderr","time":851.552385536,"data":"\rLoading checkpoint shards:  80%|████████  | 4/5 [01:00\u003c00:15, 15.50s/it]\u001b[A\n"}
+,{"stream_name":"stderr","time":851.552748622,"data":"\rLoading checkpoint shards: 100%|██████████| 5/5 [01:01\u003c00:00, 10.32s/it]\u001b[A\rLoading checkpoint shards: 100%|██████████| 5/5 [01:01\u003c00:00, 12.40s/it]\n"}
+,{"stream_name":"stderr","time":853.471297684,"data":"\rLoading pipeline components...:  20%|██        | 1/5 [01:02\u003c04:08, 62.21s/it]\rLoading pipeline components...:  80%|████████  | 4/5 [01:03\u003c00:12, 12.23s/it]\n"}
+,{"stream_name":"stderr","time":853.90756777,"data":"\rLoading weights:   0%|          | 0/242 [00:00\u003c?, ?it/s]\u001b[A\n"}
+,{"stream_name":"stderr","time":855.031030324,"data":"\rLoading weights:   0%|          | 1/242 [00:00\u003c01:45,  2.29it/s]\u001b[A\n"}
+,{"stream_name":"stderr","time":855.26851433,"data":"\rLoading weights:   3%|▎         | 7/242 [00:01\u003c00:50,  4.69it/s]\u001b[A\n"}
+,{"stream_name":"stderr","time":855.501965594,"data":"\rLoading weights:   5%|▌         | 13/242 [00:01\u003c00:26,  8.64it/s]\u001b[A\n"}
+,{"stream_name":"stderr","time":856.319743477,"data":"\rLoading weights:   6%|▌         | 15/242 [00:02\u003c00:26,  8.62it/s]\u001b[A\n"}
+,{"stream_name":"stderr","time":856.516187563,"data":"\rLoading weights:   7%|▋         | 17/242 [00:02\u003c00:41,  5.44it/s]\u001b[A\n"}
+,{"stream_name":"stderr","time":856.760084945,"data":"\rLoading weights:   8%|▊         | 19/242 [00:03\u003c00:36,  6.15it/s]\u001b[A\n"}
+,{"stream_name":"stderr","time":857.784508669,"data":"\rLoading weights:  10%|▉         | 23/242 [00:03\u003c00:26,  8.31it/s]\u001b[A\n"}
+,{"stream_name":"stderr","time":858.063129742,"data":"\rLoading weights:  11%|█         | 27/242 [00:04\u003c00:36,  5.85it/s]\u001b[A\n"}
+,{"stream_name":"stderr","time":858.249829006,"data":"\rLoading weights:  12%|█▏        | 29/242 [00:04\u003c00:34,  6.09it/s]\u001b[A\n"}
+,{"stream_name":"stderr","time":858.933737789,"data":"\rLoading weights:  14%|█▎        | 33/242 [00:04\u003c00:25,  8.33it/s]\u001b[A\n"}
+,{"stream_name":"stderr","time":859.418677313,"data":"\rLoading weights:  15%|█▌        | 37/242 [00:05\u003c00:28,  7.25it/s]\u001b[A\n"}
+,{"stream_name":"stderr","time":859.648590133,"data":"\rLoading weights:  16%|█▌        | 39/242 [00:05\u003c00:32,  6.30it/s]\u001b[A\n"}
+,{"stream_name":"stderr","time":860.413024577,"data":"\rLoading weights:  19%|█▊        | 45/242 [00:06\u003c00:20,  9.69it/s]\u001b[A\n"}
+,{"stream_name":"stderr","time":860.66889682,"data":"\rLoading weights:  19%|█▉        | 47/242 [00:06\u003c00:29,  6.52it/s]\u001b[A\n"}
+,{"stream_name":"stderr","time":860.856337308,"data":"\rLoading weights:  20%|██        | 49/242 [00:07\u003c00:28,  6.75it/s]\u001b[A\n"}
+,{"stream_name":"stderr","time":860.967247431,"data":"\rLoading weights:  22%|██▏       | 53/242 [00:07\u003c00:20,  9.02it/s]\u001b[A\n"}
+,{"stream_name":"stderr","time":861.878314081,"data":"\rLoading weights:  23%|██▎       | 55/242 [00:07\u003c00:18, 10.07it/s]\u001b[A\n"}
+,{"stream_name":"stderr","time":862.025997298,"data":"\rLoading weights:  24%|██▎       | 57/242 [00:08\u003c00:33,  5.52it/s]\u001b[A\n"}
+,{"stream_name":"stderr","time":862.304615372,"data":"\rLoading weights:  24%|██▍       | 59/242 [00:08\u003c00:28,  6.47it/s]\u001b[A\n"}
+,{"stream_name":"stderr","time":863.091417639,"data":"\rLoading weights:  26%|██▌       | 63/242 [00:08\u003c00:21,  8.37it/s]\u001b[A\n"}
+,{"stream_name":"stderr","time":863.534307621,"data":"\rLoading weights:  28%|██▊       | 67/242 [00:09\u003c00:25,  6.75it/s]\u001b[A\n"}
+,{"stream_name":"stderr","time":863.684855621,"data":"\rLoading weights:  29%|██▊       | 69/242 [00:10\u003c00:28,  6.12it/s]\u001b[A\n"}
+,{"stream_name":"stderr","time":864.523202748,"data":"\rLoading weights:  31%|███       | 75/242 [00:10\u003c00:16, 10.20it/s]\u001b[A\n"}
+,{"stream_name":"stderr","time":864.814934922,"data":"\rLoading weights:  32%|███▏      | 77/242 [00:11\u003c00:25,  6.37it/s]\u001b[A\n"}
+,{"stream_name":"stderr","time":865.002793995,"data":"\rLoading weights:  33%|███▎      | 79/242 [00:11\u003c00:25,  6.46it/s]\u001b[A\n"}
+,{"stream_name":"stderr","time":865.209660661,"data":"\rLoading weights:  34%|███▍      | 83/242 [00:11\u003c00:18,  8.73it/s]\u001b[A\n"}
+,{"stream_name":"stderr","time":866.122999864,"data":"\rLoading weights:  35%|███▌      | 85/242 [00:11\u003c00:17,  8.91it/s]\u001b[A\n"}
+,{"stream_name":"stderr","time":866.301661453,"data":"\rLoading weights:  36%|███▌      | 87/242 [00:12\u003c00:29,  5.21it/s]\u001b[A\n"}
+,{"stream_name":"stderr","time":866.612646713,"data":"\rLoading weights:  37%|███▋      | 89/242 [00:12\u003c00:25,  6.01it/s]\u001b[A\n"}
+,{"stream_name":"stderr","time":867.485531807,"data":"\rLoading weights:  38%|███▊      | 93/242 [00:13\u003c00:19,  7.72it/s]\u001b[A\n"}
+,{"stream_name":"stderr","time":867.84135679,"data":"\rLoading weights:  40%|████      | 97/242 [00:14\u003c00:23,  6.15it/s]\u001b[A\n"}
+,{"stream_name":"stderr","time":867.941757916,"data":"\rLoading weights:  41%|████      | 99/242 [00:14\u003c00:23,  6.03it/s]\u001b[A\n"}
+,{"stream_name":"stderr","time":868.83477489,"data":"\rLoading weights:  43%|████▎     | 103/242 [00:14\u003c00:15,  8.85it/s]\u001b[A\n"}
+,{"stream_name":"stderr","time":869.23947218,"data":"\rLoading weights:  44%|████▍     | 107/242 [00:15\u003c00:20,  6.60it/s]\u001b[A\n"}
+,{"stream_name":"stderr","time":869.590749822,"data":"\rLoading weights:  45%|████▌     | 109/242 [00:15\u003c00:21,  6.19it/s]\u001b[A\n"}
+,{"stream_name":"stderr","time":870.386608667,"data":"\rLoading weights:  48%|████▊     | 115/242 [00:16\u003c00:14,  8.76it/s]\u001b[A\n"}
+,{"stream_name":"stderr","time":870.546161954,"data":"\rLoading weights:  48%|████▊     | 117/242 [00:16\u003c00:20,  6.05it/s]\u001b[A\n"}
+,{"stream_name":"stderr","time":870.689858637,"data":"\rLoading weights:  49%|████▉     | 118/242 [00:17\u003c00:20,  6.08it/s]\u001b[A\n"}
+,{"stream_name":"stderr","time":870.816853743,"data":"\rLoading weights:  49%|████▉     | 119/242 [00:17\u003c00:19,  6.19it/s]\u001b[A\n"}
+,{"stream_name":"stderr","time":870.965776669,"data":"\rLoading weights:  51%|█████     | 123/242 [00:17\u003c00:12,  9.62it/s]\u001b[A\n"}
+,{"stream_name":"stderr","time":871.880022849,"data":"\rLoading weights:  52%|█████▏    | 125/242 [00:17\u003c00:11, 10.33it/s]\u001b[A\n"}
+,{"stream_name":"stderr","time":872.004868607,"data":"\rLoading weights:  52%|█████▏    | 127/242 [00:18\u003c00:21,  5.29it/s]\u001b[A\n"}
+,{"stream_name":"stderr","time":872.333053046,"data":"\rLoading weights:  53%|█████▎    | 129/242 [00:18\u003c00:17,  6.45it/s]\u001b[A\n"}
+,{"stream_name":"stderr","time":873.141228122,"data":"\rLoading weights:  55%|█████▍    | 133/242 [00:18\u003c00:13,  8.10it/s]\u001b[A\n"}
+,{"stream_name":"stderr","time":873.547365679,"data":"\rLoading weights:  57%|█████▋    | 137/242 [00:19\u003c00:16,  6.51it/s]\u001b[A\n"}
+,{"stream_name":"stderr","time":873.686239577,"data":"\rLoading weights:  57%|█████▋    | 139/242 [00:20\u003c00:16,  6.09it/s]\u001b[A\n"}
+,{"stream_name":"stderr","time":874.576754766,"data":"\rLoading weights:  60%|█████▉    | 145/242 [00:20\u003c00:09, 10.35it/s]\u001b[A\n"}
+,{"stream_name":"stderr","time":874.891732059,"data":"\rLoading weights:  61%|██████    | 147/242 [00:21\u003c00:15,  6.20it/s]\u001b[A\n"}
+,{"stream_name":"stderr","time":875.055312741,"data":"\rLoading weights:  62%|██████▏   | 149/242 [00:21\u003c00:14,  6.23it/s]\u001b[A\n"}
+,{"stream_name":"stderr","time":875.162342219,"data":"\rLoading weights:  63%|██████▎   | 153/242 [00:21\u003c00:10,  8.64it/s]\u001b[A\n"}
+,{"stream_name":"stderr","time":875.944511252,"data":"\rLoading weights:  64%|██████▍   | 155/242 [00:21\u003c00:08,  9.76it/s]\u001b[A\n"}
+,{"stream_name":"stderr","time":876.320065473,"data":"\rLoading weights:  65%|██████▍   | 157/242 [00:22\u003c00:14,  5.90it/s]\u001b[A\n"}
+,{"stream_name":"stderr","time":876.582642166,"data":"\rLoading weights:  66%|██████▌   | 159/242 [00:22\u003c00:14,  5.75it/s]\u001b[A\n"}
+,{"stream_name":"stderr","time":877.363892817,"data":"\rLoading weights:  68%|██████▊   | 165/242 [00:23\u003c00:08,  9.36it/s]\u001b[A\n"}
+,{"stream_name":"stderr","time":877.67583019,"data":"\rLoading weights:  69%|██████▉   | 167/242 [00:23\u003c00:12,  6.14it/s]\u001b[A\n"}
+,{"stream_name":"stderr","time":878.017429517,"data":"\rLoading weights:  70%|██████▉   | 169/242 [00:24\u003c00:11,  6.20it/s]\u001b[A\n"}
+,{"stream_name":"stderr","time":878.744562407,"data":"\rLoading weights:  72%|███████▏  | 175/242 [00:24\u003c00:07,  9.04it/s]\u001b[A\n"}
+,{"stream_name":"stderr","time":878.878344446,"data":"\rLoading weights:  73%|███████▎  | 177/242 [00:25\u003c00:10,  6.33it/s]\u001b[A\n"}
+,{"stream_name":"stderr","time":879.010854384,"data":"\rLoading weights:  74%|███████▎  | 178/242 [00:25\u003c00:09,  6.44it/s]\u001b[A\n"}
+,{"stream_name":"stderr","time":879.176611902,"data":"\rLoading weights:  74%|███████▍  | 179/242 [00:25\u003c00:09,  6.58it/s]\u001b[A\n"}
+,{"stream_name":"stderr","time":879.325443745,"data":"\rLoading weights:  76%|███████▌  | 183/242 [00:25\u003c00:06,  9.80it/s]\u001b[A\n"}
+,{"stream_name":"stderr","time":880.228653236,"data":"\rLoading weights:  76%|███████▋  | 185/242 [00:25\u003c00:05, 10.50it/s]\u001b[A\n"}
+,{"stream_name":"stderr","time":880.355787202,"data":"\rLoading weights:  77%|███████▋  | 187/242 [00:26\u003c00:10,  5.34it/s]\u001b[A\n"}
+,{"stream_name":"stderr","time":880.644953539,"data":"\rLoading weights:  78%|███████▊  | 189/242 [00:26\u003c00:08,  6.49it/s]\u001b[A\n"}
+,{"stream_name":"stderr","time":881.637103814,"data":"\rLoading weights:  80%|███████▉  | 193/242 [00:27\u003c00:05,  8.44it/s]\u001b[A\n"}
+,{"stream_name":"stderr","time":881.879754915,"data":"\rLoading weights:  81%|████████▏ | 197/242 [00:28\u003c00:07,  5.95it/s]\u001b[A\n"}
+,{"stream_name":"stderr","time":882.024404821,"data":"\rLoading weights:  82%|████████▏ | 199/242 [00:28\u003c00:06,  6.33it/s]\u001b[A\n"}
+,{"stream_name":"stderr","time":882.850666014,"data":"\rLoading weights:  84%|████████▍ | 203/242 [00:28\u003c00:04,  8.95it/s]\u001b[A\n"}
+,{"stream_name":"stderr","time":883.246114296,"data":"\rLoading weights:  86%|████████▌ | 207/242 [00:29\u003c00:05,  6.89it/s]\u001b[A\n"}
+,{"stream_name":"stderr","time":883.476011906,"data":"\rLoading weights:  86%|████████▋ | 209/242 [00:29\u003c00:05,  6.42it/s]\u001b[A\n"}
+,{"stream_name":"stderr","time":884.156105359,"data":"\rLoading weights:  89%|████████▉ | 215/242 [00:30\u003c00:02,  9.87it/s]\u001b[A\n"}
+,{"stream_name":"stderr","time":884.437812529,"data":"\rLoading weights:  90%|████████▉ | 217/242 [00:30\u003c00:03,  6.92it/s]\u001b[A\n"}
+,{"stream_name":"stderr","time":884.882937311,"data":"\rLoading weights:  90%|█████████ | 219/242 [00:30\u003c00:03,  6.96it/s]\u001b[A\n"}
+,{"stream_name":"stderr","time":885.617958728,"data":"\rLoading weights:  93%|█████████▎| 225/242 [00:31\u003c00:01,  8.99it/s]\u001b[A\n"}
+,{"stream_name":"stderr","time":886.024403743,"data":"\rLoading weights:  94%|█████████▍| 227/242 [00:32\u003c00:02,  6.33it/s]\u001b[A\n"}
+,{"stream_name":"stderr","time":886.769089177,"data":"\rLoading weights:  96%|█████████▋| 233/242 [00:32\u003c00:01,  8.45it/s]\u001b[A\n"}
+,{"stream_name":"stderr","time":887.002133897,"data":"\rLoading weights:  98%|█████████▊| 237/242 [00:33\u003c00:00,  7.23it/s]\u001b[A\n"}
+,{"stream_name":"stderr","time":894.627365152,"data":"\rLoading weights:  99%|█████████▉| 239/242 [00:33\u003c00:00,  7.43it/s]\u001b[A\n"}
+,{"stream_name":"stderr","time":894.627990292,"data":"\rLoading weights: 100%|██████████| 242/242 [00:41\u003c00:00,  1.27it/s]\u001b[A\rLoading weights: 100%|██████████| 242/242 [00:41\u003c00:00,  5.88it/s]\n"}
+,{"stream_name":"stderr","time":894.723975832,"data":"\rLoading pipeline components...:  80%|████████  | 4/5 [01:45\u003c00:26, 26.31s/it]\n"}
+,{"stream_name":"stdout","time":894.949063233,"data":"{'id': 'v3_empty', 'model': 'wan', 'ok': False, 'err': 'AttributeError(\"\\'int\\' object has no attribute \\'type\\'\")'}\n"}
+,{"stream_name":"stderr","time":906.104177182,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":906.104208792,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":906.444379141,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":906.44440929,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":907.633373498,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":908.894091199,"data":"[NbConvertApp] Writing 452549 bytes to __results__.html\n"}
 ]
