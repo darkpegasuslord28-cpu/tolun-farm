@@ -260,8 +260,14 @@ def motion(fr):
 def inpaint(it):   # TUTARLILIK: aynı ana kareyi maske kutularında yeniden boya (RealVisXL, SDXL inpaint) — mekân sabit kalır
     from diffusers import StableDiffusionXLInpaintPipeline
     from PIL import ImageDraw
-    if "p" not in T2I: t2i({"id": "_warm", "prompt": "x", "size": [512, 512], "steps": 1})
-    if "inp" not in T2I: T2I["inp"] = StableDiffusionXLInpaintPipeline.from_pipe(T2I["p"])
+    if "inp" not in T2I:   # T4 16GB: ayrı yükle + CPU offload (t2i ile paylaşınca OOM oldu)
+        for D_ in (T2I, PIPES):
+            for k in list(D_): del D_[k]
+        import gc; gc.collect(); torch.cuda.empty_cache()
+        mid = J.get("t2i_model", "SG161222/RealVisXL_V5.0")
+        try: ip = StableDiffusionXLInpaintPipeline.from_pretrained(M(mid), torch_dtype=torch.float16, variant="fp16")
+        except Exception: ip = StableDiffusionXLInpaintPipeline.from_pretrained(M(mid), torch_dtype=torch.float16)
+        ip.enable_model_cpu_offload(); ip.vae.enable_tiling(); T2I["inp"] = ip
     src = it["image"]
     img = Image.open(f"{OUT}/{src[1:]}.png").convert("RGB") if src.startswith("@") else Image.open(io.BytesIO(urllib.request.urlopen("https://raw.githubusercontent.com/darkpegasuslord28-cpu/tolun-farm/i2v-cache/" + src, timeout=120).read())).convert("RGB")
     m = Image.new("L", img.size, 0); d = ImageDraw.Draw(m)
