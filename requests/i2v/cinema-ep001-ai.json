@@ -1,0 +1,113 @@
+{
+ "name": "cinema-ep001-ai",
+ "t2i_model": "SG161222/RealVisXL_V5.0",
+ "items": [
+  {
+   "id": "c3_empty",
+   "model": "inpaint",
+   "image": "i2v/cinema-ep001-keys/k1_wide.png",
+   "cands": 3,
+   "seed": 909,
+   "strength": 0.97,
+   "mask_boxes": [
+    [
+     0,
+     480,
+     1100,
+     288
+    ],
+    [
+     1250,
+     480,
+     94,
+     288
+    ],
+    [
+     1100,
+     480,
+     150,
+     105
+    ]
+   ],
+   "action": "audience of people seated on chairs seen from behind",
+   "prompt": "rows of seated people on folding chairs seen from behind, dark coats, backs of heads, completely still, facing the screen, night beach, grey-blue dusk light, 1990s VHS camcorder footage, analog grain, realistic photo, cinematic",
+   "negative": "text, letters, logo, watermark, cartoon, illustration, cgi, deformed, extra limbs, visible face, gore, blood, daylight"
+  },
+  {
+   "id": "c2_person",
+   "model": "inpaint",
+   "image": "@c3_empty",
+   "cands": 3,
+   "seed": 313,
+   "strength": 0.97,
+   "mask_boxes": [
+    [
+     1095,
+     540,
+     160,
+     215
+    ]
+   ],
+   "action": "a person seated on a folding chair seen from behind",
+   "prompt": "a lone person in a dark coat seated on the folding chair seen from behind, hood up, completely still, facing the screen, night beach, grey-blue dusk light, 1990s VHS camcorder footage, analog grain, realistic photo, cinematic",
+   "negative": "text, letters, logo, watermark, cartoon, illustration, cgi, deformed, extra limbs, visible face, gore, blood, daylight"
+  },
+  {
+   "id": "v1_wide",
+   "model": "wan",
+   "image": "@c2_person",
+   "size": [
+    832,
+    480
+   ],
+   "frames": 81,
+   "steps": 30,
+   "fps": 16,
+   "seed": 5,
+   "prompt": "very slow dolly forward behind the seated audience, audience completely motionless, ocean waves rolling in the background, projection screen softly flickering",
+   "negative": "static, still image, frozen, worst quality, blurry, jittery, distorted, text, watermark, morphing, people walking, people standing up, camera shake"
+  },
+  {
+   "id": "v2_turn",
+   "model": "wan",
+   "image": "@c2_person",
+   "crop": [
+    870,
+    440,
+    474,
+    274
+   ],
+   "size": [
+    832,
+    480
+   ],
+   "frames": 81,
+   "steps": 30,
+   "fps": 16,
+   "seed": 7,
+   "prompt": "the seated person slowly turns their head over the shoulder toward the camera, face hidden in dark shadow, everything else motionless, waves in background",
+   "negative": "static, still image, frozen, worst quality, blurry, jittery, distorted, text, watermark, morphing, people walking, people standing up, camera shake"
+  },
+  {
+   "id": "v3_empty",
+   "model": "wan",
+   "image": "@c3_empty",
+   "crop": [
+    870,
+    440,
+    474,
+    274
+   ],
+   "size": [
+    832,
+    480
+   ],
+   "frames": 81,
+   "steps": 30,
+   "fps": 16,
+   "seed": 9,
+   "prompt": "slow push in toward the empty folding chair, smooth untouched sand, other people motionless, waves in background",
+   "negative": "static, still image, frozen, worst quality, blurry, jittery, distorted, text, watermark, morphing, people walking, people standing up, camera shake"
+  }
+ ]
+}
