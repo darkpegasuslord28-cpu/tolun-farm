@@ -257,20 +257,41 @@ def clip_pick(ims, text):   # openai/clip-vit-large-patch14 (MIT): görüntü �
 def motion(fr):
     a = np.stack([np.asarray(f.convert("L").resize((128, 128)), np.float32) if hasattr(f, "convert") else np.asarray(Image.fromarray((np.asarray(f) * 255).astype(np.uint8)).convert("L").resize((128, 128)), np.float32) for f in fr])
     return round(float(np.abs(np.diff(a, axis=0)).mean()), 3)
+def inpaint(it):   # TUTARLILIK: aynı ana kareyi maske kutularında yeniden boya (RealVisXL, SDXL inpaint) — mekân sabit kalır
+    from diffusers import StableDiffusionXLInpaintPipeline
+    from PIL import ImageDraw
+    if "p" not in T2I: t2i({"id": "_warm", "prompt": "x", "size": [512, 512], "steps": 1})
+    if "inp" not in T2I: T2I["inp"] = StableDiffusionXLInpaintPipeline.from_pipe(T2I["p"])
+    src = it["image"]
+    img = Image.open(f"{OUT}/{src[1:]}.png").convert("RGB") if src.startswith("@") else Image.open(io.BytesIO(urllib.request.urlopen("https://raw.githubusercontent.com/darkpegasuslord28-cpu/tolun-farm/i2v-cache/" + src, timeout=120).read())).convert("RGB")
+    m = Image.new("L", img.size, 0); d = ImageDraw.Draw(m)
+    for x, y, w, h in it["mask_boxes"]: d.rectangle([x, y, x + w, y + h], fill=255)
+    m = T2I["inp"].mask_processor.blur(m, blur_factor=it.get("blur", 20))
+    ims = []
+    for ci in range(it.get("cands", 1)):
+        g = torch.Generator("cuda").manual_seed(it.get("seed", 7) + ci * 17)
+        o = T2I["inp"](prompt=it["prompt"], negative_prompt=it.get("negative", "text, watermark, cartoon, cgi, deformed"), image=img, mask_image=m, width=img.width, height=img.height,
+                       strength=it.get("strength", 0.95), num_inference_steps=it.get("steps", 36), guidance_scale=it.get("cfg", 5.5), generator=g).images[0]
+        ims.append(Image.composite(o, img, m))   # maske dışı piksel piksel aynı kalsın
+    sc = clip_pick(ims, it.get("action") or it["prompt"].split(",")[0]) if len(ims) > 1 else [0.0]
+    best = int(np.argmax(sc)); ims[best].save(f"{OUT}/{it['id']}.png"); it["_clip"] = [round(float(x), 3) for x in sc]
+    for ci, im_ in enumerate(ims):
+        if ci != best: im_.resize((im_.width // 3, im_.height // 3)).save(f"{OUT}/{it['id']}_alt{ci}.jpg")
 for it in J["items"]:
     t0 = time.time(); kind = it.get("model", J.get("model", "ltx"))
-    if kind == "t2i":
-        try: t2i(it); log.append({"id": it["id"], "model": "t2i", "ok": True, "sec": round(time.time() - t0), "clip": it.get("_clip")})
-        except Exception as e: log.append({"id": it["id"], "model": "t2i", "ok": False, "err": repr(e)[:400]})
+    if kind in ("t2i", "inpaint"):
+        try: (t2i if kind == "t2i" else inpaint)(it); log.append({"id": it["id"], "model": kind, "ok": True, "sec": round(time.time() - t0), "clip": it.get("_clip")})
+        except Exception as e: log.append({"id": it["id"], "model": kind, "ok": False, "err": repr(e)[:400]})
         json.dump(log, open(f"{OUT}/log.json", "w"), indent=1); print(log[-1], flush=True); continue
     try:
         src = it["image"]; url = src if src.startswith("http") else ("https://raw.githubusercontent.com/darkpegasuslord28-cpu/tolun-farm/i2v-cache/" + src if src.startswith("i2v/") else RAW + src)
         if src.startswith("@"): img = Image.open(f"{OUT}/{src[1:]}.png").convert("RGB")   # aynı işte t2i ile üretilen görsel
         else: img = Image.open(io.BytesIO(urllib.request.urlopen(url, timeout=120).read())).convert("RGB")
+        if it.get("crop"): x_, y_, w_, h_ = it["crop"]; img = img.crop((x_, y_, x_ + w_, y_ + h_))   # aynı ana kareden yakın plan
         w, h = it.get("size", J.get("size", [512, 768])); img = img.resize((w, h), Image.LANCZOS)
         p = pipe_for(kind); g = torch.Generator("cpu").manual_seed(it.get("seed", 7))
         print("GPU sayısı", torch.cuda.device_count(), flush=True)
-        kw = dict(image=img, prompt=it["prompt"], negative_prompt=NEG, width=w, height=h, num_frames=it.get("frames", J.get("frames", 97)),
+        kw = dict(image=img, prompt=it["prompt"], negative_prompt=it.get("negative", NEG), width=w, height=h, num_frames=it.get("frames", J.get("frames", 97)),
                   num_inference_steps=it.get("steps", J.get("steps", 40)), guidance_scale=it.get("cfg", 3.0 if kind == "ltx" else 5.0), generator=g)
         if kind == "ltx": kw.update(decode_timestep=0.03, decode_noise_scale=0.025)
         fr = p(**kw).frames[0]
