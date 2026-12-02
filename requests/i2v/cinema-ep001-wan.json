@@ -1,0 +1,62 @@
+{
+ "name": "cinema-ep001-wan",
+ "items": [
+  {
+   "id": "v1_wide",
+   "model": "wan",
+   "image": "i2v/cinema-ep001-ai/c3_empty.png",
+   "size": [
+    832,
+    480
+   ],
+   "frames": 81,
+   "steps": 25,
+   "fps": 16,
+   "seed": 5,
+   "prompt": "very slow dolly forward behind the seated audience, audience completely motionless, ocean waves rolling in the background, projection screen softly flickering",
+   "negative": "static, still image, frozen, worst quality, blurry, jittery, distorted, text, watermark, morphing, people walking, people standing up, camera shake"
+  },
+  {
+   "id": "v2_turn",
+   "model": "wan",
+   "image": "i2v/cinema-ep001-ai/c3_empty.png",
+   "crop": [
+    860,
+    430,
+    474,
+    274
+   ],
+   "size": [
+    832,
+    480
+   ],
+   "frames": 81,
+   "steps": 25,
+   "fps": 16,
+   "seed": 7,
+   "prompt": "the person in a dark coat at the end of the row slowly turns their head over the shoulder toward the camera, face in dark shadow, body still, everyone else motionless, waves in background",
+   "negative": "static, still image, frozen, worst quality, blurry, jittery, distorted, text, watermark, morphing, people walking, people standing up, camera shake"
+  },
+  {
+   "id": "v3_empty",
+   "model": "wan",
+   "image": "i2v/cinema-ep001-ai2/c2_person.png",
+   "crop": [
+    1000,
+    420,
+    344,
+    198
+   ],
+   "size": [
+    832,
+    480
+   ],
+   "frames": 81,
+   "steps": 25,
+   "fps": 16,
+   "seed": 9,
+   "prompt": "slow push in toward a faint translucent figure standing on the sand where a chair used to be, the figure barely visible, everything still, waves in background",
+   "negative": "static, still image, frozen, worst quality, blurry, jittery, distorted, text, watermark, morphing, people walking, people standing up, camera shake"
+  }
+ ]
+}
