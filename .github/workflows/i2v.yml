@@ -28,7 +28,7 @@ jobs:
           mkdir -p k && cp kaggle_i2v/run.py k/ && cp "$REQ" k/job.json
           python3 - <<PY
           import json; json.dump({"id": "$KAGGLE_USERNAME/$SLUG", "title": "$SLUG", "code_file": "run.py", "language": "python", "kernel_type": "script",
-            "is_private": True, "enable_gpu": True, "enable_internet": True, "machine_shape": "NvidiaTeslaT4", "dataset_sources": [], "kernel_sources": (["$KAGGLE_USERNAME/tolun-i2v-tolun-env"] if json.load(open("$REQ")).get("env") else []), "competition_sources": []}, open("k/kernel-metadata.json", "w"))
+            "is_private": True, "enable_gpu": True, "enable_internet": True, "machine_shape": json.load(open("$REQ")).get("machine", "NvidiaTeslaT4"), "dataset_sources": [], "kernel_sources": (["$KAGGLE_USERNAME/tolun-i2v-tolun-env"] if json.load(open("$REQ")).get("env") else []), "competition_sources": []}, open("k/kernel-metadata.json", "w"))
           PY
           # job.json'u betiğin içine göm (Kaggle'a yalnız betik gider)
           python3 - <<PY
