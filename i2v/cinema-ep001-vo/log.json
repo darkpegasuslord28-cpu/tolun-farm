@@ -1,0 +1,18 @@
+[
+ {
+  "id": "l1",
+  "ok": true,
+  "cer": 0.34,
+  "asr": " Station 09, Knight Program.",
+  "dur": 4.16,
+  "sec": 54
+ },
+ {
+  "id": "l2",
+  "ok": true,
+  "cer": -0.09,
+  "asr": " Please remain seated. Do not count the audience.",
+  "dur": 3.36,
+  "sec": 30
+ }
+]
