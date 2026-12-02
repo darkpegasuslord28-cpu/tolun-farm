@@ -1,0 +1,32 @@
+{
+ "name": "cinema-ep001-sfx",
+ "mode": "sfx",
+ "takes": 2,
+ "steps": 150,
+ "items": [
+  {
+   "id": "amb",
+   "prompt": "night beach ambience, slow ocean waves, cold wind, low electrical transformer hum, no voices",
+   "sec": 10,
+   "seed": 51
+  },
+  {
+   "id": "proj",
+   "prompt": "old film projector running, mechanical clatter, steady",
+   "sec": 8,
+   "seed": 53
+  },
+  {
+   "id": "creak",
+   "prompt": "single metal folding chair creak on sand, close",
+   "sec": 3,
+   "seed": 55
+  },
+  {
+   "id": "crt",
+   "prompt": "old CRT television switching on, static burst and high pitched whine",
+   "sec": 4,
+   "seed": 57
+  }
+ ]
+}
