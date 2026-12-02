@@ -1,0 +1,85 @@
+{
+ "name": "cinema-ep001-ai3",
+ "wan_single": true,
+ "t2i_model": "SG161222/RealVisXL_V5.0",
+ "items": [
+  {
+   "id": "c2_person",
+   "model": "inpaint",
+   "image": "i2v/cinema-ep001-ai/c3_empty.png",
+   "cands": 3,
+   "seed": 4242,
+   "strength": 0.88,
+   "blur": 12,
+   "mask_boxes": [
+    [
+     1105,
+     500,
+     140,
+     230
+    ]
+   ],
+   "action": "a person in a dark hooded coat sitting on a chair seen from behind",
+   "prompt": "a lone person in a dark hooded coat sitting on the folding chair, seen from behind, back of the head, shoulders, completely still, night beach, grey-blue dusk light, 1990s VHS camcorder footage, analog grain, realistic photo, cinematic",
+   "negative": "text, watermark, cartoon, illustration, cgi, deformed, visible face, gore, blood, daylight, empty chair"
+  },
+  {
+   "id": "v1_wide",
+   "model": "wan",
+   "image": "@c2_person",
+   "size": [
+    832,
+    480
+   ],
+   "frames": 81,
+   "steps": 30,
+   "fps": 16,
+   "seed": 5,
+   "prompt": "very slow dolly forward behind the seated audience, audience completely motionless, ocean waves rolling in the background, projection screen softly flickering",
+   "negative": "static, still image, frozen, worst quality, blurry, jittery, distorted, text, watermark, morphing, people walking, people standing up, camera shake"
+  },
+  {
+   "id": "v2_turn",
+   "model": "wan",
+   "image": "@c2_person",
+   "crop": [
+    870,
+    440,
+    474,
+    274
+   ],
+   "size": [
+    832,
+    480
+   ],
+   "frames": 81,
+   "steps": 30,
+   "fps": 16,
+   "seed": 7,
+   "prompt": "the hooded seated person slowly turns their head over the shoulder toward the camera, face hidden in dark shadow, body still, everything else motionless, waves in background",
+   "negative": "static, still image, frozen, worst quality, blurry, jittery, distorted, text, watermark, morphing, people walking, people standing up, camera shake"
+  },
+  {
+   "id": "v3_empty",
+   "model": "wan",
+   "image": "i2v/cinema-ep001-ai/c3_empty.png",
+   "crop": [
+    870,
+    440,
+    474,
+    274
+   ],
+   "size": [
+    832,
+    480
+   ],
+   "frames": 81,
+   "steps": 30,
+   "fps": 16,
+   "seed": 9,
+   "prompt": "slow push in toward the empty folding chair, smooth untouched sand, other people motionless, waves in background",
+   "negative": "static, still image, frozen, worst quality, blurry, jittery, distorted, text, watermark, morphing, people walking, people standing up, camera shake"
+  }
+ ],
+ "machine": "NvidiaTeslaP100"
+}
