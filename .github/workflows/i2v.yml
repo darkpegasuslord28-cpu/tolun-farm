@@ -38,9 +38,10 @@ jobs:
           PY
           if [ -n "${{ inputs.kernel }}" ]; then KREF="${{ inputs.kernel }}"; else
             kaggle kernels push -p k | tee push.log
+            grep -qiE "error|limit|maximum|denied|409|403" push.log && { echo "PUSH HATASI (muhtemelen Kaggle eşzamanlı GPU sınırı)"; exit 1; }
             U=$(grep -oE 'kaggle.com/code/[^/ ]+' push.log | head -1 | cut -d/ -f3); KREF="${U:-$KAGGLE_USERNAME}/$SLUG"   # gerçek kullanıcı adı push çıktısından
           fi; echo "kernel: $KREF"
-          for i in $(seq 1 330); do sleep 60; S=$(kaggle kernels status "$KREF" 2>&1 | tail -1); echo "$i $S"; echo "$S" | grep -qiE 'complete|error|cancel|denied' && break; done
+          for i in $(seq 1 330); do sleep 60; S=$(kaggle kernels status "$KREF" 2>&1 | tail -1); echo "$i $S"; echo "$S" | grep -qiE 'complete|error|cancel|denied|not found|404' && break; done
           if [ "$N" = "tolun-env" ]; then mkdir -p o; echo "hazır ortam: çıktı indirilmez (Kaggle'da kalır)"; else mkdir -p o && kaggle kernels output "$KREF" -p o || true; fi
           ls -la o o/out 2>/dev/null | head -40
           echo "N=$N" >> $GITHUB_ENV
