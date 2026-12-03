@@ -1,0 +1,55 @@
+{
+ "name": "cinema-ep002-keys",
+ "t2i_model": "SG161222/RealVisXL_V5.0",
+ "items": [
+  {
+   "id": "k1_control",
+   "model": "t2i",
+   "size": [
+    1344,
+    768
+   ],
+   "cands": 3,
+   "seed": 2002,
+   "steps": 32,
+   "cfg": 5.0,
+   "action": "control room with crt monitors",
+   "prompt": "wide shot of a dark abandoned broadcast control room, wall of old CRT television monitors glowing blue-grey, each showing the same night beach with a giant projection screen, analog mixing desk with knobs and switches, analog wall clock, empty office chair, cables on the floor, linoleum floor, 1990s coastal monitoring station at night, realistic photo, analog VHS camcorder footage, film grain, cinematic, high detail",
+   "negative": "text, letters, logo, watermark, cartoon, illustration, cgi, deformed, people, face, gore, blood, daylight, modern computer, flat screen"
+  },
+  {
+   "id": "k2_monitor",
+   "model": "t2i",
+   "size": [
+    1344,
+    768
+   ],
+   "cands": 3,
+   "seed": 2003,
+   "steps": 32,
+   "cfg": 5.0,
+   "action": "crt monitor showing beach",
+   "prompt": "close shot of one old CRT monitor in a dark control room, the screen shows a night beach where sea water has risen up to a giant outdoor projection screen and empty folding chairs are half submerged, scanlines, screen glow, 1990s coastal monitoring station at night, realistic photo, analog VHS camcorder footage, film grain, cinematic, high detail",
+   "negative": "text, letters, logo, watermark, cartoon, illustration, cgi, deformed, people, face, gore, blood, daylight, modern computer, flat screen"
+  },
+  {
+   "id": "k3_beachflood",
+   "model": "inpaint",
+   "image": "i2v/cinema-ep001-ai/c3_empty.png",
+   "cands": 3,
+   "seed": 2004,
+   "strength": 0.92,
+   "mask_boxes": [
+    [
+     0,
+     380,
+     1344,
+     388
+    ]
+   ],
+   "action": "sea water flooding the beach around empty chairs",
+   "prompt": "calm dark sea water covering the whole beach, empty folding chairs standing in shallow water, reflections, no people, night, grey-blue light, 1990s VHS footage, realistic photo",
+   "negative": "people, person, text, watermark, cartoon, cgi, daylight"
+  }
+ ]
+}
