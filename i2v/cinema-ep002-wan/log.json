@@ -1,0 +1,16 @@
+[
+ {
+  "id": "w1_monitor",
+  "model": "wan",
+  "ok": true,
+  "sec": 3981,
+  "motion": 1.575
+ },
+ {
+  "id": "w2_corridor",
+  "model": "wan",
+  "ok": true,
+  "sec": 3629,
+  "motion": 1.984
+ }
+]
