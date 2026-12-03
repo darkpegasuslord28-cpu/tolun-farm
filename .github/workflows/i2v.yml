@@ -37,7 +37,7 @@ jobs:
           open("k/run.py", "w").write(s)
           PY
           if [ -n "${{ inputs.kernel }}" ]; then KREF="${{ inputs.kernel }}"; else
-            kaggle kernels push -p k | tee push.log
+            kaggle kernels push -p k 2>&1 | tee push.log
             grep -qiE "error|limit|maximum|denied|409|403" push.log && { echo "PUSH HATASI (muhtemelen Kaggle eşzamanlı GPU sınırı)"; exit 1; }
             U=$(grep -oE 'kaggle.com/code/[^/ ]+' push.log | head -1 | cut -d/ -f3); KREF="${U:-$KAGGLE_USERNAME}/$SLUG"   # gerçek kullanıcı adı push çıktısından
           fi; echo "kernel: $KREF"
