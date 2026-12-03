@@ -1,0 +1,35 @@
+[
+ {
+  "id": "k1_control",
+  "model": "t2i",
+  "ok": true,
+  "sec": 165,
+  "clip": [
+   26.703,
+   28.859,
+   27.828
+  ]
+ },
+ {
+  "id": "k2_monitor",
+  "model": "t2i",
+  "ok": true,
+  "sec": 106,
+  "clip": [
+   23.781,
+   20.234,
+   22.828
+  ]
+ },
+ {
+  "id": "k3_beachflood",
+  "model": "inpaint",
+  "ok": true,
+  "sec": 145,
+  "clip": [
+   21.406,
+   20.562,
+   20.609
+  ]
+ }
+]
