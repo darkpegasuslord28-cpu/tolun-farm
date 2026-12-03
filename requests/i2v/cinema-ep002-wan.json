@@ -1,0 +1,35 @@
+{
+ "name": "cinema-ep002-wan",
+ "items": [
+  {
+   "id": "w1_monitor",
+   "model": "wan",
+   "image": "i2v/cinema-ep002-keys/k2_monitor.png",
+   "size": [
+    832,
+    480
+   ],
+   "frames": 81,
+   "steps": 25,
+   "fps": 16,
+   "seed": 21,
+   "prompt": "on the old CRT monitor screen the sea water slowly rises up the beach toward the camera, scanlines and soft flicker, dark control room stays still",
+   "negative": "static, still image, frozen, worst quality, blurry, jittery, distorted, text, watermark, morphing, people, camera shake"
+  },
+  {
+   "id": "w2_corridor",
+   "model": "wan",
+   "image": "i2v/cinema-set-v1/c1_corridor.png",
+   "size": [
+    832,
+    480
+   ],
+   "frames": 81,
+   "steps": 25,
+   "fps": 16,
+   "seed": 22,
+   "prompt": "a thin layer of water slowly spreads across the concrete floor of the corridor toward the camera, fluorescent tube light flickers, no people",
+   "negative": "static, still image, frozen, worst quality, blurry, jittery, distorted, text, watermark, morphing, people, camera shake"
+  }
+ ]
+}
