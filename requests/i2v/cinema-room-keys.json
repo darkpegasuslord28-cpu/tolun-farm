@@ -1,0 +1,97 @@
+{
+ "name": "cinema-room-keys",
+ "machine": "NvidiaTeslaP100",
+ "t2i_model": "SG161222/RealVisXL_V5.0",
+ "items": [
+  {
+   "id": "r01_wide_back",
+   "model": "t2i",
+   "size": [
+    1344,
+    768
+   ],
+   "cands": 3,
+   "seed": 5300,
+   "steps": 30,
+   "cfg": 5.0,
+   "action": "wide shot from the back corner of the room, a man in a dark hooded coat sitting alone at a desk with a laptop, seen from behind, facing the wall of six monitors",
+   "prompt": "wide shot from the back corner of the room, a man in a dark hooded coat sitting alone at a desk with a laptop, seen from behind, facing the wall of six monitors, dim small monitoring room at night, wall of six old monitors showing grainy black and white park camera feeds, single desk lamp off, blue monitor glow, dust in the air, 1990s, realistic photo, cinematic, film grain",
+   "negative": "text, letters, logo, watermark, cartoon, illustration, cgi, deformed, visible face, face, gore, daylight, neon, modern smartphone"
+  },
+  {
+   "id": "r02_shoulder",
+   "model": "t2i",
+   "size": [
+    1344,
+    768
+   ],
+   "cands": 3,
+   "seed": 5301,
+   "steps": 30,
+   "cfg": 5.0,
+   "action": "over the shoulder close shot of a man in a dark hooded coat, laptop screen glowing, his hand on the touchpad, monitors blurred in background, face not visible",
+   "prompt": "over the shoulder close shot of a man in a dark hooded coat, laptop screen glowing, his hand on the touchpad, monitors blurred in background, face not visible, dim small monitoring room at night, wall of six old monitors showing grainy black and white park camera feeds, single desk lamp off, blue monitor glow, dust in the air, 1990s, realistic photo, cinematic, film grain",
+   "negative": "text, letters, logo, watermark, cartoon, illustration, cgi, deformed, visible face, face, gore, daylight, neon, modern smartphone"
+  },
+  {
+   "id": "r03_empty_chair",
+   "model": "t2i",
+   "size": [
+    1344,
+    768
+   ],
+   "cands": 3,
+   "seed": 5302,
+   "steps": 30,
+   "cfg": 5.0,
+   "action": "the same room, empty office chair pushed back from the desk, laptop still open, monitors glowing, door at the side slightly open, nobody in the room",
+   "prompt": "the same room, empty office chair pushed back from the desk, laptop still open, monitors glowing, door at the side slightly open, nobody in the room, dim small monitoring room at night, wall of six old monitors showing grainy black and white park camera feeds, single desk lamp off, blue monitor glow, dust in the air, 1990s, realistic photo, cinematic, film grain",
+   "negative": "text, letters, logo, watermark, cartoon, illustration, cgi, deformed, visible face, face, gore, daylight, neon, modern smartphone"
+  },
+  {
+   "id": "r04_door",
+   "model": "t2i",
+   "size": [
+    1344,
+    768
+   ],
+   "cands": 3,
+   "seed": 5303,
+   "steps": 30,
+   "cfg": 5.0,
+   "action": "dark doorway of the monitoring room slightly open to a foggy night outside with a yellow street lamp in the distance",
+   "prompt": "dark doorway of the monitoring room slightly open to a foggy night outside with a yellow street lamp in the distance, dim small monitoring room at night, wall of six old monitors showing grainy black and white park camera feeds, single desk lamp off, blue monitor glow, dust in the air, 1990s, realistic photo, cinematic, film grain",
+   "negative": "text, letters, logo, watermark, cartoon, illustration, cgi, deformed, visible face, face, gore, daylight, neon, modern smartphone"
+  },
+  {
+   "id": "r05_ceiling_cam",
+   "model": "t2i",
+   "size": [
+    1344,
+    768
+   ],
+   "cands": 3,
+   "seed": 5304,
+   "steps": 30,
+   "cfg": 5.0,
+   "action": "high angle from a ceiling corner security camera, black and white, a man in a dark hooded coat seen from above and behind at a desk with a laptop facing six monitors",
+   "prompt": "high angle from a ceiling corner security camera, black and white, a man in a dark hooded coat seen from above and behind at a desk with a laptop facing six monitors, dim small monitoring room at night, wall of six old monitors showing grainy black and white park camera feeds, single desk lamp off, blue monitor glow, dust in the air, 1990s, realistic photo, cinematic, film grain",
+   "negative": "text, letters, logo, watermark, cartoon, illustration, cgi, deformed, visible face, face, gore, daylight, neon, modern smartphone"
+  },
+  {
+   "id": "r06_lantern_wall",
+   "model": "t2i",
+   "size": [
+    1344,
+    768
+   ],
+   "cands": 3,
+   "seed": 5305,
+   "steps": 30,
+   "cfg": 5.0,
+   "action": "warm hand lantern light glowing on the inside wall of the same dark monitoring room, as if someone holds a lantern just outside the window, no person visible",
+   "prompt": "warm hand lantern light glowing on the inside wall of the same dark monitoring room, as if someone holds a lantern just outside the window, no person visible, dim small monitoring room at night, wall of six old monitors showing grainy black and white park camera feeds, single desk lamp off, blue monitor glow, dust in the air, 1990s, realistic photo, cinematic, film grain",
+   "negative": "text, letters, logo, watermark, cartoon, illustration, cgi, deformed, visible face, face, gore, daylight, neon, modern smartphone"
+  }
+ ]
+}
