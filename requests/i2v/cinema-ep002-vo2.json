@@ -1,0 +1,30 @@
+{
+ "name": "cinema-ep002-vo2",
+ "mode": "voxcpm",
+ "lang": "en",
+ "takes": 3,
+ "steps": 12,
+ "voices": {
+  "bcast": {
+   "design": "calm flat middle-aged male emergency broadcast announcer, old radio, emotionless, slow"
+  }
+ },
+ "lines": [
+  {
+   "id": "l1",
+   "voice": "bcast",
+   "text": "Station zero nine. Tide report."
+  },
+  {
+   "id": "l2",
+   "voice": "bcast",
+   "text": "The tide is rising inland. Remain at your station."
+  },
+  {
+   "id": "l3",
+   "voice": "bcast",
+   "text": "Do not look at the water."
+  }
+ ],
+ "machine": "NvidiaTeslaP100"
+}
