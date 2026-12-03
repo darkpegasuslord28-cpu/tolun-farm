@@ -1,0 +1,162 @@
+[
+ {
+  "id": "a1_screen_back",
+  "model": "t2i",
+  "ok": true,
+  "sec": 125,
+  "clip": [
+   22.734,
+   21.344
+  ]
+ },
+ {
+  "id": "a2_projector",
+  "model": "t2i",
+  "ok": true,
+  "sec": 70,
+  "clip": [
+   30.641,
+   30.375
+  ]
+ },
+ {
+  "id": "a3_footprints",
+  "model": "t2i",
+  "ok": true,
+  "sec": 69,
+  "clip": [
+   27.125,
+   24.094
+  ]
+ },
+ {
+  "id": "a4_chair_close",
+  "model": "t2i",
+  "ok": true,
+  "sec": 68,
+  "clip": [
+   26.75,
+   28.984
+  ]
+ },
+ {
+  "id": "a5_sea_light",
+  "model": "t2i",
+  "ok": true,
+  "sec": 69,
+  "clip": [
+   26.0,
+   25.969
+  ]
+ },
+ {
+  "id": "a6_lifeguard",
+  "model": "t2i",
+  "ok": true,
+  "sec": 69,
+  "clip": [
+   22.422,
+   27.297
+  ]
+ },
+ {
+  "id": "b1_desk",
+  "model": "t2i",
+  "ok": true,
+  "sec": 69,
+  "clip": [
+   33.25,
+   28.469
+  ]
+ },
+ {
+  "id": "b2_clock",
+  "model": "t2i",
+  "ok": true,
+  "sec": 69,
+  "clip": [
+   31.688,
+   28.391
+  ]
+ },
+ {
+  "id": "b3_chair",
+  "model": "t2i",
+  "ok": true,
+  "sec": 69,
+  "clip": [
+   28.594,
+   26.562
+  ]
+ },
+ {
+  "id": "b4_window",
+  "model": "t2i",
+  "ok": true,
+  "sec": 69,
+  "clip": [
+   26.953,
+   29.781
+  ]
+ },
+ {
+  "id": "b5_phone",
+  "model": "t2i",
+  "ok": true,
+  "sec": 69,
+  "clip": [
+   28.156,
+   28.25
+  ]
+ },
+ {
+  "id": "c1_corridor",
+  "model": "t2i",
+  "ok": true,
+  "sec": 69,
+  "clip": [
+   25.781,
+   26.484
+  ]
+ },
+ {
+  "id": "c2_sign",
+  "model": "t2i",
+  "ok": true,
+  "sec": 69,
+  "clip": [
+   27.703,
+   32.344
+  ]
+ },
+ {
+  "id": "c3_door",
+  "model": "t2i",
+  "ok": true,
+  "sec": 69,
+  "clip": [
+   28.781,
+   27.531
+  ]
+ },
+ {
+  "id": "c4_stairs",
+  "model": "t2i",
+  "ok": true,
+  "sec": 69,
+  "clip": [
+   27.203,
+   27.828
+  ]
+ },
+ {
+  "id": "c5_lockers",
+  "model": "t2i",
+  "ok": true,
+  "sec": 69,
+  "clip": [
+   20.938,
+   23.562
+  ]
+ }
+]
