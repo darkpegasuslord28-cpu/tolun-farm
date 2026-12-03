@@ -1,0 +1,127 @@
+{
+ "name": "cinema-elements-v1b",
+ "t2i_model": "SG161222/RealVisXL_V5.0",
+ "items": [
+  {
+   "id": "fig_stand_coat",
+   "model": "t2i",
+   "size": [
+    768,
+    1152
+   ],
+   "cands": 2,
+   "seed": 5000,
+   "steps": 30,
+   "cfg": 5.0,
+   "action": "a tall thin person standing perfectly still in a long dark coat",
+   "prompt": "a tall thin person standing perfectly still in a long dark coat, arms at sides, face hidden in shadow, isolated on a pure black background, full body, photorealistic, night, dim cold light from the front, 1990s camcorder footage, film grain, no text",
+   "negative": "text, watermark, cartoon, illustration, cgi, colorful background, gradient background, ground, floor, shadow on floor, extra limbs, deformed, gore, blood"
+  },
+  {
+   "id": "fig_stand_back",
+   "model": "t2i",
+   "size": [
+    768,
+    1152
+   ],
+   "cands": 2,
+   "seed": 5001,
+   "steps": 30,
+   "cfg": 5.0,
+   "action": "a person standing seen from behind",
+   "prompt": "a person standing seen from behind, dark clothes, head slightly tilted, completely still, isolated on a pure black background, full body, photorealistic, night, dim cold light from the front, 1990s camcorder footage, film grain, no text",
+   "negative": "text, watermark, cartoon, illustration, cgi, colorful background, gradient background, ground, floor, shadow on floor, extra limbs, deformed, gore, blood"
+  },
+  {
+   "id": "fig_hood",
+   "model": "t2i",
+   "size": [
+    768,
+    1152
+   ],
+   "cands": 2,
+   "seed": 5002,
+   "steps": 30,
+   "cfg": 5.0,
+   "action": "a hooded figure in a dark raincoat standing still",
+   "prompt": "a hooded figure in a dark raincoat standing still, face hidden in darkness, isolated on a pure black background, full body, photorealistic, night, dim cold light from the front, 1990s camcorder footage, film grain, no text",
+   "negative": "text, watermark, cartoon, illustration, cgi, colorful background, gradient background, ground, floor, shadow on floor, extra limbs, deformed, gore, blood"
+  },
+  {
+   "id": "fig_yellow_raincoat",
+   "model": "t2i",
+   "size": [
+    768,
+    1152
+   ],
+   "cands": 2,
+   "seed": 5003,
+   "steps": 30,
+   "cfg": 5.0,
+   "action": "a person in a yellow fishermen raincoat with hood up standing still",
+   "prompt": "a person in a yellow fishermen raincoat with hood up standing still, face in shadow, isolated on a pure black background, full body, photorealistic, night, dim cold light from the front, 1990s camcorder footage, film grain, no text",
+   "negative": "text, watermark, cartoon, illustration, cgi, colorful background, gradient background, ground, floor, shadow on floor, extra limbs, deformed, gore, blood"
+  },
+  {
+   "id": "fig_child_far",
+   "model": "t2i",
+   "size": [
+    768,
+    1152
+   ],
+   "cands": 2,
+   "seed": 5004,
+   "steps": 30,
+   "cfg": 5.0,
+   "action": "a small silhouette of a person standing still",
+   "prompt": "a small silhouette of a person standing still, slightly blurred, distant, dark clothes, isolated on a pure black background, full body, photorealistic, night, dim cold light from the front, 1990s camcorder footage, film grain, no text",
+   "negative": "text, watermark, cartoon, illustration, cgi, colorful background, gradient background, ground, floor, shadow on floor, extra limbs, deformed, gore, blood"
+  },
+  {
+   "id": "fig_crowd_row",
+   "model": "t2i",
+   "size": [
+    768,
+    1152
+   ],
+   "cands": 2,
+   "seed": 5005,
+   "steps": 30,
+   "cfg": 5.0,
+   "action": "three people standing side by side seen from behind",
+   "prompt": "three people standing side by side seen from behind, dark coats, completely still, isolated on a pure black background, full body, photorealistic, night, dim cold light from the front, 1990s camcorder footage, film grain, no text",
+   "negative": "text, watermark, cartoon, illustration, cgi, colorful background, gradient background, ground, floor, shadow on floor, extra limbs, deformed, gore, blood"
+  },
+  {
+   "id": "light_lantern",
+   "model": "t2i",
+   "size": [
+    768,
+    1152
+   ],
+   "cands": 2,
+   "seed": 5006,
+   "steps": 30,
+   "cfg": 5.0,
+   "action": "an old glowing oil lantern hanging in the air emitting warm soft light",
+   "prompt": "an old glowing oil lantern hanging in the air emitting warm soft light, halo, isolated on a pure black background, full body, photorealistic, night, dim cold light from the front, 1990s camcorder footage, film grain, no text",
+   "negative": "text, watermark, cartoon, illustration, cgi, colorful background, gradient background, ground, floor, shadow on floor, extra limbs, deformed, gore, blood"
+  },
+  {
+   "id": "light_orb",
+   "model": "t2i",
+   "size": [
+    768,
+    1152
+   ],
+   "cands": 2,
+   "seed": 5007,
+   "steps": 30,
+   "cfg": 5.0,
+   "action": "a single soft white glowing light orb with a faint halo",
+   "prompt": "a single soft white glowing light orb with a faint halo, like a distant flashlight, isolated on a pure black background, full body, photorealistic, night, dim cold light from the front, 1990s camcorder footage, film grain, no text",
+   "negative": "text, watermark, cartoon, illustration, cgi, colorful background, gradient background, ground, floor, shadow on floor, extra limbs, deformed, gore, blood"
+  }
+ ],
+ "machine": "NvidiaTeslaP100"
+}
