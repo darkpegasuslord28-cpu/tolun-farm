@@ -1,0 +1,246 @@
+{
+ "name": "cinema-set-v1",
+ "t2i_model": "SG161222/RealVisXL_V5.0",
+ "items": [
+  {
+   "id": "a1_screen_back",
+   "model": "t2i",
+   "size": [
+    1344,
+    768
+   ],
+   "cands": 2,
+   "seed": 3000,
+   "steps": 30,
+   "cfg": 5.0,
+   "action": "view from behind the giant outdoor projection screen frame on the beach at night",
+   "prompt": "view from behind the giant outdoor projection screen frame on the beach at night, scaffolding and cables, rows of folding chairs with seated people beyond, sea, abandoned 1990s coastal observation and broadcast station at night, grey-blue light, realistic photo, analog VHS camcorder footage, film grain, cinematic, high detail",
+   "negative": "text, letters, logo, watermark, cartoon, illustration, cgi, deformed, visible face, gore, blood, daylight, modern"
+  },
+  {
+   "id": "a2_projector",
+   "model": "t2i",
+   "size": [
+    1344,
+    768
+   ],
+   "cands": 2,
+   "seed": 3001,
+   "steps": 30,
+   "cfg": 5.0,
+   "action": "old 35mm film projector on a wooden table at the back of a beach audience at night",
+   "prompt": "old 35mm film projector on a wooden table at the back of a beach audience at night, light beam toward a giant screen, dust in the beam, abandoned 1990s coastal observation and broadcast station at night, grey-blue light, realistic photo, analog VHS camcorder footage, film grain, cinematic, high detail",
+   "negative": "text, letters, logo, watermark, cartoon, illustration, cgi, deformed, visible face, gore, blood, daylight, modern"
+  },
+  {
+   "id": "a3_footprints",
+   "model": "t2i",
+   "size": [
+    1344,
+    768
+   ],
+   "cands": 2,
+   "seed": 3002,
+   "steps": 30,
+   "cfg": 5.0,
+   "action": "close shot of wet sand at night with a line of bare footprints walking from the sea toward rows of folding chairs",
+   "prompt": "close shot of wet sand at night with a line of bare footprints walking from the sea toward rows of folding chairs, footprints stop abruptly, abandoned 1990s coastal observation and broadcast station at night, grey-blue light, realistic photo, analog VHS camcorder footage, film grain, cinematic, high detail",
+   "negative": "text, letters, logo, watermark, cartoon, illustration, cgi, deformed, visible face, gore, blood, daylight, modern"
+  },
+  {
+   "id": "a4_chair_close",
+   "model": "t2i",
+   "size": [
+    1344,
+    768
+   ],
+   "cands": 2,
+   "seed": 3003,
+   "steps": 30,
+   "cfg": 5.0,
+   "action": "close shot of an empty metal folding chair on sand at night",
+   "prompt": "close shot of an empty metal folding chair on sand at night, a folded paper ticket on the seat, other people out of focus, abandoned 1990s coastal observation and broadcast station at night, grey-blue light, realistic photo, analog VHS camcorder footage, film grain, cinematic, high detail",
+   "negative": "text, letters, logo, watermark, cartoon, illustration, cgi, deformed, visible face, gore, blood, daylight, modern"
+  },
+  {
+   "id": "a5_sea_light",
+   "model": "t2i",
+   "size": [
+    1344,
+    768
+   ],
+   "cands": 2,
+   "seed": 3004,
+   "steps": 30,
+   "cfg": 5.0,
+   "action": "wide shot of a dark calm sea at night with a single white light hovering far out on the water",
+   "prompt": "wide shot of a dark calm sea at night with a single white light hovering far out on the water, beach in foreground, no people, abandoned 1990s coastal observation and broadcast station at night, grey-blue light, realistic photo, analog VHS camcorder footage, film grain, cinematic, high detail",
+   "negative": "text, letters, logo, watermark, cartoon, illustration, cgi, deformed, visible face, gore, blood, daylight, modern"
+  },
+  {
+   "id": "a6_lifeguard",
+   "model": "t2i",
+   "size": [
+    1344,
+    768
+   ],
+   "cands": 2,
+   "seed": 3005,
+   "steps": 30,
+   "cfg": 5.0,
+   "action": "old wooden lifeguard tower on an empty night beach",
+   "prompt": "old wooden lifeguard tower on an empty night beach, a corded telephone hanging off the hook, giant screen glowing far away, abandoned 1990s coastal observation and broadcast station at night, grey-blue light, realistic photo, analog VHS camcorder footage, film grain, cinematic, high detail",
+   "negative": "text, letters, logo, watermark, cartoon, illustration, cgi, deformed, visible face, gore, blood, daylight, modern"
+  },
+  {
+   "id": "b1_desk",
+   "model": "t2i",
+   "size": [
+    1344,
+    768
+   ],
+   "cands": 2,
+   "seed": 3006,
+   "steps": 30,
+   "cfg": 5.0,
+   "action": "close shot of an analog broadcast mixing desk with faders and knobs in a dark control room",
+   "prompt": "close shot of an analog broadcast mixing desk with faders and knobs in a dark control room, an ashtray, a paper log sheet, CRT glow, abandoned 1990s coastal observation and broadcast station at night, grey-blue light, realistic photo, analog VHS camcorder footage, film grain, cinematic, high detail",
+   "negative": "text, letters, logo, watermark, cartoon, illustration, cgi, deformed, visible face, gore, blood, daylight, modern"
+  },
+  {
+   "id": "b2_clock",
+   "model": "t2i",
+   "size": [
+    1344,
+    768
+   ],
+   "cands": 2,
+   "seed": 3007,
+   "steps": 30,
+   "cfg": 5.0,
+   "action": "close shot of an analog wall clock in a dark control room",
+   "prompt": "close shot of an analog wall clock in a dark control room, hands stopped, cracked glass, CRT monitor glow below, abandoned 1990s coastal observation and broadcast station at night, grey-blue light, realistic photo, analog VHS camcorder footage, film grain, cinematic, high detail",
+   "negative": "text, letters, logo, watermark, cartoon, illustration, cgi, deformed, visible face, gore, blood, daylight, modern"
+  },
+  {
+   "id": "b3_chair",
+   "model": "t2i",
+   "size": [
+    1344,
+    768
+   ],
+   "cands": 2,
+   "seed": 3008,
+   "steps": 30,
+   "cfg": 5.0,
+   "action": "an empty office chair slowly turned toward a wall of CRT monitors in a dark broadcast control room",
+   "prompt": "an empty office chair slowly turned toward a wall of CRT monitors in a dark broadcast control room, cables on linoleum floor, abandoned 1990s coastal observation and broadcast station at night, grey-blue light, realistic photo, analog VHS camcorder footage, film grain, cinematic, high detail",
+   "negative": "text, letters, logo, watermark, cartoon, illustration, cgi, deformed, visible face, gore, blood, daylight, modern"
+  },
+  {
+   "id": "b4_window",
+   "model": "t2i",
+   "size": [
+    1344,
+    768
+   ],
+   "cands": 2,
+   "seed": 3009,
+   "steps": 30,
+   "cfg": 5.0,
+   "action": "interior of a dark control room with a large window overlooking a night beach with a giant glowing projection screen in the distance",
+   "prompt": "interior of a dark control room with a large window overlooking a night beach with a giant glowing projection screen in the distance, abandoned 1990s coastal observation and broadcast station at night, grey-blue light, realistic photo, analog VHS camcorder footage, film grain, cinematic, high detail",
+   "negative": "text, letters, logo, watermark, cartoon, illustration, cgi, deformed, visible face, gore, blood, daylight, modern"
+  },
+  {
+   "id": "b5_phone",
+   "model": "t2i",
+   "size": [
+    1344,
+    768
+   ],
+   "cands": 2,
+   "seed": 3010,
+   "steps": 30,
+   "cfg": 5.0,
+   "action": "close shot of a beige landline telephone and a red emergency switch on a control room desk at night",
+   "prompt": "close shot of a beige landline telephone and a red emergency switch on a control room desk at night, CRT glow, abandoned 1990s coastal observation and broadcast station at night, grey-blue light, realistic photo, analog VHS camcorder footage, film grain, cinematic, high detail",
+   "negative": "text, letters, logo, watermark, cartoon, illustration, cgi, deformed, visible face, gore, blood, daylight, modern"
+  },
+  {
+   "id": "c1_corridor",
+   "model": "t2i",
+   "size": [
+    1344,
+    768
+   ],
+   "cands": 2,
+   "seed": 3011,
+   "steps": 30,
+   "cfg": 5.0,
+   "action": "long narrow concrete basement corridor with flickering fluorescent tube lights",
+   "prompt": "long narrow concrete basement corridor with flickering fluorescent tube lights, metal doors on both sides, puddles on floor, abandoned 1990s coastal observation and broadcast station at night, grey-blue light, realistic photo, analog VHS camcorder footage, film grain, cinematic, high detail",
+   "negative": "text, letters, logo, watermark, cartoon, illustration, cgi, deformed, visible face, gore, blood, daylight, modern"
+  },
+  {
+   "id": "c2_sign",
+   "model": "t2i",
+   "size": [
+    1344,
+    768
+   ],
+   "cands": 2,
+   "seed": 3012,
+   "steps": 30,
+   "cfg": 5.0,
+   "action": "close shot of an old metal instruction sign on a concrete basement wall",
+   "prompt": "close shot of an old metal instruction sign on a concrete basement wall, rusty, a flashlight beam on it, damp walls, abandoned 1990s coastal observation and broadcast station at night, grey-blue light, realistic photo, analog VHS camcorder footage, film grain, cinematic, high detail",
+   "negative": "text, letters, logo, watermark, cartoon, illustration, cgi, deformed, visible face, gore, blood, daylight, modern"
+  },
+  {
+   "id": "c3_door",
+   "model": "t2i",
+   "size": [
+    1344,
+    768
+   ],
+   "cands": 2,
+   "seed": 3013,
+   "steps": 30,
+   "cfg": 5.0,
+   "action": "heavy steel door at the end of a dark basement corridor",
+   "prompt": "heavy steel door at the end of a dark basement corridor, slightly open, faint light behind it, wet concrete floor, abandoned 1990s coastal observation and broadcast station at night, grey-blue light, realistic photo, analog VHS camcorder footage, film grain, cinematic, high detail",
+   "negative": "text, letters, logo, watermark, cartoon, illustration, cgi, deformed, visible face, gore, blood, daylight, modern"
+  },
+  {
+   "id": "c4_stairs",
+   "model": "t2i",
+   "size": [
+    1344,
+    768
+   ],
+   "cands": 2,
+   "seed": 3014,
+   "steps": 30,
+   "cfg": 5.0,
+   "action": "steep concrete staircase going down into darkness in an abandoned station",
+   "prompt": "steep concrete staircase going down into darkness in an abandoned station, handrail, flashlight beam, abandoned 1990s coastal observation and broadcast station at night, grey-blue light, realistic photo, analog VHS camcorder footage, film grain, cinematic, high detail",
+   "negative": "text, letters, logo, watermark, cartoon, illustration, cgi, deformed, visible face, gore, blood, daylight, modern"
+  },
+  {
+   "id": "c5_lockers",
+   "model": "t2i",
+   "size": [
+    1344,
+    768
+   ],
+   "cands": 2,
+   "seed": 3015,
+   "steps": 30,
+   "cfg": 5.0,
+   "action": "row of old metal staff lockers in a dark basement room",
+   "prompt": "row of old metal staff lockers in a dark basement room, one locker open with a yellow raincoat inside, flashlight beam, abandoned 1990s coastal observation and broadcast station at night, grey-blue light, realistic photo, analog VHS camcorder footage, film grain, cinematic, high detail",
+   "negative": "text, letters, logo, watermark, cartoon, illustration, cgi, deformed, visible face, gore, blood, daylight, modern"
+  }
+ ]
+}
