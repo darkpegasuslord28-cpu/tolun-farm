@@ -1,7 +1,7 @@
 """KAGGLE GPU İŞİ (tolun-farm i2v): job.json'daki her sabit görseli GERÇEK hareketli klibe çevirir (görüntü→video).
 Modeller: "ltx" = Lightricks LTX-Video (diffusers LTXImageToVideoPipeline) · "wan" = Wan2.2-TI2V-5B (Apache-2.0, diffusers).
 Çıktı: /kaggle/working/out/<id>.mp4 (+ log.json, hareket ölçüsü). Görseller tolun-farm artgen-cache'ten. Kişisel bilgi/anahtar YOK."""
-import json, os, sys, time, subprocess, urllib.request, io
+import json, os, sys, time, subprocess, urllib.request, io, shutil
 def torch_cuda_n():
     import torch; return torch.cuda.device_count()
 J = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "job.json")))
@@ -61,6 +61,27 @@ if J.get("mode") == "sfx":   # GERÇEKÇİ EFEKT/ORTAM SESİ (GPU): AudioLDM2 (c
                 wf.write(f"{OUT}/{oid}.wav", 16000, (a * 32767).clip(-32768, 32767).astype("int16")); log.append({"id": oid, "ok": True, "sec": round(time.time() - t0)})
             except Exception as e:
                 log.append({"id": oid, "ok": False, "err": repr(e)[:400]})
+            json.dump(log, open(f"{OUT}/log.json", "w"), indent=1); print(log[-1], flush=True)
+    sys.exit(0)
+if J.get("mode") == "mmaudio":   # VİDEOYA SENKRON SES (GPU): MMAudio (hkchengrex, MIT) — görüntüye bakıp adım/kapı/ortam sesini senkron üretir
+    OUT = OUT_ROOT; os.makedirs(OUT, exist_ok=True); log = []; W = "/kaggle/working/mma"
+    if not os.path.isdir(W): subprocess.run(["git", "clone", "-q", "--depth", "1", "https://github.com/hkchengrex/MMAudio.git", W], check=False)
+    subprocess.run([sys.executable, "-m", "pip", "install", "-q", "-e", W], check=False)
+    os.makedirs("/kaggle/working/vin", exist_ok=True)
+    for it in J["items"]:
+        src = it["video"]
+        url = src if src.startswith("http") else ("https://raw.githubusercontent.com/darkpegasuslord28-cpu/tolun-farm/" + ("inputs/" + src if src.startswith("inputs/") else "i2v-cache/" + src))
+        vp = f"/kaggle/working/vin/{it['id']}.mp4"
+        try: urllib.request.urlretrieve(url, vp)
+        except Exception as e: log.append({"id": it["id"], "ok": False, "err": "indirilemedi " + repr(e)[:200]}); continue
+        for k in range(it.get("takes", J.get("takes", 2))):
+            t0 = time.time(); oid = f"{it['id']}_t{k}"; od = f"/kaggle/working/mo/{oid}"
+            r = subprocess.run([sys.executable, "demo.py", "--variant", J.get("variant", "large_44k_v2"), "--video", vp, "--prompt", it.get("prompt", ""),
+                                "--negative_prompt", it.get("negative", J.get("negative", "music, speech, voice")), "--duration", str(it.get("sec", 8)),
+                                "--seed", str(it.get("seed", 7) + k), "--output", od], cwd=W, capture_output=True, text=True)
+            fl = [f for f in (os.listdir(od) if os.path.isdir(od) else []) if f.endswith((".flac", ".wav"))]
+            if fl: shutil.copy(f"{od}/{fl[0]}", f"{OUT}/{oid}.flac"); log.append({"id": oid, "ok": True, "sec": round(time.time() - t0)})
+            else: log.append({"id": oid, "ok": False, "err": (r.stderr or r.stdout)[-600:]})
             json.dump(log, open(f"{OUT}/log.json", "w"), indent=1); print(log[-1], flush=True)
     sys.exit(0)
 if J.get("mode") == "chatterbox":   # TÜRKÇE İFADELİ SES (GPU): Chatterbox Multilingual (Resemble AI, MIT) — referans sesten klon + exaggeration/cfg
