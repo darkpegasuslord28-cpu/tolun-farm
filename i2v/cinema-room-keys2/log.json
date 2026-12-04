@@ -1,0 +1,68 @@
+[
+ {
+  "id": "r01_wide_back",
+  "model": "t2i",
+  "ok": true,
+  "sec": 144,
+  "clip": [
+   26.656,
+   24.578,
+   22.781
+  ]
+ },
+ {
+  "id": "r02_shoulder",
+  "model": "t2i",
+  "ok": true,
+  "sec": 84,
+  "clip": [
+   23.672,
+   29.656,
+   25.859
+  ]
+ },
+ {
+  "id": "r03_empty_chair",
+  "model": "t2i",
+  "ok": true,
+  "sec": 84,
+  "clip": [
+   26.078,
+   26.953,
+   27.0
+  ]
+ },
+ {
+  "id": "r04_door",
+  "model": "t2i",
+  "ok": true,
+  "sec": 84,
+  "clip": [
+   26.141,
+   26.75,
+   25.656
+  ]
+ },
+ {
+  "id": "r05_ceiling_cam",
+  "model": "t2i",
+  "ok": true,
+  "sec": 84,
+  "clip": [
+   29.375,
+   26.594,
+   28.594
+  ]
+ },
+ {
+  "id": "r06_lantern_wall",
+  "model": "t2i",
+  "ok": true,
+  "sec": 84,
+  "clip": [
+   18.484,
+   18.266,
+   18.047
+  ]
+ }
+]
