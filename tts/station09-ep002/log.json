@@ -1,0 +1,23 @@
+[
+ {
+  "id": "l1",
+  "voice": "bcast",
+  "ok": true,
+  "sec": 31.3,
+  "dur": 2.8
+ },
+ {
+  "id": "l2",
+  "voice": "bcast",
+  "ok": true,
+  "sec": 23.2,
+  "dur": 3.56
+ },
+ {
+  "id": "l3",
+  "voice": "bcast",
+  "ok": true,
+  "sec": 30.6,
+  "dur": 5.72
+ }
+]
