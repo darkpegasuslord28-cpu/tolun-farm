@@ -32,8 +32,11 @@ def danger(t_air):   # ET saatine göre anomali olasılığı
     return {3: 0.45, 2: 0.35, 4: 0.35, 1: 0.25, 0: 0.2, 23: 0.15}.get(h, 0.06)
 
 
+RECENT = []
 def pick(cat):
-    c = random.choice(LIB["clips"][cat]); return P(c["path"]), c.get("dur", 10)
+    pool = [c for c in LIB["clips"][cat] if c["path"] not in RECENT] or LIB["clips"][cat]
+    c = random.choice(pool); RECENT.append(c["path"]); del RECENT[:-max(4, len(LIB["clips"][cat]) // 2)]
+    return P(c["path"]), c.get("dur", 10)
 
 
 def inp(path, dur, need):   # klipten rastgele bir pencere
@@ -67,14 +70,37 @@ def shot_grid(dur, t_air, anomaly):
     return args, fc, len(feeds) + 1
 
 
+FX = {   # ad: (ffmpeg süzgeci, OSD satırı) — t: çekim içi zaman
+ "FREEZE":      ("tpad=0,select='lt(t\\,{a})+gte(t\\,{b})',setpts=N/{fps}/TB", "SIGNAL HOLD"),
+ "LAMP_PULSE":  ("eq=brightness='if(between(t\\,{a}\\,{b})\\,0.25*sin(t*40)\\,0)':eval=frame", "LUMINANCE IRREGULAR"),
+ "NO_SIGNAL":   ("drawbox=t=fill:c=black:enable='between(t\\,{a}\\,{b})',drawtext=text='NO SIGNAL':x=(w-tw)/2:y=(h-th)/2:fontsize=40:fontcolor=white@0.8:enable='between(t\\,{a}\\,{b})'", "LINK LOST"),
+ "NEGATIVE":    ("negate=enable='between(t\\,{a}\\,{a}+0.25)'", "SENSOR FAULT"),
+ "GHOST":       ("tmix=frames=12:weights='1 1 1 1 1 1 1 1 1 1 1 4':enable='between(t\\,{a}\\,{b})'", "RESIDUAL IMAGE"),
+ "REVERSE":     ("reverse", "TIMECODE RUNNING BACKWARD"),
+ "WRONG_LABEL": ("null", "CAM 07 · OBSERVER ROOM"),
+ "PERSONNEL":   ("null", "PERSONNEL PRESENT  2"),
+ "TIME_SKIP":   ("null", "TIME DISCREPANCY  +7 MIN"),
+ "WHITE_FLASH": ("eq=brightness=0.9:enable='between(t\\,{a}\\,{a}+0.12)'", "OVEREXPOSURE"),
+ "SLOW":        ("setpts=1.6*PTS", "FRAME RATE DROP"),
+ "ZOOM_IN":     ("zoompan=z='1+0.8*on/({dur}*{fps})':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d=1:s=1280x720:fps={fps}", "AUTO-TRACK ENGAGED"),
+}
+
+
 def shot_single(dur, t_air, anomaly):
     cat = "anomaly" if anomaly else random.choice(LIB["feed_cats"])
     p, d = pick(cat); cam = random.randint(1, 6)
     args = inp(p, d, dur)
     lab = LIB["cams"][str(cam)]
     dist = random.choice(["12.8", "10.4", "08.1", "06.3", "04.2"]) if anomaly else f"{random.uniform(14, 30):.1f}"
-    fc = [f"[0:v]fps={FPS},scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},setsar=1,hue=s=0.15,eq=contrast=1.2,"
+    fx, note = "", ""
+    if anomaly:
+        k = random.choice(list(FX)); a = round(random.uniform(dur * 0.3, dur * 0.55), 2); b = round(a + random.uniform(1.5, 4), 2)
+        fx = "," + FX[k][0].format(a=a, b=b, fps=FPS, dur=dur); note = FX[k][1]
+        if k == "WRONG_LABEL": lab = "OBSERVER ROOM"; cam = 7
+        print(f"   anomali: {k}", file=sys.stderr, flush=True)
+    fc = [f"[0:v]fps={FPS},scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},setsar=1,hue=s=0.15,eq=contrast=1.2{fx},"
           f"{VHS},drawtext=text='CAM {cam:02d}  ·  {lab}':x=28:y=24:{F},"
+          + (f"drawtext=text='{note}':x=28:y=56:{F.replace('white@0.85','0xff5050')}:enable='gte(t,{dur*0.3:.1f})'," if note else "") +
           f"drawtext=text='DISTANCE TO CABIN\\: {dist} M':x=28:y=h-th-24:{F.replace('white@0.85','0xff5050') if anomaly else F},{clock(t_air)}[v]"]
     return args, fc, 1
 
