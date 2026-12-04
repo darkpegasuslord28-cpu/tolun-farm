@@ -87,12 +87,41 @@ def shot_room(dur, t_air, anomaly):
     return args, fc, 1
 
 
+def shot_focus(dur, t_air, anomaly):
+    """6 monitör → kamera bir ekrana yaklaşır → ekran görüntüsü tam ekrana açılır (VHS bozulmasıyla) → anomalide REPLAY x0.5 + donma + yakınlaşma."""
+    args, fc, nv = shot_grid(dur, t_air, False)
+    D = LIB["desk"]; sx, sy = W / D["w"], H / D["h"]
+    k = random.randrange(len(D["boxes"])); x, y, w, h = D["boxes"][k]
+    cx, cy = (x + w / 2) * sx, (y + h / 2) * sy
+    zmax = min(W / (w * sx), H / (h * sy)) * 0.95
+    T1 = 2.2   # yaklaşma süresi
+    fc[-1] = fc[-1].replace("[v]", "[g]")
+    zoom = (f"[g]zoompan=z='if(lt(on,{int(T1*FPS)}),1+({zmax:.2f}-1)*pow(on/{T1*FPS:.0f},2),{zmax:.2f})'"
+            f":x='{cx:.0f}-(iw/zoom/2)':y='{cy:.0f}-(ih/zoom/2)':d=1:s={W}x{H}:fps={FPS}[gz]")
+    fc.append(zoom)
+    p, d = pick("anomaly" if anomaly else random.choice(LIB["feed_cats"]))
+    need = dur - T1
+    args += inp(p, d, need); vi = nv
+    cam = random.randint(1, 6)
+    full = (f"[{vi}:v]fps={FPS},scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},setsar=1,hue=s=0.1,eq=contrast=1.25")
+    if anomaly:   # yavaş tekrar: ilk yarı normal, ikinci yarı x0.5 ve donup yakınlaşma
+        full += (f",split[n][r];[r]setpts=2*PTS,trim=0:{need/2:.2f},setpts=PTS-STARTPTS,"
+                 f"zoompan=z='1+0.6*on/{need*FPS/2:.0f}':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d=1:s={W}x{H}:fps={FPS},"
+                 f"drawtext=text='REPLAY  x0.5':x=w-tw-28:y=24:{F.replace('white@0.85','0xff5050')}[rr];"
+                 f"[n]trim=0:{need/2:.2f},setpts=PTS-STARTPTS[nn];[nn][rr]concat=n=2:v=1:a=0")
+    full += (f",{VHS},drawtext=text='CAM {cam:02d}  ·  {LIB['cams'][str(cam)]}':x=28:y=24:{F},"
+             f"setpts=PTS+{T1}/TB,format=yuva420p,fade=t=in:st={T1}:d=0.35:alpha=1[fz]")
+    fc.append(full)
+    fc.append(f"[gz][fz]overlay=0:0:eof_action=pass,noise=alls=40:allf=t:enable='between(t,{T1-0.2},{T1+0.3})',{clock(t_air)}[v]")
+    return args, fc, nv + 1
+
+
 def render(i, t, dur):
     t_air = EPOCH + t
     anomaly = random.random() < danger(t_air)
     r = random.random()
-    kind = "room" if (anomaly and r < 0.3) or r < 0.08 else ("single" if r < 0.45 else "grid")
-    args, fc, nv = {"grid": shot_grid, "single": shot_single, "room": shot_room}[kind](dur, t_air, anomaly)
+    kind = "room" if (anomaly and r < 0.25) or r < 0.08 else ("focus" if r < 0.55 else ("single" if r < 0.7 else "grid"))
+    args, fc, nv = {"grid": shot_grid, "single": shot_single, "room": shot_room, "focus": shot_focus}[kind](dur, t_air, anomaly)
     a, bed, _ = audio_args(dur, [])
     args += a
     ai = [nv, nv + 1]
