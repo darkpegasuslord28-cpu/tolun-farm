@@ -1,0 +1,81 @@
+{
+ "name": "cinema-pov-keys",
+ "t2i_model": "SG161222/RealVisXL_V5.0",
+ "items": [
+  {
+   "id": "pov01_desk",
+   "model": "t2i",
+   "size": [
+    1344,
+    768
+   ],
+   "cands": 3,
+   "seed": 7100,
+   "steps": 30,
+   "cfg": 5.0,
+   "action": "seated first person view looking straight at six monitors on a desk, keyboard and an old desk microphone in the foreground, my two hands resting on the desk edge at the bottom of the frame",
+   "prompt": "seated first person view looking straight at six monitors on a desk, keyboard and an old desk microphone in the foreground, my two hands resting on the desk edge at the bottom of the frame, first person point of view from a chair, dim small monitoring room at night, wall of six old monitors with grainy black and white camera feeds, blue monitor glow, dust, 1990s, realistic photo, cinematic, film grain",
+   "negative": "text, letters, logo, watermark, cartoon, illustration, cgi, deformed hands, extra fingers, face, person in front, daylight, neon, modern smartphone"
+  },
+  {
+   "id": "pov02_desk_empty",
+   "model": "t2i",
+   "size": [
+    1344,
+    768
+   ],
+   "cands": 3,
+   "seed": 7101,
+   "steps": 30,
+   "cfg": 5.0,
+   "action": "seated first person view looking straight at six monitors on a desk, keyboard and a paper logbook in the foreground, no hands visible",
+   "prompt": "seated first person view looking straight at six monitors on a desk, keyboard and a paper logbook in the foreground, no hands visible, first person point of view from a chair, dim small monitoring room at night, wall of six old monitors with grainy black and white camera feeds, blue monitor glow, dust, 1990s, realistic photo, cinematic, film grain",
+   "negative": "text, letters, logo, watermark, cartoon, illustration, cgi, deformed hands, extra fingers, face, person in front, daylight, neon, modern smartphone"
+  },
+  {
+   "id": "pov03_left",
+   "model": "t2i",
+   "size": [
+    1344,
+    768
+   ],
+   "cands": 3,
+   "seed": 7102,
+   "steps": 30,
+   "cfg": 5.0,
+   "action": "first person view turned slightly left in the same monitoring room, a dark doorway slightly open beside the monitors, a coat hanging on a hook",
+   "prompt": "first person view turned slightly left in the same monitoring room, a dark doorway slightly open beside the monitors, a coat hanging on a hook, first person point of view from a chair, dim small monitoring room at night, wall of six old monitors with grainy black and white camera feeds, blue monitor glow, dust, 1990s, realistic photo, cinematic, film grain",
+   "negative": "text, letters, logo, watermark, cartoon, illustration, cgi, deformed hands, extra fingers, face, person in front, daylight, neon, modern smartphone"
+  },
+  {
+   "id": "pov04_right",
+   "model": "t2i",
+   "size": [
+    1344,
+    768
+   ],
+   "cands": 3,
+   "seed": 7103,
+   "steps": 30,
+   "cfg": 5.0,
+   "action": "first person view turned slightly right in the same monitoring room, a small window with fog and a distant yellow street lamp outside, a radio set on the desk",
+   "prompt": "first person view turned slightly right in the same monitoring room, a small window with fog and a distant yellow street lamp outside, a radio set on the desk, first person point of view from a chair, dim small monitoring room at night, wall of six old monitors with grainy black and white camera feeds, blue monitor glow, dust, 1990s, realistic photo, cinematic, film grain",
+   "negative": "text, letters, logo, watermark, cartoon, illustration, cgi, deformed hands, extra fingers, face, person in front, daylight, neon, modern smartphone"
+  },
+  {
+   "id": "pov05_behind_cam",
+   "model": "t2i",
+   "size": [
+    1344,
+    768
+   ],
+   "cands": 3,
+   "seed": 7104,
+   "steps": 30,
+   "cfg": 5.0,
+   "action": "black and white high angle security camera view from the upper back corner of a small monitoring room, a person in a dark hooded coat sitting in a chair facing six monitors, seen from behind",
+   "prompt": "black and white high angle security camera view from the upper back corner of a small monitoring room, a person in a dark hooded coat sitting in a chair facing six monitors, seen from behind, first person point of view from a chair, dim small monitoring room at night, wall of six old monitors with grainy black and white camera feeds, blue monitor glow, dust, 1990s, realistic photo, cinematic, film grain",
+   "negative": "text, letters, logo, watermark, cartoon, illustration, cgi, deformed hands, extra fingers, face, person in front, daylight, neon, modern smartphone"
+  }
+ ]
+}
