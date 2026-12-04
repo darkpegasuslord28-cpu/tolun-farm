@@ -46,7 +46,7 @@ for name, V in J["voices"].items():
 for L in J["lines"]:
     V = J["voices"].get(L["voice"], {}); t0 = time.time(); torch.manual_seed(L.get("seed", 1234)); random.seed(1234)
     try:
-        kw = dict(language_id="tr", exaggeration=L.get("exag", V.get("exag", 0.5)), cfg_weight=L.get("cfg", V.get("cfg", 0.5)))
+        kw = dict(language_id=J.get("lang", "tr"), exaggeration=L.get("exag", V.get("exag", 0.5)), cfg_weight=L.get("cfg", V.get("cfg", 0.5)))
         if REF.get(L["voice"]): kw["audio_prompt_path"] = REF[L["voice"]]
         w = model.generate(L["text"], **kw); ta.save(f"{OUT}/{L['id']}.wav", w, model.sr)
         log.append({"id": L["id"], "voice": L["voice"], "ok": True, "sec": round(time.time() - t0, 1), "dur": round(w.shape[-1] / model.sr, 2)})

@@ -1,0 +1,119 @@
+{
+ "name": "station09-d04",
+ "lang": "en",
+ "voices": {
+  "bcast": {
+   "ref": "url:https://raw.githubusercontent.com/darkpegasuslord28-cpu/tolun-farm/i2v-cache/i2v/cinema-ep001-vo/ref_bcast.wav",
+   "pitch": 0,
+   "exag": 0.3,
+   "cfg": 0.3
+  }
+ },
+ "lines": [
+  {
+   "id": "s1",
+   "voice": "bcast",
+   "text": "Observation Beach. Zero zero thirteen."
+  },
+  {
+   "id": "s2",
+   "voice": "bcast",
+   "text": "Thirty-one seats were set out for the night program."
+  },
+  {
+   "id": "s3",
+   "voice": "bcast",
+   "text": "Thirty-two seats were counted."
+  },
+  {
+   "id": "s4",
+   "voice": "bcast",
+   "text": "Seat occupancy was confirmed. Physical verification was not performed."
+  },
+  {
+   "id": "s5",
+   "voice": "bcast",
+   "text": "Do not remove the additional seat."
+  },
+  {
+   "id": "a00",
+   "voice": "bcast",
+   "text": "Station zero nine. Tide report."
+  },
+  {
+   "id": "a01",
+   "voice": "bcast",
+   "text": "Shift began at twenty-two fifty-eight. One operator on duty. Sea state: calm."
+  },
+  {
+   "id": "a02",
+   "voice": "bcast",
+   "text": "The operator walked the west shore. The waterline was recorded above the expected mark."
+  },
+  {
+   "id": "a03",
+   "voice": "bcast",
+   "text": "The pier lamps were functional. Seven of seven."
+  },
+  {
+   "id": "a03b",
+   "voice": "bcast",
+   "text": "Eight lamps were recorded. The pier has seven."
+  },
+  {
+   "id": "a04",
+   "voice": "bcast",
+   "text": "Seats were set out for the night program. The water did not reach the seats."
+  },
+  {
+   "id": "a05",
+   "voice": "bcast",
+   "text": "Wet footprints were observed on the coastal road, leading inland. Their origin was not recorded."
+  },
+  {
+   "id": "a06",
+   "voice": "bcast",
+   "text": "Sea water was found between the trees. Distance to the shoreline: four hundred meters."
+  },
+  {
+   "id": "a06b",
+   "voice": "bcast",
+   "text": "Tide level was rising. The sea remained calm."
+  },
+  {
+   "id": "a07",
+   "voice": "bcast",
+   "text": "Eighteen minutes of this recording are missing. No report was submitted."
+  },
+  {
+   "id": "a08",
+   "voice": "bcast",
+   "text": "Water was present on the lower level. Source: unknown. The corridor was not inspected beyond the second door."
+  },
+  {
+   "id": "a09",
+   "voice": "bcast",
+   "text": "One raincoat was missing from the lockers. Only one operator was on duty."
+  },
+  {
+   "id": "a10",
+   "voice": "bcast",
+   "text": "The lighthouse was not scheduled to operate. The light was observed facing inland."
+  },
+  {
+   "id": "a11",
+   "voice": "bcast",
+   "text": "Camera three showed the beach. The chairs were under water. The audience remained seated."
+  },
+  {
+   "id": "a12",
+   "voice": "bcast",
+   "text": "When the tide rises inland, remain at your station. Do not look at the water."
+  },
+  {
+   "id": "a13",
+   "voice": "bcast",
+   "text": "End of observation."
+  }
+ ]
+}
