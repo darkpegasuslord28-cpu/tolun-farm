@@ -39,8 +39,10 @@ def pick(cat):
     return P(c["path"]), c.get("dur", 10)
 
 
-def inp(path, dur, need):   # klipten rastgele bir pencere
-    ss = max(0.0, random.uniform(0, max(0.0, dur - need - 0.5)))
+LAST = []   # son grid/dvr çekiminde her kutunun (yol, süre, ss)
+def inp(path, dur, need, ss=None):   # klipten rastgele bir pencere
+    if ss is None: ss = max(0.0, random.uniform(0, max(0.0, dur - need - 0.5)))
+    LAST.append((path, dur, ss))
     return ["-ss", f"{ss:.2f}", "-stream_loop", "-1", "-t", f"{need:.2f}", "-i", path]
 
 
@@ -58,6 +60,7 @@ def shot_grid(dur, t_air, anomaly):
     feeds = [pick(random.choice(LIB["feed_cats"])) for _ in boxes]
     if anomaly: feeds[random.randrange(len(feeds))] = pick("anomaly")
     args = ["-loop", "1", "-t", f"{dur:.2f}", "-i", bg]
+    LAST.clear()
     for p, d in feeds: args += inp(p, d, dur)
     fc = [f"[0]fps={FPS},scale={W}:{H},format=yuv420p,setsar=1[b0]"]
     sx, sy = W / D["w"], H / D["h"]
@@ -125,9 +128,9 @@ def shot_focus(dur, t_air, anomaly):
     zoom = (f"[g]zoompan=z='if(lt(on,{int(T1*FPS)}),1+({zmax:.2f}-1)*pow(on/{T1*FPS:.0f},2),{zmax:.2f})'"
             f":x='{cx:.0f}-(iw/zoom/2)':y='{cy:.0f}-(ih/zoom/2)':d=1:s={W}x{H}:fps={FPS}[gz]")
     fc.append(zoom)
-    p, d = pick("anomaly" if anomaly else random.choice(LIB["feed_cats"]))
+    p, d, ss0 = LAST[k]   # yaklaşılan ekrandaki AYNI görüntü, kaldığı yerden devam
     need = dur - T1
-    args += inp(p, d, need); vi = nv
+    args += inp(p, d, need, ss=ss0 + T1); vi = nv
     cam = random.randint(1, 6)
     full = (f"[{vi}:v]fps={FPS},scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},setsar=1,hue=s=0.1,eq=contrast=1.25")
     if anomaly:   # yavaş tekrar: ilk yarı normal, ikinci yarı x0.5 ve donup yakınlaşma
@@ -142,12 +145,45 @@ def shot_focus(dur, t_air, anomaly):
     return args, fc, nv + 1
 
 
+def shot_dvr(dur, t_air, anomaly):
+    """Güvenlik kayıt cihazı: tek büyük ekranda 3x3 kamera ızgarası, bazıları kapalı (NO SIGNAL).
+    Yarısında bir hücreye yaklaşılır; kapalı hücreye gidilirse karlı ekran + garip ses (anomali)."""
+    cw, ch = W // 3, H // 3
+    off = random.sample(range(9), random.choice([1, 1, 2]))
+    target = random.choice(off) if anomaly else random.choice([i for i in range(9) if i not in off])
+    LAST.clear(); args = []; fc = []; ghost = None
+    for i in range(9):
+        if i in off:
+            args += ["-f", "lavfi", "-t", f"{dur:.2f}", "-i", f"color=0x202020:s={cw}x{ch}:r={FPS}"]; LAST.append(None)
+            if anomaly and i == target and LIB["clips"].get("anomaly"):   # karın içinden beliren figür (girdisi döngüden sonra)
+                fc.append(f"[{i}:v]noise=alls=60:allf=t,hue=s=0,format=gbrp[n{i}]"); ghost = i
+            else:
+                fc.append(f"[{i}:v]noise=alls=60:allf=t,hue=s=0,drawtext=text='NO SIGNAL':x=(w-tw)/2:y=(h-th)/2:{F},setsar=1[c{i}]")
+        else:
+            p, d = pick(random.choice(LIB["feed_cats"])); args += inp(p, d, dur)
+            fc.append(f"[{i}:v]fps={FPS},scale={cw}:{ch}:force_original_aspect_ratio=increase,crop={cw}:{ch},setsar=1,hue=s=0.1,eq=contrast=1.2:brightness=0.04[c{i}]")
+        fc[-1] = fc[-1].replace(f"[c{i}]", f",drawtext=text='CAM {i+1:02d}':x=8:y=6:fontsize=16:fontcolor=white@0.85:fontfile=/usr/share/fonts/truetype/dejavu/DejaVuSansMono.ttf[c{i}]")
+    if ghost is not None:
+        ap, ad = pick("anomaly"); gi = 9; args += inp(ap, ad, dur); LAST.pop()
+        fc.append(f"[{gi}:v]fps={FPS},scale={cw}:{ch}:force_original_aspect_ratio=increase,crop={cw}:{ch},hue=s=0,eq=contrast=1.6,format=gbrp[g]")
+        fc.append(f"[n{ghost}][g]blend=all_expr='A+B*if(gt(T,{dur*0.62:.1f}),0.5*abs(sin(T*3)),0)',format=yuv420p,"
+                  f"drawtext=text='NO SIGNAL':x=(w-tw)/2:y=(h-th)/2:{F}:enable='lt(t,{dur*0.62:.1f})',setsar=1,"
+                  f"drawtext=text='CAM {ghost+1:02d}':x=8:y=6:fontsize=16:fontcolor=white@0.85:fontfile=/usr/share/fonts/truetype/dejavu/DejaVuSansMono.ttf[c{ghost}]")
+    fc.append("".join(f"[c{i}]" for i in range(9)) + f"xstack=inputs=9:layout=0_0|w0_0|w0+w1_0|0_h0|w0_h0|w0+w1_h0|0_h0+h1|w0_h0+h1|w0+w1_h0+h1,format=yuv420p[mx]")
+    T0, T1 = dur * 0.45, 2.0
+    cx, cy = (target % 3) * cw + cw / 2, (target // 3) * ch + ch / 2
+    fc.append(f"[mx]zoompan=z='if(lt(on,{int(T0*FPS)}),1,min(3,1+2*pow((on-{int(T0*FPS)})/{T1*FPS:.0f},2)))'"
+              f":x='{cx:.0f}-(iw/zoom/2)':y='{cy:.0f}-(ih/zoom/2)':d=1:s={W}x{H}:fps={FPS},{VHS},"
+              f"drawtext=text='DVR MULTIVIEW':x=w-tw-28:y=24:{F},{clock(t_air)}[v]")
+    return args, fc, len([a for a in args if a == "-i"])
+
+
 def render(i, t, dur):
     t_air = EPOCH + t
     anomaly = random.random() < danger(t_air)
     r = random.random()
-    kind = "room" if (anomaly and r < 0.25) or r < 0.08 else ("focus" if r < 0.55 else ("single" if r < 0.7 else "grid"))
-    args, fc, nv = {"grid": shot_grid, "single": shot_single, "room": shot_room, "focus": shot_focus}[kind](dur, t_air, anomaly)
+    kind = "room" if (anomaly and r < 0.2) or r < 0.07 else ("dvr" if r < 0.35 else ("focus" if r < 0.65 else ("single" if r < 0.8 else "grid")))
+    args, fc, nv = {"grid": shot_grid, "single": shot_single, "room": shot_room, "focus": shot_focus, "dvr": shot_dvr}[kind](dur, t_air, anomaly)
     a, bed, _ = audio_args(dur, [])
     args += a
     ai = [nv, nv + 1]
