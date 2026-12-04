@@ -1,0 +1,29 @@
+{
+ "name": "station09-ep002",
+ "lang": "en",
+ "voices": {
+  "bcast": {
+   "ref": "url:https://raw.githubusercontent.com/darkpegasuslord28-cpu/tolun-farm/i2v-cache/i2v/cinema-ep001-vo/ref_bcast.wav",
+   "pitch": 0,
+   "exag": 0.3,
+   "cfg": 0.3
+  }
+ },
+ "lines": [
+  {
+   "id": "l1",
+   "voice": "bcast",
+   "text": "Station zero nine. Tide report."
+  },
+  {
+   "id": "l2",
+   "voice": "bcast",
+   "text": "The tide is rising inland. Remain at your station."
+  },
+  {
+   "id": "l3",
+   "voice": "bcast",
+   "text": "Do not look at the water."
+  }
+ ]
+}
