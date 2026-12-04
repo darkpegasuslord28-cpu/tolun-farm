@@ -1,0 +1,36 @@
+name: STATION 09 canlı yayın (7/24, canlı üretim)
+# Yönetmen (live/director.py) her çekimi o anda üretir → FIFO → ffmpeg -c copy → YouTube RTMP.
+# Döngü video YOK: her gece farklı. Saat gerçek ABD Doğu saati. ~5,5 saatte bir kendini yeniden başlatır (röle).
+# Gerekli secret (Oğulcan girer): YT_STREAM_KEY_STATION09
+on:
+  workflow_dispatch:
+    inputs:
+      hours: {description: "Parça süresi (saat, en fazla 5.5)", default: "5.5"}
+      relay: {description: "Bitince yeniden başlat", default: "true"}
+concurrency: {group: live-station09, cancel-in-progress: false}
+jobs:
+  live:
+    runs-on: ubuntu-latest
+    timeout-minutes: 345
+    permissions: {actions: write, contents: read}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Kütüphane
+        run: git clone -q --depth 1 -b live-lib "https://github.com/${{ github.repository }}" lib && du -sh lib
+      - name: Araçlar
+        run: sudo apt-get -qq update && sudo apt-get -qq install -y ffmpeg fonts-dejavu-core >/dev/null && nproc
+      - name: Yayın
+        env:
+          KEY: ${{ secrets.YT_STREAM_KEY_STATION09 }}
+          H: ${{ inputs.hours }}
+        run: |
+          [ -n "$KEY" ] || { echo "YT_STREAM_KEY_STATION09 secret yok"; exit 1; }
+          SEC=$(python3 -c "print(int(float('$H')*3600))")
+          mkfifo feed.ts
+          python3 live/director.py lib/library.json feed.ts "$SEC" --epoch $(date +%s) 2> director.log &
+          ffmpeg -hide_banner -loglevel error -re -fflags +genpts -f mpegts -i feed.ts -c copy -f flv "rtmp://a.rtmp.youtube.com/live2/$KEY" 2>&1 | sed "s/$KEY/***/g" || true
+          tail -20 director.log
+      - name: Röle
+        if: ${{ always() && inputs.relay == 'true' }}
+        env: {GH_TOKEN: "${{ github.token }}"}
+        run: gh workflow run live.yml -R "${{ github.repository }}" -f hours="${{ inputs.hours }}" -f relay=true
