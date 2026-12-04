@@ -182,7 +182,9 @@ def render(i, t, dur):
     t_air = EPOCH + t
     anomaly = random.random() < danger(t_air)
     r = random.random()
-    kind = "room" if (anomaly and r < 0.2) or r < 0.07 else ("dvr" if r < 0.35 else ("focus" if r < 0.65 else ("single" if r < 0.8 else "grid")))
+    nroom = len(LIB["clips"].get("room", []))
+    proom = min(0.15, 0.03 * nroom)
+    kind = "room" if (anomaly and r < proom * 1.5) or r < proom * 0.5 else ("dvr" if r < 0.35 else ("focus" if r < 0.65 else ("single" if r < 0.8 else "grid")))
     args, fc, nv = {"grid": shot_grid, "single": shot_single, "room": shot_room, "focus": shot_focus, "dvr": shot_dvr}[kind](dur, t_air, anomaly)
     a, bed, _ = audio_args(dur, [])
     args += a
