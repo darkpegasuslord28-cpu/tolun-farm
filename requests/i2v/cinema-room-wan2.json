@@ -1,0 +1,50 @@
+{
+ "name": "cinema-room-wan2",
+ "items": [
+  {
+   "id": "m01_wide_back",
+   "model": "wan",
+   "image": "i2v/cinema-room-keys2/r01_wide_back.png",
+   "size": [
+    832,
+    480
+   ],
+   "frames": 81,
+   "steps": 25,
+   "fps": 16,
+   "seed": 7,
+   "prompt": "a man in a dark hood sits still at a desk facing monitors, he slowly leans forward toward the screens, monitor light flickers softly on his back, quiet dark room",
+   "negative": "static, still image, frozen, worst quality, blurry, jittery, distorted, text, watermark, morphing, face, camera shake, extra people"
+  },
+  {
+   "id": "m02_shoulder",
+   "model": "wan",
+   "image": "i2v/cinema-room-keys2/r02_shoulder.png",
+   "size": [
+    832,
+    480
+   ],
+   "frames": 81,
+   "steps": 25,
+   "fps": 16,
+   "seed": 9,
+   "prompt": "close over the shoulder, the hooded man slowly moves his hand on the laptop, the figure on the top monitor screen slowly turns its head, screen flicker and scanlines",
+   "negative": "static, still image, frozen, worst quality, blurry, jittery, distorted, text, watermark, morphing, face, camera shake, extra people"
+  },
+  {
+   "id": "m04_window",
+   "model": "wan",
+   "image": "i2v/cinema-room-keys2/r04_door.png",
+   "size": [
+    832,
+    480
+   ],
+   "frames": 81,
+   "steps": 25,
+   "fps": 16,
+   "seed": 11,
+   "prompt": "thick fog drifts slowly between the dark trees outside the cabin windows, monitors glow and flicker softly, the room stays still",
+   "negative": "static, still image, frozen, worst quality, blurry, jittery, distorted, text, watermark, morphing, face, camera shake, extra people"
+  }
+ ]
+}
