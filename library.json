@@ -1,0 +1,247 @@
+{
+ "desk": {
+  "image": "desk.png",
+  "w": 1344,
+  "h": 768,
+  "boxes": [
+   [
+    115,
+    352,
+    247,
+    131
+   ],
+   [
+    432,
+    347,
+    200,
+    118
+   ],
+   [
+    947,
+    343,
+    168,
+    104
+   ],
+   [
+    1150,
+    348,
+    130,
+    122
+   ],
+   [
+    0,
+    355,
+    73,
+    142
+   ]
+  ]
+ },
+ "feed_cats": [
+  "park",
+  "coast"
+ ],
+ "cams": {
+  "1": "NORTH PATH",
+  "2": "BENCH",
+  "3": "PIER",
+  "4": "LAMP ROW",
+  "5": "CABIN APPROACH",
+  "6": "SHORELINE"
+ },
+ "clips": {
+  "park": [
+   {
+    "path": "clips/park_000.mp4",
+    "dur": 25.0
+   },
+   {
+    "path": "clips/park_001.mp4",
+    "dur": 10.04
+   },
+   {
+    "path": "clips/park_002.mp4",
+    "dur": 22.52
+   },
+   {
+    "path": "clips/park_003.mp4",
+    "dur": 20.04
+   },
+   {
+    "path": "clips/park_004.mp4",
+    "dur": 9.48
+   },
+   {
+    "path": "clips/park_005.mp4",
+    "dur": 25.0
+   },
+   {
+    "path": "clips/park_006.mp4",
+    "dur": 21.84
+   },
+   {
+    "path": "clips/park_007.mp4",
+    "dur": 15.8
+   },
+   {
+    "path": "clips/park_008.mp4",
+    "dur": 14.12
+   },
+   {
+    "path": "clips/park_009.mp4",
+    "dur": 20.04
+   },
+   {
+    "path": "clips/park_010.mp4",
+    "dur": 25.0
+   },
+   {
+    "path": "clips/park_011.mp4",
+    "dur": 11.4
+   },
+   {
+    "path": "clips/park_012.mp4",
+    "dur": 21.6
+   },
+   {
+    "path": "clips/park_013.mp4",
+    "dur": 11.32
+   },
+   {
+    "path": "clips/park_014.mp4",
+    "dur": 22.52
+   },
+   {
+    "path": "clips/park_015.mp4",
+    "dur": 25.0
+   },
+   {
+    "path": "clips/park_016.mp4",
+    "dur": 10.36
+   },
+   {
+    "path": "clips/park_017.mp4",
+    "dur": 24.28
+   }
+  ],
+  "coast": [
+   {
+    "path": "clips/coast_018.mp4",
+    "dur": 25.0
+   },
+   {
+    "path": "clips/coast_019.mp4",
+    "dur": 10.08
+   },
+   {
+    "path": "clips/coast_020.mp4",
+    "dur": 25.0
+   },
+   {
+    "path": "clips/coast_021.mp4",
+    "dur": 14.96
+   },
+   {
+    "path": "clips/coast_022.mp4",
+    "dur": 9.8
+   },
+   {
+    "path": "clips/coast_023.mp4",
+    "dur": 16.68
+   },
+   {
+    "path": "clips/coast_024.mp4",
+    "dur": 20.08
+   },
+   {
+    "path": "clips/coast_025.mp4",
+    "dur": 25.0
+   },
+   {
+    "path": "clips/coast_026.mp4",
+    "dur": 25.0
+   },
+   {
+    "path": "clips/coast_027.mp4",
+    "dur": 16.72
+   },
+   {
+    "path": "clips/coast_028.mp4",
+    "dur": 5.72
+   },
+   {
+    "path": "clips/coast_029.mp4",
+    "dur": 10.4
+   },
+   {
+    "path": "clips/coast_030.mp4",
+    "dur": 24.04
+   },
+   {
+    "path": "clips/coast_031.mp4",
+    "dur": 5.08
+   },
+   {
+    "path": "clips/coast_032.mp4",
+    "dur": 19.96
+   },
+   {
+    "path": "clips/coast_033.mp4",
+    "dur": 25.0
+   },
+   {
+    "path": "clips/coast_034.mp4",
+    "dur": 25.0
+   },
+   {
+    "path": "clips/coast_035.mp4",
+    "dur": 15.0
+   }
+  ],
+  "anomaly": [
+   {
+    "path": "clips/anomaly_036.mp4",
+    "dur": 10.36
+   },
+   {
+    "path": "clips/anomaly_037.mp4",
+    "dur": 21.6
+   }
+  ],
+  "room": [
+   {
+    "path": "clips/room_038.mp4",
+    "dur": 12.0
+   }
+  ]
+ },
+ "audio": {
+  "hum": [
+   "audio/hum_00.m4a"
+  ],
+  "bed": [
+   "audio/bed_00.m4a",
+   "audio/bed_01.m4a",
+   "audio/bed_02.m4a",
+   "audio/bed_03.m4a",
+   "audio/bed_04.m4a",
+   "audio/bed_05.m4a",
+   "audio/bed_06.m4a",
+   "audio/bed_07.m4a"
+  ],
+  "event": [
+   "audio/event_00.m4a",
+   "audio/event_01.m4a",
+   "audio/event_02.m4a",
+   "audio/event_03.m4a",
+   "audio/event_04.m4a",
+   "audio/event_05.m4a",
+   "audio/event_06.m4a",
+   "audio/event_07.m4a",
+   "audio/event_08.m4a",
+   "audio/event_09.m4a",
+   "audio/event_10.m4a",
+   "audio/event_11.m4a",
+   "audio/event_12.m4a"
+  ]
+ }
+}
