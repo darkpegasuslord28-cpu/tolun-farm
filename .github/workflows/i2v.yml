@@ -27,8 +27,8 @@ jobs:
           N=$(python3 -c "import json;print(json.load(open('$REQ'))['name'])"); SLUG=$(echo "tolun-i2v-$N" | tr 'A-Z_.' 'a-z--' | cut -c1-50)
           mkdir -p k && cp kaggle_i2v/run.py k/ && cp "$REQ" k/job.json
           python3 - <<PY
-          import json; json.dump({"id": "$KAGGLE_USERNAME/$SLUG", "title": "$SLUG", "code_file": "run.py", "language": "python", "kernel_type": "script",
-            "is_private": True, "enable_gpu": True, "enable_internet": True, "machine_shape": json.load(open("$REQ")).get("machine", "NvidiaTeslaT4"), "dataset_sources": [], "kernel_sources": (["$KAGGLE_USERNAME/tolun-i2v-tolun-env"] if json.load(open("$REQ")).get("env") else []), "competition_sources": []}, open("k/kernel-metadata.json", "w"))
+          import json; d = {"id": "$KAGGLE_USERNAME/$SLUG", "title": "$SLUG", "code_file": "run.py", "language": "python", "kernel_type": "script",
+            "is_private": True, "enable_gpu": True, "enable_internet": True, "dataset_sources": [], "kernel_sources": (["$KAGGLE_USERNAME/tolun-i2v-tolun-env"] if json.load(open("$REQ")).get("env") else []), "competition_sources": []}; m = json.load(open("$REQ")).get("machine"); (m and m != "NvidiaTeslaP100") and d.update(machine_shape=m); json.dump(d, open("k/kernel-metadata.json", "w"))
           PY
           # job.json'u betiğin içine göm (Kaggle'a yalnız betik gider)
           python3 - <<PY
@@ -41,7 +41,7 @@ jobs:
             grep -qiE "error|limit|maximum|denied|409|403" push.log && { echo "PUSH HATASI (muhtemelen Kaggle eşzamanlı GPU sınırı)"; exit 1; }
             U=$(grep -oE 'kaggle.com/code/[^/ ]+' push.log | head -1 | cut -d/ -f3); KREF="${U:-$KAGGLE_USERNAME}/$SLUG"   # gerçek kullanıcı adı push çıktısından
           fi; echo "kernel: $KREF"
-          for i in $(seq 1 330); do sleep 60; S=$(kaggle kernels status "$KREF" 2>&1 | tail -1); echo "$i $S"; echo "$S" | grep -qiE 'complete|error|cancel|denied|not found|404' && break; done
+          for i in $(seq 1 330); do sleep 60; S=$(kaggle kernels status "$KREF" 2>&1 | tail -1); echo "$i $S"; echo "$S" | grep -qiE 'complete|error|cancel|denied|not found|404' && break; done; echo "$S" | grep -qi queued && { echo 'HÂLÂ KUYRUKTA — zaman aşımı'; exit 1; }
           if [ "$N" = "tolun-env" ]; then mkdir -p o; echo "hazır ortam: çıktı indirilmez (Kaggle'da kalır)"; else mkdir -p o && kaggle kernels output "$KREF" -p o || true; fi
           ls -la o o/out 2>/dev/null | head -40
           echo "N=$N" >> $GITHUB_ENV
