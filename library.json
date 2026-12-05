@@ -1,39 +1,61 @@
 {
  "desk": {
   "image": "desk.png",
-  "w": 1344,
-  "h": 768,
+  "w": 1280,
+  "h": 720,
   "boxes": [
    [
-    259,
-    377,
-    177,
-    124
+    105,
+    339,
+    122,
+    85
    ],
    [
-    478,
-    372,
-    192,
-    129
+    413,
+    334,
+    123,
+    90
    ],
    [
-    710,
-    372,
-    193,
-    129
+    744,
+    334,
+    123,
+    90
    ],
    [
-    967,
-    376,
-    198,
-    150
+    1053,
+    339,
+    122,
+    85
    ],
    [
-    1234,
-    374,
-    110,
-    172
+    290,
+    190,
+    89,
+    66
+   ],
+   [
+    597,
+    190,
+    85,
+    66
+   ],
+   [
+    902,
+    190,
+    89,
+    66
    ]
+  ],
+  "alts": [
+   {
+    "image": "desk_lampoff.png",
+    "screens_off": false
+   },
+   {
+    "image": "desk_dark.png",
+    "screens_off": true
+   }
   ]
  },
  "feed_cats": [
@@ -560,8 +582,24 @@
   ],
   "room": [
    {
-    "path": "clips/room_038.mp4",
-    "dur": 12.0
+    "path": "room3d/cam07_base.mp4",
+    "dur": 16.0
+   },
+   {
+    "path": "room3d/cam07_lampoff.mp4",
+    "dur": 16.0
+   },
+   {
+    "path": "room3d/cam07_empty_turned.mp4",
+    "dur": 16.0
+   },
+   {
+    "path": "room3d/cam08_base.mp4",
+    "dur": 16.0
+   },
+   {
+    "path": "room3d/cam08_open.mp4",
+    "dur": 16.0
    }
   ],
   "interior": [
@@ -1448,6 +1486,40 @@
    {
     "path": "clips/urban_0384.mp4",
     "dur": 6.96
+   }
+  ],
+  "room_anomaly": [
+   {
+    "path": "room3d/cam07_sitting.mp4",
+    "dur": 16.0
+   },
+   {
+    "path": "room3d/cam07_two.mp4",
+    "dur": 16.0
+   },
+   {
+    "path": "room3d/cam07_door.mp4",
+    "dur": 16.0
+   },
+   {
+    "path": "room3d/cam07_dark.mp4",
+    "dur": 16.0
+   },
+   {
+    "path": "room3d/cam08_figure.mp4",
+    "dur": 16.0
+   },
+   {
+    "path": "room3d/back_door_figure.mp4",
+    "dur": 16.0
+   },
+   {
+    "path": "room3d/left_window_figure.mp4",
+    "dur": 16.0
+   },
+   {
+    "path": "room3d/back_door_open.mp4",
+    "dur": 16.0
    }
   ]
  },
