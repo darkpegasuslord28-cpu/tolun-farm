@@ -1,0 +1,438 @@
+{
+ "name": "s09-prog-b02",
+ "lang": "en",
+ "voices": {
+  "anchor": {
+   "ref": "piper:en_US-ryan-high",
+   "pitch": 0,
+   "exag": 0.45,
+   "cfg": 0.4
+  },
+  "cheer": {
+   "ref": "piper:en_US-joe-medium",
+   "pitch": 2,
+   "exag": 0.8,
+   "cfg": 0.5
+  },
+  "calm": {
+   "ref": "piper:en_GB-alan-medium",
+   "pitch": -1,
+   "exag": 0.3,
+   "cfg": 0.3
+  },
+  "system": {
+   "ref": "piper:en_US-lessac-medium",
+   "pitch": -1,
+   "exag": 0.2,
+   "cfg": 0.3
+  },
+  "deep": {
+   "ref": "piper:en_US-ryan-high",
+   "pitch": -5,
+   "exag": 0.35,
+   "cfg": 0.3
+  }
+ },
+ "lines": [
+  {
+   "id": "st09-01_0",
+   "voice": "system",
+   "text": "This is a routine signal calibration."
+  },
+  {
+   "id": "st09-01_1",
+   "voice": "system",
+   "text": "Please confirm all seven reference points."
+  },
+  {
+   "id": "st09-01_2",
+   "voice": "system",
+   "text": "Calibration complete."
+  },
+  {
+   "id": "st09-01_3",
+   "voice": "system",
+   "text": "Thank you for remaining in position."
+  },
+  {
+   "id": "st09-02_0",
+   "voice": "system",
+   "text": "Audio test. Please remain silent for the duration of this test."
+  },
+  {
+   "id": "st09-02_1",
+   "voice": "system",
+   "text": "Ambient noise detected."
+  },
+  {
+   "id": "st09-02_2",
+   "voice": "system",
+   "text": "Source: observer position."
+  },
+  {
+   "id": "st09-02_3",
+   "voice": "system",
+   "text": "No action is required."
+  },
+  {
+   "id": "st09-03_0",
+   "voice": "system",
+   "text": "Testing active transmission channels."
+  },
+  {
+   "id": "st09-03_1",
+   "voice": "system",
+   "text": "Six channels active."
+  },
+  {
+   "id": "st09-03_2",
+   "voice": "system",
+   "text": "Correction. Seven channels active."
+  },
+  {
+   "id": "st09-03_3",
+   "voice": "system",
+   "text": "Channel seven is not a broadcast channel. Please do not adjust your picture."
+  },
+  {
+   "id": "st09-04_0",
+   "voice": "system",
+   "text": "Colour check in progress."
+  },
+  {
+   "id": "st09-04_1",
+   "voice": "system",
+   "text": "Bars one through seven are within tolerance."
+  },
+  {
+   "id": "st09-04_2",
+   "voice": "system",
+   "text": "An eighth bar has been detected."
+  },
+  {
+   "id": "st09-04_3",
+   "voice": "system",
+   "text": "Do not describe the eighth colour to other personnel."
+  },
+  {
+   "id": "st09-05_0",
+   "voice": "system",
+   "text": "Synchronisation countdown."
+  },
+  {
+   "id": "st09-05_1",
+   "voice": "system",
+   "text": "Three. Two. One. Zero."
+  },
+  {
+   "id": "st09-05_2",
+   "voice": "system",
+   "text": "Minus one."
+  },
+  {
+   "id": "st09-05_3",
+   "voice": "system",
+   "text": "Synchronisation was successful on the second attempt."
+  },
+  {
+   "id": "st09-06_0",
+   "voice": "system",
+   "text": "Observer alignment test."
+  },
+  {
+   "id": "st09-06_1",
+   "voice": "system",
+   "text": "Please look directly at the centre of your screen."
+  },
+  {
+   "id": "st09-06_2",
+   "voice": "system",
+   "text": "Thank you."
+  },
+  {
+   "id": "st09-06_3",
+   "voice": "system",
+   "text": "We can see you now."
+  },
+  {
+   "id": "iws-01_0",
+   "voice": "anchor",
+   "text": "Good evening. Visibility across the island remains limited."
+  },
+  {
+   "id": "iws-01_1",
+   "voice": "anchor",
+   "text": "Dense fog is expected near the northern pier."
+  },
+  {
+   "id": "iws-01_2",
+   "voice": "anchor",
+   "text": "Residents are advised to remain indoors until visibility improves."
+  },
+  {
+   "id": "iws-01_3",
+   "voice": "anchor",
+   "text": "Visibility inside the station is currently clear. For now."
+  },
+  {
+   "id": "iws-02_0",
+   "voice": "anchor",
+   "text": "Sunrise is scheduled for five forty eight, local time."
+  },
+  {
+   "id": "iws-02_1",
+   "voice": "anchor",
+   "text": "Conditions are expected to remain stable."
+  },
+  {
+   "id": "iws-02_2",
+   "voice": "anchor",
+   "text": "The sun will rise from the western horizon today."
+  },
+  {
+   "id": "iws-02_3",
+   "voice": "anchor",
+   "text": "This is consistent with the current arrangement."
+  },
+  {
+   "id": "iws-03_0",
+   "voice": "anchor",
+   "text": "Sea conditions remain calm."
+  },
+  {
+   "id": "iws-03_1",
+   "voice": "anchor",
+   "text": "The sea surface is completely still. Completely."
+  },
+  {
+   "id": "iws-03_2",
+   "voice": "anchor",
+   "text": "Wind speed at the observation point is zero."
+  },
+  {
+   "id": "iws-03_3",
+   "voice": "anchor",
+   "text": "And yet, the trees on camera one are still moving. Please do not ask why."
+  },
+  {
+   "id": "iws-04_0",
+   "voice": "anchor",
+   "text": "Tonight's tide report."
+  },
+  {
+   "id": "iws-04_1",
+   "voice": "anchor",
+   "text": "The tide is rising. It is rising from the land side of the island."
+  },
+  {
+   "id": "iws-04_2",
+   "voice": "anchor",
+   "text": "High tide is expected at three A.M., at the cabin."
+  },
+  {
+   "id": "iws-04_3",
+   "voice": "anchor",
+   "text": "Please keep your feet off the floor."
+  },
+  {
+   "id": "mpd-01_0",
+   "voice": "calm",
+   "text": "The following individual has not reported for scheduled duty."
+  },
+  {
+   "id": "mpd-01_1",
+   "voice": "calm",
+   "text": "Name: Elias Rowe. Last known assignment: coastal maintenance."
+  },
+  {
+   "id": "mpd-01_2",
+   "voice": "calm",
+   "text": "He was last recorded near the eastern access road."
+  },
+  {
+   "id": "mpd-01_3",
+   "voice": "calm",
+   "text": "If located, please do not confirm visual contact."
+  },
+  {
+   "id": "mpd-02_0",
+   "voice": "calm",
+   "text": "File zero nine, zero two one."
+  },
+  {
+   "id": "mpd-02_1",
+   "voice": "calm",
+   "text": "Mara Hale. Last task: counting the lamps on lamp row."
+  },
+  {
+   "id": "mpd-02_2",
+   "voice": "calm",
+   "text": "Her final report listed fourteen lamps. Lamp row has twelve."
+  },
+  {
+   "id": "mpd-02_3",
+   "voice": "calm",
+   "text": "The two additional lamps remain lit."
+  },
+  {
+   "id": "mpd-03_0",
+   "voice": "calm",
+   "text": "File zero nine, zero two seven. Tomas Ilves."
+  },
+  {
+   "id": "mpd-03_1",
+   "voice": "calm",
+   "text": "Reported missing by his family on the fourth."
+  },
+  {
+   "id": "mpd-03_2",
+   "voice": "calm",
+   "text": "However, he continues to sign in for every night shift."
+  },
+  {
+   "id": "mpd-03_3",
+   "voice": "calm",
+   "text": "His status has been changed to present."
+  },
+  {
+   "id": "mpd-04_0",
+   "voice": "calm",
+   "text": "File zero nine, zero zero zero."
+  },
+  {
+   "id": "mpd-04_1",
+   "voice": "calm",
+   "text": "Name: Observer. Assignment: the desk."
+  },
+  {
+   "id": "mpd-04_2",
+   "voice": "calm",
+   "text": "The subject has not moved since the start of the shift."
+  },
+  {
+   "id": "mpd-04_3",
+   "voice": "calm",
+   "text": "The file will remain open while the subject is watching."
+  },
+  {
+   "id": "csf-01_0",
+   "voice": "calm",
+   "text": "Some coastal lights are not intended for navigation."
+  },
+  {
+   "id": "csf-01_1",
+   "voice": "calm",
+   "text": "If a light appears beyond the marked path, remain on the designated route."
+  },
+  {
+   "id": "csf-01_2",
+   "voice": "calm",
+   "text": "Do not attempt to determine its distance."
+  },
+  {
+   "id": "csf-01_3",
+   "voice": "calm",
+   "text": "This concludes the coastal safety reminder."
+  },
+  {
+   "id": "csf-02_0",
+   "voice": "calm",
+   "text": "All personnel must be accounted for before shift change."
+  },
+  {
+   "id": "csf-02_1",
+   "voice": "calm",
+   "text": "One. Two. Three. Four. Five. Six."
+  },
+  {
+   "id": "csf-02_2",
+   "voice": "calm",
+   "text": "If you count seven, start again."
+  },
+  {
+   "id": "csf-02_3",
+   "voice": "calm",
+   "text": "If you count seven again, do not look at who you counted."
+  },
+  {
+   "id": "csf-03_0",
+   "voice": "calm",
+   "text": "Door procedure, for station personnel."
+  },
+  {
+   "id": "csf-03_1",
+   "voice": "calm",
+   "text": "A closed door is normal."
+  },
+  {
+   "id": "csf-03_2",
+   "voice": "calm",
+   "text": "If the door is open, it was opened from your side of the room."
+  },
+  {
+   "id": "csf-03_3",
+   "voice": "calm",
+   "text": "Please close it. Do not check who is standing behind you."
+  },
+  {
+   "id": "hh-01_0",
+   "voice": "cheer",
+   "text": "The brass desk lamp. A reliable companion for every late shift."
+  },
+  {
+   "id": "hh-01_1",
+   "voice": "cheer",
+   "text": "Its soft glow provides comfort without disturbing the room."
+  },
+  {
+   "id": "hh-01_2",
+   "voice": "cheer",
+   "text": "Please position the lamp behind your chair."
+  },
+  {
+   "id": "hh-01_3",
+   "voice": "cheer",
+   "text": "Your order has already been received."
+  },
+  {
+   "id": "hh-02_0",
+   "voice": "cheer",
+   "text": "Harbor rope. Forty meters. Marine grade."
+  },
+  {
+   "id": "hh-02_1",
+   "voice": "cheer",
+   "text": "Tie one end to the cabin, and walk into the fog."
+  },
+  {
+   "id": "hh-02_2",
+   "voice": "cheer",
+   "text": "When the rope runs out, you have gone far enough."
+  },
+  {
+   "id": "hh-02_3",
+   "voice": "cheer",
+   "text": "If the rope pulls back, that is not included in the warranty."
+  },
+  {
+   "id": "hh-03_0",
+   "voice": "cheer",
+   "text": "The night shift mug set. Six cups for the operators."
+  },
+  {
+   "id": "hh-03_1",
+   "voice": "cheer",
+   "text": "And one for the guest."
+  },
+  {
+   "id": "hh-03_2",
+   "voice": "cheer",
+   "text": "The guest setting is included at no additional cost."
+  },
+  {
+   "id": "hh-03_3",
+   "voice": "cheer",
+   "text": "We hope you enjoy your stay."
+  }
+ ]
+}

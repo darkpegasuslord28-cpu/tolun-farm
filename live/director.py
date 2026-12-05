@@ -166,7 +166,7 @@ def shot_program(dur, t_air, anomaly):
           f"[bg][st]overlay={int(x*sx)}:{int(y*sy)}:shortest=1,zoompan=z='1+({zmax:.2f}-1)*pow(on/{T1*FPS:.0f},2)':x='{cx:.0f}-(iw/zoom/2)':y='{cy:.0f}-(ih/zoom/2)':d=1:s={W}x{H}:fps={FPS},{VHS}[in]",
           f"[1:v]fps={FPS},scale={W}:{H},setsar=1,eq=contrast=1.1:saturation=0.85,drawgrid=w=0:h=3:t=1:c=black@0.3,vignette=PI/3.5,noise=alls=5:allf=t,"
           f"fade=t=out:st={dur-T1-0.6:.2f}:d=0.6:color=white,"
-          f"drawtext=text='CH 09  ·  TRANSMISSION {pr['id']:04d}':x=28:y=24:{F},drawtext=text='{pr['title']}':x=28:y=h-th-24:{F}:enable='lt(t,6)',{clock(t_air + T1)}[pv]",
+          f"drawtext=text='CH 09  ·  TRANSMISSION {pr.get('num', 1):04d}':x=28:y=24:{F},drawtext=text='{pr['title']}':x=28:y=h-th-24:{F}:enable='lt(t,6)',{clock(t_air + T1)}[pv]",
           f"[in][pv]concat=n=2:v=1:a=0,format=yuv420p[v]",
           f"[1:a]aformat=sample_rates=44100:channel_layouts=stereo,adelay={int(T1*1000)}|{int(T1*1000)},volume=1.0,apad[pa]"]
     return args, fc, 2
