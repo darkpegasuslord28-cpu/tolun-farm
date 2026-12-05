@@ -1,0 +1,58 @@
+[
+ {
+  "id": "rec_pier",
+  "voice": "op",
+  "ok": true,
+  "sec": 137.5,
+  "dur": 13.52
+ },
+ {
+  "id": "rec_bench",
+  "voice": "op",
+  "ok": true,
+  "sec": 75.6,
+  "dur": 7.84
+ },
+ {
+  "id": "rec_lamps",
+  "voice": "op",
+  "ok": true,
+  "sec": 79.9,
+  "dur": 8.36
+ },
+ {
+  "id": "rec_film",
+  "voice": "op",
+  "ok": true,
+  "sec": 87.8,
+  "dur": 9.44
+ },
+ {
+  "id": "rec_chair",
+  "voice": "op",
+  "ok": true,
+  "sec": 82.8,
+  "dur": 8.76
+ },
+ {
+  "id": "rec_voice",
+  "voice": "op",
+  "ok": true,
+  "sec": 80.6,
+  "dur": 8.44
+ },
+ {
+  "id": "rec_fog",
+  "voice": "op",
+  "ok": true,
+  "sec": 75.7,
+  "dur": 7.8
+ },
+ {
+  "id": "rec_count",
+  "voice": "op",
+  "ok": true,
+  "sec": 98.1,
+  "dur": 10.6
+ }
+]
