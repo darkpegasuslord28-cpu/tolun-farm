@@ -24,7 +24,9 @@ jobs:
       - name: Operatör beyni
         id: brain
         continue-on-error: true
-        run: bash live/operator/setup.sh && echo "ok=1" >> $GITHUB_OUTPUT
+        run: |
+          bash live/operator/setup.sh && echo "ok=1" >> $GITHUB_OUTPUT
+          git fetch -q --depth 1 origin opmem && git show FETCH_HEAD:opmem.json > /tmp/opmem.json || echo '{"viewers":{}}' > /tmp/opmem.json
       - name: Yayın
         env:
           KEY: ${{ secrets.YT_STREAM_KEY_STATION09 }}
@@ -49,6 +51,12 @@ jobs:
             kill $DP ${MP:-} ${BP:-} 2>/dev/null; MP=; BP=; echo "yeniden bağlanıyor $(date -u +%T)"; sleep 3
           done
           tail -20 director.log; grep -E "SAY|chat" brain.log | tail -40 || true
+      - name: Operatör hafızası
+        if: always()
+        run: |
+          [ -s /tmp/opmem.json ] || exit 0
+          rm -rf /tmp/m && mkdir /tmp/m && cd /tmp/m && cp /tmp/opmem.json . && git init -q -b opmem && git config user.name operator && git config user.email actions@users.noreply.github.com
+          git add -A && git commit -qm "operator memory" && git push -q -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" opmem || true
       - name: Röle
         if: ${{ success() && inputs.relay == 'true' }}
         env: {GH_TOKEN: "${{ github.token }}"}
