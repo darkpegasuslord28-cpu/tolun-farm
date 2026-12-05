@@ -70,7 +70,7 @@ def shot_grid(dur, t_air, anomaly):
     fc = [f"[0]fps={FPS},scale={W}:{H},format=yuv420p,setsar=1[b0]"]
     sx, sy = W / D["w"], H / D["h"]
     for i, (x, y, w, h) in enumerate(boxes):
-        fc.append(f"[{i+1}:v]fps={FPS},scale={int(w*sx)}:{int(h*sy)},{FEED},eq=brightness=-0.06:contrast=0.9,setsar=1[f{i}]")
+        fc.append(f"[{i+1}:v]fps={FPS},scale={int(w*sx)}:{int(h*sy)},{FEED},setsar=1[f{i}]")
         fc.append(f"[b{i}][f{i}]overlay={int(x*sx)}:{int(y*sy)}:shortest=1[b{i+1}]")
     n = len(boxes)
     drift = f"zoompan=z='1.02+0.012*sin(on/{FPS*7})':x='iw/2-(iw/zoom/2)+6*sin(on/{FPS*5})':y='ih/2-(ih/zoom/2)+4*sin(on/{FPS*6})':d=1:s={W}x{H}:fps={FPS}"
