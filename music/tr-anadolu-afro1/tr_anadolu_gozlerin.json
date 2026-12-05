@@ -1,0 +1,14 @@
+{
+ "id": "tr_anadolu_gozlerin",
+ "title": "Gözlerin Aldı Beni",
+ "caption": "Anatolian psychedelic rock fused with afro house groove, baglama riff, deep warm male vocal, hypnotic percussion, four on the floor kick, catchy chorus, modern Turkish viral sound",
+ "lyrics": "[verse]\nBir rüzgâr esti sabaha karşı\nadını fısıldadı kulağıma\ndağlar kadar yorgundum o gün\nsen geldin, düştüm ayağına\n[chorus]\nAldı beni gözlerin, aldı götürdü\nyolum sana çıktı, hep sana döndü\nyandım bu sevdada, yandı da gönlüm\ngel de söndür, gel de söndür\n[verse]\nBağlamanın teli kopmuş\ntürküler yarım kalmış\nsen gülünce bu şehirde\nbütün ışıklar yanmış\n[chorus]\nAldı beni gözlerin, aldı götürdü\nyolum sana çıktı, hep sana döndü\nyandım bu sevdada, yandı da gönlüm\ngel de söndür, gel de söndür",
+ "duration": 165,
+ "bpm": 118,
+ "keyscale": "D minor",
+ "seed": 1401,
+ "steps": 8,
+ "gen_seconds": 698,
+ "model": "ACE-Step 1.5 turbo (MIT)",
+ "credit": "Music generated with ACE-Step 1.5 (MIT License)"
+}
