@@ -48,6 +48,7 @@ def choose_op(spec, kind, anomaly, t, t_air, dur):
     if not L: return None
     hr = datetime.datetime.fromtimestamp(t_air, ET).hour
     cat, at = None, 1.0
+    if kind == "song": OPS["after_prog"] = False; return None
     if kind == "program": cat, at = "pre_program", 0.2
     elif OPS["after_prog"]: cat = "post_program"
     elif spec.get("phase") == "silence": cat = "silence"
@@ -241,6 +242,25 @@ def shot_split(dur, t_air, anomaly):
     return args, fc, 2
 
 
+SONG = {"i": 0}
+def shot_song(dur, t_air, anomaly):
+    """THE OPERATOR SINGS: sakin oda/masa görüntüsü, şarkının adı ve sözleri; ses render'da eklenir ([pa])."""
+    sg = FORCE["song"]; DESC["d"] = f"the operator singing his own song called {sg['title']}"
+    room = [x for x in LIB["clips"].get("room", []) if os.path.basename(x["path"]).startswith("cam07")] or LIB["clips"]["room"]
+    x = random.choice(room); args = inp(P(x["path"]), x["dur"], dur, ss=0.0)
+    lines = [l.strip() for l in sg.get("lyrics", "").split("\n") if l.strip() and not l.startswith("[")]
+    t0, step = 8.0, (dur - 12) / max(1, len(lines))
+    txt = ",".join(f"drawtext=text='{l.replace(chr(39), chr(8217)).replace(':', ' ')}':x=(w-tw)/2:y=h*0.78:fontsize=30:fontcolor=white@0.92:borderw=3:bordercolor=black:fontfile=/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf:enable='between(t,{t0+i*step:.1f},{t0+(i+1)*step-0.3:.1f})'" for i, l in enumerate(lines))
+    title = sg["title"].replace("'", "\u2019")
+    fc = [f"[0:v]fps={FPS},scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},setsar=1,hue=s=0,eq=contrast=1.1:brightness=0.03,{VHS},"
+          f"drawtext=text='THE OPERATOR SINGS':x=(w-tw)/2:y=40:fontsize=26:fontcolor=0xffc83a:fontfile=/usr/share/fonts/truetype/dejavu/DejaVuSansMono.ttf,"
+          f"drawtext=text='{title}':x=(w-tw)/2:y=80:fontsize=40:fontcolor=white:fontfile=/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf:enable='lt(t,10)',"
+          + (txt + "," if txt else "") + f"{clock(t_air)}[v]"]
+    args += ["-i", P(sg["path"])]
+    fc.append(f"[1:a]aformat=sample_rates=44100:channel_layouts=stereo,volume=1.0,apad[pa]")
+    return args, fc, 2
+
+
 def shot_focus(dur, t_air, anomaly):
     """6 monitör → kamera bir ekrana yaklaşır → ekran görüntüsü tam ekrana açılır (VHS bozulmasıyla) → anomalide REPLAY x0.5 + donma + yakınlaşma."""
     args, fc, nv = shot_grid(dur, t_air, False)
@@ -316,15 +336,15 @@ def render(i, t, dur, spec=None):
     kind = "room" if (anomaly and r < proom * 1.5) or r < proom * 0.5 else ("dvr" if r < 0.35 else ("focus" if r < 0.65 else ("single" if r < 0.8 else "grid")))
     if "kind" not in spec and random.random() < 0.12: kind = random.choice(["zap", "split"])   # özgürlük: kanal kayması / karşılaştırma
     kind = spec.get("kind", kind)
-    args, fc, nv = {"grid": shot_grid, "single": shot_single, "room": shot_room, "focus": shot_focus, "dvr": shot_dvr, "program": shot_program, "zap": shot_zap, "split": shot_split}[kind](dur, t_air, anomaly)
+    args, fc, nv = {"grid": shot_grid, "single": shot_single, "room": shot_room, "focus": shot_focus, "dvr": shot_dvr, "program": shot_program, "zap": shot_zap, "split": shot_split, "song": shot_song}[kind](dur, t_air, anomaly)
     a, bed, _ = audio_args(dur, [])
     args += a
     ai = [nv, nv + 1]
-    vol_hum = "0.12" if kind == "program" else "0.5" if not anomaly else f"'if(lt(t,{dur*0.5}),0.5,0.05)'"
+    vol_hum = "0.12" if kind in ("program", "song") else "0.5" if not anomaly else f"'if(lt(t,{dur*0.5}),0.5,0.05)'"
     fc.append(f"[{ai[0]}:a]aformat=sample_rates=44100:channel_layouts=stereo,volume={vol_hum}:eval=frame[h]")
-    fc.append(f"[{ai[1]}:a]aformat=sample_rates=44100:channel_layouts=stereo,volume={0.08 if kind == 'program' else 0.35},lowpass=f=4000[s]")
+    fc.append(f"[{ai[1]}:a]aformat=sample_rates=44100:channel_layouts=stereo,volume={0.08 if kind in ('program', 'song') else 0.35},lowpass=f=4000[s]")
     mix = "[h][s]"; n = 2
-    if kind == "program": mix += "[pa]"; n += 1
+    if kind in ("program", "song"): mix += "[pa]"; n += 1
     music = spec.get("music", "normal")
     op = choose_op(spec, kind, anomaly, t, t_air, dur)   # Operatör konuşacaksa diğer sesler onunla çakışmaz
     if op:
@@ -361,7 +381,7 @@ def render(i, t, dur, spec=None):
             if fc[k].endswith("[v]"): fc[k] = fc[k][:-3] + "[v0]"; break
         ii = len([x for x in args if x == "-i"]); args += ["-loop", "1", "-t", f"{dur:.2f}", "-i", P(random.choice(LIB["operator_img"]))]
         bw, bh, bx, by = 232, 174, 22, H - 174 - 70
-        on = f"between(t,{op[2]:.2f},{op[2]+op[1]:.2f})" if op else "0"
+        on = "1" if kind == "song" else (f"between(t,{op[2]:.2f},{op[2]+op[1]:.2f})" if op else "0")
         fc.append(f"[{ii}:v]fps={FPS},scale={bw}:{bh},setsar=1,hue=s=0.3,noise=alls=10:allf=t,eq=brightness='0.04*sin(t*1.7)':eval=frame,"
                   f"drawbox=x=0:y=0:w=iw:h=ih:c=black@0.9:t=3,drawtext=text='OPERATOR':x=8:y=6:fontsize=13:fontcolor=white@0.8:fontfile=/usr/share/fonts/truetype/dejavu/DejaVuSansMono.ttf,"
                   f"drawbox=x=iw-20:y=8:w=10:h=10:c=0xff3030:t=fill:enable='{on}',format=yuv420p[opv]")
@@ -412,6 +432,7 @@ def plan():
         pr = LIB["programs"][PROG["i"] % len(LIB["programs"])]; PROG["i"] += 1
         return pr["dur"] + 3.0, {"phase": "program", "kind": "program", "music": "off", "anomaly": False, "prog": pr}
     if LIB.get("programs"): PROG["i"] = random.randrange(len(LIB["programs"]))
+    if LIB.get("songs"): SONG["i"] = random.randrange(len(LIB["songs"]))
     first = True
     while True:
         if LIB.get("programs") and first: yield prog()
@@ -426,6 +447,10 @@ def plan():
             yield random.uniform(12, 20), {"phase": "story:" + name, "music": "low", "first": j == 0, **st}
         yield random.uniform(30, 55), {"phase": "silence", "music": "off", "anomaly": False, "kind": random.choice(["grid", "room"])}
         if LIB.get("programs"): yield prog()
+        hr = datetime.datetime.fromtimestamp(time.time(), ET).hour
+        if LIB.get("songs") and random.random() < (0.6 if hr >= 22 or hr <= 5 else 0.35):   # Operatör şarkı söyler
+            sg = LIB["songs"][SONG["i"] % len(LIB["songs"])]; SONG["i"] += 1
+            yield sg["dur"], {"phase": "song", "kind": "song", "music": "off", "anomaly": False, "song": sg}
 
 
 def main():
