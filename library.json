@@ -3617,5 +3617,297 @@
   "Spot News (1937) \u2014 Prelinger Archives / archive.org, public domain",
   "Right to Health, A (Part I) (None) \u2014 Prelinger Archives / archive.org, public domain",
   "Wartime Nutrition (1943) \u2014 Prelinger Archives / archive.org, public domain"
+ ],
+ "operator": {
+  "anomaly": [
+   {
+    "path": "audio/operator/anomaly_00.m4a",
+    "dur": 3.54
+   },
+   {
+    "path": "audio/operator/anomaly_01.m4a",
+    "dur": 3.46
+   },
+   {
+    "path": "audio/operator/anomaly_02.m4a",
+    "dur": 3.11
+   },
+   {
+    "path": "audio/operator/anomaly_03.m4a",
+    "dur": 4.99
+   },
+   {
+    "path": "audio/operator/anomaly_04.m4a",
+    "dur": 4.48
+   },
+   {
+    "path": "audio/operator/anomaly_05.m4a",
+    "dur": 3.77
+   },
+   {
+    "path": "audio/operator/anomaly_06.m4a",
+    "dur": 2.43
+   },
+   {
+    "path": "audio/operator/anomaly_07.m4a",
+    "dur": 2.6
+   }
+  ],
+  "idle": [
+   {
+    "path": "audio/operator/idle_00.m4a",
+    "dur": 3.49
+   },
+   {
+    "path": "audio/operator/idle_01.m4a",
+    "dur": 4.63
+   },
+   {
+    "path": "audio/operator/idle_02.m4a",
+    "dur": 3.55
+   },
+   {
+    "path": "audio/operator/idle_03.m4a",
+    "dur": 4.39
+   },
+   {
+    "path": "audio/operator/idle_04.m4a",
+    "dur": 6.06
+   },
+   {
+    "path": "audio/operator/idle_05.m4a",
+    "dur": 5.1
+   },
+   {
+    "path": "audio/operator/idle_06.m4a",
+    "dur": 3.36
+   },
+   {
+    "path": "audio/operator/idle_07.m4a",
+    "dur": 5.14
+   },
+   {
+    "path": "audio/operator/idle_08.m4a",
+    "dur": 4.71
+   },
+   {
+    "path": "audio/operator/idle_09.m4a",
+    "dur": 3.37
+   },
+   {
+    "path": "audio/operator/idle_10.m4a",
+    "dur": 6.22
+   },
+   {
+    "path": "audio/operator/idle_11.m4a",
+    "dur": 5.2
+   },
+   {
+    "path": "audio/operator/idle_12.m4a",
+    "dur": 3.25
+   },
+   {
+    "path": "audio/operator/idle_13.m4a",
+    "dur": 5.62
+   },
+   {
+    "path": "audio/operator/idle_14.m4a",
+    "dur": 4.84
+   },
+   {
+    "path": "audio/operator/idle_15.m4a",
+    "dur": 4.87
+   },
+   {
+    "path": "audio/operator/idle_16.m4a",
+    "dur": 3.76
+   },
+   {
+    "path": "audio/operator/idle_17.m4a",
+    "dur": 5.17
+   },
+   {
+    "path": "audio/operator/idle_18.m4a",
+    "dur": 4.72
+   },
+   {
+    "path": "audio/operator/idle_19.m4a",
+    "dur": 4.42
+   },
+   {
+    "path": "audio/operator/idle_20.m4a",
+    "dur": 3.82
+   },
+   {
+    "path": "audio/operator/idle_21.m4a",
+    "dur": 4.17
+   },
+   {
+    "path": "audio/operator/idle_22.m4a",
+    "dur": 4.93
+   },
+   {
+    "path": "audio/operator/idle_23.m4a",
+    "dur": 5.73
+   },
+   {
+    "path": "audio/operator/idle_24.m4a",
+    "dur": 4.4
+   },
+   {
+    "path": "audio/operator/idle_25.m4a",
+    "dur": 4.85
+   }
+  ],
+  "late": [
+   {
+    "path": "audio/operator/late_00.m4a",
+    "dur": 5.59
+   },
+   {
+    "path": "audio/operator/late_01.m4a",
+    "dur": 3.24
+   },
+   {
+    "path": "audio/operator/late_02.m4a",
+    "dur": 5.17
+   }
+  ],
+  "lonely": [
+   {
+    "path": "audio/operator/lonely_00.m4a",
+    "dur": 4.27
+   },
+   {
+    "path": "audio/operator/lonely_01.m4a",
+    "dur": 3.82
+   },
+   {
+    "path": "audio/operator/lonely_02.m4a",
+    "dur": 5.16
+   },
+   {
+    "path": "audio/operator/lonely_03.m4a",
+    "dur": 6.42
+   }
+  ],
+  "post_program": [
+   {
+    "path": "audio/operator/post_program_00.m4a",
+    "dur": 2.95
+   },
+   {
+    "path": "audio/operator/post_program_01.m4a",
+    "dur": 3.55
+   },
+   {
+    "path": "audio/operator/post_program_02.m4a",
+    "dur": 3.19
+   },
+   {
+    "path": "audio/operator/post_program_03.m4a",
+    "dur": 2.37
+   },
+   {
+    "path": "audio/operator/post_program_04.m4a",
+    "dur": 3.87
+   },
+   {
+    "path": "audio/operator/post_program_05.m4a",
+    "dur": 3.22
+   },
+   {
+    "path": "audio/operator/post_program_06.m4a",
+    "dur": 4.3
+   },
+   {
+    "path": "audio/operator/post_program_07.m4a",
+    "dur": 2.2
+   }
+  ],
+  "pre_program": [
+   {
+    "path": "audio/operator/pre_program_00.m4a",
+    "dur": 3.06
+   },
+   {
+    "path": "audio/operator/pre_program_01.m4a",
+    "dur": 3.9
+   },
+   {
+    "path": "audio/operator/pre_program_02.m4a",
+    "dur": 3.59
+   },
+   {
+    "path": "audio/operator/pre_program_03.m4a",
+    "dur": 3.76
+   },
+   {
+    "path": "audio/operator/pre_program_04.m4a",
+    "dur": 4.37
+   },
+   {
+    "path": "audio/operator/pre_program_05.m4a",
+    "dur": 2.3
+   },
+   {
+    "path": "audio/operator/pre_program_06.m4a",
+    "dur": 5.75
+   },
+   {
+    "path": "audio/operator/pre_program_07.m4a",
+    "dur": 2.96
+   }
+  ],
+  "silence": [
+   {
+    "path": "audio/operator/silence_00.m4a",
+    "dur": 3.15
+   },
+   {
+    "path": "audio/operator/silence_01.m4a",
+    "dur": 3.56
+   },
+   {
+    "path": "audio/operator/silence_02.m4a",
+    "dur": 2.8
+   },
+   {
+    "path": "audio/operator/silence_03.m4a",
+    "dur": 3.56
+   }
+  ],
+  "story": [
+   {
+    "path": "audio/operator/story_00.m4a",
+    "dur": 2.79
+   },
+   {
+    "path": "audio/operator/story_01.m4a",
+    "dur": 5.45
+   },
+   {
+    "path": "audio/operator/story_02.m4a",
+    "dur": 3.94
+   },
+   {
+    "path": "audio/operator/story_03.m4a",
+    "dur": 2.02
+   }
+  ],
+  "zap": [
+   {
+    "path": "audio/operator/zap_00.m4a",
+    "dur": 2.26
+   },
+   {
+    "path": "audio/operator/zap_01.m4a",
+    "dur": 4.54
+   }
+  ]
+ },
+ "operator_img": [
+  "operator/op_c.png",
+  "operator/op_b.png"
  ]
 }
