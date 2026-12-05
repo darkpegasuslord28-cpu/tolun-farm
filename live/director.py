@@ -172,6 +172,40 @@ def shot_program(dur, t_air, anomaly):
     return args, fc, 2
 
 
+def shot_zap(dur, t_air, anomaly):
+    """KANAL KAYMASI: hızlı zapping (karlı geçişlerle 4-6 kanal), sonunda bir kanalda kalınır — tam ekran dev klip."""
+    pool = [c for c in ("archive", "anomaly", "urban", "interior", "coast", "forest", "park") if LIB["clips"].get(c)]
+    n = random.randint(4, 6); zs = [random.uniform(0.6, 1.4) for _ in range(n)]; last = max(4.0, dur - sum(zs) - 0.25 * n)
+    args, fc, parts = [], [], []
+    for i in range(n + 1):
+        cat = random.choice(["anomaly"] if (anomaly and i == n) else pool)
+        p, d = pick(cat); need = zs[i] if i < n else last
+        args += inp(p, d, need)
+        ch = random.randint(2, 99)
+        fc.append(f"[{i}:v]fps={FPS},scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},setsar=1,hue=s=0.4,eq=contrast=1.15,trim=0:{need:.2f},setpts=PTS-STARTPTS,"
+                  f"drawtext=text='CH {ch:02d}':x=w-tw-40:y=34:fontsize=46:fontcolor=0x7CFF7C:fontfile=/usr/share/fonts/truetype/dejavu/DejaVuSansMono.ttf:enable='lt(t,2.5)',format=yuv420p[z{i}]")
+        parts.append(f"[z{i}]")
+        if i < n:
+            fc.append(f"color=0x404040:s={W}x{H}:r={FPS}:d=0.25,noise=alls=90:allf=t,hue=s=0,format=yuv420p[sn{i}]"); parts.append(f"[sn{i}]")
+    fc.append("".join(parts) + f"concat=n={len(parts)}:v=1:a=0,{VHS},{clock(t_air)}[v]")
+    return args, fc, n + 1
+
+
+def shot_split(dur, t_air, anomaly):
+    """KARŞILAŞTIRMA: aynı kamera, iki zaman — sol 'şimdi', sağ 'dün'; anomalide sağda fazladan biri belirir."""
+    cam = random.randint(1, 6); p, d, ss = cam_feed(cam, t_air, dur)
+    args = inp(p, d, dur, ss=ss)
+    q, dq = pick("anomaly") if anomaly else (p, d); args += inp(q, dq, dur, ss=None if anomaly else max(0.0, (ss or 0) + 3))
+    hw = W // 2
+    fc = [f"[0:v]fps={FPS},scale={hw}:{H}:force_original_aspect_ratio=increase,crop={hw}:{H},setsar=1,hue=s=0.1[l]",
+          f"[1:v]fps={FPS},scale={hw}:{H}:force_original_aspect_ratio=increase,crop={hw}:{H},setsar=1,hue=s=0.1,eq=brightness=-0.04[r]",
+          f"[l][r]hstack,drawbox=x={hw-2}:y=0:w=4:h=ih:c=black:t=fill,{VHS},"
+          f"drawtext=text='CAM {cam:02d}  NOW':x=28:y=24:{F},drawtext=text='CAM {cam:02d}  24H AGO':x={hw+28}:y=24:{F},"
+          + (f"drawtext=text='DIFFERENCE DETECTED':x={hw+28}:y=56:{F.replace('white@0.85','0xff5050')}:enable='gte(t,{dur*0.5:.1f})'," if anomaly else "")
+          + f"{clock(t_air)}[v]"]
+    return args, fc, 2
+
+
 def shot_focus(dur, t_air, anomaly):
     """6 monitör → kamera bir ekrana yaklaşır → ekran görüntüsü tam ekrana açılır (VHS bozulmasıyla) → anomalide REPLAY x0.5 + donma + yakınlaşma."""
     args, fc, nv = shot_grid(dur, t_air, False)
@@ -244,8 +278,9 @@ def render(i, t, dur, spec=None):
     nroom = len(LIB["clips"].get("room", []))
     proom = min(0.15, 0.03 * nroom)
     kind = "room" if (anomaly and r < proom * 1.5) or r < proom * 0.5 else ("dvr" if r < 0.35 else ("focus" if r < 0.65 else ("single" if r < 0.8 else "grid")))
+    if "kind" not in spec and random.random() < 0.28: kind = random.choice(["zap", "zap", "split"])   # özgürlük: kanal kayması / karşılaştırma
     kind = spec.get("kind", kind)
-    args, fc, nv = {"grid": shot_grid, "single": shot_single, "room": shot_room, "focus": shot_focus, "dvr": shot_dvr, "program": shot_program}[kind](dur, t_air, anomaly)
+    args, fc, nv = {"grid": shot_grid, "single": shot_single, "room": shot_room, "focus": shot_focus, "dvr": shot_dvr, "program": shot_program, "zap": shot_zap, "split": shot_split}[kind](dur, t_air, anomaly)
     a, bed, _ = audio_args(dur, [])
     args += a
     ai = [nv, nv + 1]
