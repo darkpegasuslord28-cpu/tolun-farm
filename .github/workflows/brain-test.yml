@@ -1,0 +1,18 @@
+name: brain-test
+# Operatör beyni öz-testi: 4 cevap + 1 dünya yorumu üretir, sesleri brain-test dalına koyar.
+on: { workflow_dispatch: { inputs: { voice: { default: "am_onyx" } } } }
+permissions: { contents: write }
+jobs:
+  t:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/cache@v4
+        with: { path: ~/.cache/opm, key: opm-v1 }
+      - run: sudo apt-get -qq update >/dev/null && sudo apt-get -qq install -y ffmpeg espeak-ng >/dev/null
+      - run: bash live/operator/setup.sh
+      - run: |
+          echo '{"kind":"grid","desc":"the desk with seven monitors showing the island cameras","t0":0,"dur":1}' > /tmp/nowplaying.json
+          OP_VOICE="${{ inputs.voice }}" OP_THREADS=4 python3 live/operator/brain.py x --selftest 2>&1 | tee brain.log
+          mkdir -p out && cp /tmp/opspool/*.wav out/ && cp brain.log out/
+          cd out && git init -q -b brain-test && git config user.name bot && git config user.email a@b.c && git add -A && git commit -qm test && git push -q -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" brain-test

@@ -39,6 +39,8 @@ def pick(cat):
     return P(c["path"]), c.get("dur", 10)
 
 
+DESC = {"d": "the island cameras"}
+INFO = {}
 OPS = {"recent": [], "last_t": -999, "after_prog": False, "late_hr": None}
 def choose_op(spec, kind, anomaly, t, t_air, dur):
     """OPERATÖR (yorgun bekçi sesi): duruma göre replik seçer → (yol, süre, başlangıç sn) ya da None."""
@@ -53,6 +55,7 @@ def choose_op(spec, kind, anomaly, t, t_air, dur):
     elif anomaly and random.random() < 0.5: cat, at = "anomaly", dur * 0.72
     elif kind == "zap" and random.random() < 0.5: cat, at = "zap", 0.6
     elif hr == 3 and OPS["late_hr"] != int(t_air // 3600): cat = "late"; OPS["late_hr"] = int(t_air // 3600)
+    elif os.environ.get("OP_BRAIN") == "1": cat = None   # canlı beyin varken boş-zaman konuşmalarını o yapar
     elif t - OPS["last_t"] > 70 and random.random() < 0.45: cat = "lonely" if random.random() < 0.15 else "idle"
     OPS["after_prog"] = kind == "program"
     if not cat or not L.get(cat): return None
@@ -102,6 +105,7 @@ def audio_args(dur, events):
 
 
 def shot_grid(dur, t_air, anomaly):
+    DESC["d"] = "the desk with seven monitors showing the island cameras"
     D = LIB["desk"]; bg = P(D["image"]); boxes = list(D["boxes"])
     feeds = [cam_feed(i + 1, t_air, dur) for i in range(len(boxes))]
     if anomaly:
@@ -151,6 +155,7 @@ def shot_single(dur, t_air, anomaly):
     else: p, d, ss = cam_feed(cam, t_air, dur)
     args = inp(p, d, dur, ss=ss)
     lab = cam_label(cam)
+    DESC["d"] = f"camera {cam}, {lab.lower()}" + (", something is wrong on it" if anomaly else ", quiet")
     dist = FORCE.get("dist") or (random.choice(["12.8", "10.4", "08.1", "06.3", "04.2"]) if anomaly else f"{random.uniform(14, 30):.1f}")
     fx, note = "", ""
     if anomaly:
@@ -170,6 +175,7 @@ def shot_room(dur, t_air, anomaly):
     else: p, d = pick("room_anomaly" if anomaly and LIB["clips"].get("room_anomaly") else "room")
     args = inp(p, d, dur, ss=0.0 if FORCE.get("clip") else None)
     b = os.path.basename(p)
+    DESC["d"] = "camera seven, the observer room, the operator's own room" + (" — there is someone in it" if anomaly else "")
     lab = "" if b.startswith(("left_", "back_")) else ("CAM 08  ·  CORRIDOR DOOR" if b.startswith("cam08") else "CAM 07  ·  OBSERVER ROOM")
     note = FORCE.get("note", "")
     fc = [f"[0:v]fps={FPS},scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},setsar=1,hue=s=0,eq=contrast=1.15,{VHS},"
@@ -183,6 +189,7 @@ PROG = {"i": 0}
 def shot_program(dur, t_air, anomaly):
     """YAYIN: masadaki ekrana 'INCOMING TRANSMISSION' düşer → yaklaşılır → bizim ürettiğimiz video kendi sesiyle tam ekran (CRT) → parazitle geri dönülür."""
     pr = FORCE["prog"]; T1 = 3.0
+    DESC["d"] = f"a broadcast on the S09 NETWORK channel called {pr['title']}, ending with the line: {pr.get('hook', '')}"
     D = LIB["desk"]; x, y, w, h = D["boxes"][1]; sx, sy = W / D["w"], H / D["h"]
     cx, cy = (x + w / 2) * sx, (y + h / 2) * sy; zmax = min(W / (w * sx), H / (h * sy)) * 0.95
     args = ["-loop", "1", "-t", f"{T1:.2f}", "-i", P(D["image"]), "-t", f"{dur - T1:.2f}", "-i", P(pr["path"])]
@@ -200,6 +207,7 @@ def shot_program(dur, t_air, anomaly):
 
 def shot_zap(dur, t_air, anomaly):
     """KANAL KAYMASI: hızlı zapping (karlı geçişlerle 4-6 kanal), sonunda bir kanalda kalınır — tam ekran dev klip."""
+    DESC["d"] = "someone flipping through TV channels, landing on an old film"
     pool = [c for c in ("archive", "anomaly", "urban", "interior", "coast", "forest", "park") if LIB["clips"].get(c)]
     n = random.randint(4, 6); zs = [random.uniform(0.6, 1.4) for _ in range(n)]; last = max(4.0, dur - sum(zs) - 0.25 * n)
     args, fc, parts = [], [], []
@@ -220,6 +228,7 @@ def shot_zap(dur, t_air, anomaly):
 def shot_split(dur, t_air, anomaly):
     """KARŞILAŞTIRMA: aynı kamera, iki zaman — sol 'şimdi', sağ 'dün'; anomalide sağda fazladan biri belirir."""
     cam = random.randint(1, 6); p, d, ss = cam_feed(cam, t_air, dur)
+    DESC["d"] = f"a split screen comparing camera {cam} now and 24 hours ago"
     args = inp(p, d, dur, ss=ss)
     q, dq = pick("anomaly") if anomaly else (p, d); args += inp(q, dq, dur, ss=None if anomaly else max(0.0, (ss or 0) + 3))
     hw = W // 2
@@ -262,6 +271,7 @@ def shot_focus(dur, t_air, anomaly):
 
 
 def shot_dvr(dur, t_air, anomaly):
+    DESC["d"] = "the multi-camera DVR screen with nine cameras, some with no signal"
     """Güvenlik kayıt cihazı: tek büyük ekranda 3x3 kamera ızgarası, bazıları kapalı (NO SIGNAL).
     Yarısında bir hücreye yaklaşılır; kapalı hücreye gidilirse karlı ekran + garip ses (anomali)."""
     cw, ch = W // 3, H // 3
@@ -365,6 +375,7 @@ def render(i, t, dur, spec=None):
     cmd = ["ffmpeg", "-loglevel", "error", "-y", *args, "-filter_complex", ";".join(fc), "-map", "[v]", "-map", "[a]",
            "-t", f"{dur:.2f}", "-output_ts_offset", f"{t:.3f}", *ENC, "pipe:1"]
     print(f"[{i}] {spec.get('phase', '')} {kind}{' ANOMALY' if anomaly else ''} {dur:.0f}s @ET {datetime.datetime.fromtimestamp(t_air, ET):%H:%M:%S}", file=sys.stderr, flush=True)
+    INFO.clear(); INFO.update(kind=kind, dur=dur, desc=DESC["d"], op_at=op[2] if op else None, op_dur=op[1] if op else 0)
     try:   # bekçi: takılan bir render yayını aç bırakmasın
         return subprocess.run(cmd, capture_output=True, env={**os.environ, "TZ": "America/New_York"}, timeout=max(45, dur * 2.5))
     except subprocess.TimeoutExpired:
@@ -423,8 +434,11 @@ def main():
     out = open(OUT, "wb", buffering=0); Q = queue.Queue(maxsize=4)
     def writer():
         while True:
-            b = Q.get()
-            if b is None: return
+            it = Q.get()
+            if it is None: return
+            b, info = it
+            try: json.dump({**info, "t0": time.time()}, open("/tmp/nowplaying.json", "w"))
+            except Exception: pass
             out.write(b)
     th = threading.Thread(target=writer, daemon=True); th.start()
     t, i = 0.0, 0
@@ -436,9 +450,9 @@ def main():
             print("HATA", r.stderr.decode()[-800:], file=sys.stderr, flush=True)
             if Q.qsize() == 0:   # kuyruk boşsa güvenli dolgu: basit masa çekimi, yayın asla durmasın
                 r = render(i, t, min(dur, 20), {"kind": "grid", "anomaly": False, "phase": "fill"})
-                if r.returncode == 0 and r.stdout: Q.put(r.stdout); t += min(dur, 20); i += 1
+                if r.returncode == 0 and r.stdout: Q.put((r.stdout, dict(INFO))); t += min(dur, 20); i += 1
             continue
-        Q.put(r.stdout); t += dur; i += 1
+        Q.put((r.stdout, dict(INFO))); t += dur; i += 1
     Q.put(None); th.join()
 
 
