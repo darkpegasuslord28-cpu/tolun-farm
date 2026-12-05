@@ -39,6 +39,7 @@ def pick(cat):
     return P(c["path"]), c.get("dur", 10)
 
 
+MUS = {}    # süren müzik parçası (yol, konum)
 LAST = []   # son grid/dvr çekiminde her kutunun (yol, süre, ss)
 def inp(path, dur, need, ss=None):   # klipten rastgele bir pencere
     if ss is None: ss = max(0.0, random.uniform(0, max(0.0, dur - need - 0.5)))
@@ -209,12 +210,20 @@ def render(i, t, dur):
     mus = LIB["audio"].get("music", {})
     hr = datetime.datetime.fromtimestamp(t_air, ET).hour
     mood = "dread" if 2 <= hr <= 4 and mus.get("dread") else ("night" if (hr >= 22 or hr <= 5) and mus.get("night") else "calm")
-    if mus.get(mood) and random.random() < 0.85:   # müzik katmanı (saate göre ruh hali)
+    if mus.get(mood):   # TEK sürekli müzik: parça çekimler arasında kaldığı yerden devam eder, bitince ya da saat değişince yenisi
+        if MUS.get("mood") != mood or MUS.get("pos", 0) + dur > MUS.get("len", 0) - 1:
+            pool = [m for m in mus[mood] if m not in MUS.setdefault("recent", [])] or mus[mood]
+            m = random.choice(pool); MUS["recent"] = (MUS["recent"] + [m])[-max(3, len(mus[mood]) // 2):]
+            ln = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", P(m)], capture_output=True, text=True).stdout.strip() or 60)
+            MUS.update(mood=mood, path=m, pos=0.0, len=ln, fresh=True)
         mi = len([x for x in args if x == "-i"])
-        args += ["-stream_loop", "-1", "-i", P(random.choice(mus[mood]))]; so = random.uniform(0, 30)
+        args += ["-i", P(MUS["path"])]
         mv = {"calm": 0.22, "night": 0.28, "dread": 0.32}[mood] * (0.4 if anomaly else 1)
-        fc.append(f"[{mi}:a]atrim=start={so:.1f}:duration={dur:.2f},asetpts=PTS-STARTPTS,aformat=sample_rates=44100:channel_layouts=stereo,volume={mv:.2f},afade=t=in:d=2[m]"); mix += "[m]"; n += 1
-    fc.append(f"{mix}amix=inputs={n}:duration=first:normalize=0,afade=t=in:d=0.3,afade=t=out:st={dur-0.3:.2f}:d=0.3[a]")
+        fin = "afade=t=in:d=3," if MUS.pop("fresh", False) else ""
+        fc.append(f"[{mi}:a]atrim=start={MUS['pos']:.3f}:duration={dur:.3f},asetpts=PTS-STARTPTS,aformat=sample_rates=44100:channel_layouts=stereo,{fin}"
+                  f"volume={mv:.2f},apad[m]"); mix += "[m]"; n += 1
+        MUS["pos"] += dur
+    fc.append(f"{mix}amix=inputs={n}:duration=first:normalize=0,afade=t=in:d=0.04,afade=t=out:st={dur-0.04:.2f}:d=0.04[a]")
     cmd = ["ffmpeg", "-loglevel", "error", "-y", *args, "-filter_complex", ";".join(fc), "-map", "[v]", "-map", "[a]",
            "-t", f"{dur:.2f}", "-output_ts_offset", f"{t:.3f}", *ENC, "pipe:1"]
     print(f"[{i}] {kind}{' ANOMALY' if anomaly else ''} {dur:.0f}s @ET {datetime.datetime.fromtimestamp(t_air, ET):%H:%M:%S}", file=sys.stderr, flush=True)
