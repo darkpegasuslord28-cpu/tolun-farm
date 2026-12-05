@@ -168,7 +168,7 @@ def crt(i, x, y, z, s=1.0, body=M_BEIGE):
     bpy.ops.mesh.primitive_plane_add(size=1, location=(x, y - D * 0.4 - 0.004, z + H / 2), rotation=(math.radians(90), 0, 0))
     p = bpy.context.object; p.name = f"crt{i}_screen"; p.scale = (W * 0.74, H * 0.66, 1); bpy.ops.object.transform_apply(scale=True)
     p.data.materials.append(screen_mat(i))
-    bpy.ops.object.light_add(type="AREA", location=(x, y - D * 0.4 - 0.03, z + H / 2), rotation=(math.radians(90), 0, 0))
+    bpy.ops.object.light_add(type="AREA", location=(x, y - D * 0.4 - 0.03, z + H / 2), rotation=(math.radians(-90), 0, 0))
     l = bpy.context.object; l.data.energy = 2.5 * s; l.data.size = W * 0.7; l.data.color = (0.6, 0.75, 0.85)
 
 MON = [(-1.3, DY + 0.05, 0.785, 1.0), (-0.45, DY + 0.05, 0.785, 1.05), (0.45, DY + 0.05, 0.785, 1.05), (1.3, DY + 0.05, 0.785, 1.0),
@@ -242,18 +242,7 @@ def cam(name, loc, target, lens=24):
     bpy.ops.object.camera_add(location=loc); c = bpy.context.object; c.name = name; c.data.lens = lens
     d = Vector(target) - Vector(loc); c.rotation_euler = d.to_track_quat("-Z", "Y").to_euler(); return c
 
-SHOTS = {
-    "pov_desk": cam("pov_desk", (0.05, DY - 1.45, 1.22), (0.0, RD / 2, 1.0), 24),
-    "pov_left": cam("pov_left", (0.0, DY - 1.0, 1.18), (-RW / 2, 0.5, 1.3), 22),
-    "cam07_back": cam("cam07_back", (-RW / 2 + 0.25, -RD / 2 + 0.25, RH - 0.15), (0.2, DY - 0.6, 0.8), 16),
-    "door_view": cam("door_view", (-0.6, DY - 1.2, 1.2), (1.66, -RD / 2, 1.05), 26),
-}
-only = os.environ.get("SHOTS")
-for n, c in SHOTS.items():
-    if only and n not in only.split(","): continue
-    for o in ("seat", "back", "post"): bpy.data.objects[o].hide_render = not n.startswith("cam07")
-    sc.camera = c; sc.render.filepath = os.path.join(OUT, n + ".png")
-    bpy.ops.render.render(write_still=True); print("OK", n, flush=True)
+exec(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "dress.py")).read(), {"OUT": OUT, "SAMPLES": SAMPLES})
 open(os.path.join(OUT, "CREDITS.txt"), "w").write("\n".join(sorted(set(CREDITS))) + "\n")
 try: bpy.ops.file.pack_all()
 except Exception as e: print("pack", e)
