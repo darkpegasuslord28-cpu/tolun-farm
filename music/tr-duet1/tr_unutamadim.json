@@ -1,0 +1,14 @@
+{
+ "id": "tr_unutamadim",
+ "title": "Unutamadım",
+ "caption": "emotional Turkish pop ballad, powerful female lead vocal, male vocal on second verse, piano and strings building to big chorus, modern production, heartbreak",
+ "lyrics": "[verse - female vocal]\nTelefonun ekranında adın\nsilemedim bir türlü\ngece yarısı yazdım sildim\nbu kalp hep seni gördü\n[chorus - female vocal]\nUnutamadım işte\nne yaptıysam olmadı\nşehir değişti, mevsim döndü\nbir sen gitmedin aklımdan\n[verse - male vocal]\nBen de sustum yıllarca\nbir şarkıda kaldı sesin\nşimdi radyoda çalınca\nyine sen, yine sen\n[chorus - female vocal]\nUnutamadım işte\nne yaptıysam olmadı\nşehir değişti, mevsim döndü\nbir sen gitmedin aklımdan",
+ "duration": 170,
+ "bpm": 80,
+ "keyscale": "B minor",
+ "seed": 1403,
+ "steps": 8,
+ "gen_seconds": 658,
+ "model": "ACE-Step 1.5 turbo (MIT)",
+ "credit": "Music generated with ACE-Step 1.5 (MIT License)"
+}
