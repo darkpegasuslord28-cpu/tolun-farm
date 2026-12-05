@@ -1,0 +1,16 @@
+{
+ "name": "s09-portraits1",
+ "model": "SG161222/RealVisXL_V5.0",
+ "style": "faded 1980s identification photograph, realistic photo, plain grey background, front facing, neutral expression, film grain, slightly overexposed, old print texture",
+ "negative": "cartoon, illustration, anime, cgi, text, letters, logo, watermark, smile, makeup, studio lighting, deformed",
+ "width": 768,
+ "height": 960,
+ "steps": 6,
+ "cfg": 1.5,
+ "shots": [
+  {"id": "elias_rowe", "prompt": "portrait of a tired man in his fifties wearing a yellow raincoat, short grey beard", "seed": 914},
+  {"id": "mara_hale", "prompt": "portrait of a woman in her forties, dark hair tied back, wearing a navy maintenance uniform", "seed": 921},
+  {"id": "tomas_ilves", "prompt": "portrait of a thin man in his thirties, pale, wearing a wool sweater, staring slightly past the camera", "seed": 927},
+  {"id": "ada_voss", "prompt": "portrait of a woman in her sixties with glasses, short white hair, archivist, serious", "seed": 933}
+ ]
+}
