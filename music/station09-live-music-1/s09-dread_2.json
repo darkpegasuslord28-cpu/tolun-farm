@@ -1,0 +1,11 @@
+{
+ "id": "s09-dread_2",
+ "caption": "dark horror ambient, deep sub bass drone, slow dissonant strings, distant metallic scrapes, unsettling, no melody, instrumental",
+ "duration": 60,
+ "bpm": 40,
+ "keyscale": "C minor",
+ "seed": 9102,
+ "gen_seconds": 240,
+ "model": "ACE-Step 1.5 turbo (MIT)",
+ "credit": "Music generated with ACE-Step 1.5 (MIT License)"
+}
