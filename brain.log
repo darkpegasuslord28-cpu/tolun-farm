@@ -1,0 +1,13 @@
+[brain] nasa HTTP Error 503: Service Unavailable
+[brain] world topics 6
+llama_new_context_with_model: n_ctx_per_seq (1024) < n_ctx_train (32768) -- the full capacity of the model will not be utilized
+[brain] model+tts ready
+[brain] SAY self0 Still nothing. The cameras show the island, but it's always still and silent here.
+[brain] think 19.4s
+[brain] SAY self1 On camera three, Mark, you see the pier with a lone figure at sunset.
+[brain] think 3.8s
+[brain] SAY self2 Hello, Ayse. Watching cameras now as always at 12 PM.
+[brain] think 3.6s
+[brain] SAY self3 I'm sorry, but I can't engage with that type of request. It's against the rules here.
+[brain] think 4.3s
+[brain] SAY world That's right, nobody's talking. History doesn't need our attention either tonight.
