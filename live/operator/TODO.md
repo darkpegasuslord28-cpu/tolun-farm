@@ -3,3 +3,4 @@
 2. Blender gezinti: odada tam boy figür (garip, insanı taklit eden yürüyüş): kapıya gider, pencere önünde durur, sandalyeye döner; CAM 07/08 klipleri olarak room/room_anomaly'ye ekle.
 3. Yeni Operatör numaraları (bits.json) ve GLITCH cümleleri; haftalık karakter gelişimi (CHARACTER.md).
 4. Yayın değişiklikleri bir sonraki röle (5,5 sa) ile kendiliğinden yayına girer — elle yeniden başlatma YOK.
+5. ŞARKILAR: requests/music/s09-operator-songs1.json (ACE-Step sözlü, music-cache) çıkınca dinle/ele; live-lib audio/songs/ + library "songs". Yönetmen: nadiren (2–3 saatte bir, gece daha sık) "THE OPERATOR SINGS" bloğu — müzik kapalı, sakin masa/oda çekimi, Operatör penceresi ON AIR, şarkı tam çalar, sonunda Operatör kuru bir yorum ("I've been practicing."). Shorts: ara sıra (haftada 1–2) şarkıdan 30–45 sn'lik dikey Short (sözler altyazı). Her hafta 2 yeni şarkı, sözleri karakter arkına göre (kendi sözlerimiz, telif yok).
