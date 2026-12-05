@@ -1,0 +1,4 @@
+ceiling_interior (Poly Haven, CC0)
+concrete_floor_worn_001 (Poly Haven, CC0)
+painted_plaster_wall (Poly Haven, CC0)
+rosewood_veneer1 (Poly Haven, CC0)
