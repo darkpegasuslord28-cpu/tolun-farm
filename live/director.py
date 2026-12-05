@@ -39,6 +39,25 @@ def pick(cat):
     return P(c["path"]), c.get("dur", 10)
 
 
+FORCE = {}  # hikâye adımı: belirli klip/kamera/mesafe/efekt
+CAMCAT = {1: "forest", 2: "park", 3: "coast", 4: "park", 5: "forest", 6: "coast", 7: "cam07", 8: "cam08", 9: "interior"}
+CAMNAME = {7: "OBSERVER ROOM", 8: "CORRIDOR DOOR", 9: "SERVICE TUNNEL"}
+CAMS = {}   # kamera → (klip, süre, başlangıç anı): her kamera AYNI yeri gösterir, zaman akar
+def cam_pool(k):
+    c = CAMCAT[k]
+    if c in ("cam07", "cam08"):
+        L = [x for x in LIB["clips"].get("room", []) if os.path.basename(x["path"]).startswith(c)]
+    else:
+        L = [x for x in LIB["clips"].get(c, []) if x.get("shift", 0) < 0.5] or LIB["clips"].get(c, [])
+    return L or [x for cc in LIB["feed_cats"] for x in LIB["clips"][cc]]
+def cam_assign(k, t_air):
+    used = {v[0] for v in CAMS.values()}; L = [x for x in cam_pool(k) if P(x["path"]) not in used] or cam_pool(k)
+    x = random.choice(L); CAMS[k] = (P(x["path"]), x.get("dur", 10), t_air)
+def cam_feed(k, t_air, need):
+    if k not in CAMS: cam_assign(k, t_air)
+    p, d, t0 = CAMS[k]
+    return p, d, (t_air - t0) % max(1.0, d - need - 0.2) if d > need + 0.5 else 0.0
+def cam_label(k): return LIB["cams"].get(str(k)) or CAMNAME.get(k, "PERIMETER")
 MUS = {}    # süren müzik parçası (yol, konum)
 LAST = []   # son grid/dvr çekiminde her kutunun (yol, süre, ss)
 def inp(path, dur, need, ss=None):   # klipten rastgele bir pencere
@@ -58,16 +77,16 @@ def audio_args(dur, events):
 
 def shot_grid(dur, t_air, anomaly):
     D = LIB["desk"]; bg = P(D["image"]); boxes = list(D["boxes"])
-    feeds = [pick(random.choice(LIB["feed_cats"])) for _ in boxes]
+    feeds = [cam_feed(i + 1, t_air, dur) for i in range(len(boxes))]
     if anomaly:
-        k = random.randrange(len(feeds)); feeds[k] = pick("anomaly")
-        alt = random.choice(D.get("alts", [None]) + [None])   # oda anomalisi: lamba söner / tüm ekranlar kararır
+        k = random.randrange(len(feeds)); feeds[k] = (*pick("anomaly"), None)
+        alt = next((a for a in D.get("alts", []) if a["image"] == FORCE.get("alt")), None) if FORCE.get("alt") else random.choice(D.get("alts", [None]) + [None])   # oda anomalisi: lamba söner / tüm ekranlar kararır
         if alt:
             bg = P(alt["image"])
             if alt.get("screens_off"): boxes, feeds = [boxes[k]], [feeds[k]]   # tek bir ekran kendi kendine açık kalır
     args = ["-loop", "1", "-t", f"{dur:.2f}", "-i", bg]
     LAST.clear()
-    for p, d in feeds: args += inp(p, d, dur)
+    for p, d, ss in feeds: args += inp(p, d, dur, ss=ss)
     fc = [f"[0]fps={FPS},scale={W}:{H},format=yuv420p,setsar=1[b0]"]
     sx, sy = W / D["w"], H / D["h"]
     for i, (x, y, w, h) in enumerate(boxes):
@@ -91,20 +110,26 @@ FX = {   # ad: (ffmpeg süzgeci, OSD satırı) — t: çekim içi zaman
  "TIME_SKIP":   ("null", "TIME DISCREPANCY  +7 MIN"),
  "WHITE_FLASH": ("eq=brightness=0.9:enable='between(t\\,{a}\\,{a}+0.12)'", "OVEREXPOSURE"),
  "SLOW":        ("setpts=1.6*PTS", "FRAME RATE DROP"),
+ "CHROMA":      ("rgbashift=rh=-8:bh=8:gv=3:enable='between(t\\,{a}\\,{b})'", "SIGNAL DESYNC"),
+ "STUTTER":     ("loop=loop=4:size=10:start={af}", "BUFFER REPEAT"),
+ "REDACTED":    ("drawbox=x=iw*0.38:y=ih*0.3:w=iw*0.22:h=ih*0.4:t=fill:c=black:enable='gte(t\\,{a})',drawtext=text='[REDACTED]':x=w*0.40:y=h*0.48:fontsize=22:fontcolor=white@0.7:enable='gte(t\\,{a})'", "CONTENT WITHHELD"),
+ "SHAKE":       ("crop=w=iw-24:h=ih-24:x='12+10*sin(t*37)*between(t\\,{a}\\,{b})':y='12+8*sin(t*29)*between(t\\,{a}\\,{b})',scale=1280:720", "MOUNT VIBRATION"),
+ "DIM":         ("eq=brightness='-0.35*between(t\\,{a}\\,{b})':eval=frame", "LOW LIGHT"),
  "ZOOM_IN":     ("zoompan=z='1+0.8*on/({dur}*{fps})':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d=1:s=1280x720:fps={fps}", "AUTO-TRACK ENGAGED"),
 }
 
 
 def shot_single(dur, t_air, anomaly):
-    cat = "anomaly" if anomaly else random.choice(LIB["feed_cats"])
-    p, d = pick(cat); cam = random.randint(1, 6)
-    args = inp(p, d, dur)
-    lab = LIB["cams"][str(cam)]
-    dist = random.choice(["12.8", "10.4", "08.1", "06.3", "04.2"]) if anomaly else f"{random.uniform(14, 30):.1f}"
+    cam = FORCE.get("cam") or random.randint(1, 6)
+    if anomaly or FORCE.get("cat"): p, d = pick(FORCE.get("cat") or "anomaly"); ss = None
+    else: p, d, ss = cam_feed(cam, t_air, dur)
+    args = inp(p, d, dur, ss=ss)
+    lab = cam_label(cam)
+    dist = FORCE.get("dist") or (random.choice(["12.8", "10.4", "08.1", "06.3", "04.2"]) if anomaly else f"{random.uniform(14, 30):.1f}")
     fx, note = "", ""
     if anomaly:
-        k = random.choice(list(FX)); a = round(random.uniform(dur * 0.3, dur * 0.55), 2); b = round(a + random.uniform(1.5, 4), 2)
-        fx = "," + FX[k][0].format(a=a, b=b, fps=FPS, dur=dur); note = FX[k][1]
+        k = FORCE.get("fx") or random.choice(list(FX)); a = round(random.uniform(dur * 0.3, dur * 0.55), 2); b = round(a + random.uniform(1.5, 4), 2)
+        fx = "," + FX[k][0].format(a=a, b=b, af=int(a * FPS), fps=FPS, dur=dur); note = FX[k][1]
         if k == "WRONG_LABEL": lab = "OBSERVER ROOM"; cam = 7
         print(f"   anomali: {k}", file=sys.stderr, flush=True)
     fc = [f"[0:v]fps={FPS},scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},setsar=1,hue=s=0.15,eq=contrast=1.2{fx},"
@@ -115,10 +140,16 @@ def shot_single(dur, t_air, anomaly):
 
 
 def shot_room(dur, t_air, anomaly):
-    p, d = pick("room_anomaly" if anomaly and LIB["clips"].get("room_anomaly") else "room")
-    args = inp(p, d, dur)
-    fc = [f"[0:v]fps={FPS},scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},setsar=1,hue=s=0,eq=contrast=1.15,"
-          f"{VHS},drawtext=text='CAM 07  ·  OBSERVER ROOM':x=28:y=24:{F},{clock(t_air)}[v]"]
+    if FORCE.get("clip") and os.path.exists(P(FORCE["clip"])): p, d = P(FORCE["clip"]), 16.0
+    else: p, d = pick("room_anomaly" if anomaly and LIB["clips"].get("room_anomaly") else "room")
+    args = inp(p, d, dur, ss=0.0 if FORCE.get("clip") else None)
+    b = os.path.basename(p)
+    lab = "" if b.startswith(("left_", "back_")) else ("CAM 08  ·  CORRIDOR DOOR" if b.startswith("cam08") else "CAM 07  ·  OBSERVER ROOM")
+    note = FORCE.get("note", "")
+    fc = [f"[0:v]fps={FPS},scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},setsar=1,hue=s=0,eq=contrast=1.15,{VHS},"
+          + (f"drawtext=text='{lab}':x=28:y=24:{F}," if lab else "")
+          + (f"drawtext=text='{note}':x=28:y=56:{F.replace('white@0.85','0xff5050')}:enable='gte(t,{dur*0.4:.1f})'," if note else "")
+          + f"{clock(t_air)}[v]"]
     return args, fc, 1
 
 
@@ -137,14 +168,14 @@ def shot_focus(dur, t_air, anomaly):
     p, d, ss0 = LAST[k]   # yaklaşılan ekrandaki AYNI görüntü, kaldığı yerden devam
     need = dur - T1
     args += inp(p, d, need, ss=ss0 + T1); vi = nv
-    cam = random.randint(1, 6)
+    cam = k + 1
     full = (f"[{vi}:v]fps={FPS},scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},setsar=1,hue=s=0.1,eq=contrast=1.25")
     if anomaly:   # yavaş tekrar: ilk yarı normal, ikinci yarı x0.5 ve donup yakınlaşma
         full += (f",split[n][r];[r]setpts=2*PTS,trim=0:{need/2:.2f},setpts=PTS-STARTPTS,"
                  f"zoompan=z='1+0.6*on/{need*FPS/2:.0f}':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d=1:s={W}x{H}:fps={FPS},"
                  f"drawtext=text='REPLAY  x0.5':x=w-tw-28:y=24:{F.replace('white@0.85','0xff5050')}[rr];"
                  f"[n]trim=0:{need/2:.2f},setpts=PTS-STARTPTS[nn];[nn][rr]concat=n=2:v=1:a=0")
-    full += (f",{VHS},drawtext=text='CAM {cam:02d}  ·  {LIB['cams'][str(cam)]}':x=28:y=24:{F},"
+    full += (f",{VHS},drawtext=text='CAM {cam:02d}  ·  {cam_label(cam)}':x=28:y=24:{F},"
              f"setpts=PTS+{T1}/TB,format=yuva420p,fade=t=in:st={T1}:d=0.35:alpha=1[fz]")
     fc.append(full)
     fc.append(f"[gz][fz]overlay=0:0:eof_action=pass,noise=alls=40:allf=t:enable='between(t,{T1-0.2},{T1+0.3})',{clock(t_air)}[v]")
@@ -166,9 +197,9 @@ def shot_dvr(dur, t_air, anomaly):
             else:
                 fc.append(f"[{i}:v]noise=alls=60:allf=t,hue=s=0,drawtext=text='NO SIGNAL':x=(w-tw)/2:y=(h-th)/2:{F},setsar=1[c{i}]")
         else:
-            p, d = pick(random.choice(LIB["feed_cats"])); args += inp(p, d, dur)
+            p, d, ss = cam_feed(i + 1, t_air, dur); args += inp(p, d, dur, ss=ss)
             fc.append(f"[{i}:v]fps={FPS},scale={cw}:{ch}:force_original_aspect_ratio=increase,crop={cw}:{ch},setsar=1,hue=s=0.1,eq=contrast=1.2:brightness=0.04[c{i}]")
-        fc[-1] = fc[-1].replace(f"[c{i}]", f",drawtext=text='CAM {i+1:02d}':x=8:y=6:fontsize=16:fontcolor=white@0.85:fontfile=/usr/share/fonts/truetype/dejavu/DejaVuSansMono.ttf[c{i}]")
+        fc[-1] = fc[-1].replace(f"[c{i}]", f",drawtext=text='CAM {i+1:02d} {cam_label(i+1)}':x=8:y=6:fontsize=14:fontcolor=white@0.85:fontfile=/usr/share/fonts/truetype/dejavu/DejaVuSansMono.ttf[c{i}]")
     if ghost is not None:
         ap, ad = pick("anomaly"); gi = 9; args += inp(ap, ad, dur); LAST.pop()
         fc.append(f"[{gi}:v]fps={FPS},scale={cw}:{ch}:force_original_aspect_ratio=increase,crop={cw}:{ch},hue=s=0,eq=contrast=1.6,format=gbrp[g]")
@@ -184,13 +215,16 @@ def shot_dvr(dur, t_air, anomaly):
     return args, fc, len([a for a in args if a == "-i"])
 
 
-def render(i, t, dur):
+def render(i, t, dur, spec=None):
+    spec = spec or {}; FORCE.clear(); FORCE.update(spec)
+    if CAMS and random.random() < 0.08: cam_assign(random.choice([1, 2, 3, 4, 5, 6, 9]), EPOCH + t)
     t_air = EPOCH + t
-    anomaly = random.random() < danger(t_air)
+    anomaly = spec["anomaly"] if "anomaly" in spec else random.random() < danger(t_air) * spec.get("pmul", 1.0)
     r = random.random()
     nroom = len(LIB["clips"].get("room", []))
     proom = min(0.15, 0.03 * nroom)
     kind = "room" if (anomaly and r < proom * 1.5) or r < proom * 0.5 else ("dvr" if r < 0.35 else ("focus" if r < 0.65 else ("single" if r < 0.8 else "grid")))
+    kind = spec.get("kind", kind)
     args, fc, nv = {"grid": shot_grid, "single": shot_single, "room": shot_room, "focus": shot_focus, "dvr": shot_dvr}[kind](dur, t_air, anomaly)
     a, bed, _ = audio_args(dur, [])
     args += a
@@ -199,7 +233,8 @@ def render(i, t, dur):
     fc.append(f"[{ai[0]}:a]aformat=sample_rates=44100:channel_layouts=stereo,volume={vol_hum}:eval=frame[h]")
     fc.append(f"[{ai[1]}:a]aformat=sample_rates=44100:channel_layouts=stereo,volume=0.35,lowpass=f=4000[s]")
     mix = "[h][s]"; n = 2
-    if (anomaly or random.random() < 0.3) and LIB["audio"].get("event"):   # sakin anlarda da uzak, kısık olaylar
+    music = spec.get("music", "normal")
+    if music != "off" and (anomaly or random.random() < 0.3) and LIB["audio"].get("event"):   # sakin anlarda da uzak, kısık olaylar
         args += ["-i", P(random.choice(LIB["audio"]["event"]))]
         dl = int(dur * (0.55 if anomaly else random.uniform(0.15, 0.8)) * 1000)
         fc.append(f"[{nv+2}:a]aformat=sample_rates=44100:channel_layouts=stereo,volume={1.2 if anomaly else 0.3},{"" if anomaly else "lowpass=f=1800,aecho=0.8:0.7:300:0.4,"}adelay={dl}|{dl},apad[e]"); mix += "[e]"; n = 3
@@ -210,7 +245,7 @@ def render(i, t, dur):
     mus = LIB["audio"].get("music", {})
     hr = datetime.datetime.fromtimestamp(t_air, ET).hour
     mood = "dread" if 2 <= hr <= 4 and mus.get("dread") else ("night" if (hr >= 22 or hr <= 5) and mus.get("night") else "calm")
-    if mus.get(mood):   # TEK sürekli müzik: parça çekimler arasında kaldığı yerden devam eder, bitince ya da saat değişince yenisi
+    if mus.get(mood) and music != "off":   # TEK sürekli müzik: parça çekimler arasında kaldığı yerden devam eder, bitince ya da saat değişince yenisi
         if MUS.get("mood") != mood or MUS.get("pos", 0) + dur > MUS.get("len", 0) - 1:
             pool = [m for m in mus[mood] if m not in MUS.setdefault("recent", [])] or mus[mood]
             m = random.choice(pool); MUS["recent"] = (MUS["recent"] + [m])[-max(3, len(mus[mood]) // 2):]
@@ -218,7 +253,7 @@ def render(i, t, dur):
             MUS.update(mood=mood, path=m, pos=0.0, len=ln, fresh=True)
         mi = len([x for x in args if x == "-i"])
         args += ["-i", P(MUS["path"])]
-        mv = {"calm": 0.22, "night": 0.28, "dread": 0.32}[mood] * (0.4 if anomaly else 1)
+        mv = {"calm": 0.22, "night": 0.28, "dread": 0.32}[mood] * (0.4 if anomaly else 1) * (0.5 if music == "low" else 1)
         fin = "afade=t=in:d=3," if MUS.pop("fresh", False) else ""
         fc.append(f"[{mi}:a]atrim=start={MUS['pos']:.3f}:duration={dur:.3f},asetpts=PTS-STARTPTS,aformat=sample_rates=44100:channel_layouts=stereo,{fin}"
                   f"volume={mv:.2f},apad[m]"); mix += "[m]"; n += 1
@@ -226,16 +261,53 @@ def render(i, t, dur):
     fc.append(f"{mix}amix=inputs={n}:duration=first:normalize=0,afade=t=in:d=0.04,afade=t=out:st={dur-0.04:.2f}:d=0.04[a]")
     cmd = ["ffmpeg", "-loglevel", "error", "-y", *args, "-filter_complex", ";".join(fc), "-map", "[v]", "-map", "[a]",
            "-t", f"{dur:.2f}", "-output_ts_offset", f"{t:.3f}", *ENC, "pipe:1"]
-    print(f"[{i}] {kind}{' ANOMALY' if anomaly else ''} {dur:.0f}s @ET {datetime.datetime.fromtimestamp(t_air, ET):%H:%M:%S}", file=sys.stderr, flush=True)
+    print(f"[{i}] {spec.get('phase', '')} {kind}{' ANOMALY' if anomaly else ''} {dur:.0f}s @ET {datetime.datetime.fromtimestamp(t_air, ET):%H:%M:%S}", file=sys.stderr, flush=True)
     return subprocess.run(cmd, capture_output=True, env={**os.environ, "TZ": "America/New_York"})
+
+
+STORIES = [   # kendi kurguladığımız olay dizileri: aynı oda, aynı kameralar, mesafe gerçekten azalır
+ ("APPROACH", [{"kind": "single", "anomaly": False, "cam": 5, "dist": "21.4", "cat": "forest"},
+               {"kind": "single", "anomaly": True, "cam": 5, "dist": "11.7", "fx": "GHOST"},
+               {"kind": "grid", "anomaly": True},
+               {"kind": "single", "anomaly": True, "cam": 5, "dist": "03.2", "fx": "NO_SIGNAL"},
+               {"kind": "room", "clip": "room3d/back_door_figure.mp4", "note": "DOOR SENSOR  OPEN"}]),
+ ("SEATED", [{"kind": "room", "clip": "room3d/cam07_base.mp4"},
+             {"kind": "grid", "anomaly": False},
+             {"kind": "room", "clip": "room3d/cam07_sitting.mp4", "note": "OBSERVER STATUS  SEATED"},
+             {"kind": "grid", "anomaly": True, "alt": "desk_dark.png"},
+             {"kind": "room", "clip": "room3d/cam07_two.mp4", "note": "PERSONNEL PRESENT  2"}]),
+ ("WINDOW", [{"kind": "room", "clip": "room3d/left_window.mp4"},
+             {"kind": "dvr", "anomaly": True},
+             {"kind": "room", "clip": "room3d/left_window_figure.mp4"},
+             {"kind": "grid", "anomaly": True, "alt": "desk_lampoff.png"}]),
+ ("CORRIDOR", [{"kind": "room", "clip": "room3d/cam08_base.mp4"},
+               {"kind": "single", "anomaly": True, "fx": "STUTTER"},
+               {"kind": "room", "clip": "room3d/cam07_door_anim.mp4", "note": "DOOR SENSOR  OPEN"},
+               {"kind": "room", "clip": "room3d/cam08_figure.mp4"},
+               {"kind": "room", "clip": "room3d/cam07_dark.mp4", "note": "POWER LOSS"}]),
+]
+
+
+def plan():
+    """Akış: SAKİN (uzun, nefes alan) → TEDİRGİN (kısa çekim, kısık müzik) → OLAY (kurgulu dizi) → SESSİZLİK (müzik yok) → ..."""
+    last = None
+    while True:
+        for _ in range(random.randint(10, 18)): yield random.uniform(28, 45), {"phase": "calm", "pmul": 0.25}
+        for _ in range(random.randint(4, 8)): yield random.uniform(15, 26), {"phase": "unease", "pmul": 0.9, "music": "low"}
+        name, steps = random.choice([x for x in STORIES if x[0] != last]); last = name
+        for st in steps:
+            if st.get("clip") and not os.path.exists(P(st["clip"])): continue
+            yield random.uniform(12, 20), {"phase": "story:" + name, "music": "low", **st}
+        yield random.uniform(45, 80), {"phase": "silence", "music": "off", "anomaly": False, "kind": random.choice(["grid", "room"])}
 
 
 def main():
     out = open(OUT, "wb", buffering=0)
     t, i = 0.0, 0
-    while t < TOTAL:
-        dur = min(random.uniform(20, 40), TOTAL - t)
-        r = render(i, t, dur)
+    for d, spec in plan():
+        if t >= TOTAL: break
+        dur = min(d, TOTAL - t)
+        r = render(i, t, dur, spec)
         if r.returncode or not r.stdout:
             print("HATA", r.stderr.decode()[-800:], file=sys.stderr, flush=True); time.sleep(1); continue
         out.write(r.stdout); t += dur; i += 1

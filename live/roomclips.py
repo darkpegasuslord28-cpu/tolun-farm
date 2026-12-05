@@ -17,7 +17,7 @@ C = J["clips"]
 C["room"] = []; C["room_anomaly"] = []          # oda artık tek kaynak: Blender sahnesi (tutarlılık)
 def add(cat, rel, dur): C[cat].append({"path": rel, "dur": float(dur)})
 
-NORMAL = ["cam07_base", "cam07_lampoff", "cam07_empty_turned", "cam08_base", "cam08_open"]
+NORMAL = ["left_window", "back_door", "cam07_base", "cam07_lampoff", "cam07_empty_turned", "cam08_base", "cam08_open"]
 ANOM = ["cam07_sitting", "cam07_two", "cam07_door", "cam07_dark", "cam08_figure", "back_door_figure", "left_window_figure", "back_door_open"]
 for n in NORMAL + ANOM:
     png = os.path.join(SRC, n + ".png")
