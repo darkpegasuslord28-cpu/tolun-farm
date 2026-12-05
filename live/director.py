@@ -325,7 +325,15 @@ def plan():
 
 
 def main():
-    out = open(OUT, "wb", buffering=0)
+    """Üretici önde koşar: parçalar kuyruğa (en fazla 4), yazıcı iş parçacığı gerçek zamanlı tüketen boruya yazar → yayın aç kalmaz."""
+    import queue, threading
+    out = open(OUT, "wb", buffering=0); Q = queue.Queue(maxsize=4)
+    def writer():
+        while True:
+            b = Q.get()
+            if b is None: return
+            out.write(b)
+    th = threading.Thread(target=writer, daemon=True); th.start()
     t, i = 0.0, 0
     for d, spec in plan():
         if t >= TOTAL: break
@@ -333,7 +341,8 @@ def main():
         r = render(i, t, dur, spec)
         if r.returncode or not r.stdout:
             print("HATA", r.stderr.decode()[-800:], file=sys.stderr, flush=True); time.sleep(1); continue
-        out.write(r.stdout); t += dur; i += 1
+        Q.put(r.stdout); t += dur; i += 1
+    Q.put(None); th.join()
 
 
 if __name__ == "__main__":

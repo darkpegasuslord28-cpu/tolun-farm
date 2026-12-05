@@ -37,6 +37,6 @@ jobs:
           done
           tail -20 director.log
       - name: Röle
-        if: ${{ always() && inputs.relay == 'true' }}
+        if: ${{ success() && inputs.relay == 'true' }}
         env: {GH_TOKEN: "${{ github.token }}"}
         run: gh workflow run live.yml -R "${{ github.repository }}" -f hours="${{ inputs.hours }}" -f relay=true
