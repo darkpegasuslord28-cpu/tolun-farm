@@ -1,0 +1,11 @@
+{
+ "id": "s09-pulse_b2_1",
+ "caption": "slow heartbeat sub pulse, dark analog synth, night surveillance ambience, minimal, cold, instrumental",
+ "duration": 60,
+ "bpm": 55,
+ "keyscale": "F minor",
+ "seed": 11113,
+ "gen_seconds": 248,
+ "model": "ACE-Step 1.5 turbo (MIT)",
+ "credit": "Music generated with ACE-Step 1.5 (MIT License)"
+}
