@@ -45,7 +45,7 @@ sc.cycles.use_denoising = True; sc.cycles.max_bounces = 6
 sc.render.resolution_x, sc.render.resolution_y = 1280, 720
 try: sc.view_settings.view_transform = "AgX"; sc.view_settings.look = "AgX - Medium High Contrast"
 except Exception: sc.view_settings.view_transform = "Filmic"
-sc.view_settings.exposure = 0.4
+sc.view_settings.exposure = 0.0
 w = bpy.data.worlds.new("w"); sc.world = w; w.use_nodes = True
 w.node_tree.nodes["Background"].inputs[0].default_value = (0.004, 0.006, 0.01, 1); w.node_tree.nodes["Background"].inputs[1].default_value = 0.3
 
@@ -95,7 +95,7 @@ M_FLOOR = pbr("floor", T_FLOOR, 0.5, (0.5, 0.48, 0.45, 1))
 M_WOOD = pbr("wood", T_WOOD, 1.2, (0.55, 0.42, 0.3, 1), 1.1)
 M_CEIL = pbr("ceil", T_CEIL, 0.8, (0.6, 0.6, 0.6, 1))
 M_PLAS = flat("plastic", (0.16, 0.15, 0.13, 1), 0.55)
-M_BEIGE = flat("beige", (0.42, 0.38, 0.3, 1), 0.5)
+M_BEIGE = flat("beige", (0.2, 0.18, 0.14, 1), 0.55)
 M_METAL = flat("metal", (0.25, 0.25, 0.25, 1), 0.35, 0.8)
 
 def box(name, loc, size, mat, bevel=0.0):
@@ -150,7 +150,7 @@ SCR = sorted(f for f in os.listdir(os.environ.get("SCREENS", "/tmp/screens")) if
 def screen_mat(i):
     m = bpy.data.materials.new(f"scr{i}"); m.use_nodes = True; N, Lk = m.node_tree.nodes, m.node_tree.links
     N.remove(N["Principled BSDF"]); out = N["Material Output"]
-    em = N.new("ShaderNodeEmission"); em.inputs["Strength"].default_value = 2.2
+    em = N.new("ShaderNodeEmission"); em.inputs["Strength"].default_value = 0.45
     if SCR:
         t = N.new("ShaderNodeTexImage"); t.image = bpy.data.images.load(os.path.join(os.environ.get("SCREENS", "/tmp/screens"), SCR[i % len(SCR)]))
         hsv = N.new("ShaderNodeHueSaturation"); hsv.inputs["Saturation"].default_value = 0.35
@@ -169,7 +169,7 @@ def crt(i, x, y, z, s=1.0, body=M_BEIGE):
     p = bpy.context.object; p.name = f"crt{i}_screen"; p.scale = (W * 0.74, H * 0.66, 1); bpy.ops.object.transform_apply(scale=True)
     p.data.materials.append(screen_mat(i))
     bpy.ops.object.light_add(type="AREA", location=(x, y - D * 0.4 - 0.03, z + H / 2), rotation=(math.radians(90), 0, 0))
-    l = bpy.context.object; l.data.energy = 6 * s; l.data.size = W * 0.7; l.data.color = (0.6, 0.75, 0.85)
+    l = bpy.context.object; l.data.energy = 2.5 * s; l.data.size = W * 0.7; l.data.color = (0.6, 0.75, 0.85)
 
 MON = [(-1.3, DY + 0.05, 0.785, 1.0), (-0.45, DY + 0.05, 0.785, 1.05), (0.45, DY + 0.05, 0.785, 1.05), (1.3, DY + 0.05, 0.785, 1.0),
        (-0.9, RD / 2 - 0.25, 1.265, 0.8), (0.0, RD / 2 - 0.25, 1.265, 0.8), (0.9, RD / 2 - 0.25, 1.265, 0.8)]
@@ -178,7 +178,7 @@ for i, (x, y, z, s) in enumerate(MON):
 
 # klavye, kâğıt, kahve, telefon, masa lambası
 for x in (-0.45, 0.45): box(f"kb{x}", (x, DY - 0.28, 0.795), (0.44, 0.15, 0.025), M_BEIGE, 0.005)
-paper = flat("paper", (0.75, 0.73, 0.66, 1), 0.8)
+paper = flat("paper", (0.38, 0.36, 0.31, 1), 0.85)
 for k in range(5):
     o = box(f"paper{k}", (random.uniform(-1.6, 1.6), DY - 0.25 + random.uniform(-0.05, 0.08), 0.787 + k * 0.001), (0.21, 0.297, 0.001), paper); o.rotation_euler.z = random.uniform(-0.5, 0.5)
 bpy.ops.mesh.primitive_cylinder_add(radius=0.04, depth=0.1, location=(1.0, DY - 0.2, 0.835)); bpy.context.object.data.materials.append(flat("mug", (0.5, 0.48, 0.44, 1), 0.3))
@@ -196,11 +196,41 @@ box("post", (CH[0], CH[1], 0.25), (0.05, 0.05, 0.42), M_METAL)
 
 # tavan floresanı (kapalı) + dosya dolabı + panolar
 box("fluo", (0, 0.2, RH - 0.04), (1.2, 0.25, 0.06), flat("fluo", (0.7, 0.7, 0.68, 1), 0.4))
-box("cabinet", (RW / 2 - 0.3, -0.6, 0.65), (0.5, 0.6, 1.3), flat("cabm", (0.32, 0.34, 0.3, 1), 0.45, 0.6), 0.01)
+box("cabinet", (RW / 2 - 0.3, 0.2, 0.65), (0.5, 0.6, 1.3), flat("cabm", (0.32, 0.34, 0.3, 1), 0.45, 0.6), 0.01)
 board = flat("cork", (0.4, 0.3, 0.2, 1), 0.9)
-box("board", (RW / 2 - 0.01, 0.9, 1.55), (0.02, 1.0, 0.7), board)
+box("board", (RW / 2 - 0.01, 1.2, 1.55), (0.02, 1.0, 0.7), board)
 for k in range(6):
-    o = box(f"note{k}", (RW / 2 - 0.025, 0.9 + random.uniform(-0.4, 0.4), 1.55 + random.uniform(-0.25, 0.25)), (0.005, 0.15, 0.2), paper); o.rotation_euler.x = random.uniform(-0.2, 0.2)
+    o = box(f"note{k}", (RW / 2 - 0.025, 1.2 + random.uniform(-0.4, 0.4), 1.55 + random.uniform(-0.25, 0.25)), (0.005, 0.15, 0.2), paper); o.rotation_euler.x = random.uniform(-0.2, 0.2)
+
+def model(want, loc, rotz=0.0, height=None, avoid=()):
+    try:
+        mid = pick("models", want, avoid)
+        if not mid: return None
+        g = getj(f"https://api.polyhaven.com/files/{mid}")["gltf"]["1k"]["gltf"]
+        d = os.path.join(CACHE, mid); fp = get(g["url"], os.path.join(d, g["url"].split("/")[-1]))
+        for rel, inc in g.get("include", {}).items(): get(inc["url"], os.path.join(d, rel))
+        before = set(bpy.data.objects); bpy.ops.import_scene.gltf(filepath=fp)
+        new = [o for o in bpy.data.objects if o not in before]
+        root = bpy.data.objects.new(mid, None); bpy.context.scene.collection.objects.link(root)
+        for o in new:
+            if o.parent is None: o.parent = root
+        bpy.context.view_layer.update()
+        zs = [(o.matrix_world @ Vector(c)).z for o in new if o.type == "MESH" for c in o.bound_box]
+        if height and zs: k = height / max(1e-3, max(zs) - min(zs)); root.scale = (k, k, k)
+        bpy.context.view_layer.update()
+        zs = [(o.matrix_world @ Vector(c)).z for o in new if o.type == "MESH" for c in o.bound_box]
+        root.location = (loc[0], loc[1], loc[2] - (min(zs) if zs else 0)); root.rotation_euler.z = rotz
+        print("MODEL", mid, flush=True); return root
+    except Exception as e:
+        print("MODEL FAIL", want, e, flush=True); return None
+
+model(["desk", "lamp"], (1.65, DY - 0.05, 0.785), math.radians(200), 0.45, ("floor", "street", "ceiling", "chandelier"))
+model(["cardboard", "box"], (-1.9, -1.2, 0), 0.3, 0.45)
+model(["cardboard", "box"], (-1.75, -1.6, 0), 1.1, 0.35)
+model(["bin", "trash"], (0.9, DY - 0.6, 0), 0, 0.4)
+model(["office", "chair"], (-1.4, -0.9, 0), math.radians(140), 0.95)
+model(["fire", "extinguisher"], (RW / 2 - 0.15, -1.6, 0), 0, 0.55)
+model(["clock", "wall"], (RW / 2 - 0.05, -0.2, 1.95), math.radians(-90), 0.3)
 
 # hafif hacimsel pus
 vol = bpy.data.materials.new("haze"); vol.use_nodes = True; N = vol.node_tree.nodes; N.remove(N["Principled BSDF"])
@@ -213,10 +243,10 @@ def cam(name, loc, target, lens=24):
     d = Vector(target) - Vector(loc); c.rotation_euler = d.to_track_quat("-Z", "Y").to_euler(); return c
 
 SHOTS = {
-    "pov_desk": cam("pov_desk", (0.0, DY - 1.05, 1.18), (0.0, RD / 2, 0.98), 22),
+    "pov_desk": cam("pov_desk", (0.05, DY - 1.45, 1.22), (0.0, RD / 2, 1.0), 24),
     "pov_left": cam("pov_left", (0.0, DY - 1.0, 1.18), (-RW / 2, 0.5, 1.3), 22),
     "cam07_back": cam("cam07_back", (-RW / 2 + 0.25, -RD / 2 + 0.25, RH - 0.15), (0.2, DY - 0.6, 0.8), 16),
-    "door_view": cam("door_view", (0.0, DY - 1.0, 1.18), (1.66, -RD / 2, 1.1), 24),
+    "door_view": cam("door_view", (-0.6, DY - 1.2, 1.2), (1.66, -RD / 2, 1.05), 26),
 }
 only = os.environ.get("SHOTS")
 for n, c in SHOTS.items():
