@@ -1559,7 +1559,29 @@
     "audio/music/abyss_20261204_2.m4a"
    ],
    "dread": []
-  }
+  },
+  "voice": [
+   "audio/voice/w00.m4a",
+   "audio/voice/w01.m4a",
+   "audio/voice/w02.m4a",
+   "audio/voice/w03.m4a",
+   "audio/voice/w04.m4a",
+   "audio/voice/w05.m4a",
+   "audio/voice/w06.m4a",
+   "audio/voice/w07.m4a",
+   "audio/voice/w08.m4a",
+   "audio/voice/w09.m4a",
+   "audio/voice/w10.m4a",
+   "audio/voice/w11.m4a",
+   "audio/voice/w12.m4a",
+   "audio/voice/w13.m4a",
+   "audio/voice/w14.m4a",
+   "audio/voice/w15.m4a",
+   "audio/voice/w16.m4a",
+   "audio/voice/w17.m4a",
+   "audio/voice/w18.m4a",
+   "audio/voice/w19.m4a"
+  ]
  },
  "sources": [
   "abandoned-factory-night/pexels_2248637.mp4",
