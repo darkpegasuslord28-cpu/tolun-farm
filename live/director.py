@@ -39,6 +39,32 @@ def pick(cat):
     return P(c["path"]), c.get("dur", 10)
 
 
+OPS = {"recent": [], "last_t": -999, "after_prog": False, "late_hr": None}
+def choose_op(spec, kind, anomaly, t, t_air, dur):
+    """OPERATÖR (yorgun bekçi sesi): duruma göre replik seçer → (yol, süre, başlangıç sn) ya da None."""
+    L = LIB.get("operator") or {}
+    if not L: return None
+    hr = datetime.datetime.fromtimestamp(t_air, ET).hour
+    cat, at = None, 1.0
+    if kind == "program": cat, at = "pre_program", 0.2
+    elif OPS["after_prog"]: cat = "post_program"
+    elif spec.get("phase") == "silence": cat = "silence"
+    elif str(spec.get("phase", "")).startswith("story") and spec is not None and spec.get("first"): cat = "story"
+    elif anomaly and random.random() < 0.5: cat, at = "anomaly", dur * 0.72
+    elif kind == "zap" and random.random() < 0.5: cat, at = "zap", 0.6
+    elif hr == 3 and OPS["late_hr"] != int(t_air // 3600): cat = "late"; OPS["late_hr"] = int(t_air // 3600)
+    elif t - OPS["last_t"] > 70 and random.random() < 0.45: cat = "lonely" if random.random() < 0.15 else "idle"
+    OPS["after_prog"] = kind == "program"
+    if not cat or not L.get(cat): return None
+    cand = [x for x in L[cat] if cat != "pre_program" or x["dur"] <= 4.2] or L[cat]   # yayının kendi sesi 4.6 sn'de başlar
+    pool = [x for x in cand if x["path"] not in OPS["recent"]] or cand
+    x = random.choice(pool); OPS["recent"] = (OPS["recent"] + [x["path"]])[-30:]
+    if at + x["dur"] > dur - 0.3: at = max(0.2, dur - x["dur"] - 0.4)
+    if at + x["dur"] > dur - 0.2: return None
+    OPS["last_t"] = t
+    return P(x["path"]), x["dur"], at
+
+
 FORCE = {}  # hikâye adımı: belirli klip/kamera/mesafe/efekt
 CAMCAT = {1: "forest", 2: "park", 3: "coast", 4: "park", 5: "forest", 6: "coast", 7: "cam07", 8: "cam08", 9: "interior"}
 CAMNAME = {7: "OBSERVER ROOM", 8: "CORRIDOR DOOR", 9: "SERVICE TUNNEL"}
@@ -290,11 +316,16 @@ def render(i, t, dur, spec=None):
     mix = "[h][s]"; n = 2
     if kind == "program": mix += "[pa]"; n += 1
     music = spec.get("music", "normal")
-    if music != "off" and (anomaly or random.random() < 0.3) and LIB["audio"].get("event"):   # sakin anlarda da uzak, kısık olaylar
-        args += ["-i", P(random.choice(LIB["audio"]["event"]))]
+    op = choose_op(spec, kind, anomaly, t, t_air, dur)   # Operatör konuşacaksa diğer sesler onunla çakışmaz
+    if op:
+        oi = len([x for x in args if x == "-i"]); args += ["-i", op[0]]; od = int(op[2] * 1000)
+        fc.append(f"[{oi}:a]aformat=sample_rates=44100:channel_layouts=stereo,highpass=f=170,lowpass=f=5200,acompressor=threshold=0.2:ratio=3,volume=1.5,asplit=2[opa][opw0]")
+        fc.append(f"[opa]adelay={od}|{od},apad[op]"); mix += "[op]"; n += 1
+    if music != "off" and not op and (anomaly or random.random() < 0.3) and LIB["audio"].get("event"):   # sakin anlarda da uzak, kısık olaylar
+        ei = len([x for x in args if x == "-i"]); args += ["-i", P(random.choice(LIB["audio"]["event"]))]
         dl = int(dur * (0.55 if anomaly else random.uniform(0.15, 0.8)) * 1000)
-        fc.append(f"[{nv+2}:a]aformat=sample_rates=44100:channel_layouts=stereo,volume={1.2 if anomaly else 0.3},{"" if anomaly else "lowpass=f=1800,aecho=0.8:0.7:300:0.4,"}adelay={dl}|{dl},apad[e]"); mix += "[e]"; n = 3
-    if anomaly and LIB["audio"].get("voice") and random.random() < 0.4:   # radyo parazitinin içinden fısıltı
+        fc.append(f"[{ei}:a]aformat=sample_rates=44100:channel_layouts=stereo,volume={1.2 if anomaly else 0.3},{"" if anomaly else "lowpass=f=1800,aecho=0.8:0.7:300:0.4,"}adelay={dl}|{dl},apad[e]"); mix += "[e]"; n += 1
+    if anomaly and not op and LIB["audio"].get("voice") and random.random() < 0.4:   # radyo parazitinin içinden fısıltı
         vi = len([x for x in args if x == "-i"]); args += ["-i", P(random.choice(LIB["audio"]["voice"]))]
         dv = int(dur * random.uniform(0.35, 0.7) * 1000)
         fc.append(f"[{vi}:a]aformat=sample_rates=44100:channel_layouts=stereo,volume=0.55,adelay={dv}|{dv},apad[vo]"); mix += "[vo]"; n += 1
@@ -309,16 +340,35 @@ def render(i, t, dur, spec=None):
             MUS.update(mood=mood, path=m, pos=0.0, len=ln, fresh=True)
         mi = len([x for x in args if x == "-i"])
         args += ["-i", P(MUS["path"])]
-        mv = {"calm": 0.22, "night": 0.28, "dread": 0.32}[mood] * (0.4 if anomaly else 1) * (0.5 if music == "low" else 1)
+        mv = {"calm": 0.22, "night": 0.28, "dread": 0.32}[mood] * (0.4 if anomaly else 1) * (0.5 if music == "low" else 1) * (0.55 if op else 1)
         fin = "afade=t=in:d=3," if MUS.pop("fresh", False) else ""
         fc.append(f"[{mi}:a]atrim=start={MUS['pos']:.3f}:duration={dur:.3f},asetpts=PTS-STARTPTS,aformat=sample_rates=44100:channel_layouts=stereo,{fin}"
                   f"volume={mv:.2f},apad[m]"); mix += "[m]"; n += 1
         MUS["pos"] += dur
     fc.append(f"{mix}amix=inputs={n}:duration=first:normalize=0,afade=t=in:d=0.04,afade=t=out:st={dur-0.04:.2f}:d=0.04[a]")
+    if LIB.get("operator_img"):   # sol alt: OPERATÖR penceresi (hep orada; konuşurken ON AIR + ses dalgası)
+        for k in range(len(fc) - 1, -1, -1):
+            if fc[k].endswith("[v]"): fc[k] = fc[k][:-3] + "[v0]"; break
+        ii = len([x for x in args if x == "-i"]); args += ["-loop", "1", "-t", f"{dur:.2f}", "-i", P(random.choice(LIB["operator_img"]))]
+        bw, bh, bx, by = 232, 174, 22, H - 174 - 70
+        on = f"between(t,{op[2]:.2f},{op[2]+op[1]:.2f})" if op else "0"
+        fc.append(f"[{ii}:v]fps={FPS},scale={bw}:{bh},setsar=1,hue=s=0.3,noise=alls=10:allf=t,eq=brightness='0.04*sin(t*1.7)':eval=frame,"
+                  f"drawbox=x=0:y=0:w=iw:h=ih:c=black@0.9:t=3,drawtext=text='OPERATOR':x=8:y=6:fontsize=13:fontcolor=white@0.8:fontfile=/usr/share/fonts/truetype/dejavu/DejaVuSansMono.ttf,"
+                  f"drawbox=x=iw-20:y=8:w=10:h=10:c=0xff3030:t=fill:enable='{on}',format=yuv420p[opv]")
+        fc.append(f"[v0][opv]overlay={bx}:{by}:shortest=1[v1]")
+        if op:
+            od = op[2]
+            fc.append(f"[opw0]showwaves=s={bw-16}x28:mode=line:colors=0x9fe6a0:rate={FPS},format=yuva420p,setpts=PTS+{od:.2f}/TB[opw]")
+            fc.append(f"[v1][opw]overlay={bx+8}:{by+bh-34}:eof_action=pass[v]")
+        else: fc[-1] = fc[-1][:-4] + "[v]"
+    elif op: fc.append("[opw0]anullsink")
     cmd = ["ffmpeg", "-loglevel", "error", "-y", *args, "-filter_complex", ";".join(fc), "-map", "[v]", "-map", "[a]",
            "-t", f"{dur:.2f}", "-output_ts_offset", f"{t:.3f}", *ENC, "pipe:1"]
     print(f"[{i}] {spec.get('phase', '')} {kind}{' ANOMALY' if anomaly else ''} {dur:.0f}s @ET {datetime.datetime.fromtimestamp(t_air, ET):%H:%M:%S}", file=sys.stderr, flush=True)
-    return subprocess.run(cmd, capture_output=True, env={**os.environ, "TZ": "America/New_York"})
+    try:   # bekçi: takılan bir render yayını aç bırakmasın
+        return subprocess.run(cmd, capture_output=True, env={**os.environ, "TZ": "America/New_York"}, timeout=max(45, dur * 2.5))
+    except subprocess.TimeoutExpired:
+        return subprocess.CompletedProcess(cmd, 124, b"", f"ZAMAN AŞIMI {kind}".encode())
 
 
 STORIES = [   # kendi kurguladığımız olay dizileri: aynı oda, aynı kameralar, mesafe gerçekten azalır
@@ -360,9 +410,9 @@ def plan():
             if LIB.get("programs") and k % 4 == 3: yield prog()   # sakin bölümde de kanal arada "yayın" alır
         for _ in range(random.randint(3, 6)): yield random.uniform(14, 24), {"phase": "unease", "pmul": 0.9, "music": "low"}
         name, steps = random.choice([x for x in STORIES if x[0] != last]); last = name
-        for st in steps:
+        for j, st in enumerate(steps):
             if st.get("clip") and not os.path.exists(P(st["clip"])): continue
-            yield random.uniform(12, 20), {"phase": "story:" + name, "music": "low", **st}
+            yield random.uniform(12, 20), {"phase": "story:" + name, "music": "low", "first": j == 0, **st}
         yield random.uniform(30, 55), {"phase": "silence", "music": "off", "anomaly": False, "kind": random.choice(["grid", "room"])}
         if LIB.get("programs"): yield prog()
 
@@ -383,7 +433,11 @@ def main():
         dur = min(d, TOTAL - t)
         r = render(i, t, dur, spec)
         if r.returncode or not r.stdout:
-            print("HATA", r.stderr.decode()[-800:], file=sys.stderr, flush=True); time.sleep(1); continue
+            print("HATA", r.stderr.decode()[-800:], file=sys.stderr, flush=True)
+            if Q.qsize() == 0:   # kuyruk boşsa güvenli dolgu: basit masa çekimi, yayın asla durmasın
+                r = render(i, t, min(dur, 20), {"kind": "grid", "anomaly": False, "phase": "fill"})
+                if r.returncode == 0 and r.stdout: Q.put(r.stdout); t += min(dur, 20); i += 1
+            continue
         Q.put(r.stdout); t += dur; i += 1
     Q.put(None); th.join()
 

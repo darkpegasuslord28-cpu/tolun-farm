@@ -27,6 +27,7 @@ jobs:
           [ -n "$KEY" ] || { echo "YT_STREAM_KEY_STATION09 secret yok"; exit 1; }
           SEC=$(python3 -c "print(int(float('$H')*3600))")
           END=$(( $(date +%s) + SEC ))
+          touch director.log; tail -F director.log | grep --line-buffered -E "HATA|ZAMAN|Traceback|Error" &
           while [ $(date +%s) -lt $END ]; do   # çökerse kendini toparlar
             rm -f feed.ts; mkfifo feed.ts
             REM=$(( END - $(date +%s) ))
