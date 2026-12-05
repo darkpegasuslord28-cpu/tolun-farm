@@ -1,0 +1,87 @@
+{
+ "idle": [
+  "Yes, I know. Nothing is happening. Stay anyway.",
+  "Stay on the stream. I'll give you a prototype. I don't know what it is. I don't know what that man is watching, either.",
+  "This is the part where nothing happens. It's my favourite part.",
+  "Camera three is very quiet tonight. Too quiet. No, I'm kidding. It's always like that.",
+  "I've been watching these cameras for eleven years. Or eleven minutes. The clock in here is not reliable.",
+  "If you see something, don't tell me. I'm on my break. I've been on my break since nineteen eighty six.",
+  "The coffee machine made a noise again. I didn't ask it to.",
+  "Somebody keeps leaving a seventh cup on my desk. I don't drink from it. Usually.",
+  "You're still here. Good. The station likes it when someone is watching.",
+  "I'd describe what's on camera five, but my lawyer says I shouldn't.",
+  "Nothing on the north path. Nothing on the pier. Nothing in the chair behind me. Probably.",
+  "Fun fact. Nobody knows who installed camera nine. Not even camera nine.",
+  "I don't get paid for this. I don't think I get paid at all, actually.",
+  "If the lamp blinks twice, that's normal. If it blinks three times, that's my fault.",
+  "Some people watch the cameras to relax. I watch them because I'm not allowed to leave.",
+  "That bench on camera two has been empty for forty years. I respect its commitment.",
+  "Okay. Stretch your legs. Not too far.",
+  "Is it just me, or is the fog getting closer? It's not just me. I checked.",
+  "Welcome to the night shift. There's no day shift. I asked.",
+  "I counted the lamps again. Fourteen. There are twelve lamps.",
+  "Don't worry about the static. It's just the station thinking.",
+  "You know what's great about watching empty cameras? Nothing. Absolutely nothing.",
+  "I tried to call the office. The office called me back first. Before I dialled.",
+  "Somewhere on this island, a door is opening. It's fine. Doors do that.",
+  "The man on camera four has been standing there since Tuesday. He seems happy.",
+  "I don't know what's on channel nine tonight. Nobody programs it. It programs itself."
+ ],
+ "pre_program": [
+  "Channel nine is broadcasting again. Let's watch.",
+  "Oh, a transmission. I didn't order this. Let's watch it anyway.",
+  "Incoming. Don't touch your screen. I mean it. Let's just watch.",
+  "Channel nine wants our attention. Fine. You have it.",
+  "Here comes a program. I have no idea which one. Neither does the station.",
+  "Quiet please. The network is speaking.",
+  "Another broadcast from S zero nine network. These people never sleep. They might not be people.",
+  "Okay. Popcorn. Don't eat it near the monitors."
+ ],
+ "post_program": [
+  "Okay. That was weird. Even for us.",
+  "I've seen that one before. It ended differently last time.",
+  "See? That's what I meant. No, I don't know why either.",
+  "I'm going to pretend that made sense.",
+  "Write that down. Don't show it to anyone.",
+  "Channel nine, everybody. Please don't call them.",
+  "Was that an advertisement? What were they selling? I think they were selling us.",
+  "I liked the music. I didn't like anything else."
+ ],
+ "anomaly": [
+  "Did you see that? Yes. You did. I'm not going to talk about it.",
+  "That's not supposed to be there. Okay. Moving on.",
+  "Camera five. Don't look at camera five. Okay, look.",
+  "Hm. I'll file a report. I've filed four hundred reports. Nobody reads them.",
+  "That was a reflection. Of what, I don't know. But a reflection.",
+  "Everybody stay calm. I'm calm. Look how calm I am.",
+  "That's new. I don't like new.",
+  "If anyone asks, the station was empty tonight."
+ ],
+ "silence": [
+  "Let's be quiet for a moment. Listen to the room.",
+  "Shh. Did you hear that? Me neither. Let's keep not hearing it.",
+  "I'm going to stop talking for a minute. Don't leave.",
+  "This is a moment of silence. For the cameras that didn't make it."
+ ],
+ "story": [
+  "Something's moving on the cameras. Stay with me.",
+  "Okay. This is where it gets interesting. Or bad. Usually both.",
+  "I've seen this pattern before. Last time I didn't sleep for a week.",
+  "Watch the distance counter. Watch it go down."
+ ],
+ "zap": [
+  "I'm flipping channels. Don't judge me.",
+  "Let's see what else is on. Nothing good. Let's see anyway."
+ ],
+ "late": [
+  "It's three A M in New York. If you're watching this, you should sleep. I can't. I'm the operator.",
+  "Three A M. This is when the station is most honest.",
+  "If you're still here at three A M, you're one of us now. Congratulations. Sorry."
+ ],
+ "lonely": [
+  "Nobody's in the chat. That's fine. I'll keep talking. Someone's always listening on camera seven.",
+  "Say hi in the chat. Or don't. I'll know you're there either way.",
+  "If you type something, I might answer. If I don't answer, something else might.",
+  "I talk to the cameras when nobody's here. Camera three is a good listener."
+ ]
+}

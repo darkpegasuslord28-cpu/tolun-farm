@@ -1,0 +1,349 @@
+{
+ "name": "s09-operator-c1",
+ "lang": "en",
+ "voices": {
+  "op": {
+   "ref": "piper:en_US-joe-medium",
+   "pitch": -2,
+   "exag": 0.15,
+   "cfg": 0.3
+  }
+ },
+ "lines": [
+  {
+   "id": "idle_00",
+   "voice": "op",
+   "text": "Yes, I know. Nothing is happening. Stay anyway."
+  },
+  {
+   "id": "idle_01",
+   "voice": "op",
+   "text": "Stay on the stream. I'll give you a prototype. I don't know what it is. I don't know what that man is watching, either."
+  },
+  {
+   "id": "idle_02",
+   "voice": "op",
+   "text": "This is the part where nothing happens. It's my favourite part."
+  },
+  {
+   "id": "idle_03",
+   "voice": "op",
+   "text": "Camera three is very quiet tonight. Too quiet. No, I'm kidding. It's always like that."
+  },
+  {
+   "id": "idle_04",
+   "voice": "op",
+   "text": "I've been watching these cameras for eleven years. Or eleven minutes. The clock in here is not reliable."
+  },
+  {
+   "id": "idle_05",
+   "voice": "op",
+   "text": "If you see something, don't tell me. I'm on my break. I've been on my break since nineteen eighty six."
+  },
+  {
+   "id": "idle_06",
+   "voice": "op",
+   "text": "The coffee machine made a noise again. I didn't ask it to."
+  },
+  {
+   "id": "idle_07",
+   "voice": "op",
+   "text": "Somebody keeps leaving a seventh cup on my desk. I don't drink from it. Usually."
+  },
+  {
+   "id": "idle_08",
+   "voice": "op",
+   "text": "You're still here. Good. The station likes it when someone is watching."
+  },
+  {
+   "id": "idle_09",
+   "voice": "op",
+   "text": "I'd describe what's on camera five, but my lawyer says I shouldn't."
+  },
+  {
+   "id": "idle_10",
+   "voice": "op",
+   "text": "Nothing on the north path. Nothing on the pier. Nothing in the chair behind me. Probably."
+  },
+  {
+   "id": "idle_11",
+   "voice": "op",
+   "text": "Fun fact. Nobody knows who installed camera nine. Not even camera nine."
+  },
+  {
+   "id": "idle_12",
+   "voice": "op",
+   "text": "I don't get paid for this. I don't think I get paid at all, actually."
+  },
+  {
+   "id": "idle_13",
+   "voice": "op",
+   "text": "If the lamp blinks twice, that's normal. If it blinks three times, that's my fault."
+  },
+  {
+   "id": "idle_14",
+   "voice": "op",
+   "text": "Some people watch the cameras to relax. I watch them because I'm not allowed to leave."
+  },
+  {
+   "id": "idle_15",
+   "voice": "op",
+   "text": "That bench on camera two has been empty for forty years. I respect its commitment."
+  },
+  {
+   "id": "idle_16",
+   "voice": "op",
+   "text": "Okay. Stretch your legs. Not too far."
+  },
+  {
+   "id": "idle_17",
+   "voice": "op",
+   "text": "Is it just me, or is the fog getting closer? It's not just me. I checked."
+  },
+  {
+   "id": "idle_18",
+   "voice": "op",
+   "text": "Welcome to the night shift. There's no day shift. I asked."
+  },
+  {
+   "id": "idle_19",
+   "voice": "op",
+   "text": "I counted the lamps again. Fourteen. There are twelve lamps."
+  },
+  {
+   "id": "idle_20",
+   "voice": "op",
+   "text": "Don't worry about the static. It's just the station thinking."
+  },
+  {
+   "id": "idle_21",
+   "voice": "op",
+   "text": "You know what's great about watching empty cameras? Nothing. Absolutely nothing."
+  },
+  {
+   "id": "idle_22",
+   "voice": "op",
+   "text": "I tried to call the office. The office called me back first. Before I dialled."
+  },
+  {
+   "id": "idle_23",
+   "voice": "op",
+   "text": "Somewhere on this island, a door is opening. It's fine. Doors do that."
+  },
+  {
+   "id": "idle_24",
+   "voice": "op",
+   "text": "The man on camera four has been standing there since Tuesday. He seems happy."
+  },
+  {
+   "id": "idle_25",
+   "voice": "op",
+   "text": "I don't know what's on channel nine tonight. Nobody programs it. It programs itself."
+  },
+  {
+   "id": "pre_program_00",
+   "voice": "op",
+   "text": "Channel nine is broadcasting again. Let's watch."
+  },
+  {
+   "id": "pre_program_01",
+   "voice": "op",
+   "text": "Oh, a transmission. I didn't order this. Let's watch it anyway."
+  },
+  {
+   "id": "pre_program_02",
+   "voice": "op",
+   "text": "Incoming. Don't touch your screen. I mean it. Let's just watch."
+  },
+  {
+   "id": "pre_program_03",
+   "voice": "op",
+   "text": "Channel nine wants our attention. Fine. You have it."
+  },
+  {
+   "id": "pre_program_04",
+   "voice": "op",
+   "text": "Here comes a program. I have no idea which one. Neither does the station."
+  },
+  {
+   "id": "pre_program_05",
+   "voice": "op",
+   "text": "Quiet please. The network is speaking."
+  },
+  {
+   "id": "pre_program_06",
+   "voice": "op",
+   "text": "Another broadcast from S zero nine network. These people never sleep. They might not be people."
+  },
+  {
+   "id": "pre_program_07",
+   "voice": "op",
+   "text": "Okay. Popcorn. Don't eat it near the monitors."
+  },
+  {
+   "id": "post_program_00",
+   "voice": "op",
+   "text": "Okay. That was weird. Even for us."
+  },
+  {
+   "id": "post_program_01",
+   "voice": "op",
+   "text": "I've seen that one before. It ended differently last time."
+  },
+  {
+   "id": "post_program_02",
+   "voice": "op",
+   "text": "See? That's what I meant. No, I don't know why either."
+  },
+  {
+   "id": "post_program_03",
+   "voice": "op",
+   "text": "I'm going to pretend that made sense."
+  },
+  {
+   "id": "post_program_04",
+   "voice": "op",
+   "text": "Write that down. Don't show it to anyone."
+  },
+  {
+   "id": "post_program_05",
+   "voice": "op",
+   "text": "Channel nine, everybody. Please don't call them."
+  },
+  {
+   "id": "post_program_06",
+   "voice": "op",
+   "text": "Was that an advertisement? What were they selling? I think they were selling us."
+  },
+  {
+   "id": "post_program_07",
+   "voice": "op",
+   "text": "I liked the music. I didn't like anything else."
+  },
+  {
+   "id": "anomaly_00",
+   "voice": "op",
+   "text": "Did you see that? Yes. You did. I'm not going to talk about it."
+  },
+  {
+   "id": "anomaly_01",
+   "voice": "op",
+   "text": "That's not supposed to be there. Okay. Moving on."
+  },
+  {
+   "id": "anomaly_02",
+   "voice": "op",
+   "text": "Camera five. Don't look at camera five. Okay, look."
+  },
+  {
+   "id": "anomaly_03",
+   "voice": "op",
+   "text": "Hm. I'll file a report. I've filed four hundred reports. Nobody reads them."
+  },
+  {
+   "id": "anomaly_04",
+   "voice": "op",
+   "text": "That was a reflection. Of what, I don't know. But a reflection."
+  },
+  {
+   "id": "anomaly_05",
+   "voice": "op",
+   "text": "Everybody stay calm. I'm calm. Look how calm I am."
+  },
+  {
+   "id": "anomaly_06",
+   "voice": "op",
+   "text": "That's new. I don't like new."
+  },
+  {
+   "id": "anomaly_07",
+   "voice": "op",
+   "text": "If anyone asks, the station was empty tonight."
+  },
+  {
+   "id": "silence_00",
+   "voice": "op",
+   "text": "Let's be quiet for a moment. Listen to the room."
+  },
+  {
+   "id": "silence_01",
+   "voice": "op",
+   "text": "Shh. Did you hear that? Me neither. Let's keep not hearing it."
+  },
+  {
+   "id": "silence_02",
+   "voice": "op",
+   "text": "I'm going to stop talking for a minute. Don't leave."
+  },
+  {
+   "id": "silence_03",
+   "voice": "op",
+   "text": "This is a moment of silence. For the cameras that didn't make it."
+  },
+  {
+   "id": "story_00",
+   "voice": "op",
+   "text": "Something's moving on the cameras. Stay with me."
+  },
+  {
+   "id": "story_01",
+   "voice": "op",
+   "text": "Okay. This is where it gets interesting. Or bad. Usually both."
+  },
+  {
+   "id": "story_02",
+   "voice": "op",
+   "text": "I've seen this pattern before. Last time I didn't sleep for a week."
+  },
+  {
+   "id": "story_03",
+   "voice": "op",
+   "text": "Watch the distance counter. Watch it go down."
+  },
+  {
+   "id": "zap_00",
+   "voice": "op",
+   "text": "I'm flipping channels. Don't judge me."
+  },
+  {
+   "id": "zap_01",
+   "voice": "op",
+   "text": "Let's see what else is on. Nothing good. Let's see anyway."
+  },
+  {
+   "id": "late_00",
+   "voice": "op",
+   "text": "It's three A M in New York. If you're watching this, you should sleep. I can't. I'm the operator."
+  },
+  {
+   "id": "late_01",
+   "voice": "op",
+   "text": "Three A M. This is when the station is most honest."
+  },
+  {
+   "id": "late_02",
+   "voice": "op",
+   "text": "If you're still here at three A M, you're one of us now. Congratulations. Sorry."
+  },
+  {
+   "id": "lonely_00",
+   "voice": "op",
+   "text": "Nobody's in the chat. That's fine. I'll keep talking. Someone's always listening on camera seven."
+  },
+  {
+   "id": "lonely_01",
+   "voice": "op",
+   "text": "Say hi in the chat. Or don't. I'll know you're there either way."
+  },
+  {
+   "id": "lonely_02",
+   "voice": "op",
+   "text": "If you type something, I might answer. If I don't answer, something else might."
+  },
+  {
+   "id": "lonely_03",
+   "voice": "op",
+   "text": "I talk to the cameras when nobody's here. Camera three is a good listener."
+  }
+ ]
+}
