@@ -1,0 +1,149 @@
+{
+ "name": "station09-live-music-3",
+ "tracks": [
+  {
+   "id": "s09-dread_b3_0",
+   "caption": "dark horror ambient, deep sub bass drone, slow dissonant strings, distant metallic scrapes, unsettling, no melody, instrumental",
+   "duration": 60,
+   "bpm": 40,
+   "keyscale": "C minor",
+   "seed": 12100
+  },
+  {
+   "id": "s09-dread_b3_1",
+   "caption": "dark horror ambient, deep sub bass drone, slow dissonant strings, distant metallic scrapes, unsettling, no melody, instrumental",
+   "duration": 60,
+   "bpm": 40,
+   "keyscale": "C minor",
+   "seed": 12101
+  },
+  {
+   "id": "s09-dread_b3_2",
+   "caption": "dark horror ambient, deep sub bass drone, slow dissonant strings, distant metallic scrapes, unsettling, no melody, instrumental",
+   "duration": 60,
+   "bpm": 40,
+   "keyscale": "C minor",
+   "seed": 12102
+  },
+  {
+   "id": "s09-musicbox_b3_0",
+   "caption": "haunted detuned music box, slow, warped tape wobble, eerie empty room reverb, lonely, instrumental",
+   "duration": 60,
+   "bpm": 60,
+   "keyscale": "A minor",
+   "seed": 12103
+  },
+  {
+   "id": "s09-musicbox_b3_1",
+   "caption": "haunted detuned music box, slow, warped tape wobble, eerie empty room reverb, lonely, instrumental",
+   "duration": 60,
+   "bpm": 60,
+   "keyscale": "A minor",
+   "seed": 12104
+  },
+  {
+   "id": "s09-musicbox_b3_2",
+   "caption": "haunted detuned music box, slow, warped tape wobble, eerie empty room reverb, lonely, instrumental",
+   "duration": 60,
+   "bpm": 60,
+   "keyscale": "A minor",
+   "seed": 12105
+  },
+  {
+   "id": "s09-tension_b3_0",
+   "caption": "horror tension rising, tremolo strings, low piano clusters, slow build, suspense, cinematic, instrumental",
+   "duration": 60,
+   "bpm": 70,
+   "keyscale": "D minor",
+   "seed": 12106
+  },
+  {
+   "id": "s09-tension_b3_1",
+   "caption": "horror tension rising, tremolo strings, low piano clusters, slow build, suspense, cinematic, instrumental",
+   "duration": 60,
+   "bpm": 70,
+   "keyscale": "D minor",
+   "seed": 12107
+  },
+  {
+   "id": "s09-tension_b3_2",
+   "caption": "horror tension rising, tremolo strings, low piano clusters, slow build, suspense, cinematic, instrumental",
+   "duration": 60,
+   "bpm": 70,
+   "keyscale": "D minor",
+   "seed": 12108
+  },
+  {
+   "id": "s09-choir_b3_0",
+   "caption": "distant ghostly choir through radio static, analog horror, faint, cold, ominous, instrumental",
+   "duration": 60,
+   "bpm": 50,
+   "keyscale": "E minor",
+   "seed": 12109
+  },
+  {
+   "id": "s09-choir_b3_1",
+   "caption": "distant ghostly choir through radio static, analog horror, faint, cold, ominous, instrumental",
+   "duration": 60,
+   "bpm": 50,
+   "keyscale": "E minor",
+   "seed": 12110
+  },
+  {
+   "id": "s09-choir_b3_2",
+   "caption": "distant ghostly choir through radio static, analog horror, faint, cold, ominous, instrumental",
+   "duration": 60,
+   "bpm": 50,
+   "keyscale": "E minor",
+   "seed": 12111
+  },
+  {
+   "id": "s09-pulse_b3_0",
+   "caption": "slow heartbeat sub pulse, dark analog synth, night surveillance ambience, minimal, cold, instrumental",
+   "duration": 60,
+   "bpm": 55,
+   "keyscale": "F minor",
+   "seed": 12112
+  },
+  {
+   "id": "s09-pulse_b3_1",
+   "caption": "slow heartbeat sub pulse, dark analog synth, night surveillance ambience, minimal, cold, instrumental",
+   "duration": 60,
+   "bpm": 55,
+   "keyscale": "F minor",
+   "seed": 12113
+  },
+  {
+   "id": "s09-pulse_b3_2",
+   "caption": "slow heartbeat sub pulse, dark analog synth, night surveillance ambience, minimal, cold, instrumental",
+   "duration": 60,
+   "bpm": 55,
+   "keyscale": "F minor",
+   "seed": 12114
+  },
+  {
+   "id": "s09-piano_b3_0",
+   "caption": "sparse detuned old piano notes, long silence between, cold empty hall reverb, melancholic dread, instrumental",
+   "duration": 60,
+   "bpm": 45,
+   "keyscale": "B minor",
+   "seed": 12115
+  },
+  {
+   "id": "s09-piano_b3_1",
+   "caption": "sparse detuned old piano notes, long silence between, cold empty hall reverb, melancholic dread, instrumental",
+   "duration": 60,
+   "bpm": 45,
+   "keyscale": "B minor",
+   "seed": 12116
+  },
+  {
+   "id": "s09-piano_b3_2",
+   "caption": "sparse detuned old piano notes, long silence between, cold empty hall reverb, melancholic dread, instrumental",
+   "duration": 60,
+   "bpm": 45,
+   "keyscale": "B minor",
+   "seed": 12117
+  }
+ ]
+}

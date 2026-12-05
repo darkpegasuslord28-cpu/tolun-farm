@@ -1,0 +1,114 @@
+{
+ "name": "station09-live-whispers",
+ "lang": "en",
+ "voices": {
+  "bcast": {
+   "ref": "url:https://raw.githubusercontent.com/darkpegasuslord28-cpu/tolun-farm/i2v-cache/i2v/cinema-ep001-vo/ref_bcast.wav",
+   "pitch": 0,
+   "exag": 0.3,
+   "cfg": 0.3
+  }
+ },
+ "lines": [
+  {
+   "id": "w00",
+   "voice": "bcast",
+   "text": "You are not on the list."
+  },
+  {
+   "id": "w01",
+   "voice": "bcast",
+   "text": "Count again."
+  },
+  {
+   "id": "w02",
+   "voice": "bcast",
+   "text": "Who is sitting in your chair?"
+  },
+  {
+   "id": "w03",
+   "voice": "bcast",
+   "text": "Do not turn around."
+  },
+  {
+   "id": "w04",
+   "voice": "bcast",
+   "text": "There were six of us."
+  },
+  {
+   "id": "w05",
+   "voice": "bcast",
+   "text": "The lamp is still on."
+  },
+  {
+   "id": "w06",
+   "voice": "bcast",
+   "text": "Report received."
+  },
+  {
+   "id": "w07",
+   "voice": "bcast",
+   "text": "Stay at your station."
+  },
+  {
+   "id": "w08",
+   "voice": "bcast",
+   "text": "It is closer than it was."
+  },
+  {
+   "id": "w09",
+   "voice": "bcast",
+   "text": "We can see you."
+  },
+  {
+   "id": "w10",
+   "voice": "bcast",
+   "text": "Don't look at the water."
+  },
+  {
+   "id": "w11",
+   "voice": "bcast",
+   "text": "Seven."
+  },
+  {
+   "id": "w12",
+   "voice": "bcast",
+   "text": "Remain seated."
+  },
+  {
+   "id": "w13",
+   "voice": "bcast",
+   "text": "The camera is not broken."
+  },
+  {
+   "id": "w14",
+   "voice": "bcast",
+   "text": "Someone is counting."
+  },
+  {
+   "id": "w15",
+   "voice": "bcast",
+   "text": "Not you."
+  },
+  {
+   "id": "w16",
+   "voice": "bcast",
+   "text": "Wrong number of people."
+  },
+  {
+   "id": "w17",
+   "voice": "bcast",
+   "text": "Go back."
+  },
+  {
+   "id": "w18",
+   "voice": "bcast",
+   "text": "Why did you stop counting?"
+  },
+  {
+   "id": "w19",
+   "voice": "bcast",
+   "text": "Personnel present: two."
+  }
+ ]
+}
