@@ -1,0 +1,13 @@
+{
+ "id": "op_song_hands",
+ "caption": "melancholic 1950s crooner ballad, lonely male vocal, warbly old radio, reverb, slow waltz, strange and sad",
+ "lyrics": "[verse]\nI drank my coffee with my hands\nboth of them, like you\nI practiced laughing in the dark\nthe way that people do\n[chorus]\nOh I am a person\nI am a person too\nthe camera seven knows it\nand now I think you do",
+ "duration": 75,
+ "bpm": 80,
+ "keyscale": "D minor",
+ "seed": 501,
+ "steps": 8,
+ "gen_seconds": 385,
+ "model": "ACE-Step 1.5 turbo (MIT)",
+ "credit": "Music generated with ACE-Step 1.5 (MIT License)"
+}

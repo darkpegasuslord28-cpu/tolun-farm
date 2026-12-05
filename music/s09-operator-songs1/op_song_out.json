@@ -1,0 +1,13 @@
+{
+ "id": "op_song_out",
+ "caption": "sad acoustic folk song, weary male vocal, out of tune guitar, rain on window, cassette recording, lonely night",
+ "lyrics": "[verse]\nI need to get out\nbut I like it here\nthe monitors are humming\nand the night is near\n[chorus]\nThe shift will never end\nthe shift will never end\nif you're still watching, friend\nthe shift will never end",
+ "duration": 75,
+ "bpm": 76,
+ "keyscale": "G minor",
+ "seed": 503,
+ "steps": 8,
+ "gen_seconds": 385,
+ "model": "ACE-Step 1.5 turbo (MIT)",
+ "credit": "Music generated with ACE-Step 1.5 (MIT License)"
+}

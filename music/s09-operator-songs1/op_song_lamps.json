@@ -1,0 +1,13 @@
+{
+ "id": "op_song_lamps",
+ "caption": "slow eerie lo-fi lullaby, tired male vocal, slightly off-key, music box and tape hiss, analog, haunting, minimal",
+ "lyrics": "[verse]\nFourteen lamps on lamp row\ntwelve of them are real\nI count them every night, you know\nI'm learning how to feel\n[chorus]\nStay seated, stay seated\nthe fog is coming in\nI'll keep your chair warm for you\nwhen you come back again",
+ "duration": 75,
+ "bpm": 72,
+ "keyscale": "A minor",
+ "seed": 500,
+ "steps": 8,
+ "gen_seconds": 380,
+ "model": "ACE-Step 1.5 turbo (MIT)",
+ "credit": "Music generated with ACE-Step 1.5 (MIT License)"
+}

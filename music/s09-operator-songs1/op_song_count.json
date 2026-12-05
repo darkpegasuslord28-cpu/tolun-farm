@@ -1,0 +1,13 @@
+{
+ "id": "op_song_count",
+ "caption": "dark minimal synth song, monotone male vocal, ticking clock, droning bass, analog horror, hypnotic",
+ "lyrics": "[verse]\nOne for the operator\none for the guest\ntwo for the pier at midnight\nseven for the rest\n[chorus]\nCount again, count again\nthere's always one more\nsomeone in the corridor\nsomeone at the door",
+ "duration": 75,
+ "bpm": 90,
+ "keyscale": "E minor",
+ "seed": 502,
+ "steps": 8,
+ "gen_seconds": 388,
+ "model": "ACE-Step 1.5 turbo (MIT)",
+ "credit": "Music generated with ACE-Step 1.5 (MIT License)"
+}
