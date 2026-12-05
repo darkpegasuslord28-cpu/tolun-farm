@@ -1,0 +1,22 @@
+name: archive
+# archive.org Prelinger (kamu malı) arama → archive-cache dalına kısa sessiz klipler + sources.json (atıf).
+on:
+  workflow_dispatch: { inputs: { q: { required: true }, n: { default: "4" } } }
+permissions: { contents: write }
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get -qq update >/dev/null && sudo apt-get -qq install -y ffmpeg >/dev/null
+      - run: |
+          R="https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git"
+          mkdir -p out && (git fetch -q --depth 1 "$R" archive-cache && git archive FETCH_HEAD archive/sources.json | tar x -C out) || true
+          ARCH_Q="${{ inputs.q }}" ARCH_N="${{ inputs.n }}" python3 -u archive/fetch.py
+          for i in 1 2 3 4 5; do
+            rm -rf /tmp/c && mkdir -p /tmp/c && cd /tmp/c && git init -q && git config user.name tolun-farm-bot && git config user.email actions@users.noreply.github.com
+            if git fetch -q --depth 1 "$R" archive-cache; then git checkout -q -b archive-cache FETCH_HEAD; else git checkout -q -b archive-cache; fi
+            mkdir -p archive && cp -r $GITHUB_WORKSPACE/out/archive/* archive/ && git add -A && git commit -qm "archive: ${{ inputs.q }}" || exit 0
+            git push -q "$R" archive-cache && exit 0; sleep 10
+          done
