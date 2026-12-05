@@ -1,0 +1,16 @@
+{
+ "name": "s09-operator1",
+ "model": "SG161222/RealVisXL_V5.0",
+ "style": "grainy 1990s security camera still, dark small control booth at night, a man in a dark hooded parka sitting at a desk facing the camera, his face completely hidden in deep black shadow inside the hood, only cold blue monitor glow on the shoulders and hood edges, old microphone on the desk, realistic photo, film grain, low light",
+ "negative": "visible face, eyes, nose, mouth, skin, cartoon, illustration, anime, cgi, text, logo, watermark, bright, daylight, smile",
+ "width": 1024,
+ "height": 768,
+ "steps": 6,
+ "cfg": 1.5,
+ "shots": [
+  {"id": "op_a", "prompt": "medium shot, centered, microphone in front", "seed": 701},
+  {"id": "op_b", "prompt": "medium close shot, slightly from the left, monitor glow on the right side", "seed": 702},
+  {"id": "op_c", "prompt": "medium shot, head slightly tilted, papers and a coffee cup on the desk", "seed": 703},
+  {"id": "op_d", "prompt": "medium shot, low angle, desk lamp off, only screen light", "seed": 704}
+ ]
+}
