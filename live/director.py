@@ -310,19 +310,26 @@ STORIES = [   # kendi kurguladığımız olay dizileri: aynı oda, aynı kameral
 
 
 def plan():
-    """Akış: SAKİN (uzun, nefes alan) → TEDİRGİN (kısa çekim, kısık müzik) → OLAY (kurgulu dizi) → SESSİZLİK (müzik yok) → ..."""
+    """Akış: (açılışta hemen bir yayın) SAKİN (araya Kanal 9 yayınları) → TEDİRGİN → OLAY (kurgulu dizi) → SESSİZLİK → YAYIN → ..."""
     last = None
+    def prog():
+        pr = LIB["programs"][PROG["i"] % len(LIB["programs"])]; PROG["i"] += 1
+        return pr["dur"] + 3.0, {"phase": "program", "kind": "program", "music": "off", "anomaly": False, "prog": pr}
+    if LIB.get("programs"): PROG["i"] = random.randrange(len(LIB["programs"]))
+    first = True
     while True:
-        for _ in range(random.randint(10, 18)): yield random.uniform(28, 45), {"phase": "calm", "pmul": 0.25}
-        for _ in range(random.randint(4, 8)): yield random.uniform(15, 26), {"phase": "unease", "pmul": 0.9, "music": "low"}
+        if LIB.get("programs") and first: yield prog()
+        first = False
+        for k in range(random.randint(6, 10)):
+            yield random.uniform(24, 40), {"phase": "calm", "pmul": 0.35}
+            if LIB.get("programs") and k % 4 == 3: yield prog()   # sakin bölümde de kanal arada "yayın" alır
+        for _ in range(random.randint(3, 6)): yield random.uniform(14, 24), {"phase": "unease", "pmul": 0.9, "music": "low"}
         name, steps = random.choice([x for x in STORIES if x[0] != last]); last = name
         for st in steps:
             if st.get("clip") and not os.path.exists(P(st["clip"])): continue
             yield random.uniform(12, 20), {"phase": "story:" + name, "music": "low", **st}
-        yield random.uniform(45, 80), {"phase": "silence", "music": "off", "anomaly": False, "kind": random.choice(["grid", "room"])}
-        if LIB.get("programs"):   # sessizliğin ardından kanal 'yayın' alır: bizim ürettiğimiz video, kendi sesiyle
-            pr = LIB["programs"][PROG["i"] % len(LIB["programs"])]; PROG["i"] += 1
-            yield pr["dur"] + 3.0, {"phase": "program", "kind": "program", "music": "off", "anomaly": False, "prog": pr}
+        yield random.uniform(30, 55), {"phase": "silence", "music": "off", "anomaly": False, "kind": random.choice(["grid", "room"])}
+        if LIB.get("programs"): yield prog()
 
 
 def main():
