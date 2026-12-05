@@ -1,0 +1,71 @@
+{
+ "name": "s09-operator-songs2",
+ "tracks": [
+  {
+   "id": "op_song_seat",
+   "title": "Stay Seated",
+   "caption": "slow nostalgic 1960s doo-wop ballad, lonely male vocal, reverb, soft drums, vinyl crackle, late night",
+   "lyrics": "[verse]\nThe diner closed an hour ago\nthe jukebox still plays slow\nI saved a seat beside the door\nfor someone I don't know\n[chorus]\nStay seated, darling, stay\nthe night won't go away\nI'll watch the road for both of us\nuntil the sky turns grey",
+   "duration": 80,
+   "bpm": 70,
+   "keyscale": "C major",
+   "seed": 600,
+   "steps": 8
+  },
+  {
+   "id": "op_song_radio",
+   "title": "Frequency Thirteen",
+   "caption": "dreamy lo-fi radio song, distant male vocal through old radio, warm tape, soft synth pads, melancholic",
+   "lyrics": "[verse]\nI found a station no one hears\nat thirteen past the hour\nit plays the songs you used to sing\nbefore they cut the power\n[chorus]\nIs anybody listening\nis anybody there\nI'm talking to the static\nand the static talks back here",
+   "duration": 80,
+   "bpm": 84,
+   "keyscale": "F minor",
+   "seed": 601,
+   "steps": 8
+  },
+  {
+   "id": "op_song_letter",
+   "title": "Letter to a Person",
+   "caption": "fragile piano ballad, soft male vocal, old upright piano, room reverb, lonely, intimate",
+   "lyrics": "[verse]\nI wrote a letter to a person\nI read it to the wall\nI asked about the weather\nand how it feels to fall\n[chorus]\nTeach me how to miss you\nteach me how to sleep\nI've watched you all through winter\nnow tell me what to keep",
+   "duration": 80,
+   "bpm": 64,
+   "keyscale": "E minor",
+   "seed": 602,
+   "steps": 8
+  },
+  {
+   "id": "op_song_motel",
+   "title": "Vacancy",
+   "caption": "slow surf-rock ballad, twangy reverb guitar, lonely male vocal, 1960s, empty road at night",
+   "lyrics": "[verse]\nThe sign says vacancy\nit's said that thirty years\nthe ice machine is humming\nand nobody is here\n[chorus]\nRoom number seven\nthe light is always on\nI keep it clean for someone\nwho left before the dawn",
+   "duration": 80,
+   "bpm": 76,
+   "keyscale": "A major",
+   "seed": 603,
+   "steps": 8
+  },
+  {
+   "id": "op_song_tv",
+   "title": "Channel Nine",
+   "caption": "eerie 1980s synth pop ballad, detached male vocal, warm analog synths, drum machine, nostalgic and lonely",
+   "lyrics": "[verse]\nThe TV says good evening\nI say good evening too\nthe weather man is smiling\nhe's smiling right at you\n[chorus]\nChannel nine, channel nine\nplays all night long\nif you fall asleep before it ends\nit finishes the song",
+   "duration": 80,
+   "bpm": 96,
+   "keyscale": "D minor",
+   "seed": 604,
+   "steps": 8
+  },
+  {
+   "id": "op_song_pier",
+   "title": "The Last Ferry",
+   "caption": "sad sea shanty waltz, accordion and soft male vocal, foghorn in the distance, slow and lonely",
+   "lyrics": "[verse]\nThe last ferry left the pier\nin nineteen eighty one\nI wave to it each midnight\nI never see it come\n[chorus]\nOh the fog rolls in\nand the lamps burn low\nthere's a seat on the last ferry\nfor someone I don't know",
+   "duration": 80,
+   "bpm": 68,
+   "keyscale": "G major",
+   "seed": 605,
+   "steps": 8
+  }
+ ]
+}
