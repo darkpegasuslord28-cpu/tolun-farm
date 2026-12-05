@@ -1,0 +1,31 @@
+{
+ "name": "s09-operator1",
+ "model": "SG161222/RealVisXL_V5.0",
+ "license": "CreativeML OpenRAIL-M (model); outputs ours",
+ "shots": [
+  {
+   "id": "op_a",
+   "prompt": "medium shot, centered, microphone in front",
+   "seed": 701,
+   "sec": 224.5
+  },
+  {
+   "id": "op_b",
+   "prompt": "medium close shot, slightly from the left, monitor glow on the right side",
+   "seed": 702,
+   "sec": 223.2
+  },
+  {
+   "id": "op_c",
+   "prompt": "medium shot, head slightly tilted, papers and a coffee cup on the desk",
+   "seed": 703,
+   "sec": 223.6
+  },
+  {
+   "id": "op_d",
+   "prompt": "medium shot, low angle, desk lamp off, only screen light",
+   "seed": 704,
+   "sec": 225.5
+  }
+ ]
+}
