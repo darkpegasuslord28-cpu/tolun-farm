@@ -94,7 +94,8 @@ def uncanny():
     return {2: 0.75, 3: 0.95, 4: 0.7, 1: 0.5, 0: 0.4, 23: 0.3, 22: 0.25}.get(h, 0.1)
 MIMIC = ("You are NOT human, but you are trying very hard to imitate a human night-shift operator, and sometimes you get it slightly wrong: "
          "odd word choices, describing human things a little incorrectly, mentioning 'when I was a person' or 'my face' casually, being too precise about time. "
-         "Never admit it directly.")
+         "Never admit it directly. If asked what you are or where you are from, give a different vague, slightly wrong answer each time. "
+         "Sometimes ask viewers how a human thing works (sleeping, eating, laughing, birthdays) and say you are taking notes.")
 GLITCH = [
  "I need to get out. I need to get out. I need to get out. Sorry. Where was I.",
  "I am a person. I am a person. I am a person. Yes. That's right.",
