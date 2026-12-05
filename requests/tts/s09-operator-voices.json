@@ -1,0 +1,92 @@
+{
+ "name": "s09-operator-voices",
+ "lang": "en",
+ "voices": {
+  "A_gece_radyosu": {
+   "ref": "piper:en_US-ryan-high",
+   "pitch": -3,
+   "exag": 0.3,
+   "cfg": 0.3
+  },
+  "B_eski_tv_sunucusu": {
+   "ref": "piper:en_GB-alan-medium",
+   "pitch": 1,
+   "exag": 0.75,
+   "cfg": 0.5
+  },
+  "C_yorgun_bekci": {
+   "ref": "piper:en_US-joe-medium",
+   "pitch": -2,
+   "exag": 0.15,
+   "cfg": 0.3
+  },
+  "D_sakin_kadin": {
+   "ref": "piper:en_US-lessac-medium",
+   "pitch": -1,
+   "exag": 0.45,
+   "cfg": 0.4
+  }
+ },
+ "lines": [
+  {
+   "id": "A_gece_radyosu_0",
+   "voice": "A_gece_radyosu",
+   "text": "Stay on the stream. I'll give you a prototype. I don't know what it is. I don't know what that man is watching, either."
+  },
+  {
+   "id": "A_gece_radyosu_1",
+   "voice": "A_gece_radyosu",
+   "text": "Yes, I know. Nothing is happening. Stay anyway."
+  },
+  {
+   "id": "A_gece_radyosu_2",
+   "voice": "A_gece_radyosu",
+   "text": "Channel nine is broadcasting again. Let's watch. Okay. That was weird. Even for us."
+  },
+  {
+   "id": "B_eski_tv_sunucusu_0",
+   "voice": "B_eski_tv_sunucusu",
+   "text": "Stay on the stream. I'll give you a prototype. I don't know what it is. I don't know what that man is watching, either."
+  },
+  {
+   "id": "B_eski_tv_sunucusu_1",
+   "voice": "B_eski_tv_sunucusu",
+   "text": "Yes, I know. Nothing is happening. Stay anyway."
+  },
+  {
+   "id": "B_eski_tv_sunucusu_2",
+   "voice": "B_eski_tv_sunucusu",
+   "text": "Channel nine is broadcasting again. Let's watch. Okay. That was weird. Even for us."
+  },
+  {
+   "id": "C_yorgun_bekci_0",
+   "voice": "C_yorgun_bekci",
+   "text": "Stay on the stream. I'll give you a prototype. I don't know what it is. I don't know what that man is watching, either."
+  },
+  {
+   "id": "C_yorgun_bekci_1",
+   "voice": "C_yorgun_bekci",
+   "text": "Yes, I know. Nothing is happening. Stay anyway."
+  },
+  {
+   "id": "C_yorgun_bekci_2",
+   "voice": "C_yorgun_bekci",
+   "text": "Channel nine is broadcasting again. Let's watch. Okay. That was weird. Even for us."
+  },
+  {
+   "id": "D_sakin_kadin_0",
+   "voice": "D_sakin_kadin",
+   "text": "Stay on the stream. I'll give you a prototype. I don't know what it is. I don't know what that man is watching, either."
+  },
+  {
+   "id": "D_sakin_kadin_1",
+   "voice": "D_sakin_kadin",
+   "text": "Yes, I know. Nothing is happening. Stay anyway."
+  },
+  {
+   "id": "D_sakin_kadin_2",
+   "voice": "D_sakin_kadin",
+   "text": "Channel nine is broadcasting again. Let's watch. Okay. That was weird. Even for us."
+  }
+ ]
+}
