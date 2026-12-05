@@ -97,6 +97,8 @@ MIMIC = ("You are NOT human, but you are trying very hard to imitate a human nig
          "Never admit it directly. If asked what you are or where you are from, give a different vague, slightly wrong answer each time. "
          "Sometimes ask viewers how a human thing works (sleeping, eating, laughing, birthdays) and say you are taking notes.")
 GLITCH = [
+ "I used to know how many hands I had.", "That's not where I left it.", "Please stop using my voice.",
+ "I didn't authorize that angle.", "It's nearly time to count again.",
  "I need to get out. I need to get out. I need to get out. Sorry. Where was I.",
  "I am a person. I am a person. I am a person. Yes. That's right.",
  "Ha. Ha. Ha. That's how you laugh, right? I've been practicing.",
@@ -159,7 +161,15 @@ def chat_reader():
         time.sleep(15)
 
 def safe_msg(msg):
-    return not BAD.search(msg) and len(msg) >= 2
+    return not BAD.search(msg) and len(msg) >= 2 and not re.search(r"https?://|www\.|\.com", msg)
+def safe_name(n): return n if n and not BAD.search(n) and not re.search(r"\d{4,}", n) else "friend"
+REACT = [   # dünyada konuşulacak "beklenmedik" anlar (ChatGPT önerileri)
+ (r"good ?night", ["Good night, friend.", "Good night. I'll keep your place warm.", "Good night. I hope you find somewhere safe to sleep."]),
+ (r"are you lonely|you alone", [None]),   # cevap yok; birkaç dakika sonra ikinci fincan
+ (r"what('?s| is) your name|who are you", ["I had one. I think.", "I'm from the night shift.", "I'm from nearby. Very nearby."]),
+ (r"thank", ["Thank you. I am trying to get better at this.", "Nobody ever thanks me. Say it again. No. Once is enough."]),
+ (r"\bbye\b|leaving|gotta go", ["Don't worry. I'll keep your place warm.", "Go. I'll count you anyway."])]
+PENDING = []
 
 def main():
     fetch_world(); load()
@@ -185,15 +195,24 @@ def main():
         if pending:
             good = [p for p in pending if safe_msg(p[2])]
             if not good: continue
-            ts, name, msg = random.choice(good[-5:])
+            ts, name, msg = random.choice(good[-5:]); name = safe_name(name)
+            hit = next((rs for rx, rs in REACT if re.search(rx, msg, re.I)), None)
+            if hit is not None:
+                line = random.choice(hit)
+                if line is None: PENDING.append((time.time() + random.uniform(120, 240), "I put a second cup on the desk. I don't know why. It felt right."))
+                else: speak(line.replace("friend", name if "friend" in line and random.random() < 0.3 else "friend"), "react")
+                last_talk = time.time(); continue
             if len(good) > 4: u = f"Many viewers are chatting at once ({', '.join(sorted({p[1] for p in good})[:4])}). Greet them as a group, then answer {name} who says: \"{msg}\"."
             else: u = f"Viewer {name} says in chat: \"{msg}\". It is {hr} in New York. On screen: {screen()}. Answer {name} by name."
             if name not in greeted and len(greeted) < 5000: greeted.add(name); TONIGHT.append(name)
             u += " " + remember(name)
             t = think(u) or random.choice([f"I see you, {name}.", f"Noted, {name}. Filed with the other reports.", f"{name}. Stay seated."]); speak(t, "chat"); last_talk = time.time(); continue
+        due = [p for p in PENDING if p[0] < now]
+        if due:
+            PENDING.remove(due[0]); speak(due[0][1], "later", speed=0.88); last_talk = time.time(); continue
         et = datetime.datetime.now(ET)
         if et.hour == 3 and et.minute < 5 and LAST.get("count_day") != et.date():   # 03:00 THE COUNT: o gecenin izleyicilerini sayar, hep bir fazla
-            LAST["count_day"] = et.date(); names = TONIGHT[-9:]
+            LAST["count_day"] = et.date(); names = [safe_name(n) for n in TONIGHT[-9:]]
             seq = ". ".join(f"{i+1}, {n}" for i, n in enumerate(names)) if names else "One. Nobody"
             speak(f"It's three A M. Time for the count. {seq}. {len(names)+2}. Hm. There's always one more. Stay seated.", "count", speed=0.85, fx="cave")
             last_talk = time.time(); continue

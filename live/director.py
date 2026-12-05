@@ -314,7 +314,7 @@ def render(i, t, dur, spec=None):
     nroom = len(LIB["clips"].get("room", []))
     proom = min(0.15, 0.03 * nroom)
     kind = "room" if (anomaly and r < proom * 1.5) or r < proom * 0.5 else ("dvr" if r < 0.35 else ("focus" if r < 0.65 else ("single" if r < 0.8 else "grid")))
-    if "kind" not in spec and random.random() < 0.28: kind = random.choice(["zap", "zap", "split"])   # özgürlük: kanal kayması / karşılaştırma
+    if "kind" not in spec and random.random() < 0.12: kind = random.choice(["zap", "split"])   # özgürlük: kanal kayması / karşılaştırma
     kind = spec.get("kind", kind)
     args, fc, nv = {"grid": shot_grid, "single": shot_single, "room": shot_room, "focus": shot_focus, "dvr": shot_dvr, "program": shot_program, "zap": shot_zap, "split": shot_split}[kind](dur, t_air, anomaly)
     a, bed, _ = audio_args(dur, [])
@@ -417,7 +417,7 @@ def plan():
         if LIB.get("programs") and first: yield prog()
         first = False
         for k in range(random.randint(6, 10)):
-            yield random.uniform(24, 40), {"phase": "calm", "pmul": 0.35}
+            yield random.uniform(35, 65), {"phase": "calm", "pmul": 0.2}
             if LIB.get("programs") and k % 4 == 3: yield prog()   # sakin bölümde de kanal arada "yayın" alır
         for _ in range(random.randint(3, 6)): yield random.uniform(14, 24), {"phase": "unease", "pmul": 0.9, "music": "low"}
         name, steps = random.choice([x for x in STORIES if x[0] != last]); last = name

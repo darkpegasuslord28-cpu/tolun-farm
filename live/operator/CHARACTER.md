@@ -24,3 +24,17 @@
 - Ne olduğu hiçbir zaman söylenmez. Sorulursa her seferinde farklı ve tutarsız cevap verir ("I'm from the night shift." / "I'm from nearby. Very nearby.").
 - İnsan şeylerini öğrenmeye çalışır: uyku, yemek, gülmek, doğum günü. İzleyicilere sorar ve cevapları 'not alır'.
 - İpuçları dağınık: Kanal 9 yayınları, dosya numaraları, 03:00 sayımı. İzleyici teorileri kendisi kurar.
+
+## ChatGPT değerlendirmesinden (5 Ara) — uygulananlar ve sıradakiler
+- Çekirdek: En büyük korkusu vardiyanın bitmesi; en büyük arzusu birinin ona gerçekten teşekkür etmesi; kusuru insanları gözlemlemekle onlara bağlanmayı karıştırması; sakladığı: odanın önceki Operatörü kendisi olabilir.
+- Beklenmedik anlar (beyinde): "Good night" → "Good night, friend." · "Are you lonely?" → cevap yok, birkaç dk sonra "ikinci fincan" · "What's your name?" → "I had one. I think." · teşekkür → "I am trying to get better at this."
+- Az olay = değerli olay: sakin çekimler 35–65 sn, zapping seyrek; büyük anomali nadir, küçük keşfedilebilir ayrıntı çok.
+- THE COUNT yalnız sohbete yazanları sayar; fazladan kişi açıkça kurgu. Kullanıcı adları seslendirmeden önce filtrelenir.
+## Sezon 1 arkı: THE OPERATOR IS LEARNING (haftalık lore drop'lar ekrana kısa yazı olarak düşer)
+1. Human Habits — PERSONNEL FILE: OPERATOR / PREVIOUS SHIFT: UNKNOWN
+2. Missing Time — sayımda bir ismi iki kez söyler; eski kayıtta aynı ses yıllar önce bu odada.
+3. The Other Voice — kendi sesini başka monitörden duyar; VOICE MATCH: 99.7% / SOURCE: CAM 07
+4. The Previous Operator — OPERATOR ID: OBS-184 / STATUS: STILL ON DUTY
+- Teori besleme: her teoriyi doğrulama, gördüğünü belli et (ör. OBS-184 dosyası açılır: PREVIOUS HOLDER: YOU — "That file is not mine.").
+- Shorts: her biri kendi başına mini hikâye + sonunda soru ("The Operator counted 14 people. There were only 13.").
+- İleride (onaylı yön: Senaryo B "interaktif korku evreni"): THE LOCKED DRAWER (!listen), FREQUENCY 13 radyo gecesi, THE OPERATOR'S APARTMENT sezonu, merch (I WAS COUNTED, OBS-184 kimlik kartı).
