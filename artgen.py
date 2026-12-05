@@ -10,8 +10,14 @@ from transformers import pipeline
 from PIL import Image
 req = json.load(open(os.environ["ARTGEN_REQ"])); name = req["name"]; out = f"artgen/{name}"; os.makedirs(out, exist_ok=True)
 torch.set_num_threads(os.cpu_count() or 4)
-pipe = StableDiffusionPipeline.from_pretrained(req.get("model", "Lykon/dreamshaper-8"), torch_dtype=torch.float32, safety_checker=None)
-pipe.scheduler = LCMScheduler.from_config(pipe.scheduler.config); pipe.load_lora_weights("latent-consistency/lcm-lora-sdv1-5"); pipe.fuse_lora()
+MODEL = req.get("model", "Lykon/dreamshaper-8")
+if "XL" in MODEL:   # SDXL (ör. RealVisXL) + LCM-LoRA SDXL: CPU'da yavaş ama Kaggle kuyruğundan bağımsız, çok daha gerçekçi
+    from diffusers import StableDiffusionXLPipeline
+    pipe = StableDiffusionXLPipeline.from_pretrained(MODEL, torch_dtype=torch.float32)
+    pipe.scheduler = LCMScheduler.from_config(pipe.scheduler.config); pipe.load_lora_weights("latent-consistency/lcm-lora-sdxl"); pipe.fuse_lora()
+else:
+    pipe = StableDiffusionPipeline.from_pretrained(MODEL, torch_dtype=torch.float32, safety_checker=None)
+    pipe.scheduler = LCMScheduler.from_config(pipe.scheduler.config); pipe.load_lora_weights("latent-consistency/lcm-lora-sdv1-5"); pipe.fuse_lora()
 depth = pipeline("depth-estimation", model="depth-anything/Depth-Anything-V2-Small-hf")
 W, H, steps = req.get("width", 576), req.get("height", 1024), req.get("steps", 6); meta = []
 for sh in req["shots"]:
