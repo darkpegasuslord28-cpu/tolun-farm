@@ -1,0 +1,14 @@
+{
+ "id": "tr_rock_hayat",
+ "title": "Hayat Böyle",
+ "caption": "upbeat Turkish alternative rock, energetic rough male vocal, fuzz guitars, bouncy bass, singalong chorus, bittersweet but hopeful",
+ "lyrics": "[verse]\nKira yine geldi kapıya\ncüzdan boş, kafam dolu\narkadaşlar dağıldı bir bir\nkimi gurbet kimi yolu\n[verse]\nAma yine de sabah oldu\nçay demlendi ocakta\nhayat böyle dostum\nbazen yukarda bazen aşağıda\n[chorus]\nHayat böyle, hayat böyle\ngülüp geçeceğiz yine\nbir şarkı tut dudağında\ndayan biraz, dayan bu geceye\n[chorus]\nHayat böyle, hayat böyle\ngülüp geçeceğiz yine\nbir şarkı tut dudağında\ndayan biraz, dayan bu geceye",
+ "duration": 165,
+ "bpm": 132,
+ "keyscale": "D major",
+ "seed": 1302,
+ "steps": 8,
+ "gen_seconds": 656,
+ "model": "ACE-Step 1.5 turbo (MIT)",
+ "credit": "Music generated with ACE-Step 1.5 (MIT License)"
+}

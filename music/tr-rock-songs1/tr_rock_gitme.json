@@ -1,0 +1,14 @@
+{
+ "id": "tr_rock_gitme",
+ "title": "Gitme Dedim",
+ "caption": "Turkish alternative rock ballad, warm gritty male vocal, clean guitar arpeggios building to distorted chorus, emotional, heartbreak, 1990s Turkish rock",
+ "lyrics": "[verse]\nKapının önünde durdun\nbavulun yarı açık\ngitme dedim, sesim titredi\nsen sustun, ben yorgun\n[verse]\nMasada iki çay bardağı\nbiri hâlâ sıcak\ngittiğin günden beri\nbu ev biraz daha soğuk\n[chorus]\nGitme dedim, duymadın\nkalbimi yanında aldın\nşimdi her gece yalnızım\nsen hangi şehirde kaldın\n[chorus]\nGitme dedim, duymadın\nkalbimi yanında aldın\nşimdi her gece yalnızım\nsen hangi şehirde kaldın",
+ "duration": 170,
+ "bpm": 86,
+ "keyscale": "A minor",
+ "seed": 1301,
+ "steps": 8,
+ "gen_seconds": 680,
+ "model": "ACE-Step 1.5 turbo (MIT)",
+ "credit": "Music generated with ACE-Step 1.5 (MIT License)"
+}

@@ -1,0 +1,14 @@
+{
+ "id": "tr_rock_yorgun",
+ "title": "Yoruldum",
+ "caption": "Turkish alternative rock, raspy emotional male vocal, overdriven electric guitars, driving bass, live drums, 2000s Istanbul rock, melancholic and powerful chorus",
+ "lyrics": "[verse]\nSabah yine aynı otobüs\naynı yüzler aynı ses\ncebimde bir paket sigara\nbir de söylenmemiş söz\n[verse]\nAkşam olur eve dönerim\nmerdivenler daha dik\nannem arar nasılsın der\niyiyim derim, sesim kısık\n[chorus]\nYoruldum, yoruldum\nbu şehrin yükünden\nbir sen kaldın aklımda\nbir de eski günlerden\n[bridge]\nBırak yağsın yağmur yine\nıslansın bu yorgun beden\nbelki bir gün güneş doğar\nbu karanlık şehirden\n[chorus]\nYoruldum, yoruldum\nbu şehrin yükünden\nbir sen kaldın aklımda\nbir de eski günlerden",
+ "duration": 190,
+ "bpm": 128,
+ "keyscale": "E minor",
+ "seed": 1300,
+ "steps": 8,
+ "gen_seconds": 749,
+ "model": "ACE-Step 1.5 turbo (MIT)",
+ "credit": "Music generated with ACE-Step 1.5 (MIT License)"
+}
