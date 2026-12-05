@@ -2999,7 +2999,8 @@
    "dur": 21.61,
    "title": "ISLAND WEATHER SERVICE",
    "style": "weather",
-   "num": 1
+   "num": 1,
+   "hook": "Visibility inside the station is currently clear. For now."
   },
   {
    "id": "lost-shadow",
@@ -3007,7 +3008,8 @@
    "dur": 22.53,
    "title": "MISSING PERSONS DESK",
    "style": "bulletin",
-   "num": 2
+   "num": 2,
+   "hook": "After midnight, it will collect you."
   },
   {
    "id": "st09-01",
@@ -3015,7 +3017,8 @@
    "dur": 17.05,
    "title": "SIGNAL TEST 09",
    "style": "signal",
-   "num": 3
+   "num": 3,
+   "hook": "Thank you for remaining in position."
   },
   {
    "id": "ad-chair",
@@ -3023,7 +3026,8 @@
    "dur": 20.33,
    "title": "HOME & HARBOR",
    "style": "ad",
-   "num": 4
+   "num": 4,
+   "hook": "Restwell. You were always sitting here."
   },
   {
    "id": "cook-soup",
@@ -3031,7 +3035,8 @@
    "dur": 20.85,
    "title": "THE MIDNIGHT TABLE",
    "style": "cook",
-   "num": 5
+   "num": 5,
+   "hook": "They will be very hungry when they arrive."
   },
   {
    "id": "mpd-01",
@@ -3039,7 +3044,8 @@
    "dur": 24.77,
    "title": "MISSING PERSONS DESK",
    "style": "missing",
-   "num": 6
+   "num": 6,
+   "hook": "If located, please do not confirm visual contact."
   },
   {
    "id": "doc-deer",
@@ -3047,7 +3053,8 @@
    "dur": 22.69,
    "title": "COASTAL FIELD NOTES",
    "style": "doc",
-   "num": 7
+   "num": 7,
+   "hook": "Recent footage suggests it is waiting for you to blink."
   },
   {
    "id": "kids-count",
@@ -3055,7 +3062,8 @@
    "dur": 21.0,
    "title": "LITTLE LANTERN CLUB",
    "style": "kids",
-   "num": 8
+   "num": 8,
+   "hook": "There should be six."
   },
   {
    "id": "csf-01",
@@ -3063,7 +3071,8 @@
    "dur": 21.13,
    "title": "CIVIC SAFETY FILMS",
    "style": "psa",
-   "num": 9
+   "num": 9,
+   "hook": "This concludes the coastal safety reminder."
   },
   {
    "id": "eas-cam5",
@@ -3071,7 +3080,8 @@
    "dur": 21.89,
    "title": "EMERGENCY RELAY",
    "style": "emergency",
-   "num": 10
+   "num": 10,
+   "hook": "Someone will come to count you."
   },
   {
    "id": "talk-caller",
@@ -3079,7 +3089,8 @@
    "dur": 18.01,
    "title": "THE GOOD NIGHT HOUR",
    "style": "talk",
-   "num": 11
+   "num": 11,
+   "hook": "I know. I can see you from here."
   },
   {
    "id": "news-reflection",
@@ -3087,7 +3098,8 @@
    "dur": 24.61,
    "title": "NIGHTLINE 09",
    "style": "news",
-   "num": 12
+   "num": 12,
+   "hook": "Officials remind residents: if your reflection is late, do not wait for it."
   },
   {
    "id": "iws-02",
@@ -3095,7 +3107,8 @@
    "dur": 21.21,
    "title": "ISLAND WEATHER SERVICE",
    "style": "weather",
-   "num": 13
+   "num": 13,
+   "hook": "This is consistent with the current arrangement."
   },
   {
    "id": "hh-01",
@@ -3103,7 +3116,8 @@
    "dur": 21.65,
    "title": "HOME & HARBOR",
    "style": "ad",
-   "num": 14
+   "num": 14,
+   "hook": "Your order has already been received."
   },
   {
    "id": "mpd-02",
@@ -3111,7 +3125,8 @@
    "dur": 21.21,
    "title": "MISSING PERSONS DESK",
    "style": "missing",
-   "num": 15
+   "num": 15,
+   "hook": "The two additional lamps remain lit."
   },
   {
    "id": "csf-02",
@@ -3119,7 +3134,8 @@
    "dur": 21.89,
    "title": "CIVIC SAFETY FILMS",
    "style": "psa",
-   "num": 16
+   "num": 16,
+   "hook": "If you count seven again, do not look at who you counted."
   },
   {
    "id": "st09-02",
@@ -3127,7 +3143,8 @@
    "dur": 19.61,
    "title": "SIGNAL TEST 09",
    "style": "signal",
-   "num": 17
+   "num": 17,
+   "hook": "No action is required."
   },
   {
    "id": "hh-02",
@@ -3135,7 +3152,8 @@
    "dur": 21.77,
    "title": "HOME & HARBOR",
    "style": "ad",
-   "num": 18
+   "num": 18,
+   "hook": "If the rope pulls back, that is not included in the warranty."
   },
   {
    "id": "mpd-03",
@@ -3143,7 +3161,8 @@
    "dur": 21.13,
    "title": "MISSING PERSONS DESK",
    "style": "missing",
-   "num": 19
+   "num": 19,
+   "hook": "His status has been changed to present."
   },
   {
    "id": "csf-03",
@@ -3151,7 +3170,8 @@
    "dur": 20.77,
    "title": "CIVIC SAFETY FILMS",
    "style": "psa",
-   "num": 20
+   "num": 20,
+   "hook": "Please close it. Do not check who is standing behind you."
   },
   {
    "id": "st09-03",
@@ -3159,7 +3179,8 @@
    "dur": 17.09,
    "title": "SIGNAL TEST 09",
    "style": "signal",
-   "num": 21
+   "num": 21,
+   "hook": "Channel seven is not a broadcast channel. Please do not adjust your picture."
   },
   {
    "id": "iws-03",
@@ -3167,7 +3188,8 @@
    "dur": 19.13,
    "title": "ISLAND WEATHER SERVICE",
    "style": "weather",
-   "num": 22
+   "num": 22,
+   "hook": "And yet, the trees on camera one are still moving. Please do not ask why."
   },
   {
    "id": "mpd-04",
@@ -3175,7 +3197,8 @@
    "dur": 19.93,
    "title": "MISSING PERSONS DESK",
    "style": "missing",
-   "num": 23
+   "num": 23,
+   "hook": "The file will remain open while the subject is watching."
   },
   {
    "id": "psa-lamp",
@@ -3183,7 +3206,8 @@
    "dur": 21.93,
    "title": "CIVIC SAFETY FILMS",
    "style": "psa",
-   "num": 24
+   "num": 24,
+   "hook": "Do not answer it. Do not go closer. Thank you for your cooperation."
   },
   {
    "id": "hh-03",
@@ -3191,7 +3215,8 @@
    "dur": 16.97,
    "title": "HOME & HARBOR",
    "style": "ad",
-   "num": 25
+   "num": 25,
+   "hook": "We hope you enjoy your stay."
   },
   {
    "id": "iws-04",
@@ -3199,7 +3224,8 @@
    "dur": 18.21,
    "title": "ISLAND WEATHER SERVICE",
    "style": "weather",
-   "num": 26
+   "num": 26,
+   "hook": "Please keep your feet off the floor."
   },
   {
    "id": "st09-04",
@@ -3207,7 +3233,8 @@
    "dur": 17.89,
    "title": "SIGNAL TEST 09",
    "style": "signal",
-   "num": 27
+   "num": 27,
+   "hook": "Do not describe the eighth colour to other personnel."
   },
   {
    "id": "shop-hour",
@@ -3215,7 +3242,8 @@
    "dur": 23.21,
    "title": "THE OPEN MARKET",
    "style": "ad",
-   "num": 28
+   "num": 28,
+   "hook": "Only three left! And the phones... the phones have been ringing by themselves."
   },
   {
    "id": "weather-fog",
@@ -3223,7 +3251,8 @@
    "dur": 23.01,
    "title": "ISLAND WEATHER SERVICE",
    "style": "weather",
-   "num": 29
+   "num": 29,
+   "hook": "Tomorrow, clear skies. For most of you."
   },
   {
    "id": "st09-05",
@@ -3231,7 +3260,8 @@
    "dur": 16.13,
    "title": "SIGNAL TEST 09",
    "style": "signal",
-   "num": 30
+   "num": 30,
+   "hook": "Synchronisation was successful on the second attempt."
   },
   {
    "id": "travel-pier",
@@ -3239,7 +3269,8 @@
    "dur": 20.33,
    "title": "FOUNDATION FOR TOMORROW",
    "style": "ad",
-   "num": 31
+   "num": 31,
+   "hook": "The return ferry is not currently in service."
   },
   {
    "id": "st09-06",
@@ -3247,7 +3278,8 @@
    "dur": 14.49,
    "title": "SIGNAL TEST 09",
    "style": "signal",
-   "num": 32
+   "num": 32,
+   "hook": "We can see you now."
   }
  ],
  "credits": [
