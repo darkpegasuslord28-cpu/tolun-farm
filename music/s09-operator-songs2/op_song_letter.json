@@ -1,0 +1,14 @@
+{
+ "id": "op_song_letter",
+ "title": "Letter to a Person",
+ "caption": "fragile piano ballad, soft male vocal, old upright piano, room reverb, lonely, intimate",
+ "lyrics": "[verse]\nI wrote a letter to a person\nI read it to the wall\nI asked about the weather\nand how it feels to fall\n[chorus]\nTeach me how to miss you\nteach me how to sleep\nI've watched you all through winter\nnow tell me what to keep",
+ "duration": 80,
+ "bpm": 64,
+ "keyscale": "E minor",
+ "seed": 602,
+ "steps": 8,
+ "gen_seconds": 306,
+ "model": "ACE-Step 1.5 turbo (MIT)",
+ "credit": "Music generated with ACE-Step 1.5 (MIT License)"
+}

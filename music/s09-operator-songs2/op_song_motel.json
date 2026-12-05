@@ -1,0 +1,14 @@
+{
+ "id": "op_song_motel",
+ "title": "Vacancy",
+ "caption": "slow surf-rock ballad, twangy reverb guitar, lonely male vocal, 1960s, empty road at night",
+ "lyrics": "[verse]\nThe sign says vacancy\nit's said that thirty years\nthe ice machine is humming\nand nobody is here\n[chorus]\nRoom number seven\nthe light is always on\nI keep it clean for someone\nwho left before the dawn",
+ "duration": 80,
+ "bpm": 76,
+ "keyscale": "A major",
+ "seed": 603,
+ "steps": 8,
+ "gen_seconds": 305,
+ "model": "ACE-Step 1.5 turbo (MIT)",
+ "credit": "Music generated with ACE-Step 1.5 (MIT License)"
+}

@@ -1,0 +1,14 @@
+{
+ "id": "op_song_radio",
+ "title": "Frequency Thirteen",
+ "caption": "dreamy lo-fi radio song, distant male vocal through old radio, warm tape, soft synth pads, melancholic",
+ "lyrics": "[verse]\nI found a station no one hears\nat thirteen past the hour\nit plays the songs you used to sing\nbefore they cut the power\n[chorus]\nIs anybody listening\nis anybody there\nI'm talking to the static\nand the static talks back here",
+ "duration": 80,
+ "bpm": 84,
+ "keyscale": "F minor",
+ "seed": 601,
+ "steps": 8,
+ "gen_seconds": 306,
+ "model": "ACE-Step 1.5 turbo (MIT)",
+ "credit": "Music generated with ACE-Step 1.5 (MIT License)"
+}

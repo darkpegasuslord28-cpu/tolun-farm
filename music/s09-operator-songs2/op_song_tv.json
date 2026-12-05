@@ -1,0 +1,14 @@
+{
+ "id": "op_song_tv",
+ "title": "Channel Nine",
+ "caption": "eerie 1980s synth pop ballad, detached male vocal, warm analog synths, drum machine, nostalgic and lonely",
+ "lyrics": "[verse]\nThe TV says good evening\nI say good evening too\nthe weather man is smiling\nhe's smiling right at you\n[chorus]\nChannel nine, channel nine\nplays all night long\nif you fall asleep before it ends\nit finishes the song",
+ "duration": 80,
+ "bpm": 96,
+ "keyscale": "D minor",
+ "seed": 604,
+ "steps": 8,
+ "gen_seconds": 307,
+ "model": "ACE-Step 1.5 turbo (MIT)",
+ "credit": "Music generated with ACE-Step 1.5 (MIT License)"
+}

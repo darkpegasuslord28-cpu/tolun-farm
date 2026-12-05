@@ -1,0 +1,14 @@
+{
+ "id": "op_song_seat",
+ "title": "Stay Seated",
+ "caption": "slow nostalgic 1960s doo-wop ballad, lonely male vocal, reverb, soft drums, vinyl crackle, late night",
+ "lyrics": "[verse]\nThe diner closed an hour ago\nthe jukebox still plays slow\nI saved a seat beside the door\nfor someone I don't know\n[chorus]\nStay seated, darling, stay\nthe night won't go away\nI'll watch the road for both of us\nuntil the sky turns grey",
+ "duration": 80,
+ "bpm": 70,
+ "keyscale": "C major",
+ "seed": 600,
+ "steps": 8,
+ "gen_seconds": 307,
+ "model": "ACE-Step 1.5 turbo (MIT)",
+ "credit": "Music generated with ACE-Step 1.5 (MIT License)"
+}

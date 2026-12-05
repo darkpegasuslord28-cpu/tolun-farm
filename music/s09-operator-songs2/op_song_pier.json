@@ -1,0 +1,14 @@
+{
+ "id": "op_song_pier",
+ "title": "The Last Ferry",
+ "caption": "sad sea shanty waltz, accordion and soft male vocal, foghorn in the distance, slow and lonely",
+ "lyrics": "[verse]\nThe last ferry left the pier\nin nineteen eighty one\nI wave to it each midnight\nI never see it come\n[chorus]\nOh the fog rolls in\nand the lamps burn low\nthere's a seat on the last ferry\nfor someone I don't know",
+ "duration": 80,
+ "bpm": 68,
+ "keyscale": "G major",
+ "seed": 605,
+ "steps": 8,
+ "gen_seconds": 309,
+ "model": "ACE-Step 1.5 turbo (MIT)",
+ "credit": "Music generated with ACE-Step 1.5 (MIT License)"
+}
