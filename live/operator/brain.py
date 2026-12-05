@@ -70,6 +70,7 @@ def think(user):
     t = re.sub(r"[*_#\"“”]|\(.*?\)|\[.*?\]", "", t).strip()
     s = re.split(r"(?<=[.!?])\s+", t); t = " ".join(s[:2])[:220]
     if not t or BAD.search(t) or re.search(r"\b(AI|language model|assistant)\b", t): return None
+    if re.search(r"(?i)(rules|request|can't engage|cannot engage|i'm sorry, but|as an)", t): return None
     if re.match(r"(?i)(the )?operator\b", t) or re.search(r"(?i)\b(looks at|smiles|sighs|leans|nods)\b", t): return None   # sahne notu, söz değil
     return t
 
@@ -141,7 +142,7 @@ def main():
             if len(good) > 4: u = f"Many viewers are chatting at once ({', '.join(sorted({p[1] for p in good})[:4])}). Greet them as a group, then answer {name} who says: \"{msg}\"."
             else: u = f"Viewer {name} says in chat: \"{msg}\". It is {hr} in New York. On screen: {screen()}. Answer {name} by name."
             if name not in greeted and len(greeted) < 5000: greeted.add(name)
-            t = think(u) or f"I see you, {name}."; speak(t, "chat"); last_talk = time.time(); continue
+            t = think(u) or random.choice([f"I see you, {name}.", f"Noted, {name}. Filed with the other reports.", f"{name}. Stay seated."]); speak(t, "chat"); last_talk = time.time(); continue
         if now - last_talk > random.uniform(80, 150):   # yalnız yayıncı: kendi kendine konuşur
             r = random.random()
             if r < 0.25 and WORLD: u = f"Nobody is chatting. Mention this calmly in your dry way, as small talk: {WORLD.pop()}"

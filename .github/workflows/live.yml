@@ -19,6 +19,12 @@ jobs:
         run: git clone -q --depth 1 -b live-lib "https://github.com/${{ github.repository }}" lib && du -sh lib
       - name: Araçlar
         run: sudo apt-get -qq update && sudo apt-get -qq install -y ffmpeg fonts-dejavu-core >/dev/null && nproc
+      - uses: actions/cache@v4
+        with: { path: ~/.cache/opm, key: opm-v2 }
+      - name: Operatör beyni
+        id: brain
+        continue-on-error: true
+        run: bash live/operator/setup.sh && echo "ok=1" >> $GITHUB_OUTPUT
       - name: Yayın
         env:
           KEY: ${{ secrets.YT_STREAM_KEY_STATION09 }}
@@ -27,16 +33,22 @@ jobs:
           [ -n "$KEY" ] || { echo "YT_STREAM_KEY_STATION09 secret yok"; exit 1; }
           SEC=$(python3 -c "print(int(float('$H')*3600))")
           END=$(( $(date +%s) + SEC ))
+          BR="${{ steps.brain.outputs.ok }}"; [ "$BR" = "1" ] && export OP_BRAIN=1 || export OP_BRAIN=0
           touch director.log; tail -F director.log | grep --line-buffered -E "HATA|ZAMAN|Traceback|Error" &
           while [ $(date +%s) -lt $END ]; do   # çökerse kendini toparlar
-            rm -f feed.ts; mkfifo feed.ts
+            rm -f feed.ts op.pcm; mkfifo feed.ts
+            if [ "$OP_BRAIN" = "1" ]; then
+              mkfifo op.pcm; rm -rf /tmp/opspool; python3 live/operator/mixer.py op.pcm 2>> director.log & MP=$!
+              OP_THREADS=2 python3 live/operator/brain.py lib/library.json 2>> brain.log & BP=$!
+              AIN=(-f s16le -ar 44100 -ac 2 -i op.pcm); AMAP=(-filter_complex "[0:a][1:a]amix=inputs=2:duration=first:normalize=0[a]" -map 0:v -map "[a]" -c:v copy -c:a aac -b:a 128k -ar 44100)
+            else AIN=(); AMAP=(-c copy); fi
             REM=$(( END - $(date +%s) ))
             python3 live/director.py lib/library.json feed.ts "$REM" --epoch $(date +%s) 2>> director.log &
             DP=$!
-            ffmpeg -hide_banner -loglevel error -re -fflags +genpts -f mpegts -i feed.ts -c copy -f flv "rtmp://a.rtmp.youtube.com/live2/$KEY" 2>&1 | sed "s/$KEY/***/g" || true
-            kill $DP 2>/dev/null; echo "yeniden bağlanıyor $(date -u +%T)"; sleep 3
+            ffmpeg -hide_banner -loglevel error -re -fflags +genpts -f mpegts -i feed.ts "${AIN[@]}" "${AMAP[@]}" -f flv "rtmp://a.rtmp.youtube.com/live2/$KEY" 2>&1 | sed "s/$KEY/***/g" || true
+            kill $DP ${MP:-} ${BP:-} 2>/dev/null; MP=; BP=; echo "yeniden bağlanıyor $(date -u +%T)"; sleep 3
           done
-          tail -20 director.log
+          tail -20 director.log; grep -E "SAY|chat" brain.log | tail -40 || true
       - name: Röle
         if: ${{ success() && inputs.relay == 'true' }}
         env: {GH_TOKEN: "${{ github.token }}"}
