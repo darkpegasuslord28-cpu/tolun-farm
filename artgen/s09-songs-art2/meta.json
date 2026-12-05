@@ -1,0 +1,43 @@
+{
+ "name": "s09-songs-art2",
+ "model": "SG161222/RealVisXL_V5.0",
+ "license": "CreativeML OpenRAIL-M (model); outputs ours",
+ "shots": [
+  {
+   "id": "sc_motel",
+   "prompt": "an empty roadside motel at night, one lit window, vintage car, fog",
+   "seed": 821,
+   "sec": 623.9
+  },
+  {
+   "id": "sc_pier",
+   "prompt": "a wooden pier at night with a single lantern, calm black water, distant lighthouse",
+   "seed": 822,
+   "sec": 600.1
+  },
+  {
+   "id": "sc_tv",
+   "prompt": "an old television glowing in an empty living room at night, armchair, lace curtains",
+   "seed": 823,
+   "sec": 605.9
+  },
+  {
+   "id": "sc_train",
+   "prompt": "an empty train platform at night under sodium lights, rain, 1970s",
+   "seed": 824,
+   "sec": 611.5
+  },
+  {
+   "id": "sc_booth",
+   "prompt": "a lit telephone booth alone on a foggy street corner at night",
+   "seed": 825,
+   "sec": 612.9
+  },
+  {
+   "id": "sc_window",
+   "prompt": "a rainy window at night seen from inside a dark room, city lights blurred",
+   "seed": 826,
+   "sec": 623.0
+  }
+ ]
+}
