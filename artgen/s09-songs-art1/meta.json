@@ -1,0 +1,31 @@
+{
+ "name": "s09-songs-art1",
+ "model": "SG161222/RealVisXL_V5.0",
+ "license": "CreativeML OpenRAIL-M (model); outputs ours",
+ "shots": [
+  {
+   "id": "cover_hands",
+   "prompt": "a single coffee cup on a diner counter at 3 am, empty stools, neon reflection on the window, rain outside",
+   "seed": 811,
+   "sec": 690.6
+  },
+  {
+   "id": "cover_lamps",
+   "prompt": "a row of old street lamps disappearing into thick fog by the sea, one lamp flickering",
+   "seed": 812,
+   "sec": 686.1
+  },
+  {
+   "id": "cover_count",
+   "prompt": "rows of empty wooden chairs in a dim old community hall, one chair turned toward the camera",
+   "seed": 813,
+   "sec": 686.1
+  },
+  {
+   "id": "cover_out",
+   "prompt": "an old radio glowing on a table by a rainy window in a dark small apartment",
+   "seed": 814,
+   "sec": 685.7
+  }
+ ]
+}
