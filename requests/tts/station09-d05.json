@@ -1,0 +1,64 @@
+{
+ "name": "station09-d05",
+ "lang": "en",
+ "voices": {
+  "bcast": {
+   "ref": "url:https://raw.githubusercontent.com/darkpegasuslord28-cpu/tolun-farm/i2v-cache/i2v/cinema-ep001-vo/ref_bcast.wav",
+   "pitch": 0,
+   "exag": 0.3,
+   "cfg": 0.3
+  }
+ },
+ "lines": [
+  {
+   "id": "n1",
+   "voice": "bcast",
+   "text": "West shore. Zero one fifty-two."
+  },
+  {
+   "id": "n2",
+   "voice": "bcast",
+   "text": "One light source was observed at sea. No vessel was registered."
+  },
+  {
+   "id": "n3",
+   "voice": "bcast",
+   "text": "The operator walked toward the water. Distance to the light did not change."
+  },
+  {
+   "id": "n4",
+   "voice": "bcast",
+   "text": "A second light source was recorded at sea. The operator's lamp was not recorded on shore."
+  },
+  {
+   "id": "n5",
+   "voice": "bcast",
+   "text": "Do not signal the light. Do not walk toward the water to verify."
+  },
+  {
+   "id": "m1",
+   "voice": "bcast",
+   "text": "Lighthouse path. Zero three forty."
+  },
+  {
+   "id": "m2",
+   "voice": "bcast",
+   "text": "The island has one lighthouse. It has not operated since the station opened."
+  },
+  {
+   "id": "m3",
+   "voice": "bcast",
+   "text": "Two beams were counted."
+  },
+  {
+   "id": "m4",
+   "voice": "bcast",
+   "text": "The second beam turned against the first. It stopped when it reached the operator."
+  },
+  {
+   "id": "m5",
+   "voice": "bcast",
+   "text": "Do not stand in the second beam. Do not count the rotations."
+  }
+ ]
+}
