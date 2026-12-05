@@ -54,7 +54,7 @@ def cam_assign(k, t_air):
     used = {v[0] for v in CAMS.values()}; L = [x for x in cam_pool(k) if P(x["path"]) not in used] or cam_pool(k)
     x = random.choice(L); CAMS[k] = (P(x["path"]), x.get("dur", 10), t_air)
 def cam_feed(k, t_air, need):
-    if k not in CAMS: cam_assign(k, t_air)
+    if k not in CAMS or t_air - CAMS[k][2] > CAMS[k][1] * 2.5: cam_assign(k, t_air)   # aynı klip ~1 dk'dan fazla dönmesin
     p, d, t0 = CAMS[k]
     return p, d, (t_air - t0) % max(1.0, d - need - 0.2) if d > need + 0.5 else 0.0
 def cam_label(k): return LIB["cams"].get(str(k)) or CAMNAME.get(k, "PERIMETER")
@@ -236,7 +236,8 @@ def shot_dvr(dur, t_air, anomaly):
 
 def render(i, t, dur, spec=None):
     spec = spec or {}; FORCE.clear(); FORCE.update(spec)
-    if CAMS and random.random() < 0.08: cam_assign(random.choice([1, 2, 3, 4, 5, 6, 9]), EPOCH + t)
+    for _ in range(2):   # her çekimde 1-2 kamera yeni görüntüye geçer
+        if CAMS and random.random() < 0.6: cam_assign(random.choice([1, 2, 3, 4, 5, 6, 9]), EPOCH + t)
     t_air = EPOCH + t
     anomaly = spec["anomaly"] if "anomaly" in spec else random.random() < danger(t_air) * spec.get("pmul", 1.0)
     r = random.random()

@@ -141,7 +141,7 @@ def build(P):
     r = subprocess.run(["ffmpeg", "-loglevel", "error", "-y", *args, "-filter_complex", ";".join(fc), "-map", "[v]", "-map", "[a]", "-t", f"{TT:.2f}",
                         "-c:v", "libx264", "-preset", "medium", "-crf", "26", "-c:a", "aac", "-b:a", "128k", out], capture_output=True, text=True)
     if r.returncode: print("HATA", pid, r.stderr[-600:]); return None
-    return {"id": pid, "path": f"programs/{pid}.mp4", "dur": round(TT, 2), "title": P["brand"], "style": P["style"]}
+    return {"id": pid, "path": f"programs/{pid}.mp4", "dur": round(TT, 2), "title": P["brand"], "style": P["style"], "hook": P.get("hook") or P["lines"][-1][1]}
 
 progs = [p for p in J.get("programs", []) if p.get("style")]   # yalnız garip-TV yayınları (eski kendi Shorts'larımız çıkarıldı)
 for P in B["programs"]:
