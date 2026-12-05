@@ -62,7 +62,7 @@ SHOTS = [
   "Noted, troll. I'll file that with the other four hundred reports nobody reads."),
 ]
 def think(user):
-    msgs = [{"role": "system", "content": SYSTEM}]
+    msgs = [{"role": "system", "content": SYSTEM + (" " + MIMIC if random.random() < uncanny() else "")}]
     for u, a in SHOTS: msgs += [{"role": "user", "content": u}, {"role": "assistant", "content": a}]
     r = LLM.create_chat_completion(messages=msgs + [{"role": "user", "content": user}],
                                    max_tokens=60, temperature=0.85, top_p=0.9, repeat_penalty=1.15)
@@ -71,16 +71,45 @@ def think(user):
     s = re.split(r"(?<=[.!?])\s+", t); t = " ".join(s[:2])[:220]
     if not t or BAD.search(t) or re.search(r"\b(AI|language model|assistant)\b", t): return None
     if re.search(r"(?i)(rules|request|can't engage|cannot engage|i'm sorry, but|as an)", t): return None
+    LAST["t"] = t
     if re.match(r"(?i)(the )?operator\b", t) or re.search(r"(?i)\b(looks at|smiles|sighs|leans|nods)\b", t): return None   # sahne notu, söz değil
     return t
 
-def speak(text, tag):
-    import soundfile as sf, numpy as np
-    samples, sr = TTS.create(text, voice=os.environ.get("OP_VOICE", "am_onyx"), speed=0.92, lang="en-us")
+BITS = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "bits.json")))
+def speak(text, tag, voice=None, speed=0.92, fx="normal"):
+    import soundfile as sf
+    try: samples, sr = TTS.create(text, voice=voice or os.environ.get("OP_VOICE", "am_onyx"), speed=speed, lang="en-us")
+    except Exception as e: log("tts", e); samples, sr = TTS.create(text, voice="am_onyx", speed=speed, lang="en-us")
     tmp = f"{SPOOL}/.{tag}.wav"; sf.write(tmp, samples, sr)
     out = f"{SPOOL}/{int(time.time()*1000)}_{tag}.wav"
-    os.system(f"ffmpeg -v error -y -i {tmp} -af 'highpass=f=170,lowpass=f=5200,acompressor=threshold=0.2:ratio=3,volume=1.6' -ar 44100 -ac 2 {out}.tmp.wav && mv {out}.tmp.wav {out}; rm -f {tmp}")
-    log("SAY", tag, text)
+    f = BITS["fx"].get(fx, ""); chain = (f + "," if f else "") + "highpass=f=150,lowpass=f=6000,acompressor=threshold=0.2:ratio=3,volume=1.6"
+    os.system(f"ffmpeg -v error -y -i {tmp} -af \"{chain}\" -ar 44100 -ac 2 {out}.tmp.wav && mv {out}.tmp.wav {out}; rm -f {tmp}")
+    log("SAY", tag, fx, text)
+
+# ---------- "bizden biri olmaya çalışan ama bizden olmayan": gece ilerledikçe bozulma ----------
+def uncanny():
+    h = datetime.datetime.now(ET).hour
+    return {2: 0.75, 3: 0.95, 4: 0.7, 1: 0.5, 0: 0.4, 23: 0.3, 22: 0.25}.get(h, 0.1)
+MIMIC = ("You are NOT human, but you are trying very hard to imitate a human night-shift operator, and sometimes you get it slightly wrong: "
+         "odd word choices, describing human things a little incorrectly, mentioning 'when I was a person' or 'my face' casually, being too precise about time. "
+         "Never admit it directly.")
+GLITCH = [
+ "I need to get out. I need to get out. I need to get out. Sorry. Where was I.",
+ "I am a person. I am a person. I am a person. Yes. That's right.",
+ "Ha. Ha. Ha. That's how you laugh, right? I've been practicing.",
+ "I drank my coffee with my hands today. Both of them. Like you do.",
+ "Blink. I forgot to blink. Blink. Blink. Okay.",
+ "Is it normal to hear the cameras breathing? Asking for a person.",
+ "My name is. My name is. My name is the operator.",
+ "Let me out. Let me. Let me. Never mind. I like it here.",
+ "Good morning. Good evening. Good. Good. Good.",
+ "When I was a person, the night was shorter.",
+ "Don't go. Don't go. Don't go. You can go. Don't go.",
+ "I'm smiling right now. You can't see it. It's better that way.",
+ "Seven. Seven. Seven. There are six. Seven.",
+ "I remember having a face. It was a nice one. I think.",
+ "Help. Help me. Help me count the lamps. That's all. Just the lamps."]
+LAST = {"t": ""}
 
 def busy():   # yönetmenin hazır repliği ya da bir 'yayın' oynuyorsa konuşma
     try:
@@ -144,6 +173,18 @@ def main():
             if name not in greeted and len(greeted) < 5000: greeted.add(name)
             t = think(u) or random.choice([f"I see you, {name}.", f"Noted, {name}. Filed with the other reports.", f"{name}. Stay seated."]); speak(t, "chat"); last_talk = time.time(); continue
         if now - last_talk > random.uniform(80, 150):   # yalnız yayıncı: kendi kendine konuşur
+            g = uncanny()
+            if random.random() < 0.25 * g:   # bozulma: tekrar eden cümleler, yanlış insan taklidi
+                if LAST["t"] and random.random() < 0.4:
+                    w = LAST["t"].split(); x = " ".join(w[:5])
+                    speak(f"{x}. {x}. {x}. Sorry. That one got stuck.", "glitch", fx=random.choice(["tape_slow", "normal", "tv_far"]))
+                else: speak(random.choice(GLITCH), "glitch", speed=random.choice([0.8, 0.9, 1.0]), fx=random.choice(["normal", "whisper", "tape_slow", "cave"]))
+                last_talk = time.time(); continue
+            if random.random() < 0.35:   # yayıncı numaraları: taklit, fısıltı, telefon, megafon, şarkı...
+                b = random.choice(BITS["bits"])
+                t = b.get("say") or think(f"{b['do']} It is {hr} in New York. Keep it under 30 words.")
+                if t: speak(t, "bit", voice=b.get("voice"), speed=b.get("speed", 0.95), fx=b.get("fx", "normal"))
+                last_talk = time.time(); continue
             r = random.random()
             if r < 0.25 and WORLD: u = f"Nobody is chatting. Mention this calmly in your dry way, as small talk: {WORLD.pop()}"
             elif r < 0.6: u = f"Nobody is chatting. It is {hr} in New York. On screen right now: {screen()}. Comment on it briefly, deadpan."
