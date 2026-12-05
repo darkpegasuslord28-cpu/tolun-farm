@@ -284,6 +284,61 @@
     "path": "clips/park_0164.mp4",
     "dur": 25.0,
     "shift": 1.0
+   },
+   {
+    "path": "clips/park_0409.mp4",
+    "dur": 25.0,
+    "shift": 0.0
+   },
+   {
+    "path": "clips/park_0410.mp4",
+    "dur": 22.24,
+    "shift": 0.0
+   },
+   {
+    "path": "clips/park_0411.mp4",
+    "dur": 22.52,
+    "shift": 0.0
+   },
+   {
+    "path": "clips/park_0412.mp4",
+    "dur": 6.8,
+    "shift": 0.0
+   },
+   {
+    "path": "clips/park_0413.mp4",
+    "dur": 6.0,
+    "shift": 0.0
+   },
+   {
+    "path": "clips/park_0432.mp4",
+    "dur": 25.0,
+    "shift": 2.0
+   },
+   {
+    "path": "clips/park_0433.mp4",
+    "dur": 21.08,
+    "shift": 1.0
+   },
+   {
+    "path": "clips/park_0434.mp4",
+    "dur": 25.0,
+    "shift": 4.12
+   },
+   {
+    "path": "clips/park_0435.mp4",
+    "dur": 13.52,
+    "shift": 2.0
+   },
+   {
+    "path": "clips/park_0436.mp4",
+    "dur": 7.0,
+    "shift": 1.0
+   },
+   {
+    "path": "clips/park_0437.mp4",
+    "dur": 10.76,
+    "shift": 12.04
    }
   ],
   "coast": [
@@ -616,6 +671,21 @@
     "path": "clips/coast_0359.mp4",
     "dur": 8.28,
     "shift": 0.0
+   },
+   {
+    "path": "clips/coast_0403.mp4",
+    "dur": 25.0,
+    "shift": 0.0
+   },
+   {
+    "path": "clips/coast_0404.mp4",
+    "dur": 9.6,
+    "shift": 0.0
+   },
+   {
+    "path": "clips/coast_0406.mp4",
+    "dur": 25.0,
+    "shift": 0.0
    }
   ],
   "anomaly": [
@@ -702,6 +772,51 @@
    {
     "path": "clips/anomaly_0182.mp4",
     "dur": 21.6,
+    "shift": 0.0
+   },
+   {
+    "path": "clips/anomaly_0420.mp4",
+    "dur": 12.28,
+    "shift": 1.0
+   },
+   {
+    "path": "clips/anomaly_0421.mp4",
+    "dur": 25.0,
+    "shift": 0.0
+   },
+   {
+    "path": "clips/anomaly_0422.mp4",
+    "dur": 6.68,
+    "shift": 0.0
+   },
+   {
+    "path": "clips/anomaly_0423.mp4",
+    "dur": 25.0,
+    "shift": 0.0
+   },
+   {
+    "path": "clips/anomaly_0424.mp4",
+    "dur": 24.04,
+    "shift": 0.0
+   },
+   {
+    "path": "clips/anomaly_0425.mp4",
+    "dur": 25.0,
+    "shift": 0.0
+   },
+   {
+    "path": "clips/anomaly_0438.mp4",
+    "dur": 25.0,
+    "shift": 0.0
+   },
+   {
+    "path": "clips/anomaly_0440.mp4",
+    "dur": 17.92,
+    "shift": 1.41
+   },
+   {
+    "path": "clips/anomaly_0442.mp4",
+    "dur": 6.4,
     "shift": 0.0
    }
   ],
@@ -1066,6 +1181,26 @@
    {
     "path": "clips/interior_0314.mp4",
     "dur": 15.56,
+    "shift": 0.0
+   },
+   {
+    "path": "clips/interior_0397.mp4",
+    "dur": 10.24,
+    "shift": 0.0
+   },
+   {
+    "path": "clips/interior_0398.mp4",
+    "dur": 23.0,
+    "shift": 2.24
+   },
+   {
+    "path": "clips/interior_0400.mp4",
+    "dur": 16.68,
+    "shift": 0.0
+   },
+   {
+    "path": "clips/interior_0401.mp4",
+    "dur": 25.0,
     "shift": 0.0
    }
   ],
@@ -1846,6 +1981,71 @@
     "path": "clips/urban_0384.mp4",
     "dur": 6.96,
     "shift": 1.0
+   },
+   {
+    "path": "clips/urban_0393.mp4",
+    "dur": 20.84,
+    "shift": 17.12
+   },
+   {
+    "path": "clips/urban_0394.mp4",
+    "dur": 7.0,
+    "shift": 0.0
+   },
+   {
+    "path": "clips/urban_0396.mp4",
+    "dur": 25.0,
+    "shift": 1.0
+   },
+   {
+    "path": "clips/urban_0415.mp4",
+    "dur": 5.44,
+    "shift": 0.0
+   },
+   {
+    "path": "clips/urban_0416.mp4",
+    "dur": 19.2,
+    "shift": 0.0
+   },
+   {
+    "path": "clips/urban_0417.mp4",
+    "dur": 25.0,
+    "shift": 23.02
+   },
+   {
+    "path": "clips/urban_0418.mp4",
+    "dur": 25.0,
+    "shift": 0.0
+   },
+   {
+    "path": "clips/urban_0426.mp4",
+    "dur": 25.0,
+    "shift": 0.0
+   },
+   {
+    "path": "clips/urban_0427.mp4",
+    "dur": 7.6,
+    "shift": 1.0
+   },
+   {
+    "path": "clips/urban_0428.mp4",
+    "dur": 20.84,
+    "shift": 17.12
+   },
+   {
+    "path": "clips/urban_0429.mp4",
+    "dur": 25.0,
+    "shift": 0.0
+   },
+   {
+    "path": "clips/urban_0430.mp4",
+    "dur": 22.36,
+    "shift": 0.0
+   },
+   {
+    "path": "clips/urban_0431.mp4",
+    "dur": 8.28,
+    "shift": 1.0
    }
   ],
   "room_anomaly": [
@@ -1897,7 +2097,8 @@
     "src": "DuckandC1951",
     "title": "Duck and Cover",
     "year": 1951,
-    "license": "http://creativecommons.org/licenses/publicdomain/"
+    "license": "http://creativecommons.org/licenses/publicdomain/",
+    "shift": 0.0
    },
    {
     "path": "archive/DuckandC1951_1.mp4",
@@ -1905,7 +2106,8 @@
     "src": "DuckandC1951",
     "title": "Duck and Cover",
     "year": 1951,
-    "license": "http://creativecommons.org/licenses/publicdomain/"
+    "license": "http://creativecommons.org/licenses/publicdomain/",
+    "shift": 1.0
    },
    {
     "path": "archive/DuckandC1951_2.mp4",
@@ -1913,7 +2115,8 @@
     "src": "DuckandC1951",
     "title": "Duck and Cover",
     "year": 1951,
-    "license": "http://creativecommons.org/licenses/publicdomain/"
+    "license": "http://creativecommons.org/licenses/publicdomain/",
+    "shift": 0.0
    },
    {
     "path": "archive/DuckandC1951_3.mp4",
@@ -1921,7 +2124,8 @@
     "src": "DuckandC1951",
     "title": "Duck and Cover",
     "year": 1951,
-    "license": "http://creativecommons.org/licenses/publicdomain/"
+    "license": "http://creativecommons.org/licenses/publicdomain/",
+    "shift": 0.0
    },
    {
     "path": "archive/isforAto1953_0.mp4",
@@ -1929,7 +2133,8 @@
     "src": "isforAto1953",
     "title": "A is for Atom",
     "year": 1953,
-    "license": "http://creativecommons.org/licenses/publicdomain/"
+    "license": "http://creativecommons.org/licenses/publicdomain/",
+    "shift": 0.0
    },
    {
     "path": "archive/isforAto1953_1.mp4",
@@ -1937,7 +2142,8 @@
     "src": "isforAto1953",
     "title": "A is for Atom",
     "year": 1953,
-    "license": "http://creativecommons.org/licenses/publicdomain/"
+    "license": "http://creativecommons.org/licenses/publicdomain/",
+    "shift": 0.0
    },
    {
     "path": "archive/isforAto1953_2.mp4",
@@ -1945,7 +2151,8 @@
     "src": "isforAto1953",
     "title": "A is for Atom",
     "year": 1953,
-    "license": "http://creativecommons.org/licenses/publicdomain/"
+    "license": "http://creativecommons.org/licenses/publicdomain/",
+    "shift": 11.0
    },
    {
     "path": "archive/isforAto1953_3.mp4",
@@ -1953,7 +2160,8 @@
     "src": "isforAto1953",
     "title": "A is for Atom",
     "year": 1953,
-    "license": "http://creativecommons.org/licenses/publicdomain/"
+    "license": "http://creativecommons.org/licenses/publicdomain/",
+    "shift": 3.0
    },
    {
     "path": "archive/Sleepfor1950_0.mp4",
@@ -1961,7 +2169,8 @@
     "src": "Sleepfor1950",
     "title": "Sleep for Health",
     "year": 1950,
-    "license": "http://creativecommons.org/licenses/publicdomain/"
+    "license": "http://creativecommons.org/licenses/publicdomain/",
+    "shift": 1.0
    },
    {
     "path": "archive/Sleepfor1950_1.mp4",
@@ -1969,7 +2178,8 @@
     "src": "Sleepfor1950",
     "title": "Sleep for Health",
     "year": 1950,
-    "license": "http://creativecommons.org/licenses/publicdomain/"
+    "license": "http://creativecommons.org/licenses/publicdomain/",
+    "shift": 1.0
    },
    {
     "path": "archive/Sleepfor1950_2.mp4",
@@ -1977,7 +2187,8 @@
     "src": "Sleepfor1950",
     "title": "Sleep for Health",
     "year": 1950,
-    "license": "http://creativecommons.org/licenses/publicdomain/"
+    "license": "http://creativecommons.org/licenses/publicdomain/",
+    "shift": 1.0
    },
    {
     "path": "archive/Sleepfor1950_3.mp4",
@@ -1985,7 +2196,8 @@
     "src": "Sleepfor1950",
     "title": "Sleep for Health",
     "year": 1950,
-    "license": "http://creativecommons.org/licenses/publicdomain/"
+    "license": "http://creativecommons.org/licenses/publicdomain/",
+    "shift": 4.0
    },
    {
     "path": "archive/JoanAvoi1947_0.mp4",
@@ -1993,7 +2205,8 @@
     "src": "JoanAvoi1947",
     "title": "Joan Avoids a Cold",
     "year": 1947,
-    "license": "http://creativecommons.org/licenses/publicdomain/"
+    "license": "http://creativecommons.org/licenses/publicdomain/",
+    "shift": 0.0
    },
    {
     "path": "archive/JoanAvoi1947_1.mp4",
@@ -2001,7 +2214,8 @@
     "src": "JoanAvoi1947",
     "title": "Joan Avoids a Cold",
     "year": 1947,
-    "license": "http://creativecommons.org/licenses/publicdomain/"
+    "license": "http://creativecommons.org/licenses/publicdomain/",
+    "shift": 1.0
    },
    {
     "path": "archive/JoanAvoi1947_2.mp4",
@@ -2009,7 +2223,8 @@
     "src": "JoanAvoi1947",
     "title": "Joan Avoids a Cold",
     "year": 1947,
-    "license": "http://creativecommons.org/licenses/publicdomain/"
+    "license": "http://creativecommons.org/licenses/publicdomain/",
+    "shift": 0.0
    },
    {
     "path": "archive/JoanAvoi1947_3.mp4",
@@ -2017,7 +2232,8 @@
     "src": "JoanAvoi1947",
     "title": "Joan Avoids a Cold",
     "year": 1947,
-    "license": "http://creativecommons.org/licenses/publicdomain/"
+    "license": "http://creativecommons.org/licenses/publicdomain/",
+    "shift": 0.0
    },
    {
     "path": "archive/EatforHe1954_0.mp4",
@@ -2025,7 +2241,8 @@
     "src": "EatforHe1954",
     "title": "Eat for Health",
     "year": 1954,
-    "license": "http://creativecommons.org/licenses/publicdomain/"
+    "license": "http://creativecommons.org/licenses/publicdomain/",
+    "shift": 0.0
    },
    {
     "path": "archive/EatforHe1954_1.mp4",
@@ -2033,7 +2250,8 @@
     "src": "EatforHe1954",
     "title": "Eat for Health",
     "year": 1954,
-    "license": "http://creativecommons.org/licenses/publicdomain/"
+    "license": "http://creativecommons.org/licenses/publicdomain/",
+    "shift": 12.17
    },
    {
     "path": "archive/EatforHe1954_2.mp4",
@@ -2041,7 +2259,8 @@
     "src": "EatforHe1954",
     "title": "Eat for Health",
     "year": 1954,
-    "license": "http://creativecommons.org/licenses/publicdomain/"
+    "license": "http://creativecommons.org/licenses/publicdomain/",
+    "shift": 17.0
    },
    {
     "path": "archive/EatforHe1954_3.mp4",
@@ -2049,7 +2268,8 @@
     "src": "EatforHe1954",
     "title": "Eat for Health",
     "year": 1954,
-    "license": "http://creativecommons.org/licenses/publicdomain/"
+    "license": "http://creativecommons.org/licenses/publicdomain/",
+    "shift": 0.0
    },
    {
     "path": "archive/FromtheG1954_0.mp4",
@@ -2057,7 +2277,8 @@
     "src": "FromtheG1954",
     "title": "From the Ground Up",
     "year": 1954,
-    "license": "http://creativecommons.org/licenses/publicdomain/"
+    "license": "http://creativecommons.org/licenses/publicdomain/",
+    "shift": 18.03
    },
    {
     "path": "archive/FromtheG1954_1.mp4",
@@ -2065,7 +2286,8 @@
     "src": "FromtheG1954",
     "title": "From the Ground Up",
     "year": 1954,
-    "license": "http://creativecommons.org/licenses/publicdomain/"
+    "license": "http://creativecommons.org/licenses/publicdomain/",
+    "shift": 8.25
    },
    {
     "path": "archive/FromtheG1954_2.mp4",
@@ -2073,7 +2295,8 @@
     "src": "FromtheG1954",
     "title": "From the Ground Up",
     "year": 1954,
-    "license": "http://creativecommons.org/licenses/publicdomain/"
+    "license": "http://creativecommons.org/licenses/publicdomain/",
+    "shift": 0.0
    },
    {
     "path": "archive/FromtheG1954_3.mp4",
@@ -2081,7 +2304,8 @@
     "src": "FromtheG1954",
     "title": "From the Ground Up",
     "year": 1954,
-    "license": "http://creativecommons.org/licenses/publicdomain/"
+    "license": "http://creativecommons.org/licenses/publicdomain/",
+    "shift": 9.85
    },
    {
     "path": "archive/tomorrow_television_0.mp4",
@@ -2089,7 +2313,8 @@
     "src": "tomorrow_television",
     "title": "Television Tomorrow",
     "year": null,
-    "license": "http://creativecommons.org/licenses/publicdomain/"
+    "license": "http://creativecommons.org/licenses/publicdomain/",
+    "shift": 5.0
    },
    {
     "path": "archive/tomorrow_television_1.mp4",
@@ -2097,7 +2322,8 @@
     "src": "tomorrow_television",
     "title": "Television Tomorrow",
     "year": null,
-    "license": "http://creativecommons.org/licenses/publicdomain/"
+    "license": "http://creativecommons.org/licenses/publicdomain/",
+    "shift": 4.0
    },
    {
     "path": "archive/tomorrow_television_2.mp4",
@@ -2105,7 +2331,8 @@
     "src": "tomorrow_television",
     "title": "Television Tomorrow",
     "year": null,
-    "license": "http://creativecommons.org/licenses/publicdomain/"
+    "license": "http://creativecommons.org/licenses/publicdomain/",
+    "shift": 0.0
    },
    {
     "path": "archive/tomorrow_television_3.mp4",
@@ -2113,7 +2340,8 @@
     "src": "tomorrow_television",
     "title": "Television Tomorrow",
     "year": null,
-    "license": "http://creativecommons.org/licenses/publicdomain/"
+    "license": "http://creativecommons.org/licenses/publicdomain/",
+    "shift": 0.0
    },
    {
     "path": "archive/American1955_0.mp4",
@@ -2121,7 +2349,8 @@
     "src": "American1955",
     "title": "American Harvest (Part I)",
     "year": 1955,
-    "license": "http://creativecommons.org/licenses/publicdomain/"
+    "license": "http://creativecommons.org/licenses/publicdomain/",
+    "shift": 4.0
    },
    {
     "path": "archive/American1955_1.mp4",
@@ -2129,7 +2358,8 @@
     "src": "American1955",
     "title": "American Harvest (Part I)",
     "year": 1955,
-    "license": "http://creativecommons.org/licenses/publicdomain/"
+    "license": "http://creativecommons.org/licenses/publicdomain/",
+    "shift": 1.0
    },
    {
     "path": "archive/American1955_2.mp4",
@@ -2137,7 +2367,8 @@
     "src": "American1955",
     "title": "American Harvest (Part I)",
     "year": 1955,
-    "license": "http://creativecommons.org/licenses/publicdomain/"
+    "license": "http://creativecommons.org/licenses/publicdomain/",
+    "shift": 1.41
    },
    {
     "path": "archive/American1955_3.mp4",
@@ -2145,7 +2376,8 @@
     "src": "American1955",
     "title": "American Harvest (Part I)",
     "year": 1955,
-    "license": "http://creativecommons.org/licenses/publicdomain/"
+    "license": "http://creativecommons.org/licenses/publicdomain/",
+    "shift": 0.0
    },
    {
     "path": "archive/DayofTha1951_0.mp4",
@@ -2153,7 +2385,8 @@
     "src": "DayofTha1951",
     "title": "Day of Thanksgiving, A",
     "year": 1951,
-    "license": "http://creativecommons.org/licenses/publicdomain/"
+    "license": "http://creativecommons.org/licenses/publicdomain/",
+    "shift": 0.0
    },
    {
     "path": "archive/DayofTha1951_1.mp4",
@@ -2161,7 +2394,8 @@
     "src": "DayofTha1951",
     "title": "Day of Thanksgiving, A",
     "year": 1951,
-    "license": "http://creativecommons.org/licenses/publicdomain/"
+    "license": "http://creativecommons.org/licenses/publicdomain/",
+    "shift": 0.0
    },
    {
     "path": "archive/DayofTha1951_2.mp4",
@@ -2169,7 +2403,8 @@
     "src": "DayofTha1951",
     "title": "Day of Thanksgiving, A",
     "year": 1951,
-    "license": "http://creativecommons.org/licenses/publicdomain/"
+    "license": "http://creativecommons.org/licenses/publicdomain/",
+    "shift": 0.0
    },
    {
     "path": "archive/DayofTha1951_3.mp4",
@@ -2177,7 +2412,8 @@
     "src": "DayofTha1951",
     "title": "Day of Thanksgiving, A",
     "year": 1951,
-    "license": "http://creativecommons.org/licenses/publicdomain/"
+    "license": "http://creativecommons.org/licenses/publicdomain/",
+    "shift": 0.0
    },
    {
     "path": "archive/Century21964_0.mp4",
@@ -2185,7 +2421,8 @@
     "src": "Century21964",
     "title": "Century 21 Calling",
     "year": 1964,
-    "license": "http://creativecommons.org/licenses/publicdomain/"
+    "license": "http://creativecommons.org/licenses/publicdomain/",
+    "shift": 2.0
    },
    {
     "path": "archive/Century21964_1.mp4",
@@ -2193,7 +2430,8 @@
     "src": "Century21964",
     "title": "Century 21 Calling",
     "year": 1964,
-    "license": "http://creativecommons.org/licenses/publicdomain/"
+    "license": "http://creativecommons.org/licenses/publicdomain/",
+    "shift": 1.0
    },
    {
     "path": "archive/Century21964_2.mp4",
@@ -2201,7 +2439,8 @@
     "src": "Century21964",
     "title": "Century 21 Calling",
     "year": 1964,
-    "license": "http://creativecommons.org/licenses/publicdomain/"
+    "license": "http://creativecommons.org/licenses/publicdomain/",
+    "shift": 0.0
    },
    {
     "path": "archive/Century21964_3.mp4",
@@ -2209,7 +2448,8 @@
     "src": "Century21964",
     "title": "Century 21 Calling",
     "year": 1964,
-    "license": "http://creativecommons.org/licenses/publicdomain/"
+    "license": "http://creativecommons.org/licenses/publicdomain/",
+    "shift": 0.0
    },
    {
     "path": "archive/TimeSave1936_0.mp4",
@@ -2217,7 +2457,8 @@
     "src": "TimeSave1936",
     "title": "Time Savers for House Makers",
     "year": 1936,
-    "license": "http://creativecommons.org/licenses/publicdomain/"
+    "license": "http://creativecommons.org/licenses/publicdomain/",
+    "shift": 0.0
    },
    {
     "path": "archive/ItsEvery1954_0.mp4",
@@ -2225,7 +2466,8 @@
     "src": "ItsEvery1954",
     "title": "It's Everybody's Business",
     "year": 1954,
-    "license": "http://creativecommons.org/licenses/publicdomain/"
+    "license": "http://creativecommons.org/licenses/publicdomain/",
+    "shift": 1.0
    },
    {
     "path": "archive/ItsEvery1954_1.mp4",
@@ -2233,7 +2475,8 @@
     "src": "ItsEvery1954",
     "title": "It's Everybody's Business",
     "year": 1954,
-    "license": "http://creativecommons.org/licenses/publicdomain/"
+    "license": "http://creativecommons.org/licenses/publicdomain/",
+    "shift": 1.0
    },
    {
     "path": "archive/ItsEvery1954_2.mp4",
@@ -2241,7 +2484,8 @@
     "src": "ItsEvery1954",
     "title": "It's Everybody's Business",
     "year": 1954,
-    "license": "http://creativecommons.org/licenses/publicdomain/"
+    "license": "http://creativecommons.org/licenses/publicdomain/",
+    "shift": 0.0
    },
    {
     "path": "archive/ItsEvery1954_3.mp4",
@@ -2249,7 +2493,8 @@
     "src": "ItsEvery1954",
     "title": "It's Everybody's Business",
     "year": 1954,
-    "license": "http://creativecommons.org/licenses/publicdomain/"
+    "license": "http://creativecommons.org/licenses/publicdomain/",
+    "shift": 1.0
    },
    {
     "path": "archive/HaveITol1958_0.mp4",
@@ -2257,7 +2502,8 @@
     "src": "HaveITol1958",
     "title": "Have I Told You Lately That I Love You?",
     "year": 1958,
-    "license": "http://creativecommons.org/licenses/publicdomain/"
+    "license": "http://creativecommons.org/licenses/publicdomain/",
+    "shift": 0.0
    },
    {
     "path": "archive/HaveITol1958_1.mp4",
@@ -2265,7 +2511,8 @@
     "src": "HaveITol1958",
     "title": "Have I Told You Lately That I Love You?",
     "year": 1958,
-    "license": "http://creativecommons.org/licenses/publicdomain/"
+    "license": "http://creativecommons.org/licenses/publicdomain/",
+    "shift": 1.0
    },
    {
     "path": "archive/HaveITol1958_2.mp4",
@@ -2273,7 +2520,8 @@
     "src": "HaveITol1958",
     "title": "Have I Told You Lately That I Love You?",
     "year": 1958,
-    "license": "http://creativecommons.org/licenses/publicdomain/"
+    "license": "http://creativecommons.org/licenses/publicdomain/",
+    "shift": 1.41
    },
    {
     "path": "archive/HaveITol1958_3.mp4",
@@ -2281,7 +2529,8 @@
     "src": "HaveITol1958",
     "title": "Have I Told You Lately That I Love You?",
     "year": 1958,
-    "license": "http://creativecommons.org/licenses/publicdomain/"
+    "license": "http://creativecommons.org/licenses/publicdomain/",
+    "shift": 0.0
    },
    {
     "path": "archive/CaseofSp1940_0.mp4",
@@ -2289,7 +2538,8 @@
     "src": "CaseofSp1940",
     "title": "Case of Spring Fever, A",
     "year": 1940,
-    "license": "http://creativecommons.org/licenses/publicdomain/"
+    "license": "http://creativecommons.org/licenses/publicdomain/",
+    "shift": 0.0
    },
    {
     "path": "archive/CaseofSp1940_1.mp4",
@@ -2297,7 +2547,8 @@
     "src": "CaseofSp1940",
     "title": "Case of Spring Fever, A",
     "year": 1940,
-    "license": "http://creativecommons.org/licenses/publicdomain/"
+    "license": "http://creativecommons.org/licenses/publicdomain/",
+    "shift": 0.0
    },
    {
     "path": "archive/CaseofSp1940_2.mp4",
@@ -2305,7 +2556,8 @@
     "src": "CaseofSp1940",
     "title": "Case of Spring Fever, A",
     "year": 1940,
-    "license": "http://creativecommons.org/licenses/publicdomain/"
+    "license": "http://creativecommons.org/licenses/publicdomain/",
+    "shift": 0.0
    },
    {
     "path": "archive/CaseofSp1940_3.mp4",
@@ -2313,7 +2565,8 @@
     "src": "CaseofSp1940",
     "title": "Case of Spring Fever, A",
     "year": 1940,
-    "license": "http://creativecommons.org/licenses/publicdomain/"
+    "license": "http://creativecommons.org/licenses/publicdomain/",
+    "shift": 0.0
    },
    {
     "path": "archive/SpotNews1937_0.mp4",
@@ -2321,7 +2574,8 @@
     "src": "SpotNews1937",
     "title": "Spot News",
     "year": 1937,
-    "license": "http://creativecommons.org/licenses/publicdomain/"
+    "license": "http://creativecommons.org/licenses/publicdomain/",
+    "shift": 11.18
    },
    {
     "path": "archive/SpotNews1937_1.mp4",
@@ -2329,7 +2583,8 @@
     "src": "SpotNews1937",
     "title": "Spot News",
     "year": 1937,
-    "license": "http://creativecommons.org/licenses/publicdomain/"
+    "license": "http://creativecommons.org/licenses/publicdomain/",
+    "shift": 1.41
    },
    {
     "path": "archive/SpotNews1937_2.mp4",
@@ -2337,7 +2592,8 @@
     "src": "SpotNews1937",
     "title": "Spot News",
     "year": 1937,
-    "license": "http://creativecommons.org/licenses/publicdomain/"
+    "license": "http://creativecommons.org/licenses/publicdomain/",
+    "shift": 0.0
    },
    {
     "path": "archive/SpotNews1937_3.mp4",
@@ -2345,7 +2601,8 @@
     "src": "SpotNews1937",
     "title": "Spot News",
     "year": 1937,
-    "license": "http://creativecommons.org/licenses/publicdomain/"
+    "license": "http://creativecommons.org/licenses/publicdomain/",
+    "shift": 0.0
    },
    {
     "path": "archive/right_to_health_1_0.mp4",
@@ -2353,7 +2610,8 @@
     "src": "right_to_health_1",
     "title": "Right to Health, A (Part I)",
     "year": null,
-    "license": "http://creativecommons.org/licenses/publicdomain/"
+    "license": "http://creativecommons.org/licenses/publicdomain/",
+    "shift": 0.0
    },
    {
     "path": "archive/right_to_health_1_1.mp4",
@@ -2361,7 +2619,8 @@
     "src": "right_to_health_1",
     "title": "Right to Health, A (Part I)",
     "year": null,
-    "license": "http://creativecommons.org/licenses/publicdomain/"
+    "license": "http://creativecommons.org/licenses/publicdomain/",
+    "shift": 0.0
    },
    {
     "path": "archive/right_to_health_1_2.mp4",
@@ -2369,7 +2628,8 @@
     "src": "right_to_health_1",
     "title": "Right to Health, A (Part I)",
     "year": null,
-    "license": "http://creativecommons.org/licenses/publicdomain/"
+    "license": "http://creativecommons.org/licenses/publicdomain/",
+    "shift": 2.0
    },
    {
     "path": "archive/right_to_health_1_3.mp4",
@@ -2377,7 +2637,8 @@
     "src": "right_to_health_1",
     "title": "Right to Health, A (Part I)",
     "year": null,
-    "license": "http://creativecommons.org/licenses/publicdomain/"
+    "license": "http://creativecommons.org/licenses/publicdomain/",
+    "shift": 0.0
    },
    {
     "path": "archive/WartimeN1943_0.mp4",
@@ -2385,7 +2646,8 @@
     "src": "WartimeN1943",
     "title": "Wartime Nutrition",
     "year": 1943,
-    "license": "http://creativecommons.org/licenses/publicdomain/"
+    "license": "http://creativecommons.org/licenses/publicdomain/",
+    "shift": 1.0
    },
    {
     "path": "archive/WartimeN1943_1.mp4",
@@ -2393,7 +2655,8 @@
     "src": "WartimeN1943",
     "title": "Wartime Nutrition",
     "year": 1943,
-    "license": "http://creativecommons.org/licenses/publicdomain/"
+    "license": "http://creativecommons.org/licenses/publicdomain/",
+    "shift": 0.0
    },
    {
     "path": "archive/WartimeN1943_2.mp4",
@@ -2401,7 +2664,8 @@
     "src": "WartimeN1943",
     "title": "Wartime Nutrition",
     "year": 1943,
-    "license": "http://creativecommons.org/licenses/publicdomain/"
+    "license": "http://creativecommons.org/licenses/publicdomain/",
+    "shift": 0.0
    },
    {
     "path": "archive/WartimeN1943_3.mp4",
@@ -2409,7 +2673,8 @@
     "src": "WartimeN1943",
     "title": "Wartime Nutrition",
     "year": 1943,
-    "license": "http://creativecommons.org/licenses/publicdomain/"
+    "license": "http://creativecommons.org/licenses/publicdomain/",
+    "shift": 1.0
    }
   ]
  },
@@ -2990,7 +3255,59 @@
   "wald-nebel-nacht-de/pexels_34061738.mp4",
   "wald-nebel-nacht-de/pixabay_40034.mp4",
   "wald-nebel-nacht-de/pixabay_50727.mp4",
-  "wald-nebel-nacht-de/pixabay_73290.mp4"
+  "wald-nebel-nacht-de/pixabay_73290.mp4",
+  "cctv-footage/pexels_38779095.mp4",
+  "cctv-footage/pexels_38779110.mp4",
+  "cctv-footage/pexels_5977704.mp4",
+  "cctv-footage/pixabay_12127.mp4",
+  "cctv-footage/pixabay_161045.mp4",
+  "cctv-footage/pixabay_184069.mp4",
+  "empty-corridor-fluorescent-night/pexels_4761720.mp4",
+  "empty-corridor-fluorescent-night/pexels_4761728.mp4",
+  "empty-corridor-fluorescent-night/pexels_4761733.mp4",
+  "empty-corridor-fluorescent-night/pixabay_49375.mp4",
+  "empty-corridor-fluorescent-night/pixabay_63970.mp4",
+  "empty-corridor-fluorescent-night/pixabay_846.mp4",
+  "empty-pier-fog-night/pexels_15040626.mp4",
+  "empty-pier-fog-night/pexels_36244096.mp4",
+  "empty-pier-fog-night/pexels_39042182.mp4",
+  "empty-pier-fog-night/pixabay_129242.mp4",
+  "empty-pier-fog-night/pixabay_260397.mp4",
+  "empty-pier-fog-night/pixabay_328740.mp4",
+  "foggy-street-lamp-night-static/pexels_11839713.mp4",
+  "foggy-street-lamp-night-static/pexels_11839720.mp4",
+  "foggy-street-lamp-night-static/pexels_11839732.mp4",
+  "foggy-street-lamp-night-static/pixabay_21116.mp4",
+  "foggy-street-lamp-night-static/pixabay_21118.mp4",
+  "foggy-street-lamp-night-static/pixabay_23258.mp4",
+  "infrared-camera-night/pexels_30820990.mp4",
+  "infrared-camera-night/pexels_40523664.mp4",
+  "infrared-camera-night/pexels_4844565.mp4",
+  "infrared-camera-night/pixabay_24497.mp4",
+  "infrared-camera-night/pixabay_314643.mp4",
+  "night-vision-forest/pexels_29644229.mp4",
+  "night-vision-forest/pexels_32103785.mp4",
+  "night-vision-forest/pexels_8659958.mp4",
+  "night-vision-forest/pixabay_11721.mp4",
+  "night-vision-forest/pixabay_202844.mp4",
+  "night-vision-forest/pixabay_236711.mp4",
+  "security-camera-footage-night/pexels_39104058.mp4",
+  "security-camera-footage-night/pexels_4970461.mp4",
+  "security-camera-footage-night/pexels_5977704.mp4",
+  "security-camera-footage-night/pixabay_2176.mp4",
+  "security-camera-footage-night/pixabay_336755.mp4",
+  "security-camera-footage-night/pixabay_337459.mp4",
+  "surveillance-camera-parking-lot-night/pexels_12374854.mp4",
+  "surveillance-camera-parking-lot-night/pexels_16966662.mp4",
+  "surveillance-camera-parking-lot-night/pexels_8101852.mp4",
+  "surveillance-camera-parking-lot-night/pixabay_85428.mp4",
+  "surveillance-camera-parking-lot-night/pixabay_85429.mp4",
+  "surveillance-camera-parking-lot-night/pixabay_85433.mp4",
+  "trail-camera-night-animal/pexels_2467495.mp4",
+  "trail-camera-night-animal/pexels_35412474.mp4",
+  "trail-camera-night-animal/pexels_4519682.mp4",
+  "trail-camera-night-animal/pixabay_314643.mp4",
+  "trail-camera-night-animal/pixabay_35366.mp4"
  ],
  "programs": [
   {
