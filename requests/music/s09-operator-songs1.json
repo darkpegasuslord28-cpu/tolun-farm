@@ -1,0 +1,45 @@
+{
+ "name": "s09-operator-songs1",
+ "tracks": [
+  {
+   "id": "op_song_lamps",
+   "caption": "slow eerie lo-fi lullaby, tired male vocal, slightly off-key, music box and tape hiss, analog, haunting, minimal",
+   "lyrics": "[verse]\nFourteen lamps on lamp row\ntwelve of them are real\nI count them every night, you know\nI'm learning how to feel\n[chorus]\nStay seated, stay seated\nthe fog is coming in\nI'll keep your chair warm for you\nwhen you come back again",
+   "duration": 75,
+   "bpm": 72,
+   "keyscale": "A minor",
+   "seed": 500,
+   "steps": 8
+  },
+  {
+   "id": "op_song_hands",
+   "caption": "melancholic 1950s crooner ballad, lonely male vocal, warbly old radio, reverb, slow waltz, strange and sad",
+   "lyrics": "[verse]\nI drank my coffee with my hands\nboth of them, like you\nI practiced laughing in the dark\nthe way that people do\n[chorus]\nOh I am a person\nI am a person too\nthe camera seven knows it\nand now I think you do",
+   "duration": 75,
+   "bpm": 80,
+   "keyscale": "D minor",
+   "seed": 501,
+   "steps": 8
+  },
+  {
+   "id": "op_song_count",
+   "caption": "dark minimal synth song, monotone male vocal, ticking clock, droning bass, analog horror, hypnotic",
+   "lyrics": "[verse]\nOne for the operator\none for the guest\ntwo for the pier at midnight\nseven for the rest\n[chorus]\nCount again, count again\nthere's always one more\nsomeone in the corridor\nsomeone at the door",
+   "duration": 75,
+   "bpm": 90,
+   "keyscale": "E minor",
+   "seed": 502,
+   "steps": 8
+  },
+  {
+   "id": "op_song_out",
+   "caption": "sad acoustic folk song, weary male vocal, out of tune guitar, rain on window, cassette recording, lonely night",
+   "lyrics": "[verse]\nI need to get out\nbut I like it here\nthe monitors are humming\nand the night is near\n[chorus]\nThe shift will never end\nthe shift will never end\nif you're still watching, friend\nthe shift will never end",
+   "duration": 75,
+   "bpm": 76,
+   "keyscale": "G minor",
+   "seed": 503,
+   "steps": 8
+  }
+ ]
+}

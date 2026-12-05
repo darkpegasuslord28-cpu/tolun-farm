@@ -14,7 +14,7 @@ print("init", ok, msg[:300], round(time.time() - t0), "sn"); assert ok, msg
 llm = LLMHandler()                                                   # başlatılmadı → DiT-only (CPU'da hızlı yol)
 for tr in R["tracks"]:
     t1 = time.time()
-    p = GenerationParams(caption=tr["caption"], lyrics="[Instrumental]", instrumental=True, duration=float(tr.get("duration", 60)), bpm=tr.get("bpm"),
+    p = GenerationParams(caption=tr["caption"], lyrics=tr.get("lyrics", "[Instrumental]"), instrumental=not tr.get("lyrics"), duration=float(tr.get("duration", 60)), bpm=tr.get("bpm"),
                          keyscale=tr.get("keyscale", ""), inference_steps=int(tr.get("steps", 8)), seed=int(tr.get("seed", 42)), thinking=False)
     res = generate_music(dit, llm, p, GenerationConfig(batch_size=1, audio_format="wav"), save_dir=out)
     if not res.success: print("HATA", tr["id"], res.error); continue
