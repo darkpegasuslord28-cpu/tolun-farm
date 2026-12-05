@@ -1,0 +1,14 @@
+{
+ "id": "op_song_lighton",
+ "title": "I Kept the Light On",
+ "caption": "warm nostalgic 1970s soft rock ballad, tender male vocal, acoustic guitar, electric piano, gentle strings, late night, hopeful and sad",
+ "lyrics": "[verse]\nYour coat is still behind the door\nyour cup is on the shelf\nI set the table for us two\nand eat it by myself\n[verse]\nThe neighbours say it's been ten years\nthey say I should move on\nbut every night at half past nine\nI hear you on the lawn\n[chorus]\nI kept the light on, just in case\nyou remember the way home\nI left the gate a little open\nso you won't feel alone\n[bridge]\nAnd if you never find the road\nthat's alright, that's alright\nI'll keep it burning anyway\nI'm good at staying up at night\n[chorus]\nI kept the light on, just in case\nyou remember the way home\nI left the gate a little open\nso you won't feel alone",
+ "duration": 170,
+ "bpm": 74,
+ "keyscale": "G major",
+ "seed": 900,
+ "steps": 8,
+ "gen_seconds": 882,
+ "model": "ACE-Step 1.5 turbo (MIT)",
+ "credit": "Music generated with ACE-Step 1.5 (MIT License)"
+}

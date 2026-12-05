@@ -1,0 +1,14 @@
+{
+ "id": "op_song_tr_yalniz",
+ "title": "Gece Vardiyası",
+ "caption": "nostalgic Turkish arabesk-pop ballad, warm male vocal, baglama and strings, slow, melancholic, 1980s cassette sound",
+ "lyrics": "[verse]\nGece vardiyasındayım yine\nçay soğudu masada\nkimse aramaz bu saatte\nbir ben varım burada\n[chorus]\nIşığı açık bıraktım\nbelki dönersin diye\nyolunu kaybetme sakın\nbekliyorum hâlâ seni ben\n[verse]\nSis indi limana yavaş yavaş\nvapurlar çoktan gitti\neski bir şarkı çalıyor radyoda\nseninle birlikte bitti\n[chorus]\nIşığı açık bıraktım\nbelki dönersin diye\nyolunu kaybetme sakın\nbekliyorum hâlâ seni ben",
+ "duration": 150,
+ "bpm": 70,
+ "keyscale": "A minor",
+ "seed": 904,
+ "steps": 8,
+ "gen_seconds": 785,
+ "model": "ACE-Step 1.5 turbo (MIT)",
+ "credit": "Music generated with ACE-Step 1.5 (MIT License)"
+}

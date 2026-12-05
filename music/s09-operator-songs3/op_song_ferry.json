@@ -1,0 +1,14 @@
+{
+ "id": "op_song_ferry",
+ "title": "The Last Ferry Home",
+ "caption": "slow folk waltz, accordion and acoustic guitar, weathered male vocal, sea and fog, bittersweet",
+ "lyrics": "[verse]\nThe old man waits beside the pier\nwith flowers in his hand\nthe ferry stopped in eighty one\nbut he don't understand\n[chorus]\nOh the last ferry home\nis coming through the fog\nhe combs his hair and fixes his tie\nand whistles for the dog\n[verse]\nAnd every night the lamps come on\nand every night he stays\nhe tells the gulls about her eyes\nhe tells them every day\n[chorus]\nOh the last ferry home\nis coming any time\nshe'll step down on the wooden boards\nand everything will shine",
+ "duration": 140,
+ "bpm": 84,
+ "keyscale": "C major",
+ "seed": 903,
+ "steps": 8,
+ "gen_seconds": 731,
+ "model": "ACE-Step 1.5 turbo (MIT)",
+ "credit": "Music generated with ACE-Step 1.5 (MIT License)"
+}

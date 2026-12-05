@@ -1,0 +1,14 @@
+{
+ "id": "op_song_letters",
+ "title": "Letters I Never Sent",
+ "caption": "intimate piano ballad, soft male vocal, close microphone, old upright piano, rain, emotional, slow",
+ "lyrics": "[verse]\nDear little one, it's two A.M.\nthe station's very still\nI watched the sun go down for you\nbehind the northern hill\n[verse]\nI write you every single night\nand fold them in a drawer\nI never learned the words to say\nI'm sorry, and what for\n[chorus]\nThese are the letters I never sent\nthe stamps are getting old\nI hope somebody tells you\nthat your father wasn't cold\n[chorus]\nThese are the letters I never sent\nI'll read them to the night\nand if the wind blows them to you\nI hope you'll hold them tight",
+ "duration": 150,
+ "bpm": 66,
+ "keyscale": "D major",
+ "seed": 901,
+ "steps": 8,
+ "gen_seconds": 781,
+ "model": "ACE-Step 1.5 turbo (MIT)",
+ "credit": "Music generated with ACE-Step 1.5 (MIT License)"
+}

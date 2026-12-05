@@ -1,0 +1,14 @@
+{
+ "id": "op_song_diner",
+ "title": "Open All Night",
+ "caption": "1960s doo-wop ballad, warm male lead vocal with soft backing harmonies, reverb, slow tempo, diner jukebox, nostalgic",
+ "lyrics": "[verse]\nShe keeps the diner open late\nthe coffee always warm\nshe wipes the counter twice an hour\nand listens for the storm\n[verse]\nHe said he'd come back Saturday\nthat was nineteen sixty nine\nshe still puts sugar by his seat\nand says that's fine, that's fine\n[chorus]\nOpen all night, open all night\nfor anyone who's lost\na little light on the highway\nno matter what it cost\n[chorus]\nOpen all night, open all night\nshe never locks the door\nbecause the ones who love you\nalways come back for more",
+ "duration": 160,
+ "bpm": 68,
+ "keyscale": "F major",
+ "seed": 902,
+ "steps": 8,
+ "gen_seconds": 830,
+ "model": "ACE-Step 1.5 turbo (MIT)",
+ "credit": "Music generated with ACE-Step 1.5 (MIT License)"
+}
