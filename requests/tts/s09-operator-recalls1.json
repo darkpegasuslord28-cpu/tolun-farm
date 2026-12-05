@@ -1,0 +1,54 @@
+{
+ "name": "s09-operator-recalls1",
+ "lang": "en",
+ "voices": {
+  "op": {
+   "ref": "piper:en_US-joe-medium",
+   "pitch": -2,
+   "exag": 0.2,
+   "cfg": 0.3
+  }
+ },
+ "lines": [
+  {
+   "id": "rec_pier",
+   "voice": "op",
+   "text": "Tuesday. Two fourteen A M. Camera three. A man stood at the end of the pier for forty minutes. He didn't move. Then the tide came in. He was still standing there. On the water. I logged it as weather."
+  },
+  {
+   "id": "rec_bench",
+   "voice": "op",
+   "text": "The bench on camera two has been empty for forty years. Last night it wasn't. I won't tell you who was sitting there. You wouldn't believe me. I didn't."
+  },
+  {
+   "id": "rec_lamps",
+   "voice": "op",
+   "text": "I counted the lamps on lamp row. Twelve. I counted again. Fourteen. The two new ones were warm. Lamps aren't supposed to be warm."
+  },
+  {
+   "id": "rec_film",
+   "voice": "op",
+   "text": "This film is from nineteen fifty one. Everyone in it is very calm. I watched it eleven times. On the eleventh time, one of them looked at the camera. At me."
+  },
+  {
+   "id": "rec_chair",
+   "voice": "op",
+   "text": "Somebody left a chair in the corridor. I brought it back. The next night it was in the corridor again. Facing the door. I don't bring it back anymore."
+  },
+  {
+   "id": "rec_voice",
+   "voice": "op",
+   "text": "Camera eight recorded a voice in the corridor. It said: stay seated. It was my voice. I wasn't in the corridor. I was here. I think."
+  },
+  {
+   "id": "rec_fog",
+   "voice": "op",
+   "text": "The fog came in from the land side. Fog doesn't come from the land side. It stopped at the window. It waited. Like it was being polite."
+  },
+  {
+   "id": "rec_count",
+   "voice": "op",
+   "text": "Three A M. I counted the viewers. Nine. Then I counted again. Ten. Nobody new joined. I said the tenth name out loud. I don't remember it now."
+  }
+ ]
+}
