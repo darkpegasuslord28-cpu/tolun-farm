@@ -1,0 +1,471 @@
+[
+ {
+  "id": "idle_00",
+  "voice": "op",
+  "ok": true,
+  "sec": 56.5,
+  "dur": 4.0
+ },
+ {
+  "id": "idle_01",
+  "voice": "op",
+  "ok": true,
+  "sec": 53.0,
+  "dur": 5.2
+ },
+ {
+  "id": "idle_02",
+  "voice": "op",
+  "ok": true,
+  "sec": 44.3,
+  "dur": 4.04
+ },
+ {
+  "id": "idle_03",
+  "voice": "op",
+  "ok": true,
+  "sec": 50.4,
+  "dur": 4.8
+ },
+ {
+  "id": "idle_04",
+  "voice": "op",
+  "ok": true,
+  "sec": 61.4,
+  "dur": 6.48
+ },
+ {
+  "id": "idle_05",
+  "voice": "op",
+  "ok": true,
+  "sec": 53.9,
+  "dur": 5.28
+ },
+ {
+  "id": "idle_06",
+  "voice": "op",
+  "ok": true,
+  "sec": 40.7,
+  "dur": 3.48
+ },
+ {
+  "id": "idle_07",
+  "voice": "op",
+  "ok": true,
+  "sec": 53.1,
+  "dur": 5.24
+ },
+ {
+  "id": "idle_08",
+  "voice": "op",
+  "ok": true,
+  "sec": 53.1,
+  "dur": 5.28
+ },
+ {
+  "id": "idle_09",
+  "voice": "op",
+  "ok": true,
+  "sec": 43.4,
+  "dur": 3.92
+ },
+ {
+  "id": "idle_10",
+  "voice": "op",
+  "ok": true,
+  "sec": 60.2,
+  "dur": 6.28
+ },
+ {
+  "id": "idle_11",
+  "voice": "op",
+  "ok": true,
+  "sec": 52.5,
+  "dur": 5.28
+ },
+ {
+  "id": "idle_12",
+  "voice": "op",
+  "ok": true,
+  "sec": 41.3,
+  "dur": 3.6
+ },
+ {
+  "id": "idle_13",
+  "voice": "op",
+  "ok": true,
+  "sec": 61.6,
+  "dur": 6.36
+ },
+ {
+  "id": "idle_14",
+  "voice": "op",
+  "ok": true,
+  "sec": 52.2,
+  "dur": 5.08
+ },
+ {
+  "id": "idle_15",
+  "voice": "op",
+  "ok": true,
+  "sec": 54.6,
+  "dur": 5.52
+ },
+ {
+  "id": "idle_16",
+  "voice": "op",
+  "ok": true,
+  "sec": 44.7,
+  "dur": 4.04
+ },
+ {
+  "id": "idle_17",
+  "voice": "op",
+  "ok": true,
+  "sec": 56.8,
+  "dur": 5.64
+ },
+ {
+  "id": "idle_18",
+  "voice": "op",
+  "ok": true,
+  "sec": 50.1,
+  "dur": 4.8
+ },
+ {
+  "id": "idle_19",
+  "voice": "op",
+  "ok": true,
+  "sec": 50.3,
+  "dur": 4.8
+ },
+ {
+  "id": "idle_20",
+  "voice": "op",
+  "ok": true,
+  "sec": 48.2,
+  "dur": 4.52
+ },
+ {
+  "id": "idle_21",
+  "voice": "op",
+  "ok": true,
+  "sec": 47.4,
+  "dur": 4.44
+ },
+ {
+  "id": "idle_22",
+  "voice": "op",
+  "ok": true,
+  "sec": 55.5,
+  "dur": 5.68
+ },
+ {
+  "id": "idle_23",
+  "voice": "op",
+  "ok": true,
+  "sec": 56.5,
+  "dur": 5.84
+ },
+ {
+  "id": "idle_24",
+  "voice": "op",
+  "ok": true,
+  "sec": 50.9,
+  "dur": 4.84
+ },
+ {
+  "id": "idle_25",
+  "voice": "op",
+  "ok": true,
+  "sec": 54.6,
+  "dur": 5.48
+ },
+ {
+  "id": "pre_program_00",
+  "voice": "op",
+  "ok": true,
+  "sec": 38.7,
+  "dur": 3.28
+ },
+ {
+  "id": "pre_program_01",
+  "voice": "op",
+  "ok": true,
+  "sec": 44.5,
+  "dur": 4.08
+ },
+ {
+  "id": "pre_program_02",
+  "voice": "op",
+  "ok": true,
+  "sec": 42.1,
+  "dur": 3.72
+ },
+ {
+  "id": "pre_program_03",
+  "voice": "op",
+  "ok": true,
+  "sec": 43.6,
+  "dur": 4.08
+ },
+ {
+  "id": "pre_program_04",
+  "voice": "op",
+  "ok": true,
+  "sec": 47.9,
+  "dur": 4.52
+ },
+ {
+  "id": "pre_program_05",
+  "voice": "op",
+  "ok": true,
+  "sec": 35.2,
+  "dur": 2.76
+ },
+ {
+  "id": "pre_program_06",
+  "voice": "op",
+  "ok": true,
+  "sec": 60.8,
+  "dur": 6.32
+ },
+ {
+  "id": "pre_program_07",
+  "voice": "op",
+  "ok": true,
+  "sec": 40.1,
+  "dur": 3.4
+ },
+ {
+  "id": "post_program_00",
+  "voice": "op",
+  "ok": true,
+  "sec": 37.4,
+  "dur": 3.04
+ },
+ {
+  "id": "post_program_01",
+  "voice": "op",
+  "ok": true,
+  "sec": 45.3,
+  "dur": 4.16
+ },
+ {
+  "id": "post_program_02",
+  "voice": "op",
+  "ok": true,
+  "sec": 42.5,
+  "dur": 3.8
+ },
+ {
+  "id": "post_program_03",
+  "voice": "op",
+  "ok": true,
+  "sec": 35.7,
+  "dur": 2.88
+ },
+ {
+  "id": "post_program_04",
+  "voice": "op",
+  "ok": true,
+  "sec": 44.2,
+  "dur": 4.04
+ },
+ {
+  "id": "post_program_05",
+  "voice": "op",
+  "ok": true,
+  "sec": 38.6,
+  "dur": 3.28
+ },
+ {
+  "id": "post_program_06",
+  "voice": "op",
+  "ok": true,
+  "sec": 47.5,
+  "dur": 4.48
+ },
+ {
+  "id": "post_program_07",
+  "voice": "op",
+  "ok": true,
+  "sec": 34.8,
+  "dur": 2.68
+ },
+ {
+  "id": "anomaly_00",
+  "voice": "op",
+  "ok": true,
+  "sec": 46.8,
+  "dur": 4.28
+ },
+ {
+  "id": "anomaly_01",
+  "voice": "op",
+  "ok": true,
+  "sec": 42.1,
+  "dur": 3.76
+ },
+ {
+  "id": "anomaly_02",
+  "voice": "op",
+  "ok": true,
+  "sec": 42.4,
+  "dur": 3.68
+ },
+ {
+  "id": "anomaly_03",
+  "voice": "op",
+  "ok": true,
+  "sec": 53.7,
+  "dur": 5.28
+ },
+ {
+  "id": "anomaly_04",
+  "voice": "op",
+  "ok": true,
+  "sec": 50.8,
+  "dur": 4.84
+ },
+ {
+  "id": "anomaly_05",
+  "voice": "op",
+  "ok": true,
+  "sec": 45.7,
+  "dur": 4.16
+ },
+ {
+  "id": "anomaly_06",
+  "voice": "op",
+  "ok": true,
+  "sec": 35.3,
+  "dur": 2.8
+ },
+ {
+  "id": "anomaly_07",
+  "voice": "op",
+  "ok": true,
+  "sec": 38.5,
+  "dur": 3.16
+ },
+ {
+  "id": "silence_00",
+  "voice": "op",
+  "ok": true,
+  "sec": 40.0,
+  "dur": 3.4
+ },
+ {
+  "id": "silence_01",
+  "voice": "op",
+  "ok": true,
+  "sec": 43.7,
+  "dur": 3.92
+ },
+ {
+  "id": "silence_02",
+  "voice": "op",
+  "ok": true,
+  "sec": 37.7,
+  "dur": 3.04
+ },
+ {
+  "id": "silence_03",
+  "voice": "op",
+  "ok": true,
+  "sec": 46.7,
+  "dur": 4.36
+ },
+ {
+  "id": "story_00",
+  "voice": "op",
+  "ok": true,
+  "sec": 38.2,
+  "dur": 3.2
+ },
+ {
+  "id": "story_01",
+  "voice": "op",
+  "ok": true,
+  "sec": 55.4,
+  "dur": 5.6
+ },
+ {
+  "id": "story_02",
+  "voice": "op",
+  "ok": true,
+  "sec": 45.8,
+  "dur": 4.24
+ },
+ {
+  "id": "story_03",
+  "voice": "op",
+  "ok": true,
+  "sec": 32.4,
+  "dur": 2.4
+ },
+ {
+  "id": "zap_00",
+  "voice": "op",
+  "ok": true,
+  "sec": 34.2,
+  "dur": 2.64
+ },
+ {
+  "id": "zap_01",
+  "voice": "op",
+  "ok": true,
+  "sec": 48.9,
+  "dur": 4.64
+ },
+ {
+  "id": "late_00",
+  "voice": "op",
+  "ok": true,
+  "sec": 58.8,
+  "dur": 6.04
+ },
+ {
+  "id": "late_01",
+  "voice": "op",
+  "ok": true,
+  "sec": 39.3,
+  "dur": 3.32
+ },
+ {
+  "id": "late_02",
+  "voice": "op",
+  "ok": true,
+  "sec": 53.4,
+  "dur": 5.28
+ },
+ {
+  "id": "lonely_00",
+  "voice": "op",
+  "ok": true,
+  "sec": 47.7,
+  "dur": 4.48
+ },
+ {
+  "id": "lonely_01",
+  "voice": "op",
+  "ok": true,
+  "sec": 45.0,
+  "dur": 4.12
+ },
+ {
+  "id": "lonely_02",
+  "voice": "op",
+  "ok": true,
+  "sec": 53.0,
+  "dur": 5.24
+ },
+ {
+  "id": "lonely_03",
+  "voice": "op",
+  "ok": true,
+  "sec": 62.0,
+  "dur": 6.52
+ }
+]
