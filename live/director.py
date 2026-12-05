@@ -197,6 +197,10 @@ def render(i, t, dur):
         args += ["-i", P(random.choice(LIB["audio"]["event"]))]
         dl = int(dur * (0.55 if anomaly else random.uniform(0.15, 0.8)) * 1000)
         fc.append(f"[{nv+2}:a]aformat=sample_rates=44100:channel_layouts=stereo,volume={1.2 if anomaly else 0.3},{"" if anomaly else "lowpass=f=1800,aecho=0.8:0.7:300:0.4,"}adelay={dl}|{dl},apad[e]"); mix += "[e]"; n = 3
+    if anomaly and LIB["audio"].get("voice") and random.random() < 0.4:   # radyo parazitinin içinden fısıltı
+        vi = len([x for x in args if x == "-i"]); args += ["-i", P(random.choice(LIB["audio"]["voice"]))]
+        dv = int(dur * random.uniform(0.35, 0.7) * 1000)
+        fc.append(f"[{vi}:a]aformat=sample_rates=44100:channel_layouts=stereo,volume=0.55,adelay={dv}|{dv},apad[vo]"); mix += "[vo]"; n += 1
     mus = LIB["audio"].get("music", {})
     hr = datetime.datetime.fromtimestamp(t_air, ET).hour
     mood = "dread" if 2 <= hr <= 4 and mus.get("dread") else ("night" if (hr >= 22 or hr <= 5) and mus.get("night") else "calm")
