@@ -56,16 +56,21 @@ def audio_args(dur, events):
 
 
 def shot_grid(dur, t_air, anomaly):
-    D = LIB["desk"]; bg = P(D["image"]); boxes = D["boxes"]
+    D = LIB["desk"]; bg = P(D["image"]); boxes = list(D["boxes"])
     feeds = [pick(random.choice(LIB["feed_cats"])) for _ in boxes]
-    if anomaly: feeds[random.randrange(len(feeds))] = pick("anomaly")
+    if anomaly:
+        k = random.randrange(len(feeds)); feeds[k] = pick("anomaly")
+        alt = random.choice(D.get("alts", [None]) + [None])   # oda anomalisi: lamba söner / tüm ekranlar kararır
+        if alt:
+            bg = P(alt["image"])
+            if alt.get("screens_off"): boxes, feeds = [boxes[k]], [feeds[k]]   # tek bir ekran kendi kendine açık kalır
     args = ["-loop", "1", "-t", f"{dur:.2f}", "-i", bg]
     LAST.clear()
     for p, d in feeds: args += inp(p, d, dur)
     fc = [f"[0]fps={FPS},scale={W}:{H},format=yuv420p,setsar=1[b0]"]
     sx, sy = W / D["w"], H / D["h"]
     for i, (x, y, w, h) in enumerate(boxes):
-        fc.append(f"[{i+1}:v]fps={FPS},scale={int(w*sx)}:{int(h*sy)},{FEED},setsar=1[f{i}]")
+        fc.append(f"[{i+1}:v]fps={FPS},scale={int(w*sx)}:{int(h*sy)},{FEED},eq=brightness=-0.06:contrast=0.9,setsar=1[f{i}]")
         fc.append(f"[b{i}][f{i}]overlay={int(x*sx)}:{int(y*sy)}:shortest=1[b{i+1}]")
     n = len(boxes)
     drift = f"zoompan=z='1.02+0.012*sin(on/{FPS*7})':x='iw/2-(iw/zoom/2)+6*sin(on/{FPS*5})':y='ih/2-(ih/zoom/2)+4*sin(on/{FPS*6})':d=1:s={W}x{H}:fps={FPS}"
