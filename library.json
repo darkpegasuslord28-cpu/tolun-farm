@@ -1889,6 +1889,528 @@
     "dur": 16.0,
     "shift": 0.0
    }
+  ],
+  "archive": [
+   {
+    "path": "archive/DuckandC1951_0.mp4",
+    "dur": 21.96,
+    "src": "DuckandC1951",
+    "title": "Duck and Cover",
+    "year": 1951,
+    "license": "http://creativecommons.org/licenses/publicdomain/"
+   },
+   {
+    "path": "archive/DuckandC1951_1.mp4",
+    "dur": 22.0,
+    "src": "DuckandC1951",
+    "title": "Duck and Cover",
+    "year": 1951,
+    "license": "http://creativecommons.org/licenses/publicdomain/"
+   },
+   {
+    "path": "archive/DuckandC1951_2.mp4",
+    "dur": 22.0,
+    "src": "DuckandC1951",
+    "title": "Duck and Cover",
+    "year": 1951,
+    "license": "http://creativecommons.org/licenses/publicdomain/"
+   },
+   {
+    "path": "archive/DuckandC1951_3.mp4",
+    "dur": 21.96,
+    "src": "DuckandC1951",
+    "title": "Duck and Cover",
+    "year": 1951,
+    "license": "http://creativecommons.org/licenses/publicdomain/"
+   },
+   {
+    "path": "archive/isforAto1953_0.mp4",
+    "dur": 22.0,
+    "src": "isforAto1953",
+    "title": "A is for Atom",
+    "year": 1953,
+    "license": "http://creativecommons.org/licenses/publicdomain/"
+   },
+   {
+    "path": "archive/isforAto1953_1.mp4",
+    "dur": 21.96,
+    "src": "isforAto1953",
+    "title": "A is for Atom",
+    "year": 1953,
+    "license": "http://creativecommons.org/licenses/publicdomain/"
+   },
+   {
+    "path": "archive/isforAto1953_2.mp4",
+    "dur": 21.96,
+    "src": "isforAto1953",
+    "title": "A is for Atom",
+    "year": 1953,
+    "license": "http://creativecommons.org/licenses/publicdomain/"
+   },
+   {
+    "path": "archive/isforAto1953_3.mp4",
+    "dur": 22.0,
+    "src": "isforAto1953",
+    "title": "A is for Atom",
+    "year": 1953,
+    "license": "http://creativecommons.org/licenses/publicdomain/"
+   },
+   {
+    "path": "archive/Sleepfor1950_0.mp4",
+    "dur": 22.0,
+    "src": "Sleepfor1950",
+    "title": "Sleep for Health",
+    "year": 1950,
+    "license": "http://creativecommons.org/licenses/publicdomain/"
+   },
+   {
+    "path": "archive/Sleepfor1950_1.mp4",
+    "dur": 22.0,
+    "src": "Sleepfor1950",
+    "title": "Sleep for Health",
+    "year": 1950,
+    "license": "http://creativecommons.org/licenses/publicdomain/"
+   },
+   {
+    "path": "archive/Sleepfor1950_2.mp4",
+    "dur": 22.0,
+    "src": "Sleepfor1950",
+    "title": "Sleep for Health",
+    "year": 1950,
+    "license": "http://creativecommons.org/licenses/publicdomain/"
+   },
+   {
+    "path": "archive/Sleepfor1950_3.mp4",
+    "dur": 22.0,
+    "src": "Sleepfor1950",
+    "title": "Sleep for Health",
+    "year": 1950,
+    "license": "http://creativecommons.org/licenses/publicdomain/"
+   },
+   {
+    "path": "archive/JoanAvoi1947_0.mp4",
+    "dur": 22.0,
+    "src": "JoanAvoi1947",
+    "title": "Joan Avoids a Cold",
+    "year": 1947,
+    "license": "http://creativecommons.org/licenses/publicdomain/"
+   },
+   {
+    "path": "archive/JoanAvoi1947_1.mp4",
+    "dur": 22.0,
+    "src": "JoanAvoi1947",
+    "title": "Joan Avoids a Cold",
+    "year": 1947,
+    "license": "http://creativecommons.org/licenses/publicdomain/"
+   },
+   {
+    "path": "archive/JoanAvoi1947_2.mp4",
+    "dur": 22.0,
+    "src": "JoanAvoi1947",
+    "title": "Joan Avoids a Cold",
+    "year": 1947,
+    "license": "http://creativecommons.org/licenses/publicdomain/"
+   },
+   {
+    "path": "archive/JoanAvoi1947_3.mp4",
+    "dur": 22.0,
+    "src": "JoanAvoi1947",
+    "title": "Joan Avoids a Cold",
+    "year": 1947,
+    "license": "http://creativecommons.org/licenses/publicdomain/"
+   },
+   {
+    "path": "archive/EatforHe1954_0.mp4",
+    "dur": 21.96,
+    "src": "EatforHe1954",
+    "title": "Eat for Health",
+    "year": 1954,
+    "license": "http://creativecommons.org/licenses/publicdomain/"
+   },
+   {
+    "path": "archive/EatforHe1954_1.mp4",
+    "dur": 21.96,
+    "src": "EatforHe1954",
+    "title": "Eat for Health",
+    "year": 1954,
+    "license": "http://creativecommons.org/licenses/publicdomain/"
+   },
+   {
+    "path": "archive/EatforHe1954_2.mp4",
+    "dur": 22.0,
+    "src": "EatforHe1954",
+    "title": "Eat for Health",
+    "year": 1954,
+    "license": "http://creativecommons.org/licenses/publicdomain/"
+   },
+   {
+    "path": "archive/EatforHe1954_3.mp4",
+    "dur": 22.0,
+    "src": "EatforHe1954",
+    "title": "Eat for Health",
+    "year": 1954,
+    "license": "http://creativecommons.org/licenses/publicdomain/"
+   },
+   {
+    "path": "archive/FromtheG1954_0.mp4",
+    "dur": 21.96,
+    "src": "FromtheG1954",
+    "title": "From the Ground Up",
+    "year": 1954,
+    "license": "http://creativecommons.org/licenses/publicdomain/"
+   },
+   {
+    "path": "archive/FromtheG1954_1.mp4",
+    "dur": 21.96,
+    "src": "FromtheG1954",
+    "title": "From the Ground Up",
+    "year": 1954,
+    "license": "http://creativecommons.org/licenses/publicdomain/"
+   },
+   {
+    "path": "archive/FromtheG1954_2.mp4",
+    "dur": 21.96,
+    "src": "FromtheG1954",
+    "title": "From the Ground Up",
+    "year": 1954,
+    "license": "http://creativecommons.org/licenses/publicdomain/"
+   },
+   {
+    "path": "archive/FromtheG1954_3.mp4",
+    "dur": 22.0,
+    "src": "FromtheG1954",
+    "title": "From the Ground Up",
+    "year": 1954,
+    "license": "http://creativecommons.org/licenses/publicdomain/"
+   },
+   {
+    "path": "archive/tomorrow_television_0.mp4",
+    "dur": 21.96,
+    "src": "tomorrow_television",
+    "title": "Television Tomorrow",
+    "year": null,
+    "license": "http://creativecommons.org/licenses/publicdomain/"
+   },
+   {
+    "path": "archive/tomorrow_television_1.mp4",
+    "dur": 22.0,
+    "src": "tomorrow_television",
+    "title": "Television Tomorrow",
+    "year": null,
+    "license": "http://creativecommons.org/licenses/publicdomain/"
+   },
+   {
+    "path": "archive/tomorrow_television_2.mp4",
+    "dur": 22.0,
+    "src": "tomorrow_television",
+    "title": "Television Tomorrow",
+    "year": null,
+    "license": "http://creativecommons.org/licenses/publicdomain/"
+   },
+   {
+    "path": "archive/tomorrow_television_3.mp4",
+    "dur": 21.96,
+    "src": "tomorrow_television",
+    "title": "Television Tomorrow",
+    "year": null,
+    "license": "http://creativecommons.org/licenses/publicdomain/"
+   },
+   {
+    "path": "archive/American1955_0.mp4",
+    "dur": 21.96,
+    "src": "American1955",
+    "title": "American Harvest (Part I)",
+    "year": 1955,
+    "license": "http://creativecommons.org/licenses/publicdomain/"
+   },
+   {
+    "path": "archive/American1955_1.mp4",
+    "dur": 22.0,
+    "src": "American1955",
+    "title": "American Harvest (Part I)",
+    "year": 1955,
+    "license": "http://creativecommons.org/licenses/publicdomain/"
+   },
+   {
+    "path": "archive/American1955_2.mp4",
+    "dur": 22.0,
+    "src": "American1955",
+    "title": "American Harvest (Part I)",
+    "year": 1955,
+    "license": "http://creativecommons.org/licenses/publicdomain/"
+   },
+   {
+    "path": "archive/American1955_3.mp4",
+    "dur": 22.0,
+    "src": "American1955",
+    "title": "American Harvest (Part I)",
+    "year": 1955,
+    "license": "http://creativecommons.org/licenses/publicdomain/"
+   },
+   {
+    "path": "archive/DayofTha1951_0.mp4",
+    "dur": 21.96,
+    "src": "DayofTha1951",
+    "title": "Day of Thanksgiving, A",
+    "year": 1951,
+    "license": "http://creativecommons.org/licenses/publicdomain/"
+   },
+   {
+    "path": "archive/DayofTha1951_1.mp4",
+    "dur": 21.96,
+    "src": "DayofTha1951",
+    "title": "Day of Thanksgiving, A",
+    "year": 1951,
+    "license": "http://creativecommons.org/licenses/publicdomain/"
+   },
+   {
+    "path": "archive/DayofTha1951_2.mp4",
+    "dur": 22.0,
+    "src": "DayofTha1951",
+    "title": "Day of Thanksgiving, A",
+    "year": 1951,
+    "license": "http://creativecommons.org/licenses/publicdomain/"
+   },
+   {
+    "path": "archive/DayofTha1951_3.mp4",
+    "dur": 21.96,
+    "src": "DayofTha1951",
+    "title": "Day of Thanksgiving, A",
+    "year": 1951,
+    "license": "http://creativecommons.org/licenses/publicdomain/"
+   },
+   {
+    "path": "archive/Century21964_0.mp4",
+    "dur": 22.0,
+    "src": "Century21964",
+    "title": "Century 21 Calling",
+    "year": 1964,
+    "license": "http://creativecommons.org/licenses/publicdomain/"
+   },
+   {
+    "path": "archive/Century21964_1.mp4",
+    "dur": 22.0,
+    "src": "Century21964",
+    "title": "Century 21 Calling",
+    "year": 1964,
+    "license": "http://creativecommons.org/licenses/publicdomain/"
+   },
+   {
+    "path": "archive/Century21964_2.mp4",
+    "dur": 21.96,
+    "src": "Century21964",
+    "title": "Century 21 Calling",
+    "year": 1964,
+    "license": "http://creativecommons.org/licenses/publicdomain/"
+   },
+   {
+    "path": "archive/Century21964_3.mp4",
+    "dur": 22.0,
+    "src": "Century21964",
+    "title": "Century 21 Calling",
+    "year": 1964,
+    "license": "http://creativecommons.org/licenses/publicdomain/"
+   },
+   {
+    "path": "archive/TimeSave1936_0.mp4",
+    "dur": 22.0,
+    "src": "TimeSave1936",
+    "title": "Time Savers for House Makers",
+    "year": 1936,
+    "license": "http://creativecommons.org/licenses/publicdomain/"
+   },
+   {
+    "path": "archive/ItsEvery1954_0.mp4",
+    "dur": 22.0,
+    "src": "ItsEvery1954",
+    "title": "It's Everybody's Business",
+    "year": 1954,
+    "license": "http://creativecommons.org/licenses/publicdomain/"
+   },
+   {
+    "path": "archive/ItsEvery1954_1.mp4",
+    "dur": 22.0,
+    "src": "ItsEvery1954",
+    "title": "It's Everybody's Business",
+    "year": 1954,
+    "license": "http://creativecommons.org/licenses/publicdomain/"
+   },
+   {
+    "path": "archive/ItsEvery1954_2.mp4",
+    "dur": 22.0,
+    "src": "ItsEvery1954",
+    "title": "It's Everybody's Business",
+    "year": 1954,
+    "license": "http://creativecommons.org/licenses/publicdomain/"
+   },
+   {
+    "path": "archive/ItsEvery1954_3.mp4",
+    "dur": 22.0,
+    "src": "ItsEvery1954",
+    "title": "It's Everybody's Business",
+    "year": 1954,
+    "license": "http://creativecommons.org/licenses/publicdomain/"
+   },
+   {
+    "path": "archive/HaveITol1958_0.mp4",
+    "dur": 22.0,
+    "src": "HaveITol1958",
+    "title": "Have I Told You Lately That I Love You?",
+    "year": 1958,
+    "license": "http://creativecommons.org/licenses/publicdomain/"
+   },
+   {
+    "path": "archive/HaveITol1958_1.mp4",
+    "dur": 21.96,
+    "src": "HaveITol1958",
+    "title": "Have I Told You Lately That I Love You?",
+    "year": 1958,
+    "license": "http://creativecommons.org/licenses/publicdomain/"
+   },
+   {
+    "path": "archive/HaveITol1958_2.mp4",
+    "dur": 22.0,
+    "src": "HaveITol1958",
+    "title": "Have I Told You Lately That I Love You?",
+    "year": 1958,
+    "license": "http://creativecommons.org/licenses/publicdomain/"
+   },
+   {
+    "path": "archive/HaveITol1958_3.mp4",
+    "dur": 22.0,
+    "src": "HaveITol1958",
+    "title": "Have I Told You Lately That I Love You?",
+    "year": 1958,
+    "license": "http://creativecommons.org/licenses/publicdomain/"
+   },
+   {
+    "path": "archive/CaseofSp1940_0.mp4",
+    "dur": 21.96,
+    "src": "CaseofSp1940",
+    "title": "Case of Spring Fever, A",
+    "year": 1940,
+    "license": "http://creativecommons.org/licenses/publicdomain/"
+   },
+   {
+    "path": "archive/CaseofSp1940_1.mp4",
+    "dur": 22.0,
+    "src": "CaseofSp1940",
+    "title": "Case of Spring Fever, A",
+    "year": 1940,
+    "license": "http://creativecommons.org/licenses/publicdomain/"
+   },
+   {
+    "path": "archive/CaseofSp1940_2.mp4",
+    "dur": 22.0,
+    "src": "CaseofSp1940",
+    "title": "Case of Spring Fever, A",
+    "year": 1940,
+    "license": "http://creativecommons.org/licenses/publicdomain/"
+   },
+   {
+    "path": "archive/CaseofSp1940_3.mp4",
+    "dur": 21.96,
+    "src": "CaseofSp1940",
+    "title": "Case of Spring Fever, A",
+    "year": 1940,
+    "license": "http://creativecommons.org/licenses/publicdomain/"
+   },
+   {
+    "path": "archive/SpotNews1937_0.mp4",
+    "dur": 21.96,
+    "src": "SpotNews1937",
+    "title": "Spot News",
+    "year": 1937,
+    "license": "http://creativecommons.org/licenses/publicdomain/"
+   },
+   {
+    "path": "archive/SpotNews1937_1.mp4",
+    "dur": 21.96,
+    "src": "SpotNews1937",
+    "title": "Spot News",
+    "year": 1937,
+    "license": "http://creativecommons.org/licenses/publicdomain/"
+   },
+   {
+    "path": "archive/SpotNews1937_2.mp4",
+    "dur": 21.96,
+    "src": "SpotNews1937",
+    "title": "Spot News",
+    "year": 1937,
+    "license": "http://creativecommons.org/licenses/publicdomain/"
+   },
+   {
+    "path": "archive/SpotNews1937_3.mp4",
+    "dur": 22.0,
+    "src": "SpotNews1937",
+    "title": "Spot News",
+    "year": 1937,
+    "license": "http://creativecommons.org/licenses/publicdomain/"
+   },
+   {
+    "path": "archive/right_to_health_1_0.mp4",
+    "dur": 22.0,
+    "src": "right_to_health_1",
+    "title": "Right to Health, A (Part I)",
+    "year": null,
+    "license": "http://creativecommons.org/licenses/publicdomain/"
+   },
+   {
+    "path": "archive/right_to_health_1_1.mp4",
+    "dur": 21.96,
+    "src": "right_to_health_1",
+    "title": "Right to Health, A (Part I)",
+    "year": null,
+    "license": "http://creativecommons.org/licenses/publicdomain/"
+   },
+   {
+    "path": "archive/right_to_health_1_2.mp4",
+    "dur": 21.96,
+    "src": "right_to_health_1",
+    "title": "Right to Health, A (Part I)",
+    "year": null,
+    "license": "http://creativecommons.org/licenses/publicdomain/"
+   },
+   {
+    "path": "archive/right_to_health_1_3.mp4",
+    "dur": 22.0,
+    "src": "right_to_health_1",
+    "title": "Right to Health, A (Part I)",
+    "year": null,
+    "license": "http://creativecommons.org/licenses/publicdomain/"
+   },
+   {
+    "path": "archive/WartimeN1943_0.mp4",
+    "dur": 22.0,
+    "src": "WartimeN1943",
+    "title": "Wartime Nutrition",
+    "year": 1943,
+    "license": "http://creativecommons.org/licenses/publicdomain/"
+   },
+   {
+    "path": "archive/WartimeN1943_1.mp4",
+    "dur": 22.0,
+    "src": "WartimeN1943",
+    "title": "Wartime Nutrition",
+    "year": 1943,
+    "license": "http://creativecommons.org/licenses/publicdomain/"
+   },
+   {
+    "path": "archive/WartimeN1943_2.mp4",
+    "dur": 22.0,
+    "src": "WartimeN1943",
+    "title": "Wartime Nutrition",
+    "year": 1943,
+    "license": "http://creativecommons.org/licenses/publicdomain/"
+   },
+   {
+    "path": "archive/WartimeN1943_3.mp4",
+    "dur": 22.0,
+    "src": "WartimeN1943",
+    "title": "Wartime Nutrition",
+    "year": 1943,
+    "license": "http://creativecommons.org/licenses/publicdomain/"
+   }
   ]
  },
  "audio": {
@@ -2472,28 +2994,119 @@
  ],
  "programs": [
   {
-   "id": 1,
-   "path": "programs/p0001.mp4",
-   "dur": 60.18,
-   "title": "ARCHIVE 0001 \u00b7 BEACH OBSERVATION"
+   "id": "ad-chair",
+   "path": "programs/ad-chair.mp4",
+   "dur": 20.33,
+   "title": "HOME & HARBOR",
+   "style": "ad",
+   "num": 1
   },
   {
-   "id": 2,
-   "path": "programs/p0002.mp4",
-   "dur": 30.73,
-   "title": "ARCHIVE 0001 \u00b7 DO NOT COUNT THE AUDIENCE"
+   "id": "weather-fog",
+   "path": "programs/weather-fog.mp4",
+   "dur": 23.01,
+   "title": "ISLAND WEATHER SERVICE",
+   "style": "weather",
+   "num": 2
   },
   {
-   "id": 3,
-   "path": "programs/p0003.mp4",
-   "dur": 36.52,
-   "title": "FIELD 01 \u00b7 RECOVERED TAPE"
+   "id": "psa-lamp",
+   "path": "programs/psa-lamp.mp4",
+   "dur": 21.93,
+   "title": "CIVIC SAFETY FILMS",
+   "style": "psa",
+   "num": 3
   },
   {
-   "id": 4,
-   "path": "programs/p0004.mp4",
-   "dur": 70.6,
-   "title": "ARCHIVE 0002 \u00b7 TIDE REPORT"
+   "id": "news-reflection",
+   "path": "programs/news-reflection.mp4",
+   "dur": 24.61,
+   "title": "NIGHTLINE 09",
+   "style": "news",
+   "num": 4
+  },
+  {
+   "id": "shop-hour",
+   "path": "programs/shop-hour.mp4",
+   "dur": 23.21,
+   "title": "THE OPEN MARKET",
+   "style": "ad",
+   "num": 5
+  },
+  {
+   "id": "doc-deer",
+   "path": "programs/doc-deer.mp4",
+   "dur": 22.69,
+   "title": "COASTAL FIELD NOTES",
+   "style": "doc",
+   "num": 6
+  },
+  {
+   "id": "kids-count",
+   "path": "programs/kids-count.mp4",
+   "dur": 21.0,
+   "title": "LITTLE LANTERN CLUB",
+   "style": "kids",
+   "num": 7
+  },
+  {
+   "id": "cook-soup",
+   "path": "programs/cook-soup.mp4",
+   "dur": 20.85,
+   "title": "THE MIDNIGHT TABLE",
+   "style": "cook",
+   "num": 8
+  },
+  {
+   "id": "lost-shadow",
+   "path": "programs/lost-shadow.mp4",
+   "dur": 22.53,
+   "title": "MISSING PERSONS DESK",
+   "style": "bulletin",
+   "num": 9
+  },
+  {
+   "id": "travel-pier",
+   "path": "programs/travel-pier.mp4",
+   "dur": 20.33,
+   "title": "FOUNDATION FOR TOMORROW",
+   "style": "ad",
+   "num": 10
+  },
+  {
+   "id": "eas-cam5",
+   "path": "programs/eas-cam5.mp4",
+   "dur": 21.89,
+   "title": "EMERGENCY RELAY",
+   "style": "emergency",
+   "num": 11
+  },
+  {
+   "id": "talk-caller",
+   "path": "programs/talk-caller.mp4",
+   "dur": 18.01,
+   "title": "THE GOOD NIGHT HOUR",
+   "style": "talk",
+   "num": 12
   }
+ ],
+ "credits": [
+  "Duck and Cover (1951) \u2014 Prelinger Archives / archive.org, public domain",
+  "A is for Atom (1953) \u2014 Prelinger Archives / archive.org, public domain",
+  "Sleep for Health (1950) \u2014 Prelinger Archives / archive.org, public domain",
+  "Joan Avoids a Cold (1947) \u2014 Prelinger Archives / archive.org, public domain",
+  "Eat for Health (1954) \u2014 Prelinger Archives / archive.org, public domain",
+  "From the Ground Up (1954) \u2014 Prelinger Archives / archive.org, public domain",
+  "Television Tomorrow (None) \u2014 Prelinger Archives / archive.org, public domain",
+  "American Harvest (Part I) (1955) \u2014 Prelinger Archives / archive.org, public domain",
+  "Day of Thanksgiving, A (1951) \u2014 Prelinger Archives / archive.org, public domain",
+  "Century 21 Calling (1964) \u2014 Prelinger Archives / archive.org, public domain",
+  "Time Savers for House Makers (1936) \u2014 Prelinger Archives / archive.org, public domain",
+  "It's Everybody's Business (1954) \u2014 Prelinger Archives / archive.org, public domain",
+  "Have I Told You Lately That I Love You? (1958) \u2014 Prelinger Archives / archive.org, public domain",
+  "Case of Spring Fever, A (1940) \u2014 Prelinger Archives / archive.org, public domain",
+  "Spot News (1937) \u2014 Prelinger Archives / archive.org, public domain",
+  "Right to Health, A (Part I) (None) \u2014 Prelinger Archives / archive.org, public domain",
+  "Wartime Nutrition (1943) \u2014 Prelinger Archives / archive.org, public domain"
  ]
 }
