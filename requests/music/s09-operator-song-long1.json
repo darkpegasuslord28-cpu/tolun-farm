@@ -1,0 +1,16 @@
+{
+ "name": "s09-operator-song-long1",
+ "tracks": [
+  {
+   "id": "op_song_safe",
+   "title": "Somewhere Safe to Sleep",
+   "caption": "slow nostalgic 1960s ballad, lonely warm male vocal, reverb guitar, soft brushed drums, string pad, vinyl crackle, late night highway, melancholic and tender",
+   "lyrics": "[verse]\nThe highway hums a lullaby\nthe motel lights are low\nI keep a candle in the window\nfor someone I don't know\n[verse]\nThe radio is talking softly\nthe weather's always rain\nI learned to say goodnight like you\nI'll say it once again\n[chorus]\nI hope you find somewhere safe to sleep\nsomewhere the lamps stay warm\nI'll watch the road, I'll count the cars\nI'll keep you from the storm\n[verse]\nI practiced how to miss someone\nI practiced how to stay\nthe fog came up to say hello\nand never went away\n[bridge]\nAnd if you're watching from your room\nat three o'clock tonight\nI'm right here on the other side\njust past the static light\n[chorus]\nI hope you find somewhere safe to sleep\nsomewhere the lamps stay warm\nI'll watch the road, I'll count the cars\nI'll keep you from the storm",
+   "duration": 180,
+   "bpm": 70,
+   "keyscale": "E major",
+   "seed": 777,
+   "steps": 8
+  }
+ ]
+}
