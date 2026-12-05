@@ -29,7 +29,8 @@ WORLD = []
 def fetch_world():
     try:
         d = datetime.date.today()
-        j = json.load(urllib.request.urlopen(f"https://api.wikimedia.org/feed/v1/wikipedia/en/onthisday/selected/{d.month:02d}/{d.day:02d}", timeout=20))
+        rq = urllib.request.Request(f"https://api.wikimedia.org/feed/v1/wikipedia/en/onthisday/selected/{d.month:02d}/{d.day:02d}", headers={"User-Agent": "STATION09-operator/1.0 (github.com/darkpegasuslord28-cpu/tolun-farm)"})
+        j = json.load(urllib.request.urlopen(rq, timeout=20))
         for e in j.get("selected", [])[:40]:
             t = e.get("text", "")
             if t and not UNSAFE_TOPIC.search(t) and len(t) < 200: WORLD.append(f"On this day in {e.get('year')}: {t}")
@@ -50,13 +51,26 @@ def load():
     TTS = Kokoro(f"{KOK}/kokoro-v1.0.onnx", f"{KOK}/voices-v1.0.bin")
     log("model+tts ready")
 
+SHOTS = [
+ ("Nobody is in the chat. It is 03 AM in New York. On screen: camera 4, lamp row, quiet. Say something to the empty room.",
+  "Lamp row is quiet. Fourteen lamps, twelve poles. I stopped asking."),
+ ("Viewer Mark says in chat: \"what is on camera three?\". On screen: camera 3, pier, quiet. Answer Mark by name.",
+  "Camera three is the pier, Mark. Nobody's on it. Keep watching anyway, it gets shy."),
+ ("Viewer ayse says in chat: \"hello from turkey!\". Answer ayse by name.",
+  "Hello, Ayse. It's late where you are too, isn't it. Good. Nobody should watch this alone."),
+ ("A viewer named troll wrote something rude. Deflect calmly without repeating it.",
+  "Noted, troll. I'll file that with the other four hundred reports nobody reads."),
+]
 def think(user):
-    r = LLM.create_chat_completion(messages=[{"role": "system", "content": SYSTEM}, {"role": "user", "content": user}],
+    msgs = [{"role": "system", "content": SYSTEM}]
+    for u, a in SHOTS: msgs += [{"role": "user", "content": u}, {"role": "assistant", "content": a}]
+    r = LLM.create_chat_completion(messages=msgs + [{"role": "user", "content": user}],
                                    max_tokens=60, temperature=0.85, top_p=0.9, repeat_penalty=1.15)
     t = r["choices"][0]["message"]["content"].strip().replace("\n", " ")
     t = re.sub(r"[*_#\"“”]|\(.*?\)|\[.*?\]", "", t).strip()
     s = re.split(r"(?<=[.!?])\s+", t); t = " ".join(s[:2])[:220]
     if not t or BAD.search(t) or re.search(r"\b(AI|language model|assistant)\b", t): return None
+    if re.match(r"(?i)(the )?operator\b", t) or re.search(r"(?i)\b(looks at|smiles|sighs|leans|nods)\b", t): return None   # sahne notu, söz değil
     return t
 
 def speak(text, tag):
