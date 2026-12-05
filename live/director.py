@@ -193,10 +193,18 @@ def render(i, t, dur):
     fc.append(f"[{ai[0]}:a]aformat=sample_rates=44100:channel_layouts=stereo,volume={vol_hum}:eval=frame[h]")
     fc.append(f"[{ai[1]}:a]aformat=sample_rates=44100:channel_layouts=stereo,volume=0.35,lowpass=f=4000[s]")
     mix = "[h][s]"; n = 2
-    if anomaly and LIB["audio"].get("event"):
+    if (anomaly or random.random() < 0.3) and LIB["audio"].get("event"):   # sakin anlarda da uzak, kısık olaylar
         args += ["-i", P(random.choice(LIB["audio"]["event"]))]
-        dl = int(dur * 0.55 * 1000)
-        fc.append(f"[{nv+2}:a]aformat=sample_rates=44100:channel_layouts=stereo,volume=1.2,adelay={dl}|{dl},apad[e]"); mix += "[e]"; n = 3
+        dl = int(dur * (0.55 if anomaly else random.uniform(0.15, 0.8)) * 1000)
+        fc.append(f"[{nv+2}:a]aformat=sample_rates=44100:channel_layouts=stereo,volume={1.2 if anomaly else 0.3},{"" if anomaly else "lowpass=f=1800,aecho=0.8:0.7:300:0.4,"}adelay={dl}|{dl},apad[e]"); mix += "[e]"; n = 3
+    mus = LIB["audio"].get("music", {})
+    hr = datetime.datetime.fromtimestamp(t_air, ET).hour
+    mood = "dread" if 2 <= hr <= 4 and mus.get("dread") else ("night" if (hr >= 22 or hr <= 5) and mus.get("night") else "calm")
+    if mus.get(mood) and random.random() < 0.85:   # müzik katmanı (saate göre ruh hali)
+        mi = len([x for x in args if x == "-i"])
+        args += ["-stream_loop", "-1", "-i", P(random.choice(mus[mood]))]; so = random.uniform(0, 30)
+        mv = {"calm": 0.22, "night": 0.28, "dread": 0.32}[mood] * (0.4 if anomaly else 1)
+        fc.append(f"[{mi}:a]atrim=start={so:.1f}:duration={dur:.2f},asetpts=PTS-STARTPTS,aformat=sample_rates=44100:channel_layouts=stereo,volume={mv:.2f},afade=t=in:d=2[m]"); mix += "[m]"; n += 1
     fc.append(f"{mix}amix=inputs={n}:duration=first:normalize=0,afade=t=in:d=0.3,afade=t=out:st={dur-0.3:.2f}:d=0.3[a]")
     cmd = ["ffmpeg", "-loglevel", "error", "-y", *args, "-filter_complex", ";".join(fc), "-map", "[v]", "-map", "[a]",
            "-t", f"{dur:.2f}", "-output_ts_offset", f"{t:.3f}", *ENC, "pipe:1"]
