@@ -1,0 +1,37 @@
+name: blender
+# Blender sahnesi (Cycles CPU) → artgen-cache dalı blender/<ad>/. elle: script=blender/room.py name=room1 samples=96 shots=
+on:
+  workflow_dispatch:
+    inputs:
+      script: { default: "blender/room.py" }
+      name: { default: "room1" }
+      samples: { default: "96" }
+      shots: { default: "" }
+permissions: { contents: write }
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 330
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/cache@v4
+        with: { path: ~/blender, key: blender-4.2.3 }
+      - run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq libxi6 libxxf86vm1 libxfixes3 libxrender1 libgl1 libxkbcommon0 libsm6 libegl1 >/dev/null
+          if [ ! -x ~/blender/blender ]; then mkdir -p ~/blender && curl -sL https://download.blender.org/release/Blender4.2/blender-4.2.3-linux-x64.tar.xz | tar xJ -C ~/blender --strip-components=1; fi
+          ~/blender/blender --version | head -1
+      - run: |
+          mkdir -p /tmp/screens && git fetch -q --depth 1 origin inputs && git archive FETCH_HEAD inputs/room | tar x -C /tmp && cp /tmp/inputs/room/*.jpg /tmp/screens/ || true
+          SCREENS=/tmp/screens SHOTS="${{ inputs.shots }}" ~/blender/blender -b -noaudio -P "${{ inputs.script }}" -- "$GITHUB_WORKSPACE/out/blender/${{ inputs.name }}" "${{ inputs.samples }}" 2>&1 | grep -vE "^Fra:|Sample " | tail -60
+          ls -la out/blender/${{ inputs.name }}
+      - run: |
+          R="https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git"
+          for i in 1 2 3 4 5 6; do
+            rm -rf /tmp/cache && mkdir -p /tmp/cache && cd /tmp/cache
+            git init -q && git config user.name "tolun-farm-bot" && git config user.email "actions@users.noreply.github.com"
+            if git fetch -q --depth 1 "$R" artgen-cache; then git checkout -q -b artgen-cache FETCH_HEAD; else git checkout -q -b artgen-cache; fi
+            mkdir -p blender && cp -r $GITHUB_WORKSPACE/out/blender/* blender/ && git add -A && git commit -qm "blender: ${{ inputs.name }}" || exit 0
+            git push -q "$R" artgen-cache && exit 0
+            sleep $((RANDOM % 25 + 5))
+          done
+          exit 1
