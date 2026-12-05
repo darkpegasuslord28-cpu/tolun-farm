@@ -1,0 +1,13 @@
+{
+ "name": "tr-song-style1",
+ "model": "SG161222/RealVisXL_V5.0",
+ "style": "cinematic painterly illustration, lo-fi anime inspired but realistic lighting, Istanbul at night, rain, warm streetlights and cold blue shadows, melancholic, nostalgic 1990s Turkey, film grain, beautiful composition",
+ "negative": "text, letters, logo, watermark, childish cartoon, chibi, flat vector, deformed hands, extra fingers, daylight, bright, crowd",
+ "width": 1024, "height": 1024, "steps": 6, "cfg": 1.5,
+ "shots": [
+  {"id": "tr_vapur", "prompt": "a lonely man in a dark coat sitting alone on an old Istanbul ferry deck at night, smoking a cigarette, Bosphorus lights in the rain, back view", "seed": 1201},
+  {"id": "tr_pencere", "prompt": "a single lit window in an old Istanbul apartment building on a rainy night, a silhouette of a man smoking by the window, tea glass on the sill", "seed": 1202},
+  {"id": "tr_cay", "prompt": "an empty tea garden by the sea at night, one table with a steaming tea glass and an ashtray, string lights, light rain", "seed": 1203},
+  {"id": "tr_dolmus", "prompt": "a man leaning his head on the window of an old yellow dolmus minibus at night, city lights blurred through raindrops, side view, face in shadow", "seed": 1204}
+ ]
+}
