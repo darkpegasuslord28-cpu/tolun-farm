@@ -24,6 +24,7 @@ LOOK = {   # renk/doku: TV'nin kendi "kanalı"
  "bulletin": "hue=s=0,eq=contrast=1.2",
  "emergency": "hue=s=0,eq=contrast=1.3:brightness=-0.05",
  "talk": "eq=saturation=0.85,colorbalance=rs=0.06",
+ "archive": "",
  "signal": "noise=alls=14:allf=t,eq=contrast=1.05",
  "missing": "hue=s=0.35,eq=contrast=1.1,colorbalance=rs=0.04:bs=-0.03",
 }
