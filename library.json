@@ -2994,68 +2994,12 @@
  ],
  "programs": [
   {
-   "id": "ad-chair",
-   "path": "programs/ad-chair.mp4",
-   "dur": 20.33,
-   "title": "HOME & HARBOR",
-   "style": "ad",
-   "num": 1
-  },
-  {
-   "id": "weather-fog",
-   "path": "programs/weather-fog.mp4",
-   "dur": 23.01,
+   "id": "iws-01",
+   "path": "programs/iws-01.mp4",
+   "dur": 21.61,
    "title": "ISLAND WEATHER SERVICE",
    "style": "weather",
-   "num": 2
-  },
-  {
-   "id": "psa-lamp",
-   "path": "programs/psa-lamp.mp4",
-   "dur": 21.93,
-   "title": "CIVIC SAFETY FILMS",
-   "style": "psa",
-   "num": 3
-  },
-  {
-   "id": "news-reflection",
-   "path": "programs/news-reflection.mp4",
-   "dur": 24.61,
-   "title": "NIGHTLINE 09",
-   "style": "news",
-   "num": 4
-  },
-  {
-   "id": "shop-hour",
-   "path": "programs/shop-hour.mp4",
-   "dur": 23.21,
-   "title": "THE OPEN MARKET",
-   "style": "ad",
-   "num": 5
-  },
-  {
-   "id": "doc-deer",
-   "path": "programs/doc-deer.mp4",
-   "dur": 22.69,
-   "title": "COASTAL FIELD NOTES",
-   "style": "doc",
-   "num": 6
-  },
-  {
-   "id": "kids-count",
-   "path": "programs/kids-count.mp4",
-   "dur": 21.0,
-   "title": "LITTLE LANTERN CLUB",
-   "style": "kids",
-   "num": 7
-  },
-  {
-   "id": "cook-soup",
-   "path": "programs/cook-soup.mp4",
-   "dur": 20.85,
-   "title": "THE MIDNIGHT TABLE",
-   "style": "cook",
-   "num": 8
+   "num": 1
   },
   {
    "id": "lost-shadow",
@@ -3063,15 +3007,63 @@
    "dur": 22.53,
    "title": "MISSING PERSONS DESK",
    "style": "bulletin",
-   "num": 9
+   "num": 2
   },
   {
-   "id": "travel-pier",
-   "path": "programs/travel-pier.mp4",
+   "id": "st09-01",
+   "path": "programs/st09-01.mp4",
+   "dur": 17.05,
+   "title": "SIGNAL TEST 09",
+   "style": "signal",
+   "num": 3
+  },
+  {
+   "id": "ad-chair",
+   "path": "programs/ad-chair.mp4",
    "dur": 20.33,
-   "title": "FOUNDATION FOR TOMORROW",
+   "title": "HOME & HARBOR",
    "style": "ad",
-   "num": 10
+   "num": 4
+  },
+  {
+   "id": "cook-soup",
+   "path": "programs/cook-soup.mp4",
+   "dur": 20.85,
+   "title": "THE MIDNIGHT TABLE",
+   "style": "cook",
+   "num": 5
+  },
+  {
+   "id": "mpd-01",
+   "path": "programs/mpd-01.mp4",
+   "dur": 24.77,
+   "title": "MISSING PERSONS DESK",
+   "style": "missing",
+   "num": 6
+  },
+  {
+   "id": "doc-deer",
+   "path": "programs/doc-deer.mp4",
+   "dur": 22.69,
+   "title": "COASTAL FIELD NOTES",
+   "style": "doc",
+   "num": 7
+  },
+  {
+   "id": "kids-count",
+   "path": "programs/kids-count.mp4",
+   "dur": 21.0,
+   "title": "LITTLE LANTERN CLUB",
+   "style": "kids",
+   "num": 8
+  },
+  {
+   "id": "csf-01",
+   "path": "programs/csf-01.mp4",
+   "dur": 21.13,
+   "title": "CIVIC SAFETY FILMS",
+   "style": "psa",
+   "num": 9
   },
   {
    "id": "eas-cam5",
@@ -3079,7 +3071,7 @@
    "dur": 21.89,
    "title": "EMERGENCY RELAY",
    "style": "emergency",
-   "num": 11
+   "num": 10
   },
   {
    "id": "talk-caller",
@@ -3087,7 +3079,175 @@
    "dur": 18.01,
    "title": "THE GOOD NIGHT HOUR",
    "style": "talk",
+   "num": 11
+  },
+  {
+   "id": "news-reflection",
+   "path": "programs/news-reflection.mp4",
+   "dur": 24.61,
+   "title": "NIGHTLINE 09",
+   "style": "news",
    "num": 12
+  },
+  {
+   "id": "iws-02",
+   "path": "programs/iws-02.mp4",
+   "dur": 21.21,
+   "title": "ISLAND WEATHER SERVICE",
+   "style": "weather",
+   "num": 13
+  },
+  {
+   "id": "hh-01",
+   "path": "programs/hh-01.mp4",
+   "dur": 21.65,
+   "title": "HOME & HARBOR",
+   "style": "ad",
+   "num": 14
+  },
+  {
+   "id": "mpd-02",
+   "path": "programs/mpd-02.mp4",
+   "dur": 21.21,
+   "title": "MISSING PERSONS DESK",
+   "style": "missing",
+   "num": 15
+  },
+  {
+   "id": "csf-02",
+   "path": "programs/csf-02.mp4",
+   "dur": 21.89,
+   "title": "CIVIC SAFETY FILMS",
+   "style": "psa",
+   "num": 16
+  },
+  {
+   "id": "st09-02",
+   "path": "programs/st09-02.mp4",
+   "dur": 19.61,
+   "title": "SIGNAL TEST 09",
+   "style": "signal",
+   "num": 17
+  },
+  {
+   "id": "hh-02",
+   "path": "programs/hh-02.mp4",
+   "dur": 21.77,
+   "title": "HOME & HARBOR",
+   "style": "ad",
+   "num": 18
+  },
+  {
+   "id": "mpd-03",
+   "path": "programs/mpd-03.mp4",
+   "dur": 21.13,
+   "title": "MISSING PERSONS DESK",
+   "style": "missing",
+   "num": 19
+  },
+  {
+   "id": "csf-03",
+   "path": "programs/csf-03.mp4",
+   "dur": 20.77,
+   "title": "CIVIC SAFETY FILMS",
+   "style": "psa",
+   "num": 20
+  },
+  {
+   "id": "st09-03",
+   "path": "programs/st09-03.mp4",
+   "dur": 17.09,
+   "title": "SIGNAL TEST 09",
+   "style": "signal",
+   "num": 21
+  },
+  {
+   "id": "iws-03",
+   "path": "programs/iws-03.mp4",
+   "dur": 19.13,
+   "title": "ISLAND WEATHER SERVICE",
+   "style": "weather",
+   "num": 22
+  },
+  {
+   "id": "mpd-04",
+   "path": "programs/mpd-04.mp4",
+   "dur": 19.93,
+   "title": "MISSING PERSONS DESK",
+   "style": "missing",
+   "num": 23
+  },
+  {
+   "id": "psa-lamp",
+   "path": "programs/psa-lamp.mp4",
+   "dur": 21.93,
+   "title": "CIVIC SAFETY FILMS",
+   "style": "psa",
+   "num": 24
+  },
+  {
+   "id": "hh-03",
+   "path": "programs/hh-03.mp4",
+   "dur": 16.97,
+   "title": "HOME & HARBOR",
+   "style": "ad",
+   "num": 25
+  },
+  {
+   "id": "iws-04",
+   "path": "programs/iws-04.mp4",
+   "dur": 18.21,
+   "title": "ISLAND WEATHER SERVICE",
+   "style": "weather",
+   "num": 26
+  },
+  {
+   "id": "st09-04",
+   "path": "programs/st09-04.mp4",
+   "dur": 17.89,
+   "title": "SIGNAL TEST 09",
+   "style": "signal",
+   "num": 27
+  },
+  {
+   "id": "shop-hour",
+   "path": "programs/shop-hour.mp4",
+   "dur": 23.21,
+   "title": "THE OPEN MARKET",
+   "style": "ad",
+   "num": 28
+  },
+  {
+   "id": "weather-fog",
+   "path": "programs/weather-fog.mp4",
+   "dur": 23.01,
+   "title": "ISLAND WEATHER SERVICE",
+   "style": "weather",
+   "num": 29
+  },
+  {
+   "id": "st09-05",
+   "path": "programs/st09-05.mp4",
+   "dur": 16.13,
+   "title": "SIGNAL TEST 09",
+   "style": "signal",
+   "num": 30
+  },
+  {
+   "id": "travel-pier",
+   "path": "programs/travel-pier.mp4",
+   "dur": 20.33,
+   "title": "FOUNDATION FOR TOMORROW",
+   "style": "ad",
+   "num": 31
+  },
+  {
+   "id": "st09-06",
+   "path": "programs/st09-06.mp4",
+   "dur": 14.49,
+   "title": "SIGNAL TEST 09",
+   "style": "signal",
+   "num": 32
   }
  ],
  "credits": [
