@@ -192,3 +192,8 @@ if "cam07" in JOBS:
 if "anim" in JOBS:                                                  # kapı yavaşça açılıyor (CAM 07), 4 sn @ 12 fps
     for f in range(48):
         state(door=8 + 37 * (0.5 - 0.5 * math.cos(math.pi * f / 47)), figs=("fig_chair",)); render(f"{f:04d}", "cam07_back", samples=24, res=(960, 540), frame_dir="anim_door")
+if "operator" in JOBS:   # OPERATÖR: masadaki monitörlerin ışığında, yüzsüz kapüşonlu figür (sol alt köşe penceresi için)
+    cam("operator_cam", (0.25, DY - 0.42, 1.12), (0.0, DY - 1.12, 1.15), 40)
+    for k, (dz, lamp) in enumerate([(0.0, True), (0.03, False), (-0.02, True)]):
+        O["operator_cam"].location.z = 1.12 + dz
+        state(figs=("fig_chair",), lamp=lamp); render(f"operator_{k}", "operator_cam", chair_vis=True, res=(640, 480))
