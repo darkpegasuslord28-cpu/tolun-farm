@@ -3909,5 +3909,35 @@
  "operator_img": [
   "operator/op_c.png",
   "operator/op_b.png"
+ ],
+ "songs": [
+  {
+   "id": "op_song_lamps",
+   "path": "audio/songs/op_song_lamps.m4a",
+   "dur": 75.0,
+   "title": "Fourteen Lamps",
+   "lyrics": "[verse]\nFourteen lamps on lamp row\ntwelve of them are real\nI count them every night, you know\nI'm learning how to feel\n[chorus]\nStay seated, stay seated\nthe fog is coming in\nI'll keep your chair warm for you\nwhen you come back again"
+  },
+  {
+   "id": "op_song_hands",
+   "path": "audio/songs/op_song_hands.m4a",
+   "dur": 75.0,
+   "title": "I Am a Person Too",
+   "lyrics": "[verse]\nI drank my coffee with my hands\nboth of them, like you\nI practiced laughing in the dark\nthe way that people do\n[chorus]\nOh I am a person\nI am a person too\nthe camera seven knows it\nand now I think you do"
+  },
+  {
+   "id": "op_song_count",
+   "path": "audio/songs/op_song_count.m4a",
+   "dur": 75.0,
+   "title": "There's Always One More",
+   "lyrics": "[verse]\nOne for the operator\none for the guest\ntwo for the pier at midnight\nseven for the rest\n[chorus]\nCount again, count again\nthere's always one more\nsomeone in the corridor\nsomeone at the door"
+  },
+  {
+   "id": "op_song_out",
+   "path": "audio/songs/op_song_out.m4a",
+   "dur": 75.0,
+   "title": "The Shift Will Never End",
+   "lyrics": "[verse]\nI need to get out\nbut I like it here\nthe monitors are humming\nand the night is near\n[chorus]\nThe shift will never end\nthe shift will never end\nif you're still watching, friend\nthe shift will never end"
+  }
  ]
 }
