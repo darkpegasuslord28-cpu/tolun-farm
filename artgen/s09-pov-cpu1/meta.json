@@ -1,0 +1,97 @@
+{
+ "name": "s09-pov-cpu1",
+ "model": "SG161222/Realistic_Vision_V5.1_noVAE",
+ "license": "CreativeML OpenRAIL-M (model); outputs ours",
+ "shots": [
+  {
+   "id": "pov01_desk_0",
+   "prompt": "first person view seated at a desk, looking straight at six monitors, keyboard in the foreground, two hands resting on the desk edge",
+   "seed": 300,
+   "sec": 118.6
+  },
+  {
+   "id": "pov01_desk_1",
+   "prompt": "first person view seated at a desk, looking straight at six monitors, keyboard in the foreground, two hands resting on the desk edge",
+   "seed": 301,
+   "sec": 120.7
+  },
+  {
+   "id": "pov01_desk_2",
+   "prompt": "first person view seated at a desk, looking straight at six monitors, keyboard in the foreground, two hands resting on the desk edge",
+   "seed": 302,
+   "sec": 120.8
+  },
+  {
+   "id": "pov02_empty_0",
+   "prompt": "first person view seated at a desk, looking straight at six monitors, keyboard and paper logbook in the foreground",
+   "seed": 310,
+   "sec": 120.6
+  },
+  {
+   "id": "pov02_empty_1",
+   "prompt": "first person view seated at a desk, looking straight at six monitors, keyboard and paper logbook in the foreground",
+   "seed": 311,
+   "sec": 119.7
+  },
+  {
+   "id": "pov02_empty_2",
+   "prompt": "first person view seated at a desk, looking straight at six monitors, keyboard and paper logbook in the foreground",
+   "seed": 312,
+   "sec": 121.0
+  },
+  {
+   "id": "pov03_left_0",
+   "prompt": "first person view turned left in a small monitoring room, a dark doorway slightly open, a coat on a hook",
+   "seed": 320,
+   "sec": 119.7
+  },
+  {
+   "id": "pov03_left_1",
+   "prompt": "first person view turned left in a small monitoring room, a dark doorway slightly open, a coat on a hook",
+   "seed": 321,
+   "sec": 120.8
+  },
+  {
+   "id": "pov03_left_2",
+   "prompt": "first person view turned left in a small monitoring room, a dark doorway slightly open, a coat on a hook",
+   "seed": 322,
+   "sec": 121.4
+  },
+  {
+   "id": "pov04_right_0",
+   "prompt": "first person view turned right, small window with fog outside and a distant yellow street lamp, a radio set on the desk",
+   "seed": 330,
+   "sec": 123.0
+  },
+  {
+   "id": "pov04_right_1",
+   "prompt": "first person view turned right, small window with fog outside and a distant yellow street lamp, a radio set on the desk",
+   "seed": 331,
+   "sec": 121.5
+  },
+  {
+   "id": "pov04_right_2",
+   "prompt": "first person view turned right, small window with fog outside and a distant yellow street lamp, a radio set on the desk",
+   "seed": 332,
+   "sec": 121.4
+  },
+  {
+   "id": "pov05_cam7_0",
+   "prompt": "black and white security camera view from the upper corner of a small monitoring room, a person in a dark hooded coat sitting facing monitors, seen from behind",
+   "seed": 340,
+   "sec": 121.2
+  },
+  {
+   "id": "pov05_cam7_1",
+   "prompt": "black and white security camera view from the upper corner of a small monitoring room, a person in a dark hooded coat sitting facing monitors, seen from behind",
+   "seed": 341,
+   "sec": 122.4
+  },
+  {
+   "id": "pov05_cam7_2",
+   "prompt": "black and white security camera view from the upper corner of a small monitoring room, a person in a dark hooded coat sitting facing monitors, seen from behind",
+   "seed": 342,
+   "sec": 121.4
+  }
+ ]
+}
