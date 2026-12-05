@@ -1,0 +1,27 @@
+{
+ "name": "tr-duet1",
+ "tracks": [
+  {
+   "id": "tr_anadolu_gozlerin_duet",
+   "title": "Gözlerin Aldı Beni (Düet)",
+   "caption": "Anatolian psychedelic rock fused with afro house groove, baglama riff, duet: deep warm male vocal on verses, soulful female vocal on the chorus, hypnotic percussion, catchy chorus, modern Turkish viral sound",
+   "lyrics": "[verse - male vocal]\nBir rüzgâr esti sabaha karşı\nadını fısıldadı kulağıma\ndağlar kadar yorgundum o gün\nsen geldin, düştüm ayağına\n[chorus - female vocal]\nAldı beni gözlerin, aldı götürdü\nyolum sana çıktı, hep sana döndü\nyandım bu sevdada, yandı da gönlüm\ngel de söndür, gel de söndür\n[verse - male vocal]\nBağlamanın teli kopmuş\ntürküler yarım kalmış\nsen gülünce bu şehirde\nbütün ışıklar yanmış\n[chorus - female vocal]\nAldı beni gözlerin, aldı götürdü\nyolum sana çıktı, hep sana döndü\nyandım bu sevdada, yandı da gönlüm\ngel de söndür, gel de söndür",
+   "duration": 165,
+   "bpm": 118,
+   "keyscale": "D minor",
+   "seed": 1402,
+   "steps": 8
+  },
+  {
+   "id": "tr_unutamadim",
+   "title": "Unutamadım",
+   "caption": "emotional Turkish pop ballad, powerful female lead vocal, male vocal on second verse, piano and strings building to big chorus, modern production, heartbreak",
+   "lyrics": "[verse - female vocal]\nTelefonun ekranında adın\nsilemedim bir türlü\ngece yarısı yazdım sildim\nbu kalp hep seni gördü\n[chorus - female vocal]\nUnutamadım işte\nne yaptıysam olmadı\nşehir değişti, mevsim döndü\nbir sen gitmedin aklımdan\n[verse - male vocal]\nBen de sustum yıllarca\nbir şarkıda kaldı sesin\nşimdi radyoda çalınca\nyine sen, yine sen\n[chorus - female vocal]\nUnutamadım işte\nne yaptıysam olmadı\nşehir değişti, mevsim döndü\nbir sen gitmedin aklımdan",
+   "duration": 170,
+   "bpm": 80,
+   "keyscale": "B minor",
+   "seed": 1403,
+   "steps": 8
+  }
+ ]
+}
