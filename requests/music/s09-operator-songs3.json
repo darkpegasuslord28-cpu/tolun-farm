@@ -1,0 +1,60 @@
+{
+ "name": "s09-operator-songs3",
+ "tracks": [
+  {
+   "id": "op_song_lighton",
+   "title": "I Kept the Light On",
+   "caption": "warm nostalgic 1970s soft rock ballad, tender male vocal, acoustic guitar, electric piano, gentle strings, late night, hopeful and sad",
+   "lyrics": "[verse]\nYour coat is still behind the door\nyour cup is on the shelf\nI set the table for us two\nand eat it by myself\n[verse]\nThe neighbours say it's been ten years\nthey say I should move on\nbut every night at half past nine\nI hear you on the lawn\n[chorus]\nI kept the light on, just in case\nyou remember the way home\nI left the gate a little open\nso you won't feel alone\n[bridge]\nAnd if you never find the road\nthat's alright, that's alright\nI'll keep it burning anyway\nI'm good at staying up at night\n[chorus]\nI kept the light on, just in case\nyou remember the way home\nI left the gate a little open\nso you won't feel alone",
+   "duration": 170,
+   "bpm": 74,
+   "keyscale": "G major",
+   "seed": 900,
+   "steps": 8
+  },
+  {
+   "id": "op_song_letters",
+   "title": "Letters I Never Sent",
+   "caption": "intimate piano ballad, soft male vocal, close microphone, old upright piano, rain, emotional, slow",
+   "lyrics": "[verse]\nDear little one, it's two A.M.\nthe station's very still\nI watched the sun go down for you\nbehind the northern hill\n[verse]\nI write you every single night\nand fold them in a drawer\nI never learned the words to say\nI'm sorry, and what for\n[chorus]\nThese are the letters I never sent\nthe stamps are getting old\nI hope somebody tells you\nthat your father wasn't cold\n[chorus]\nThese are the letters I never sent\nI'll read them to the night\nand if the wind blows them to you\nI hope you'll hold them tight",
+   "duration": 150,
+   "bpm": 66,
+   "keyscale": "D major",
+   "seed": 901,
+   "steps": 8
+  },
+  {
+   "id": "op_song_diner",
+   "title": "Open All Night",
+   "caption": "1960s doo-wop ballad, warm male lead vocal with soft backing harmonies, reverb, slow tempo, diner jukebox, nostalgic",
+   "lyrics": "[verse]\nShe keeps the diner open late\nthe coffee always warm\nshe wipes the counter twice an hour\nand listens for the storm\n[verse]\nHe said he'd come back Saturday\nthat was nineteen sixty nine\nshe still puts sugar by his seat\nand says that's fine, that's fine\n[chorus]\nOpen all night, open all night\nfor anyone who's lost\na little light on the highway\nno matter what it cost\n[chorus]\nOpen all night, open all night\nshe never locks the door\nbecause the ones who love you\nalways come back for more",
+   "duration": 160,
+   "bpm": 68,
+   "keyscale": "F major",
+   "seed": 902,
+   "steps": 8
+  },
+  {
+   "id": "op_song_ferry",
+   "title": "The Last Ferry Home",
+   "caption": "slow folk waltz, accordion and acoustic guitar, weathered male vocal, sea and fog, bittersweet",
+   "lyrics": "[verse]\nThe old man waits beside the pier\nwith flowers in his hand\nthe ferry stopped in eighty one\nbut he don't understand\n[chorus]\nOh the last ferry home\nis coming through the fog\nhe combs his hair and fixes his tie\nand whistles for the dog\n[verse]\nAnd every night the lamps come on\nand every night he stays\nhe tells the gulls about her eyes\nhe tells them every day\n[chorus]\nOh the last ferry home\nis coming any time\nshe'll step down on the wooden boards\nand everything will shine",
+   "duration": 140,
+   "bpm": 84,
+   "keyscale": "C major",
+   "seed": 903,
+   "steps": 8
+  },
+  {
+   "id": "op_song_tr_yalniz",
+   "title": "Gece Vardiyası",
+   "caption": "nostalgic Turkish arabesk-pop ballad, warm male vocal, baglama and strings, slow, melancholic, 1980s cassette sound",
+   "lyrics": "[verse]\nGece vardiyasındayım yine\nçay soğudu masada\nkimse aramaz bu saatte\nbir ben varım burada\n[chorus]\nIşığı açık bıraktım\nbelki dönersin diye\nyolunu kaybetme sakın\nbekliyorum hâlâ seni ben\n[verse]\nSis indi limana yavaş yavaş\nvapurlar çoktan gitti\neski bir şarkı çalıyor radyoda\nseninle birlikte bitti\n[chorus]\nIşığı açık bıraktım\nbelki dönersin diye\nyolunu kaybetme sakın\nbekliyorum hâlâ seni ben",
+   "duration": 150,
+   "bpm": 70,
+   "keyscale": "A minor",
+   "seed": 904,
+   "steps": 8
+  }
+ ]
+}
