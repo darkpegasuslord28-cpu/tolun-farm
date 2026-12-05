@@ -2,6 +2,7 @@ name: archive
 # archive.org Prelinger (kamu malı) arama → archive-cache dalına kısa sessiz klipler + sources.json (atıf).
 on:
   workflow_dispatch: { inputs: { q: { required: true }, n: { default: "4" } } }
+  schedule: [{ cron: "17 2 * * *" }]   # her gece: queries.txt'den sıradaki 3 arama
 permissions: { contents: write }
 jobs:
   fetch:
@@ -13,7 +14,8 @@ jobs:
       - run: |
           R="https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git"
           mkdir -p out && (git fetch -q --depth 1 "$R" archive-cache && git archive FETCH_HEAD archive/sources.json | tar x -C out) || true
-          ARCH_Q="${{ inputs.q }}" ARCH_N="${{ inputs.n }}" python3 -u archive/fetch.py
+          Q="${{ inputs.q }}"; if [ -z "$Q" ]; then D=$(( $(date +%j) * 3 )); Q=$(python3 -c "L=[l.strip() for l in open('archive/queries.txt') if l.strip()];d=$D;print(';'.join(L[(d+i)%len(L)] for i in range(3)))"); fi
+          ARCH_Q="$Q" ARCH_N="${{ inputs.n || '3' }}" python3 -u archive/fetch.py
           for i in 1 2 3 4 5; do
             rm -rf /tmp/c && mkdir -p /tmp/c && cd /tmp/c && git init -q && git config user.name tolun-farm-bot && git config user.email actions@users.noreply.github.com
             if git fetch -q --depth 1 "$R" archive-cache; then git checkout -q -b archive-cache FETCH_HEAD; else git checkout -q -b archive-cache; fi
