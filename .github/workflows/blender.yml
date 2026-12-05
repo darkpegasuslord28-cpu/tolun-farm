@@ -7,6 +7,7 @@ on:
       name: { default: "room1" }
       samples: { default: "96" }
       shots: { default: "" }
+      jobs: { default: "plates,cam07,anim" }
 permissions: { contents: write }
 jobs:
   render:
@@ -22,7 +23,7 @@ jobs:
           ~/blender/blender --version | head -1
       - run: |
           mkdir -p /tmp/screens && git fetch -q --depth 1 origin inputs && git archive FETCH_HEAD inputs/room | tar x -C /tmp && cp /tmp/inputs/room/*.jpg /tmp/screens/ || true
-          SCREENS=/tmp/screens SHOTS="${{ inputs.shots }}" ~/blender/blender -b -noaudio -P "${{ inputs.script }}" -- "$GITHUB_WORKSPACE/out/blender/${{ inputs.name }}" "${{ inputs.samples }}" 2>&1 | grep -vE "^Fra:|Sample " | tail -60
+          JOBS="${{ inputs.jobs }}" SCREENS=/tmp/screens SHOTS="${{ inputs.shots }}" ~/blender/blender -b -noaudio -P "${{ inputs.script }}" -- "$GITHUB_WORKSPACE/out/blender/${{ inputs.name }}" "${{ inputs.samples }}" 2>&1 | grep -vE "^Fra:|Sample " | tail -60
           ls -la out/blender/${{ inputs.name }}
       - run: |
           R="https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git"
