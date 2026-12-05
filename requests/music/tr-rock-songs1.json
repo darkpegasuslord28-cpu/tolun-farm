@@ -1,0 +1,38 @@
+{
+ "name": "tr-rock-songs1",
+ "tracks": [
+  {
+   "id": "tr_rock_yorgun",
+   "title": "Yoruldum",
+   "caption": "Turkish alternative rock, raspy emotional male vocal, overdriven electric guitars, driving bass, live drums, 2000s Istanbul rock, melancholic and powerful chorus",
+   "lyrics": "[verse]\nSabah yine aynı otobüs\naynı yüzler aynı ses\ncebimde bir paket sigara\nbir de söylenmemiş söz\n[verse]\nAkşam olur eve dönerim\nmerdivenler daha dik\nannem arar nasılsın der\niyiyim derim, sesim kısık\n[chorus]\nYoruldum, yoruldum\nbu şehrin yükünden\nbir sen kaldın aklımda\nbir de eski günlerden\n[bridge]\nBırak yağsın yağmur yine\nıslansın bu yorgun beden\nbelki bir gün güneş doğar\nbu karanlık şehirden\n[chorus]\nYoruldum, yoruldum\nbu şehrin yükünden\nbir sen kaldın aklımda\nbir de eski günlerden",
+   "duration": 190,
+   "bpm": 128,
+   "keyscale": "E minor",
+   "seed": 1300,
+   "steps": 8
+  },
+  {
+   "id": "tr_rock_gitme",
+   "title": "Gitme Dedim",
+   "caption": "Turkish alternative rock ballad, warm gritty male vocal, clean guitar arpeggios building to distorted chorus, emotional, heartbreak, 1990s Turkish rock",
+   "lyrics": "[verse]\nKapının önünde durdun\nbavulun yarı açık\ngitme dedim, sesim titredi\nsen sustun, ben yorgun\n[verse]\nMasada iki çay bardağı\nbiri hâlâ sıcak\ngittiğin günden beri\nbu ev biraz daha soğuk\n[chorus]\nGitme dedim, duymadın\nkalbimi yanında aldın\nşimdi her gece yalnızım\nsen hangi şehirde kaldın\n[chorus]\nGitme dedim, duymadın\nkalbimi yanında aldın\nşimdi her gece yalnızım\nsen hangi şehirde kaldın",
+   "duration": 170,
+   "bpm": 86,
+   "keyscale": "A minor",
+   "seed": 1301,
+   "steps": 8
+  },
+  {
+   "id": "tr_rock_hayat",
+   "title": "Hayat Böyle",
+   "caption": "upbeat Turkish alternative rock, energetic rough male vocal, fuzz guitars, bouncy bass, singalong chorus, bittersweet but hopeful",
+   "lyrics": "[verse]\nKira yine geldi kapıya\ncüzdan boş, kafam dolu\narkadaşlar dağıldı bir bir\nkimi gurbet kimi yolu\n[verse]\nAma yine de sabah oldu\nçay demlendi ocakta\nhayat böyle dostum\nbazen yukarda bazen aşağıda\n[chorus]\nHayat böyle, hayat böyle\ngülüp geçeceğiz yine\nbir şarkı tut dudağında\ndayan biraz, dayan bu geceye\n[chorus]\nHayat böyle, hayat böyle\ngülüp geçeceğiz yine\nbir şarkı tut dudağında\ndayan biraz, dayan bu geceye",
+   "duration": 165,
+   "bpm": 132,
+   "keyscale": "D major",
+   "seed": 1302,
+   "steps": 8
+  }
+ ]
+}
