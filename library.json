@@ -2469,5 +2469,31 @@
   "wald-nebel-nacht-de/pixabay_40034.mp4",
   "wald-nebel-nacht-de/pixabay_50727.mp4",
   "wald-nebel-nacht-de/pixabay_73290.mp4"
+ ],
+ "programs": [
+  {
+   "id": 1,
+   "path": "programs/p0001.mp4",
+   "dur": 60.18,
+   "title": "ARCHIVE 0001 \u00b7 BEACH OBSERVATION"
+  },
+  {
+   "id": 2,
+   "path": "programs/p0002.mp4",
+   "dur": 30.73,
+   "title": "ARCHIVE 0001 \u00b7 DO NOT COUNT THE AUDIENCE"
+  },
+  {
+   "id": 3,
+   "path": "programs/p0003.mp4",
+   "dur": 36.52,
+   "title": "FIELD 01 \u00b7 RECOVERED TAPE"
+  },
+  {
+   "id": 4,
+   "path": "programs/p0004.mp4",
+   "dur": 70.6,
+   "title": "ARCHIVE 0002 \u00b7 TIDE REPORT"
+  }
  ]
 }
