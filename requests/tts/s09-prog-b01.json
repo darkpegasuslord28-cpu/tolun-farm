@@ -1,0 +1,289 @@
+{
+ "name": "s09-prog-b01",
+ "lang": "en",
+ "voices": {
+  "anchor": {
+   "ref": "piper:en_US-ryan-high",
+   "pitch": 0,
+   "exag": 0.45,
+   "cfg": 0.4
+  },
+  "cheer": {
+   "ref": "piper:en_US-joe-medium",
+   "pitch": 2,
+   "exag": 0.8,
+   "cfg": 0.5
+  },
+  "calm": {
+   "ref": "piper:en_GB-alan-medium",
+   "pitch": -1,
+   "exag": 0.3,
+   "cfg": 0.3
+  },
+  "host": {
+   "ref": "piper:en_US-lessac-medium",
+   "pitch": 2,
+   "exag": 0.75,
+   "cfg": 0.5
+  },
+  "deep": {
+   "ref": "piper:en_US-ryan-high",
+   "pitch": -5,
+   "exag": 0.35,
+   "cfg": 0.3
+  },
+  "caller": {
+   "ref": "piper:en_US-lessac-medium",
+   "pitch": -2,
+   "exag": 0.25,
+   "cfg": 0.3
+  }
+ },
+ "lines": [
+  {
+   "id": "ad-chair_0",
+   "voice": "cheer",
+   "text": "Tired of standing? Tired of leaving?"
+  },
+  {
+   "id": "ad-chair_1",
+   "voice": "cheer",
+   "text": "Introducing the Restwell chair. It remembers your shape. Even after you are gone."
+  },
+  {
+   "id": "ad-chair_2",
+   "voice": "cheer",
+   "text": "Sit once, and the chair will hold your place forever."
+  },
+  {
+   "id": "ad-chair_3",
+   "voice": "calm",
+   "text": "Restwell. You were always sitting here."
+  },
+  {
+   "id": "weather-fog_0",
+   "voice": "anchor",
+   "text": "Good evening. Here is your island weather."
+  },
+  {
+   "id": "weather-fog_1",
+   "voice": "anchor",
+   "text": "Tonight, a heavy fog arrives from the north path, and from somewhere inside the cabin."
+  },
+  {
+   "id": "weather-fog_2",
+   "voice": "anchor",
+   "text": "Visibility drops to six meters. Please do not walk further than six meters."
+  },
+  {
+   "id": "weather-fog_3",
+   "voice": "anchor",
+   "text": "Tomorrow, clear skies. For most of you."
+  },
+  {
+   "id": "psa-lamp_0",
+   "voice": "calm",
+   "text": "This is a public safety message for island residents."
+  },
+  {
+   "id": "psa-lamp_1",
+   "voice": "calm",
+   "text": "If a street lamp blinks once, this is normal."
+  },
+  {
+   "id": "psa-lamp_2",
+   "voice": "calm",
+   "text": "If a street lamp blinks twice, it is not asking for help."
+  },
+  {
+   "id": "psa-lamp_3",
+   "voice": "calm",
+   "text": "Do not answer it. Do not go closer. Thank you for your cooperation."
+  },
+  {
+   "id": "news-reflection_0",
+   "voice": "anchor",
+   "text": "Good morning. It is three A.M., and this is Channel Nine News."
+  },
+  {
+   "id": "news-reflection_1",
+   "voice": "anchor",
+   "text": "A local man reports that his reflection arrived eleven minutes late to work today."
+  },
+  {
+   "id": "news-reflection_2",
+   "voice": "anchor",
+   "text": "When asked where it had been, the reflection did not comment."
+  },
+  {
+   "id": "news-reflection_3",
+   "voice": "anchor",
+   "text": "Officials remind residents: if your reflection is late, do not wait for it."
+  },
+  {
+   "id": "shop-hour_0",
+   "voice": "host",
+   "text": "Welcome back to the Home Shopping Hour!"
+  },
+  {
+   "id": "shop-hour_1",
+   "voice": "host",
+   "text": "Tonight only: one extra hour. Slightly used. The previous owner did not need it anymore."
+  },
+  {
+   "id": "shop-hour_2",
+   "voice": "host",
+   "text": "Use it to sleep, to remember, or to finally turn around."
+  },
+  {
+   "id": "shop-hour_3",
+   "voice": "host",
+   "text": "Only three left! And the phones... the phones have been ringing by themselves."
+  },
+  {
+   "id": "doc-deer_0",
+   "voice": "deep",
+   "text": "The night deer is a patient animal."
+  },
+  {
+   "id": "doc-deer_1",
+   "voice": "deep",
+   "text": "It can stand on the north path for hours without moving, without breathing."
+  },
+  {
+   "id": "doc-deer_2",
+   "voice": "deep",
+   "text": "Scientists believe it is waiting."
+  },
+  {
+   "id": "doc-deer_3",
+   "voice": "deep",
+   "text": "Recent footage suggests it is waiting for you to blink."
+  },
+  {
+   "id": "kids-count_0",
+   "voice": "host",
+   "text": "Hello friends! It's time to count with Mister Lantern!"
+  },
+  {
+   "id": "kids-count_1",
+   "voice": "host",
+   "text": "Let's count the people on the pier. One, two, three, four, five, six."
+  },
+  {
+   "id": "kids-count_2",
+   "voice": "host",
+   "text": "Six! Very good, friends."
+  },
+  {
+   "id": "kids-count_3",
+   "voice": "caller",
+   "text": "Seven."
+  },
+  {
+   "id": "kids-count_4",
+   "voice": "host",
+   "text": "There should be six."
+  },
+  {
+   "id": "cook-soup_0",
+   "voice": "cheer",
+   "text": "Welcome to Midnight Kitchen."
+  },
+  {
+   "id": "cook-soup_1",
+   "voice": "cheer",
+   "text": "Tonight we are making soup for a guest who is not here yet."
+  },
+  {
+   "id": "cook-soup_2",
+   "voice": "cheer",
+   "text": "Set an extra bowl. Leave the door unlocked. Keep the stove warm until morning."
+  },
+  {
+   "id": "cook-soup_3",
+   "voice": "calm",
+   "text": "They will be very hungry when they arrive."
+  },
+  {
+   "id": "lost-shadow_0",
+   "voice": "calm",
+   "text": "Lost and found, island office."
+  },
+  {
+   "id": "lost-shadow_1",
+   "voice": "calm",
+   "text": "Found: one shadow, adult size, near lamp row. It does not belong to anyone on the list."
+  },
+  {
+   "id": "lost-shadow_2",
+   "voice": "calm",
+   "text": "If this shadow is yours, please collect it before midnight."
+  },
+  {
+   "id": "lost-shadow_3",
+   "voice": "calm",
+   "text": "After midnight, it will collect you."
+  },
+  {
+   "id": "travel-pier_0",
+   "voice": "cheer",
+   "text": "Looking for a quiet getaway?"
+  },
+  {
+   "id": "travel-pier_1",
+   "voice": "cheer",
+   "text": "Visit the pier. Calm water. Soft fog. A view you will never forget."
+  },
+  {
+   "id": "travel-pier_2",
+   "voice": "cheer",
+   "text": "Ninety nine percent of visitors choose to stay."
+  },
+  {
+   "id": "travel-pier_3",
+   "voice": "calm",
+   "text": "The return ferry is not currently in service."
+  },
+  {
+   "id": "eas-cam5_0",
+   "voice": "deep",
+   "text": "This is not a test."
+  },
+  {
+   "id": "eas-cam5_1",
+   "voice": "deep",
+   "text": "Observers are instructed not to look at camera five for the next ten minutes."
+  },
+  {
+   "id": "eas-cam5_2",
+   "voice": "deep",
+   "text": "If you have already looked at camera five, remain seated."
+  },
+  {
+   "id": "eas-cam5_3",
+   "voice": "deep",
+   "text": "Someone will come to count you."
+  },
+  {
+   "id": "talk-caller_0",
+   "voice": "anchor",
+   "text": "You're on Late Calls. Go ahead, caller."
+  },
+  {
+   "id": "talk-caller_1",
+   "voice": "caller",
+   "text": "Hi. I'm calling from the observer room."
+  },
+  {
+   "id": "talk-caller_2",
+   "voice": "anchor",
+   "text": "We don't have an observer room, caller."
+  },
+  {
+   "id": "talk-caller_3",
+   "voice": "caller",
+   "text": "I know. I can see you from here."
+  }
+ ]
+}
