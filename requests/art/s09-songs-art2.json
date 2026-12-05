@@ -1,0 +1,15 @@
+{
+ "name": "s09-songs-art2",
+ "model": "SG161222/RealVisXL_V5.0",
+ "style": "nostalgic lonely night scene, 1960s to 1980s, faded film photograph, melancholic, cinematic, film grain, realistic photo",
+ "negative": "people faces, crowd, text, letters, logo, watermark, cartoon, illustration, anime, cgi, bright daylight, modern",
+ "width": 1280, "height": 720, "steps": 6, "cfg": 1.5,
+ "shots": [
+  {"id": "sc_motel", "prompt": "an empty roadside motel at night, one lit window, vintage car, fog", "seed": 821},
+  {"id": "sc_pier", "prompt": "a wooden pier at night with a single lantern, calm black water, distant lighthouse", "seed": 822},
+  {"id": "sc_tv", "prompt": "an old television glowing in an empty living room at night, armchair, lace curtains", "seed": 823},
+  {"id": "sc_train", "prompt": "an empty train platform at night under sodium lights, rain, 1970s", "seed": 824},
+  {"id": "sc_booth", "prompt": "a lit telephone booth alone on a foggy street corner at night", "seed": 825},
+  {"id": "sc_window", "prompt": "a rainy window at night seen from inside a dark room, city lights blurred", "seed": 826}
+ ]
+}

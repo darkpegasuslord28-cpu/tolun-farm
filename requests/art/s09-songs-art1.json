@@ -1,0 +1,13 @@
+{
+ "name": "s09-songs-art1",
+ "model": "SG161222/RealVisXL_V5.0",
+ "style": "nostalgic lonely night scene, 1960s to 1980s, faded film photograph, warm and cold light, empty, quiet, melancholic, cinematic, film grain, soft focus, realistic photo",
+ "negative": "people faces, crowd, text, letters, logo, watermark, cartoon, illustration, anime, cgi, bright daylight, modern",
+ "width": 1024, "height": 1024, "steps": 6, "cfg": 1.5,
+ "shots": [
+  {"id": "cover_hands", "prompt": "a single coffee cup on a diner counter at 3 am, empty stools, neon reflection on the window, rain outside", "seed": 811},
+  {"id": "cover_lamps", "prompt": "a row of old street lamps disappearing into thick fog by the sea, one lamp flickering", "seed": 812},
+  {"id": "cover_count", "prompt": "rows of empty wooden chairs in a dim old community hall, one chair turned toward the camera", "seed": 813},
+  {"id": "cover_out", "prompt": "an old radio glowing on a table by a rainy window in a dark small apartment", "seed": 814}
+ ]
+}
