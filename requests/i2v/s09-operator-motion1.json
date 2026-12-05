@@ -1,0 +1,185 @@
+{
+ "name": "s09-operator-motion1",
+ "items": [
+  {
+   "id": "idle_breathe",
+   "model": "wan",
+   "image": "https://raw.githubusercontent.com/darkpegasuslord28-cpu/tolun-farm/artgen-cache/artgen/s09-operator1/op_c.png",
+   "size": [
+    640,
+    480
+   ],
+   "frames": 81,
+   "steps": 25,
+   "fps": 16,
+   "seed": 100,
+   "prompt": "the hooded man sits still, breathing slowly, shoulders rise and fall, monitor light flickers on the hood, dark control booth at night, grainy security camera footage, realistic",
+   "negative": "static, still image, frozen, worst quality, blurry, jittery, distorted, text, watermark, morphing, visible face, eyes, extra people, camera shake, cartoon"
+  },
+  {
+   "id": "type",
+   "model": "wan",
+   "image": "https://raw.githubusercontent.com/darkpegasuslord28-cpu/tolun-farm/artgen-cache/artgen/s09-operator1/op_c.png",
+   "size": [
+    640,
+    480
+   ],
+   "frames": 81,
+   "steps": 25,
+   "fps": 16,
+   "seed": 101,
+   "prompt": "the hooded man slowly types on the keyboard, then stops and rests his hands, dark control booth at night, grainy security camera footage, realistic",
+   "negative": "static, still image, frozen, worst quality, blurry, jittery, distorted, text, watermark, morphing, visible face, eyes, extra people, camera shake, cartoon"
+  },
+  {
+   "id": "lean_in",
+   "model": "wan",
+   "image": "https://raw.githubusercontent.com/darkpegasuslord28-cpu/tolun-farm/artgen-cache/artgen/s09-operator1/op_c.png",
+   "size": [
+    640,
+    480
+   ],
+   "frames": 81,
+   "steps": 25,
+   "fps": 16,
+   "seed": 102,
+   "prompt": "the hooded man slowly leans forward toward the camera, as if looking closely at the viewer, then stops, dark control booth at night, grainy security camera footage, realistic",
+   "negative": "static, still image, frozen, worst quality, blurry, jittery, distorted, text, watermark, morphing, visible face, eyes, extra people, camera shake, cartoon"
+  },
+  {
+   "id": "look_back",
+   "model": "wan",
+   "image": "https://raw.githubusercontent.com/darkpegasuslord28-cpu/tolun-farm/artgen-cache/artgen/s09-operator1/op_b.png",
+   "size": [
+    640,
+    480
+   ],
+   "frames": 81,
+   "steps": 25,
+   "fps": 16,
+   "seed": 103,
+   "prompt": "the hooded man slowly turns his head to look behind him over his shoulder, then turns back, dark control booth at night, grainy security camera footage, realistic",
+   "negative": "static, still image, frozen, worst quality, blurry, jittery, distorted, text, watermark, morphing, visible face, eyes, extra people, camera shake, cartoon"
+  },
+  {
+   "id": "stand_up",
+   "model": "wan",
+   "image": "https://raw.githubusercontent.com/darkpegasuslord28-cpu/tolun-farm/artgen-cache/artgen/s09-operator1/op_c.png",
+   "size": [
+    640,
+    480
+   ],
+   "frames": 81,
+   "steps": 25,
+   "fps": 16,
+   "seed": 104,
+   "prompt": "the hooded man slowly stands up from the chair and stands still, head tilted, monitor glow behind, dark control booth at night, grainy security camera footage, realistic",
+   "negative": "static, still image, frozen, worst quality, blurry, jittery, distorted, text, watermark, morphing, visible face, eyes, extra people, camera shake, cartoon"
+  },
+  {
+   "id": "walk_away",
+   "model": "wan",
+   "image": "https://raw.githubusercontent.com/darkpegasuslord28-cpu/tolun-farm/artgen-cache/artgen/s09-operator1/op_b.png",
+   "size": [
+    640,
+    480
+   ],
+   "frames": 81,
+   "steps": 25,
+   "fps": 16,
+   "seed": 105,
+   "prompt": "the hooded man stands up and slowly walks away out of the frame into the dark room, leaving an empty chair, dark control booth at night, grainy security camera footage, realistic",
+   "negative": "static, still image, frozen, worst quality, blurry, jittery, distorted, text, watermark, morphing, visible face, eyes, extra people, camera shake, cartoon"
+  },
+  {
+   "id": "come_back",
+   "model": "wan",
+   "image": "https://raw.githubusercontent.com/darkpegasuslord28-cpu/tolun-farm/artgen-cache/artgen/s09-operator1/op_b.png",
+   "size": [
+    640,
+    480
+   ],
+   "frames": 81,
+   "steps": 25,
+   "fps": 16,
+   "seed": 106,
+   "prompt": "an empty dark booth with glowing monitors, a hooded man slowly walks back into frame and sits down, dark control booth at night, grainy security camera footage, realistic",
+   "negative": "static, still image, frozen, worst quality, blurry, jittery, distorted, text, watermark, morphing, visible face, eyes, extra people, camera shake, cartoon"
+  },
+  {
+   "id": "tilt_head",
+   "model": "wan",
+   "image": "https://raw.githubusercontent.com/darkpegasuslord28-cpu/tolun-farm/artgen-cache/artgen/s09-operator1/op_c.png",
+   "size": [
+    640,
+    480
+   ],
+   "frames": 81,
+   "steps": 25,
+   "fps": 16,
+   "seed": 107,
+   "prompt": "the hooded man slowly tilts his head to the side in an unnatural way, holds it, then straightens, dark control booth at night, grainy security camera footage, realistic",
+   "negative": "static, still image, frozen, worst quality, blurry, jittery, distorted, text, watermark, morphing, visible face, eyes, extra people, camera shake, cartoon"
+  },
+  {
+   "id": "drink",
+   "model": "wan",
+   "image": "https://raw.githubusercontent.com/darkpegasuslord28-cpu/tolun-farm/artgen-cache/artgen/s09-operator1/op_c.png",
+   "size": [
+    640,
+    480
+   ],
+   "frames": 81,
+   "steps": 25,
+   "fps": 16,
+   "seed": 108,
+   "prompt": "the hooded man slowly lifts a paper coffee cup to his hood, then puts it down, dark control booth at night, grainy security camera footage, realistic",
+   "negative": "static, still image, frozen, worst quality, blurry, jittery, distorted, text, watermark, morphing, visible face, eyes, extra people, camera shake, cartoon"
+  },
+  {
+   "id": "freeze_twitch",
+   "model": "wan",
+   "image": "https://raw.githubusercontent.com/darkpegasuslord28-cpu/tolun-farm/artgen-cache/artgen/s09-operator1/op_c.png",
+   "size": [
+    640,
+    480
+   ],
+   "frames": 81,
+   "steps": 25,
+   "fps": 16,
+   "seed": 109,
+   "prompt": "the hooded man is completely still, then his head twitches slightly twice, glitchy, dark control booth at night, grainy security camera footage, realistic",
+   "negative": "static, still image, frozen, worst quality, blurry, jittery, distorted, text, watermark, morphing, visible face, eyes, extra people, camera shake, cartoon"
+  },
+  {
+   "id": "rock",
+   "model": "wan",
+   "image": "https://raw.githubusercontent.com/darkpegasuslord28-cpu/tolun-farm/artgen-cache/artgen/s09-operator1/op_b.png",
+   "size": [
+    640,
+    480
+   ],
+   "frames": 81,
+   "steps": 25,
+   "fps": 16,
+   "seed": 110,
+   "prompt": "the hooded man slowly rocks back and forth in the chair, calm, rhythmic, dark control booth at night, grainy security camera footage, realistic",
+   "negative": "static, still image, frozen, worst quality, blurry, jittery, distorted, text, watermark, morphing, visible face, eyes, extra people, camera shake, cartoon"
+  },
+  {
+   "id": "tap_mic",
+   "model": "wan",
+   "image": "https://raw.githubusercontent.com/darkpegasuslord28-cpu/tolun-farm/artgen-cache/artgen/s09-operator1/op_c.png",
+   "size": [
+    640,
+    480
+   ],
+   "frames": 81,
+   "steps": 25,
+   "fps": 16,
+   "seed": 111,
+   "prompt": "the hooded man taps the desk with his finger three times and leans back in the chair, dark control booth at night, grainy security camera footage, realistic",
+   "negative": "static, still image, frozen, worst quality, blurry, jittery, distorted, text, watermark, morphing, visible face, eyes, extra people, camera shake, cartoon"
+  }
+ ]
+}
