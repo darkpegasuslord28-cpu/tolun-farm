@@ -153,6 +153,25 @@ def shot_room(dur, t_air, anomaly):
     return args, fc, 1
 
 
+PROG = {"i": 0}
+def shot_program(dur, t_air, anomaly):
+    """YAYIN: masadaki ekrana 'INCOMING TRANSMISSION' düşer → yaklaşılır → bizim ürettiğimiz video kendi sesiyle tam ekran (CRT) → parazitle geri dönülür."""
+    pr = FORCE["prog"]; T1 = 3.0
+    D = LIB["desk"]; x, y, w, h = D["boxes"][1]; sx, sy = W / D["w"], H / D["h"]
+    cx, cy = (x + w / 2) * sx, (y + h / 2) * sy; zmax = min(W / (w * sx), H / (h * sy)) * 0.95
+    args = ["-loop", "1", "-t", f"{T1:.2f}", "-i", P(D["image"]), "-t", f"{dur - T1:.2f}", "-i", P(pr["path"])]
+    stat = f"color=0x303030:s={int(w*sx)}x{int(h*sy)}:r={FPS}:d={T1},noise=alls=70:allf=t,hue=s=0"
+    fc = [f"{stat},drawtext=text='INCOMING':x=(w-tw)/2:y=h/2-14:fontsize=12:fontcolor=white:fontfile=/usr/share/fonts/truetype/dejavu/DejaVuSansMono.ttf[st]",
+          f"[0]fps={FPS},scale={W}:{H},format=yuv420p,setsar=1[bg]",
+          f"[bg][st]overlay={int(x*sx)}:{int(y*sy)}:shortest=1,zoompan=z='1+({zmax:.2f}-1)*pow(on/{T1*FPS:.0f},2)':x='{cx:.0f}-(iw/zoom/2)':y='{cy:.0f}-(ih/zoom/2)':d=1:s={W}x{H}:fps={FPS},{VHS}[in]",
+          f"[1:v]fps={FPS},scale={W}:{H},setsar=1,eq=contrast=1.1:saturation=0.85,drawgrid=w=0:h=3:t=1:c=black@0.3,vignette=PI/3.5,noise=alls=5:allf=t,"
+          f"fade=t=out:st={dur-T1-0.6:.2f}:d=0.6:color=white,"
+          f"drawtext=text='CH 09  ·  TRANSMISSION {pr['id']:04d}':x=28:y=24:{F},drawtext=text='{pr['title']}':x=28:y=h-th-24:{F}:enable='lt(t,6)',{clock(t_air + T1)}[pv]",
+          f"[in][pv]concat=n=2:v=1:a=0,format=yuv420p[v]",
+          f"[1:a]aformat=sample_rates=44100:channel_layouts=stereo,adelay={int(T1*1000)}|{int(T1*1000)},volume=1.0,apad[pa]"]
+    return args, fc, 2
+
+
 def shot_focus(dur, t_air, anomaly):
     """6 monitör → kamera bir ekrana yaklaşır → ekran görüntüsü tam ekrana açılır (VHS bozulmasıyla) → anomalide REPLAY x0.5 + donma + yakınlaşma."""
     args, fc, nv = shot_grid(dur, t_air, False)
@@ -225,14 +244,15 @@ def render(i, t, dur, spec=None):
     proom = min(0.15, 0.03 * nroom)
     kind = "room" if (anomaly and r < proom * 1.5) or r < proom * 0.5 else ("dvr" if r < 0.35 else ("focus" if r < 0.65 else ("single" if r < 0.8 else "grid")))
     kind = spec.get("kind", kind)
-    args, fc, nv = {"grid": shot_grid, "single": shot_single, "room": shot_room, "focus": shot_focus, "dvr": shot_dvr}[kind](dur, t_air, anomaly)
+    args, fc, nv = {"grid": shot_grid, "single": shot_single, "room": shot_room, "focus": shot_focus, "dvr": shot_dvr, "program": shot_program}[kind](dur, t_air, anomaly)
     a, bed, _ = audio_args(dur, [])
     args += a
     ai = [nv, nv + 1]
-    vol_hum = "0.5" if not anomaly else f"'if(lt(t,{dur*0.5}),0.5,0.05)'"
+    vol_hum = "0.12" if kind == "program" else "0.5" if not anomaly else f"'if(lt(t,{dur*0.5}),0.5,0.05)'"
     fc.append(f"[{ai[0]}:a]aformat=sample_rates=44100:channel_layouts=stereo,volume={vol_hum}:eval=frame[h]")
-    fc.append(f"[{ai[1]}:a]aformat=sample_rates=44100:channel_layouts=stereo,volume=0.35,lowpass=f=4000[s]")
+    fc.append(f"[{ai[1]}:a]aformat=sample_rates=44100:channel_layouts=stereo,volume={0.08 if kind == 'program' else 0.35},lowpass=f=4000[s]")
     mix = "[h][s]"; n = 2
+    if kind == "program": mix += "[pa]"; n += 1
     music = spec.get("music", "normal")
     if music != "off" and (anomaly or random.random() < 0.3) and LIB["audio"].get("event"):   # sakin anlarda da uzak, kısık olaylar
         args += ["-i", P(random.choice(LIB["audio"]["event"]))]
@@ -299,6 +319,9 @@ def plan():
             if st.get("clip") and not os.path.exists(P(st["clip"])): continue
             yield random.uniform(12, 20), {"phase": "story:" + name, "music": "low", **st}
         yield random.uniform(45, 80), {"phase": "silence", "music": "off", "anomaly": False, "kind": random.choice(["grid", "room"])}
+        if LIB.get("programs"):   # sessizliğin ardından kanal 'yayın' alır: bizim ürettiğimiz video, kendi sesiyle
+            pr = LIB["programs"][PROG["i"] % len(LIB["programs"])]; PROG["i"] += 1
+            yield pr["dur"] + 3.0, {"phase": "program", "kind": "program", "music": "off", "anomaly": False, "prog": pr}
 
 
 def main():
