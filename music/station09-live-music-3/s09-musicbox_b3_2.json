@@ -1,0 +1,11 @@
+{
+ "id": "s09-musicbox_b3_2",
+ "caption": "haunted detuned music box, slow, warped tape wobble, eerie empty room reverb, lonely, instrumental",
+ "duration": 60,
+ "bpm": 60,
+ "keyscale": "A minor",
+ "seed": 12105,
+ "gen_seconds": 261,
+ "model": "ACE-Step 1.5 turbo (MIT)",
+ "credit": "Music generated with ACE-Step 1.5 (MIT License)"
+}

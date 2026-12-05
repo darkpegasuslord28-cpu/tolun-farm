@@ -1,0 +1,11 @@
+{
+ "id": "s09-piano_b3_1",
+ "caption": "sparse detuned old piano notes, long silence between, cold empty hall reverb, melancholic dread, instrumental",
+ "duration": 60,
+ "bpm": 45,
+ "keyscale": "B minor",
+ "seed": 12116,
+ "gen_seconds": 257,
+ "model": "ACE-Step 1.5 turbo (MIT)",
+ "credit": "Music generated with ACE-Step 1.5 (MIT License)"
+}
