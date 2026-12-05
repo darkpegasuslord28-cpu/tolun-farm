@@ -77,1449 +77,1817 @@
   "park": [
    {
     "path": "clips/park_000.mp4",
-    "dur": 25.0
+    "dur": 25.0,
+    "shift": 0.0
    },
    {
     "path": "clips/park_001.mp4",
-    "dur": 10.04
+    "dur": 10.04,
+    "shift": 1.0
    },
    {
     "path": "clips/park_002.mp4",
-    "dur": 22.52
+    "dur": 22.52,
+    "shift": 0.0
    },
    {
     "path": "clips/park_003.mp4",
-    "dur": 20.04
+    "dur": 20.04,
+    "shift": 0.0
    },
    {
     "path": "clips/park_004.mp4",
-    "dur": 9.48
+    "dur": 9.48,
+    "shift": 0.0
    },
    {
     "path": "clips/park_005.mp4",
-    "dur": 25.0
+    "dur": 25.0,
+    "shift": 0.0
    },
    {
     "path": "clips/park_006.mp4",
-    "dur": 21.84
+    "dur": 21.84,
+    "shift": 0.0
    },
    {
     "path": "clips/park_007.mp4",
-    "dur": 15.8
+    "dur": 15.8,
+    "shift": 0.0
    },
    {
     "path": "clips/park_008.mp4",
-    "dur": 14.12
+    "dur": 14.12,
+    "shift": 0.0
    },
    {
     "path": "clips/park_009.mp4",
-    "dur": 20.04
+    "dur": 20.04,
+    "shift": 0.0
    },
    {
     "path": "clips/park_010.mp4",
-    "dur": 25.0
+    "dur": 25.0,
+    "shift": 0.0
    },
    {
     "path": "clips/park_011.mp4",
-    "dur": 11.4
+    "dur": 11.4,
+    "shift": 2.24
    },
    {
     "path": "clips/park_012.mp4",
-    "dur": 21.6
+    "dur": 21.6,
+    "shift": 0.0
    },
    {
     "path": "clips/park_013.mp4",
-    "dur": 11.32
+    "dur": 11.32,
+    "shift": 1.0
    },
    {
     "path": "clips/park_014.mp4",
-    "dur": 22.52
+    "dur": 22.52,
+    "shift": 0.0
    },
    {
     "path": "clips/park_015.mp4",
-    "dur": 25.0
+    "dur": 25.0,
+    "shift": 2.0
    },
    {
     "path": "clips/park_016.mp4",
-    "dur": 10.36
+    "dur": 10.36,
+    "shift": 0.0
    },
    {
     "path": "clips/park_017.mp4",
-    "dur": 24.28
+    "dur": 24.28,
+    "shift": 1.0
    },
    {
     "path": "clips/park_0018.mp4",
-    "dur": 15.76
+    "dur": 15.76,
+    "shift": 1.0
    },
    {
     "path": "clips/park_0019.mp4",
-    "dur": 15.4
+    "dur": 15.4,
+    "shift": 0.0
    },
    {
     "path": "clips/park_0021.mp4",
-    "dur": 25.0
+    "dur": 25.0,
+    "shift": 0.0
    },
    {
     "path": "clips/park_0022.mp4",
-    "dur": 8.04
+    "dur": 8.04,
+    "shift": 1.0
    },
    {
     "path": "clips/park_0023.mp4",
-    "dur": 25.0
+    "dur": 25.0,
+    "shift": 0.0
    },
    {
     "path": "clips/park_0030.mp4",
-    "dur": 2.96
+    "dur": 2.96,
+    "shift": 2.0
    },
    {
     "path": "clips/park_0031.mp4",
-    "dur": 13.84
+    "dur": 13.84,
+    "shift": 0.0
    },
    {
     "path": "clips/park_0032.mp4",
-    "dur": 22.84
+    "dur": 22.84,
+    "shift": 0.0
    },
    {
     "path": "clips/park_0033.mp4",
-    "dur": 25.0
+    "dur": 25.0,
+    "shift": 0.0
    },
    {
     "path": "clips/park_0034.mp4",
-    "dur": 13.52
+    "dur": 13.52,
+    "shift": 2.0
    },
    {
     "path": "clips/park_0035.mp4",
-    "dur": 7.0
+    "dur": 7.0,
+    "shift": 1.0
    },
    {
     "path": "clips/park_0036.mp4",
-    "dur": 6.24
+    "dur": 6.24,
+    "shift": 16.28
    },
    {
     "path": "clips/park_0038.mp4",
-    "dur": 9.6
+    "dur": 9.6,
+    "shift": 0.0
    },
    {
     "path": "clips/park_0147.mp4",
-    "dur": 20.04
+    "dur": 20.04,
+    "shift": 0.0
    },
    {
     "path": "clips/park_0148.mp4",
-    "dur": 22.52
+    "dur": 22.52,
+    "shift": 0.0
    },
    {
     "path": "clips/park_0149.mp4",
-    "dur": 9.48
+    "dur": 9.48,
+    "shift": 0.0
    },
    {
     "path": "clips/park_0150.mp4",
-    "dur": 10.04
+    "dur": 10.04,
+    "shift": 1.0
    },
    {
     "path": "clips/park_0151.mp4",
-    "dur": 25.0
+    "dur": 25.0,
+    "shift": 0.0
    },
    {
     "path": "clips/park_0153.mp4",
-    "dur": 21.84
+    "dur": 21.84,
+    "shift": 0.0
    },
    {
     "path": "clips/park_0154.mp4",
-    "dur": 20.04
+    "dur": 20.04,
+    "shift": 0.0
    },
    {
     "path": "clips/park_0155.mp4",
-    "dur": 11.4
+    "dur": 11.4,
+    "shift": 2.24
    },
    {
     "path": "clips/park_0160.mp4",
-    "dur": 20.04
+    "dur": 20.04,
+    "shift": 0.0
    },
    {
     "path": "clips/park_0161.mp4",
-    "dur": 14.8
+    "dur": 14.8,
+    "shift": 0.0
    },
    {
     "path": "clips/park_0164.mp4",
-    "dur": 25.0
+    "dur": 25.0,
+    "shift": 1.0
    }
   ],
   "coast": [
    {
     "path": "clips/coast_018.mp4",
-    "dur": 25.0
+    "dur": 25.0,
+    "shift": 0.0
    },
    {
     "path": "clips/coast_019.mp4",
-    "dur": 10.08
+    "dur": 10.08,
+    "shift": 1.0
    },
    {
     "path": "clips/coast_020.mp4",
-    "dur": 25.0
+    "dur": 25.0,
+    "shift": 2.0
    },
    {
     "path": "clips/coast_021.mp4",
-    "dur": 14.96
+    "dur": 14.96,
+    "shift": 1.0
    },
    {
     "path": "clips/coast_022.mp4",
-    "dur": 9.8
+    "dur": 9.8,
+    "shift": 1.0
    },
    {
     "path": "clips/coast_023.mp4",
-    "dur": 16.68
+    "dur": 16.68,
+    "shift": 0.0
    },
    {
     "path": "clips/coast_024.mp4",
-    "dur": 20.08
+    "dur": 20.08,
+    "shift": 0.0
    },
    {
     "path": "clips/coast_025.mp4",
-    "dur": 25.0
+    "dur": 25.0,
+    "shift": 0.0
    },
    {
     "path": "clips/coast_026.mp4",
-    "dur": 25.0
+    "dur": 25.0,
+    "shift": 0.0
    },
    {
     "path": "clips/coast_027.mp4",
-    "dur": 16.72
+    "dur": 16.72,
+    "shift": 0.0
    },
    {
     "path": "clips/coast_028.mp4",
-    "dur": 5.72
+    "dur": 5.72,
+    "shift": 2.0
    },
    {
     "path": "clips/coast_029.mp4",
-    "dur": 10.4
+    "dur": 10.4,
+    "shift": 1.0
    },
    {
     "path": "clips/coast_030.mp4",
-    "dur": 24.04
+    "dur": 24.04,
+    "shift": 0.0
    },
    {
     "path": "clips/coast_031.mp4",
-    "dur": 5.08
+    "dur": 5.08,
+    "shift": 0.0
    },
    {
     "path": "clips/coast_032.mp4",
-    "dur": 19.96
+    "dur": 19.96,
+    "shift": 0.0
    },
    {
     "path": "clips/coast_033.mp4",
-    "dur": 25.0
+    "dur": 25.0,
+    "shift": 0.0
    },
    {
     "path": "clips/coast_034.mp4",
-    "dur": 25.0
+    "dur": 25.0,
+    "shift": 0.0
    },
    {
     "path": "clips/coast_035.mp4",
-    "dur": 15.0
+    "dur": 15.0,
+    "shift": 0.0
    },
    {
     "path": "clips/coast_0060.mp4",
-    "dur": 10.76
+    "dur": 10.76,
+    "shift": 2.0
    },
    {
     "path": "clips/coast_0061.mp4",
-    "dur": 9.0
+    "dur": 9.0,
+    "shift": 0.0
    },
    {
     "path": "clips/coast_0062.mp4",
-    "dur": 8.96
+    "dur": 8.96,
+    "shift": 0.0
    },
    {
     "path": "clips/coast_0063.mp4",
-    "dur": 17.64
+    "dur": 17.64,
+    "shift": 0.0
    },
    {
     "path": "clips/coast_0064.mp4",
-    "dur": 25.0
+    "dur": 25.0,
+    "shift": 1.0
    },
    {
     "path": "clips/coast_0065.mp4",
-    "dur": 25.0
+    "dur": 25.0,
+    "shift": 0.0
    },
    {
     "path": "clips/coast_0067.mp4",
-    "dur": 23.2
+    "dur": 23.2,
+    "shift": 8.0
    },
    {
     "path": "clips/coast_0068.mp4",
-    "dur": 18.52
+    "dur": 18.52,
+    "shift": 0.0
    },
    {
     "path": "clips/coast_0070.mp4",
-    "dur": 14.04
+    "dur": 14.04,
+    "shift": 0.0
    },
    {
     "path": "clips/coast_0071.mp4",
-    "dur": 15.04
+    "dur": 15.04,
+    "shift": 0.0
    },
    {
     "path": "clips/coast_0089.mp4",
-    "dur": 18.0
+    "dur": 18.0,
+    "shift": 2.24
    },
    {
     "path": "clips/coast_0090.mp4",
-    "dur": 10.4
+    "dur": 10.4,
+    "shift": 2.0
    },
    {
     "path": "clips/coast_0091.mp4",
-    "dur": 10.52
+    "dur": 10.52,
+    "shift": 1.41
    },
    {
     "path": "clips/coast_0092.mp4",
-    "dur": 10.04
+    "dur": 10.04,
+    "shift": 7.81
    },
    {
     "path": "clips/coast_0093.mp4",
-    "dur": 10.04
+    "dur": 10.04,
+    "shift": 0.0
    },
    {
     "path": "clips/coast_0094.mp4",
-    "dur": 15.04
+    "dur": 15.04,
+    "shift": 1.0
    },
    {
     "path": "clips/coast_0188.mp4",
-    "dur": 25.0
+    "dur": 25.0,
+    "shift": 0.0
    },
    {
     "path": "clips/coast_0189.mp4",
-    "dur": 19.16
+    "dur": 19.16,
+    "shift": 6.0
    },
    {
     "path": "clips/coast_0191.mp4",
-    "dur": 15.04
+    "dur": 15.04,
+    "shift": 0.0
    },
    {
     "path": "clips/coast_0210.mp4",
-    "dur": 10.36
+    "dur": 10.36,
+    "shift": 0.0
    },
    {
     "path": "clips/coast_0211.mp4",
-    "dur": 7.12
+    "dur": 7.12,
+    "shift": 0.0
    },
    {
     "path": "clips/coast_0212.mp4",
-    "dur": 25.0
+    "dur": 25.0,
+    "shift": 0.0
    },
    {
     "path": "clips/coast_0213.mp4",
-    "dur": 20.96
+    "dur": 20.96,
+    "shift": 0.0
    },
    {
     "path": "clips/coast_0214.mp4",
-    "dur": 25.0
+    "dur": 25.0,
+    "shift": 0.0
    },
    {
     "path": "clips/coast_0215.mp4",
-    "dur": 15.0
+    "dur": 15.0,
+    "shift": 0.0
    },
    {
     "path": "clips/coast_0216.mp4",
-    "dur": 14.96
+    "dur": 14.96,
+    "shift": 1.0
    },
    {
     "path": "clips/coast_0217.mp4",
-    "dur": 16.68
+    "dur": 16.68,
+    "shift": 0.0
    },
    {
     "path": "clips/coast_0218.mp4",
-    "dur": 25.0
+    "dur": 25.0,
+    "shift": 0.0
    },
    {
     "path": "clips/coast_0220.mp4",
-    "dur": 9.8
+    "dur": 9.8,
+    "shift": 1.0
    },
    {
     "path": "clips/coast_0228.mp4",
-    "dur": 11.64
+    "dur": 11.64,
+    "shift": 1.0
    },
    {
     "path": "clips/coast_0229.mp4",
-    "dur": 22.32
+    "dur": 22.32,
+    "shift": 2.0
    },
    {
     "path": "clips/coast_0230.mp4",
-    "dur": 4.52
+    "dur": 4.52,
+    "shift": 0.0
    },
    {
     "path": "clips/coast_0231.mp4",
-    "dur": 25.0
+    "dur": 25.0,
+    "shift": 0.0
    },
    {
     "path": "clips/coast_0233.mp4",
-    "dur": 25.0
+    "dur": 25.0,
+    "shift": 0.0
    },
    {
     "path": "clips/coast_0258.mp4",
-    "dur": 25.0
+    "dur": 25.0,
+    "shift": 0.0
    },
    {
     "path": "clips/coast_0259.mp4",
-    "dur": 24.04
+    "dur": 24.04,
+    "shift": 0.0
    },
    {
     "path": "clips/coast_0260.mp4",
-    "dur": 19.96
+    "dur": 19.96,
+    "shift": 0.0
    },
    {
     "path": "clips/coast_0261.mp4",
-    "dur": 25.0
+    "dur": 25.0,
+    "shift": 0.0
    },
    {
     "path": "clips/coast_0262.mp4",
-    "dur": 15.0
+    "dur": 15.0,
+    "shift": 0.0
    },
    {
     "path": "clips/coast_0263.mp4",
-    "dur": 5.08
+    "dur": 5.08,
+    "shift": 0.0
    },
    {
     "path": "clips/coast_0288.mp4",
-    "dur": 25.0
+    "dur": 25.0,
+    "shift": 0.0
    },
    {
     "path": "clips/coast_0289.mp4",
-    "dur": 5.72
+    "dur": 5.72,
+    "shift": 2.0
    },
    {
     "path": "clips/coast_0290.mp4",
-    "dur": 20.08
+    "dur": 20.08,
+    "shift": 0.0
    },
    {
     "path": "clips/coast_0291.mp4",
-    "dur": 25.0
+    "dur": 25.0,
+    "shift": 0.0
    },
    {
     "path": "clips/coast_0293.mp4",
-    "dur": 16.72
+    "dur": 16.72,
+    "shift": 0.0
    },
    {
     "path": "clips/coast_0357.mp4",
-    "dur": 25.0
+    "dur": 25.0,
+    "shift": 0.0
    },
    {
     "path": "clips/coast_0358.mp4",
-    "dur": 5.08
+    "dur": 5.08,
+    "shift": 0.0
    },
    {
     "path": "clips/coast_0359.mp4",
-    "dur": 8.28
+    "dur": 8.28,
+    "shift": 0.0
    }
   ],
   "anomaly": [
    {
     "path": "clips/anomaly_036.mp4",
-    "dur": 10.36
+    "dur": 10.36,
+    "shift": 0.0
    },
    {
     "path": "clips/anomaly_037.mp4",
-    "dur": 21.6
+    "dur": 21.6,
+    "shift": 0.0
    },
    {
     "path": "clips/anomaly_0099.mp4",
-    "dur": 25.0
+    "dur": 25.0,
+    "shift": 1.0
    },
    {
     "path": "clips/anomaly_0100.mp4",
-    "dur": 23.6
+    "dur": 23.6,
+    "shift": 6.0
    },
    {
     "path": "clips/anomaly_0101.mp4",
-    "dur": 25.0
+    "dur": 25.0,
+    "shift": 3.16
    },
    {
     "path": "clips/anomaly_0104.mp4",
-    "dur": 10.08
+    "dur": 10.08,
+    "shift": 0.0
    },
    {
     "path": "clips/anomaly_0135.mp4",
-    "dur": 9.32
+    "dur": 9.32,
+    "shift": 0.0
    },
    {
     "path": "clips/anomaly_0136.mp4",
-    "dur": 10.08
+    "dur": 10.08,
+    "shift": 0.0
    },
    {
     "path": "clips/anomaly_0137.mp4",
-    "dur": 18.16
+    "dur": 18.16,
+    "shift": 0.0
    },
    {
     "path": "clips/anomaly_0138.mp4",
-    "dur": 25.0
+    "dur": 25.0,
+    "shift": 0.0
    },
    {
     "path": "clips/anomaly_0140.mp4",
-    "dur": 15.28
+    "dur": 15.28,
+    "shift": 0.0
    },
    {
     "path": "clips/anomaly_0177.mp4",
-    "dur": 22.52
+    "dur": 22.52,
+    "shift": 0.0
    },
    {
     "path": "clips/anomaly_0178.mp4",
-    "dur": 10.36
+    "dur": 10.36,
+    "shift": 0.0
    },
    {
     "path": "clips/anomaly_0179.mp4",
-    "dur": 24.28
+    "dur": 24.28,
+    "shift": 1.0
    },
    {
     "path": "clips/anomaly_0180.mp4",
-    "dur": 11.32
+    "dur": 11.32,
+    "shift": 1.0
    },
    {
     "path": "clips/anomaly_0181.mp4",
-    "dur": 25.0
+    "dur": 25.0,
+    "shift": 2.0
    },
    {
     "path": "clips/anomaly_0182.mp4",
-    "dur": 21.6
+    "dur": 21.6,
+    "shift": 0.0
    }
   ],
   "room": [
    {
+    "path": "room3d/left_window.mp4",
+    "dur": 16.0,
+    "shift": 0.0
+   },
+   {
+    "path": "room3d/back_door.mp4",
+    "dur": 16.0,
+    "shift": 0.0
+   },
+   {
     "path": "room3d/cam07_base.mp4",
-    "dur": 16.0
+    "dur": 16.0,
+    "shift": 0.0
    },
    {
     "path": "room3d/cam07_lampoff.mp4",
-    "dur": 16.0
+    "dur": 16.0,
+    "shift": 0.0
    },
    {
     "path": "room3d/cam07_empty_turned.mp4",
-    "dur": 16.0
+    "dur": 16.0,
+    "shift": 0.0
    },
    {
     "path": "room3d/cam08_base.mp4",
-    "dur": 16.0
+    "dur": 16.0,
+    "shift": 0.0
    },
    {
     "path": "room3d/cam08_open.mp4",
-    "dur": 16.0
+    "dur": 16.0,
+    "shift": 0.0
    }
   ],
   "interior": [
    {
     "path": "clips/interior_0004.mp4",
-    "dur": 17.52
+    "dur": 17.52,
+    "shift": 0.0
    },
    {
     "path": "clips/interior_0007.mp4",
-    "dur": 15.68
+    "dur": 15.68,
+    "shift": 0.0
    },
    {
     "path": "clips/interior_0008.mp4",
-    "dur": 25.0
+    "dur": 25.0,
+    "shift": 1.41
    },
    {
     "path": "clips/interior_0010.mp4",
-    "dur": 6.92
+    "dur": 6.92,
+    "shift": 0.0
    },
    {
     "path": "clips/interior_0025.mp4",
-    "dur": 8.8
+    "dur": 8.8,
+    "shift": 0.0
    },
    {
     "path": "clips/interior_0027.mp4",
-    "dur": 25.0
+    "dur": 25.0,
+    "shift": 1.0
    },
    {
     "path": "clips/interior_0042.mp4",
-    "dur": 3.0
+    "dur": 3.0,
+    "shift": 0.0
    },
    {
     "path": "clips/interior_0043.mp4",
-    "dur": 11.36
+    "dur": 11.36,
+    "shift": 1.0
    },
    {
     "path": "clips/interior_0044.mp4",
-    "dur": 18.12
+    "dur": 18.12,
+    "shift": 0.0
    },
    {
     "path": "clips/interior_0045.mp4",
-    "dur": 17.96
+    "dur": 17.96,
+    "shift": 0.0
    },
    {
     "path": "clips/interior_0046.mp4",
-    "dur": 25.0
+    "dur": 25.0,
+    "shift": 0.0
    },
    {
     "path": "clips/interior_0048.mp4",
-    "dur": 11.4
+    "dur": 11.4,
+    "shift": 4.0
    },
    {
     "path": "clips/interior_0049.mp4",
-    "dur": 11.0
+    "dur": 11.0,
+    "shift": 0.0
    },
    {
     "path": "clips/interior_0050.mp4",
-    "dur": 7.48
+    "dur": 7.48,
+    "shift": 0.0
    },
    {
     "path": "clips/interior_0051.mp4",
-    "dur": 19.8
+    "dur": 19.8,
+    "shift": 0.0
    },
    {
     "path": "clips/interior_0052.mp4",
-    "dur": 25.0
+    "dur": 25.0,
+    "shift": 0.0
    },
    {
     "path": "clips/interior_0054.mp4",
-    "dur": 6.4
+    "dur": 6.4,
+    "shift": 0.0
    },
    {
     "path": "clips/interior_0055.mp4",
-    "dur": 2.96
+    "dur": 2.96,
+    "shift": 2.0
    },
    {
     "path": "clips/interior_0056.mp4",
-    "dur": 22.84
+    "dur": 22.84,
+    "shift": 0.0
    },
    {
     "path": "clips/interior_0057.mp4",
-    "dur": 10.12
+    "dur": 10.12,
+    "shift": 1.0
    },
    {
     "path": "clips/interior_0059.mp4",
-    "dur": 13.52
+    "dur": 13.52,
+    "shift": 2.0
    },
    {
     "path": "clips/interior_0095.mp4",
-    "dur": 15.04
+    "dur": 15.04,
+    "shift": 1.0
    },
    {
     "path": "clips/interior_0096.mp4",
-    "dur": 25.0
+    "dur": 25.0,
+    "shift": 3.0
    },
    {
     "path": "clips/interior_0097.mp4",
-    "dur": 16.68
+    "dur": 16.68,
+    "shift": 0.0
    },
    {
     "path": "clips/interior_0117.mp4",
-    "dur": 18.32
+    "dur": 18.32,
+    "shift": 11.4
    },
    {
     "path": "clips/interior_0121.mp4",
-    "dur": 25.0
+    "dur": 25.0,
+    "shift": 1.0
    },
    {
     "path": "clips/interior_0122.mp4",
-    "dur": 25.0
+    "dur": 25.0,
+    "shift": 0.0
    },
    {
     "path": "clips/interior_0123.mp4",
-    "dur": 8.48
+    "dur": 8.48,
+    "shift": 3.16
    },
    {
     "path": "clips/interior_0124.mp4",
-    "dur": 22.36
+    "dur": 22.36,
+    "shift": 0.0
    },
    {
     "path": "clips/interior_0125.mp4",
-    "dur": 25.0
+    "dur": 25.0,
+    "shift": 0.0
    },
    {
     "path": "clips/interior_0126.mp4",
-    "dur": 25.0
+    "dur": 25.0,
+    "shift": 1.0
    },
    {
     "path": "clips/interior_0127.mp4",
-    "dur": 25.0
+    "dur": 25.0,
+    "shift": 0.0
    },
    {
     "path": "clips/interior_0128.mp4",
-    "dur": 10.28
+    "dur": 10.28,
+    "shift": 0.0
    },
    {
     "path": "clips/interior_0129.mp4",
-    "dur": 11.36
+    "dur": 11.36,
+    "shift": 21.47
    },
    {
     "path": "clips/interior_0130.mp4",
-    "dur": 5.32
+    "dur": 5.32,
+    "shift": 2.0
    },
    {
     "path": "clips/interior_0131.mp4",
-    "dur": 10.12
+    "dur": 10.12,
+    "shift": 2.24
    },
    {
     "path": "clips/interior_0132.mp4",
-    "dur": 25.0
+    "dur": 25.0,
+    "shift": 5.1
    },
    {
     "path": "clips/interior_0134.mp4",
-    "dur": 16.88
+    "dur": 16.88,
+    "shift": 3.16
    },
    {
     "path": "clips/interior_0143.mp4",
-    "dur": 18.4
+    "dur": 18.4,
+    "shift": 1.0
    },
    {
     "path": "clips/interior_0145.mp4",
-    "dur": 17.52
+    "dur": 17.52,
+    "shift": 0.0
    },
    {
     "path": "clips/interior_0146.mp4",
-    "dur": 12.24
+    "dur": 12.24,
+    "shift": 0.0
    },
    {
     "path": "clips/interior_0165.mp4",
-    "dur": 25.0
+    "dur": 25.0,
+    "shift": 0.0
    },
    {
     "path": "clips/interior_0166.mp4",
-    "dur": 13.52
+    "dur": 13.52,
+    "shift": 0.0
    },
    {
     "path": "clips/interior_0167.mp4",
-    "dur": 25.0
+    "dur": 25.0,
+    "shift": 0.0
    },
    {
     "path": "clips/interior_0171.mp4",
-    "dur": 25.0
+    "dur": 25.0,
+    "shift": 1.0
    },
    {
     "path": "clips/interior_0172.mp4",
-    "dur": 15.24
+    "dur": 15.24,
+    "shift": 0.0
    },
    {
     "path": "clips/interior_0173.mp4",
-    "dur": 21.6
+    "dur": 21.6,
+    "shift": 0.0
    },
    {
     "path": "clips/interior_0174.mp4",
-    "dur": 14.88
+    "dur": 14.88,
+    "shift": 1.0
    },
    {
     "path": "clips/interior_0175.mp4",
-    "dur": 15.0
+    "dur": 15.0,
+    "shift": 5.39
    },
    {
     "path": "clips/interior_0176.mp4",
-    "dur": 25.0
+    "dur": 25.0,
+    "shift": 0.0
    },
    {
     "path": "clips/interior_0206.mp4",
-    "dur": 15.68
+    "dur": 15.68,
+    "shift": 0.0
    },
    {
     "path": "clips/interior_0207.mp4",
-    "dur": 6.92
+    "dur": 6.92,
+    "shift": 0.0
    },
    {
     "path": "clips/interior_0242.mp4",
-    "dur": 14.88
+    "dur": 14.88,
+    "shift": 1.0
    },
    {
     "path": "clips/interior_0243.mp4",
-    "dur": 16.68
+    "dur": 16.68,
+    "shift": 0.0
    },
    {
     "path": "clips/interior_0244.mp4",
-    "dur": 25.0
+    "dur": 25.0,
+    "shift": 3.0
    },
    {
     "path": "clips/interior_0247.mp4",
-    "dur": 12.32
+    "dur": 12.32,
+    "shift": 0.0
    },
    {
     "path": "clips/interior_0248.mp4",
-    "dur": 11.32
+    "dur": 11.32,
+    "shift": 2.24
    },
    {
     "path": "clips/interior_0249.mp4",
-    "dur": 25.0
+    "dur": 25.0,
+    "shift": 1.0
    },
    {
     "path": "clips/interior_0250.mp4",
-    "dur": 6.92
+    "dur": 6.92,
+    "shift": 0.0
    },
    {
     "path": "clips/interior_0251.mp4",
-    "dur": 10.28
+    "dur": 10.28,
+    "shift": 0.0
    },
    {
     "path": "clips/interior_0309.mp4",
-    "dur": 8.48
+    "dur": 8.48,
+    "shift": 3.16
    },
    {
     "path": "clips/interior_0310.mp4",
-    "dur": 18.08
+    "dur": 18.08,
+    "shift": 2.0
    },
    {
     "path": "clips/interior_0312.mp4",
-    "dur": 25.0
+    "dur": 25.0,
+    "shift": 0.0
    },
    {
     "path": "clips/interior_0313.mp4",
-    "dur": 5.8
+    "dur": 5.8,
+    "shift": 1.0
    },
    {
     "path": "clips/interior_0314.mp4",
-    "dur": 15.56
+    "dur": 15.56,
+    "shift": 0.0
    }
   ],
   "forest": [
    {
     "path": "clips/forest_0012.mp4",
-    "dur": 10.0
+    "dur": 10.0,
+    "shift": 0.0
    },
    {
     "path": "clips/forest_0013.mp4",
-    "dur": 15.0
+    "dur": 15.0,
+    "shift": 0.0
    },
    {
     "path": "clips/forest_0014.mp4",
-    "dur": 10.0
+    "dur": 10.0,
+    "shift": 2.83
    },
    {
     "path": "clips/forest_0015.mp4",
-    "dur": 25.0
+    "dur": 25.0,
+    "shift": 0.0
    },
    {
     "path": "clips/forest_0016.mp4",
-    "dur": 25.0
+    "dur": 25.0,
+    "shift": 1.0
    },
    {
     "path": "clips/forest_0017.mp4",
-    "dur": 25.0
+    "dur": 25.0,
+    "shift": 0.0
    },
    {
     "path": "clips/forest_0183.mp4",
-    "dur": 20.04
+    "dur": 20.04,
+    "shift": 0.0
    },
    {
     "path": "clips/forest_0184.mp4",
-    "dur": 9.48
+    "dur": 9.48,
+    "shift": 0.0
    },
    {
     "path": "clips/forest_0185.mp4",
-    "dur": 15.88
+    "dur": 15.88,
+    "shift": 1.41
    },
    {
     "path": "clips/forest_0186.mp4",
-    "dur": 15.0
+    "dur": 15.0,
+    "shift": 0.0
    },
    {
     "path": "clips/forest_0187.mp4",
-    "dur": 15.0
+    "dur": 15.0,
+    "shift": 0.0
    },
    {
     "path": "clips/forest_0252.mp4",
-    "dur": 20.04
+    "dur": 20.04,
+    "shift": 0.0
    },
    {
     "path": "clips/forest_0253.mp4",
-    "dur": 9.32
+    "dur": 9.32,
+    "shift": 0.0
    },
    {
     "path": "clips/forest_0254.mp4",
-    "dur": 15.88
+    "dur": 15.88,
+    "shift": 1.41
    },
    {
     "path": "clips/forest_0255.mp4",
-    "dur": 25.0
+    "dur": 25.0,
+    "shift": 0.0
    },
    {
     "path": "clips/forest_0257.mp4",
-    "dur": 10.88
+    "dur": 10.88,
+    "shift": 0.0
    },
    {
     "path": "clips/forest_0270.mp4",
-    "dur": 8.88
+    "dur": 8.88,
+    "shift": 1.0
    },
    {
     "path": "clips/forest_0271.mp4",
-    "dur": 7.4
+    "dur": 7.4,
+    "shift": 0.0
    },
    {
     "path": "clips/forest_0273.mp4",
-    "dur": 10.04
+    "dur": 10.04,
+    "shift": 0.0
    },
    {
     "path": "clips/forest_0274.mp4",
-    "dur": 15.08
+    "dur": 15.08,
+    "shift": 0.0
    },
    {
     "path": "clips/forest_0275.mp4",
-    "dur": 25.0
+    "dur": 25.0,
+    "shift": 0.0
    },
    {
     "path": "clips/forest_0385.mp4",
-    "dur": 20.04
+    "dur": 20.04,
+    "shift": 0.0
    },
    {
     "path": "clips/forest_0386.mp4",
-    "dur": 16.0
+    "dur": 16.0,
+    "shift": 4.0
    },
    {
     "path": "clips/forest_0387.mp4",
-    "dur": 10.0
+    "dur": 10.0,
+    "shift": 2.83
    },
    {
     "path": "clips/forest_0388.mp4",
-    "dur": 25.0
+    "dur": 25.0,
+    "shift": 0.0
    },
    {
     "path": "clips/forest_0389.mp4",
-    "dur": 25.0
+    "dur": 25.0,
+    "shift": 1.0
    },
    {
     "path": "clips/forest_0390.mp4",
-    "dur": 25.0
+    "dur": 25.0,
+    "shift": 0.0
    }
   ],
   "urban": [
    {
     "path": "clips/urban_0072.mp4",
-    "dur": 12.12
+    "dur": 12.12,
+    "shift": 0.0
    },
    {
     "path": "clips/urban_0074.mp4",
-    "dur": 10.92
+    "dur": 10.92,
+    "shift": 0.0
    },
    {
     "path": "clips/urban_0075.mp4",
-    "dur": 21.88
+    "dur": 21.88,
+    "shift": 0.0
    },
    {
     "path": "clips/urban_0077.mp4",
-    "dur": 25.0
+    "dur": 25.0,
+    "shift": 0.0
    },
    {
     "path": "clips/urban_0078.mp4",
-    "dur": 20.4
+    "dur": 20.4,
+    "shift": 0.0
    },
    {
     "path": "clips/urban_0079.mp4",
-    "dur": 10.0
+    "dur": 10.0,
+    "shift": 0.0
    },
    {
     "path": "clips/urban_0080.mp4",
-    "dur": 10.48
+    "dur": 10.48,
+    "shift": 0.0
    },
    {
     "path": "clips/urban_0083.mp4",
-    "dur": 11.2
+    "dur": 11.2,
+    "shift": 3.16
    },
    {
     "path": "clips/urban_0084.mp4",
-    "dur": 9.24
+    "dur": 9.24,
+    "shift": 0.0
    },
    {
     "path": "clips/urban_0085.mp4",
-    "dur": 9.48
+    "dur": 9.48,
+    "shift": 17.89
    },
    {
     "path": "clips/urban_0086.mp4",
-    "dur": 14.88
+    "dur": 14.88,
+    "shift": 1.0
    },
    {
     "path": "clips/urban_0087.mp4",
-    "dur": 9.16
+    "dur": 9.16,
+    "shift": 1.41
    },
    {
     "path": "clips/urban_0088.mp4",
-    "dur": 12.2
+    "dur": 12.2,
+    "shift": 0.0
    },
    {
     "path": "clips/urban_0105.mp4",
-    "dur": 6.64
+    "dur": 6.64,
+    "shift": 0.0
    },
    {
     "path": "clips/urban_0106.mp4",
-    "dur": 7.48
+    "dur": 7.48,
+    "shift": 0.0
    },
    {
     "path": "clips/urban_0107.mp4",
-    "dur": 7.48
+    "dur": 7.48,
+    "shift": 0.0
    },
    {
     "path": "clips/urban_0111.mp4",
-    "dur": 7.08
+    "dur": 7.08,
+    "shift": 0.0
    },
    {
     "path": "clips/urban_0112.mp4",
-    "dur": 18.2
+    "dur": 18.2,
+    "shift": 0.0
    },
    {
     "path": "clips/urban_0113.mp4",
-    "dur": 25.0
+    "dur": 25.0,
+    "shift": 4.0
    },
    {
     "path": "clips/urban_0114.mp4",
-    "dur": 25.0
+    "dur": 25.0,
+    "shift": 0.0
    },
    {
     "path": "clips/urban_0115.mp4",
-    "dur": 10.08
+    "dur": 10.08,
+    "shift": 0.0
    },
    {
     "path": "clips/urban_0116.mp4",
-    "dur": 10.12
+    "dur": 10.12,
+    "shift": 0.0
    },
    {
     "path": "clips/urban_0193.mp4",
-    "dur": 15.56
+    "dur": 15.56,
+    "shift": 0.0
    },
    {
     "path": "clips/urban_0194.mp4",
-    "dur": 14.28
+    "dur": 14.28,
+    "shift": 1.0
    },
    {
     "path": "clips/urban_0195.mp4",
-    "dur": 25.0
+    "dur": 25.0,
+    "shift": 0.0
    },
    {
     "path": "clips/urban_0196.mp4",
-    "dur": 5.88
+    "dur": 5.88,
+    "shift": 1.0
    },
    {
     "path": "clips/urban_0197.mp4",
-    "dur": 9.56
+    "dur": 9.56,
+    "shift": 0.0
    },
    {
     "path": "clips/urban_0198.mp4",
-    "dur": 25.0
+    "dur": 25.0,
+    "shift": 18.6
    },
    {
     "path": "clips/urban_0201.mp4",
-    "dur": 5.24
+    "dur": 5.24,
+    "shift": 0.0
    },
    {
     "path": "clips/urban_0202.mp4",
-    "dur": 5.24
+    "dur": 5.24,
+    "shift": 0.0
    },
    {
     "path": "clips/urban_0203.mp4",
-    "dur": 5.24
+    "dur": 5.24,
+    "shift": 0.0
    },
    {
     "path": "clips/urban_0222.mp4",
-    "dur": 15.0
+    "dur": 15.0,
+    "shift": 0.0
    },
    {
     "path": "clips/urban_0223.mp4",
-    "dur": 13.24
+    "dur": 13.24,
+    "shift": 1.0
    },
    {
     "path": "clips/urban_0224.mp4",
-    "dur": 13.56
+    "dur": 13.56,
+    "shift": 1.0
    },
    {
     "path": "clips/urban_0225.mp4",
-    "dur": 10.0
+    "dur": 10.0,
+    "shift": 0.0
    },
    {
     "path": "clips/urban_0226.mp4",
-    "dur": 8.0
+    "dur": 8.0,
+    "shift": 2.24
    },
    {
     "path": "clips/urban_0227.mp4",
-    "dur": 8.0
+    "dur": 8.0,
+    "shift": 5.83
    },
    {
     "path": "clips/urban_0234.mp4",
-    "dur": 5.68
+    "dur": 5.68,
+    "shift": 1.0
    },
    {
     "path": "clips/urban_0235.mp4",
-    "dur": 11.56
+    "dur": 11.56,
+    "shift": 1.0
    },
    {
     "path": "clips/urban_0236.mp4",
-    "dur": 5.84
+    "dur": 5.84,
+    "shift": 0.0
    },
    {
     "path": "clips/urban_0238.mp4",
-    "dur": 9.96
+    "dur": 9.96,
+    "shift": 0.0
    },
    {
     "path": "clips/urban_0239.mp4",
-    "dur": 15.4
+    "dur": 15.4,
+    "shift": 0.0
    },
    {
     "path": "clips/urban_0264.mp4",
-    "dur": 7.08
+    "dur": 7.08,
+    "shift": 0.0
    },
    {
     "path": "clips/urban_0265.mp4",
-    "dur": 12.96
+    "dur": 12.96,
+    "shift": 2.0
    },
    {
     "path": "clips/urban_0266.mp4",
-    "dur": 10.0
+    "dur": 10.0,
+    "shift": 0.0
    },
    {
     "path": "clips/urban_0267.mp4",
-    "dur": 25.0
+    "dur": 25.0,
+    "shift": 0.0
    },
    {
     "path": "clips/urban_0268.mp4",
-    "dur": 25.0
+    "dur": 25.0,
+    "shift": 0.0
    },
    {
     "path": "clips/urban_0269.mp4",
-    "dur": 25.0
+    "dur": 25.0,
+    "shift": 1.0
    },
    {
     "path": "clips/urban_0276.mp4",
-    "dur": 25.0
+    "dur": 25.0,
+    "shift": 18.6
    },
    {
     "path": "clips/urban_0278.mp4",
-    "dur": 20.64
+    "dur": 20.64,
+    "shift": 15.13
    },
    {
     "path": "clips/urban_0279.mp4",
-    "dur": 5.24
+    "dur": 5.24,
+    "shift": 0.0
    },
    {
     "path": "clips/urban_0280.mp4",
-    "dur": 5.24
+    "dur": 5.24,
+    "shift": 0.0
    },
    {
     "path": "clips/urban_0281.mp4",
-    "dur": 5.24
+    "dur": 5.24,
+    "shift": 0.0
    },
    {
     "path": "clips/urban_0282.mp4",
-    "dur": 6.56
+    "dur": 6.56,
+    "shift": 9.06
    },
    {
     "path": "clips/urban_0283.mp4",
-    "dur": 25.0
+    "dur": 25.0,
+    "shift": 2.0
    },
    {
     "path": "clips/urban_0284.mp4",
-    "dur": 8.04
+    "dur": 8.04,
+    "shift": 2.24
    },
    {
     "path": "clips/urban_0286.mp4",
-    "dur": 25.0
+    "dur": 25.0,
+    "shift": 0.0
    },
    {
     "path": "clips/urban_0287.mp4",
-    "dur": 23.52
+    "dur": 23.52,
+    "shift": 0.0
    },
    {
     "path": "clips/urban_0296.mp4",
-    "dur": 10.48
+    "dur": 10.48,
+    "shift": 0.0
    },
    {
     "path": "clips/urban_0297.mp4",
-    "dur": 25.0
+    "dur": 25.0,
+    "shift": 0.0
    },
    {
     "path": "clips/urban_0298.mp4",
-    "dur": 8.16
+    "dur": 8.16,
+    "shift": 0.0
    },
    {
     "path": "clips/urban_0299.mp4",
-    "dur": 18.76
+    "dur": 18.76,
+    "shift": 1.0
    },
    {
     "path": "clips/urban_0300.mp4",
-    "dur": 10.04
+    "dur": 10.04,
+    "shift": 0.0
    },
    {
     "path": "clips/urban_0301.mp4",
-    "dur": 9.8
+    "dur": 9.8,
+    "shift": 0.0
    },
    {
     "path": "clips/urban_0302.mp4",
-    "dur": 8.0
+    "dur": 8.0,
+    "shift": 0.0
    },
    {
     "path": "clips/urban_0303.mp4",
-    "dur": 22.12
+    "dur": 22.12,
+    "shift": 2.0
    },
    {
     "path": "clips/urban_0304.mp4",
-    "dur": 22.8
+    "dur": 22.8,
+    "shift": 0.0
    },
    {
     "path": "clips/urban_0305.mp4",
-    "dur": 22.24
+    "dur": 22.24,
+    "shift": 0.0
    },
    {
     "path": "clips/urban_0306.mp4",
-    "dur": 11.88
+    "dur": 11.88,
+    "shift": 2.0
    },
    {
     "path": "clips/urban_0307.mp4",
-    "dur": 20.64
+    "dur": 20.64,
+    "shift": 0.0
    },
    {
     "path": "clips/urban_0308.mp4",
-    "dur": 9.64
+    "dur": 9.64,
+    "shift": 0.0
    },
    {
     "path": "clips/urban_0315.mp4",
-    "dur": 16.08
+    "dur": 16.08,
+    "shift": 0.0
    },
    {
     "path": "clips/urban_0316.mp4",
-    "dur": 22.52
+    "dur": 22.52,
+    "shift": 0.0
    },
    {
     "path": "clips/urban_0317.mp4",
-    "dur": 22.24
+    "dur": 22.24,
+    "shift": 0.0
    },
    {
     "path": "clips/urban_0318.mp4",
-    "dur": 12.32
+    "dur": 12.32,
+    "shift": 0.0
    },
    {
     "path": "clips/urban_0319.mp4",
-    "dur": 17.88
+    "dur": 17.88,
+    "shift": 5.0
    },
    {
     "path": "clips/urban_0320.mp4",
-    "dur": 25.0
+    "dur": 25.0,
+    "shift": 0.0
    },
    {
     "path": "clips/urban_0321.mp4",
-    "dur": 11.4
+    "dur": 11.4,
+    "shift": 0.0
    },
    {
     "path": "clips/urban_0322.mp4",
-    "dur": 6.0
+    "dur": 6.0,
+    "shift": 0.0
    },
    {
     "path": "clips/urban_0323.mp4",
-    "dur": 7.68
+    "dur": 7.68,
+    "shift": 0.0
    },
    {
     "path": "clips/urban_0325.mp4",
-    "dur": 13.0
+    "dur": 13.0,
+    "shift": 0.0
    },
    {
     "path": "clips/urban_0326.mp4",
-    "dur": 20.44
+    "dur": 20.44,
+    "shift": 4.0
    },
    {
     "path": "clips/urban_0327.mp4",
-    "dur": 17.64
+    "dur": 17.64,
+    "shift": 0.0
    },
    {
     "path": "clips/urban_0328.mp4",
-    "dur": 25.0
+    "dur": 25.0,
+    "shift": 2.0
    },
    {
     "path": "clips/urban_0329.mp4",
-    "dur": 21.4
+    "dur": 21.4,
+    "shift": 3.0
    },
    {
     "path": "clips/urban_0330.mp4",
-    "dur": 25.0
+    "dur": 25.0,
+    "shift": 1.0
    },
    {
     "path": "clips/urban_0333.mp4",
-    "dur": 25.0
+    "dur": 25.0,
+    "shift": 0.0
    },
    {
     "path": "clips/urban_0334.mp4",
-    "dur": 10.36
+    "dur": 10.36,
+    "shift": 0.0
    },
    {
     "path": "clips/urban_0335.mp4",
-    "dur": 10.04
+    "dur": 10.04,
+    "shift": 0.0
    },
    {
     "path": "clips/urban_0336.mp4",
-    "dur": 5.08
+    "dur": 5.08,
+    "shift": 0.0
    },
    {
     "path": "clips/urban_0337.mp4",
-    "dur": 5.08
+    "dur": 5.08,
+    "shift": 0.0
    },
    {
     "path": "clips/urban_0338.mp4",
-    "dur": 15.04
+    "dur": 15.04,
+    "shift": 0.0
    },
    {
     "path": "clips/urban_0339.mp4",
-    "dur": 24.04
+    "dur": 24.04,
+    "shift": 0.0
    },
    {
     "path": "clips/urban_0340.mp4",
-    "dur": 10.52
+    "dur": 10.52,
+    "shift": 1.41
    },
    {
     "path": "clips/urban_0341.mp4",
-    "dur": 19.96
+    "dur": 19.96,
+    "shift": 0.0
    },
    {
     "path": "clips/urban_0342.mp4",
-    "dur": 6.0
+    "dur": 6.0,
+    "shift": 0.0
    },
    {
     "path": "clips/urban_0343.mp4",
-    "dur": 17.16
+    "dur": 17.16,
+    "shift": 0.0
    },
    {
     "path": "clips/urban_0344.mp4",
-    "dur": 9.52
+    "dur": 9.52,
+    "shift": 0.0
    },
    {
     "path": "clips/urban_0347.mp4",
-    "dur": 11.04
+    "dur": 11.04,
+    "shift": 0.0
    },
    {
     "path": "clips/urban_0348.mp4",
-    "dur": 25.0
+    "dur": 25.0,
+    "shift": 0.0
    },
    {
     "path": "clips/urban_0349.mp4",
-    "dur": 25.0
+    "dur": 25.0,
+    "shift": 0.0
    },
    {
     "path": "clips/urban_0350.mp4",
-    "dur": 25.0
+    "dur": 25.0,
+    "shift": 5.0
    },
    {
     "path": "clips/urban_0351.mp4",
-    "dur": 25.0
+    "dur": 25.0,
+    "shift": 3.61
    },
    {
     "path": "clips/urban_0353.mp4",
-    "dur": 9.64
+    "dur": 9.64,
+    "shift": 3.0
    },
    {
     "path": "clips/urban_0354.mp4",
-    "dur": 6.96
+    "dur": 6.96,
+    "shift": 1.0
    },
    {
     "path": "clips/urban_0356.mp4",
-    "dur": 5.2
+    "dur": 5.2,
+    "shift": 6.32
    },
    {
     "path": "clips/urban_0363.mp4",
-    "dur": 25.0
+    "dur": 25.0,
+    "shift": 0.0
    },
    {
     "path": "clips/urban_0364.mp4",
-    "dur": 10.0
+    "dur": 10.0,
+    "shift": 0.0
    },
    {
     "path": "clips/urban_0365.mp4",
-    "dur": 25.0
+    "dur": 25.0,
+    "shift": 0.0
    },
    {
     "path": "clips/urban_0366.mp4",
-    "dur": 25.0
+    "dur": 25.0,
+    "shift": 0.0
    },
    {
     "path": "clips/urban_0367.mp4",
-    "dur": 19.96
+    "dur": 19.96,
+    "shift": 0.0
    },
    {
     "path": "clips/urban_0368.mp4",
-    "dur": 25.0
+    "dur": 25.0,
+    "shift": 10.0
    },
    {
     "path": "clips/urban_0369.mp4",
-    "dur": 25.0
+    "dur": 25.0,
+    "shift": 0.0
    },
    {
     "path": "clips/urban_0370.mp4",
-    "dur": 18.0
+    "dur": 18.0,
+    "shift": 0.0
    },
    {
     "path": "clips/urban_0371.mp4",
-    "dur": 6.0
+    "dur": 6.0,
+    "shift": 0.0
    },
    {
     "path": "clips/urban_0372.mp4",
-    "dur": 13.2
+    "dur": 13.2,
+    "shift": 0.0
    },
    {
     "path": "clips/urban_0373.mp4",
-    "dur": 10.04
+    "dur": 10.04,
+    "shift": 4.0
    },
    {
     "path": "clips/urban_0374.mp4",
-    "dur": 12.92
+    "dur": 12.92,
+    "shift": 5.66
    },
    {
     "path": "clips/urban_0375.mp4",
-    "dur": 11.48
+    "dur": 11.48,
+    "shift": 1.0
    },
    {
     "path": "clips/urban_0376.mp4",
-    "dur": 10.64
+    "dur": 10.64,
+    "shift": 1.0
    },
    {
     "path": "clips/urban_0377.mp4",
-    "dur": 25.0
+    "dur": 25.0,
+    "shift": 0.0
    },
    {
     "path": "clips/urban_0378.mp4",
-    "dur": 20.0
+    "dur": 20.0,
+    "shift": 6.08
    },
    {
     "path": "clips/urban_0379.mp4",
-    "dur": 6.96
+    "dur": 6.96,
+    "shift": 1.0
    },
    {
     "path": "clips/urban_0380.mp4",
-    "dur": 8.8
+    "dur": 8.8,
+    "shift": 0.0
    },
    {
     "path": "clips/urban_0381.mp4",
-    "dur": 25.0
+    "dur": 25.0,
+    "shift": 0.0
    },
    {
     "path": "clips/urban_0382.mp4",
-    "dur": 25.0
+    "dur": 25.0,
+    "shift": 0.0
    },
    {
     "path": "clips/urban_0383.mp4",
-    "dur": 20.0
+    "dur": 20.0,
+    "shift": 6.08
    },
    {
     "path": "clips/urban_0384.mp4",
-    "dur": 6.96
+    "dur": 6.96,
+    "shift": 1.0
    }
   ],
   "room_anomaly": [
    {
     "path": "room3d/cam07_sitting.mp4",
-    "dur": 16.0
+    "dur": 16.0,
+    "shift": 0.0
    },
    {
     "path": "room3d/cam07_two.mp4",
-    "dur": 16.0
+    "dur": 16.0,
+    "shift": 0.0
    },
    {
     "path": "room3d/cam07_door.mp4",
-    "dur": 16.0
+    "dur": 16.0,
+    "shift": 0.0
    },
    {
     "path": "room3d/cam07_dark.mp4",
-    "dur": 16.0
+    "dur": 16.0,
+    "shift": 0.0
    },
    {
     "path": "room3d/cam08_figure.mp4",
-    "dur": 16.0
+    "dur": 16.0,
+    "shift": 0.0
    },
    {
     "path": "room3d/back_door_figure.mp4",
-    "dur": 16.0
+    "dur": 16.0,
+    "shift": 0.0
    },
    {
     "path": "room3d/left_window_figure.mp4",
-    "dur": 16.0
+    "dur": 16.0,
+    "shift": 0.0
    },
    {
     "path": "room3d/back_door_open.mp4",
-    "dur": 16.0
+    "dur": 16.0,
+    "shift": 0.0
    }
   ]
  },
