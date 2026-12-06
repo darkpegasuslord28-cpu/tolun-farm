@@ -1,0 +1,27 @@
+{
+ "name": "tolun-ceketim1",
+ "model": "stabilityai/stable-diffusion-xl-base-1.0",
+ "style": "expressive impressionist oil painting, thick visible brush strokes, warm lamp light against cold winter blue, melancholic, faces hidden or turned away",
+ "negative": "text, letters, writing, logo, watermark, visible mouth, detailed face, childish, chibi, photo, 3d render, nude",
+ "width": 1152,
+ "height": 768,
+ "steps": 8,
+ "cfg": 1.5,
+ "shots": [
+  {
+   "id": "c01_ask\u0131",
+   "prompt": "an old wool winter coat hanging alone on a coat hook by a door, snow light from a window",
+   "seed": 8100
+  },
+  {
+   "id": "c02_cay",
+   "prompt": "two glasses of Turkish tea on a small table, one full and steaming, one untouched and cold, night",
+   "seed": 8101
+  },
+  {
+   "id": "c03_takvim",
+   "prompt": "a lonely man seen from behind sitting by a window tearing pages from a wall calendar, winter night",
+   "seed": 8102
+  }
+ ]
+}

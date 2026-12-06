@@ -1,0 +1,27 @@
+{
+ "name": "tolun-ceketim2",
+ "model": "stabilityai/stable-diffusion-xl-base-1.0",
+ "style": "expressive impressionist oil painting, thick visible brush strokes, warm lamp light against cold winter blue, melancholic, faces hidden or turned away",
+ "negative": "text, letters, writing, logo, watermark, visible mouth, detailed face, childish, chibi, photo, 3d render, nude",
+ "width": 1152,
+ "height": 768,
+ "steps": 8,
+ "cfg": 1.5,
+ "shots": [
+  {
+   "id": "c04_deniz",
+   "prompt": "a man standing at the edge of a stormy sea at night, coat blowing in the wind, seen from behind",
+   "seed": 8103
+  },
+  {
+   "id": "c05_anahtar",
+   "prompt": "a key under a doormat in front of a closed wooden apartment door, warm light leaking under the door",
+   "seed": 8104
+  },
+  {
+   "id": "c06_kar",
+   "prompt": "a man walking alone in heavy snow on an empty Istanbul street at night under street lamps, seen from behind",
+   "seed": 8105
+  }
+ ]
+}

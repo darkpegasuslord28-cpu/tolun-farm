@@ -1,0 +1,27 @@
+{
+ "name": "tolun-kul2",
+ "model": "stabilityai/stable-diffusion-xl-base-1.0",
+ "style": "dramatic charcoal and linocut print illustration, heavy black ink, ash grey tones with a single ember orange accent, gritty, poetic, faces hidden",
+ "negative": "text, letters, writing, logo, watermark, visible mouth, detailed face, childish, chibi, photo, 3d render, nude",
+ "width": 1152,
+ "height": 768,
+ "steps": 8,
+ "cfg": 1.5,
+ "shots": [
+  {
+   "id": "k04_mum",
+   "prompt": "a single melting candle lighting a dark empty room, a hooded figure sitting on the floor beside it",
+   "seed": 8103
+  },
+  {
+   "id": "k05_kelebek",
+   "prompt": "a butterfly trapped inside an hourglass, sand falling, dark background",
+   "seed": 8104
+  },
+  {
+   "id": "k06_kalem",
+   "prompt": "a hand holding a pencil over an empty notebook on a desk at night, ash on the paper, window with city lights",
+   "seed": 8105
+  }
+ ]
+}
