@@ -1,0 +1,43 @@
+{
+ "name": "tolun-kukla2",
+ "model": "Lykon/dreamshaper-8",
+ "license": "CreativeML OpenRAIL-M (model); outputs ours",
+ "shots": [
+  {
+   "id": "k_stand",
+   "prompt": "the woman standing still, side view, hair blowing",
+   "seed": 4501,
+   "sec": 113.6
+  },
+  {
+   "id": "k_walk1",
+   "prompt": "the woman walking, left leg forward, side view",
+   "seed": 4501,
+   "sec": 112.0
+  },
+  {
+   "id": "k_walk2",
+   "prompt": "the woman walking, right leg forward, side view",
+   "seed": 4501,
+   "sec": 111.8
+  },
+  {
+   "id": "k_sit",
+   "prompt": "the woman sitting hugging her knees, side view",
+   "seed": 4501,
+   "sec": 111.8
+  },
+  {
+   "id": "k_letter",
+   "prompt": "the woman standing reading a letter, side view",
+   "seed": 4501,
+   "sec": 111.7
+  },
+  {
+   "id": "k_back",
+   "prompt": "the woman seen from behind looking at the sea",
+   "seed": 4501,
+   "sec": 111.8
+  }
+ ]
+}
