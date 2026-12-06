@@ -1,0 +1,42 @@
+{
+ "name": "tolun-marka1",
+ "model": "stabilityai/stable-diffusion-xl-base-1.0",
+ "style": "premium brand key visual, elegant, cinematic lighting, deep black background, rich gold and warm amber light, subtle haze, high detail, minimal composition with empty space at the bottom for a title",
+ "negative": "text, letters, logo, watermark, words, people faces, mouth, cheap, cluttered, cartoon, childish",
+ "width": 1024,
+ "height": 1024,
+ "steps": 8,
+ "cfg": 1.5,
+ "shots": [
+  {
+   "id": "b1_mikrofon",
+   "prompt": "a vintage golden ribbon studio microphone on a stand under a single spotlight, dark red velvet theatre curtain behind",
+   "seed": 7101
+  },
+  {
+   "id": "b2_heykel",
+   "prompt": "a white marble statue bust with face turned away and hidden, holding a vintage microphone close, single spotlight",
+   "seed": 7102
+  },
+  {
+   "id": "b3_sahne",
+   "prompt": "an empty wooden theatre stage with a single chair and a vintage microphone stand in a cone of spotlight, haze, curtains",
+   "seed": 7103
+  },
+  {
+   "id": "b4_plak",
+   "prompt": "a black vinyl record with a golden label glowing, a thin trail of golden smoke rising from it forming the shape of a microphone",
+   "seed": 7104
+  },
+  {
+   "id": "b5_maske",
+   "prompt": "an elegant black venetian theatre mask with gold edges resting on a vintage microphone, dramatic rim light",
+   "seed": 7105
+  },
+  {
+   "id": "b6_isik",
+   "prompt": "a single vintage stage spotlight beam cutting through haze onto a golden microphone, art deco atmosphere",
+   "seed": 7106
+  }
+ ]
+}
