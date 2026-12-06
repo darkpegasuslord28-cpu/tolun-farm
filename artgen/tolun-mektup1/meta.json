@@ -1,0 +1,37 @@
+{
+ "name": "tolun-mektup1",
+ "model": "stabilityai/stable-diffusion-xl-base-1.0",
+ "license": "CreativeML OpenRAIL-M (model); outputs ours",
+ "shots": [
+  {
+   "id": "m01_yazan",
+   "prompt": "a young man writing a letter by candlelight at a small wooden desk at night, seen from behind, crumpled papers around",
+   "seed": 6100,
+   "sec": 480.4
+  },
+  {
+   "id": "m02_kagit",
+   "prompt": "close up of an unfinished handwritten letter and an empty envelope without a stamp on a desk, ink pen, candle",
+   "seed": 6101,
+   "sec": 477.3
+  },
+  {
+   "id": "m03_pencere",
+   "prompt": "a young woman with long hair sitting by a window waiting, seen from behind, small birds on the windowsill, rain outside",
+   "seed": 6102,
+   "sec": 468.5
+  },
+  {
+   "id": "m04_postaci",
+   "prompt": "a postman walking past a closed blue wooden door on an old Istanbul street, autumn leaves",
+   "seed": 6103,
+   "sec": 465.1
+  },
+  {
+   "id": "m05_yildiz",
+   "prompt": "split composition, a man on a rooftop in a snowy city and a woman on a seaside balcony in another city, both looking at the same bright star",
+   "seed": 6104,
+   "sec": 468.5
+  }
+ ]
+}
