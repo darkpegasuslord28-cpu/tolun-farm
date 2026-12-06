@@ -1,0 +1,25 @@
+{
+ "name": "tolun-kukla3",
+ "model": "Lykon/dreamshaper-8",
+ "license": "CreativeML OpenRAIL-M (model); outputs ours",
+ "shots": [
+  {
+   "id": "a_phone",
+   "prompt": "the old woman standing holding a phone to her ear, side view",
+   "seed": 4601,
+   "sec": 65.0
+  },
+  {
+   "id": "a_wait",
+   "prompt": "the old woman standing at a doorway waiting, side view",
+   "seed": 4601,
+   "sec": 64.9
+  },
+  {
+   "id": "a_sit",
+   "prompt": "the old woman sitting on a chair, side view",
+   "seed": 4601,
+   "sec": 64.7
+  }
+ ]
+}
