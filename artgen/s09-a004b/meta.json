@@ -1,0 +1,25 @@
+{
+ "name": "s09-a004b",
+ "model": "SG161222/RealVisXL_V5.0",
+ "license": "CreativeML OpenRAIL-M (model); outputs ours",
+ "shots": [
+  {
+   "id": "sil_0",
+   "prompt": "silhouette photo of a lone person in a hooded coat sitting upright on a stool, seen from directly behind, back to camera, hood up, full body, dark figure isolated on a plain white seamless studio background, high contrast backlit silhouette",
+   "seed": 501,
+   "sec": 503.4
+  },
+  {
+   "id": "sil_1",
+   "prompt": "silhouette photo of a lone person in a hooded coat sitting upright on a stool, seen from directly behind, back to camera, hood up, full body, dark figure isolated on a plain white seamless studio background, high contrast backlit silhouette",
+   "seed": 502,
+   "sec": 488.9
+  },
+  {
+   "id": "sil_2",
+   "prompt": "silhouette photo of a lone person in a hooded coat sitting upright on a stool, seen from directly behind, back to camera, hood up, full body, dark figure isolated on a plain white seamless studio background, high contrast backlit silhouette",
+   "seed": 503,
+   "sec": 491.0
+  }
+ ]
+}
