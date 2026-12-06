@@ -2675,6 +2675,141 @@
     "year": 1943,
     "license": "http://creativecommons.org/licenses/publicdomain/",
     "shift": 1.0
+   },
+   {
+    "path": "archive/GoodEati1951_0.mp4",
+    "dur": 21.96,
+    "src": "GoodEati1951",
+    "title": "Good Eating Habits",
+    "year": 1951,
+    "license": "http://creativecommons.org/licenses/publicdomain/",
+    "shift": 0.0
+   },
+   {
+    "path": "archive/GoodEati1951_1.mp4",
+    "dur": 22.0,
+    "src": "GoodEati1951",
+    "title": "Good Eating Habits",
+    "year": 1951,
+    "license": "http://creativecommons.org/licenses/publicdomain/",
+    "shift": 0.0
+   },
+   {
+    "path": "archive/GoodEati1951_2.mp4",
+    "dur": 22.0,
+    "src": "GoodEati1951",
+    "title": "Good Eating Habits",
+    "year": 1951,
+    "license": "http://creativecommons.org/licenses/publicdomain/",
+    "shift": 0.0
+   },
+   {
+    "path": "archive/GoodEati1951_3.mp4",
+    "dur": 22.0,
+    "src": "GoodEati1951",
+    "title": "Good Eating Habits",
+    "year": 1951,
+    "license": "http://creativecommons.org/licenses/publicdomain/",
+    "shift": 0.0
+   },
+   {
+    "path": "archive/DateWith1950_2.mp4",
+    "dur": 22.0,
+    "src": "DateWith1950",
+    "title": "Date With Your Family, A",
+    "year": 1950,
+    "license": "http://creativecommons.org/licenses/publicdomain/",
+    "shift": 0.0
+   },
+   {
+    "path": "archive/DateWith1950_3.mp4",
+    "dur": 21.96,
+    "src": "DateWith1950",
+    "title": "Date With Your Family, A",
+    "year": 1950,
+    "license": "http://creativecommons.org/licenses/publicdomain/",
+    "shift": 0.0
+   },
+   {
+    "path": "archive/CityTheP1939_2.mp4",
+    "dur": 21.96,
+    "src": "CityTheP1939",
+    "title": "City, The (Part I)",
+    "year": 1939,
+    "license": "http://creativecommons.org/licenses/publicdomain/",
+    "shift": 0.0
+   },
+   {
+    "path": "archive/EnglishC1949_1.mp4",
+    "dur": 22.0,
+    "src": "EnglishC1949",
+    "title": "English Children: Life in the City",
+    "year": 1949,
+    "license": "http://creativecommons.org/licenses/publicdomain/",
+    "shift": 0.0
+   },
+   {
+    "path": "archive/EnglishC1949_2.mp4",
+    "dur": 21.96,
+    "src": "EnglishC1949",
+    "title": "English Children: Life in the City",
+    "year": 1949,
+    "license": "http://creativecommons.org/licenses/publicdomain/",
+    "shift": 0.0
+   },
+   {
+    "path": "archive/Preventi1940_2.mp4",
+    "dur": 21.96,
+    "src": "Preventi1940",
+    "title": "Preventing the Spread of Disease",
+    "year": 1940,
+    "license": "http://creativecommons.org/licenses/publicdomain/",
+    "shift": 0.0
+   },
+   {
+    "path": "archive/HowtoBeW1949_0.mp4",
+    "dur": 22.0,
+    "src": "HowtoBeW1949",
+    "title": "How to Be Well Groomed",
+    "year": 1949,
+    "license": "http://creativecommons.org/licenses/publicdomain/",
+    "shift": 0.0
+   },
+   {
+    "path": "archive/HowtoBeW1949_2.mp4",
+    "dur": 22.0,
+    "src": "HowtoBeW1949",
+    "title": "How to Be Well Groomed",
+    "year": 1949,
+    "license": "http://creativecommons.org/licenses/publicdomain/",
+    "shift": 0.0
+   },
+   {
+    "path": "archive/HowtoBeW1949_3.mp4",
+    "dur": 21.96,
+    "src": "HowtoBeW1949",
+    "title": "How to Be Well Groomed",
+    "year": 1949,
+    "license": "http://creativecommons.org/licenses/publicdomain/",
+    "shift": 0.0
+   },
+   {
+    "path": "archive/HowtoUse1927_1.mp4",
+    "dur": 22.0,
+    "src": "HowtoUse1927",
+    "title": "How to Use the Dial Phone",
+    "year": 1927,
+    "license": "http://creativecommons.org/licenses/publicdomain/",
+    "shift": 0.0
+   },
+   {
+    "path": "archive/HowtoUse1927_3.mp4",
+    "dur": 22.0,
+    "src": "HowtoUse1927",
+    "title": "How to Use the Dial Phone",
+    "year": 1927,
+    "license": "http://creativecommons.org/licenses/publicdomain/",
+    "shift": 0.0
    }
   ]
  },
@@ -3311,121 +3446,22 @@
  ],
  "programs": [
   {
-   "id": "iws-01",
-   "path": "programs/iws-01.mp4",
-   "dur": 21.61,
-   "title": "ISLAND WEATHER SERVICE",
-   "style": "weather",
-   "num": 1,
-   "hook": "Visibility inside the station is currently clear. For now."
-  },
-  {
-   "id": "lost-shadow",
-   "path": "programs/lost-shadow.mp4",
-   "dur": 22.53,
-   "title": "MISSING PERSONS DESK",
-   "style": "bulletin",
-   "num": 2,
-   "hook": "After midnight, it will collect you."
-  },
-  {
-   "id": "st09-01",
-   "path": "programs/st09-01.mp4",
-   "dur": 17.05,
-   "title": "SIGNAL TEST 09",
-   "style": "signal",
-   "num": 3,
-   "hook": "Thank you for remaining in position."
-  },
-  {
-   "id": "ad-chair",
-   "path": "programs/ad-chair.mp4",
-   "dur": 20.33,
+   "id": "hh-02",
+   "path": "programs/hh-02.mp4",
+   "dur": 21.77,
    "title": "HOME & HARBOR",
    "style": "ad",
-   "num": 4,
-   "hook": "Restwell. You were always sitting here."
+   "num": 1,
+   "hook": "If the rope pulls back, that is not included in the warranty."
   },
   {
-   "id": "cook-soup",
-   "path": "programs/cook-soup.mp4",
-   "dur": 20.85,
-   "title": "THE MIDNIGHT TABLE",
-   "style": "cook",
-   "num": 5,
-   "hook": "They will be very hungry when they arrive."
-  },
-  {
-   "id": "mpd-01",
-   "path": "programs/mpd-01.mp4",
-   "dur": 24.77,
-   "title": "MISSING PERSONS DESK",
-   "style": "missing",
-   "num": 6,
-   "hook": "If located, please do not confirm visual contact."
-  },
-  {
-   "id": "doc-deer",
-   "path": "programs/doc-deer.mp4",
-   "dur": 22.69,
-   "title": "COASTAL FIELD NOTES",
-   "style": "doc",
-   "num": 7,
-   "hook": "Recent footage suggests it is waiting for you to blink."
-  },
-  {
-   "id": "kids-count",
-   "path": "programs/kids-count.mp4",
-   "dur": 21.0,
-   "title": "LITTLE LANTERN CLUB",
-   "style": "kids",
-   "num": 8,
-   "hook": "There should be six."
-  },
-  {
-   "id": "csf-01",
-   "path": "programs/csf-01.mp4",
-   "dur": 21.13,
-   "title": "CIVIC SAFETY FILMS",
-   "style": "psa",
-   "num": 9,
-   "hook": "This concludes the coastal safety reminder."
-  },
-  {
-   "id": "eas-cam5",
-   "path": "programs/eas-cam5.mp4",
-   "dur": 21.89,
-   "title": "EMERGENCY RELAY",
-   "style": "emergency",
-   "num": 10,
-   "hook": "Someone will come to count you."
-  },
-  {
-   "id": "talk-caller",
-   "path": "programs/talk-caller.mp4",
-   "dur": 18.01,
-   "title": "THE GOOD NIGHT HOUR",
-   "style": "talk",
-   "num": 11,
-   "hook": "I know. I can see you from here."
-  },
-  {
-   "id": "news-reflection",
-   "path": "programs/news-reflection.mp4",
-   "dur": 24.61,
-   "title": "NIGHTLINE 09",
-   "style": "news",
-   "num": 12,
-   "hook": "Officials remind residents: if your reflection is late, do not wait for it."
-  },
-  {
-   "id": "iws-02",
-   "path": "programs/iws-02.mp4",
-   "dur": 21.21,
-   "title": "ISLAND WEATHER SERVICE",
-   "style": "weather",
-   "num": 13,
-   "hook": "This is consistent with the current arrangement."
+   "id": "st09-04",
+   "path": "programs/st09-04.mp4",
+   "dur": 17.89,
+   "title": "SIGNAL TEST 09",
+   "style": "signal",
+   "num": 2,
+   "hook": "Do not describe the eighth colour to other personnel."
   },
   {
    "id": "hh-01",
@@ -3433,8 +3469,107 @@
    "dur": 21.65,
    "title": "HOME & HARBOR",
    "style": "ad",
-   "num": 14,
+   "num": 3,
    "hook": "Your order has already been received."
+  },
+  {
+   "id": "iws-05",
+   "path": "programs/iws-05.mp4",
+   "dur": 22.73,
+   "title": "ISLAND WEATHER SERVICE",
+   "style": "weather",
+   "hook": "No rain tonight. The puddles are still rising.",
+   "num": 4
+  },
+  {
+   "id": "st09-03",
+   "path": "programs/st09-03.mp4",
+   "dur": 17.09,
+   "title": "SIGNAL TEST 09",
+   "style": "signal",
+   "num": 5,
+   "hook": "Channel seven is not a broadcast channel. Please do not adjust your picture."
+  },
+  {
+   "id": "mpd-05",
+   "path": "programs/mpd-05.mp4",
+   "dur": 25.17,
+   "title": "MISSING PERSONS DESK",
+   "style": "missing",
+   "hook": "Her last patient was the observer.",
+   "num": 6
+  },
+  {
+   "id": "csf-01",
+   "path": "programs/csf-01.mp4",
+   "dur": 21.13,
+   "title": "CIVIC SAFETY FILMS",
+   "style": "psa",
+   "num": 7,
+   "hook": "This concludes the coastal safety reminder."
+  },
+  {
+   "id": "mpd-06",
+   "path": "programs/mpd-06.mp4",
+   "dur": 20.81,
+   "title": "MISSING PERSONS DESK",
+   "style": "missing",
+   "hook": "Elias Rowe has been found. On camera seven.",
+   "num": 8
+  },
+  {
+   "id": "travel-pier",
+   "path": "programs/travel-pier.mp4",
+   "dur": 20.33,
+   "title": "FOUNDATION FOR TOMORROW",
+   "style": "ad",
+   "num": 9,
+   "hook": "The return ferry is not currently in service."
+  },
+  {
+   "id": "iws-02",
+   "path": "programs/iws-02.mp4",
+   "dur": 21.21,
+   "title": "ISLAND WEATHER SERVICE",
+   "style": "weather",
+   "num": 10,
+   "hook": "This is consistent with the current arrangement."
+  },
+  {
+   "id": "st09-05",
+   "path": "programs/st09-05.mp4",
+   "dur": 16.13,
+   "title": "SIGNAL TEST 09",
+   "style": "signal",
+   "num": 11,
+   "hook": "Synchronisation was successful on the second attempt."
+  },
+  {
+   "id": "psa-lamp",
+   "path": "programs/psa-lamp.mp4",
+   "dur": 21.93,
+   "title": "CIVIC SAFETY FILMS",
+   "style": "psa",
+   "num": 12,
+   "hook": "Do not answer it. Do not go closer. Thank you for your cooperation."
+  },
+  {
+   "id": "shop-hour",
+   "path": "programs/shop-hour.mp4",
+   "dur": 23.21,
+   "title": "THE OPEN MARKET",
+   "style": "ad",
+   "num": 13,
+   "hook": "Only three left! And the phones... the phones have been ringing by themselves."
+  },
+  {
+   "id": "iws-04",
+   "path": "programs/iws-04.mp4",
+   "dur": 18.21,
+   "title": "ISLAND WEATHER SERVICE",
+   "style": "weather",
+   "num": 14,
+   "hook": "Please keep your feet off the floor."
   },
   {
    "id": "mpd-02",
@@ -3446,58 +3581,13 @@
    "hook": "The two additional lamps remain lit."
   },
   {
-   "id": "csf-02",
-   "path": "programs/csf-02.mp4",
-   "dur": 21.89,
-   "title": "CIVIC SAFETY FILMS",
-   "style": "psa",
+   "id": "st09-06",
+   "path": "programs/st09-06.mp4",
+   "dur": 14.49,
+   "title": "SIGNAL TEST 09",
+   "style": "signal",
    "num": 16,
-   "hook": "If you count seven again, do not look at who you counted."
-  },
-  {
-   "id": "st09-02",
-   "path": "programs/st09-02.mp4",
-   "dur": 19.61,
-   "title": "SIGNAL TEST 09",
-   "style": "signal",
-   "num": 17,
-   "hook": "No action is required."
-  },
-  {
-   "id": "hh-02",
-   "path": "programs/hh-02.mp4",
-   "dur": 21.77,
-   "title": "HOME & HARBOR",
-   "style": "ad",
-   "num": 18,
-   "hook": "If the rope pulls back, that is not included in the warranty."
-  },
-  {
-   "id": "mpd-03",
-   "path": "programs/mpd-03.mp4",
-   "dur": 21.13,
-   "title": "MISSING PERSONS DESK",
-   "style": "missing",
-   "num": 19,
-   "hook": "His status has been changed to present."
-  },
-  {
-   "id": "csf-03",
-   "path": "programs/csf-03.mp4",
-   "dur": 20.77,
-   "title": "CIVIC SAFETY FILMS",
-   "style": "psa",
-   "num": 20,
-   "hook": "Please close it. Do not check who is standing behind you."
-  },
-  {
-   "id": "st09-03",
-   "path": "programs/st09-03.mp4",
-   "dur": 17.09,
-   "title": "SIGNAL TEST 09",
-   "style": "signal",
-   "num": 21,
-   "hook": "Channel seven is not a broadcast channel. Please do not adjust your picture."
+   "hook": "We can see you now."
   },
   {
    "id": "iws-03",
@@ -3505,8 +3595,26 @@
    "dur": 19.13,
    "title": "ISLAND WEATHER SERVICE",
    "style": "weather",
-   "num": 22,
+   "num": 17,
    "hook": "And yet, the trees on camera one are still moving. Please do not ask why."
+  },
+  {
+   "id": "hh-04",
+   "path": "programs/hh-04.mp4",
+   "dur": 22.37,
+   "title": "HOME & HARBOR",
+   "style": "ad",
+   "hook": "Buy one chair. The seventh one comes free.",
+   "num": 18
+  },
+  {
+   "id": "csf-03",
+   "path": "programs/csf-03.mp4",
+   "dur": 20.77,
+   "title": "CIVIC SAFETY FILMS",
+   "style": "psa",
+   "num": 19,
+   "hook": "Please close it. Do not check who is standing behind you."
   },
   {
    "id": "mpd-04",
@@ -3514,53 +3622,98 @@
    "dur": 19.93,
    "title": "MISSING PERSONS DESK",
    "style": "missing",
-   "num": 23,
+   "num": 20,
    "hook": "The file will remain open while the subject is watching."
   },
   {
-   "id": "psa-lamp",
-   "path": "programs/psa-lamp.mp4",
-   "dur": 21.93,
-   "title": "CIVIC SAFETY FILMS",
-   "style": "psa",
+   "id": "st09-02",
+   "path": "programs/st09-02.mp4",
+   "dur": 19.61,
+   "title": "SIGNAL TEST 09",
+   "style": "signal",
+   "num": 21,
+   "hook": "No action is required."
+  },
+  {
+   "id": "kids-count",
+   "path": "programs/kids-count.mp4",
+   "dur": 21.0,
+   "title": "LITTLE LANTERN CLUB",
+   "style": "kids",
+   "num": 22,
+   "hook": "There should be six."
+  },
+  {
+   "id": "mpd-03",
+   "path": "programs/mpd-03.mp4",
+   "dur": 21.13,
+   "title": "MISSING PERSONS DESK",
+   "style": "missing",
+   "num": 23,
+   "hook": "His status has been changed to present."
+  },
+  {
+   "id": "talk-caller",
+   "path": "programs/talk-caller.mp4",
+   "dur": 18.01,
+   "title": "THE GOOD NIGHT HOUR",
+   "style": "talk",
    "num": 24,
-   "hook": "Do not answer it. Do not go closer. Thank you for your cooperation."
+   "hook": "I know. I can see you from here."
   },
   {
-   "id": "hh-03",
-   "path": "programs/hh-03.mp4",
-   "dur": 16.97,
-   "title": "HOME & HARBOR",
-   "style": "ad",
-   "num": 25,
-   "hook": "We hope you enjoy your stay."
+   "id": "st09-07",
+   "path": "programs/st09-07.mp4",
+   "dur": 19.29,
+   "title": "SIGNAL TEST 09",
+   "style": "signal",
+   "hook": "Operator OBS-184 logged in tonight. He retired in 1979.",
+   "num": 25
   },
   {
-   "id": "iws-04",
-   "path": "programs/iws-04.mp4",
-   "dur": 18.21,
+   "id": "iws-01",
+   "path": "programs/iws-01.mp4",
+   "dur": 21.61,
    "title": "ISLAND WEATHER SERVICE",
    "style": "weather",
    "num": 26,
-   "hook": "Please keep your feet off the floor."
+   "hook": "Visibility inside the station is currently clear. For now."
   },
   {
-   "id": "st09-04",
-   "path": "programs/st09-04.mp4",
-   "dur": 17.89,
-   "title": "SIGNAL TEST 09",
-   "style": "signal",
-   "num": 27,
-   "hook": "Do not describe the eighth colour to other personnel."
-  },
-  {
-   "id": "shop-hour",
-   "path": "programs/shop-hour.mp4",
-   "dur": 23.21,
-   "title": "THE OPEN MARKET",
+   "id": "ad-chair",
+   "path": "programs/ad-chair.mp4",
+   "dur": 20.33,
+   "title": "HOME & HARBOR",
    "style": "ad",
+   "num": 27,
+   "hook": "Restwell. You were always sitting here."
+  },
+  {
+   "id": "csf-02",
+   "path": "programs/csf-02.mp4",
+   "dur": 21.89,
+   "title": "CIVIC SAFETY FILMS",
+   "style": "psa",
    "num": 28,
-   "hook": "Only three left! And the phones... the phones have been ringing by themselves."
+   "hook": "If you count seven again, do not look at who you counted."
+  },
+  {
+   "id": "eas-cam5",
+   "path": "programs/eas-cam5.mp4",
+   "dur": 21.89,
+   "title": "EMERGENCY RELAY",
+   "style": "emergency",
+   "num": 29,
+   "hook": "Someone will come to count you."
+  },
+  {
+   "id": "news-reflection",
+   "path": "programs/news-reflection.mp4",
+   "dur": 24.61,
+   "title": "NIGHTLINE 09",
+   "style": "news",
+   "num": 30,
+   "hook": "Officials remind residents: if your reflection is late, do not wait for it."
   },
   {
    "id": "weather-fog",
@@ -3568,35 +3721,107 @@
    "dur": 23.01,
    "title": "ISLAND WEATHER SERVICE",
    "style": "weather",
-   "num": 29,
+   "num": 31,
    "hook": "Tomorrow, clear skies. For most of you."
   },
   {
-   "id": "st09-05",
-   "path": "programs/st09-05.mp4",
-   "dur": 16.13,
-   "title": "SIGNAL TEST 09",
-   "style": "signal",
-   "num": 30,
-   "hook": "Synchronisation was successful on the second attempt."
+   "id": "eas-cam7",
+   "path": "programs/eas-cam7.mp4",
+   "dur": 23.93,
+   "title": "EMERGENCY RELAY",
+   "style": "emergency",
+   "hook": "Camera seven has lost light. Do not turn around.",
+   "num": 32
   },
   {
-   "id": "travel-pier",
-   "path": "programs/travel-pier.mp4",
-   "dur": 20.33,
-   "title": "FOUNDATION FOR TOMORROW",
+   "id": "lost-shadow",
+   "path": "programs/lost-shadow.mp4",
+   "dur": 22.53,
+   "title": "MISSING PERSONS DESK",
+   "style": "bulletin",
+   "num": 33,
+   "hook": "After midnight, it will collect you."
+  },
+  {
+   "id": "doc-deer",
+   "path": "programs/doc-deer.mp4",
+   "dur": 22.69,
+   "title": "COASTAL FIELD NOTES",
+   "style": "doc",
+   "num": 34,
+   "hook": "Recent footage suggests it is waiting for you to blink."
+  },
+  {
+   "id": "kids-chairs",
+   "path": "programs/kids-chairs.mp4",
+   "dur": 17.21,
+   "title": "LITTLE LANTERN CLUB",
+   "style": "kids",
+   "hook": "Count the chairs with Mister Lantern. Do not count seven.",
+   "num": 35
+  },
+  {
+   "id": "st09-01",
+   "path": "programs/st09-01.mp4",
+   "dur": 17.05,
+   "title": "SIGNAL TEST 09",
+   "style": "signal",
+   "num": 36,
+   "hook": "Thank you for remaining in position."
+  },
+  {
+   "id": "talk-ilves",
+   "path": "programs/talk-ilves.mp4",
+   "dur": 19.29,
+   "title": "THE GOOD NIGHT HOUR",
+   "style": "talk",
+   "hook": "A missing man called in. From your desk.",
+   "num": 37
+  },
+  {
+   "id": "mpd-01",
+   "path": "programs/mpd-01.mp4",
+   "dur": 24.77,
+   "title": "MISSING PERSONS DESK",
+   "style": "missing",
+   "num": 38,
+   "hook": "If located, please do not confirm visual contact."
+  },
+  {
+   "id": "csf-04",
+   "path": "programs/csf-04.mp4",
+   "dur": 23.21,
+   "title": "CIVIC SAFETY FILMS",
+   "style": "psa",
+   "hook": "Do not drink from the seventh cup.",
+   "num": 39
+  },
+  {
+   "id": "news-lamps",
+   "path": "programs/news-lamps.mp4",
+   "dur": 21.89,
+   "title": "NIGHTLINE 09",
+   "style": "news",
+   "hook": "Lamp row has twelve lamps. Fifteen are lit.",
+   "num": 40
+  },
+  {
+   "id": "cook-soup",
+   "path": "programs/cook-soup.mp4",
+   "dur": 20.85,
+   "title": "THE MIDNIGHT TABLE",
+   "style": "cook",
+   "num": 41,
+   "hook": "They will be very hungry when they arrive."
+  },
+  {
+   "id": "hh-03",
+   "path": "programs/hh-03.mp4",
+   "dur": 16.97,
+   "title": "HOME & HARBOR",
    "style": "ad",
-   "num": 31,
-   "hook": "The return ferry is not currently in service."
-  },
-  {
-   "id": "st09-06",
-   "path": "programs/st09-06.mp4",
-   "dur": 14.49,
-   "title": "SIGNAL TEST 09",
-   "style": "signal",
-   "num": 32,
-   "hook": "We can see you now."
+   "num": 42,
+   "hook": "We hope you enjoy your stay."
   }
  ],
  "credits": [
@@ -3616,7 +3841,14 @@
   "Case of Spring Fever, A (1940) \u2014 Prelinger Archives / archive.org, public domain",
   "Spot News (1937) \u2014 Prelinger Archives / archive.org, public domain",
   "Right to Health, A (Part I) (None) \u2014 Prelinger Archives / archive.org, public domain",
-  "Wartime Nutrition (1943) \u2014 Prelinger Archives / archive.org, public domain"
+  "Wartime Nutrition (1943) \u2014 Prelinger Archives / archive.org, public domain",
+  "Good Eating Habits (1951) \u2014 Prelinger Archives / archive.org, public domain",
+  "Date With Your Family, A (1950) \u2014 Prelinger Archives / archive.org, public domain",
+  "City, The (Part I) (1939) \u2014 Prelinger Archives / archive.org, public domain",
+  "English Children: Life in the City (1949) \u2014 Prelinger Archives / archive.org, public domain",
+  "Preventing the Spread of Disease (1940) \u2014 Prelinger Archives / archive.org, public domain",
+  "How to Be Well Groomed (1949) \u2014 Prelinger Archives / archive.org, public domain",
+  "How to Use the Dial Phone (1927) \u2014 Prelinger Archives / archive.org, public domain"
  ],
  "operator": {
   "anomaly": [
