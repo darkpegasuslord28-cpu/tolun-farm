@@ -1,0 +1,31 @@
+{
+ "name": "tolun-anim1",
+ "model": "Lykon/dreamshaper-8",
+ "license": "CreativeML OpenRAIL-M (model); outputs ours",
+ "shots": [
+  {
+   "id": "k_rooftop",
+   "prompt": "a tired young man in a dark hoodie seen from behind sitting on the edge of an Istanbul rooftop at night, cigarette smoke, city lights and minarets far away, light rain",
+   "seed": 3101,
+   "sec": 141.1
+  },
+  {
+   "id": "k_bus",
+   "prompt": "a tired young man in a dark hoodie with hood up leaning his head against a rainy night bus window, face in shadow, city lights blurred outside, warm interior light",
+   "seed": 3102,
+   "sec": 141.9
+  },
+  {
+   "id": "k_stage",
+   "prompt": "a young man in a dark hoodie with hood up playing electric guitar alone on a small dark stage, face hidden in shadow, single amber spotlight, haze, silhouettes of crowd",
+   "seed": 3103,
+   "sec": 141.9
+  },
+  {
+   "id": "k_shore",
+   "prompt": "a lonely young man in a dark hoodie seen from behind standing on the Bosphorus shore at dawn, seagulls, ferry in the fog, cold blue light",
+   "seed": 3104,
+   "sec": 141.5
+  }
+ ]
+}
