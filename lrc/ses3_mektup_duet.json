@@ -1,0 +1,581 @@
+{
+ "words": [
+  [
+   "sana",
+   36.16,
+   37.56
+  ],
+  [
+   "bir",
+   37.56,
+   37.94
+  ],
+  [
+   "mektup",
+   37.94,
+   38.7
+  ],
+  [
+   "yazdım",
+   38.7,
+   40.08
+  ],
+  [
+   "bitiremedim",
+   40.82,
+   42.2
+  ],
+  [
+   "her",
+   42.2,
+   44.54
+  ],
+  [
+   "cümlenin",
+   44.54,
+   45.34
+  ],
+  [
+   "sonunda",
+   45.34,
+   46.4
+  ],
+  [
+   "adın",
+   46.4,
+   47.92
+  ],
+  [
+   "düğüm",
+   47.92,
+   48.42
+  ],
+  [
+   "oldu",
+   48.42,
+   48.94
+  ],
+  [
+   "mürekkep",
+   48.94,
+   51.94
+  ],
+  [
+   "değil",
+   51.94,
+   52.28
+  ],
+  [
+   "akıttı",
+   52.92,
+   54.38
+  ],
+  [
+   "kğıda",
+   54.38,
+   55.36
+  ],
+  [
+   "bir",
+   55.36,
+   57.1
+  ],
+  [
+   "pul",
+   57.1,
+   57.66
+  ],
+  [
+   "bulamadım",
+   57.66,
+   58.88
+  ],
+  [
+   "gönderemedim",
+   59.34,
+   61.08
+  ],
+  [
+   "ben",
+   61.08,
+   63.56
+  ],
+  [
+   "de",
+   63.56,
+   64.0
+  ],
+  [
+   "bekledim",
+   64.0,
+   65.26
+  ],
+  [
+   "o",
+   65.26,
+   66.12
+  ],
+  [
+   "mektubu",
+   66.12,
+   66.92
+  ],
+  [
+   "yıllarca",
+   66.92,
+   68.02
+  ],
+  [
+   "postacı",
+   68.02,
+   69.8
+  ],
+  [
+   "geçti",
+   69.8,
+   70.78
+  ],
+  [
+   "kapı",
+   70.82,
+   71.44
+  ],
+  [
+   "çalınmadı",
+   71.44,
+   72.6
+  ],
+  [
+   "hiç",
+   72.6,
+   73.14
+  ],
+  [
+   "ben",
+   73.14,
+   73.48
+  ],
+  [
+   "celeme",
+   73.48,
+   74.04
+  ],
+  [
+   "konan",
+   74.04,
+   75.34
+  ],
+  [
+   "her",
+   75.34,
+   76.4
+  ],
+  [
+   "kuşa",
+   76.4,
+   76.92
+  ],
+  [
+   "sordum",
+   76.92,
+   78.42
+  ],
+  [
+   "belki",
+   78.74,
+   79.98
+  ],
+  [
+   "onun",
+   79.98,
+   80.42
+  ],
+  [
+   "sesini",
+   80.42,
+   81.94
+  ],
+  [
+   "getirirsin",
+   81.94,
+   83.52
+  ],
+  [
+   "diye",
+   83.52,
+   84.6
+  ],
+  [
+   "yarın",
+   85.6,
+   87.06
+  ],
+  [
+   "kalan",
+   87.06,
+   87.94
+  ],
+  [
+   "bir",
+   87.94,
+   88.66
+  ],
+  [
+   "mektup",
+   88.66,
+   89.7
+  ],
+  [
+   "gibiyiz",
+   89.7,
+   92.2
+  ],
+  [
+   "aynı",
+   92.2,
+   93.4
+  ],
+  [
+   "yıldıza",
+   93.4,
+   94.84
+  ],
+  [
+   "baktı",
+   94.84,
+   96.28
+  ],
+  [
+   "uzaktan",
+   96.28,
+   97.74
+  ],
+  [
+   "ve",
+   97.74,
+   98.84
+  ],
+  [
+   "aynı",
+   98.84,
+   99.52
+  ],
+  [
+   "gece",
+   99.52,
+   100.1
+  ],
+  [
+   "ikiniz",
+   100.1,
+   103.76
+  ],
+  [
+   "de",
+   103.76,
+   104.28
+  ],
+  [
+   "üşüdü",
+   104.28,
+   105.86
+  ],
+  [
+   "şimdi",
+   106.86,
+   107.56
+  ],
+  [
+   "saçlarıma",
+   107.56,
+   109.6
+  ],
+  [
+   "kalb",
+   109.6,
+   110.5
+  ],
+  [
+   "yağdı",
+   110.5,
+   111.3
+  ],
+  [
+   "benim",
+   111.58,
+   113.4
+  ],
+  [
+   "ellerim",
+   113.4,
+   114.36
+  ],
+  [
+   "çitşer",
+   114.36,
+   115.2
+  ],
+  [
+   "oldu",
+   115.2,
+   115.74
+  ],
+  [
+   "yarın",
+   123.14,
+   124.54
+  ],
+  [
+   "kalan",
+   124.54,
+   125.44
+  ],
+  [
+   "bir",
+   125.44,
+   126.06
+  ],
+  [
+   "mektup",
+   126.06,
+   127.14
+  ],
+  [
+   "gibiyiz",
+   127.14,
+   129.62
+  ],
+  [
+   "ikimiz",
+   129.62,
+   130.5
+  ],
+  [
+   "de",
+   130.5,
+   131.0
+  ],
+  [
+   "yazdık",
+   131.0,
+   131.96
+  ],
+  [
+   "ikimiz",
+   132.44,
+   133.02
+  ],
+  [
+   "de",
+   133.02,
+   133.7
+  ],
+  [
+   "sustuk",
+   133.7,
+   135.1
+  ],
+  [
+   "aynı",
+   135.1,
+   136.34
+  ],
+  [
+   "yıldıza",
+   136.34,
+   138.26
+  ],
+  [
+   "baktı",
+   138.26,
+   139.16
+  ],
+  [
+   "uzaktan",
+   139.16,
+   140.6
+  ],
+  [
+   "ve",
+   140.6,
+   141.24
+  ],
+  [
+   "aynı",
+   141.24,
+   141.78
+  ],
+  [
+   "gece",
+   141.78,
+   142.14
+  ],
+  [
+   "ikimiz",
+   142.14,
+   143.12
+  ],
+  [
+   "de",
+   143.12,
+   143.8
+  ],
+  [
+   "üşüdü",
+   143.8,
+   144.88
+  ],
+  [
+   "ve",
+   157.42,
+   158.82
+  ],
+  [
+   "aynı",
+   158.82,
+   159.46
+  ],
+  [
+   "gece",
+   159.46,
+   159.88
+  ],
+  [
+   "ikimiz",
+   159.88,
+   161.56
+  ],
+  [
+   "de",
+   161.56,
+   162.22
+  ],
+  [
+   "üşüdü",
+   162.22,
+   163.5
+  ]
+ ],
+ "lines": [
+  {
+   "line": "Sana bir mektup yazdım, bitiremedim",
+   "start": 36.16,
+   "end": 42.2,
+   "score": 1.0
+  },
+  {
+   "line": "her cümlenin sonunda adın düğüm oldu",
+   "start": 42.2,
+   "end": 48.94,
+   "score": 1.0
+  },
+  {
+   "line": "mürekkep değil, gecelerim akıttı kâğıda",
+   "start": 48.94,
+   "end": 57.1,
+   "score": 0.79
+  },
+  {
+   "line": "bir pul bulamadım, gönderemedim",
+   "start": 57.1,
+   "end": 63.56,
+   "score": 0.87
+  },
+  {
+   "line": "Ben de bekledim o mektubu yıllarca",
+   "start": 63.56,
+   "end": 69.8,
+   "score": 0.83
+  },
+  {
+   "line": "postacı geçti, kapı çalınmadı hiç",
+   "start": 69.8,
+   "end": 73.48,
+   "score": 0.8
+  },
+  {
+   "line": "pencereme konan her kuşa sordum",
+   "start": 73.48,
+   "end": 78.42,
+   "score": 0.92
+  },
+  {
+   "line": "belki onun sesini getirirsin diye",
+   "start": 78.74,
+   "end": 84.6,
+   "score": 1.0
+  },
+  {
+   "line": "YARIM KALAN BİR MEKTUP GİBİYİZ",
+   "start": 85.6,
+   "end": 92.2,
+   "score": 0.97
+  },
+  {
+   "line": "ikimiz de yazdık, ikimiz de sustuk",
+   "start": 129.62,
+   "end": 135.1,
+   "score": 1.0
+  },
+  {
+   "line": "aynı yıldıza baktık uzaktan",
+   "start": 135.1,
+   "end": 140.6,
+   "score": 0.98
+  },
+  {
+   "line": "ve aynı gece ikimiz de üşüdük",
+   "start": 140.6,
+   "end": 144.88,
+   "score": 0.98
+  },
+  {
+   "line": "Şimdi saçlarıma kar yağdı",
+   "start": null,
+   "end": null,
+   "score": 0.25
+  },
+  {
+   "line": "benim ellerim titrer oldu",
+   "start": null,
+   "end": null,
+   "score": 0.27
+  },
+  {
+   "line": "ama son satırı hâlâ biliyorum",
+   "start": null,
+   "end": null,
+   "score": 0.33
+  },
+  {
+   "line": "söyle artık, bu kez sesin yetsin",
+   "start": null,
+   "end": null,
+   "score": 0.34
+  },
+  {
+   "line": "YARIM KALAN BİR MEKTUP GİBİYİZ",
+   "start": null,
+   "end": null,
+   "score": 0.29
+  },
+  {
+   "line": "ikimiz de yazdık, ikimiz de sustuk",
+   "start": 157.42,
+   "end": 163.5,
+   "score": 0.49
+  },
+  {
+   "line": "aynı yıldıza baktık uzaktan",
+   "start": null,
+   "end": null,
+   "score": 0
+  },
+  {
+   "line": "ve aynı gece ikimiz de üşüdük",
+   "start": null,
+   "end": null,
+   "score": 0
+  }
+ ]
+}
