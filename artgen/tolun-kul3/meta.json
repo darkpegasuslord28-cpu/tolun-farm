@@ -1,0 +1,25 @@
+{
+ "name": "tolun-kul3",
+ "model": "stabilityai/stable-diffusion-xl-base-1.0",
+ "license": "CreativeML OpenRAIL-M (model); outputs ours",
+ "shots": [
+  {
+   "id": "k07_cocuk",
+   "prompt": "a small boy in an old Istanbul neighborhood holding his mother's hand, seen from behind, ash in the air, memory",
+   "seed": 8300,
+   "sec": 372.4
+  },
+  {
+   "id": "k08_golge",
+   "prompt": "a hooded man walking while his own shadow walks the opposite way, street light",
+   "seed": 8301,
+   "sec": 357.2
+  },
+  {
+   "id": "k09_enkaz",
+   "prompt": "a hooded man climbing out of rubble at dawn, ember light, rebirth",
+   "seed": 8302,
+   "sec": 354.3
+  }
+ ]
+}
