@@ -1,0 +1,25 @@
+{
+ "name": "tolun-kul2",
+ "model": "stabilityai/stable-diffusion-xl-base-1.0",
+ "license": "CreativeML OpenRAIL-M (model); outputs ours",
+ "shots": [
+  {
+   "id": "k04_mum",
+   "prompt": "a single melting candle lighting a dark empty room, a hooded figure sitting on the floor beside it",
+   "seed": 8103,
+   "sec": 396.5
+  },
+  {
+   "id": "k05_kelebek",
+   "prompt": "a butterfly trapped inside an hourglass, sand falling, dark background",
+   "seed": 8104,
+   "sec": 374.6
+  },
+  {
+   "id": "k06_kalem",
+   "prompt": "a hand holding a pencil over an empty notebook on a desk at night, ash on the paper, window with city lights",
+   "seed": 8105,
+   "sec": 379.4
+  }
+ ]
+}
