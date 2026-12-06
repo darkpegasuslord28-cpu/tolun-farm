@@ -1,0 +1,13 @@
+{
+ "id": "ses2_kul_yagmuru",
+ "title": "Kül Yağmuru",
+ "caption": "dark melancholic Turkish rap, deep wise weary male rap voice with heavy emotion and philosophical storytelling, slow dramatic delivery with pauses, sad piano and violin loop, boom bap drums, deep bass, sung haunting hook, intense and poetic",
+ "bpm": 84,
+ "keyscale": "C minor",
+ "lyrics": "[verse]\nBen bu şehrin küllerinden yoğrulmuş bir çocuktum\nannemin duası sırtımda, cebimde bir avuç umut\nzaman denen terzi biçti ömrümü dar beden\ndikişleri patlarken sustum, çünkü susmak da bir sözdür\ngölgem bile yoruldu peşimden gelmekten\naynalar tanımıyor artık bu çatlak yüzü\nher sabah yeniden doğuyorum enkazımdan\nve her gece gömüyorum kendimi kendi içime\n[chorus]\nKül yağmuru yağar üstüme, ıslanmam\nyangınım içimde, kimseye anlatmam\nkalbimi bir mum gibi erittim yollarda\nışık oldum karanlıkta, ama ben aydınlanmam\n[verse]\nKum saatinde boğulan bir kelebektim\nkanadımda yazılı kaderim, okuyamadım\ndüşlerimi rehin bıraktım yarına\nyarın geldi, borcumu soran bile olmadı\nbir kalem, bir kâğıt, bir de bu kör gece\nsöyle bana, hangi yara iyileşir sessizce\n[chorus]\nKül yağmuru yağar üstüme, ıslanmam\nyangınım içimde, kimseye anlatmam\nkalbimi bir mum gibi erittim yollarda\nışık oldum karanlıkta, ama ben aydınlanmam",
+ "duration": 180,
+ "steps": 12,
+ "gen_seconds": 935,
+ "model": "ACE-Step 1.5 turbo (MIT)",
+ "credit": "Music generated with ACE-Step 1.5 (MIT License)"
+}
