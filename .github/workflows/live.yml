@@ -12,7 +12,7 @@ jobs:
   live:
     runs-on: ubuntu-latest
     timeout-minutes: 345
-    permissions: {actions: write, contents: read}
+    permissions: {actions: write, contents: write}   # opmem dalına push için (önce 403 alıyordu)
     steps:
       - uses: actions/checkout@v4
       - name: Kütüphane

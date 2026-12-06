@@ -1,0 +1,388 @@
+{
+ "voices": {
+  "anchor": {
+   "ref": "piper:en_US-ryan-high",
+   "pitch": 0,
+   "exag": 0.45,
+   "cfg": 0.4
+  },
+  "cheer": {
+   "ref": "piper:en_US-joe-medium",
+   "pitch": 2,
+   "exag": 0.8,
+   "cfg": 0.5
+  },
+  "calm": {
+   "ref": "piper:en_GB-alan-medium",
+   "pitch": -1,
+   "exag": 0.3,
+   "cfg": 0.3
+  },
+  "system": {
+   "ref": "piper:en_US-lessac-medium",
+   "pitch": -1,
+   "exag": 0.2,
+   "cfg": 0.3
+  },
+  "deep": {
+   "ref": "piper:en_US-ryan-high",
+   "pitch": -5,
+   "exag": 0.35,
+   "cfg": 0.3
+  },
+  "caller": {
+   "ref": "piper:en_US-lessac-medium",
+   "pitch": -2,
+   "exag": 0.25,
+   "cfg": 0.3
+  },
+  "host": {
+   "ref": "piper:en_US-lessac-medium",
+   "pitch": 2,
+   "exag": 0.75,
+   "cfg": 0.5
+  }
+ },
+ "programs": [
+  {
+   "id": "csf-04",
+   "style": "psa",
+   "brand": "CIVIC SAFETY FILMS",
+   "clips": [
+    "archive",
+    "archive"
+   ],
+   "music": "night",
+   "cards": [
+    "BREAK ROOM PROCEDURE",
+    "CUPS  6",
+    "IF 7  IT IS NOT YOURS"
+   ],
+   "hook": "Do not drink from the seventh cup.",
+   "lines": [
+    [
+     "calm",
+     "Break room procedure, for night personnel."
+    ],
+    [
+     "calm",
+     "Six cups are issued at the start of each shift. One per operator."
+    ],
+    [
+     "calm",
+     "If a seventh cup is found on the table, it is not yours."
+    ],
+    [
+     "calm",
+     "Do not drink from it. It is still warm for a reason."
+    ]
+   ]
+  },
+  {
+   "id": "mpd-05",
+   "style": "missing",
+   "brand": "MISSING PERSONS DESK",
+   "segs": [
+    "photo:portraits/ada_voss.png",
+    "cam:room3d/cam08_base.mp4"
+   ],
+   "music": "night",
+   "cards": [
+    "FILE 09-031",
+    "DR. ADA VOSS",
+    "ROLE  SHIFT PHYSICIAN"
+   ],
+   "hook": "Her last patient was the observer.",
+   "lines": [
+    [
+     "calm",
+     "File zero nine, zero three one. Doctor Ada Voss."
+    ],
+    [
+     "calm",
+     "Station physician. Responsible for night shift health checks."
+    ],
+    [
+     "calm",
+     "Her final log entry reads: observer pulse normal. Observer breathing normal."
+    ],
+    [
+     "calm",
+     "The log does not say which observer she examined."
+    ]
+   ]
+  },
+  {
+   "id": "mpd-06",
+   "style": "missing",
+   "brand": "MISSING PERSONS DESK",
+   "segs": [
+    "photo:portraits/elias_rowe.png",
+    "cam:room3d/cam07_two.mp4"
+   ],
+   "music": "night",
+   "cards": [
+    "FILE 09-014",
+    "ELIAS ROWE",
+    "STATUS  LOCATED  CAM 07"
+   ],
+   "hook": "Elias Rowe has been found. On camera seven.",
+   "lines": [
+    [
+     "calm",
+     "Update to file zero nine, zero one four. Elias Rowe."
+    ],
+    [
+     "calm",
+     "Mister Rowe has been located."
+    ],
+    [
+     "calm",
+     "He was found on camera seven, sitting in the second chair."
+    ],
+    [
+     "calm",
+     "Camera seven does not have a second chair."
+    ]
+   ]
+  },
+  {
+   "id": "st09-07",
+   "style": "signal",
+   "brand": "SIGNAL TEST 09",
+   "segs": [
+    "bars",
+    "cam:room3d/cam07_empty_turned.mp4"
+   ],
+   "music": "none",
+   "cards": [
+    "OPERATOR LOGIN",
+    "ID  OBS-184",
+    "LAST LOGIN  TONIGHT"
+   ],
+   "hook": "Operator OBS-184 logged in tonight. He retired in 1979.",
+   "lines": [
+    [
+     "system",
+     "Operator login verification."
+    ],
+    [
+     "system",
+     "Operator I D: O B S, one eight four."
+    ],
+    [
+     "system",
+     "Last login: tonight, two fourteen A.M."
+    ],
+    [
+     "system",
+     "This operator retired in nineteen seventy nine. Login accepted."
+    ]
+   ]
+  },
+  {
+   "id": "iws-05",
+   "style": "weather",
+   "brand": "ISLAND WEATHER SERVICE",
+   "clips": [
+    "coast",
+    "forest"
+   ],
+   "music": "night",
+   "cards": [
+    "RAIN  0 MM",
+    "PUDDLES  RISING",
+    "SOURCE  BELOW"
+   ],
+   "hook": "No rain tonight. The puddles are still rising.",
+   "lines": [
+    [
+     "anchor",
+     "Tonight's forecast: no rain."
+    ],
+    [
+     "anchor",
+     "Zero millimeters have fallen across the island."
+    ],
+    [
+     "anchor",
+     "Despite this, puddles along the north path continue to grow."
+    ],
+    [
+     "anchor",
+     "Please do not look into the puddles. Something is looking up."
+    ]
+   ]
+  },
+  {
+   "id": "news-lamps",
+   "style": "news",
+   "brand": "NIGHTLINE 09",
+   "clips": [
+    "urban",
+    "park"
+   ],
+   "music": "calm",
+   "cards": [
+    "LAMP ROW",
+    "12 LAMPS  BUILT",
+    "15 LAMPS  LIT"
+   ],
+   "hook": "Lamp row has twelve lamps. Fifteen are lit.",
+   "lines": [
+    [
+     "anchor",
+     "Good evening. This is Nightline Nine."
+    ],
+    [
+     "anchor",
+     "Lamp row now has fifteen lamps lit. It was built with twelve."
+    ],
+    [
+     "anchor",
+     "Officials say the three newest lamps are standing where Mara Hale was last seen counting."
+    ],
+    [
+     "anchor",
+     "Residents are asked not to finish her count."
+    ]
+   ]
+  },
+  {
+   "id": "talk-ilves",
+   "style": "talk",
+   "brand": "THE GOOD NIGHT HOUR",
+   "clips": [
+    "interior",
+    "urban"
+   ],
+   "music": "night",
+   "cards": [
+    "LINE 2  CONNECTED",
+    "CALLER  T. ILVES",
+    "LOCATION  THE DESK"
+   ],
+   "hook": "A missing man called in. From your desk.",
+   "lines": [
+    [
+     "anchor",
+     "Line two, you're on the air."
+    ],
+    [
+     "caller",
+     "Hi. This is Tomas. I'm calling about the shift tonight."
+    ],
+    [
+     "anchor",
+     "Tomas Ilves? Tomas, you're listed as missing."
+    ],
+    [
+     "caller",
+     "No. I'm sitting right behind the person watching this."
+    ]
+   ]
+  },
+  {
+   "id": "hh-04",
+   "style": "ad",
+   "brand": "HOME & HARBOR",
+   "clips": [
+    "archive",
+    "archive"
+   ],
+   "music": "calm",
+   "cards": [
+    "THE GUEST CHAIR",
+    "SEAT 07",
+    "ALREADY OCCUPIED"
+   ],
+   "hook": "Buy one chair. The seventh one comes free.",
+   "lines": [
+    [
+     "cheer",
+     "Hosting a long night? You'll need more seats!"
+    ],
+    [
+     "cheer",
+     "Buy six Harbor chairs, and receive a seventh chair, absolutely free."
+    ],
+    [
+     "cheer",
+     "The seventh chair is delivered pre-occupied, for your convenience."
+    ],
+    [
+     "cheer",
+     "Please do not ask it to move."
+    ]
+   ]
+  },
+  {
+   "id": "kids-chairs",
+   "style": "kids",
+   "brand": "LITTLE LANTERN CLUB",
+   "clips": [
+    "archive",
+    "archive"
+   ],
+   "music": "calm",
+   "cards": [
+    "LET'S COUNT CHAIRS!",
+    "1  2  3  4  5  6",
+    "7  IS SMILING"
+   ],
+   "hook": "Count the chairs with Mister Lantern. Do not count seven.",
+   "lines": [
+    [
+     "host",
+     "Hello friends! Let's count the chairs in the station!"
+    ],
+    [
+     "host",
+     "One, two, three, four, five, six. Six chairs!"
+    ],
+    [
+     "caller",
+     "Seven."
+    ],
+    [
+     "host",
+     "Friends, we don't count that one. It counts us."
+    ]
+   ]
+  },
+  {
+   "id": "eas-cam7",
+   "style": "emergency",
+   "brand": "EMERGENCY RELAY",
+   "segs": [
+    "cam:room3d/cam07_dark.mp4",
+    "cam:room3d/cam07_door.mp4"
+   ],
+   "music": "dread",
+   "cards": [
+    "EMERGENCY ALERT",
+    "CAM 07  LIGHT FAILURE",
+    "DO NOT TURN AROUND"
+   ],
+   "hook": "Camera seven has lost light. Do not turn around.",
+   "lines": [
+    [
+     "deep",
+     "This is an emergency relay."
+    ],
+    [
+     "deep",
+     "Camera seven has reported a light failure in the observer room."
+    ],
+    [
+     "deep",
+     "Until light is restored, the observer must not turn around."
+    ],
+    [
+     "deep",
+     "The door behind you was closed when this message began."
+    ]
+   ]
+  }
+ ]
+}

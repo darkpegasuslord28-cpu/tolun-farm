@@ -1,0 +1,250 @@
+{
+ "name": "s09-prog-b03",
+ "lang": "en",
+ "voices": {
+  "anchor": {
+   "ref": "piper:en_US-ryan-high",
+   "pitch": 0,
+   "exag": 0.45,
+   "cfg": 0.4
+  },
+  "cheer": {
+   "ref": "piper:en_US-joe-medium",
+   "pitch": 2,
+   "exag": 0.8,
+   "cfg": 0.5
+  },
+  "calm": {
+   "ref": "piper:en_GB-alan-medium",
+   "pitch": -1,
+   "exag": 0.3,
+   "cfg": 0.3
+  },
+  "system": {
+   "ref": "piper:en_US-lessac-medium",
+   "pitch": -1,
+   "exag": 0.2,
+   "cfg": 0.3
+  },
+  "deep": {
+   "ref": "piper:en_US-ryan-high",
+   "pitch": -5,
+   "exag": 0.35,
+   "cfg": 0.3
+  },
+  "caller": {
+   "ref": "piper:en_US-lessac-medium",
+   "pitch": -2,
+   "exag": 0.25,
+   "cfg": 0.3
+  },
+  "host": {
+   "ref": "piper:en_US-lessac-medium",
+   "pitch": 2,
+   "exag": 0.75,
+   "cfg": 0.5
+  }
+ },
+ "lines": [
+  {
+   "id": "csf-04_0",
+   "voice": "calm",
+   "text": "Break room procedure, for night personnel."
+  },
+  {
+   "id": "csf-04_1",
+   "voice": "calm",
+   "text": "Six cups are issued at the start of each shift. One per operator."
+  },
+  {
+   "id": "csf-04_2",
+   "voice": "calm",
+   "text": "If a seventh cup is found on the table, it is not yours."
+  },
+  {
+   "id": "csf-04_3",
+   "voice": "calm",
+   "text": "Do not drink from it. It is still warm for a reason."
+  },
+  {
+   "id": "mpd-05_0",
+   "voice": "calm",
+   "text": "File zero nine, zero three one. Doctor Ada Voss."
+  },
+  {
+   "id": "mpd-05_1",
+   "voice": "calm",
+   "text": "Station physician. Responsible for night shift health checks."
+  },
+  {
+   "id": "mpd-05_2",
+   "voice": "calm",
+   "text": "Her final log entry reads: observer pulse normal. Observer breathing normal."
+  },
+  {
+   "id": "mpd-05_3",
+   "voice": "calm",
+   "text": "The log does not say which observer she examined."
+  },
+  {
+   "id": "mpd-06_0",
+   "voice": "calm",
+   "text": "Update to file zero nine, zero one four. Elias Rowe."
+  },
+  {
+   "id": "mpd-06_1",
+   "voice": "calm",
+   "text": "Mister Rowe has been located."
+  },
+  {
+   "id": "mpd-06_2",
+   "voice": "calm",
+   "text": "He was found on camera seven, sitting in the second chair."
+  },
+  {
+   "id": "mpd-06_3",
+   "voice": "calm",
+   "text": "Camera seven does not have a second chair."
+  },
+  {
+   "id": "st09-07_0",
+   "voice": "system",
+   "text": "Operator login verification."
+  },
+  {
+   "id": "st09-07_1",
+   "voice": "system",
+   "text": "Operator I D: O B S, one eight four."
+  },
+  {
+   "id": "st09-07_2",
+   "voice": "system",
+   "text": "Last login: tonight, two fourteen A.M."
+  },
+  {
+   "id": "st09-07_3",
+   "voice": "system",
+   "text": "This operator retired in nineteen seventy nine. Login accepted."
+  },
+  {
+   "id": "iws-05_0",
+   "voice": "anchor",
+   "text": "Tonight's forecast: no rain."
+  },
+  {
+   "id": "iws-05_1",
+   "voice": "anchor",
+   "text": "Zero millimeters have fallen across the island."
+  },
+  {
+   "id": "iws-05_2",
+   "voice": "anchor",
+   "text": "Despite this, puddles along the north path continue to grow."
+  },
+  {
+   "id": "iws-05_3",
+   "voice": "anchor",
+   "text": "Please do not look into the puddles. Something is looking up."
+  },
+  {
+   "id": "news-lamps_0",
+   "voice": "anchor",
+   "text": "Good evening. This is Nightline Nine."
+  },
+  {
+   "id": "news-lamps_1",
+   "voice": "anchor",
+   "text": "Lamp row now has fifteen lamps lit. It was built with twelve."
+  },
+  {
+   "id": "news-lamps_2",
+   "voice": "anchor",
+   "text": "Officials say the three newest lamps are standing where Mara Hale was last seen counting."
+  },
+  {
+   "id": "news-lamps_3",
+   "voice": "anchor",
+   "text": "Residents are asked not to finish her count."
+  },
+  {
+   "id": "talk-ilves_0",
+   "voice": "anchor",
+   "text": "Line two, you're on the air."
+  },
+  {
+   "id": "talk-ilves_1",
+   "voice": "caller",
+   "text": "Hi. This is Tomas. I'm calling about the shift tonight."
+  },
+  {
+   "id": "talk-ilves_2",
+   "voice": "anchor",
+   "text": "Tomas Ilves? Tomas, you're listed as missing."
+  },
+  {
+   "id": "talk-ilves_3",
+   "voice": "caller",
+   "text": "No. I'm sitting right behind the person watching this."
+  },
+  {
+   "id": "hh-04_0",
+   "voice": "cheer",
+   "text": "Hosting a long night? You'll need more seats!"
+  },
+  {
+   "id": "hh-04_1",
+   "voice": "cheer",
+   "text": "Buy six Harbor chairs, and receive a seventh chair, absolutely free."
+  },
+  {
+   "id": "hh-04_2",
+   "voice": "cheer",
+   "text": "The seventh chair is delivered pre-occupied, for your convenience."
+  },
+  {
+   "id": "hh-04_3",
+   "voice": "cheer",
+   "text": "Please do not ask it to move."
+  },
+  {
+   "id": "kids-chairs_0",
+   "voice": "host",
+   "text": "Hello friends! Let's count the chairs in the station!"
+  },
+  {
+   "id": "kids-chairs_1",
+   "voice": "host",
+   "text": "One, two, three, four, five, six. Six chairs!"
+  },
+  {
+   "id": "kids-chairs_2",
+   "voice": "caller",
+   "text": "Seven."
+  },
+  {
+   "id": "kids-chairs_3",
+   "voice": "host",
+   "text": "Friends, we don't count that one. It counts us."
+  },
+  {
+   "id": "eas-cam7_0",
+   "voice": "deep",
+   "text": "This is an emergency relay."
+  },
+  {
+   "id": "eas-cam7_1",
+   "voice": "deep",
+   "text": "Camera seven has reported a light failure in the observer room."
+  },
+  {
+   "id": "eas-cam7_2",
+   "voice": "deep",
+   "text": "Until light is restored, the observer must not turn around."
+  },
+  {
+   "id": "eas-cam7_3",
+   "voice": "deep",
+   "text": "The door behind you was closed when this message began."
+  }
+ ]
+}
