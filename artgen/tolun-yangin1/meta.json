@@ -1,0 +1,25 @@
+{
+ "name": "tolun-yangin1",
+ "model": "stabilityai/stable-diffusion-xl-base-1.0",
+ "license": "CreativeML OpenRAIL-M (model); outputs ours",
+ "shots": [
+  {
+   "id": "y01_kul",
+   "prompt": "a young woman's open palms holding a handful of ash and burnt letter pieces",
+   "seed": 8300,
+   "sec": 748.4
+  },
+  {
+   "id": "y02_ruzgar",
+   "prompt": "wind blowing ash from her hands over a city at night, seen from behind",
+   "seed": 8301,
+   "sec": 728.2
+  },
+  {
+   "id": "y03_kivilcim",
+   "prompt": "a single spark falling onto a dry forest, tiny flame starting",
+   "seed": 8302,
+   "sec": 735.8
+  }
+ ]
+}
