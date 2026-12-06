@@ -11,7 +11,7 @@ from PIL import Image
 req = json.load(open(os.environ["ARTGEN_REQ"])); name = req["name"]; out = f"artgen/{name}"; os.makedirs(out, exist_ok=True)
 torch.set_num_threads(os.cpu_count() or 4)
 MODEL = req.get("model", "Lykon/dreamshaper-8")
-if "XL" in MODEL:   # SDXL (ör. RealVisXL) + LCM-LoRA SDXL: CPU'da yavaş ama Kaggle kuyruğundan bağımsız, çok daha gerçekçi
+if "XL" in MODEL.upper():   # SDXL (ör. RealVisXL) + LCM-LoRA SDXL: CPU'da yavaş ama Kaggle kuyruğundan bağımsız, çok daha gerçekçi
     from diffusers import StableDiffusionXLPipeline
     pipe = StableDiffusionXLPipeline.from_pretrained(MODEL, torch_dtype=torch.float32)
     pipe.scheduler = LCMScheduler.from_config(pipe.scheduler.config); pipe.load_lora_weights("latent-consistency/lcm-lora-sdxl"); pipe.fuse_lora()
