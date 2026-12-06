@@ -1,0 +1,64 @@
+{
+ "name": "station09-d06",
+ "lang": "en",
+ "voices": {
+  "bcast": {
+   "ref": "url:https://raw.githubusercontent.com/darkpegasuslord28-cpu/tolun-farm/i2v-cache/i2v/cinema-ep001-vo/ref_bcast.wav",
+   "pitch": 0,
+   "exag": 0.3,
+   "cfg": 0.3
+  }
+ },
+ "lines": [
+  {
+   "id": "p1",
+   "voice": "bcast",
+   "text": "North beach. Zero four twelve."
+  },
+  {
+   "id": "p2",
+   "voice": "bcast",
+   "text": "The lifeguard tower has been closed since the station opened. Occupancy was reported as one."
+  },
+  {
+   "id": "p3",
+   "voice": "bcast",
+   "text": "The operator approached the tower. The occupant did not turn."
+  },
+  {
+   "id": "p4",
+   "voice": "bcast",
+   "text": "The tower was found empty. Occupancy remained at one. The operator's position was recorded inside the tower."
+  },
+  {
+   "id": "p5",
+   "voice": "bcast",
+   "text": "Do not climb the tower to verify. Do not wave to anyone on the beach."
+  },
+  {
+   "id": "q1",
+   "voice": "bcast",
+   "text": "Dune path. Zero two thirty-one."
+  },
+  {
+   "id": "q2",
+   "voice": "bcast",
+   "text": "Two sets of footprints were recorded leading toward the water. One operator was on duty."
+  },
+  {
+   "id": "q3",
+   "voice": "bcast",
+   "text": "The operator followed the second set. The prints were the operator's size."
+  },
+  {
+   "id": "q4",
+   "voice": "bcast",
+   "text": "The prints continued behind the operator. No one was recorded walking."
+  },
+  {
+   "id": "q5",
+   "voice": "bcast",
+   "text": "Do not follow footprints that match your own. Do not look back to count them."
+  }
+ ]
+}
