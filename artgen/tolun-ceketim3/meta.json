@@ -1,0 +1,25 @@
+{
+ "name": "tolun-ceketim3",
+ "model": "stabilityai/stable-diffusion-xl-base-1.0",
+ "license": "CreativeML OpenRAIL-M (model); outputs ours",
+ "shots": [
+  {
+   "id": "c07_veda",
+   "prompt": "a woman with a suitcase walking out of an apartment door, a man's hand reaching but stopping, seen from behind, winter",
+   "seed": 8300,
+   "sec": 329.9
+  },
+  {
+   "id": "c08_dugme",
+   "prompt": "close up of a coat button falling and rolling on a wooden floor, dramatic light",
+   "seed": 8301,
+   "sec": 329.5
+  },
+  {
+   "id": "c09_telefon",
+   "prompt": "a man sitting on the edge of a bed at night holding a phone, blue screen light, room in darkness, seen from behind",
+   "seed": 8302,
+   "sec": 321.8
+  }
+ ]
+}
