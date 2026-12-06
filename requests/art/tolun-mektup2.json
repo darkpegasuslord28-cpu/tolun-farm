@@ -1,0 +1,37 @@
+{
+ "name": "tolun-mektup2",
+ "model": "stabilityai/stable-diffusion-xl-base-1.0",
+ "style": "delicate watercolor and ink illustration, soft bleeding pigments, wet paper texture, muted blue and warm amber palette, cinematic composition, melancholic, nostalgic, faces hidden or turned away, no mouths visible",
+ "negative": "text, letters, writing, logo, watermark, visible mouth, detailed face, childish, chibi, photo, 3d render",
+ "width": 1152,
+ "height": 768,
+ "steps": 8,
+ "cfg": 1.5,
+ "shots": [
+  {
+   "id": "m06_kar",
+   "prompt": "an old man seen from behind, snow on his grey hair and shoulders, standing at a bus stop holding an old letter",
+   "seed": 6105
+  },
+  {
+   "id": "m07_eller",
+   "prompt": "close up of an old woman's trembling hands holding a yellowed envelope, warm lamp light",
+   "seed": 6106
+  },
+  {
+   "id": "m08_ucan",
+   "prompt": "a single letter flying in the wind over the sea at sunset, seagulls",
+   "seed": 6107
+  },
+  {
+   "id": "m09_bank",
+   "prompt": "an old man and an old woman sitting on a seaside bench seen from behind, finally together, sunset over the Bosphorus",
+   "seed": 6108
+  },
+  {
+   "id": "m10_sahne",
+   "prompt": "theatre stage, two silhouettes of a man and a woman singing under a single spotlight, red curtains, haze, glowing TOLUN STUDIO sign above",
+   "seed": 6109
+  }
+ ]
+}
