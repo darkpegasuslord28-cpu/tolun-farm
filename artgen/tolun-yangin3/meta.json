@@ -1,0 +1,25 @@
+{
+ "name": "tolun-yangin3",
+ "model": "stabilityai/stable-diffusion-xl-base-1.0",
+ "license": "CreativeML OpenRAIL-M (model); outputs ours",
+ "shots": [
+  {
+   "id": "y07_iz",
+   "prompt": "a dark burn mark shaped like a smile on a white wall, a woman's hand touching it",
+   "seed": 8306,
+   "sec": 319.9
+  },
+  {
+   "id": "y08_mektup",
+   "prompt": "letters burning in a metal bowl, flames lighting her long hair",
+   "seed": 8307,
+   "sec": 323.5
+  },
+  {
+   "id": "y09_yagmur",
+   "prompt": "rain falling on the burnt forest, small green sprouts, a woman looking up",
+   "seed": 8308,
+   "sec": 315.6
+  }
+ ]
+}
