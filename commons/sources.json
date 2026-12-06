@@ -1,1 +1,44 @@
-{}
+{
+ "a_ferry_in_the_bosphorus_20251015_webm": {
+  "title": "File:A ferry in the Bosphorus 20251015.webm",
+  "query": "Istanbul ferry Bosphorus",
+  "license": "CC BY-SA 4.0",
+  "artist": "Kurmanbek",
+  "url": "https://commons.wikimedia.org/wiki/File%3AA_ferry_in_the_Bosphorus_20251015.webm"
+ },
+ "bosphorus_timelapse_webm": {
+  "title": "File:Bosphorus Timelapse.webm",
+  "query": "Istanbul ferry Bosphorus",
+  "license": "CC BY 3.0",
+  "artist": "Yiğit Karakuş",
+  "url": "https://commons.wikimedia.org/wiki/File%3ABosphorus_Timelapse.webm"
+ },
+ "banc_publique_pneus_recycl_s_fabrication_webm": {
+  "title": "File:Banc publique à pneus recyclés (fabrication).webm",
+  "query": "park bench",
+  "license": "CC BY-SA 4.0",
+  "artist": "4MAPS",
+  "url": "https://commons.wikimedia.org/wiki/File%3ABanc_publique_%C3%A0_pneus_recycl%C3%A9s_%28fabrication%29.webm"
+ },
+ "benches_and_cherry_trees_flooded_tidal_basin_washi": {
+  "title": "File:Benches and Cherry Trees flooded Tidal Basin Washington DC 2024-01-13 09-18-27 1.webm",
+  "query": "park bench",
+  "license": "CC BY 4.0",
+  "artist": "G. Edward Johnson",
+  "url": "https://commons.wikimedia.org/wiki/File%3ABenches_and_Cherry_Trees_flooded_Tidal_Basin_Washington_DC_2024-01-13_09-18-27_1.webm"
+ },
+ "squirrels_at_point_pleasant_park_webm": {
+  "title": "File:Squirrels at Point Pleasant Park.webm",
+  "query": "park bench",
+  "license": "CC BY-SA 4.0",
+  "artist": "DataAdventure",
+  "url": "https://commons.wikimedia.org/wiki/File%3ASquirrels_at_Point_Pleasant_Park.webm"
+ },
+ "new_york_city_by_jennifer_zumdome_webm": {
+  "title": "File:New York City By Jennifer Zumdome.webm",
+  "query": "city bus night",
+  "license": "CC BY-SA 2.0",
+  "artist": "[1]",
+  "url": "https://commons.wikimedia.org/wiki/File%3ANew_York_City_By_Jennifer_Zumdome.webm"
+ }
+}
