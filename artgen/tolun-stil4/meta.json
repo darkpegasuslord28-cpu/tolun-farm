@@ -1,0 +1,37 @@
+{
+ "name": "tolun-stil4",
+ "model": "stabilityai/stable-diffusion-xl-base-1.0",
+ "license": "CreativeML OpenRAIL-M (model); outputs ours",
+ "shots": [
+  {
+   "id": "felt",
+   "prompt": "a lonely person sitting on a bench by the sea at night, face hidden, city lights across the water, melancholic, needle felt wool miniature diorama, soft fuzzy textures",
+   "seed": 5100,
+   "sec": 680.4
+  },
+  {
+   "id": "origami",
+   "prompt": "a lonely person sitting on a bench by the sea at night, face hidden, city lights across the water, melancholic, folded origami paper diorama, paper figure and paper city",
+   "seed": 5101,
+   "sec": 636.3
+  },
+  {
+   "id": "neon_line",
+   "prompt": "a lonely person sitting on a bench by the sea at night, face hidden, city lights across the water, melancholic, single continuous glowing neon line drawing on a dark wall",
+   "seed": 5102,
+   "sec": 636.6
+  },
+  {
+   "id": "engraving",
+   "prompt": "a lonely person sitting on a bench by the sea at night, face hidden, city lights across the water, melancholic, old newspaper engraving, fine crosshatching etching, sepia",
+   "seed": 5103,
+   "sec": 653.2
+  },
+  {
+   "id": "theatre_stage",
+   "prompt": "a lonely person sitting on a bench by the sea at night, face hidden, city lights across the water, melancholic, theatre stage set with painted backdrop, spotlight, wooden floor, curtains",
+   "seed": 5104,
+   "sec": 650.3
+  }
+ ]
+}
