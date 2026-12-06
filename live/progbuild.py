@@ -139,7 +139,7 @@ def build(P):
     fc.append("[tones][body_a]concat=n=2:v=0:a=1[a]")
     out = os.path.join(LIBD, "programs", pid + ".mp4")
     r = subprocess.run(["ffmpeg", "-loglevel", "error", "-y", *args, "-filter_complex", ";".join(fc), "-map", "[v]", "-map", "[a]", "-t", f"{TT:.2f}",
-                        "-c:v", "libx264", "-preset", "medium", "-crf", "26", "-c:a", "aac", "-b:a", "128k", out], capture_output=True, text=True)
+                        "-c:v", "libx264", "-preset", "medium", "-crf", "26", "-maxrate", "5M", "-bufsize", "10M", "-c:a", "aac", "-b:a", "128k", out], capture_output=True, text=True)
     if r.returncode: print("HATA", pid, r.stderr[-600:]); return None
     return {"id": pid, "path": f"programs/{pid}.mp4", "dur": round(TT, 2), "title": P["brand"], "style": P["style"], "hook": P.get("hook") or P["lines"][-1][1]}
 
