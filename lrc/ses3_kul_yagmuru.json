@@ -1,0 +1,728 @@
+{
+ "words": [
+  [
+   "ben",
+   24.9,
+   26.3
+  ],
+  [
+   "bu",
+   26.3,
+   26.5
+  ],
+  [
+   "şehrin",
+   26.5,
+   27.08
+  ],
+  [
+   "küllerinden",
+   27.08,
+   28.0
+  ],
+  [
+   "yoğrulmuş",
+   28.0,
+   28.82
+  ],
+  [
+   "bir",
+   28.82,
+   29.1
+  ],
+  [
+   "çocuktum",
+   29.1,
+   29.86
+  ],
+  [
+   "annemin",
+   31.0,
+   32.56
+  ],
+  [
+   "duası",
+   32.56,
+   33.16
+  ],
+  [
+   "sırtımda",
+   33.16,
+   35.12
+  ],
+  [
+   "dikişleri",
+   35.12,
+   37.4
+  ],
+  [
+   "patlarken",
+   37.4,
+   38.16
+  ],
+  [
+   "sustum",
+   38.16,
+   38.9
+  ],
+  [
+   "çünkü",
+   39.78,
+   41.86
+  ],
+  [
+   "susmak",
+   41.86,
+   42.4
+  ],
+  [
+   "da",
+   42.4,
+   42.7
+  ],
+  [
+   "bir",
+   42.7,
+   42.86
+  ],
+  [
+   "sözdür",
+   42.86,
+   43.54
+  ],
+  [
+   "gölgem",
+   48.0,
+   48.68
+  ],
+  [
+   "bile",
+   48.68,
+   48.96
+  ],
+  [
+   "yoruldu",
+   48.96,
+   49.82
+  ],
+  [
+   "peşimden",
+   49.82,
+   50.5
+  ],
+  [
+   "gelmekten",
+   50.5,
+   51.42
+  ],
+  [
+   "aynalar",
+   51.42,
+   54.58
+  ],
+  [
+   "tanımıyor",
+   54.58,
+   55.26
+  ],
+  [
+   "artık",
+   55.26,
+   55.72
+  ],
+  [
+   "bu",
+   55.72,
+   55.94
+  ],
+  [
+   "çatlak",
+   55.94,
+   56.44
+  ],
+  [
+   "yüzü",
+   56.44,
+   57.08
+  ],
+  [
+   "her",
+   60.0,
+   60.2
+  ],
+  [
+   "sabah",
+   60.2,
+   60.62
+  ],
+  [
+   "yeniden",
+   60.62,
+   61.22
+  ],
+  [
+   "doyum",
+   61.22,
+   61.64
+  ],
+  [
+   "enkazından",
+   61.64,
+   62.44
+  ],
+  [
+   "ve",
+   62.44,
+   62.72
+  ],
+  [
+   "her",
+   62.72,
+   63.0
+  ],
+  [
+   "gece",
+   63.0,
+   63.26
+  ],
+  [
+   "gömüyorum",
+   63.26,
+   63.98
+  ],
+  [
+   "kendimi",
+   63.98,
+   65.36
+  ],
+  [
+   "kendi",
+   65.36,
+   66.58
+  ],
+  [
+   "içime",
+   66.58,
+   67.28
+  ],
+  [
+   "kül",
+   67.28,
+   67.96
+  ],
+  [
+   "yağmuru",
+   67.96,
+   68.82
+  ],
+  [
+   "yağrı",
+   68.82,
+   69.6
+  ],
+  [
+   "üstüme",
+   69.6,
+   70.3
+  ],
+  [
+   "islanmam",
+   70.3,
+   71.54
+  ],
+  [
+   "yangınam",
+   71.82,
+   74.48
+  ],
+  [
+   "içimde",
+   74.48,
+   75.14
+  ],
+  [
+   "kimseyi",
+   75.14,
+   75.88
+  ],
+  [
+   "anlatmam",
+   75.88,
+   77.28
+  ],
+  [
+   "kalbime",
+   78.0,
+   78.82
+  ],
+  [
+   "bir",
+   78.82,
+   79.04
+  ],
+  [
+   "mum",
+   79.04,
+   79.28
+  ],
+  [
+   "gibi",
+   79.28,
+   79.78
+  ],
+  [
+   "gerittim",
+   79.78,
+   81.52
+  ],
+  [
+   "yollarda",
+   81.52,
+   82.62
+  ],
+  [
+   "ışık",
+   83.62,
+   84.52
+  ],
+  [
+   "oldum",
+   84.52,
+   85.12
+  ],
+  [
+   "karanlıkta",
+   85.12,
+   86.22
+  ],
+  [
+   "ama",
+   86.22,
+   86.52
+  ],
+  [
+   "ben",
+   86.52,
+   86.88
+  ],
+  [
+   "aydınlanmam",
+   86.88,
+   88.44
+  ],
+  [
+   "kum",
+   89.62,
+   90.56
+  ],
+  [
+   "saatinde",
+   90.56,
+   91.52
+  ],
+  [
+   "bir",
+   91.52,
+   91.88
+  ],
+  [
+   "erittim",
+   91.88,
+   92.76
+  ],
+  [
+   "yollarda",
+   92.76,
+   93.68
+  ],
+  [
+   "ama",
+   95.28,
+   96.68
+  ],
+  [
+   "ben",
+   96.68,
+   97.06
+  ],
+  [
+   "aydınlanmam",
+   97.06,
+   98.52
+  ],
+  [
+   "kum",
+   100.34,
+   101.74
+  ],
+  [
+   "saatinde",
+   101.74,
+   102.56
+  ],
+  [
+   "boğulan",
+   102.56,
+   103.44
+  ],
+  [
+   "bir",
+   103.44,
+   103.7
+  ],
+  [
+   "kelectim",
+   103.7,
+   105.04
+  ],
+  [
+   "düşlerimi",
+   106.74,
+   108.14
+  ],
+  [
+   "rehin",
+   108.14,
+   108.92
+  ],
+  [
+   "bıraktım",
+   108.92,
+   109.82
+  ],
+  [
+   "yarına",
+   109.82,
+   110.38
+  ],
+  [
+   "bir",
+   112.62,
+   113.14
+  ],
+  [
+   "kalem",
+   113.14,
+   113.66
+  ],
+  [
+   "bir",
+   113.66,
+   114.28
+  ],
+  [
+   "kağıt",
+   114.28,
+   115.06
+  ],
+  [
+   "bir",
+   115.06,
+   115.36
+  ],
+  [
+   "de",
+   115.36,
+   115.72
+  ],
+  [
+   "bu",
+   115.72,
+   116.08
+  ],
+  [
+   "kör",
+   116.08,
+   116.42
+  ],
+  [
+   "gece",
+   116.42,
+   116.86
+  ],
+  [
+   "söyle",
+   117.34,
+   117.86
+  ],
+  [
+   "bana",
+   117.86,
+   118.38
+  ],
+  [
+   "hangi",
+   118.38,
+   119.58
+  ],
+  [
+   "ara",
+   119.58,
+   119.82
+  ],
+  [
+   "ilişir",
+   119.82,
+   120.42
+  ],
+  [
+   "sessizce",
+   120.42,
+   122.06
+  ],
+  [
+   "kül",
+   136.46,
+   137.86
+  ],
+  [
+   "yağmuru",
+   137.86,
+   138.86
+  ],
+  [
+   "yağrı",
+   138.86,
+   139.64
+  ],
+  [
+   "üstüme",
+   139.64,
+   140.22
+  ],
+  [
+   "islanmam",
+   140.22,
+   141.94
+  ],
+  [
+   "yangınam",
+   141.94,
+   144.12
+  ],
+  [
+   "içimde",
+   144.12,
+   145.36
+  ],
+  [
+   "kimseyi",
+   145.36,
+   146.22
+  ],
+  [
+   "anlatmam",
+   146.22,
+   147.2
+  ],
+  [
+   "kalbime",
+   148.2,
+   149.24
+  ],
+  [
+   "bir",
+   149.24,
+   149.56
+  ],
+  [
+   "mum",
+   149.56,
+   149.88
+  ],
+  [
+   "gibi",
+   149.88,
+   150.36
+  ],
+  [
+   "gerittim",
+   150.36,
+   151.46
+  ],
+  [
+   "yollarda",
+   151.46,
+   152.64
+  ],
+  [
+   "ışık",
+   153.2,
+   154.32
+  ],
+  [
+   "oldum",
+   154.32,
+   154.94
+  ],
+  [
+   "karanlıkta",
+   154.94,
+   156.02
+  ],
+  [
+   "ama",
+   156.02,
+   156.32
+  ],
+  [
+   "ben",
+   156.32,
+   156.64
+  ],
+  [
+   "aydınlanmam",
+   156.64,
+   157.66
+  ],
+  [
+   "altyazı",
+   178.58,
+   179.98
+  ],
+  [
+   "m",
+   179.98,
+   179.98
+  ],
+  [
+   "k",
+   179.98,
+   179.98
+  ]
+ ],
+ "lines": [
+  {
+   "line": "Ben bu şehrin küllerinden yoğrulmuş bir çocuktum",
+   "start": 24.9,
+   "end": 29.86,
+   "score": 1.0
+  },
+  {
+   "line": "annemin duası sırtımda, cebimde bir avuç umut",
+   "start": 31.0,
+   "end": 41.86,
+   "score": 0.63
+  },
+  {
+   "line": "zaman denen terzi biçti ömrümü dar beden",
+   "start": 89.62,
+   "end": 97.06,
+   "score": 0.42
+  },
+  {
+   "line": "dikişleri patlarken sustum, çünkü susmak da bir sözdür",
+   "start": 103.44,
+   "end": 113.66,
+   "score": 0.41
+  },
+  {
+   "line": "gölgem bile yoruldu peşimden gelmekten",
+   "start": 150.36,
+   "end": 156.02,
+   "score": 0.39
+  },
+  {
+   "line": "aynalar tanımıyor artık bu çatlak yüzü",
+   "start": 156.64,
+   "end": 179.98,
+   "score": 0.39
+  },
+  {
+   "line": "her sabah yeniden doğuyorum enkazımdan",
+   "start": null,
+   "end": null,
+   "score": 0
+  },
+  {
+   "line": "ve her gece gömüyorum kendimi kendi içime",
+   "start": null,
+   "end": null,
+   "score": 0
+  },
+  {
+   "line": "KÜL YAĞMURU YAĞAR ÜSTÜME, ISLANMAM",
+   "start": null,
+   "end": null,
+   "score": 0
+  },
+  {
+   "line": "yangınım içimde, kimseye anlatmam",
+   "start": null,
+   "end": null,
+   "score": 0
+  },
+  {
+   "line": "kalbimi bir mum gibi erittim yollarda",
+   "start": null,
+   "end": null,
+   "score": 0
+  },
+  {
+   "line": "ışık oldum karanlıkta, ama ben aydınlanmam",
+   "start": null,
+   "end": null,
+   "score": 0
+  },
+  {
+   "line": "Kum saatinde boğulan bir kelebektim",
+   "start": null,
+   "end": null,
+   "score": 0
+  },
+  {
+   "line": "kanadımda yazılı kaderim, okuyamadım",
+   "start": null,
+   "end": null,
+   "score": 0
+  },
+  {
+   "line": "düşlerimi rehin bıraktım yarına",
+   "start": null,
+   "end": null,
+   "score": 0
+  },
+  {
+   "line": "yarın geldi, borcumu soran bile olmadı",
+   "start": null,
+   "end": null,
+   "score": 0
+  },
+  {
+   "line": "bir kalem, bir kâğıt, bir de bu kör gece",
+   "start": null,
+   "end": null,
+   "score": 0
+  },
+  {
+   "line": "söyle bana, hangi yara iyileşir sessizce",
+   "start": null,
+   "end": null,
+   "score": 0
+  },
+  {
+   "line": "KÜL YAĞMURU YAĞAR ÜSTÜME, ISLANMAM",
+   "start": null,
+   "end": null,
+   "score": 0
+  },
+  {
+   "line": "yangınım içimde, kimseye anlatmam",
+   "start": null,
+   "end": null,
+   "score": 0
+  },
+  {
+   "line": "kalbimi bir mum gibi erittim yollarda",
+   "start": null,
+   "end": null,
+   "score": 0
+  },
+  {
+   "line": "ışık oldum karanlıkta, ama ben aydınlanmam",
+   "start": null,
+   "end": null,
+   "score": 0
+  }
+ ]
+}
