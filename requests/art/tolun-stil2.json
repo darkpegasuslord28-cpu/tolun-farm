@@ -1,0 +1,37 @@
+{
+ "name": "tolun-stil2",
+ "model": "stabilityai/stable-diffusion-xl-base-1.0",
+ "style": "",
+ "negative": "text, letters, logo, watermark, visible mouth, detailed face, childish, chibi",
+ "width": 1152,
+ "height": 768,
+ "steps": 8,
+ "cfg": 1.5,
+ "shots": [
+  {
+   "id": "paper_collage",
+   "prompt": "a lonely person sitting on a bench by the sea at night, face hidden, city lights across the water, melancholic, layered cut paper collage, torn paper edges, craft texture",
+   "seed": 5100
+  },
+  {
+   "id": "linocut",
+   "prompt": "a lonely person sitting on a bench by the sea at night, face hidden, city lights across the water, melancholic, linocut print, carved block print, two-tone ink, rough edges",
+   "seed": 5101
+  },
+  {
+   "id": "chalk",
+   "prompt": "a lonely person sitting on a bench by the sea at night, face hidden, city lights across the water, melancholic, white and colored chalk drawing on a dark blackboard",
+   "seed": 5102
+  },
+  {
+   "id": "pastel",
+   "prompt": "a lonely person sitting on a bench by the sea at night, face hidden, city lights across the water, melancholic, soft oil pastel drawing, grainy crayon texture, dreamy",
+   "seed": 5103
+  },
+  {
+   "id": "risograph",
+   "prompt": "a lonely person sitting on a bench by the sea at night, face hidden, city lights across the water, melancholic, risograph print, grainy two-color pink and teal halftone",
+   "seed": 5104
+  }
+ ]
+}

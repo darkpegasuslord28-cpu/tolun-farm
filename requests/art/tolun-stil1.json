@@ -1,0 +1,37 @@
+{
+ "name": "tolun-stil1",
+ "model": "stabilityai/stable-diffusion-xl-base-1.0",
+ "style": "",
+ "negative": "text, letters, logo, watermark, visible mouth, detailed face, childish, chibi",
+ "width": 1152,
+ "height": 768,
+ "steps": 8,
+ "cfg": 1.5,
+ "shots": [
+  {
+   "id": "ink_doodle",
+   "prompt": "a lonely person sitting on a bench by the sea at night, face hidden, city lights across the water, melancholic, mixed media ink doodle drawing, thick black ink lines on paper",
+   "seed": 5100
+  },
+  {
+   "id": "graphic_novel",
+   "prompt": "a lonely person sitting on a bench by the sea at night, face hidden, city lights across the water, melancholic, moody graphic novel illustration, bold ink and color",
+   "seed": 5101
+  },
+  {
+   "id": "charcoal",
+   "prompt": "a lonely person sitting on a bench by the sea at night, face hidden, city lights across the water, melancholic, expressive charcoal pencil drawing, smudged graphite, paper texture",
+   "seed": 5102
+  },
+  {
+   "id": "watercolor",
+   "prompt": "a lonely person sitting on a bench by the sea at night, face hidden, city lights across the water, melancholic, soft watercolor painting, bleeding pigments, wet paper texture",
+   "seed": 5103
+  },
+  {
+   "id": "oil_paint",
+   "prompt": "a lonely person sitting on a bench by the sea at night, face hidden, city lights across the water, melancholic, impressionist oil painting, thick visible brush strokes",
+   "seed": 5104
+  }
+ ]
+}
