@@ -19,7 +19,7 @@ for q in [x.strip() for x in os.environ["COMMONS_Q"].split(";") if x.strip()]:
         cid = re.sub(r"[^a-z0-9]+", "_", p["title"].lower())[5:55].strip("_")
         if cid in src: continue
         try:
-            urllib.request.urlretrieve(urllib.request.Request(ii["url"], headers=UA).full_url, "/tmp/v")
+            open("/tmp/v", "wb").write(urllib.request.urlopen(urllib.request.Request(ii["url"], headers=UA), timeout=300).read())
         except Exception as e: print("indirme", e); continue
         d = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", "/tmp/v"], capture_output=True, text=True).stdout or 0)
         if d < 6: continue
