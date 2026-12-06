@@ -1,0 +1,25 @@
+{
+ "name": "tolun-yangin4",
+ "model": "stabilityai/stable-diffusion-xl-base-1.0",
+ "license": "CreativeML OpenRAIL-M (model); outputs ours",
+ "shots": [
+  {
+   "id": "y10_kalp",
+   "prompt": "a glowing heart-shaped ember in the ashes held gently in two hands",
+   "seed": 8309,
+   "sec": 316.9
+  },
+  {
+   "id": "y11_sahne",
+   "prompt": "a woman with long hair singing on a dark stage under a red spotlight, smoke around, seen from the side, hair covering her face",
+   "seed": 8310,
+   "sec": 318.0
+  },
+  {
+   "id": "y12_yol",
+   "prompt": "a woman walking away down a road between burnt trees toward sunrise",
+   "seed": 8311,
+   "sec": 323.7
+  }
+ ]
+}
