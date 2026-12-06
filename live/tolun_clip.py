@@ -65,7 +65,7 @@ def text_layer(lines_txt, fonts, ys, glow=True):
 ly_cache = {}
 def lyric(i):
     if i not in ly_cache:
-        y = H * (0.80 if W < H else 0.84)
+        y = H * (0.66 if W < H else 0.84)  # IG/Reels alt arayüz alanından uzak
         ly_cache[i] = text_layer([lines[i]['line']], [fl], [y])
     return ly_cache[i]
 artists = plan['artists']
@@ -73,7 +73,7 @@ card = text_layer(['SIRADAKİ SES', artists, plan['title']],
                   [ImageFont.truetype(FA, int(fsz * 0.7)), ImageFont.truetype(FS + 'CrimsonText-Bold.ttf', int(fsz * 1.5)), ImageFont.truetype(FS + 'CrimsonText-Italic.ttf', int(fsz * 1.1))],
                   [H * 0.36, H * 0.42, H * 0.52])
 brand = text_layer(['TOLUN STUDIO'], [ImageFont.truetype(FA, int(fsz * 1.6))], [H * 0.42])
-bug = text_layer(['TOLUN STUDIO'], [ImageFont.truetype(FA, int(fsz * 0.55))], [H * 0.035])
+bug = text_layer(['TOLUN STUDIO'], [ImageFont.truetype(FA, int(fsz * 0.55))], [H * (0.15 if W < H else 0.035)])
 T = PREV or dur
 t0 = 0 if not PREV else max(0, first - 3)
 p = subprocess.Popen(['ffmpeg', '-y', '-v', 'error', '-f', 'rawvideo', '-pix_fmt', 'bgr24', '-s', f'{W}x{H}', '-r', str(FPS), '-i', '-', '-ss', str(t0), '-t', str(T), '-i', AU,
