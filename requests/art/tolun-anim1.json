@@ -1,13 +1,13 @@
 {
  "name": "tolun-anim1",
- "model": "Lykon/dreamshaper-8",
- "style": "moody graphic novel illustration, painterly 2D animation background art, cinematic lighting, muted colors with warm amber and cold blue, rain atmosphere, lofi aesthetic, highly detailed, beautiful composition",
- "negative": "visible mouth, detailed face, photo, photorealistic, text, letters, logo, watermark, childish, chibi, deformed hands, extra fingers, blurry",
- "width": 912, "height": 512, "steps": 6, "cfg": 1.5,
+ "model": "stabilityai/stable-diffusion-xl-base-1.0",
+ "style": "moody graphic novel illustration, cinematic animated music video still, painterly ink and color, rich atmospheric lighting, rain, melancholic, Istanbul at night, detailed background, adult mood, high quality",
+ "negative": "photo, photorealistic, 3d render, childish, chibi, cute, kawaii, visible mouth, visible face, text, letters, logo, watermark, deformed hands, extra fingers",
+ "width": 1344, "height": 768, "steps": 8, "cfg": 1.5,
  "shots": [
-  {"id": "k_rooftop", "prompt": "a tired young man in a dark hoodie seen from behind sitting on the edge of an Istanbul rooftop at night, cigarette smoke, city lights and minarets far away, light rain", "seed": 3101},
-  {"id": "k_bus", "prompt": "a tired young man in a dark hoodie with hood up leaning his head against a rainy night bus window, face in shadow, city lights blurred outside, warm interior light", "seed": 3102},
-  {"id": "k_stage", "prompt": "a young man in a dark hoodie with hood up playing electric guitar alone on a small dark stage, face hidden in shadow, single amber spotlight, haze, silhouettes of crowd", "seed": 3103},
-  {"id": "k_shore", "prompt": "a lonely young man in a dark hoodie seen from behind standing on the Bosphorus shore at dawn, seagulls, ferry in the fog, cold blue light", "seed": 3104}
+  {"id": "kemal_roof", "prompt": "a tired young man in a dark hooded leather jacket sitting alone on an Istanbul rooftop at night, seen from behind, hood up, cigarette smoke rising, city lights and Bosphorus bridge far away, rain", "seed": 3101},
+  {"id": "kemal_bus", "prompt": "a tired young man with hood up leaning his head on a rainy night bus window, face hidden in shadow, blurred orange street lights outside, lonely", "seed": 3102},
+  {"id": "kemal_stage", "prompt": "a young rock singer with hood up and face in deep shadow singing into a microphone stand on a small smoky stage, amber and red spotlights, electric guitar, crowd silhouettes with phone lights", "seed": 3103},
+  {"id": "kemal_street", "prompt": "a lonely young man with hood up walking away down a wet narrow Istanbul street at night, seen from behind, neon reflections in puddles, old buildings", "seed": 3104}
  ]
 }
