@@ -1,0 +1,18 @@
+{
+ "name": "tr-ses3-1",
+ "lang": "tr",
+ "tracks": [
+  {
+   "id": "ses3_kul_yagmuru",
+   "title": "Kül Yağmuru",
+   "caption": "dark melancholic Turkish rap, deep gravelly world-weary male rap voice, slow heavy storytelling flow with dramatic pauses, sad melodic sung hook with light autotune, piano and violin loop, boom bap drums, deep 808, starts quiet and intimate, builds to an intense emotional chorus",
+   "bpm": 84,
+   "keyscale": "C minor",
+   "lyrics": "[Intro - piano]\n\n[Verse - low energy, spoken word]\nBen bu şehrin küllerinden yoğrulmuş bir çocuktum\nannemin duası sırtımda, cebimde bir avuç umut\nzaman denen terzi biçti ömrümü dar beden\ndikişleri patlarken sustum, çünkü susmak da bir sözdür\ngölgem bile yoruldu peşimden gelmekten\naynalar tanımıyor artık bu çatlak yüzü\nher sabah yeniden doğuyorum enkazımdan\nve her gece gömüyorum kendimi kendi içime\n\n[Chorus - building energy, harmonies]\nKÜL YAĞMURU YAĞAR ÜSTÜME, ISLANMAM\nyangınım içimde, kimseye anlatmam\nkalbimi bir mum gibi erittim yollarda\nışık oldum karanlıkta, ama ben aydınlanmam\n\n[Verse - low energy, spoken word]\nKum saatinde boğulan bir kelebektim\nkanadımda yazılı kaderim, okuyamadım\ndüşlerimi rehin bıraktım yarına\nyarın geldi, borcumu soran bile olmadı\nbir kalem, bir kâğıt, bir de bu kör gece\nsöyle bana, hangi yara iyileşir sessizce\n\n[Chorus - building energy, harmonies]\nKÜL YAĞMURU YAĞAR ÜSTÜME, ISLANMAM\nyangınım içimde, kimseye anlatmam\nkalbimi bir mum gibi erittim yollarda\nışık oldum karanlıkta, ama ben aydınlanmam\n\n[Outro - Fade Out]",
+   "duration": 180,
+   "steps": 12,
+   "lang": "tr",
+   "seed": 42
+  }
+ ]
+}

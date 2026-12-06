@@ -15,7 +15,8 @@ llm = LLMHandler()                                                   # başlatı
 for tr in R["tracks"]:
     t1 = time.time()
     p = GenerationParams(caption=tr["caption"], lyrics=tr.get("lyrics", "[Instrumental]"), instrumental=not tr.get("lyrics"), duration=float(tr.get("duration", 60)), bpm=tr.get("bpm"),
-                         keyscale=tr.get("keyscale", ""), inference_steps=int(tr.get("steps", 8)), seed=int(tr.get("seed", 42)), thinking=False)
+                         keyscale=tr.get("keyscale", ""), inference_steps=int(tr.get("steps", 8)), seed=int(tr.get("seed", 42)), thinking=False,
+                         vocal_language=tr.get("lang", R.get("lang", "unknown")), reference_audio=tr.get("ref") or None)
     res = generate_music(dit, llm, p, GenerationConfig(batch_size=1, audio_format="wav"), save_dir=out)
     if not res.success: print("HATA", tr["id"], res.error); continue
     src = res.audios[0]["path"]; dst = os.path.join(out, tr["id"] + ".ogg")

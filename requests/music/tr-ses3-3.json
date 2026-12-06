@@ -1,0 +1,18 @@
+{
+ "name": "tr-ses3-3",
+ "lang": "tr",
+ "tracks": [
+  {
+   "id": "ses3_kirik_saat",
+   "title": "Kırık Saat",
+   "caption": "Turkish alternative rock, raspy smoky male vocal with anger and sorrow, quiet tense verses, explosive shouted anthemic chorus, crunchy distorted guitars, driving drums, cathartic",
+   "bpm": 112,
+   "keyscale": "D minor",
+   "lyrics": "[Intro - piano]\n\n[Verse - low energy, raspy vocal]\nDuvardaki saat durmuş üçü çeyrek geçe\no gün bu gündür ne akrep döndü ne yelkovan\nsen kapıyı çektin, zaman sende kaldı\nbana bir oda, bir de geçmeyen bir an\n\n[Verse - low energy, raspy vocal]\nSokak lambaları bile utanıyor yanmaya\ngölgeme basıp geçiyor kalabalıklar\nben bir şarkının yarım kalmış nakaratıyım\nkimse bilmez, kimse sormaz, kimse duymaz\n\n[Chorus - explosive, anthemic]\nKIRIK SAAT GİBİYİM\niki kere doğru, gerisi yalan\nyıkılmış bir köprü gibiyim\nne giden geçebilir ne de kalan\n\n[Bridge - aggressive]\nBağır, bağır, duvarlar duysun\nbu sessizlik beni yiyip bitirdi\n\n[Chorus - explosive, anthemic]\nKIRIK SAAT GİBİYİM\niki kere doğru, gerisi yalan\nyıkılmış bir köprü gibiyim\nne giden geçebilir ne de kalan\n\n[Outro - Fade Out]",
+   "duration": 180,
+   "steps": 12,
+   "lang": "tr",
+   "seed": 42
+  }
+ ]
+}

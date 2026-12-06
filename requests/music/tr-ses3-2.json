@@ -1,0 +1,18 @@
+{
+ "name": "tr-ses3-2",
+ "lang": "tr",
+ "tracks": [
+  {
+   "id": "ses3_ceketim",
+   "title": "Ceketimde Kışın Kokusu",
+   "caption": "heart-wrenching Turkish ballad, warm husky deep male voice like an old storyteller, trembling breathy whispered verses, crying powerful belted chorus with vibrato, piano and cello, then full strings, intimate start, explosive emotional climax, soft fading end",
+   "bpm": 70,
+   "keyscale": "B minor",
+   "lyrics": "[Intro - piano]\n\n[Verse - whispered, melancholic]\nCeketimde hâlâ kışın kokusu\nsen gittiğin gün asılı kaldı askıda\ndüğmeleri koptu birer birer\ntıpkı söz verip tutamadığımız yıllar gibi\n\n[Pre-Chorus - building energy]\nBir çay demledim iki bardağa\nbiri soğudu, biri ben oldum\n\n[Chorus - powerful belting]\nSENSİZLİĞİ GİYDİM ÜSTÜME, DAR GELDİ\nömrümün kışında açan son çiçektin\ngözlerimde bir deniz var adını taşıyan\ndalgası sen, kıyısı ben, boğulan ben\n\n[Verse - whispered, melancholic]\nTakvimden yaprak değil, ömür kopardım\nher pazartesi biraz daha eksildim\nbir gün dönersen kapıyı çalma\nanahtar hâlâ paspasın altında, kalbim gibi\n\n[Chorus - powerful belting]\nSENSİZLİĞİ GİYDİM ÜSTÜME, DAR GELDİ\nömrümün kışında açan son çiçektin\ngözlerimde bir deniz var adını taşıyan\ndalgası sen, kıyısı ben, boğulan ben\n\n[Outro - Fade Out]",
+   "duration": 180,
+   "steps": 12,
+   "lang": "tr",
+   "seed": 42
+  }
+ ]
+}

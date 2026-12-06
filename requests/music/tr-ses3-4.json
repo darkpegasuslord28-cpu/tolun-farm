@@ -1,0 +1,18 @@
+{
+ "name": "tr-ses3-4",
+ "lang": "tr",
+ "tracks": [
+  {
+   "id": "ses3_yangin_yeri",
+   "title": "Yangın Yeri",
+   "caption": "dramatic Turkish pop ballad, deep warm husky female alto voice with emotional storytelling, Turkish arabesque melisma ornaments, soft breathy verses, powerful soaring belted chorus with vibrato, piano, orchestral strings, epic drums, cinematic heartbreak",
+   "bpm": 82,
+   "keyscale": "F minor",
+   "lyrics": "[Intro - piano]\n\n[Verse - breathy, melancholic]\nAvuçlarımda bir avuç kül kaldı\nadını yazdığım bütün mektuplardan\nrüzgâr soruyor nereye savurayım\nbilmiyorum, sen yoksan her yer aynı\n\n[Pre-Chorus - building energy]\nSen bir kıvılcımdın, ben kuru bir orman\n\n[Chorus - powerful belting]\nYANGIN YERİ ŞİMDİ BU KALP\nduman tütüyor hâlâ içimde\ngülüşün kaldı kara bir iz gibi\nyüreğimin en beyaz yerinde\n\n[Verse - breathy, melancholic]\nAynalar kırık, yüzüm eksik\nkendimi topluyorum parça parça\nben seni sevdim ya, o yetti\nyanmak da bir sevmek biçimi aslında\n\n[Chorus - powerful belting]\nYANGIN YERİ ŞİMDİ BU KALP\nduman tütüyor hâlâ içimde\ngülüşün kaldı kara bir iz gibi\nyüreğimin en beyaz yerinde\n\n[Outro - Fade Out]",
+   "duration": 180,
+   "steps": 12,
+   "lang": "tr",
+   "seed": 42
+  }
+ ]
+}
