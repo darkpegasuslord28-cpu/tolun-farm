@@ -1,0 +1,13 @@
+{
+ "id": "ses_gece_ucte",
+ "title": "Gece Üçte",
+ "caption": "Turkish melodic trap rap, young male vocal with light autotune, sad melodic sung hook, rap verses with flow, dark 808 bass, hi-hat rolls, piano loop, emotional street rap, viral Turkish rap 2020s",
+ "bpm": 140,
+ "keyscale": "F# minor",
+ "lyrics": "[chorus]\nGece üçte yine sen aklımda\nsigaram bitti, sen bitmedin\nbüyüdük aynı mahallede\nsen yükseldin, ben düşmedim\n[verse]\nAnnemin duası cebimde\nbabamın sesi kulağımda\nyedi yaşında hayal kurdum\nşimdi o hayal bu satırda\nmahallede top oynardık\nşimdi herkes kendi yolunda\nkimisi içeride, kimisi gurbette\nben burdayım, yazıyorum hâlâ\n[chorus]\nGece üçte yine sen aklımda\nsigaram bitti, sen bitmedin\nbüyüdük aynı mahallede\nsen yükseldin, ben düşmedim\n[verse]\nParayla mutlu olmuyormuş\nbunu da öğrendim en sonunda\nbir tek sen vardın beni bilen\nsen de kaldın eski bir fotoğrafta",
+ "duration": 170,
+ "steps": 8,
+ "gen_seconds": 810,
+ "model": "ACE-Step 1.5 turbo (MIT)",
+ "credit": "Music generated with ACE-Step 1.5 (MIT License)"
+}

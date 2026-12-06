@@ -1,0 +1,13 @@
+{
+ "id": "ses_sokak_lambasi",
+ "title": "Sokak Lambası",
+ "caption": "Turkish emotional rap ballad, raspy deep male rap vocal with sung autotune chorus, slow trap beat, guitar loop, heavy 808, nostalgic and gritty, late night mood",
+ "bpm": 130,
+ "keyscale": "B minor",
+ "lyrics": "[verse]\nSokak lambası yanıp sönüyor\nyirmi yıldır kimse tamir etmedi\nben de öyleyim abi\nbozuk ama hâlâ yanıyor içim\nçocukluk arkadaşım gitti\nbir gece, bir yanlış yüzünden\nmezarına çiçek götürdüm\nkarışık bir şarkı söyledim içimden\n[chorus]\nYan yan yan sokak lambası\nbu mahalle bizim hikâyemiz\nkimse bilmez kaç gece yandık\nkimse bilmez ne verdik\n[verse]\nŞimdi sahnedeyim bak\nışıklar gözümü alıyor\nama hâlâ o köşedeyim aslında\nlamba yanıp sönüyor\n[chorus]\nYan yan yan sokak lambası\nbu mahalle bizim hikâyemiz\nkimse bilmez kaç gece yandık\nkimse bilmez ne verdik",
+ "duration": 170,
+ "steps": 8,
+ "gen_seconds": 812,
+ "model": "ACE-Step 1.5 turbo (MIT)",
+ "credit": "Music generated with ACE-Step 1.5 (MIT License)"
+}
