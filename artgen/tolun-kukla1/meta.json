@@ -1,0 +1,43 @@
+{
+ "name": "tolun-kukla1",
+ "model": "Lykon/dreamshaper-8",
+ "license": "CreativeML OpenRAIL-M (model); outputs ours",
+ "shots": [
+  {
+   "id": "p_sit",
+   "prompt": "the character sitting hunched with hands in pockets, side view",
+   "seed": 4401,
+   "sec": 137.1
+  },
+  {
+   "id": "p_stand",
+   "prompt": "the character standing still, head down, side view",
+   "seed": 4401,
+   "sec": 137.0
+  },
+  {
+   "id": "p_walk1",
+   "prompt": "the character walking, left leg forward, side view, mid stride",
+   "seed": 4401,
+   "sec": 136.6
+  },
+  {
+   "id": "p_walk2",
+   "prompt": "the character walking, right leg forward, side view, mid stride",
+   "seed": 4401,
+   "sec": 136.0
+  },
+  {
+   "id": "p_smoke",
+   "prompt": "the character standing holding a cigarette, side view, small smoke",
+   "seed": 4401,
+   "sec": 136.6
+  },
+  {
+   "id": "p_look",
+   "prompt": "the character standing looking up at the sky, side view",
+   "seed": 4401,
+   "sec": 137.7
+  }
+ ]
+}
