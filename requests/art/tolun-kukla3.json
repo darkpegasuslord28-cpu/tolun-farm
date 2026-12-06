@@ -1,0 +1,27 @@
+{
+ "name": "tolun-kukla3",
+ "model": "Lykon/dreamshaper-8",
+ "style": "single small hand-drawn ink character, mixed media doodle style, thick black ink outline, old mother wearing a headscarf and a cardigan, face hidden, kind posture, no mouth, full body, centered, isolated on plain pure white background, sad melancholic mood, consistent character design",
+ "negative": "background scenery, text, logo, watermark, cute chibi, big eyes, visible mouth, smiling, colorful, multiple characters, cropped",
+ "width": 512,
+ "height": 768,
+ "steps": 6,
+ "cfg": 1.5,
+ "shots": [
+  {
+   "id": "a_phone",
+   "prompt": "the old woman standing holding a phone to her ear, side view",
+   "seed": 4601
+  },
+  {
+   "id": "a_wait",
+   "prompt": "the old woman standing at a doorway waiting, side view",
+   "seed": 4601
+  },
+  {
+   "id": "a_sit",
+   "prompt": "the old woman sitting on a chair, side view",
+   "seed": 4601
+  }
+ ]
+}

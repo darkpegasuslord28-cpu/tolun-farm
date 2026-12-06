@@ -1,0 +1,32 @@
+{
+ "name": "tolun-kukla4",
+ "model": "Lykon/dreamshaper-8",
+ "style": "single small hand-drawn ink character, mixed media doodle style, thick black ink outline, man with a guitar case on his back and a flat cap, face hidden in shadow, no mouth, full body, centered, isolated on plain pure white background, sad melancholic mood, consistent character design",
+ "negative": "background scenery, text, logo, watermark, cute chibi, big eyes, visible mouth, smiling, colorful, multiple characters, cropped",
+ "width": 512,
+ "height": 768,
+ "steps": 6,
+ "cfg": 1.5,
+ "shots": [
+  {
+   "id": "g_walk1",
+   "prompt": "the man walking with guitar case, left leg forward, side view",
+   "seed": 4701
+  },
+  {
+   "id": "g_walk2",
+   "prompt": "the man walking with guitar case, right leg forward, side view",
+   "seed": 4701
+  },
+  {
+   "id": "g_play",
+   "prompt": "the man sitting playing an acoustic guitar, side view",
+   "seed": 4701
+  },
+  {
+   "id": "g_stand",
+   "prompt": "the man standing looking down, side view",
+   "seed": 4701
+  }
+ ]
+}
