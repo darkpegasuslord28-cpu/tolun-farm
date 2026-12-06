@@ -1,0 +1,15 @@
+{
+ "id": "ses3_mektup_duet_b",
+ "title": "Yarım Mektup (Düet)",
+ "caption": "emotional Turkish duet ballad, soft warm gentle male tenor and powerful dramatic female mezzo voice with arabesque ornaments, they answer each other then harmonize in the chorus, piano, strings, acoustic guitar, slow, tearful, building to a big final chorus",
+ "bpm": 74,
+ "keyscale": "G minor",
+ "lyrics": "[Intro - piano]\n\n[verse - male vocal]\nSana bir mektup yazdım, bitiremedim\nher cümlenin sonunda adın düğüm oldu\nmürekkep değil, gecelerim akıttı kâğıda\nbir pul bulamadım, gönderemedim\n\n[verse - female vocal]\nBen de bekledim o mektubu yıllarca\npostacı geçti, kapı çalınmadı hiç\npencereme konan her kuşa sordum\nbelki onun sesini getirirsin diye\n\n[Chorus - harmonies, building energy]\nYARIM KALAN BİR MEKTUP GİBİYİZ\nikimiz de yazdık, ikimiz de sustuk\naynı yıldıza baktık uzaktan\nve aynı gece ikimiz de üşüdük\n\n[verse - male vocal]\nŞimdi saçlarıma kar yağdı\n\n[verse - female vocal]\nbenim ellerim titrer oldu\n\n[verse - male vocal]\nama son satırı hâlâ biliyorum\n\n[verse - female vocal]\nsöyle artık, bu kez sesin yetsin\n\n[Chorus - harmonies, building energy]\nYARIM KALAN BİR MEKTUP GİBİYİZ\nikimiz de yazdık, ikimiz de sustuk\naynı yıldıza baktık uzaktan\nve aynı gece ikimiz de üşüdük\n\n[Outro - Fade Out]",
+ "duration": 180,
+ "steps": 12,
+ "lang": "tr",
+ "seed": 777,
+ "gen_seconds": 1116,
+ "model": "ACE-Step 1.5 turbo (MIT)",
+ "credit": "Music generated with ACE-Step 1.5 (MIT License)"
+}
