@@ -1,0 +1,61 @@
+{
+ "name": "tolun-heykel2",
+ "model": "Lykon/dreamshaper-8",
+ "license": "CreativeML OpenRAIL-M (model); outputs ours",
+ "shots": [
+  {
+   "id": "h_kadin_ayak",
+   "prompt": "a young woman figure with long hair and a long coat standing, looking away, fully clothed in a long coat",
+   "seed": 4801,
+   "sec": 74.4
+  },
+  {
+   "id": "h_kadin_otur",
+   "prompt": "a young woman figure with long hair sitting hugging her knees, fully clothed in a long coat",
+   "seed": 4801,
+   "sec": 75.3
+  },
+  {
+   "id": "h_kadin_mektup",
+   "prompt": "a young woman figure with long hair holding a letter to her chest, fully clothed in a long coat",
+   "seed": 4801,
+   "sec": 75.8
+  },
+  {
+   "id": "h_anne_tel",
+   "prompt": "an old woman figure with a headscarf holding a phone to her ear, fully clothed in a long coat",
+   "seed": 4802,
+   "sec": 75.1
+  },
+  {
+   "id": "h_anne_kapi",
+   "prompt": "an old woman figure with a headscarf standing waiting with hands folded, fully clothed in a long coat",
+   "seed": 4802,
+   "sec": 75.0
+  },
+  {
+   "id": "h_gitar",
+   "prompt": "a man figure with a flat cap sitting playing an acoustic guitar, fully clothed in a long coat",
+   "seed": 4803,
+   "sec": 75.3
+  },
+  {
+   "id": "h_yolcu1",
+   "prompt": "a man figure in a coat standing holding a briefcase, looking at a phone, fully clothed in a long coat",
+   "seed": 4804,
+   "sec": 75.3
+  },
+  {
+   "id": "h_yolcu2",
+   "prompt": "a woman figure in a coat standing with a handbag, head down, fully clothed in a long coat",
+   "seed": 4805,
+   "sec": 75.2
+  },
+  {
+   "id": "h_cift",
+   "prompt": "two figures of a young man and woman standing back to back, not touching, fully clothed in a long coat",
+   "seed": 4806,
+   "sec": 75.0
+  }
+ ]
+}
