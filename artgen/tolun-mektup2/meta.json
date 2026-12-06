@@ -1,0 +1,37 @@
+{
+ "name": "tolun-mektup2",
+ "model": "stabilityai/stable-diffusion-xl-base-1.0",
+ "license": "CreativeML OpenRAIL-M (model); outputs ours",
+ "shots": [
+  {
+   "id": "m06_kar",
+   "prompt": "an old man seen from behind, snow on his grey hair and shoulders, standing at a bus stop holding an old letter",
+   "seed": 6105,
+   "sec": 494.5
+  },
+  {
+   "id": "m07_eller",
+   "prompt": "close up of an old woman's trembling hands holding a yellowed envelope, warm lamp light",
+   "seed": 6106,
+   "sec": 477.3
+  },
+  {
+   "id": "m08_ucan",
+   "prompt": "a single letter flying in the wind over the sea at sunset, seagulls",
+   "seed": 6107,
+   "sec": 478.3
+  },
+  {
+   "id": "m09_bank",
+   "prompt": "an old man and an old woman sitting on a seaside bench seen from behind, finally together, sunset over the Bosphorus",
+   "seed": 6108,
+   "sec": 486.5
+  },
+  {
+   "id": "m10_sahne",
+   "prompt": "theatre stage, two silhouettes of a man and a woman singing under a single spotlight, red curtains, haze, glowing TOLUN STUDIO sign above",
+   "seed": 6109,
+   "sec": 498.5
+  }
+ ]
+}
