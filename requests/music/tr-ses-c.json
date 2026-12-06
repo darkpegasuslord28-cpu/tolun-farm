@@ -1,0 +1,25 @@
+{
+ "name": "tr-ses-c",
+ "tracks": [
+  {
+   "id": "ses_degmesin",
+   "title": "Bana Bir Şarkı Bırak",
+   "caption": "dramatic Turkish pop rock with orchestral strings, powerful clear female lead vocal with emotional belting, piano intro, cinematic build, epic heartbreak chorus, polished 2010s Turkish rock band production",
+   "bpm": 86,
+   "keyscale": "C minor",
+   "lyrics": "[verse]\nKapıyı sessizce kapattın\nkırılmasın diye uyuyan bir şey\noysa ben uyanıktım\nduydum her adımını merdivende\n[pre-chorus]\nGidiyorsan git ama\n[chorus]\nBana bir şarkı bırak\nyarım kalmış bir dize\nkalbim onu söylesin\nher yağmur yağdığında içimde\n[verse]\nAynada izin hâlâ\nsabahları seninle açıyorum gözümü\nunutmak bir kararsa\nben her gün yeniden bozuyorum sözümü\n[chorus]\nBana bir şarkı bırak\nyarım kalmış bir dize\nkalbim onu söylesin\nher yağmur yağdığında içimde",
+   "duration": 170,
+   "steps": 8
+  },
+  {
+   "id": "ses_cam_kus",
+   "title": "Cam Kuşlar",
+   "caption": "melancholic Turkish indie pop rock, soft airy fragile female vocal that grows stronger, dreamy reverb guitars, piano, strings swell, bittersweet and cinematic",
+   "bpm": 92,
+   "keyscale": "F major",
+   "lyrics": "[verse]\nÇocukken bir cam kuşum vardı\npencerede dururdu, güneşe bakardı\nbir gün düştü, kırıldı sessizce\nanladım ki güzel şeyler ses etmez giderken\n[chorus]\nSen de cam kuş gibiydin\nelimde tuttum, korktum sıkmaya\nbıraktım uçarsın diye\nsen düştün, ben kaldım ortada\n[verse]\nŞimdi büyüdük ikimiz de\nbaşka şehirlerde, başka hayatlarda\nama bazen bir ışık vursa cama\nseni görürüm o parıltıda\n[chorus]\nSen de cam kuş gibiydin\nelimde tuttum, korktum sıkmaya\nbıraktım uçarsın diye\nsen düştün, ben kaldım ortada",
+   "duration": 170,
+   "steps": 8
+  }
+ ]
+}

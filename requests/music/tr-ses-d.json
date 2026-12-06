@@ -1,0 +1,25 @@
+{
+ "name": "tr-ses-d",
+ "tracks": [
+  {
+   "id": "ses_gece_ucte",
+   "title": "Gece Üçte",
+   "caption": "Turkish melodic trap rap, young male vocal with light autotune, sad melodic sung hook, rap verses with flow, dark 808 bass, hi-hat rolls, piano loop, emotional street rap, viral Turkish rap 2020s",
+   "bpm": 140,
+   "keyscale": "F# minor",
+   "lyrics": "[chorus]\nGece üçte yine sen aklımda\nsigaram bitti, sen bitmedin\nbüyüdük aynı mahallede\nsen yükseldin, ben düşmedim\n[verse]\nAnnemin duası cebimde\nbabamın sesi kulağımda\nyedi yaşında hayal kurdum\nşimdi o hayal bu satırda\nmahallede top oynardık\nşimdi herkes kendi yolunda\nkimisi içeride, kimisi gurbette\nben burdayım, yazıyorum hâlâ\n[chorus]\nGece üçte yine sen aklımda\nsigaram bitti, sen bitmedin\nbüyüdük aynı mahallede\nsen yükseldin, ben düşmedim\n[verse]\nParayla mutlu olmuyormuş\nbunu da öğrendim en sonunda\nbir tek sen vardın beni bilen\nsen de kaldın eski bir fotoğrafta",
+   "duration": 170,
+   "steps": 8
+  },
+  {
+   "id": "ses_sokak_lambasi",
+   "title": "Sokak Lambası",
+   "caption": "Turkish emotional rap ballad, raspy deep male rap vocal with sung autotune chorus, slow trap beat, guitar loop, heavy 808, nostalgic and gritty, late night mood",
+   "bpm": 130,
+   "keyscale": "B minor",
+   "lyrics": "[verse]\nSokak lambası yanıp sönüyor\nyirmi yıldır kimse tamir etmedi\nben de öyleyim abi\nbozuk ama hâlâ yanıyor içim\nçocukluk arkadaşım gitti\nbir gece, bir yanlış yüzünden\nmezarına çiçek götürdüm\nkarışık bir şarkı söyledim içimden\n[chorus]\nYan yan yan sokak lambası\nbu mahalle bizim hikâyemiz\nkimse bilmez kaç gece yandık\nkimse bilmez ne verdik\n[verse]\nŞimdi sahnedeyim bak\nışıklar gözümü alıyor\nama hâlâ o köşedeyim aslında\nlamba yanıp sönüyor\n[chorus]\nYan yan yan sokak lambası\nbu mahalle bizim hikâyemiz\nkimse bilmez kaç gece yandık\nkimse bilmez ne verdik",
+   "duration": 170,
+   "steps": 8
+  }
+ ]
+}

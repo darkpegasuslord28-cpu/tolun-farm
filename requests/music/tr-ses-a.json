@@ -1,0 +1,25 @@
+{
+ "name": "tr-ses-a",
+ "tracks": [
+  {
+   "id": "ses_agir_kalbim",
+   "title": "Ağır Gelir Kalbime",
+   "caption": "slow emotional Turkish pop ballad with arabesque soul, deep husky heartbroken male baritone vocal, sad piano, warm strings, soft acoustic guitar, intimate close-mic singing, building to a powerful tearful chorus, 2020s Turkish viral heartbreak song",
+   "bpm": 72,
+   "keyscale": "A minor",
+   "lyrics": "[verse]\nCamda buğu, elimde soğumuş çay\nsaat üçü geçti, uyumuyor bu oda\nbir mesajın kaldı en son yazdığın\n\"kendine iyi bak\" demişsin, o kadar\n[pre-chorus]\nNasıl iyi bakarım\nyarım kalmış bir adama\n[chorus]\nAğır gelir kalbime, adın geçse bir yerde\ngülüşün kalmış hâlâ eski fotoğraflarda\nsen gittin ya, bu şehir de gitti benden\nben kaldım bir başıma, sensiz bu yalan dünyada\n[verse]\nAnnem sorar, oğlum neyin var der\nhiç derim, yorgunum biraz işten\nhalbuki her gece aynı yerdeyim\no köprünün altında, son vedada\n[chorus]\nAğır gelir kalbime, adın geçse bir yerde\ngülüşün kalmış hâlâ eski fotoğraflarda\nsen gittin ya, bu şehir de gitti benden\nben kaldım bir başıma, sensiz bu yalan dünyada",
+   "duration": 170,
+   "steps": 8
+  },
+  {
+   "id": "ses_son_kez",
+   "title": "Son Kez Ara",
+   "caption": "emotional Turkish acoustic pop, soft breathy high tenor male vocal with cracking emotion, fingerpicked guitar, cello, slow tempo, minimal arrangement then full strings in final chorus, raw and intimate",
+   "bpm": 80,
+   "keyscale": "D minor",
+   "lyrics": "[verse]\nTelefonum sessizde ama\nher titreşimde sen sanıyorum\nyeni biri varmış, duydum\niyi olsun, sesimi çıkarmıyorum\n[chorus]\nSon kez ara, ne olur\nbir şey söyleme, sadece nefes al\nbileyim hâlâ yaşıyorsun\nbu kadarı yeter bana\n[verse]\nBizim şarkı çaldı bugün\notobüste, yabancı birinin telefonunda\nindim bir durak önce\nyürüdüm yağmurda, ağladım kimse görmesin diye\n[chorus]\nSon kez ara, ne olur\nbir şey söyleme, sadece nefes al\nbileyim hâlâ yaşıyorsun\nbu kadarı yeter bana\n[outro]\nbu kadarı yeter bana",
+   "duration": 170,
+   "steps": 8
+  }
+ ]
+}
