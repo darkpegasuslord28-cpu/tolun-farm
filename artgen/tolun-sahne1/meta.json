@@ -1,0 +1,67 @@
+{
+ "name": "tolun-sahne1",
+ "model": "SG161222/RealVisXL_V5.0",
+ "license": "CreativeML OpenRAIL-M (model); outputs ours",
+ "shots": [
+  {
+   "id": "kemal_portre",
+   "prompt": "portrait of a tired Turkish man in his late thirties with stubble and messy dark hair, worn leather jacket, holding a microphone, warm amber spotlight, smoky stage",
+   "seed": 2101,
+   "sec": 394.8
+  },
+  {
+   "id": "kemal_sahne",
+   "prompt": "wide shot from behind the audience, a rock singer in a leather jacket alone in a single amber spotlight on a big stage, electric guitars, red and amber lights, crowd raising hands",
+   "seed": 2102,
+   "sec": 401.6
+  },
+  {
+   "id": "deniz_portre",
+   "prompt": "portrait of a Turkish man in his early thirties with longer wavy hair and a light beard, denim shirt, singing with eyes closed, blue stage light, emotional",
+   "seed": 2103,
+   "sec": 405.3
+  },
+  {
+   "id": "deniz_sahne",
+   "prompt": "side view of a singer on a stool with an acoustic guitar under a soft blue spotlight, large dark stage, haze, audience phone lights like stars",
+   "seed": 2104,
+   "sec": 401.7
+  },
+  {
+   "id": "selin_portre",
+   "prompt": "portrait of a Turkish woman in her late twenties with long dark hair, black dress, singing passionately into a vintage microphone, warm golden spotlight",
+   "seed": 2105,
+   "sec": 394.1
+  },
+  {
+   "id": "selin_sahne",
+   "prompt": "wide stage shot, a female singer in a black dress standing center stage in a white spotlight, string section in the shadows, golden lights, audience silhouettes",
+   "seed": 2106,
+   "sec": 413.0
+  },
+  {
+   "id": "yusuf_portre",
+   "prompt": "portrait of a Turkish man in his forties with a thick moustache and a baglama on his lap, warm orange stage light, anatolian rock feeling",
+   "seed": 2107,
+   "sec": 416.3
+  },
+  {
+   "id": "yusuf_sahne",
+   "prompt": "wide shot of a band on stage with baglama player in front, colorful psychedelic lights, dancing crowd, energetic concert",
+   "seed": 2108,
+   "sec": 394.6
+  },
+  {
+   "id": "ferhat_portre",
+   "prompt": "portrait of a Turkish man in his forties with slicked back hair and a mustache, 1980s style suit, holding a microphone, nostalgic purple and pink stage lights",
+   "seed": 2109,
+   "sec": 389.6
+  },
+  {
+   "id": "alkis",
+   "prompt": "audience at a Turkish concert applauding and cheering, seen from the stage, warm lights, joyful faces blurred, confetti",
+   "seed": 2110,
+   "sec": 391.0
+  }
+ ]
+}
