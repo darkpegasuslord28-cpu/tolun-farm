@@ -1,0 +1,25 @@
+{
+ "name": "tolun-kul4",
+ "model": "stabilityai/stable-diffusion-xl-base-1.0",
+ "license": "CreativeML OpenRAIL-M (model); outputs ours",
+ "shots": [
+  {
+   "id": "k10_rehin",
+   "prompt": "paper dreams like little paper boats left on a pawn shop counter, dramatic light",
+   "seed": 8303,
+   "sec": 407.1
+  },
+  {
+   "id": "k11_isik",
+   "prompt": "the hooded man holding a candle that lights a whole crowd around him while he stays in darkness",
+   "seed": 8304,
+   "sec": 379.5
+  },
+  {
+   "id": "k12_safak",
+   "prompt": "the hooded man on the rooftop at dawn, ash turning into snow, first orange light on the horizon",
+   "seed": 8305,
+   "sec": 374.4
+  }
+ ]
+}
