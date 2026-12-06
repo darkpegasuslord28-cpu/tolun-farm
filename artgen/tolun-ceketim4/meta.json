@@ -1,0 +1,25 @@
+{
+ "name": "tolun-ceketim4",
+ "model": "stabilityai/stable-diffusion-xl-base-1.0",
+ "license": "CreativeML OpenRAIL-M (model); outputs ours",
+ "shots": [
+  {
+   "id": "c10_kopru",
+   "prompt": "a lonely man under a bridge by the Bosphorus at night, ferry lights in the fog",
+   "seed": 8303,
+   "sec": 746.9
+  },
+  {
+   "id": "c11_cicek",
+   "prompt": "a single red flower blooming through snow in a dark winter garden, last warm color",
+   "seed": 8304,
+   "sec": 737.7
+  },
+  {
+   "id": "c12_kapi",
+   "prompt": "the same apartment door slightly open, warm light and a silhouette of a woman returning, snow outside, hopeful ending",
+   "seed": 8305,
+   "sec": 744.4
+  }
+ ]
+}
