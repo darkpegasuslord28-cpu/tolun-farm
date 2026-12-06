@@ -1,0 +1,13 @@
+{
+ "id": "ses2_ceketim",
+ "title": "Ceketimde Kışın Kokusu",
+ "caption": "heart-wrenching Turkish ballad, very emotional husky male vocal with trembling voice, whispered intimate verses and crying belted chorus, vibrato, piano and cello, slow, raw feeling like singing through tears",
+ "bpm": 70,
+ "keyscale": "B minor",
+ "lyrics": "[verse]\nCeketimde hâlâ kışın kokusu\nsen gittiğin gün asılı kaldı askıda\ndüğmeleri koptu birer birer\ntıpkı söz verip tutamadığımız yıllar gibi\n[pre-chorus]\nBir çay demledim iki bardağa\nbiri soğudu, biri ben oldum\n[chorus]\nSensizliği giydim üstüme, dar geldi\nömrümün kışında açan son çiçektin\ngözlerimde bir deniz var adını taşıyan\ndalgası sen, kıyısı ben, boğulan ben\n[verse]\nTakvimden yaprak değil, ömür kopardım\nher pazartesi biraz daha eksildim\nbir gün dönersen kapıyı çalma\nanahtar hâlâ paspasın altında, kalbim gibi\n[chorus]\nSensizliği giydim üstüme, dar geldi\nömrümün kışında açan son çiçektin\ngözlerimde bir deniz var adını taşıyan\ndalgası sen, kıyısı ben, boğulan ben",
+ "duration": 180,
+ "steps": 12,
+ "gen_seconds": 1098,
+ "model": "ACE-Step 1.5 turbo (MIT)",
+ "credit": "Music generated with ACE-Step 1.5 (MIT License)"
+}
