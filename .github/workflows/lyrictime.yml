@@ -8,7 +8,7 @@ jobs:
     timeout-minutes: 60
     steps:
       - uses: actions/checkout@v4
-      - run: pip install -q faster-whisper
+      - run: sudo apt-get -qq install -y ffmpeg >/dev/null; pip install -q faster-whisper
       - run: |
           R="https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git"
           git fetch -q --depth 1 "$R" music-cache && git show FETCH_HEAD:${{ inputs.audio }} > /tmp/a.ogg
