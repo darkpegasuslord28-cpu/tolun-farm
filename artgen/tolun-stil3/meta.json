@@ -1,0 +1,37 @@
+{
+ "name": "tolun-stil3",
+ "model": "stabilityai/stable-diffusion-xl-base-1.0",
+ "license": "CreativeML OpenRAIL-M (model); outputs ours",
+ "shots": [
+  {
+   "id": "postcard",
+   "prompt": "a lonely person sitting on a bench by the sea at night, face hidden, city lights across the water, melancholic, faded vintage 1970s postcard, retro print colors, worn",
+   "seed": 5100,
+   "sec": 747.3
+  },
+  {
+   "id": "stained_glass",
+   "prompt": "a lonely person sitting on a bench by the sea at night, face hidden, city lights across the water, melancholic, stained glass window art, bold lead lines, glowing colored glass",
+   "seed": 5101,
+   "sec": 735.5
+  },
+  {
+   "id": "shadow_puppet",
+   "prompt": "a lonely person sitting on a bench by the sea at night, face hidden, city lights across the water, melancholic, shadow puppet theatre, black paper silhouettes in front of a glowing screen",
+   "seed": 5102,
+   "sec": 744.1
+  },
+  {
+   "id": "marble_statue",
+   "prompt": "a lonely person sitting on a bench by the sea at night, face hidden, city lights across the water, melancholic, white marble sculpture figures in a real misty city, classical statue",
+   "seed": 5103,
+   "sec": 746.6
+  },
+  {
+   "id": "claymation",
+   "prompt": "a lonely person sitting on a bench by the sea at night, face hidden, city lights across the water, melancholic, claymation stop motion miniature set, plasticine figure, handmade",
+   "seed": 5104,
+   "sec": 750.4
+  }
+ ]
+}
