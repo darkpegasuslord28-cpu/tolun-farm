@@ -1,0 +1,43 @@
+{
+ "name": "s09-a004",
+ "model": "SG161222/RealVisXL_V5.0",
+ "license": "CreativeML OpenRAIL-M (model); outputs ours",
+ "shots": [
+  {
+   "id": "fig_0",
+   "prompt": "a lone person in a dark hooded coat sitting perfectly still on a tall wooden chair, seen from directly behind, back to camera, head slightly bowed, full body silhouette isolated on a pure black background, rim light from the moon",
+   "seed": 401,
+   "sec": 400.0
+  },
+  {
+   "id": "fig_1",
+   "prompt": "a lone person in a dark hooded coat sitting perfectly still on a tall wooden chair, seen from directly behind, back to camera, head slightly bowed, full body silhouette isolated on a pure black background, rim light from the moon",
+   "seed": 402,
+   "sec": 375.6
+  },
+  {
+   "id": "view_0",
+   "prompt": "view from inside an old wooden lifeguard tower at night looking down at an empty beach and dark calm sea, weathered wooden railing in the foreground, far below on the sand a single small flashlight beam, blue moonlight, fog",
+   "seed": 411,
+   "sec": 378.9
+  },
+  {
+   "id": "view_1",
+   "prompt": "view from inside an old wooden lifeguard tower at night looking down at an empty beach and dark calm sea, weathered wooden railing in the foreground, far below on the sand a single small flashlight beam, blue moonlight, fog",
+   "seed": 412,
+   "sec": 381.3
+  },
+  {
+   "id": "inside_0",
+   "prompt": "interior of an empty old wooden lifeguard tower cabin at night, one empty wooden chair facing the dark sea through the open window, pair of binoculars on the window ledge, blue moonlight, sand on the floor",
+   "seed": 421,
+   "sec": 383.3
+  },
+  {
+   "id": "inside_1",
+   "prompt": "interior of an empty old wooden lifeguard tower cabin at night, one empty wooden chair facing the dark sea through the open window, pair of binoculars on the window ledge, blue moonlight, sand on the floor",
+   "seed": 422,
+   "sec": 381.7
+  }
+ ]
+}
