@@ -1,0 +1,43 @@
+{
+ "name": "tolun-sahne2",
+ "model": "SG161222/RealVisXL_V5.0",
+ "license": "CreativeML OpenRAIL-M (model); outputs ours",
+ "shots": [
+  {
+   "id": "m_kemal",
+   "prompt": "a male singer in a worn leather jacket whose whole head is covered by a matte black motorcycle helmet with a cracked dark visor reflecting city lights, holding a microphone stand, amber spotlight, red rock lights",
+   "seed": 2201,
+   "sec": 874.0
+  },
+  {
+   "id": "m_deniz",
+   "prompt": "a male singer with an acoustic guitar whose whole head is an old brass diving helmet with round glass portholes, dark inside, soft blue spotlight, sea mist",
+   "seed": 2202,
+   "sec": 869.8
+  },
+  {
+   "id": "m_baris",
+   "prompt": "an energetic male singer in a tracksuit jacket wearing a realistic full head mask of a street cat with glowing eyes, mouth hidden, bouncing on stage, colorful lights, confetti",
+   "seed": 2203,
+   "sec": 878.4
+  },
+  {
+   "id": "m_yusuf",
+   "prompt": "a male musician playing baglama whose face is covered by a carved dark wooden mask with geometric Anatolian patterns and a felt hat, orange and purple psychedelic lights",
+   "seed": 2204,
+   "sec": 877.2
+  },
+  {
+   "id": "m_selin",
+   "prompt": "a female singer in a long black dress whose face is fully covered by a black owl feather mask with a sheer veil over the lower face, vintage microphone, golden spotlight",
+   "seed": 2205,
+   "sec": 867.8
+  },
+  {
+   "id": "m_ferhat",
+   "prompt": "a male singer in a 1980s velvet suit whose head is an old wooden 1980s television set showing static and a faint smile on the screen, pink and purple neon stage lights",
+   "seed": 2206,
+   "sec": 870.6
+  }
+ ]
+}
