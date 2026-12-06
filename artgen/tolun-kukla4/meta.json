@@ -1,0 +1,31 @@
+{
+ "name": "tolun-kukla4",
+ "model": "Lykon/dreamshaper-8",
+ "license": "CreativeML OpenRAIL-M (model); outputs ours",
+ "shots": [
+  {
+   "id": "g_walk1",
+   "prompt": "the man walking with guitar case, left leg forward, side view",
+   "seed": 4701,
+   "sec": 68.5
+  },
+  {
+   "id": "g_walk2",
+   "prompt": "the man walking with guitar case, right leg forward, side view",
+   "seed": 4701,
+   "sec": 68.1
+  },
+  {
+   "id": "g_play",
+   "prompt": "the man sitting playing an acoustic guitar, side view",
+   "seed": 4701,
+   "sec": 67.6
+  },
+  {
+   "id": "g_stand",
+   "prompt": "the man standing looking down, side view",
+   "seed": 4701,
+   "sec": 68.0
+  }
+ ]
+}
