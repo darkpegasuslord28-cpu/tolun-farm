@@ -1,0 +1,13 @@
+{
+ "id": "ses_ruzgar",
+ "title": "Rüzgâra Karşı",
+ "caption": "Turkish alternative rock mid-tempo anthem, deep gravelly world-weary male vocal, jangly overdriven guitars, harmonica touches, steady rock drums, nostalgic and defiant, big singalong chorus",
+ "bpm": 100,
+ "keyscale": "G major",
+ "lyrics": "[verse]\nOtuzumu geçtim, cebimde delik\nbabamın saati kolumda hâlâ\nherkes bir yere yetişiyor\nben oturdum, izliyorum vapurları\n[chorus]\nRüzgâra karşı tükürmüşüm\nyüzüme geldi, olsun\nbir gün bu şehir de susacak\nben hâlâ burada olurum\n[verse]\nEski dostlar evlenmiş\nçocuk sesleri telefonda\nbana sorarlar sen ne yaptın\nderim yaşadım, o da bir şey sayılır\n[chorus]\nRüzgâra karşı tükürmüşüm\nyüzüme geldi, olsun\nbir gün bu şehir de susacak\nben hâlâ burada olurum",
+ "duration": 170,
+ "steps": 8,
+ "gen_seconds": 875,
+ "model": "ACE-Step 1.5 turbo (MIT)",
+ "credit": "Music generated with ACE-Step 1.5 (MIT License)"
+}

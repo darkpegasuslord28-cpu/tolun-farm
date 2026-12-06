@@ -1,0 +1,13 @@
+{
+ "id": "ses_pas",
+ "title": "Pas Tutmuş",
+ "caption": "gritty Turkish alternative grunge rock, raspy rough smoky male vocal with attitude, distorted crunchy guitars, heavy bass, loose live drums, 1990s-2000s Istanbul rock band sound, anthemic shouted chorus",
+ "bpm": 118,
+ "keyscale": "E minor",
+ "lyrics": "[verse]\nKöşedeki bakkal kapanmış\nyerine bir zincir kahveci\nçocukluğum bir kira kontratında\nimzalanmış, satılmış gitmiş\n[verse]\nSen de gittin onlarla beraber\nbir çanta, bir de yalan\nben hâlâ aynı balkonda\nsigaramı söndürüyorum lavabodan\n[chorus]\nPas tutmuş bu kalp, pas tutmuş\nyağmur yağdı, kimse silmedi\nher şey değişti bu sokakta\nbir tek ben değişmedim\n[bridge]\nHey! Bırakın beni\nbu enkaz benim evim\n[chorus]\nPas tutmuş bu kalp, pas tutmuş\nyağmur yağdı, kimse silmedi\nher şey değişti bu sokakta\nbir tek ben değişmedim",
+ "duration": 170,
+ "steps": 8,
+ "gen_seconds": 880,
+ "model": "ACE-Step 1.5 turbo (MIT)",
+ "credit": "Music generated with ACE-Step 1.5 (MIT License)"
+}
