@@ -1,0 +1,13 @@
+{
+ "id": "ses_cam_kus",
+ "title": "Cam Kuşlar",
+ "caption": "melancholic Turkish indie pop rock, soft airy fragile female vocal that grows stronger, dreamy reverb guitars, piano, strings swell, bittersweet and cinematic",
+ "bpm": 92,
+ "keyscale": "F major",
+ "lyrics": "[verse]\nÇocukken bir cam kuşum vardı\npencerede dururdu, güneşe bakardı\nbir gün düştü, kırıldı sessizce\nanladım ki güzel şeyler ses etmez giderken\n[chorus]\nSen de cam kuş gibiydin\nelimde tuttum, korktum sıkmaya\nbıraktım uçarsın diye\nsen düştün, ben kaldım ortada\n[verse]\nŞimdi büyüdük ikimiz de\nbaşka şehirlerde, başka hayatlarda\nama bazen bir ışık vursa cama\nseni görürüm o parıltıda\n[chorus]\nSen de cam kuş gibiydin\nelimde tuttum, korktum sıkmaya\nbıraktım uçarsın diye\nsen düştün, ben kaldım ortada",
+ "duration": 170,
+ "steps": 8,
+ "gen_seconds": 1069,
+ "model": "ACE-Step 1.5 turbo (MIT)",
+ "credit": "Music generated with ACE-Step 1.5 (MIT License)"
+}

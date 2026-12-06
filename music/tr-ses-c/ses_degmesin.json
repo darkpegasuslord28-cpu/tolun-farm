@@ -1,0 +1,13 @@
+{
+ "id": "ses_degmesin",
+ "title": "Bana Bir Şarkı Bırak",
+ "caption": "dramatic Turkish pop rock with orchestral strings, powerful clear female lead vocal with emotional belting, piano intro, cinematic build, epic heartbreak chorus, polished 2010s Turkish rock band production",
+ "bpm": 86,
+ "keyscale": "C minor",
+ "lyrics": "[verse]\nKapıyı sessizce kapattın\nkırılmasın diye uyuyan bir şey\noysa ben uyanıktım\nduydum her adımını merdivende\n[pre-chorus]\nGidiyorsan git ama\n[chorus]\nBana bir şarkı bırak\nyarım kalmış bir dize\nkalbim onu söylesin\nher yağmur yağdığında içimde\n[verse]\nAynada izin hâlâ\nsabahları seninle açıyorum gözümü\nunutmak bir kararsa\nben her gün yeniden bozuyorum sözümü\n[chorus]\nBana bir şarkı bırak\nyarım kalmış bir dize\nkalbim onu söylesin\nher yağmur yağdığında içimde",
+ "duration": 170,
+ "steps": 8,
+ "gen_seconds": 1067,
+ "model": "ACE-Step 1.5 turbo (MIT)",
+ "credit": "Music generated with ACE-Step 1.5 (MIT License)"
+}
