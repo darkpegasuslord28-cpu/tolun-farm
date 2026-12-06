@@ -1,0 +1,13 @@
+{
+ "id": "ses2_yangin_yeri",
+ "title": "Yangın Yeri",
+ "caption": "dramatic Turkish pop rock power ballad, passionate powerful female vocal with deep emotion, soft breathy verses exploding into a soaring belted chorus with vibrato, orchestral strings, piano, epic drums, cinematic heartbreak",
+ "bpm": 82,
+ "keyscale": "F minor",
+ "lyrics": "[verse]\nAvuçlarımda bir avuç kül kaldı\nadını yazdığım bütün mektuplardan\nrüzgâr soruyor nereye savurayım\nbilmiyorum, sen yoksan her yer aynı\n[pre-chorus]\nSen bir kıvılcımdın, ben kuru bir orman\n[chorus]\nYangın yeri şimdi bu kalp\nduman tütüyor hâlâ içimde\ngülüşün kaldı kara bir iz gibi\nyüreğimin en beyaz yerinde\n[verse]\nAynalar kırık, yüzüm eksik\nkendimi topluyorum parça parça\nben seni sevdim ya, o yetti\nyanmak da bir sevmek biçimi aslında\n[chorus]\nYangın yeri şimdi bu kalp\nduman tütüyor hâlâ içimde\ngülüşün kaldı kara bir iz gibi\nyüreğimin en beyaz yerinde",
+ "duration": 180,
+ "steps": 12,
+ "gen_seconds": 1083,
+ "model": "ACE-Step 1.5 turbo (MIT)",
+ "credit": "Music generated with ACE-Step 1.5 (MIT License)"
+}
