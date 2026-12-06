@@ -5,6 +5,8 @@ import cv2, numpy as np, subprocess, sys, json, math, random
 from PIL import Image, ImageDraw, ImageFont
 P, AU, LRC, OUT, W, H = sys.argv[1], sys.argv[2], sys.argv[3], sys.argv[4], int(sys.argv[5]), int(sys.argv[6])
 PREV = float(sys.argv[sys.argv.index('--preview') + 1]) if '--preview' in sys.argv else 0
+WS = float(sys.argv[sys.argv.index('--start') + 1]) if '--start' in sys.argv else None
+WE = float(sys.argv[sys.argv.index('--end') + 1]) if '--end' in sys.argv else None
 FPS = 25
 plan = json.load(open(P))
 FS = '/usr/share/fonts/truetype/google-fonts/ofl/crimsontext/'
@@ -23,8 +25,11 @@ last = lines[-1]['end'] if lines else dur - 8
 tl = [(0, first * 0.4, plan.get('intro0', plan['intro'])), (first * 0.4, first, plan['intro'])] if plan.get('intro0') else [(0, first, plan['intro'])]
 for i, l in enumerate(lines):
     sid = plan['line_scenes'][i]; a = l['start']; b = lines[i + 1]['start'] if i + 1 < len(lines) else last + 1.5
-    if tl[-1][2] == sid: tl[-1] = (tl[-1][0], b, sid)
-    else: tl.append((a, b, sid))
+    parts = sid.split('|'); seg = (b - a) / len(parts)
+    for q, ps in enumerate(parts):
+        aa, bb = a + q * seg, a + (q + 1) * seg
+        if tl[-1][2] == ps: tl[-1] = (tl[-1][0], bb, ps)
+        else: tl.append((aa, bb, ps))
 tl.append((last + 1.5, dur, plan['outro']))
 cache = {}
 def scene(sid):
@@ -61,7 +66,7 @@ def text_layer(lines_txt, fonts, ys, glow=True):
         for j, ln in enumerate(wrap):
             d.text(((W - d.textlength(ln, font=f)) / 2, y + j * f.size * 1.15), ln, font=f, fill=255)
     a = np.asarray(t).astype(np.float32) / 255
-    return a, cv2.GaussianBlur(a, (0, 0), 6)
+    return a, np.clip(cv2.GaussianBlur(cv2.dilate(a, np.ones((9, 9), np.uint8)), (0, 0), 14) * 1.6, 0, 1)
 ly_cache = {}
 def lyric(i):
     if i not in ly_cache:
@@ -74,8 +79,9 @@ card = text_layer(['SIRADAKİ SES', artists, plan['title']],
                   [H * 0.36, H * 0.42, H * 0.52])
 brand = text_layer(['TOLUN STUDIO'], [ImageFont.truetype(FA, int(fsz * 1.6))], [H * 0.42])
 bug = text_layer(['TOLUN STUDIO'], [ImageFont.truetype(FA, int(fsz * 0.55))], [H * (0.15 if W < H else 0.035)])
-T = PREV or dur
-t0 = 0 if not PREV else max(0, first - 3)
+T = (WE - WS) if WS is not None else (PREV or dur)
+t0 = WS if WS is not None else (0 if not PREV else max(0, first - 3))
+endc = text_layer(['Tamamı yakında YouTube’da', 'TOLUN STUDIO'], [ImageFont.truetype(FS + 'CrimsonText-SemiBoldItalic.ttf', int(fsz * 1.0)), ImageFont.truetype(FA, int(fsz * 1.4))], [H * 0.40, H * 0.47])
 p = subprocess.Popen(['ffmpeg', '-y', '-v', 'error', '-f', 'rawvideo', '-pix_fmt', 'bgr24', '-s', f'{W}x{H}', '-r', str(FPS), '-i', '-', '-ss', str(t0), '-t', str(T), '-i', AU,
                       '-filter_complex', f'[1:a]afade=t=in:d=0.5,afade=t=out:st={T - 2.5}:d=2.5[a]', '-map', '0:v', '-map', '[a]', '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '22',
                       '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-b:a', '192k', '-movflags', '+faststart', '-shortest', OUT], stdin=subprocess.PIPE)
@@ -100,11 +106,15 @@ for f in range(int(T * FPS)):
     if li is not None:
         l = lines[li]; al = min(1, (s - l['start'] + 0.2) / 0.35, (l['end'] + 0.6 - s) / 0.4 + 1)
         tx, gl = lyric(li); al = max(0, min(1, al))
-        fr = fr * (1 - gl[..., None] * 0.55 * al) + (tx[..., None] * warm * al)
-    if s < first - 0.3:  # başlık kartı
-        al = max(0, min(1, s / 0.8, (first - 0.3 - s) / 0.8))
+        fr = fr * (1 - gl[..., None] * 0.85 * al) + (tx[..., None] * warm * al)
+    cs, ce = (t0, t0 + 2.2) if WS is not None else (0, first - 0.3)
+    if cs <= s < ce:  # başlık kartı
+        al = max(0, min(1, (s - cs) / 0.4 if WS is None else 1, (ce - s) / 0.5))
         tx, gl = card; fr = fr * (1 - 0.45 * al) * (1 - gl[..., None] * 0.4 * al) + tx[..., None] * warm * al
-    if s > last + 2:
+    if WS is not None and s > t0 + T - 2.6:
+        al = max(0, min(1, (s - (t0 + T - 2.6)) / 0.5)); tx, gl = endc
+        fr = fr * (1 - 0.55 * al) + (tx + gl * 0.6)[..., None] * np.array([0.6, 0.82, 1.0], np.float32) * al
+    elif s > last + 2:
         al = max(0, min(1, (s - last - 2) / 1.2)); tx, gl = brand
         fr = fr * (1 - 0.4 * al) + (tx + gl * 0.8)[..., None] * np.array([0.55, 0.8, 1.0], np.float32) * al
     tx, gl = bug; fr += (tx * 0.55 + gl * 0.3)[..., None] * warm * 0.8
