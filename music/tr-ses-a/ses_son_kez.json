@@ -1,0 +1,13 @@
+{
+ "id": "ses_son_kez",
+ "title": "Son Kez Ara",
+ "caption": "emotional Turkish acoustic pop, soft breathy high tenor male vocal with cracking emotion, fingerpicked guitar, cello, slow tempo, minimal arrangement then full strings in final chorus, raw and intimate",
+ "bpm": 80,
+ "keyscale": "D minor",
+ "lyrics": "[verse]\nTelefonum sessizde ama\nher titreşimde sen sanıyorum\nyeni biri varmış, duydum\niyi olsun, sesimi çıkarmıyorum\n[chorus]\nSon kez ara, ne olur\nbir şey söyleme, sadece nefes al\nbileyim hâlâ yaşıyorsun\nbu kadarı yeter bana\n[verse]\nBizim şarkı çaldı bugün\notobüste, yabancı birinin telefonunda\nindim bir durak önce\nyürüdüm yağmurda, ağladım kimse görmesin diye\n[chorus]\nSon kez ara, ne olur\nbir şey söyleme, sadece nefes al\nbileyim hâlâ yaşıyorsun\nbu kadarı yeter bana\n[outro]\nbu kadarı yeter bana",
+ "duration": 170,
+ "steps": 8,
+ "gen_seconds": 548,
+ "model": "ACE-Step 1.5 turbo (MIT)",
+ "credit": "Music generated with ACE-Step 1.5 (MIT License)"
+}
