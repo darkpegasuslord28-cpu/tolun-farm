@@ -20,7 +20,7 @@ for i, l in enumerate(lines):
 # sahne zaman çizelgesi
 first = lines[0]['start'] if lines else 6.0
 last = lines[-1]['end'] if lines else dur - 8
-tl = [(0, first, plan['intro'])]
+tl = [(0, first * 0.4, plan.get('intro0', plan['intro'])), (first * 0.4, first, plan['intro'])] if plan.get('intro0') else [(0, first, plan['intro'])]
 for i, l in enumerate(lines):
     sid = plan['line_scenes'][i]; a = l['start']; b = lines[i + 1]['start'] if i + 1 < len(lines) else last + 1.5
     if tl[-1][2] == sid: tl[-1] = (tl[-1][0], b, sid)

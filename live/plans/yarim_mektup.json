@@ -1,0 +1,5 @@
+{"title":"Yarım Mektup","artists":"KÂTİP & GÜVERCİN",
+"scenes":{"m01":"m01_yazan.png","m02":"m02_kagit.png","m03":"m03_pencere.png","m04":"m04_postaci.png","m05":"m05_yildiz.png","m06":"m06_kar.png","m07":"m07_eller.png","m08":"m08_ucan.png","m09":"m09_bank.png","m10":"m10_sahne.png"},
+"intro0":"m10","intro":"m08","outro":"m10",
+"line_scenes":["m01","m01","m02","m02","m03","m04","m03","m03","m05","m05","m05","m06","m07","m08","m08","m09","m09","m09"],
+"focus":{"m01":0.55,"m02":0.5,"m03":0.55,"m04":0.6,"m05":0.35,"m06":0.45,"m07":0.5,"m08":0.5,"m09":0.5,"m10":0.5}}
