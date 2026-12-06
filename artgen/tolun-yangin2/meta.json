@@ -1,0 +1,25 @@
+{
+ "name": "tolun-yangin2",
+ "model": "stabilityai/stable-diffusion-xl-base-1.0",
+ "license": "CreativeML OpenRAIL-M (model); outputs ours",
+ "shots": [
+  {
+   "id": "y04_orman",
+   "prompt": "a forest on fire at night, a woman standing at the edge watching, seen from behind",
+   "seed": 8303,
+   "sec": 764.9
+  },
+  {
+   "id": "y05_ayna",
+   "prompt": "a broken mirror on a wall, a woman picking up the pieces one by one",
+   "seed": 8304,
+   "sec": 740.7
+  },
+  {
+   "id": "y06_duman",
+   "prompt": "smoke rising from a burnt house at dawn, a woman sitting on the steps hugging her knees",
+   "seed": 8305,
+   "sec": 741.3
+  }
+ ]
+}
