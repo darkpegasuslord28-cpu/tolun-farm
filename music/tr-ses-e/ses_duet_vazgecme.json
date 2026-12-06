@@ -1,0 +1,13 @@
+{
+ "id": "ses_duet_vazgecme",
+ "title": "Vazgeçme Benden (Düet)",
+ "caption": "Turkish arabesque pop duet, powerful raspy male vocal and soulful dramatic female vocal with vibrato, darbuka and modern beat, string section, emotional call and response, big chorus",
+ "bpm": 96,
+ "keyscale": "D minor",
+ "lyrics": "[verse - female vocal]\nSöylemedin hiç sevdiğini\nben de sormadım korkudan\nyıllar geçti sessizce\nikimiz de bir yalandan\n[verse - male vocal]\nSeviyordum be kadın\ndilim varmadı, gururdan\nşimdi her gece aynı soru\nya söyleseydim o zaman\n[chorus - duet]\nVazgeçme benden, vazgeçme\ngeç kaldık ama hâlâ vakit var\nbir kere tut ellerimi\ngerisini zaman yazar\n[verse - female vocal]\nBen hâlâ o kızım\nseni bekleyen merdivende\n[verse - male vocal]\nben hâlâ o adamım\nsöyleyemeyen tek kelime\n[chorus - duet]\nVazgeçme benden, vazgeçme\ngeç kaldık ama hâlâ vakit var\nbir kere tut ellerimi\ngerisini zaman yazar",
+ "duration": 170,
+ "steps": 8,
+ "gen_seconds": 700,
+ "model": "ACE-Step 1.5 turbo (MIT)",
+ "credit": "Music generated with ACE-Step 1.5 (MIT License)"
+}
