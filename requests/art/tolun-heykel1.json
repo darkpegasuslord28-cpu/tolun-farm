@@ -1,0 +1,62 @@
+{
+ "name": "tolun-heykel1",
+ "model": "Lykon/dreamshaper-8",
+ "style": "single full body white marble statue of a person, smooth featureless face with no mouth, classical sculpture, soft studio light, isolated on plain pure black background, melancholic pose, centered, side view",
+ "negative": "background scenery, text, logo, watermark, colorful, multiple figures, cropped, mouth, teeth, pedestal crowd",
+ "width": 512,
+ "height": 768,
+ "steps": 6,
+ "cfg": 1.5,
+ "shots": [
+  {
+   "id": "h_kadin_ayak",
+   "prompt": "a young woman statue with long hair and a long coat standing, looking away",
+   "seed": 4801
+  },
+  {
+   "id": "h_kadin_otur",
+   "prompt": "a young woman statue with long hair sitting hugging her knees",
+   "seed": 4801
+  },
+  {
+   "id": "h_kadin_mektup",
+   "prompt": "a young woman statue with long hair holding a letter to her chest",
+   "seed": 4801
+  },
+  {
+   "id": "h_anne_tel",
+   "prompt": "an old woman statue with a headscarf holding a phone to her ear",
+   "seed": 4802
+  },
+  {
+   "id": "h_anne_kapi",
+   "prompt": "an old woman statue with a headscarf standing waiting with hands folded",
+   "seed": 4802
+  },
+  {
+   "id": "h_gitar",
+   "prompt": "a man statue with a flat cap sitting playing an acoustic guitar",
+   "seed": 4803
+  },
+  {
+   "id": "h_yolcu1",
+   "prompt": "a man statue in a coat standing holding a briefcase, looking at a phone",
+   "seed": 4804
+  },
+  {
+   "id": "h_yolcu2",
+   "prompt": "a woman statue in a coat standing with a handbag, head down",
+   "seed": 4805
+  },
+  {
+   "id": "h_cift",
+   "prompt": "two statues of a young man and woman standing back to back, not touching",
+   "seed": 4806
+  },
+  {
+   "id": "h_cocuk",
+   "prompt": "a small child statue holding a balloon string, looking up",
+   "seed": 4807
+  }
+ ]
+}
