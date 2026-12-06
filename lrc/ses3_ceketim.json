@@ -1,0 +1,464 @@
+{
+ "words": [
+  [
+   "çeketimde",
+   27.32,
+   28.72
+  ],
+  [
+   "hl",
+   28.72,
+   29.98
+  ],
+  [
+   "kışın",
+   29.98,
+   29.98
+  ],
+  [
+   "kokusu",
+   29.98,
+   29.98
+  ],
+  [
+   "sen",
+   29.98,
+   29.98
+  ],
+  [
+   "gittiğin",
+   29.98,
+   29.98
+  ],
+  [
+   "gün",
+   29.98,
+   29.98
+  ],
+  [
+   "asılı",
+   29.98,
+   29.98
+  ],
+  [
+   "kaldı",
+   29.98,
+   29.98
+  ],
+  [
+   "kışın",
+   29.98,
+   30.66
+  ],
+  [
+   "kokusu",
+   30.66,
+   31.7
+  ],
+  [
+   "sen",
+   31.7,
+   33.88
+  ],
+  [
+   "gittiğin",
+   33.88,
+   35.1
+  ],
+  [
+   "gün",
+   35.1,
+   35.76
+  ],
+  [
+   "asıldı",
+   35.76,
+   37.24
+  ],
+  [
+   "askıda",
+   37.24,
+   38.24
+  ],
+  [
+   "düğmeleri",
+   38.24,
+   41.74
+  ],
+  [
+   "koptu",
+   41.74,
+   43.28
+  ],
+  [
+   "birer",
+   43.28,
+   43.92
+  ],
+  [
+   "birer",
+   43.92,
+   45.6
+  ],
+  [
+   "tıpkı",
+   45.6,
+   47.6
+  ],
+  [
+   "söz",
+   47.6,
+   47.92
+  ],
+  [
+   "verip",
+   47.92,
+   49.5
+  ],
+  [
+   "tutamadığımız",
+   49.5,
+   53.44
+  ],
+  [
+   "yıllar",
+   53.44,
+   54.76
+  ],
+  [
+   "gibi",
+   54.76,
+   55.44
+  ],
+  [
+   "bir",
+   56.44,
+   57.44
+  ],
+  [
+   "çay",
+   57.44,
+   58.02
+  ],
+  [
+   "demledim",
+   58.02,
+   59.2
+  ],
+  [
+   "iki",
+   59.2,
+   60.18
+  ],
+  [
+   "bardağa",
+   60.18,
+   62.42
+  ],
+  [
+   "biri",
+   62.42,
+   64.32
+  ],
+  [
+   "soğudu",
+   64.32,
+   65.86
+  ],
+  [
+   "biri",
+   65.9,
+   66.94
+  ],
+  [
+   "ben",
+   66.94,
+   67.8
+  ],
+  [
+   "oldum",
+   67.8,
+   69.44
+  ],
+  [
+   "sensizliği",
+   71.64,
+   73.04
+  ],
+  [
+   "gidin",
+   73.04,
+   73.86
+  ],
+  [
+   "üstüme",
+   73.86,
+   75.12
+  ],
+  [
+   "doğru",
+   75.12,
+   75.5
+  ],
+  [
+   "geldi",
+   75.5,
+   76.44
+  ],
+  [
+   "ömrümün",
+   77.06,
+   79.06
+  ],
+  [
+   "kışında",
+   79.06,
+   80.16
+  ],
+  [
+   "taşıyan",
+   80.16,
+   82.9
+  ],
+  [
+   "dalgası",
+   82.9,
+   84.0
+  ],
+  [
+   "sen",
+   84.0,
+   84.36
+  ],
+  [
+   "kıyısı",
+   84.36,
+   85.88
+  ],
+  [
+   "ben",
+   85.88,
+   86.38
+  ],
+  [
+   "olan",
+   86.38,
+   87.34
+  ],
+  [
+   "ben",
+   87.34,
+   88.12
+  ],
+  [
+   "anıhtan",
+   118.28,
+   119.68
+  ],
+  [
+   "anılar",
+   119.68,
+   120.46
+  ],
+  [
+   "kalbim",
+   120.46,
+   126.54
+  ],
+  [
+   "gibi",
+   126.54,
+   127.02
+  ],
+  [
+   "sensizliği",
+   130.74,
+   132.14
+  ],
+  [
+   "gözlerin",
+   132.14,
+   133.28
+  ],
+  [
+   "de",
+   133.28,
+   133.86
+  ],
+  [
+   "deniz",
+   133.86,
+   134.62
+  ],
+  [
+   "var",
+   134.62,
+   135.08
+  ],
+  [
+   "adını",
+   135.08,
+   136.32
+  ],
+  [
+   "taşıyan",
+   136.32,
+   137.52
+  ],
+  [
+   "dalgası",
+   137.52,
+   139.96
+  ],
+  [
+   "sen",
+   139.96,
+   140.46
+  ],
+  [
+   "kıyısı",
+   140.46,
+   142.18
+  ],
+  [
+   "ben",
+   142.18,
+   142.86
+  ],
+  [
+   "olan",
+   142.86,
+   143.9
+  ],
+  [
+   "ben",
+   143.9,
+   144.8
+  ],
+  [
+   "anılar",
+   178.58,
+   179.98
+  ],
+  [
+   "kalbim",
+   179.98,
+   179.98
+  ],
+  [
+   "gibi",
+   179.98,
+   179.98
+  ]
+ ],
+ "lines": [
+  {
+   "line": "Ceketimde hâlâ kışın kokusu",
+   "start": 27.32,
+   "end": 29.98,
+   "score": 0.96
+  },
+  {
+   "line": "sen gittiğin gün asılı kaldı askıda",
+   "start": 29.98,
+   "end": 30.66,
+   "score": 0.9
+  },
+  {
+   "line": "düğmeleri koptu birer birer",
+   "start": 38.24,
+   "end": 45.6,
+   "score": 1.0
+  },
+  {
+   "line": "tıpkı söz verip tutamadığımız yıllar gibi",
+   "start": 45.6,
+   "end": 55.44,
+   "score": 1.0
+  },
+  {
+   "line": "Bir çay demledim iki bardağa",
+   "start": 56.44,
+   "end": 62.42,
+   "score": 1.0
+  },
+  {
+   "line": "biri soğudu, biri ben oldum",
+   "start": 62.42,
+   "end": 69.44,
+   "score": 1.0
+  },
+  {
+   "line": "SENSİZLİĞİ GİYDİM ÜSTÜME, DAR GELDİ",
+   "start": 71.64,
+   "end": 76.44,
+   "score": 0.9
+  },
+  {
+   "line": "ömrümün kışında açan son çiçektin",
+   "start": 77.06,
+   "end": 84.36,
+   "score": 0.71
+  },
+  {
+   "line": "gözlerimde bir deniz var adını taşıyan",
+   "start": 132.14,
+   "end": 137.52,
+   "score": 0.9
+  },
+  {
+   "line": "dalgası sen, kıyısı ben, boğulan ben",
+   "start": 137.52,
+   "end": 144.8,
+   "score": 0.95
+  },
+  {
+   "line": "Takvimden yaprak değil, ömür kopardım",
+   "start": null,
+   "end": null,
+   "score": 0.3
+  },
+  {
+   "line": "her pazartesi biraz daha eksildim",
+   "start": null,
+   "end": null,
+   "score": 0.27
+  },
+  {
+   "line": "bir gün dönersen kapıyı çalma",
+   "start": null,
+   "end": null,
+   "score": 0.3
+  },
+  {
+   "line": "anahtar hâlâ paspasın altında, kalbim gibi",
+   "start": 178.58,
+   "end": 179.98,
+   "score": 0.56
+  },
+  {
+   "line": "SENSİZLİĞİ GİYDİM ÜSTÜME, DAR GELDİ",
+   "start": null,
+   "end": null,
+   "score": 0
+  },
+  {
+   "line": "ömrümün kışında açan son çiçektin",
+   "start": null,
+   "end": null,
+   "score": 0
+  },
+  {
+   "line": "gözlerimde bir deniz var adını taşıyan",
+   "start": null,
+   "end": null,
+   "score": 0
+  },
+  {
+   "line": "dalgası sen, kıyısı ben, boğulan ben",
+   "start": null,
+   "end": null,
+   "score": 0
+  }
+ ]
+}
