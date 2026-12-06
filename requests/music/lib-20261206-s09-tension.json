@@ -1,0 +1,29 @@
+{
+ "name": "lib-20261206-s09-tension",
+ "tracks": [
+  {
+   "id": "s09-tension_20261206_0",
+   "caption": "horror tension rising, tremolo strings, low piano clusters, slow build, suspense, cinematic, instrumental",
+   "duration": 60,
+   "bpm": 70,
+   "keyscale": "D minor",
+   "seed": 7399560
+  },
+  {
+   "id": "s09-tension_20261206_1",
+   "caption": "horror tension rising, tremolo strings, low piano clusters, slow build, suspense, cinematic, instrumental",
+   "duration": 60,
+   "bpm": 70,
+   "keyscale": "D minor",
+   "seed": 7399561
+  },
+  {
+   "id": "s09-tension_20261206_2",
+   "caption": "horror tension rising, tremolo strings, low piano clusters, slow build, suspense, cinematic, instrumental",
+   "duration": 60,
+   "bpm": 70,
+   "keyscale": "D minor",
+   "seed": 7399562
+  }
+ ]
+}
