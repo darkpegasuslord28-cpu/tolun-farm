@@ -1,0 +1,27 @@
+{
+ "name": "tolun-kul4",
+ "model": "stabilityai/stable-diffusion-xl-base-1.0",
+ "style": "dramatic charcoal and linocut print illustration, heavy black ink, ash grey tones with a single ember orange accent, gritty, poetic, faces hidden, same hooded young man throughout",
+ "negative": "text, letters, writing, logo, watermark, visible mouth, detailed face, childish, chibi, photo, 3d render, nude",
+ "width": 1152,
+ "height": 768,
+ "steps": 8,
+ "cfg": 1.5,
+ "shots": [
+  {
+   "id": "k10_rehin",
+   "prompt": "paper dreams like little paper boats left on a pawn shop counter, dramatic light",
+   "seed": 8303
+  },
+  {
+   "id": "k11_isik",
+   "prompt": "the hooded man holding a candle that lights a whole crowd around him while he stays in darkness",
+   "seed": 8304
+  },
+  {
+   "id": "k12_safak",
+   "prompt": "the hooded man on the rooftop at dawn, ash turning into snow, first orange light on the horizon",
+   "seed": 8305
+  }
+ ]
+}

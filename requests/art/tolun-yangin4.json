@@ -1,0 +1,27 @@
+{
+ "name": "tolun-yangin4",
+ "model": "stabilityai/stable-diffusion-xl-base-1.0",
+ "style": "soft oil pastel and stained glass light, grainy crayon texture, deep red and ember orange against midnight blue, emotional, faces hidden by hair or turned away, same young woman with long dark hair throughout",
+ "negative": "text, letters, writing, logo, watermark, visible mouth, detailed face, childish, chibi, photo, 3d render, nude",
+ "width": 1152,
+ "height": 768,
+ "steps": 8,
+ "cfg": 1.5,
+ "shots": [
+  {
+   "id": "y10_kalp",
+   "prompt": "a glowing heart-shaped ember in the ashes held gently in two hands",
+   "seed": 8309
+  },
+  {
+   "id": "y11_sahne",
+   "prompt": "a woman with long hair singing on a dark stage under a red spotlight, smoke around, seen from the side, hair covering her face",
+   "seed": 8310
+  },
+  {
+   "id": "y12_yol",
+   "prompt": "a woman walking away down a road between burnt trees toward sunrise",
+   "seed": 8311
+  }
+ ]
+}

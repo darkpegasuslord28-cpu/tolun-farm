@@ -1,0 +1,27 @@
+{
+ "name": "tolun-ceketim3",
+ "model": "stabilityai/stable-diffusion-xl-base-1.0",
+ "style": "expressive impressionist oil painting, thick visible brush strokes, warm lamp light against cold winter blue, melancholic, faces hidden or turned away, same man in a dark wool coat throughout",
+ "negative": "text, letters, writing, logo, watermark, visible mouth, detailed face, childish, chibi, photo, 3d render, nude",
+ "width": 1152,
+ "height": 768,
+ "steps": 8,
+ "cfg": 1.5,
+ "shots": [
+  {
+   "id": "c07_veda",
+   "prompt": "a woman with a suitcase walking out of an apartment door, a man's hand reaching but stopping, seen from behind, winter",
+   "seed": 8300
+  },
+  {
+   "id": "c08_dugme",
+   "prompt": "close up of a coat button falling and rolling on a wooden floor, dramatic light",
+   "seed": 8301
+  },
+  {
+   "id": "c09_telefon",
+   "prompt": "a man sitting on the edge of a bed at night holding a phone, blue screen light, room in darkness, seen from behind",
+   "seed": 8302
+  }
+ ]
+}

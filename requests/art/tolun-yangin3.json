@@ -1,0 +1,27 @@
+{
+ "name": "tolun-yangin3",
+ "model": "stabilityai/stable-diffusion-xl-base-1.0",
+ "style": "soft oil pastel and stained glass light, grainy crayon texture, deep red and ember orange against midnight blue, emotional, faces hidden by hair or turned away, same young woman with long dark hair throughout",
+ "negative": "text, letters, writing, logo, watermark, visible mouth, detailed face, childish, chibi, photo, 3d render, nude",
+ "width": 1152,
+ "height": 768,
+ "steps": 8,
+ "cfg": 1.5,
+ "shots": [
+  {
+   "id": "y07_iz",
+   "prompt": "a dark burn mark shaped like a smile on a white wall, a woman's hand touching it",
+   "seed": 8306
+  },
+  {
+   "id": "y08_mektup",
+   "prompt": "letters burning in a metal bowl, flames lighting her long hair",
+   "seed": 8307
+  },
+  {
+   "id": "y09_yagmur",
+   "prompt": "rain falling on the burnt forest, small green sprouts, a woman looking up",
+   "seed": 8308
+  }
+ ]
+}

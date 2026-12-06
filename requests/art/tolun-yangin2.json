@@ -1,0 +1,27 @@
+{
+ "name": "tolun-yangin2",
+ "model": "stabilityai/stable-diffusion-xl-base-1.0",
+ "style": "soft oil pastel and stained glass light, grainy crayon texture, deep red and ember orange against midnight blue, emotional, faces hidden by hair or turned away, same young woman with long dark hair throughout",
+ "negative": "text, letters, writing, logo, watermark, visible mouth, detailed face, childish, chibi, photo, 3d render, nude",
+ "width": 1152,
+ "height": 768,
+ "steps": 8,
+ "cfg": 1.5,
+ "shots": [
+  {
+   "id": "y04_orman",
+   "prompt": "a forest on fire at night, a woman standing at the edge watching, seen from behind",
+   "seed": 8303
+  },
+  {
+   "id": "y05_ayna",
+   "prompt": "a broken mirror on a wall, a woman picking up the pieces one by one",
+   "seed": 8304
+  },
+  {
+   "id": "y06_duman",
+   "prompt": "smoke rising from a burnt house at dawn, a woman sitting on the steps hugging her knees",
+   "seed": 8305
+  }
+ ]
+}

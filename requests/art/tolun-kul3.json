@@ -1,0 +1,27 @@
+{
+ "name": "tolun-kul3",
+ "model": "stabilityai/stable-diffusion-xl-base-1.0",
+ "style": "dramatic charcoal and linocut print illustration, heavy black ink, ash grey tones with a single ember orange accent, gritty, poetic, faces hidden, same hooded young man throughout",
+ "negative": "text, letters, writing, logo, watermark, visible mouth, detailed face, childish, chibi, photo, 3d render, nude",
+ "width": 1152,
+ "height": 768,
+ "steps": 8,
+ "cfg": 1.5,
+ "shots": [
+  {
+   "id": "k07_cocuk",
+   "prompt": "a small boy in an old Istanbul neighborhood holding his mother's hand, seen from behind, ash in the air, memory",
+   "seed": 8300
+  },
+  {
+   "id": "k08_golge",
+   "prompt": "a hooded man walking while his own shadow walks the opposite way, street light",
+   "seed": 8301
+  },
+  {
+   "id": "k09_enkaz",
+   "prompt": "a hooded man climbing out of rubble at dawn, ember light, rebirth",
+   "seed": 8302
+  }
+ ]
+}
