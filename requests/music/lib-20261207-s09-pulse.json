@@ -1,0 +1,29 @@
+{
+ "name": "lib-20261207-s09-pulse",
+ "tracks": [
+  {
+   "id": "s09-pulse_20261207_0",
+   "caption": "slow heartbeat sub pulse, dark analog synth, night surveillance ambience, minimal, cold, instrumental",
+   "duration": 60,
+   "bpm": 55,
+   "keyscale": "F minor",
+   "seed": 7399570
+  },
+  {
+   "id": "s09-pulse_20261207_1",
+   "caption": "slow heartbeat sub pulse, dark analog synth, night surveillance ambience, minimal, cold, instrumental",
+   "duration": 60,
+   "bpm": 55,
+   "keyscale": "F minor",
+   "seed": 7399571
+  },
+  {
+   "id": "s09-pulse_20261207_2",
+   "caption": "slow heartbeat sub pulse, dark analog synth, night surveillance ambience, minimal, cold, instrumental",
+   "duration": 60,
+   "bpm": 55,
+   "keyscale": "F minor",
+   "seed": 7399572
+  }
+ ]
+}
