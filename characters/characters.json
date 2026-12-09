@@ -1,0 +1,315 @@
+{
+ "world": "TOLUN — Kayıp Sesler Dünyası",
+ "venue": "Kayıp Tiyatro",
+ "rules": [
+  "Yüz asla görünmez; maske her karede aynı tasarımda (maske tanımı değiştirilemez).",
+  "Her karakterin maskesi, kostümü ve renk paleti sabittir; yalnız ışık ve sahne değişebilir.",
+  "Onaylı referans görsel (ref) varsa tüm yeni görseller ve hareketli videolar ondan türetilir.",
+  "Gerçek sanatçı adı, sesi veya görünümü taklit edilmez.",
+  "Her karakterin müzik kimliği ve görsel tekniği diğerlerinden farklıdır."
+ ],
+ "style": "cinematic dark fantasy photograph, realistic, film still, volumetric fog, dramatic stage lighting, antique gold and burgundy theatre world, ultra detailed",
+ "negative": "bare face, visible human face, mouth, eyes without mask, different mask, cartoon, anime, childish, text, watermark, logo, extra limbs, deformed hands",
+ "characters": {
+  "katip": {
+   "name": "KÂTİP",
+   "nick": "Yarım Kalan Adam",
+   "gender": "m",
+   "mask": "a full face mask made of old brass typewriter keys and type letters riveted together, dark eye holes, letters A-Z embossed",
+   "costume": "long dark charcoal wool coat, loose white shirt, ink-stained fingers, old letters in his pocket",
+   "palette": "charcoal black, sepia paper, ink blue",
+   "light": "dramatic side light from a single desk lamp, warm amber",
+   "voice": "hafif pürüzlü bariton, anlatıcı gibi, duygusal rap",
+   "genre": "melankolik felsefi rap",
+   "music_identity": "piyano + boom bap + erkek anlatıcı",
+   "story": "Yıllarca gönderemediği mektupları yazan adam; her şarkısı geçmişte söyleyemediği bir cümle.",
+   "technique": "sulu boya",
+   "ref": null,
+   "forbidden": [
+    "maske tasarımını değiştirmek",
+    "yüzü göstermek",
+    "paleti değiştirmek"
+   ]
+  },
+  "guvercin": {
+   "name": "GÜVERCİN",
+   "nick": "Son Mektubun Sahibi",
+   "gender": "f",
+   "mask": "a white porcelain dove mask covering the whole face, small closed beak at the nose, fine gold hairline cracks, painted feather pattern at the temples",
+   "costume": "flowing white tulle gown, soft feather shawl, white gloves",
+   "palette": "porcelain white, warm gold, pale blue",
+   "light": "warm golden backlight, soft haze",
+   "voice": "nefesli, parlak kadın vokali; uzun duygulu nağmeler",
+   "genre": "pop-arabesk",
+   "music_identity": "yaylılar + piyano + kadın vokal",
+   "story": "Gelmeyen mektubun penceresinde yıllardır bekleyen kadın.",
+   "technique": "sulu boya",
+   "ref": null,
+   "forbidden": [
+    "maske tasarımını değiştirmek",
+    "yüzü göstermek",
+    "paleti değiştirmek"
+   ]
+  },
+  "golge": {
+   "name": "GÖLGE",
+   "nick": "Şehrin Vicdanı",
+   "gender": "m",
+   "mask": "a black mirror mask, smooth glossy black glass reflecting city lights, no visible features",
+   "costume": "long black hooded coat, hood always up",
+   "palette": "black, wet asphalt grey, sodium orange",
+   "light": "street lamp light, rain reflections",
+   "voice": "derin, tok, kontrollü karanlık",
+   "genre": "alternatif rap",
+   "music_identity": "karanlık synth + derin bas",
+   "story": "Kalabalıkta kimsenin fark etmediği adam; şehrin seslerini yalnızlığına dönüştürür.",
+   "technique": "gölge oyunu",
+   "ref": null,
+   "forbidden": [
+    "maske tasarımını değiştirmek",
+    "yüzü göstermek",
+    "paleti değiştirmek"
+   ]
+  },
+  "kirmizi": {
+   "name": "KIRMIZI",
+   "nick": "Kırık Camların Kadını",
+   "gender": "f",
+   "mask": "a cracked red porcelain mask covering the full face, deep crack lines across, glossy crimson",
+   "costume": "black leather jacket over a red dress",
+   "palette": "crimson red, black, broken glass silver",
+   "light": "hard red stage light, shattered mirror reflections",
+   "voice": "güçlü, hafif çatallı, geniş aralık",
+   "genre": "kadın vokalli pop-rock",
+   "music_identity": "canlı davul + elektro gitar",
+   "story": "Herkesin güçlü sandığı ama geceleri kendiyle savaşan kadın; öfke ile özlemin çarpışması.",
+   "technique": "kırık cam kolaj",
+   "ref": null,
+   "forbidden": [
+    "maske tasarımını değiştirmek",
+    "yüzü göstermek",
+    "paleti değiştirmek"
+   ]
+  },
+  "mihenk": {
+   "name": "MİHENK",
+   "nick": "Acının Terazisi",
+   "gender": "m",
+   "mask": "a silver crescent moon metal mask, polished hammered silver, covering forehead to mouth",
+   "costume": "dark burgundy velvet jacket, old prayer beads in hand",
+   "palette": "silver, burgundy, night blue",
+   "light": "cold moonlight",
+   "voice": "kalın, yanık, uzun nağmeli erkek",
+   "genre": "modern arabesk",
+   "music_identity": "bağlama + modern arabesk",
+   "story": "Aşkın içindeki eski kendisini arıyor.",
+   "technique": "yağlı boya",
+   "ref": null,
+   "forbidden": [
+    "maske tasarımını değiştirmek",
+    "yüzü göstermek",
+    "paleti değiştirmek"
+   ]
+  },
+  "ayaz": {
+   "name": "AYAZ",
+   "nick": "Sessizliğin Sesi",
+   "gender": "?",
+   "mask": "a half mask of frosted ice glass covering the upper face, cold translucent",
+   "costume": "grey night-shift coat, scarf",
+   "palette": "ice blue, white, grey",
+   "light": "cold blue dawn light, breath fog",
+   "voice": "fısıltıyla başlayan güçlü temiz vokal (CİNSİYET KARARI BEKLİYOR: ChatGPT=kadın, Reels=erkek)",
+   "genre": "alternatif pop",
+   "music_identity": "—",
+   "story": "Herkesin derdini dinleyip kendi derdini anlatamayan gece çalışanı.",
+   "technique": "pastel",
+   "ref": null,
+   "forbidden": [
+    "maske tasarımını değiştirmek",
+    "yüzü göstermek",
+    "paleti değiştirmek"
+   ]
+  },
+  "bozkir": {
+   "name": "BOZKIR",
+   "nick": "Uzak Yolun Yolcusu",
+   "gender": "m",
+   "mask": "a hand-carved wooden mask with Anatolian motifs",
+   "costume": "old traveler's jacket, dusty boots, worn bag",
+   "palette": "earth brown, wheat gold, dusk orange",
+   "light": "low golden hour steppe light",
+   "voice": "hafif çatallı, Anadolu ezgili erkek",
+   "genre": "Anadolu rock",
+   "music_identity": "—",
+   "story": "Köyünden ayrılıp dönen ama ait hissedemeyen yolcu.",
+   "technique": "linol baskı",
+   "ref": null,
+   "forbidden": [
+    "maske tasarımını değiştirmek",
+    "yüzü göstermek",
+    "paleti değiştirmek"
+   ]
+  },
+  "gunes": {
+   "name": "GÜNEŞ",
+   "nick": "Gülüşünün Ardındaki Kış",
+   "gender": "f",
+   "mask": "a golden sun mask with radiating rays, smiling carved mouth, covering the face",
+   "costume": "bright yellow coat over a winter dress",
+   "palette": "sun gold, warm yellow, winter grey",
+   "light": "bright warm front light with cold blue shadows",
+   "voice": "parlak, sıcak, duygulu kadın pop",
+   "genre": "pop-rock",
+   "music_identity": "—",
+   "story": "Herkesi güldüren ama mutluluğunu erteleyen kadın.",
+   "technique": "pastel",
+   "ref": null,
+   "forbidden": [
+    "maske tasarımını değiştirmek",
+    "yüzü göstermek",
+    "paleti değiştirmek"
+   ]
+  },
+  "mermer": {
+   "name": "MERMER",
+   "nick": "Taşlaşan Kalp",
+   "gender": "m",
+   "mask": "a white marble statue head, carved classical face, the whole head is stone",
+   "costume": "plain dark suit, marble dust on shoulders",
+   "palette": "marble white, grey, black",
+   "light": "museum spot light from above",
+   "voice": "sakin, düşük frekanslı, şiirsel erkek",
+   "genre": "felsefi alternatif rap",
+   "music_identity": "—",
+   "story": "Hiç ağlamayan adamın taşlaşan duyguları.",
+   "technique": "kömür kalem",
+   "ref": null,
+   "forbidden": [
+    "maske tasarımını değiştirmek",
+    "yüzü göstermek",
+    "paleti değiştirmek"
+   ]
+  },
+  "menekse": {
+   "name": "MENEKŞE",
+   "nick": "Kışta Açan Çiçek",
+   "gender": "f",
+   "mask": "a purple stained glass mask with leaded glass segments, light shining through",
+   "costume": "black lace dress, violet velvet gloves",
+   "palette": "violet, black, stained glass jewel tones",
+   "light": "colored light through stained glass",
+   "voice": "kadifemsi, derin, buğulu kadın",
+   "genre": "alternatif arabesk-pop",
+   "music_identity": "—",
+   "story": "Her terk edilişte yeniden başlayan ama kendini seçemeyen kadın.",
+   "technique": "vitray",
+   "ref": null,
+   "forbidden": [
+    "maske tasarımını değiştirmek",
+    "yüzü göstermek",
+    "paleti değiştirmek"
+   ]
+  },
+  "neon": {
+   "name": "NEON",
+   "nick": "Son Vapur",
+   "gender": "m",
+   "mask": "a face frame made of thin glowing neon tubes outlining a face, dark void inside",
+   "costume": "worn denim jacket, wet hair, Istanbul night",
+   "palette": "neon pink, cyan, dark navy",
+   "light": "neon glow, ferry lights on wet pier",
+   "voice": "hafif kirli, enerjik alternatif erkek",
+   "genre": "İstanbul alternatif rock",
+   "music_identity": "—",
+   "story": "Her gece son vapuru kaçırıp aynı sahilde aynı kişiyi bekleyen adam.",
+   "technique": "neon çizgi",
+   "ref": null,
+   "forbidden": [
+    "maske tasarımını değiştirmek",
+    "yüzü göstermek",
+    "paleti değiştirmek"
+   ]
+  },
+  "kagit": {
+   "name": "KÂĞIT",
+   "nick": "Kırılgan Ruh",
+   "gender": "f",
+   "mask": "a folded white paper origami mask with sharp geometric facets",
+   "costume": "paper-white dress with folded paper details",
+   "palette": "paper white, soft beige, ink black",
+   "light": "soft diffused window light",
+   "voice": "ince, narin, duygusal kadın",
+   "genre": "indie pop",
+   "music_identity": "—",
+   "story": "Başkalarının beklentisine göre şekil değiştiren, kimliğini arayan genç kadın.",
+   "technique": "kâğıt kolaj",
+   "ref": null,
+   "forbidden": [
+    "maske tasarımını değiştirmek",
+    "yüzü göstermek",
+    "paleti değiştirmek"
+   ]
+  },
+  "saatci": {
+   "name": "SAATÇİ",
+   "nick": "Zamansız Adam",
+   "gender": "m",
+   "mask": "a mask made of old clock gears, watch faces and brass mechanisms",
+   "costume": "leather apron over a waistcoat, magnifying loupe",
+   "palette": "brass, copper, dark brown",
+   "light": "warm workshop lamp light",
+   "voice": "orta kalın, ritmik, dramatik erkek",
+   "genre": "melankolik pop-rap",
+   "music_identity": "—",
+   "story": "Geçmişte bir dakikayı değiştirmek için ömrünü veren saat tamircisi.",
+   "technique": "stop-motion",
+   "ref": null,
+   "forbidden": [
+    "maske tasarımını değiştirmek",
+    "yüzü göstermek",
+    "paleti değiştirmek"
+   ]
+  },
+  "esik": {
+   "name": "EŞİK",
+   "nick": "—",
+   "gender": "mf",
+   "mask": "two separate masks: one half black and one half white, worn by a man and a woman",
+   "costume": "man in black suit, woman in white dress",
+   "palette": "black, white, single red thread",
+   "light": "split lighting, one cold one warm",
+   "voice": "birbirine zıt erkek ve kadın vokalleri (düet)",
+   "genre": "alternatif pop-rock",
+   "music_identity": "—",
+   "story": "Aynı ayrılığı iki farklı gözden anlatan eski sevgililer.",
+   "technique": "gölge oyunu",
+   "ref": null,
+   "forbidden": [
+    "maske tasarımını değiştirmek",
+    "yüzü göstermek",
+    "paleti değiştirmek"
+   ]
+  },
+  "sonbahar": {
+   "name": "SONBAHAR",
+   "nick": "Hatıraların Bekçisi",
+   "gender": "m",
+   "mask": "a mask made of silver autumn leaves layered over the face",
+   "costume": "old tweed coat, scarf, photographs in hand",
+   "palette": "silver, rust orange, faded brown",
+   "light": "soft late afternoon light, falling leaves",
+   "voice": "yaşanmışlık hissi veren derin, sıcak erkek",
+   "genre": "Anadolu rock + nostaljik balad",
+   "music_identity": "—",
+   "story": "Hayatının sonunda kaybettiklerine şarkı yazan adam.",
+   "technique": "yağlı boya",
+   "ref": null,
+   "forbidden": [
+    "maske tasarımını değiştirmek",
+    "yüzü göstermek",
+    "paleti değiştirmek"
+   ]
+  }
+ }
+}

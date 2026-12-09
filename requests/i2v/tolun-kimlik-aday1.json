@@ -1,0 +1,66 @@
+{
+ "name": "tolun-kimlik-aday1",
+ "t2i_model": "SG161222/RealVisXL_V5.0",
+ "items": [
+  {
+   "id": "katip_aday",
+   "model": "t2i",
+   "size": [
+    832,
+    1216
+   ],
+   "cands": 4,
+   "seed": 4100,
+   "steps": 32,
+   "cfg": 5.0,
+   "action": "a man wearing a full face mask made of old brass typewriter keys and type letters riveted together",
+   "prompt": "a man wearing a full face mask made of old brass typewriter keys and type letters riveted together, dark eye holes, letters A-Z embossed, the face is completely hidden behind the mask, long dark charcoal wool coat, loose white shirt, ink-stained fingers, old letters in his pocket, full body, standing at the center of the stage of an abandoned grand opera theatre, facing the viewer, color palette of charcoal black, sepia paper, ink blue, dramatic side light from a single desk lamp, warm amber, cinematic dark fantasy photograph, realistic, film still, volumetric fog, dramatic stage lighting, antique gold and burgundy theatre world, ultra detailed, realistic photo, shot on 35mm film, high detail",
+   "negative": "bare face, visible human face, mouth, eyes without mask, different mask, cartoon, anime, childish, text, watermark, logo, extra limbs, deformed hands"
+  },
+  {
+   "id": "katip_yakin",
+   "model": "t2i",
+   "size": [
+    832,
+    1216
+   ],
+   "cands": 3,
+   "seed": 4231,
+   "steps": 32,
+   "cfg": 5.0,
+   "action": "a man wearing a full face mask made of old brass typewriter keys and type letters riveted together",
+   "prompt": "a man wearing a full face mask made of old brass typewriter keys and type letters riveted together, dark eye holes, letters A-Z embossed, the face is completely hidden behind the mask, long dark charcoal wool coat, loose white shirt, ink-stained fingers, old letters in his pocket, close-up portrait from chest up, the mask in sharp focus, shallow depth of field, color palette of charcoal black, sepia paper, ink blue, dramatic side light from a single desk lamp, warm amber, cinematic dark fantasy photograph, realistic, film still, volumetric fog, dramatic stage lighting, antique gold and burgundy theatre world, ultra detailed, realistic photo, shot on 35mm film, high detail",
+   "negative": "bare face, visible human face, mouth, eyes without mask, different mask, cartoon, anime, childish, text, watermark, logo, extra limbs, deformed hands"
+  },
+  {
+   "id": "guvercin_aday",
+   "model": "t2i",
+   "size": [
+    832,
+    1216
+   ],
+   "cands": 4,
+   "seed": 4362,
+   "steps": 32,
+   "cfg": 5.0,
+   "action": "a woman wearing a white porcelain dove mask covering the whole face",
+   "prompt": "a woman wearing a white porcelain dove mask covering the whole face, small closed beak at the nose, fine gold hairline cracks, painted feather pattern at the temples, the face is completely hidden behind the mask, flowing white tulle gown, soft feather shawl, white gloves, full body, standing at the center of the stage of an abandoned grand opera theatre, facing the viewer, color palette of porcelain white, warm gold, pale blue, warm golden backlight, soft haze, cinematic dark fantasy photograph, realistic, film still, volumetric fog, dramatic stage lighting, antique gold and burgundy theatre world, ultra detailed, realistic photo, shot on 35mm film, high detail",
+   "negative": "bare face, visible human face, mouth, eyes without mask, different mask, cartoon, anime, childish, text, watermark, logo, extra limbs, deformed hands"
+  },
+  {
+   "id": "guvercin_yakin",
+   "model": "t2i",
+   "size": [
+    832,
+    1216
+   ],
+   "cands": 3,
+   "seed": 4493,
+   "steps": 32,
+   "cfg": 5.0,
+   "action": "a woman wearing a white porcelain dove mask covering the whole face",
+   "prompt": "a woman wearing a white porcelain dove mask covering the whole face, small closed beak at the nose, fine gold hairline cracks, painted feather pattern at the temples, the face is completely hidden behind the mask, flowing white tulle gown, soft feather shawl, white gloves, close-up portrait from chest up, the mask in sharp focus, shallow depth of field, color palette of porcelain white, warm gold, pale blue, warm golden backlight, soft haze, cinematic dark fantasy photograph, realistic, film still, volumetric fog, dramatic stage lighting, antique gold and burgundy theatre world, ultra detailed, realistic photo, shot on 35mm film, high detail",
+   "negative": "bare face, visible human face, mouth, eyes without mask, different mask, cartoon, anime, childish, text, watermark, logo, extra limbs, deformed hands"
+  }
+ ]
+}
