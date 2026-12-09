@@ -1,0 +1,40 @@
+{
+ "name": "tolun-tiyatro1",
+ "model": "stabilityai/stable-diffusion-xl-base-1.0",
+ "style": "cinematic dark fantasy, abandoned grand old opera theatre, burgundy velvet, black, antique gold, silver, midnight blue, volumetric light beams through fog, dust, candles, ultra detailed, moody",
+ "negative": "text, letters, logo, watermark, modern, cartoon, childish, people faces, mouth, nude, blurry",
+ "width": 1152,
+ "height": 768,
+ "steps": 8,
+ "cfg": 1.5,
+ "shots": [
+  {
+   "id": "t01_kapi",
+   "prompt": "huge closed ornate antique gold and black theatre doors, mist on the floor, single lamp, night, symmetrical",
+   "seed": 9100,
+   "width": 1152,
+   "height": 768
+  },
+  {
+   "id": "t02_kapi_acik",
+   "prompt": "the huge ornate theatre doors opening, warm golden light and fog pouring out, symmetrical",
+   "seed": 9101,
+   "width": 1152,
+   "height": 768
+  },
+  {
+   "id": "t03_salon_genis",
+   "prompt": "wide view from the back of a vast empty dark grand theatre hall, rows of burgundy velvet seats, balconies, distant stage with closed curtain, light beams",
+   "seed": 9102,
+   "width": 1152,
+   "height": 768
+  },
+  {
+   "id": "t04_sahne",
+   "prompt": "the grand stage of the lost theatre, burgundy curtains opening, single spotlight on an empty stage floor, fog, golden proscenium arch",
+   "seed": 9103,
+   "width": 768,
+   "height": 1152
+  }
+ ]
+}

@@ -22,7 +22,7 @@ depth = pipeline("depth-estimation", model="depth-anything/Depth-Anything-V2-Sma
 W, H, steps = req.get("width", 576), req.get("height", 1024), req.get("steps", 6); meta = []
 for sh in req["shots"]:
     t = time.time(); g = torch.Generator().manual_seed(sh.get("seed", 1))
-    im = pipe(prompt=f'{sh["prompt"]}, {req.get("style", "")}', negative_prompt=req.get("negative", ""), width=W, height=H, num_inference_steps=steps, guidance_scale=req.get("cfg", 1.5), generator=g).images[0]
+    im = pipe(prompt=f'{sh["prompt"]}, {req.get("style", "")}', negative_prompt=req.get("negative", ""), width=sh.get("width", W), height=sh.get("height", H), num_inference_steps=steps, guidance_scale=req.get("cfg", 1.5), generator=g).images[0]
     im.save(f'{out}/{sh["id"]}.png'); d = depth(im)["depth"]; d.save(f'{out}/{sh["id"]}_depth.png')
     meta.append({"id": sh["id"], "prompt": sh["prompt"], "seed": sh.get("seed", 1), "sec": round(time.time() - t, 1)}); print(sh["id"], round(time.time() - t, 1), "s", flush=True)
 json.dump({"name": name, "model": req.get("model", "Lykon/dreamshaper-8"), "license": "CreativeML OpenRAIL-M (model); outputs ours", "shots": meta}, open(f"{out}/meta.json", "w"), indent=1)

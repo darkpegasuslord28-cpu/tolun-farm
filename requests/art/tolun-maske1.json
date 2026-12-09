@@ -1,0 +1,52 @@
+{
+ "name": "tolun-maske1",
+ "model": "stabilityai/stable-diffusion-xl-base-1.0",
+ "style": "single theatre mask product shot, front view, centered, isolated on pure black background, studio rim light, ultra detailed, luxury",
+ "negative": "face, person, eyes, skin, text, logo, watermark, multiple masks",
+ "width": 768,
+ "height": 768,
+ "steps": 8,
+ "cfg": 1.5,
+ "shots": [
+  {
+   "id": "mask01",
+   "prompt": "venetian half mask, porcelain white with fine gold filigree around the eyes",
+   "seed": 9300
+  },
+  {
+   "id": "mask02",
+   "prompt": "full face mask of cracked porcelain with gold kintsugi lines",
+   "seed": 9301
+  },
+  {
+   "id": "mask03",
+   "prompt": "black lacquer half mask with silver geometric engravings",
+   "seed": 9302
+  },
+  {
+   "id": "mask04",
+   "prompt": "burgundy velvet half mask with antique gold embroidery",
+   "seed": 9303
+  },
+  {
+   "id": "mask05",
+   "prompt": "ivory bone full mask with minimal gold leaf",
+   "seed": 9304
+  },
+  {
+   "id": "mask06",
+   "prompt": "silver metal half mask with engraved feathers",
+   "seed": 9305
+  },
+  {
+   "id": "mask07",
+   "prompt": "midnight blue enamel mask with gold stars",
+   "seed": 9306
+  },
+  {
+   "id": "mask08",
+   "prompt": "bronze full mask with art deco gold lines",
+   "seed": 9307
+  }
+ ]
+}

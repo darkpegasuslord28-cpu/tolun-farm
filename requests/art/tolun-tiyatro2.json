@@ -1,0 +1,40 @@
+{
+ "name": "tolun-tiyatro2",
+ "model": "stabilityai/stable-diffusion-xl-base-1.0",
+ "style": "cinematic dark fantasy, abandoned grand old opera theatre, burgundy velvet, black, antique gold, silver, midnight blue, volumetric light beams through fog, dust, candles, ultra detailed, moody",
+ "negative": "text, letters, logo, watermark, modern, cartoon, childish, people faces, mouth, nude, blurry",
+ "width": 1152,
+ "height": 768,
+ "steps": 8,
+ "cfg": 1.5,
+ "shots": [
+  {
+   "id": "t05_koltuk_sira",
+   "prompt": "medium shot of several rows of empty burgundy velvet theatre seats with gold numbered plaques, candle light, fog",
+   "seed": 9104,
+   "width": 1152,
+   "height": 768
+  },
+  {
+   "id": "t06_balkon",
+   "prompt": "ornate golden theatre balconies and boxes in darkness, faint candle light, empty",
+   "seed": 9105,
+   "width": 1152,
+   "height": 768
+  },
+  {
+   "id": "t07_perde",
+   "prompt": "heavy burgundy velvet stage curtain closed with gold fringe, spotlight circle on it",
+   "seed": 9106,
+   "width": 768,
+   "height": 1152
+  },
+  {
+   "id": "t08_muhafiz",
+   "prompt": "a tall mysterious stage guardian figure in a long black coat and an antique silver full-face mask, holding a lantern, standing on a dark stage, fog, no visible face",
+   "seed": 9107,
+   "width": 768,
+   "height": 1152
+  }
+ ]
+}
