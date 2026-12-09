@@ -1,0 +1,31 @@
+{
+ "name": "tolun-karakter1",
+ "model": "stabilityai/stable-diffusion-xl-base-1.0",
+ "license": "CreativeML OpenRAIL-M (model); outputs ours",
+ "shots": [
+  {
+   "id": "c_katip",
+   "prompt": "a mysterious male singer standing on stage, full face mask made of old typewriter keys and letters, dark long coat with ink stains, holding old unsent letters, dramatic side light, full body, face fully hidden by the mask",
+   "seed": 9501,
+   "sec": 513.0
+  },
+  {
+   "id": "c_guvercin",
+   "prompt": "a graceful female singer on stage, white porcelain bird mask with small white wings covering the face, flowing white tulle dress, feathers floating, warm golden light, full body, face hidden by the mask",
+   "seed": 9502,
+   "sec": 491.0
+  },
+  {
+   "id": "c_duet",
+   "prompt": "the masked male singer with typewriter-key mask and the masked female singer with white porcelain bird mask standing apart on the same dark stage under two spotlights, letters and feathers falling between them, both faces hidden",
+   "seed": 9503,
+   "sec": 483.9
+  },
+  {
+   "id": "c_muhafiz_yakin",
+   "prompt": "close-up portrait of a tall stage keeper, full face black and aged silver mask with fine geometric antique engravings, one silver mark, dark eye holes, long black and deep burgundy high-collar coat with antique gold embroidery, gloved hands, dramatic cinematic rim light, fog, face fully hidden",
+   "seed": 9504,
+   "sec": 487.8
+  }
+ ]
+}
