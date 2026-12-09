@@ -6,7 +6,8 @@
   "Her karakterin maskesi, kostümü ve renk paleti sabittir; yalnız ışık ve sahne değişebilir.",
   "Onaylı referans görsel (ref) varsa tüm yeni görseller ve hareketli videolar ondan türetilir.",
   "Gerçek sanatçı adı, sesi veya görünümü taklit edilmez.",
-  "Her karakterin müzik kimliği ve görsel tekniği diğerlerinden farklıdır."
+  "Her karakterin müzik kimliği ve görsel tekniği diğerlerinden farklıdır.",
+  "Her sanatçının ses aralığı, tınısı ve ton/tempo bölgesi farklıdır (vokal alanı); şarkı isteği bu alanı otomatik kullanır, onaylanan ilk şarkının vokali sonraki şarkılarda referans ses olur."
  ],
  "style": "cinematic dark fantasy photograph, realistic, film still, volumetric fog, dramatic stage lighting, antique gold and burgundy theatre world, ultra detailed",
  "negative": "bare face, visible human face, mouth, eyes without mask, different mask, cartoon, anime, childish, text, watermark, logo, extra limbs, deformed hands",
@@ -30,7 +31,14 @@
     "yüzü göstermek",
     "paleti değiştirmek"
    ],
-   "notes": "Yarım Mektup baştan yeniden yazılacak (Oğulcan, 9 Ara): yeni söz, yeni nakarat, yeni klip."
+   "notes": "Yarım Mektup baştan yeniden yazılacak (Oğulcan, 9 Ara): yeni söz, yeni nakarat, yeni klip.",
+   "vokal": {
+    "aralik": "bariton (G2–E4)",
+    "tini": "kısık, pürüzlü, anlatıcı",
+    "teslim": "konuşur gibi rap, dramatik duraklar",
+    "ton_bpm": "minör, 78–88 BPM",
+    "caption": "husky raspy baritone male rap voice, low register, spoken-word storytelling"
+   }
   },
   "guvercin": {
    "name": "GÜVERCİN",
@@ -51,7 +59,14 @@
     "yüzü göstermek",
     "paleti değiştirmek"
    ],
-   "notes": "Yarım Mektup baştan yeniden yazılacak (Oğulcan, 9 Ara): yeni söz, yeni nakarat, yeni klip."
+   "notes": "Yarım Mektup baştan yeniden yazılacak (Oğulcan, 9 Ara): yeni söz, yeni nakarat, yeni klip.",
+   "vokal": {
+    "aralik": "lirik soprano (C4–A5)",
+    "tini": "nefesli, parlak, ince",
+    "teslim": "uzun süslemeli nağmeler, yumuşak girişler",
+    "ton_bpm": "minör, 70–84 BPM",
+    "caption": "breathy bright high lyric soprano female voice, long ornamented melismas"
+   }
   },
   "golge": {
    "name": "GÖLGE",
@@ -71,7 +86,14 @@
     "maske tasarımını değiştirmek",
     "yüzü göstermek",
     "paleti değiştirmek"
-   ]
+   ],
+   "vokal": {
+    "aralik": "bas (E2–C4)",
+    "tini": "derin, tok, soğuk, kontrollü",
+    "teslim": "alçak sesli, ağır ritim, fısıltı geçişleri",
+    "ton_bpm": "minör, 72–80 BPM",
+    "caption": "very deep dark bass male voice, cold controlled low rap, near-whisper"
+   }
   },
   "kirmizi": {
    "name": "KIRMIZI",
@@ -91,7 +113,14 @@
     "maske tasarımını değiştirmek",
     "yüzü göstermek",
     "paleti değiştirmek"
-   ]
+   ],
+   "vokal": {
+    "aralik": "mezzo-soprano belting (A3–E5)",
+    "tini": "güçlü, hafif çatallı, sert",
+    "teslim": "sessiz kıta, patlayan nakarat",
+    "ton_bpm": "minör, 92–104 BPM",
+    "caption": "powerful raspy mezzo-soprano female rock voice, chest belting chorus"
+   }
   },
   "mihenk": {
    "name": "MİHENK",
@@ -111,7 +140,14 @@
     "maske tasarımını değiştirmek",
     "yüzü göstermek",
     "paleti değiştirmek"
-   ]
+   ],
+   "vokal": {
+    "aralik": "yüksek bariton/tenor (C3–A4)",
+    "tini": "yanık, sıcak, titreşimli",
+    "teslim": "arabesk uzun nağmeler, gırtlak süslemeleri",
+    "ton_bpm": "minör/makam hissi, 66–76 BPM",
+    "caption": "burning warm male tenor-baritone arabesk voice, long vibrato melismas"
+   }
   },
   "ayaz": {
    "name": "AYAZ",
@@ -131,7 +167,14 @@
     "maske tasarımını değiştirmek",
     "yüzü göstermek",
     "paleti değiştirmek"
-   ]
+   ],
+   "vokal": {
+    "aralik": "tenor (D3–B4)",
+    "tini": "temiz, ince, kırılgan",
+    "teslim": "fısıltıyla başlar, nakaratta açılır",
+    "ton_bpm": "80–90 BPM",
+    "caption": "clean fragile male tenor voice starting in whisper, opening up on chorus"
+   }
   },
   "bozkir": {
    "name": "BOZKIR",
