@@ -1,0 +1,55 @@
+{
+ "name": "tolun-kimlik-cpu1",
+ "model": "stabilityai/stable-diffusion-xl-base-1.0",
+ "license": "CreativeML OpenRAIL-M (model); outputs ours",
+ "shots": [
+  {
+   "id": "katip_aday_1",
+   "prompt": "a man wearing a full face mask made of old brass typewriter keys and type letters riveted together, dark eye holes, letters A-Z embossed, the face is completely hidden by the mask, long dark charcoal wool coat, loose white shirt, ink-stained fingers, old letters in his pocket, full body standing center stage of an abandoned grand opera theatre, facing the viewer, color palette charcoal black, sepia paper, ink blue, dramatic side light from a single desk lamp, warm amber",
+   "seed": 7642,
+   "sec": 459.3
+  },
+  {
+   "id": "katip_aday_2",
+   "prompt": "a man wearing a full face mask made of old brass typewriter keys and type letters riveted together, dark eye holes, letters A-Z embossed, the face is completely hidden by the mask, long dark charcoal wool coat, loose white shirt, ink-stained fingers, old letters in his pocket, full body standing center stage of an abandoned grand opera theatre, facing the viewer, color palette charcoal black, sepia paper, ink blue, dramatic side light from a single desk lamp, warm amber",
+   "seed": 7739,
+   "sec": 444.4
+  },
+  {
+   "id": "katip_aday_3",
+   "prompt": "a man wearing a full face mask made of old brass typewriter keys and type letters riveted together, dark eye holes, letters A-Z embossed, the face is completely hidden by the mask, long dark charcoal wool coat, loose white shirt, ink-stained fingers, old letters in his pocket, full body standing center stage of an abandoned grand opera theatre, facing the viewer, color palette charcoal black, sepia paper, ink blue, dramatic side light from a single desk lamp, warm amber",
+   "seed": 7836,
+   "sec": 443.9
+  },
+  {
+   "id": "guvercin_aday_1",
+   "prompt": "a woman wearing a white porcelain dove mask covering the whole face, small closed beak at the nose, fine gold hairline cracks, painted feather pattern at the temples, the face is completely hidden by the mask, flowing white tulle gown, soft feather shawl, white gloves, full body standing center stage of an abandoned grand opera theatre, facing the viewer, color palette porcelain white, warm gold, pale blue, warm golden backlight, soft haze",
+   "seed": 7636,
+   "sec": 450.9
+  },
+  {
+   "id": "guvercin_aday_2",
+   "prompt": "a woman wearing a white porcelain dove mask covering the whole face, small closed beak at the nose, fine gold hairline cracks, painted feather pattern at the temples, the face is completely hidden by the mask, flowing white tulle gown, soft feather shawl, white gloves, full body standing center stage of an abandoned grand opera theatre, facing the viewer, color palette porcelain white, warm gold, pale blue, warm golden backlight, soft haze",
+   "seed": 7733,
+   "sec": 454.3
+  },
+  {
+   "id": "guvercin_aday_3",
+   "prompt": "a woman wearing a white porcelain dove mask covering the whole face, small closed beak at the nose, fine gold hairline cracks, painted feather pattern at the temples, the face is completely hidden by the mask, flowing white tulle gown, soft feather shawl, white gloves, full body standing center stage of an abandoned grand opera theatre, facing the viewer, color palette porcelain white, warm gold, pale blue, warm golden backlight, soft haze",
+   "seed": 7830,
+   "sec": 449.0
+  },
+  {
+   "id": "golge_aday_1",
+   "prompt": "a man wearing a black mirror mask, smooth glossy black glass reflecting city lights, no visible features, the face is completely hidden by the mask, long black hooded coat, hood always up, full body standing center stage of an abandoned grand opera theatre, facing the viewer, color palette black, wet asphalt grey, sodium orange, street lamp light, rain reflections",
+   "seed": 7171,
+   "sec": 457.5
+  },
+  {
+   "id": "golge_aday_2",
+   "prompt": "a man wearing a black mirror mask, smooth glossy black glass reflecting city lights, no visible features, the face is completely hidden by the mask, long black hooded coat, hood always up, full body standing center stage of an abandoned grand opera theatre, facing the viewer, color palette black, wet asphalt grey, sodium orange, street lamp light, rain reflections",
+   "seed": 7268,
+   "sec": 453.6
+  }
+ ]
+}
