@@ -1,0 +1,82 @@
+[
+ {
+  "id": "salon_ugultu_t0",
+  "ok": true,
+  "sec": 34
+ },
+ {
+  "id": "salon_ugultu_t1",
+  "ok": true,
+  "sec": 29
+ },
+ {
+  "id": "kapi_gicirti_t0",
+  "ok": true,
+  "sec": 29
+ },
+ {
+  "id": "kapi_gicirti_t1",
+  "ok": true,
+  "sec": 29
+ },
+ {
+  "id": "alkis_t0",
+  "ok": true,
+  "sec": 29
+ },
+ {
+  "id": "alkis_t1",
+  "ok": true,
+  "sec": 29
+ },
+ {
+  "id": "gerilim_drone_t0",
+  "ok": true,
+  "sec": 29
+ },
+ {
+  "id": "gerilim_drone_t1",
+  "ok": true,
+  "sec": 29
+ },
+ {
+  "id": "perde_swoosh_t0",
+  "ok": true,
+  "sec": 31
+ },
+ {
+  "id": "perde_swoosh_t1",
+  "ok": true,
+  "sec": 31
+ },
+ {
+  "id": "isik_parilti_t0",
+  "ok": true,
+  "sec": 31
+ },
+ {
+  "id": "isik_parilti_t1",
+  "ok": true,
+  "sec": 32
+ },
+ {
+  "id": "muhur_t0",
+  "ok": true,
+  "sec": 31
+ },
+ {
+  "id": "muhur_t1",
+  "ok": true,
+  "sec": 31
+ },
+ {
+  "id": "gong_arsiv_t0",
+  "ok": true,
+  "sec": 31
+ },
+ {
+  "id": "gong_arsiv_t1",
+  "ok": true,
+  "sec": 30
+ }
+]
