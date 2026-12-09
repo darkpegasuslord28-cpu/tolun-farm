@@ -1,0 +1,15 @@
+{
+ "id": "kr_kirik_aynalar_d",
+ "title": "Kırık Aynalar",
+ "bpm": 96,
+ "keyscale": "E minor",
+ "caption": "emotional Turkish pop-rock, powerful slightly raspy female vocal with wide range, live drums, distorted electric guitars, driving bass, quiet verse then explosive anthemic chorus, angry and longing, clear Turkish diction, every word sung clearly and intelligibly, vocals upfront in the mix",
+ "lyrics": "[Intro - clean guitar, glass breaking]\n\n[Verse 1 - female, restrained]\nGündüz en çok gülen benim, herkes güçlü sanır\nakşam olunca aynada bir yabancı kalır\nseni sevdiğim gözlerle bakmayı öğrenmişim\nsen gidince gözlerimi de götürmüşsün sanki\nsaçlarımı kestim, odamı boyadım, yetmedi\nduvarlar hâlâ senin sesini ezberde tutar\n\n[Pre-Chorus - rising]\nBir çatlak açtım kendi elimle\nkim olduğumu göreyim diye\n\n[Chorus - full power]\nKırık aynalarda kaldım yine\nadını kazıdım her birine\nbeni ben yapan ne varsa gitti\nbir tek sesin kaldı içimde\n\n[Verse 2 - harder]\nÖfkem bir kibrit, özlemim benzin\nyaktım ne varsa, külünde yine sen\ngüçlü kadın dediler, alkışladılar\nkimse sormadı gece kaçta ağladığımı\n\n[Chorus]\nKırık aynalarda kaldım yine\nadını kazıdım her birine\nbeni ben yapan ne varsa gitti\nbir tek sesin kaldı içimde\n\n[Bridge - quiet, then building]\nTopluyorum parçaları, kanıyor ellerim\nher biri bir ben, her biri bir gece\nbu sefer kendimi seçeceğim\n\n[Final Chorus - key change, belting]\nKırık aynalarda kaldım yine\nadını kazıdım her birine\nbeni ben yapan ne varsa gitti\nbir tek sesin kaldı içimde\n\n[Outro - single guitar]",
+ "duration": 175,
+ "steps": 24,
+ "lang": "tr",
+ "seed": 727,
+ "gen_seconds": 686,
+ "model": "ACE-Step 1.5 turbo (MIT)",
+ "credit": "Music generated with ACE-Step 1.5 (MIT License)"
+}

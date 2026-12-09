@@ -1,0 +1,15 @@
+{
+ "id": "kt_yarim_mektup_c",
+ "title": "Yarım Mektup",
+ "bpm": 82,
+ "keyscale": "A minor",
+ "caption": "cinematic Turkish duet, dark melancholic philosophical rap verses by a husky male baritone with dramatic pauses, answered by a breathy emotional female singer with long ornamented melismas on the chorus, felt piano, string quartet, soft boom bap drums, deep bass, typewriter clicks, starts intimate and swells into a powerful emotional chorus, clear Turkish diction, every word sung clearly and intelligibly, vocals upfront in the mix",
+ "lyrics": "[Intro - piano, typewriter clicks]\n\n[Verse 1 - male rap, low, intimate]\nMasada bir lamba, kâğıtta yarım bir cümle\nmürekkep kurumadan sildim adını her gece\non yedi kış geçti, aynı saatte uyandım\ncesaret dediğin şey bir pul kadar ağırmış meğer\nçekmecede yüz mektup, hiçbiri yola çıkmadı\nher biri bir özür, her biri bir itiraf\nsen sordun mu bilmem, ben hiç cevap vermedim\nsusmak da bir yazıymış, sen okumadın yalnız\n\n[Pre-Chorus - female, soft]\nPencerede bir kuş, kanadında senin sesin\ngelmeyen bir kapı, bitmeyen bir bekleyiş\n\n[Chorus - female, powerful, long melisma]\nBir yarım mektup kaldı elimde\nbir eski yağmur var gözlerimde\nsen beni duydun mu uzaklardan\nben hâlâ bekliyorum o yerde\n\n[Verse 2 - male rap, building]\nZarfın içi boştu, ben de sandım ki bitti\noysa boşluk bile bir cevaptı, ben görmedim\nharfleri söktüm daktilodan, taktım yüzüme\nkonuşamadığım her şeyi şimdi şarkı yaptım\nsen pencerende ben masamda aynı yıldıza baktık\naynı gece ikimiz de aynı yerden üşüdük\n\n[Chorus - duet, both voices]\nBir yarım mektup kaldı elimde\nbir eski yağmur var gözlerimde\nsen beni duydun mu uzaklardan\nben hâlâ bekliyorum o yerde\n\n[Bridge - female whisper, male spoken]\nGönder artık... gönder artık\nGönderemem... gönderemem\n\n[Final Chorus - duet, full strings]\nBir yarım mektup kaldı elimde\nbir eski yağmur var gözlerimde\nsen beni duydun mu uzaklardan\nben hâlâ bekliyorum o yerde\n\n[Outro - piano, single typewriter key]",
+ "duration": 175,
+ "steps": 24,
+ "lang": "tr",
+ "seed": 313,
+ "gen_seconds": 677,
+ "model": "ACE-Step 1.5 turbo (MIT)",
+ "credit": "Music generated with ACE-Step 1.5 (MIT License)"
+}
