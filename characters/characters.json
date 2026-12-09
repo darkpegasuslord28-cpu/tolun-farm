@@ -29,7 +29,8 @@
     "maske tasarımını değiştirmek",
     "yüzü göstermek",
     "paleti değiştirmek"
-   ]
+   ],
+   "notes": "Yarım Mektup baştan yeniden yazılacak (Oğulcan, 9 Ara): yeni söz, yeni nakarat, yeni klip."
   },
   "guvercin": {
    "name": "GÜVERCİN",
@@ -49,7 +50,8 @@
     "maske tasarımını değiştirmek",
     "yüzü göstermek",
     "paleti değiştirmek"
-   ]
+   ],
+   "notes": "Yarım Mektup baştan yeniden yazılacak (Oğulcan, 9 Ara): yeni söz, yeni nakarat, yeni klip."
   },
   "golge": {
    "name": "GÖLGE",
@@ -114,12 +116,12 @@
   "ayaz": {
    "name": "AYAZ",
    "nick": "Sessizliğin Sesi",
-   "gender": "?",
+   "gender": "m",
    "mask": "a half mask of frosted ice glass covering the upper face, cold translucent",
    "costume": "grey night-shift coat, scarf",
    "palette": "ice blue, white, grey",
    "light": "cold blue dawn light, breath fog",
-   "voice": "fısıltıyla başlayan güçlü temiz vokal (CİNSİYET KARARI BEKLİYOR: ChatGPT=kadın, Reels=erkek)",
+   "voice": "fısıltıyla başlayıp nakaratta açılan temiz, güçlü erkek vokali",
    "genre": "alternatif pop",
    "music_identity": "—",
    "story": "Herkesin derdini dinleyip kendi derdini anlatamayan gece çalışanı.",
