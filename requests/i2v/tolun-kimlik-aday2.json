@@ -1,0 +1,51 @@
+{
+ "name": "tolun-kimlik-aday2",
+ "t2i_model": "SG161222/RealVisXL_V5.0",
+ "items": [
+  {
+   "id": "golge_aday",
+   "model": "t2i",
+   "size": [
+    832,
+    1216
+   ],
+   "cands": 3,
+   "seed": 4100,
+   "steps": 32,
+   "cfg": 5.0,
+   "action": "a man wearing a black mirror mask",
+   "prompt": "a man wearing a black mirror mask, smooth glossy black glass reflecting city lights, no visible features, the face is completely hidden behind the mask, long black hooded coat, hood always up, full body, standing at the center of the stage of an abandoned grand opera theatre, facing the viewer, color palette of black, wet asphalt grey, sodium orange, street lamp light, rain reflections, cinematic dark fantasy photograph, realistic, film still, volumetric fog, dramatic stage lighting, antique gold and burgundy theatre world, ultra detailed, realistic photo, shot on 35mm film, high detail",
+   "negative": "bare face, visible human face, mouth, eyes without mask, different mask, cartoon, anime, childish, text, watermark, logo, extra limbs, deformed hands"
+  },
+  {
+   "id": "kirmizi_aday",
+   "model": "t2i",
+   "size": [
+    832,
+    1216
+   ],
+   "cands": 3,
+   "seed": 4231,
+   "steps": 32,
+   "cfg": 5.0,
+   "action": "a woman wearing a cracked red porcelain mask covering the full face",
+   "prompt": "a woman wearing a cracked red porcelain mask covering the full face, deep crack lines across, glossy crimson, the face is completely hidden behind the mask, black leather jacket over a red dress, full body, standing at the center of the stage of an abandoned grand opera theatre, facing the viewer, color palette of crimson red, black, broken glass silver, hard red stage light, shattered mirror reflections, cinematic dark fantasy photograph, realistic, film still, volumetric fog, dramatic stage lighting, antique gold and burgundy theatre world, ultra detailed, realistic photo, shot on 35mm film, high detail",
+   "negative": "bare face, visible human face, mouth, eyes without mask, different mask, cartoon, anime, childish, text, watermark, logo, extra limbs, deformed hands"
+  },
+  {
+   "id": "mihenk_aday",
+   "model": "t2i",
+   "size": [
+    832,
+    1216
+   ],
+   "cands": 3,
+   "seed": 4362,
+   "steps": 32,
+   "cfg": 5.0,
+   "action": "a man wearing a silver crescent moon metal mask",
+   "prompt": "a man wearing a silver crescent moon metal mask, polished hammered silver, covering forehead to mouth, the face is completely hidden behind the mask, dark burgundy velvet jacket, old prayer beads in hand, full body, standing at the center of the stage of an abandoned grand opera theatre, facing the viewer, color palette of silver, burgundy, night blue, cold moonlight, cinematic dark fantasy photograph, realistic, film still, volumetric fog, dramatic stage lighting, antique gold and burgundy theatre world, ultra detailed, realistic photo, shot on 35mm film, high detail",
+   "negative": "bare face, visible human face, mouth, eyes without mask, different mask, cartoon, anime, childish, text, watermark, logo, extra limbs, deformed hands"
+  }
+ ]
+}
