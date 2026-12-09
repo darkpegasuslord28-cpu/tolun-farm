@@ -1,0 +1,26 @@
+[
+ {
+  "id": "e_golge",
+  "ok": true,
+  "cer": -0.09,
+  "asr": " Bu şehir adımı hiç bilmedi. Ama ben her sokağın sesini ezbere biliyorum.",
+  "dur": 4.64,
+  "sec": 86
+ },
+ {
+  "id": "e_kirmizi",
+  "ok": true,
+  "cer": -0.086,
+  "asr": " kırık aynalarda kaldım yine. Ama bu gece hepsini topladım.",
+  "dur": 3.68,
+  "sec": 53
+ },
+ {
+  "id": "e_mihenk",
+  "ok": true,
+  "cer": -0.077,
+  "asr": " İçimde sabah hiç doğmadı. Ama bu sahnede belki bir ışık görürüm.",
+  "dur": 4.16,
+  "sec": 59
+ }
+]
