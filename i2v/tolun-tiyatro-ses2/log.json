@@ -1,0 +1,90 @@
+[
+ {
+  "id": "n_acilis1",
+  "ok": true,
+  "cer": -0.072,
+  "asr": " Uzun zamandır kapalı olan bir tiyatro, duvarlarında yarım kalmış hikayeler, sahnesinde söylenmemiş şarkılar saklı.",
+  "dur": 7.52,
+  "sec": 121
+ },
+ {
+  "id": "n_acilis2",
+  "ok": true,
+  "cer": -0.06,
+  "asr": " Fakat bu gece bir şey değişiyor. Kapılar yeniden açılıyor.",
+  "dur": 4.8,
+  "sec": 67
+ },
+ {
+  "id": "n_tanik",
+  "ok": true,
+  "cer": -0.06,
+  "asr": " İlk gelenler yalnızca seyirci olmayacak. Onlar kayıp tiyatronun ilk tanıkları olacak. Her birine bir koltuk ayrılacak. Her birine bir maske verilecek.",
+  "dur": 11.2,
+  "sec": 143
+ },
+ {
+  "id": "n_muhafiz",
+  "ok": true,
+  "cer": -0.09,
+  "asr": " Ve her gece olduğu gibi sahnenin bekçisi yerini alıyor.",
+  "dur": 4.48,
+  "sec": 52
+ },
+ {
+  "id": "n_katip",
+  "ok": true,
+  "cer": -0.034,
+  "asr": " Bazı mektuplar hiç gönderilmez. Yıllarca bir çekmecede bekler. Bu gece gönderilemeyen mektupların sahibi sahnede. Katip ve onu yıllardır bekleyen ses. Güvercin.",
+  "dur": 12.8,
+  "sec": 161
+ },
+ {
+  "id": "n_salon",
+  "ok": true,
+  "cer": -0.081,
+  "asr": " Sahnedeki sesleri duyduk. Peki, ya bu gece onları dinleyenler? Bakalım Kayıp Tiyatronun salonunda kimler var?",
+  "dur": 8.32,
+  "sec": 107
+ },
+ {
+  "id": "n_kapanis",
+  "ok": true,
+  "cer": -0.007,
+  "asr": " Bu gece burada bırakılan her ses arşive yazıldı. Hikayemiz bitmedi. Kayıp tiyatro. Yarın gece yeniden açılacak.",
+  "dur": 8.96,
+  "sec": 128
+ },
+ {
+  "id": "n_arsiv",
+  "ok": true,
+  "cer": -0.05,
+  "asr": " Arşive yeni bir iz bırakıldı. Bu gece unutulmayacak.",
+  "dur": 4.32,
+  "sec": 56
+ },
+ {
+  "id": "k_giris",
+  "ok": true,
+  "cer": -0.051,
+  "asr": " Yazdım, her gece yazdım ama hiçbirini göndermedim. Bu gece belki ilk kez biri okur.",
+  "dur": 6.56,
+  "sec": 98
+ },
+ {
+  "id": "g_giris",
+  "ok": true,
+  "cer": -0.04,
+  "asr": " Ben hala o penseredeyim. Her kuş geçtiğinde onun sesini getirir diye bekliyorum.",
+  "dur": 6.08,
+  "sec": 77
+ },
+ {
+  "id": "k_rekabet",
+  "ok": true,
+  "cer": -0.047,
+  "asr": " Güvercin sen beklemeyi seçtin. Ben susmayı. Bakalım bu gece hangimizin sesi daha uzağa gidecek.",
+  "dur": 7.84,
+  "sec": 87
+ }
+]
