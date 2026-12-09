@@ -1,0 +1,803 @@
+{
+ "words": [
+  [
+   "sabah",
+   11.7,
+   13.02
+  ],
+  [
+   "yedi",
+   13.02,
+   13.3
+  ],
+  [
+   "otuz",
+   13.3,
+   14.06
+  ],
+  [
+   "aynı",
+   14.36,
+   15.2
+  ],
+  [
+   "durak",
+   15.2,
+   15.76
+  ],
+  [
+   "aynı",
+   16.16,
+   16.36
+  ],
+  [
+   "yüzler",
+   16.36,
+   17.02
+  ],
+  [
+   "binlerce",
+   17.02,
+   18.7
+  ],
+  [
+   "omuz",
+   18.7,
+   19.14
+  ],
+  [
+   "değdi",
+   19.14,
+   19.6
+  ],
+  [
+   "omzuma",
+   19.6,
+   20.46
+  ],
+  [
+   "hiçbiri",
+   20.6,
+   22.44
+  ],
+  [
+   "dönmedi",
+   22.44,
+   23.04
+  ],
+  [
+   "camlara",
+   23.04,
+   25.34
+  ],
+  [
+   "yazılmış",
+   25.34,
+   26.24
+  ],
+  [
+   "isimleri",
+   26.24,
+   27.4
+  ],
+  [
+   "okurum",
+   27.4,
+   28.5
+  ],
+  [
+   "gece",
+   28.5,
+   28.8
+  ],
+  [
+   "bir",
+   30.0,
+   31.1
+  ],
+  [
+   "de",
+   31.1,
+   31.32
+  ],
+  [
+   "yağımı",
+   31.32,
+   31.96
+  ],
+  [
+   "ıslatırken",
+   31.96,
+   33.44
+  ],
+  [
+   "adımı",
+   33.44,
+   34.1
+  ],
+  [
+   "sorar",
+   34.1,
+   34.84
+  ],
+  [
+   "bu",
+   35.72,
+   36.42
+  ],
+  [
+   "şehir",
+   36.42,
+   37.34
+  ],
+  [
+   "adımı",
+   37.34,
+   37.86
+  ],
+  [
+   "hiç",
+   37.86,
+   38.42
+  ],
+  [
+   "bilemedi",
+   38.42,
+   39.42
+  ],
+  [
+   "sokadılar",
+   41.9,
+   43.3
+  ],
+  [
+   "derdim",
+   43.3,
+   43.98
+  ],
+  [
+   "edinler",
+   43.98,
+   44.9
+  ],
+  [
+   "hedi",
+   44.9,
+   45.64
+  ],
+  [
+   "bir",
+   48.58,
+   49.98
+  ],
+  [
+   "ışık",
+   49.98,
+   50.44
+  ],
+  [
+   "yanıyor",
+   50.44,
+   51.02
+  ],
+  [
+   "içimde",
+   51.02,
+   52.2
+  ],
+  [
+   "hala",
+   52.2,
+   52.88
+  ],
+  [
+   "ama",
+   54.54,
+   55.24
+  ],
+  [
+   "kimse",
+   55.24,
+   55.68
+  ],
+  [
+   "kapımı",
+   55.68,
+   56.66
+  ],
+  [
+   "çalmadı",
+   56.66,
+   58.24
+  ],
+  [
+   "gece",
+   61.46,
+   62.68
+  ],
+  [
+   "var",
+   62.68,
+   63.02
+  ],
+  [
+   "diyesi",
+   63.02,
+   63.56
+  ],
+  [
+   "boş",
+   63.56,
+   63.84
+  ],
+  [
+   "otobüs",
+   63.84,
+   64.44
+  ],
+  [
+   "son",
+   64.44,
+   65.32
+  ],
+  [
+   "sefer",
+   65.32,
+   66.3
+  ],
+  [
+   "iyilik",
+   67.82,
+   69.04
+  ],
+  [
+   "de",
+   69.04,
+   69.46
+  ],
+  [
+   "görünmez",
+   69.46,
+   70.24
+  ],
+  [
+   "bu",
+   70.24,
+   70.52
+  ],
+  [
+   "şehir",
+   70.52,
+   70.94
+  ],
+  [
+   "de",
+   70.94,
+   71.1
+  ],
+  [
+   "ben",
+   71.1,
+   71.38
+  ],
+  [
+   "gibi",
+   71.38,
+   71.78
+  ],
+  [
+   "belki",
+   73.0,
+   73.84
+  ],
+  [
+   "o",
+   73.84,
+   74.06
+  ],
+  [
+   "çocuk",
+   74.06,
+   74.32
+  ],
+  [
+   "şimdi",
+   74.32,
+   74.74
+  ],
+  [
+   "bu",
+   74.74,
+   74.98
+  ],
+  [
+   "şarkayı",
+   74.98,
+   75.5
+  ],
+  [
+   "dinliyor",
+   75.5,
+   76.12
+  ],
+  [
+   "bu",
+   77.53,
+   78.14
+  ],
+  [
+   "şehir",
+   78.14,
+   79.14
+  ],
+  [
+   "adımı",
+   79.14,
+   79.84
+  ],
+  [
+   "hiç",
+   79.84,
+   80.42
+  ],
+  [
+   "bilmedi",
+   80.42,
+   81.36
+  ],
+  [
+   "bir",
+   83.85,
+   84.46
+  ],
+  [
+   "ışık",
+   84.46,
+   85.16
+  ],
+  [
+   "yanıyor",
+   85.16,
+   86.26
+  ],
+  [
+   "içimde",
+   86.26,
+   87.5
+  ],
+  [
+   "hala",
+   87.5,
+   88.34
+  ],
+  [
+   "ama",
+   91.34,
+   92.74
+  ],
+  [
+   "kimse",
+   92.74,
+   93.26
+  ],
+  [
+   "kapımı",
+   93.26,
+   94.14
+  ],
+  [
+   "çalmadı",
+   94.14,
+   95.02
+  ],
+  [
+   "bu",
+   98.5,
+   99.9
+  ],
+  [
+   "şehir",
+   99.9,
+   100.44
+  ],
+  [
+   "adımı",
+   100.44,
+   100.82
+  ],
+  [
+   "hiç",
+   100.82,
+   101.78
+  ],
+  [
+   "bilmedi",
+   101.78,
+   102.56
+  ],
+  [
+   "bir",
+   104.62,
+   106.02
+  ],
+  [
+   "ışık",
+   106.02,
+   106.38
+  ],
+  [
+   "yanıyor",
+   106.38,
+   107.2
+  ],
+  [
+   "içimde",
+   107.2,
+   108.6
+  ],
+  [
+   "hala",
+   108.6,
+   109.5
+  ],
+  [
+   "ama",
+   109.5,
+   111.1
+  ],
+  [
+   "kimse",
+   111.1,
+   111.44
+  ],
+  [
+   "kapımı",
+   111.44,
+   112.06
+  ],
+  [
+   "çalmadı",
+   112.06,
+   113.06
+  ],
+  [
+   "bu",
+   114.0,
+   114.94
+  ],
+  [
+   "şehir",
+   114.94,
+   115.44
+  ],
+  [
+   "adımı",
+   115.44,
+   116.0
+  ],
+  [
+   "hiç",
+   116.0,
+   117.86
+  ],
+  [
+   "bilmedi",
+   117.86,
+   118.82
+  ],
+  [
+   "sokadılar",
+   120.38,
+   121.78
+  ],
+  [
+   "derdimi",
+   121.78,
+   122.88
+  ],
+  [
+   "dinlemedi",
+   122.88,
+   124.86
+  ],
+  [
+   "bir",
+   126.0,
+   126.82
+  ],
+  [
+   "ışık",
+   126.82,
+   127.28
+  ],
+  [
+   "yanıyor",
+   127.28,
+   127.94
+  ],
+  [
+   "içimde",
+   127.94,
+   130.16
+  ],
+  [
+   "hala",
+   130.16,
+   131.4
+  ],
+  [
+   "ama",
+   143.08,
+   144.48
+  ],
+  [
+   "sadece",
+   144.48,
+   145.88
+  ],
+  [
+   "bir",
+   145.88,
+   146.26
+  ],
+  [
+   "kez",
+   146.26,
+   146.66
+  ],
+  [
+   "bak",
+   146.66,
+   146.92
+  ],
+  [
+   "bu",
+   147.92,
+   148.96
+  ],
+  [
+   "şehir",
+   148.96,
+   149.92
+  ],
+  [
+   "adımı",
+   149.92,
+   150.32
+  ],
+  [
+   "hiç",
+   150.32,
+   150.9
+  ],
+  [
+   "bilmedi",
+   150.9,
+   151.78
+  ],
+  [
+   "sokadılar",
+   154.32,
+   155.72
+  ],
+  [
+   "derdimi",
+   155.72,
+   156.5
+  ],
+  [
+   "dinlemedi",
+   156.5,
+   157.88
+  ],
+  [
+   "bir",
+   159.52,
+   160.92
+  ],
+  [
+   "ışık",
+   160.92,
+   161.36
+  ],
+  [
+   "yanıyor",
+   161.36,
+   161.94
+  ],
+  [
+   "içimde",
+   161.94,
+   163.16
+  ],
+  [
+   "hala",
+   163.16,
+   163.98
+  ],
+  [
+   "ama",
+   165.88,
+   166.58
+  ],
+  [
+   "kimse",
+   166.58,
+   167.42
+  ],
+  [
+   "kapımı",
+   167.42,
+   168.3
+  ],
+  [
+   "çalmadı",
+   168.3,
+   169.26
+  ]
+ ],
+ "lines": [
+  {
+   "line": "Sabah yedi otuz, aynı durak, aynı yüzler",
+   "start": 11.7,
+   "end": 17.02,
+   "score": 1.0
+  },
+  {
+   "line": "binlerce omuz değdi omzuma, hiçbiri dönmedi",
+   "start": 17.02,
+   "end": 23.04,
+   "score": 1.0
+  },
+  {
+   "line": "camlara yazılmış isimleri okurum gece",
+   "start": 23.04,
+   "end": 28.8,
+   "score": 1.0
+  },
+  {
+   "line": "benimkini yazan olmadı, ben de yazmadım",
+   "start": 92.74,
+   "end": 100.82,
+   "score": 0.52
+  },
+  {
+   "line": "aynalı maskem var, herkes kendini görür",
+   "start": 116.0,
+   "end": 126.82,
+   "score": 0.4
+  },
+  {
+   "line": "beni kimse görmez, buna alıştım çoktan",
+   "start": 165.88,
+   "end": 169.26,
+   "score": 0.43
+  },
+  {
+   "line": "sokak lambası tanır beni, bir de kaldırım",
+   "start": null,
+   "end": null,
+   "score": 0
+  },
+  {
+   "line": "bir de yağmur, ıslatırken adımı sorar",
+   "start": null,
+   "end": null,
+   "score": 0
+  },
+  {
+   "line": "Bu şehir adımı hiç bilmedi",
+   "start": null,
+   "end": null,
+   "score": 0
+  },
+  {
+   "line": "sokaklar derdimi dinlemedi",
+   "start": null,
+   "end": null,
+   "score": 0
+  },
+  {
+   "line": "bir ışık yanıyor içimde hâlâ",
+   "start": null,
+   "end": null,
+   "score": 0
+  },
+  {
+   "line": "ama kimse kapımı çalmadı",
+   "start": null,
+   "end": null,
+   "score": 0
+  },
+  {
+   "line": "Gece vardiyası, boş otobüs, son sefer",
+   "start": null,
+   "end": null,
+   "score": 0
+  },
+  {
+   "line": "şoför bile bakmaz, ben arka koltukta bir gölge",
+   "start": null,
+   "end": null,
+   "score": 0
+  },
+  {
+   "line": "bir çocuk vardı yıllar önce, kaybolmuştu",
+   "start": null,
+   "end": null,
+   "score": 0
+  },
+  {
+   "line": "elini tuttum, evine bıraktım, kimse bilmedi",
+   "start": null,
+   "end": null,
+   "score": 0
+  },
+  {
+   "line": "iyilik de görünmez bu şehirde, ben gibi",
+   "start": null,
+   "end": null,
+   "score": 0
+  },
+  {
+   "line": "belki o çocuk şimdi bu şarkıyı dinliyor",
+   "start": null,
+   "end": null,
+   "score": 0
+  },
+  {
+   "line": "Bu şehir adımı hiç bilmedi",
+   "start": null,
+   "end": null,
+   "score": 0
+  },
+  {
+   "line": "sokaklar derdimi dinlemedi",
+   "start": null,
+   "end": null,
+   "score": 0
+  },
+  {
+   "line": "bir ışık yanıyor içimde hâlâ",
+   "start": null,
+   "end": null,
+   "score": 0
+  },
+  {
+   "line": "ama kimse kapımı çalmadı",
+   "start": null,
+   "end": null,
+   "score": 0
+  },
+  {
+   "line": "Bak bana... sadece bir kere bak",
+   "start": null,
+   "end": null,
+   "score": 0
+  },
+  {
+   "line": "Bu şehir adımı hiç bilmedi",
+   "start": null,
+   "end": null,
+   "score": 0
+  },
+  {
+   "line": "sokaklar derdimi dinlemedi",
+   "start": null,
+   "end": null,
+   "score": 0
+  },
+  {
+   "line": "bir ışık yanıyor içimde hâlâ",
+   "start": null,
+   "end": null,
+   "score": 0
+  },
+  {
+   "line": "ama kimse kapımı çalmadı",
+   "start": null,
+   "end": null,
+   "score": 0
+  }
+ ]
+}
