@@ -12,11 +12,16 @@ dit = AceStepHandler(); t0 = time.time()
 msg, ok = dit.initialize_service(project_root=ACE, config_path="acestep-v15-turbo", device="cpu", offload_to_cpu=False, quantization=os.environ.get("ACE_QUANT", "int8_weight_only") or None)
 print("init", ok, msg[:300], round(time.time() - t0), "sn"); assert ok, msg
 llm = LLMHandler()                                                   # başlatılmadı → DiT-only (CPU'da hızlı yol)
+def _ref(r):   # referans ses: yerel yol ya da URL (ör. music-cache raw) → aynı vokal/tını
+    if not r or not str(r).startswith("http"): return r or None
+    import urllib.request; fp = "/tmp/ref_" + os.path.basename(r.split("?")[0]); 
+    if not os.path.exists(fp): urllib.request.urlretrieve(r, fp)
+    return fp
 for tr in R["tracks"]:
     t1 = time.time()
     p = GenerationParams(caption=tr["caption"], lyrics=tr.get("lyrics", "[Instrumental]"), instrumental=not tr.get("lyrics"), duration=float(tr.get("duration", 60)), bpm=tr.get("bpm"),
                          keyscale=tr.get("keyscale", ""), inference_steps=int(tr.get("steps", 8)), seed=int(tr.get("seed", 42)), thinking=False,
-                         vocal_language=tr.get("lang", R.get("lang", "unknown")), reference_audio=tr.get("ref") or None)
+                         vocal_language=tr.get("lang", R.get("lang", "unknown")), reference_audio=_ref(tr.get("ref")))
     res = generate_music(dit, llm, p, GenerationConfig(batch_size=1, audio_format="wav"), save_dir=out)
     if not res.success: print("HATA", tr["id"], res.error); continue
     src = res.audios[0]["path"]; dst = os.path.join(out, tr["id"] + ".ogg")
