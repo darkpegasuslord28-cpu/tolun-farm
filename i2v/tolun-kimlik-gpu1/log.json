@@ -1,0 +1,48 @@
+[
+ {
+  "id": "katip_aday",
+  "model": "t2i",
+  "ok": true,
+  "sec": 181,
+  "clip": [
+   31.109,
+   29.25,
+   31.562,
+   32.094
+  ]
+ },
+ {
+  "id": "katip_yakin",
+  "model": "t2i",
+  "ok": true,
+  "sec": 95,
+  "clip": [
+   29.516,
+   30.078,
+   29.438
+  ]
+ },
+ {
+  "id": "guvercin_aday",
+  "model": "t2i",
+  "ok": true,
+  "sec": 133,
+  "clip": [
+   24.938,
+   27.25,
+   21.172,
+   25.266
+  ]
+ },
+ {
+  "id": "guvercin_yakin",
+  "model": "t2i",
+  "ok": true,
+  "sec": 100,
+  "clip": [
+   26.031,
+   25.141,
+   24.469
+  ]
+ }
+]
