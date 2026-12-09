@@ -1,0 +1,72 @@
+[
+ {
+  "id": "n_acilis1",
+  "voice": "anl",
+  "ok": true,
+  "sec": 69.5,
+  "dur": 6.84
+ },
+ {
+  "id": "n_acilis2",
+  "voice": "anl",
+  "ok": true,
+  "sec": 41.7,
+  "dur": 4.56
+ },
+ {
+  "id": "n_tanik",
+  "voice": "anl",
+  "ok": true,
+  "sec": 66.7,
+  "dur": 7.72
+ },
+ {
+  "id": "n_muhafiz",
+  "voice": "anl",
+  "ok": true,
+  "sec": 40.4,
+  "dur": 4.44
+ },
+ {
+  "id": "n_katip",
+  "voice": "anl",
+  "ok": true,
+  "sec": 78.0,
+  "dur": 9.0
+ },
+ {
+  "id": "n_salon",
+  "voice": "anl",
+  "ok": true,
+  "sec": 48.8,
+  "dur": 5.44
+ },
+ {
+  "id": "n_kapanis",
+  "voice": "anl",
+  "ok": true,
+  "sec": 55.4,
+  "dur": 6.28
+ },
+ {
+  "id": "k_giris",
+  "voice": "katip",
+  "ok": true,
+  "sec": 60.6,
+  "dur": 5.76
+ },
+ {
+  "id": "g_giris",
+  "voice": "guvercin",
+  "ok": true,
+  "sec": 56.8,
+  "dur": 5.48
+ },
+ {
+  "id": "k_rekabet",
+  "voice": "katip",
+  "ok": true,
+  "sec": 58.2,
+  "dur": 5.76
+ }
+]
