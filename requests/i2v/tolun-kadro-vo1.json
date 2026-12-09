@@ -1,0 +1,42 @@
+{
+ "name": "tolun-kadro-vo1",
+ "mode": "voxcpm",
+ "tts_model": "openbmb/VoxCPM2",
+ "lang": "tr",
+ "takes": 4,
+ "steps": 20,
+ "voices": {
+  "golge": {
+   "design": "male, deep calm controlled low voice, cold and distant, quiet city night, slightly husky",
+   "cfg": 2.0
+  },
+  "kirmizi": {
+   "design": "woman in her late twenties, strong slightly raspy voice, proud but wounded, intense",
+   "cfg": 2.0
+  },
+  "mihenk": {
+   "design": "middle aged man, deep warm burning voice, sorrowful, slow, heavy-hearted",
+   "cfg": 2.0
+  }
+ },
+ "lines": [
+  {
+   "id": "e_golge",
+   "voice": "golge",
+   "text": "Bu şehir adımı hiç bilmedi. Ama ben her sokağın sesini ezbere biliyorum.",
+   "style": "low, slow, calm"
+  },
+  {
+   "id": "e_kirmizi",
+   "voice": "kirmizi",
+   "text": "Kırık aynalarda kaldım yine. Ama bu gece hepsini topladım.",
+   "style": "proud, wounded, firm"
+  },
+  {
+   "id": "e_mihenk",
+   "voice": "mihenk",
+   "text": "İçimde sabah hiç doğmadı. Ama bu sahnede belki bir ışık görürüm.",
+   "style": "sorrowful, slow, deep"
+  }
+ ]
+}
