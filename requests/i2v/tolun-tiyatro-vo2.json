@@ -1,0 +1,90 @@
+{
+ "name": "tolun-tiyatro-vo2",
+ "mode": "voxcpm",
+ "tts_model": "openbmb/VoxCPM2",
+ "lang": "tr",
+ "takes": 4,
+ "steps": 20,
+ "voices": {
+  "anl": {
+   "design": "deep resonant older male narrator voice, mysterious, theatrical, slow and grave, cinematic storyteller, warm low tone",
+   "cfg": 2.0
+  },
+  "katip": {
+   "design": "male in his thirties, soft husky baritone, melancholic and tired, intimate, speaks quietly like confessing",
+   "cfg": 2.0
+  },
+  "guvercin": {
+   "design": "young woman, soft breathy warm voice, melancholic and yearning, gentle, slightly trembling",
+   "cfg": 2.0
+  }
+ },
+ "lines": [
+  {
+   "id": "n_acilis1",
+   "voice": "anl",
+   "text": "Uzun zamandır kapalı olan bir tiyatro... Duvarlarında yarım kalmış hikâyeler, sahnesinde söylenmemiş şarkılar saklı.",
+   "style": "slow, mysterious, long pauses"
+  },
+  {
+   "id": "n_acilis2",
+   "voice": "anl",
+   "text": "Fakat bu gece bir şey değişiyor. Kapılar... yeniden açılıyor.",
+   "style": "slow, building suspense, whisper at the end"
+  },
+  {
+   "id": "n_tanik",
+   "voice": "anl",
+   "text": "İlk gelenler yalnızca seyirci olmayacak. Onlar, Kayıp Tiyatro'nun ilk tanıkları olacak. Her birine bir koltuk ayrılacak. Her birine bir maske verilecek.",
+   "style": "solemn, ceremonial, slow"
+  },
+  {
+   "id": "n_muhafiz",
+   "voice": "anl",
+   "text": "Ve her gece olduğu gibi... sahnenin bekçisi yerini alıyor.",
+   "style": "low, reverent, slow"
+  },
+  {
+   "id": "n_katip",
+   "voice": "anl",
+   "text": "Bazı mektuplar hiç gönderilmez. Yıllarca bir çekmecede bekler. Bu gece, gönderilemeyen mektupların sahibi sahnede. KATİP... ve onu yıllardır bekleyen ses: GÜVERCİN.",
+   "style": "sad, tender, slow"
+  },
+  {
+   "id": "n_salon",
+   "voice": "anl",
+   "text": "Sahnedeki sesleri duyduk. Peki ya bu gece onları dinleyenler? Bakalım Kayıp Tiyatro'nun salonunda kimler var...",
+   "style": "curious, warm, slow"
+  },
+  {
+   "id": "n_kapanis",
+   "voice": "anl",
+   "text": "Bu gece burada bırakılan her ses, arşive yazıldı. Hikâyemiz bitmedi. Kayıp Tiyatro... yarın gece yeniden açılacak.",
+   "style": "warm, solemn, hopeful, slow"
+  },
+  {
+   "id": "n_arsiv",
+   "voice": "anl",
+   "text": "Arşive yeni bir iz bırakıldı. Bu gece unutulmayacak.",
+   "style": "grand, ceremonial, slow"
+  },
+  {
+   "id": "k_giris",
+   "voice": "katip",
+   "text": "Yazdım... Her gece yazdım. Ama hiçbirini göndermedim. Bu gece belki... ilk kez biri okur.",
+   "style": "broken, hesitant, quiet"
+  },
+  {
+   "id": "g_giris",
+   "voice": "guvercin",
+   "text": "Ben hâlâ o penceredeyim. Her kuş geçtiğinde, onun sesini getirir diye bekliyorum.",
+   "style": "longing, soft, sad"
+  },
+  {
+   "id": "k_rekabet",
+   "voice": "katip",
+   "text": "GÜVERCİN... Sen beklemeyi seçtin. Ben susmayı. Bakalım bu gece hangimizin sesi daha uzağa gidecek.",
+   "style": "calm, slightly challenging, proud"
+  }
+ ]
+}
