@@ -1,0 +1,23 @@
+[
+ {
+  "id": "v_kapi",
+  "model": "wan",
+  "ok": true,
+  "sec": 3905,
+  "motion": 16.748
+ },
+ {
+  "id": "v_salon",
+  "model": "wan",
+  "ok": true,
+  "sec": 3672,
+  "motion": 0.308
+ },
+ {
+  "id": "v_perde",
+  "model": "wan",
+  "ok": true,
+  "sec": 3619,
+  "motion": 0.962
+ }
+]
