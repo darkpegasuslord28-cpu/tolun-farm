@@ -1,0 +1,31 @@
+{
+ "name": "tolun-tiyatro2",
+ "model": "stabilityai/stable-diffusion-xl-base-1.0",
+ "license": "CreativeML OpenRAIL-M (model); outputs ours",
+ "shots": [
+  {
+   "id": "t05_koltuk_sira",
+   "prompt": "medium shot of several rows of empty burgundy velvet theatre seats with gold numbered plaques, candle light, fog",
+   "seed": 9104,
+   "sec": 753.8
+  },
+  {
+   "id": "t06_balkon",
+   "prompt": "ornate golden theatre balconies and boxes in darkness, faint candle light, empty",
+   "seed": 9105,
+   "sec": 734.6
+  },
+  {
+   "id": "t07_perde",
+   "prompt": "heavy burgundy velvet stage curtain closed with gold fringe, spotlight circle on it",
+   "seed": 9106,
+   "sec": 750.8
+  },
+  {
+   "id": "t08_muhafiz",
+   "prompt": "a tall mysterious stage guardian figure in a long black coat and an antique silver full-face mask, holding a lantern, standing on a dark stage, fog, no visible face",
+   "seed": 9107,
+   "sec": 753.8
+  }
+ ]
+}
