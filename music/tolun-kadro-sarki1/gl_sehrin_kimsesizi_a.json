@@ -1,0 +1,15 @@
+{
+ "id": "gl_sehrin_kimsesizi_a",
+ "title": "Şehrin Kimsesizi",
+ "bpm": 78,
+ "keyscale": "D minor",
+ "caption": "dark atmospheric Turkish alternative rap, deep calm controlled male voice, cold analog synth pads, heavy deep sub bass, slow trap drums with rain and distant city ambience, haunting sung hook with reverb, nocturnal and lonely",
+ "lyrics": "[Intro - rain, distant traffic, synth pad]\n\n[Verse 1 - deep male rap, slow, controlled]\nSabah yedi otuz, aynı durak, aynı yüzler\nbinlerce omuz değdi omzuma, hiçbiri dönmedi\ncamlara yazılmış isimleri okurum gece\nbenimkini yazan olmadı, ben de yazmadım\naynalı maskem var, herkes kendini görür\nbeni kimse görmez, buna alıştım çoktan\nsokak lambası tanır beni, bir de kaldırım\nbir de yağmur, ıslatırken adımı sorar\n\n[Chorus - sung, haunting]\nBu şehir adımı hiç bilmedi\nsokaklar derdimi dinlemedi\nbir ışık yanıyor içimde hâlâ\nama kimse kapımı çalmadı\n\n[Verse 2 - rap, slightly louder]\nGece vardiyası, boş otobüs, son sefer\nşoför bile bakmaz, ben arka koltukta bir gölge\nbir çocuk vardı yıllar önce, kaybolmuştu\nelini tuttum, evine bıraktım, kimse bilmedi\niyilik de görünmez bu şehirde, ben gibi\nbelki o çocuk şimdi bu şarkıyı dinliyor\n\n[Chorus]\nBu şehir adımı hiç bilmedi\nsokaklar derdimi dinlemedi\nbir ışık yanıyor içimde hâlâ\nama kimse kapımı çalmadı\n\n[Bridge - whispered]\nBak bana... sadece bir kere bak\n\n[Final Chorus - full, layered]\nBu şehir adımı hiç bilmedi\nsokaklar derdimi dinlemedi\nbir ışık yanıyor içimde hâlâ\nama kimse kapımı çalmadı\n\n[Outro - rain fades]",
+ "duration": 175,
+ "steps": 12,
+ "lang": "tr",
+ "seed": 102,
+ "gen_seconds": 675,
+ "model": "ACE-Step 1.5 turbo (MIT)",
+ "credit": "Music generated with ACE-Step 1.5 (MIT License)"
+}
