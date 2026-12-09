@@ -1,0 +1,115 @@
+{
+ "not": "Hiçbir deneme silinmez (Oğulcan, 9 Ara: 'emeğimiz boşa gitmesin'). Her deneme bir yerde kullanılır: canlı performans, YouTube tam sürüm, Shorts nakarat kesiti, alternatif/akustik versiyon, fragman müziği.",
+ "sarkilar": {
+  "kt_yarim_mektup": {
+   "sanatci": "katip+guvercin",
+   "baslik": "Yarım Mektup",
+   "denemeler": {
+    "a": {
+     "dosya": "music-cache/music/tolun-kadro-sarki1/kt_yarim_mektup_a.ogg",
+     "durum": "saklı",
+     "kullanim": null
+    },
+    "b": {
+     "dosya": "music-cache/music/tolun-kadro-sarki1/kt_yarim_mektup_b.ogg",
+     "durum": "saklı",
+     "kullanim": null
+    },
+    "c": {
+     "dosya": "music-cache/music/tolun-kadro-sarki3/kt_yarim_mektup_c.ogg",
+     "durum": "üretimde",
+     "kullanim": null
+    },
+    "d": {
+     "dosya": "music-cache/music/tolun-kadro-sarki4/kt_yarim_mektup_d.ogg",
+     "durum": "üretimde",
+     "kullanim": null
+    }
+   }
+  },
+  "gl_sehrin_kimsesizi": {
+   "sanatci": "golge",
+   "baslik": "Şehrin Kimsesizi",
+   "denemeler": {
+    "a": {
+     "dosya": "music-cache/music/tolun-kadro-sarki1/gl_sehrin_kimsesizi_a.ogg",
+     "durum": "saklı",
+     "kullanim": null
+    },
+    "b": {
+     "dosya": "music-cache/music/tolun-kadro-sarki1/gl_sehrin_kimsesizi_b.ogg",
+     "durum": "saklı",
+     "kullanim": null
+    },
+    "c": {
+     "dosya": "music-cache/music/tolun-kadro-sarki3/gl_sehrin_kimsesizi_c.ogg",
+     "durum": "üretimde",
+     "kullanim": null
+    },
+    "d": {
+     "dosya": "music-cache/music/tolun-kadro-sarki4/gl_sehrin_kimsesizi_d.ogg",
+     "durum": "üretimde",
+     "kullanim": null
+    }
+   }
+  },
+  "kr_kirik_aynalar": {
+   "sanatci": "kirmizi",
+   "baslik": "Kırık Aynalar",
+   "denemeler": {
+    "a": {
+     "dosya": "music-cache/music/tolun-kadro-sarki2/kr_kirik_aynalar_a.ogg",
+     "durum": "saklı",
+     "kullanim": null
+    },
+    "b": {
+     "dosya": "music-cache/music/tolun-kadro-sarki2/kr_kirik_aynalar_b.ogg",
+     "durum": "saklı",
+     "kullanim": null
+    },
+    "c": {
+     "dosya": "music-cache/music/tolun-kadro-sarki3/kr_kirik_aynalar_c.ogg",
+     "durum": "üretimde",
+     "kullanim": null
+    },
+    "d": {
+     "dosya": "music-cache/music/tolun-kadro-sarki4/kr_kirik_aynalar_d.ogg",
+     "durum": "üretimde",
+     "kullanim": null
+    }
+   }
+  },
+  "mh_bana_kalan": {
+   "sanatci": "mihenk",
+   "baslik": "Bana Kalan",
+   "denemeler": {
+    "a": {
+     "dosya": "music-cache/music/tolun-kadro-sarki2/mh_bana_kalan_a.ogg",
+     "durum": "saklı",
+     "kullanim": null
+    },
+    "b": {
+     "dosya": "music-cache/music/tolun-kadro-sarki2/mh_bana_kalan_b.ogg",
+     "durum": "saklı",
+     "kullanim": null
+    }
+   }
+  },
+  "eski_yarim_mektup": {
+   "sanatci": "katip+guvercin",
+   "baslik": "Yarım Mektup (ilk sürüm)",
+   "denemeler": {
+    "a": {
+     "dosya": "music-cache/music/tr-ses3-5/ses3_mektup_duet.ogg",
+     "durum": "saklı",
+     "kullanim": "Instagram'da paylaşıldı; arşiv/akustik sürüm"
+    },
+    "b": {
+     "dosya": "music-cache/music/tr-ses3-5/ses3_mektup_duet_b.ogg",
+     "durum": "saklı",
+     "kullanim": null
+    }
+   }
+  }
+ }
+}
