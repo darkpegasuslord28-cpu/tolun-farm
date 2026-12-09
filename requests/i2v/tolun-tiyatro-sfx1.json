@@ -1,0 +1,11 @@
+{"name":"tolun-tiyatro-sfx1","mode":"sfx","takes":2,"steps":150,
+"items":[
+{"id":"salon_ugultu","prompt":"large old theatre hall ambience before a show, soft murmur of a quiet audience, distant rustling, reverberant room tone","sec":10,"seed":51},
+{"id":"kapi_gicirti","prompt":"huge heavy old wooden theatre doors slowly creaking open in a large reverberant hall","sec":6,"seed":52},
+{"id":"alkis","prompt":"warm theatre audience applause in a large reverberant opera hall, enthusiastic then fading","sec":8,"seed":53},
+{"id":"gerilim_drone","prompt":"dark mysterious cinematic ambient drone, low strings and soft choir pad, slow, suspenseful, no drums","sec":10,"seed":54},
+{"id":"perde_swoosh","prompt":"heavy velvet curtain sliding open with a soft whoosh, theatre stage","sec":4,"seed":55},
+{"id":"isik_parilti","prompt":"magical soft sparkling chime shimmer, gentle fairy dust","sec":3,"seed":56},
+{"id":"muhur","prompt":"wax seal stamp pressed onto paper then envelope paper rustle","sec":3,"seed":57},
+{"id":"gong_arsiv","prompt":"deep resonant ceremonial gong hit with long reverberant tail in a big hall","sec":6,"seed":58}
+]}
