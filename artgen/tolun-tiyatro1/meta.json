@@ -1,0 +1,31 @@
+{
+ "name": "tolun-tiyatro1",
+ "model": "stabilityai/stable-diffusion-xl-base-1.0",
+ "license": "CreativeML OpenRAIL-M (model); outputs ours",
+ "shots": [
+  {
+   "id": "t01_kapi",
+   "prompt": "huge closed ornate antique gold and black theatre doors, mist on the floor, single lamp, night, symmetrical",
+   "seed": 9100,
+   "sec": 489.8
+  },
+  {
+   "id": "t02_kapi_acik",
+   "prompt": "the huge ornate theatre doors opening, warm golden light and fog pouring out, symmetrical",
+   "seed": 9101,
+   "sec": 497.1
+  },
+  {
+   "id": "t03_salon_genis",
+   "prompt": "wide view from the back of a vast empty dark grand theatre hall, rows of burgundy velvet seats, balconies, distant stage with closed curtain, light beams",
+   "seed": 9102,
+   "sec": 498.7
+  },
+  {
+   "id": "t04_sahne",
+   "prompt": "the grand stage of the lost theatre, burgundy curtains opening, single spotlight on an empty stage floor, fog, golden proscenium arch",
+   "seed": 9103,
+   "sec": 492.0
+  }
+ ]
+}
