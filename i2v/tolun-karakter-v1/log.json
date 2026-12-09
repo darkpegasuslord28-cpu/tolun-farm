@@ -1,0 +1,23 @@
+[
+ {
+  "id": "v_muhafiz",
+  "model": "wan",
+  "ok": true,
+  "sec": 4049,
+  "motion": 1.962
+ },
+ {
+  "id": "v_guvercin",
+  "model": "wan",
+  "ok": true,
+  "sec": 3730,
+  "motion": 6.25
+ },
+ {
+  "id": "v_katip",
+  "model": "wan",
+  "ok": true,
+  "sec": 3669,
+  "motion": 1.481
+ }
+]
