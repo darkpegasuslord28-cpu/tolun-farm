@@ -1,0 +1,29 @@
+{
+ "name": "lib-20261209-lofi-mars",
+ "tracks": [
+  {
+   "id": "lofi-mars_20261209_0",
+   "caption": "lofi study music, soft piano, warm vinyl, gentle beat, calm focus, dreamy, instrumental",
+   "duration": 60,
+   "bpm": 75,
+   "keyscale": "F major",
+   "seed": 7399590
+  },
+  {
+   "id": "lofi-mars_20261209_1",
+   "caption": "lofi study music, soft piano, warm vinyl, gentle beat, calm focus, dreamy, instrumental",
+   "duration": 60,
+   "bpm": 75,
+   "keyscale": "F major",
+   "seed": 7399591
+  },
+  {
+   "id": "lofi-mars_20261209_2",
+   "caption": "lofi study music, soft piano, warm vinyl, gentle beat, calm focus, dreamy, instrumental",
+   "duration": 60,
+   "bpm": 75,
+   "keyscale": "F major",
+   "seed": 7399592
+  }
+ ]
+}
