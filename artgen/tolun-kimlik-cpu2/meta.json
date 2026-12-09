@@ -1,0 +1,55 @@
+{
+ "name": "tolun-kimlik-cpu2",
+ "model": "stabilityai/stable-diffusion-xl-base-1.0",
+ "license": "CreativeML OpenRAIL-M (model); outputs ours",
+ "shots": [
+  {
+   "id": "kirmizi_aday_1",
+   "prompt": "a woman wearing a cracked red porcelain mask covering the full face, deep crack lines across, glossy crimson, the face is completely hidden by the mask, black leather jacket over a red dress, full body standing center stage of an abandoned grand opera theatre, facing the viewer, color palette crimson red, black, broken glass silver, hard red stage light, shattered mirror reflections",
+   "seed": 7529,
+   "sec": 814.3
+  },
+  {
+   "id": "kirmizi_aday_2",
+   "prompt": "a woman wearing a cracked red porcelain mask covering the full face, deep crack lines across, glossy crimson, the face is completely hidden by the mask, black leather jacket over a red dress, full body standing center stage of an abandoned grand opera theatre, facing the viewer, color palette crimson red, black, broken glass silver, hard red stage light, shattered mirror reflections",
+   "seed": 7626,
+   "sec": 799.6
+  },
+  {
+   "id": "kirmizi_aday_3",
+   "prompt": "a woman wearing a cracked red porcelain mask covering the full face, deep crack lines across, glossy crimson, the face is completely hidden by the mask, black leather jacket over a red dress, full body standing center stage of an abandoned grand opera theatre, facing the viewer, color palette crimson red, black, broken glass silver, hard red stage light, shattered mirror reflections",
+   "seed": 7723,
+   "sec": 798.6
+  },
+  {
+   "id": "mihenk_aday_1",
+   "prompt": "a man wearing a silver crescent moon metal mask, polished hammered silver, covering forehead to mouth, the face is completely hidden by the mask, dark burgundy velvet jacket, old prayer beads in hand, full body standing center stage of an abandoned grand opera theatre, facing the viewer, color palette silver, burgundy, night blue, cold moonlight",
+   "seed": 7994,
+   "sec": 807.4
+  },
+  {
+   "id": "mihenk_aday_2",
+   "prompt": "a man wearing a silver crescent moon metal mask, polished hammered silver, covering forehead to mouth, the face is completely hidden by the mask, dark burgundy velvet jacket, old prayer beads in hand, full body standing center stage of an abandoned grand opera theatre, facing the viewer, color palette silver, burgundy, night blue, cold moonlight",
+   "seed": 8091,
+   "sec": 793.2
+  },
+  {
+   "id": "mihenk_aday_3",
+   "prompt": "a man wearing a silver crescent moon metal mask, polished hammered silver, covering forehead to mouth, the face is completely hidden by the mask, dark burgundy velvet jacket, old prayer beads in hand, full body standing center stage of an abandoned grand opera theatre, facing the viewer, color palette silver, burgundy, night blue, cold moonlight",
+   "seed": 8188,
+   "sec": 792.6
+  },
+  {
+   "id": "katip_yakin_1",
+   "prompt": "a man wearing a full face mask made of old brass typewriter keys and type letters riveted together, dark eye holes, letters A-Z embossed, the face is completely hidden by the mask, long dark charcoal wool coat, loose white shirt, ink-stained fingers, old letters in his pocket, close portrait from chest up, the mask in sharp focus, color palette charcoal black, sepia paper, ink blue, dramatic side light from a single desk lamp, warm amber",
+   "seed": 7642,
+   "sec": 805.4
+  },
+  {
+   "id": "guvercin_yakin_1",
+   "prompt": "a woman wearing a white porcelain dove mask covering the whole face, small closed beak at the nose, fine gold hairline cracks, painted feather pattern at the temples, the face is completely hidden by the mask, flowing white tulle gown, soft feather shawl, white gloves, close portrait from chest up, the mask in sharp focus, color palette porcelain white, warm gold, pale blue, warm golden backlight, soft haze",
+   "seed": 7636,
+   "sec": 805.9
+  }
+ ]
+}
