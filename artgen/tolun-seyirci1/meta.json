@@ -1,0 +1,43 @@
+{
+ "name": "tolun-seyirci1",
+ "model": "stabilityai/stable-diffusion-xl-base-1.0",
+ "license": "CreativeML OpenRAIL-M (model); outputs ours",
+ "shots": [
+  {
+   "id": "s01_salon_dolu",
+   "prompt": "wide view from the stage of a full theatre audience, every seated person wears an ornate venetian mask, rows of red velvet seats filled with masked silent spectators in dark formal clothes, candles",
+   "seed": 9301,
+   "sec": 750.3
+  },
+  {
+   "id": "s02_sira",
+   "prompt": "a row of five masked spectators seated in red velvet theatre seats, venetian masks of gold, silver, white porcelain and black lace, dark elegant clothes, they look toward the stage, soft stage light on masks",
+   "seed": 9302,
+   "sec": 734.2
+  },
+  {
+   "id": "s03_tek",
+   "prompt": "close portrait of a single seated theatre spectator wearing an ornate gold and white venetian mask that hides the whole face, dark velvet coat, red velvet seat behind, warm candlelight from the side, empty space below for text",
+   "seed": 9303,
+   "sec": 746.4
+  },
+  {
+   "id": "s04_balkon_dolu",
+   "prompt": "ornate gold theatre balcony filled with masked spectators leaning on the railing, venetian masks, chandeliers, candlelight, view from below",
+   "seed": 9304,
+   "sec": 750.8
+  },
+  {
+   "id": "s05_tek_kadin",
+   "prompt": "close portrait of a single seated woman spectator wearing a silver and midnight blue venetian mask covering the face, dark dress, red velvet theatre seat, candlelight",
+   "seed": 9305,
+   "sec": 746.5
+  },
+  {
+   "id": "s06_sahne_isik",
+   "prompt": "empty theatre stage with a single golden spotlight circle on the wooden floor, red velvet curtains open, fog, view from the audience with silhouettes of masked heads in the foreground",
+   "seed": 9306,
+   "sec": 745.7
+  }
+ ]
+}
