@@ -8,7 +8,7 @@
   "Gerçek sanatçı adı, sesi veya görünümü taklit edilmez.",
   "Her karakterin müzik kimliği ve görsel tekniği diğerlerinden farklıdır.",
   "Her sanatçının ses aralığı, tınısı ve ton/tempo bölgesi farklıdır (vokal alanı); şarkı isteği bu alanı otomatik kullanır, onaylanan ilk şarkının vokali sonraki şarkılarda referans ses olur.",
-  "Her sanatçı bir yerin sesidir (memleket). Yer klişe değil hikâye ve müzikle hissettirilir; hiçbir yer küçümsenmez, 'en iyi bölge' yoktur."
+  "Asıl ayrım SES: her sanatçının ses tonu, aralığı ve okuyuş tarzı belirgin şekilde farklı (gerçek hayatta her sanatçının sesi farklı olduğu gibi). Memleket notu yalnız arka plan hikâyesi; ekranda vurgulanmaz."
  ],
  "style": "cinematic dark fantasy photograph, realistic, film still, volumetric fog, dramatic stage lighting, antique gold and burgundy theatre world, ultra detailed",
  "negative": "bare face, visible human face, mouth, eyes without mask, different mask, cartoon, anime, childish, text, watermark, logo, extra limbs, deformed hands",
@@ -41,7 +41,7 @@
     "caption": "husky raspy baritone male rap voice, low register, spoken-word storytelling"
    },
    "hedef_kitle": "Türkçe rap / sözlü şiir dinleyicisi, 18–30, gece düşünen genç",
-   "memleket": "İstanbul · Beyoğlu, eski matbaalar"
+   "memleket_not": "İstanbul · Beyoğlu, eski matbaalar"
   },
   "guvercin": {
    "name": "GÜVERCİN",
@@ -71,7 +71,7 @@
     "caption": "breathy bright high lyric soprano female voice, long ornamented melismas"
    },
    "hedef_kitle": "Pop-arabesk ve duygusal balad dinleyen, 20–40, ayrılık/özlem",
-   "memleket": "Ege · rüzgârlı bir sahil kasabası"
+   "memleket_not": "Ege · rüzgârlı bir sahil kasabası"
   },
   "golge": {
    "name": "GÖLGE",
@@ -100,7 +100,7 @@
     "caption": "very deep dark bass male voice, cold controlled low rap, near-whisper"
    },
    "hedef_kitle": "Karanlık alternatif rap, şehir yalnızlığı, 16–28",
-   "memleket": "İstanbul · gece şehri, son otobüs"
+   "memleket_not": "İstanbul · gece şehri, son otobüs"
   },
   "kirmizi": {
    "name": "KIRMIZI",
@@ -129,7 +129,7 @@
     "caption": "powerful raspy mezzo-soprano female rock voice, chest belting chorus"
    },
    "hedef_kitle": "Kadın vokalli pop-rock, güçlü kadın hikâyesi, 18–35",
-   "memleket": "Ankara · başkentin soğuk gecesi"
+   "memleket_not": "Ankara · başkentin soğuk gecesi"
   },
   "mihenk": {
    "name": "MİHENK",
@@ -158,7 +158,7 @@
     "caption": "burning warm male tenor-baritone arabesk voice, long vibrato melismas"
    },
    "hedef_kitle": "Modern arabesk, yanık ses sevenler, 22–45",
-   "memleket": "Güneydoğu · Urfa–Mardin ezgileri"
+   "memleket_not": "Güneydoğu · Urfa–Mardin ezgileri"
   },
   "ayaz": {
    "name": "AYAZ",
@@ -187,7 +187,7 @@
     "caption": "clean fragile male tenor voice starting in whisper, opening up on chorus"
    },
    "hedef_kitle": "Akustik / alternatif pop, gece çalışanları, 20–35",
-   "memleket": "Erzurum · ayaz gecelerde nöbet"
+   "memleket_not": "Erzurum · ayaz gecelerde nöbet"
   },
   "bozkir": {
    "name": "BOZKIR",
@@ -208,7 +208,7 @@
     "yüzü göstermek",
     "paleti değiştirmek"
    ],
-   "memleket": "İç Anadolu · bozkır yolu"
+   "memleket_not": "İç Anadolu · bozkır yolu"
   },
   "gunes": {
    "name": "GÜNEŞ",
@@ -229,7 +229,7 @@
     "yüzü göstermek",
     "paleti değiştirmek"
    ],
-   "memleket": "Antalya · yazın bitmeyen kıyısı"
+   "memleket_not": "Antalya · yazın bitmeyen kıyısı"
   },
   "mermer": {
    "name": "MERMER",
@@ -250,7 +250,7 @@
     "yüzü göstermek",
     "paleti değiştirmek"
    ],
-   "memleket": "Afyon · mermer ocakları"
+   "memleket_not": "Afyon · mermer ocakları"
   },
   "menekse": {
    "name": "MENEKŞE",
@@ -271,7 +271,7 @@
     "yüzü göstermek",
     "paleti değiştirmek"
    ],
-   "memleket": "Mersin · kışta açan Akdeniz"
+   "memleket_not": "Mersin · kışta açan Akdeniz"
   },
   "neon": {
    "name": "NEON",
@@ -292,7 +292,7 @@
     "yüzü göstermek",
     "paleti değiştirmek"
    ],
-   "memleket": "İstanbul · Kadıköy, son vapur"
+   "memleket_not": "İstanbul · Kadıköy, son vapur"
   },
   "kagit": {
    "name": "KÂĞIT",
@@ -313,7 +313,7 @@
     "yüzü göstermek",
     "paleti değiştirmek"
    ],
-   "memleket": "Eskişehir · öğrenci şehri"
+   "memleket_not": "Eskişehir · öğrenci şehri"
   },
   "saatci": {
    "name": "SAATÇİ",
@@ -334,7 +334,7 @@
     "yüzü göstermek",
     "paleti değiştirmek"
    ],
-   "memleket": "İzmir · Saat Kulesi"
+   "memleket_not": "İzmir · Saat Kulesi"
   },
   "esik": {
    "name": "EŞİK",
@@ -355,7 +355,7 @@
     "yüzü göstermek",
     "paleti değiştirmek"
    ],
-   "memleket": "Çanakkale · Boğaz'ın iki yakası"
+   "memleket_not": "Çanakkale · Boğaz'ın iki yakası"
   },
   "sonbahar": {
    "name": "SONBAHAR",
@@ -376,7 +376,7 @@
     "yüzü göstermek",
     "paleti değiştirmek"
    ],
-   "memleket": "Karadeniz · yayla hatıraları"
+   "memleket_not": "Karadeniz · yayla hatıraları"
   }
  }
 }
