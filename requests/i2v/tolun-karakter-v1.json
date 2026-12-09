@@ -1,0 +1,50 @@
+{
+ "name": "tolun-karakter-v1",
+ "items": [
+  {
+   "id": "v_muhafiz",
+   "model": "wan",
+   "image": "tolun-karakter1/c_muhafiz_yakin.png",
+   "size": [
+    512,
+    768
+   ],
+   "frames": 81,
+   "steps": 25,
+   "fps": 16,
+   "seed": 21,
+   "prompt": "a mysterious masked guardian in an ornate gold and burgundy mask and dark hooded cloak breathes slowly and turns his head slightly toward the viewer, candlelight flickers on the mask, cinematic",
+   "negative": "static, still image, frozen, worst quality, blurry, jittery, distorted, text, watermark, morphing, camera shake, cartoon, extra limbs, deformed hands"
+  },
+  {
+   "id": "v_guvercin",
+   "model": "wan",
+   "image": "tolun-karakter1/c_guvercin.png",
+   "size": [
+    512,
+    768
+   ],
+   "frames": 81,
+   "steps": 25,
+   "fps": 16,
+   "seed": 22,
+   "prompt": "a woman in a white porcelain bird mask and flowing white gown slowly opens and spreads her great feathered wings, feathers ruffle gently, soft golden backlight, tulle floats, cinematic",
+   "negative": "static, still image, frozen, worst quality, blurry, jittery, distorted, text, watermark, morphing, camera shake, cartoon, extra limbs, deformed hands"
+  },
+  {
+   "id": "v_katip",
+   "model": "wan",
+   "image": "tolun-karakter1/c_katip.png",
+   "size": [
+    512,
+    768
+   ],
+   "frames": 81,
+   "steps": 25,
+   "fps": 16,
+   "seed": 23,
+   "prompt": "a lonely man in a long dark coat stands on a dark stage in front of a wall of glowing typewriter letters, he slowly lowers his head, dust drifts in the backlight, subtle movement of his coat",
+   "negative": "static, still image, frozen, worst quality, blurry, jittery, distorted, text, watermark, morphing, camera shake, cartoon, extra limbs, deformed hands"
+  }
+ ]
+}

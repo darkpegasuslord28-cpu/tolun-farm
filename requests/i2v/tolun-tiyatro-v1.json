@@ -1,0 +1,62 @@
+{
+ "name": "tolun-tiyatro-v1",
+ "items": [
+  {
+   "id": "v_kapi",
+   "model": "wan",
+   "image": "tolun-tiyatro1/t02_kapi_acik.png",
+   "size": [
+    512,
+    768
+   ],
+   "frames": 81,
+   "steps": 25,
+   "fps": 16,
+   "seed": 11,
+   "prompt": "the huge ornate golden theatre doors slowly swing open inward, warm light spills out, thin fog rolls across the floor, chandelier crystals glint, cinematic dark fantasy",
+   "negative": "static, still image, frozen, worst quality, blurry, jittery, distorted, text, watermark, morphing, camera shake, cartoon, extra limbs, deformed hands",
+   "crop": [
+    320,
+    0,
+    512,
+    768
+   ]
+  },
+  {
+   "id": "v_salon",
+   "model": "wan",
+   "image": "tolun-tiyatro1/t03_salon_genis.png",
+   "size": [
+    512,
+    768
+   ],
+   "frames": 81,
+   "steps": 25,
+   "fps": 16,
+   "seed": 12,
+   "prompt": "grand empty opera hall, dust particles drift slowly through a beam of stage light, faint fog moves between red velvet seats, candles flicker on the balconies, slow push in",
+   "negative": "static, still image, frozen, worst quality, blurry, jittery, distorted, text, watermark, morphing, camera shake, cartoon, extra limbs, deformed hands",
+   "crop": [
+    320,
+    0,
+    512,
+    768
+   ]
+  },
+  {
+   "id": "v_perde",
+   "model": "wan",
+   "image": "tolun-tiyatro2/t07_perde.png",
+   "size": [
+    512,
+    768
+   ],
+   "frames": 81,
+   "steps": 25,
+   "fps": 16,
+   "seed": 13,
+   "prompt": "heavy red velvet stage curtain gently ripples and sways as if a breeze passes behind it, gold fringe swings, spotlight flickers softly, fog at the floor",
+   "negative": "static, still image, frozen, worst quality, blurry, jittery, distorted, text, watermark, morphing, camera shake, cartoon, extra limbs, deformed hands"
+  }
+ ]
+}
