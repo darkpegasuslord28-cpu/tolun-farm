@@ -1,0 +1,40 @@
+{
+ "name": "tolun-karakter1",
+ "model": "stabilityai/stable-diffusion-xl-base-1.0",
+ "style": "cinematic dark fantasy film still, lost grand opera theatre stage, burgundy velvet, black, antique gold, silver, midnight blue, volumetric spotlight through fog, ultra detailed, realistic stylized, moody",
+ "negative": "text, letters, logo, watermark, visible mouth, visible face, cartoon, childish, chibi, nude, blurry",
+ "width": 768,
+ "height": 1152,
+ "steps": 8,
+ "cfg": 1.5,
+ "shots": [
+  {
+   "id": "c_katip",
+   "prompt": "a mysterious male singer standing on stage, full face mask made of old typewriter keys and letters, dark long coat with ink stains, holding old unsent letters, dramatic side light, full body, face fully hidden by the mask",
+   "seed": 9501,
+   "width": 768,
+   "height": 1152
+  },
+  {
+   "id": "c_guvercin",
+   "prompt": "a graceful female singer on stage, white porcelain bird mask with small white wings covering the face, flowing white tulle dress, feathers floating, warm golden light, full body, face hidden by the mask",
+   "seed": 9502,
+   "width": 768,
+   "height": 1152
+  },
+  {
+   "id": "c_duet",
+   "prompt": "the masked male singer with typewriter-key mask and the masked female singer with white porcelain bird mask standing apart on the same dark stage under two spotlights, letters and feathers falling between them, both faces hidden",
+   "seed": 9503,
+   "width": 768,
+   "height": 1152
+  },
+  {
+   "id": "c_muhafiz_yakin",
+   "prompt": "close-up portrait of a tall stage keeper, full face black and aged silver mask with fine geometric antique engravings, one silver mark, dark eye holes, long black and deep burgundy high-collar coat with antique gold embroidery, gloved hands, dramatic cinematic rim light, fog, face fully hidden",
+   "seed": 9504,
+   "width": 768,
+   "height": 1152
+  }
+ ]
+}

@@ -1,0 +1,76 @@
+{
+ "name": "tolun-tiyatro-ses1",
+ "lang": "tr",
+ "voices": {
+  "anl": {
+   "ref": "piper:tr_TR-fahrettin-medium",
+   "pitch": -3,
+   "exag": 0.45,
+   "cfg": 0.3
+  },
+  "katip": {
+   "ref": "piper:tr_TR-dfki-medium",
+   "pitch": -1,
+   "exag": 0.5,
+   "cfg": 0.4
+  },
+  "guvercin": {
+   "ref": "piper:en_GB-jenny_dioco-medium",
+   "pitch": 0,
+   "exag": 0.55,
+   "cfg": 0.4
+  }
+ },
+ "lines": [
+  {
+   "id": "n_acilis1",
+   "voice": "anl",
+   "text": "Uzun zamandır kapalı olan bir tiyatro... Duvarlarında yarım kalmış hikâyeler, sahnesinde söylenmemiş şarkılar saklı."
+  },
+  {
+   "id": "n_acilis2",
+   "voice": "anl",
+   "text": "Fakat bu gece bir şey değişiyor. Kapılar... yeniden açılıyor."
+  },
+  {
+   "id": "n_tanik",
+   "voice": "anl",
+   "text": "İlk gelenler yalnızca seyirci olmayacak. Onlar, Kayıp Tiyatro'nun ilk tanıkları olacak. Her birine bir koltuk ayrılacak. Her birine bir maske verilecek."
+  },
+  {
+   "id": "n_muhafiz",
+   "voice": "anl",
+   "text": "Ve her gece olduğu gibi... sahnenin bekçisi yerini alıyor."
+  },
+  {
+   "id": "n_katip",
+   "voice": "anl",
+   "text": "Bazı mektuplar hiç gönderilmez. Yıllarca bir çekmecede bekler. Bu gece, gönderilemeyen mektupların sahibi sahnede. Kâtip... ve onu yıllardır bekleyen ses: Güvercin."
+  },
+  {
+   "id": "n_salon",
+   "voice": "anl",
+   "text": "Sahnedeki sesleri duyduk. Peki ya bu gece onları dinleyenler? Bakalım Kayıp Tiyatro'nun salonunda kimler var..."
+  },
+  {
+   "id": "n_kapanis",
+   "voice": "anl",
+   "text": "Bu gece burada bırakılan her ses, arşive yazıldı. Hikâyemiz bitmedi. Kayıp Tiyatro... yarın gece yeniden açılacak."
+  },
+  {
+   "id": "k_giris",
+   "voice": "katip",
+   "text": "Yazdım... Her gece yazdım. Ama hiçbirini göndermedim. Bu gece belki... ilk kez biri okur."
+  },
+  {
+   "id": "g_giris",
+   "voice": "guvercin",
+   "text": "Ben hâlâ o penceredeyim. Her kuş geçtiğinde, onun sesini getirir diye bekliyorum."
+  },
+  {
+   "id": "k_rekabet",
+   "voice": "katip",
+   "text": "Güvercin... Sen beklemeyi seçtin. Ben susmayı. Bakalım bu gece hangimizin sesi daha uzağa gidecek."
+  }
+ ]
+}
