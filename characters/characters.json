@@ -38,7 +38,8 @@
     "teslim": "konuşur gibi rap, dramatik duraklar",
     "ton_bpm": "minör, 78–88 BPM",
     "caption": "husky raspy baritone male rap voice, low register, spoken-word storytelling"
-   }
+   },
+   "hedef_kitle": "Türkçe rap / sözlü şiir dinleyicisi, 18–30, gece düşünen genç"
   },
   "guvercin": {
    "name": "GÜVERCİN",
@@ -66,7 +67,8 @@
     "teslim": "uzun süslemeli nağmeler, yumuşak girişler",
     "ton_bpm": "minör, 70–84 BPM",
     "caption": "breathy bright high lyric soprano female voice, long ornamented melismas"
-   }
+   },
+   "hedef_kitle": "Pop-arabesk ve duygusal balad dinleyen, 20–40, ayrılık/özlem"
   },
   "golge": {
    "name": "GÖLGE",
@@ -93,7 +95,8 @@
     "teslim": "alçak sesli, ağır ritim, fısıltı geçişleri",
     "ton_bpm": "minör, 72–80 BPM",
     "caption": "very deep dark bass male voice, cold controlled low rap, near-whisper"
-   }
+   },
+   "hedef_kitle": "Karanlık alternatif rap, şehir yalnızlığı, 16–28"
   },
   "kirmizi": {
    "name": "KIRMIZI",
@@ -120,7 +123,8 @@
     "teslim": "sessiz kıta, patlayan nakarat",
     "ton_bpm": "minör, 92–104 BPM",
     "caption": "powerful raspy mezzo-soprano female rock voice, chest belting chorus"
-   }
+   },
+   "hedef_kitle": "Kadın vokalli pop-rock, güçlü kadın hikâyesi, 18–35"
   },
   "mihenk": {
    "name": "MİHENK",
@@ -147,7 +151,8 @@
     "teslim": "arabesk uzun nağmeler, gırtlak süslemeleri",
     "ton_bpm": "minör/makam hissi, 66–76 BPM",
     "caption": "burning warm male tenor-baritone arabesk voice, long vibrato melismas"
-   }
+   },
+   "hedef_kitle": "Modern arabesk, yanık ses sevenler, 22–45"
   },
   "ayaz": {
    "name": "AYAZ",
@@ -174,7 +179,8 @@
     "teslim": "fısıltıyla başlar, nakaratta açılır",
     "ton_bpm": "80–90 BPM",
     "caption": "clean fragile male tenor voice starting in whisper, opening up on chorus"
-   }
+   },
+   "hedef_kitle": "Akustik / alternatif pop, gece çalışanları, 20–35"
   },
   "bozkir": {
    "name": "BOZKIR",
