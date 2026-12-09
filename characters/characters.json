@@ -7,7 +7,8 @@
   "Onaylı referans görsel (ref) varsa tüm yeni görseller ve hareketli videolar ondan türetilir.",
   "Gerçek sanatçı adı, sesi veya görünümü taklit edilmez.",
   "Her karakterin müzik kimliği ve görsel tekniği diğerlerinden farklıdır.",
-  "Her sanatçının ses aralığı, tınısı ve ton/tempo bölgesi farklıdır (vokal alanı); şarkı isteği bu alanı otomatik kullanır, onaylanan ilk şarkının vokali sonraki şarkılarda referans ses olur."
+  "Her sanatçının ses aralığı, tınısı ve ton/tempo bölgesi farklıdır (vokal alanı); şarkı isteği bu alanı otomatik kullanır, onaylanan ilk şarkının vokali sonraki şarkılarda referans ses olur.",
+  "Her sanatçı bir yerin sesidir (memleket). Yer klişe değil hikâye ve müzikle hissettirilir; hiçbir yer küçümsenmez, 'en iyi bölge' yoktur."
  ],
  "style": "cinematic dark fantasy photograph, realistic, film still, volumetric fog, dramatic stage lighting, antique gold and burgundy theatre world, ultra detailed",
  "negative": "bare face, visible human face, mouth, eyes without mask, different mask, cartoon, anime, childish, text, watermark, logo, extra limbs, deformed hands",
@@ -39,7 +40,8 @@
     "ton_bpm": "minör, 78–88 BPM",
     "caption": "husky raspy baritone male rap voice, low register, spoken-word storytelling"
    },
-   "hedef_kitle": "Türkçe rap / sözlü şiir dinleyicisi, 18–30, gece düşünen genç"
+   "hedef_kitle": "Türkçe rap / sözlü şiir dinleyicisi, 18–30, gece düşünen genç",
+   "memleket": "İstanbul · Beyoğlu, eski matbaalar"
   },
   "guvercin": {
    "name": "GÜVERCİN",
@@ -68,7 +70,8 @@
     "ton_bpm": "minör, 70–84 BPM",
     "caption": "breathy bright high lyric soprano female voice, long ornamented melismas"
    },
-   "hedef_kitle": "Pop-arabesk ve duygusal balad dinleyen, 20–40, ayrılık/özlem"
+   "hedef_kitle": "Pop-arabesk ve duygusal balad dinleyen, 20–40, ayrılık/özlem",
+   "memleket": "Ege · rüzgârlı bir sahil kasabası"
   },
   "golge": {
    "name": "GÖLGE",
@@ -96,7 +99,8 @@
     "ton_bpm": "minör, 72–80 BPM",
     "caption": "very deep dark bass male voice, cold controlled low rap, near-whisper"
    },
-   "hedef_kitle": "Karanlık alternatif rap, şehir yalnızlığı, 16–28"
+   "hedef_kitle": "Karanlık alternatif rap, şehir yalnızlığı, 16–28",
+   "memleket": "İstanbul · gece şehri, son otobüs"
   },
   "kirmizi": {
    "name": "KIRMIZI",
@@ -124,7 +128,8 @@
     "ton_bpm": "minör, 92–104 BPM",
     "caption": "powerful raspy mezzo-soprano female rock voice, chest belting chorus"
    },
-   "hedef_kitle": "Kadın vokalli pop-rock, güçlü kadın hikâyesi, 18–35"
+   "hedef_kitle": "Kadın vokalli pop-rock, güçlü kadın hikâyesi, 18–35",
+   "memleket": "Ankara · başkentin soğuk gecesi"
   },
   "mihenk": {
    "name": "MİHENK",
@@ -152,7 +157,8 @@
     "ton_bpm": "minör/makam hissi, 66–76 BPM",
     "caption": "burning warm male tenor-baritone arabesk voice, long vibrato melismas"
    },
-   "hedef_kitle": "Modern arabesk, yanık ses sevenler, 22–45"
+   "hedef_kitle": "Modern arabesk, yanık ses sevenler, 22–45",
+   "memleket": "Güneydoğu · Urfa–Mardin ezgileri"
   },
   "ayaz": {
    "name": "AYAZ",
@@ -180,7 +186,8 @@
     "ton_bpm": "80–90 BPM",
     "caption": "clean fragile male tenor voice starting in whisper, opening up on chorus"
    },
-   "hedef_kitle": "Akustik / alternatif pop, gece çalışanları, 20–35"
+   "hedef_kitle": "Akustik / alternatif pop, gece çalışanları, 20–35",
+   "memleket": "Erzurum · ayaz gecelerde nöbet"
   },
   "bozkir": {
    "name": "BOZKIR",
@@ -200,7 +207,8 @@
     "maske tasarımını değiştirmek",
     "yüzü göstermek",
     "paleti değiştirmek"
-   ]
+   ],
+   "memleket": "İç Anadolu · bozkır yolu"
   },
   "gunes": {
    "name": "GÜNEŞ",
@@ -220,7 +228,8 @@
     "maske tasarımını değiştirmek",
     "yüzü göstermek",
     "paleti değiştirmek"
-   ]
+   ],
+   "memleket": "Antalya · yazın bitmeyen kıyısı"
   },
   "mermer": {
    "name": "MERMER",
@@ -240,7 +249,8 @@
     "maske tasarımını değiştirmek",
     "yüzü göstermek",
     "paleti değiştirmek"
-   ]
+   ],
+   "memleket": "Afyon · mermer ocakları"
   },
   "menekse": {
    "name": "MENEKŞE",
@@ -260,7 +270,8 @@
     "maske tasarımını değiştirmek",
     "yüzü göstermek",
     "paleti değiştirmek"
-   ]
+   ],
+   "memleket": "Mersin · kışta açan Akdeniz"
   },
   "neon": {
    "name": "NEON",
@@ -280,7 +291,8 @@
     "maske tasarımını değiştirmek",
     "yüzü göstermek",
     "paleti değiştirmek"
-   ]
+   ],
+   "memleket": "İstanbul · Kadıköy, son vapur"
   },
   "kagit": {
    "name": "KÂĞIT",
@@ -300,7 +312,8 @@
     "maske tasarımını değiştirmek",
     "yüzü göstermek",
     "paleti değiştirmek"
-   ]
+   ],
+   "memleket": "Eskişehir · öğrenci şehri"
   },
   "saatci": {
    "name": "SAATÇİ",
@@ -320,7 +333,8 @@
     "maske tasarımını değiştirmek",
     "yüzü göstermek",
     "paleti değiştirmek"
-   ]
+   ],
+   "memleket": "İzmir · Saat Kulesi"
   },
   "esik": {
    "name": "EŞİK",
@@ -340,7 +354,8 @@
     "maske tasarımını değiştirmek",
     "yüzü göstermek",
     "paleti değiştirmek"
-   ]
+   ],
+   "memleket": "Çanakkale · Boğaz'ın iki yakası"
   },
   "sonbahar": {
    "name": "SONBAHAR",
@@ -360,7 +375,8 @@
     "maske tasarımını değiştirmek",
     "yüzü göstermek",
     "paleti değiştirmek"
-   ]
+   ],
+   "memleket": "Karadeniz · yayla hatıraları"
   }
  }
 }
