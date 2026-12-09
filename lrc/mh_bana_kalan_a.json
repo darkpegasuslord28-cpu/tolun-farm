@@ -1,0 +1,588 @@
+{
+ "words": [
+  [
+   "closure",
+   7.42,
+   8.82
+  ],
+  [
+   "ruh",
+   10.22,
+   10.22
+  ],
+  [
+   "ruh",
+   10.22,
+   14.36
+  ],
+  [
+   "ruh",
+   17.14,
+   17.14
+  ],
+  [
+   "next",
+   23.74,
+   25.14
+  ],
+  [
+   "bir",
+   25.14,
+   25.14
+  ],
+  [
+   "yüzük",
+   25.14,
+   26.16
+  ],
+  [
+   "kaldı",
+   26.16,
+   27.5
+  ],
+  [
+   "avucumda",
+   27.5,
+   28.78
+  ],
+  [
+   "parmımdan",
+   28.78,
+   30.48
+  ],
+  [
+   "çıkardım",
+   30.48,
+   32.62
+  ],
+  [
+   "bir",
+   33.58,
+   34.28
+  ],
+  [
+   "bardak",
+   34.28,
+   35.06
+  ],
+  [
+   "masada",
+   35.06,
+   36.16
+  ],
+  [
+   "dudak",
+   36.32,
+   37.02
+  ],
+  [
+   "izin",
+   37.02,
+   37.46
+  ],
+  [
+   "hala",
+   37.46,
+   37.9
+  ],
+  [
+   "kenarında",
+   37.9,
+   39.12
+  ],
+  [
+   "kapının",
+   40.62,
+   41.32
+  ],
+  [
+   "önde",
+   41.32,
+   42.2
+  ],
+  [
+   "iki",
+   42.2,
+   42.88
+  ],
+  [
+   "çift",
+   42.88,
+   43.44
+  ],
+  [
+   "ayakkabı",
+   43.44,
+   44.58
+  ],
+  [
+   "vardı",
+   44.58,
+   45.24
+  ],
+  [
+   "şimdi",
+   46.78,
+   47.5
+  ],
+  [
+   "bir",
+   47.5,
+   47.96
+  ],
+  [
+   "tanesi",
+   47.96,
+   48.88
+  ],
+  [
+   "o",
+   48.88,
+   49.94
+  ],
+  [
+   "da",
+   49.94,
+   50.1
+  ],
+  [
+   "yolu",
+   50.1,
+   50.74
+  ],
+  [
+   "unuttu",
+   50.74,
+   52.78
+  ],
+  [
+   "terazi",
+   52.78,
+   54.12
+  ],
+  [
+   "tanesi",
+   54.12,
+   55.04
+  ],
+  [
+   "o",
+   55.04,
+   55.7
+  ],
+  [
+   "da",
+   55.7,
+   55.86
+  ],
+  [
+   "yolu",
+   55.86,
+   56.56
+  ],
+  [
+   "unuttu",
+   56.56,
+   57.78
+  ],
+  [
+   "sen",
+   67.32,
+   68.02
+  ],
+  [
+   "gittin",
+   68.02,
+   69.08
+  ],
+  [
+   "evin",
+   69.08,
+   70.52
+  ],
+  [
+   "ışığı",
+   70.52,
+   71.06
+  ],
+  [
+   "söndü",
+   71.06,
+   72.34
+  ],
+  [
+   "içimde",
+   74.04,
+   75.44
+  ],
+  [
+   "sabah",
+   75.44,
+   76.8
+  ],
+  [
+   "hiç",
+   76.8,
+   77.32
+  ],
+  [
+   "doğmadı",
+   77.32,
+   78.44
+  ],
+  [
+   "bana",
+   79.98,
+   81.38
+  ],
+  [
+   "kalan",
+   81.38,
+   82.08
+  ],
+  [
+   "soğuk",
+   82.08,
+   83.06
+  ],
+  [
+   "kahvenin",
+   83.06,
+   84.4
+  ],
+  [
+   "tadı",
+   84.4,
+   85.1
+  ],
+  [
+   "sen",
+   86.6,
+   88.0
+  ],
+  [
+   "gittin",
+   88.0,
+   89.18
+  ],
+  [
+   "evin",
+   89.18,
+   90.02
+  ],
+  [
+   "ışığı",
+   90.02,
+   90.7
+  ],
+  [
+   "söndü",
+   90.7,
+   91.9
+  ],
+  [
+   "içimde",
+   94.08,
+   95.48
+  ],
+  [
+   "evin",
+   95.48,
+   96.86
+  ],
+  [
+   "ışığı",
+   96.86,
+   97.46
+  ],
+  [
+   "söndü",
+   97.46,
+   98.44
+  ],
+  [
+   "içimde",
+   100.12,
+   101.52
+  ],
+  [
+   "sabah",
+   101.52,
+   102.24
+  ],
+  [
+   "hiç",
+   102.24,
+   102.84
+  ],
+  [
+   "doğmadı",
+   102.84,
+   103.8
+  ],
+  [
+   "bana",
+   128.54,
+   129.94
+  ],
+  [
+   "kalan",
+   129.94,
+   130.82
+  ],
+  [
+   "soğuk",
+   130.82,
+   132.06
+  ],
+  [
+   "kahvenin",
+   132.06,
+   133.44
+  ],
+  [
+   "tadı",
+   133.44,
+   134.78
+  ],
+  [
+   "sen",
+   134.78,
+   134.8
+  ],
+  [
+   "gittin",
+   134.8,
+   137.62
+  ],
+  [
+   "evin",
+   137.62,
+   138.42
+  ],
+  [
+   "ışığı",
+   138.42,
+   138.42
+  ],
+  [
+   "söndü",
+   138.42,
+   138.42
+  ],
+  [
+   "sabah",
+   138.42,
+   139.16
+  ],
+  [
+   "hiç",
+   139.16,
+   139.74
+  ],
+  [
+   "doğmadı",
+   139.74,
+   140.86
+  ],
+  [
+   "sen",
+   153.12,
+   153.82
+  ],
+  [
+   "gittin",
+   153.82,
+   155.08
+  ],
+  [
+   "evin",
+   155.08,
+   156.2
+  ],
+  [
+   "ışığı",
+   156.2,
+   156.7
+  ],
+  [
+   "söndü",
+   156.7,
+   158.48
+  ],
+  [
+   "içimde",
+   159.42,
+   161.02
+  ],
+  [
+   "sabah",
+   161.02,
+   162.9
+  ],
+  [
+   "hiç",
+   162.9,
+   163.3
+  ],
+  [
+   "doğmadı",
+   163.3,
+   164.5
+  ],
+  [
+   "sen",
+   173.58,
+   174.98
+  ],
+  [
+   "gittin",
+   174.98,
+   174.98
+  ],
+  [
+   "evin",
+   174.98,
+   174.98
+  ],
+  [
+   "tadı",
+   174.98,
+   174.98
+  ]
+ ],
+ "lines": [
+  {
+   "line": "Bir yüzük kaldı avucumda, parmağımdan çıkardığım",
+   "start": 25.14,
+   "end": 32.62,
+   "score": 0.96
+  },
+  {
+   "line": "bir bardak masada, dudak izin hâlâ kenarında",
+   "start": 33.58,
+   "end": 39.12,
+   "score": 0.98
+  },
+  {
+   "line": "kapının önünde iki çift ayakkabı vardı",
+   "start": 40.62,
+   "end": 45.24,
+   "score": 0.97
+  },
+  {
+   "line": "şimdi bir tanesi, o da yolu unuttu",
+   "start": 46.78,
+   "end": 52.78,
+   "score": 1.0
+  },
+  {
+   "line": "Terazi kurdum içime, bir yanda sen bir yanda ben",
+   "start": 52.78,
+   "end": 70.52,
+   "score": 0.45
+  },
+  {
+   "line": "hiç dengelenmedi, ağır bastı hep giden",
+   "start": 162.9,
+   "end": 174.98,
+   "score": 0.41
+  },
+  {
+   "line": "Bana kalan soğuk kahvenin tadı",
+   "start": null,
+   "end": null,
+   "score": 0
+  },
+  {
+   "line": "bir de duvarda adının yarısı",
+   "start": null,
+   "end": null,
+   "score": 0
+  },
+  {
+   "line": "sen gittin, evin ışığı söndü",
+   "start": null,
+   "end": null,
+   "score": 0
+  },
+  {
+   "line": "içimde sabah hiç doğmadı",
+   "start": null,
+   "end": null,
+   "score": 0
+  },
+  {
+   "line": "Kaybettim dedim herkese, yüzük yok artık",
+   "start": null,
+   "end": null,
+   "score": 0
+  },
+  {
+   "line": "oysa her gece cebimde, kalbimin yanında",
+   "start": null,
+   "end": null,
+   "score": 0
+  },
+  {
+   "line": "hilal taktım yüzüme, yarım kalsın diye",
+   "start": null,
+   "end": null,
+   "score": 0
+  },
+  {
+   "line": "tam olursam unuturum diye korktum",
+   "start": null,
+   "end": null,
+   "score": 0
+  },
+  {
+   "line": "Bana kalan soğuk kahvenin tadı",
+   "start": null,
+   "end": null,
+   "score": 0
+  },
+  {
+   "line": "bir de duvarda adının yarısı",
+   "start": null,
+   "end": null,
+   "score": 0
+  },
+  {
+   "line": "sen gittin, evin ışığı söndü",
+   "start": null,
+   "end": null,
+   "score": 0
+  },
+  {
+   "line": "içimde sabah hiç doğmadı",
+   "start": null,
+   "end": null,
+   "score": 0
+  },
+  {
+   "line": "Bana kalan soğuk kahvenin tadı",
+   "start": null,
+   "end": null,
+   "score": 0
+  },
+  {
+   "line": "bir de duvarda adının yarısı",
+   "start": null,
+   "end": null,
+   "score": 0
+  },
+  {
+   "line": "sen gittin, evin ışığı söndü",
+   "start": null,
+   "end": null,
+   "score": 0
+  },
+  {
+   "line": "içimde sabah hiç doğmadı",
+   "start": null,
+   "end": null,
+   "score": 0
+  }
+ ]
+}
