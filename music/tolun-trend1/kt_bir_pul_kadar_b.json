@@ -1,0 +1,15 @@
+{
+ "id": "kt_bir_pul_kadar_b",
+ "title": "Bir Pul Kadar",
+ "bpm": 84,
+ "keyscale": "A minor",
+ "caption": "Turkish rap-arabesk, husky raspy baritone male rap voice, low register, spoken-word storytelling, dark piano and violin loop, boom bap drums with deep 808, verses rapped low and intimate, chorus sung with arabesk melisma and light autotune, typewriter clicks, clear Turkish diction, vocals upfront",
+ "lyrics": "[Intro - daktilo, piyano]\n\n[Verse 1 - rap, alçak]\nPostanenin önünde üç kere durdum\ncebimde mektup, avucumda ter\ngişedeki kız sordu: pul ister misin\ndedim ki yok, sadece ısınıyorum\n\n[Verse 2 - rap]\nOn yedi kış, bir çekmece dolusu\nhepsinin başında aynı isim yazar\ncesaret dediğin bir pul kadarmış\nben bir ömür onu satın alamadım\n\n[Pre-Chorus - konuşur gibi]\nBir kâğıt parçası, yapışkan bir yüz\naramızda duran tek şey buydu\n\n[Chorus - nağmeli, arabesk]\nBir pul kadar uzaktın bana\nbir dil ucu, bir zarf arası\nben yazdım, sustum, yazdım, sustum\ngönderemedim aşkın parası\n\n[Verse 3 - rap, hızlanarak]\nHarfleri söktüm daktilodan bir gece\ntaktım yüzüme, artık o konuşsun\nA senin adın, Ü üşüdüğüm geceler\nK kendimi affedemediğim yer\n\n[Chorus]\nBir pul kadar uzaktın bana\nbir dil ucu, bir zarf arası\nben yazdım, sustum, yazdım, sustum\ngönderemedim aşkın parası\n\n[Bridge - tek piyano, fısıltı]\nBu gece bir pul aldım\nyalanım yok, cebimde duruyor\n\n[Final Chorus - tam güç]\nBir pul kadar uzaktın bana\nbu gece bir zarf kadar yakınsın\nben yazdım, sustum, bu kez söylüyorum\nduy beni, bu şarkı senin\n\n[Outro - daktilo zili]",
+ "duration": 170,
+ "steps": 24,
+ "lang": "tr",
+ "seed": 523,
+ "gen_seconds": 1057,
+ "model": "ACE-Step 1.5 turbo (MIT)",
+ "credit": "Music generated with ACE-Step 1.5 (MIT License)"
+}
