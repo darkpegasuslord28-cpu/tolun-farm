@@ -1,0 +1,43 @@
+[{"stream_name":"stdout","time":0.799364047,"data":"hazır ortam yok; /kaggle/input: []\n"}
+,{"stream_name":"stderr","time":27.456564177,"data":"ERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.\n"}
+,{"stream_name":"stderr","time":27.456594668,"data":"litellm 1.109.1 requires huggingface-hub\u003c2.0,\u003e=0.34.0, but you have huggingface-hub 0.25.2 which is incompatible.\n"}
+,{"stream_name":"stderr","time":27.456601914,"data":"litellm 1.109.1 requires tokenizers\u003c1.0,\u003e=0.21.0, but you have tokenizers 0.15.2 which is incompatible.\n"}
+,{"stream_name":"stderr","time":27.456607866,"data":"gradio-client 2.7.2 requires huggingface-hub\u003c3.0,\u003e=1.16.0, but you have huggingface-hub 0.25.2 which is incompatible.\n"}
+,{"stream_name":"stderr","time":27.456614032,"data":"gradio 6.30.0 requires huggingface-hub\u003c3.0,\u003e=1.16.0, but you have huggingface-hub 0.25.2 which is incompatible.\n"}
+,{"stream_name":"stderr","time":27.456620059,"data":"gradio 6.30.0 requires pillow\u003c13.0,\u003e=8.0, but you have pillow 13.0.0 which is incompatible.\n"}
+,{"stream_name":"stderr","time":27.456625747,"data":"sentence-transformers 5.7.0 requires tokenizers\u003e=0.19, but you have tokenizers 0.15.2 which is incompatible.\n"}
+,{"stream_name":"stderr","time":27.456631284,"data":"sentence-transformers 5.7.0 requires transformers\u003c6.0.0,\u003e=4.41.0, but you have transformers 4.38.2 which is incompatible.\n"}
+,{"stream_name":"stderr","time":54.937465404,"data":"\rFetching 4 files:   0%|          | 0/4 [00:00\u003c?, ?it/s]\rFetching 4 files:  25%|██▌       | 1/4 [00:23\u003c01:09, 23.22s/it]\rFetching 4 files:  75%|███████▌  | 3/4 [00:26\u003c00:07,  7.23s/it]\rFetching 4 files: 100%|██████████| 4/4 [00:26\u003c00:00,  6.62s/it]\n"}
+,{"stream_name":"stdout","time":96.914306066,"data":"{'ok': False, 'adim': 'kurulum', 'err': \"OSError(28, 'No space left on device')\"}\n"}
+,{"stream_name":"stderr","time":100.4659979,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":100.466050134,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":100.736517796,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":100.736546211,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":104.967714815,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":106.814071723,"data":"[NbConvertApp] Writing 498731 bytes to __results__.html\n"}
+,{"stream_name":"stderr","time":106.816798247,"data":"Traceback (most recent call last):\n"}
+,{"stream_name":"stderr","time":106.817856497,"data":"  File \"/usr/local/bin/jupyter-nbconvert\", line 10, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":106.817876369,"data":"    sys.exit(main())\n"}
+,{"stream_name":"stderr","time":106.817900145,"data":"             ~~~~^^\n"}
+,{"stream_name":"stderr","time":106.8179056,"data":"  File \"/usr/local/lib/python3.13/dist-packages/jupyter_core/application.py\", line 284, in launch_instance\n"}
+,{"stream_name":"stderr","time":106.817910687,"data":"    super().launch_instance(argv=argv, **kwargs)\n"}
+,{"stream_name":"stderr","time":106.817915472,"data":"    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":106.817920494,"data":"  File \"/usr/local/lib/python3.13/dist-packages/traitlets/config/application.py\", line 1080, in launch_instance\n"}
+,{"stream_name":"stderr","time":106.817939904,"data":"    app.start()\n"}
+,{"stream_name":"stderr","time":106.817944458,"data":"    ~~~~~~~~~^^\n"}
+,{"stream_name":"stderr","time":106.817947818,"data":"  File \"/usr/local/lib/python3.13/dist-packages/nbconvert/nbconvertapp.py\", line 369, in start\n"}
+,{"stream_name":"stderr","time":106.817951567,"data":"    self.convert_notebooks()\n"}
+,{"stream_name":"stderr","time":106.817955044,"data":"    ~~~~~~~~~~~~~~~~~~~~~~^^\n"}
+,{"stream_name":"stderr","time":106.817958498,"data":"  File \"/usr/local/lib/python3.13/dist-packages/nbconvert/nbconvertapp.py\", line 541, in convert_notebooks\n"}
+,{"stream_name":"stderr","time":106.817962544,"data":"    self.convert_single_notebook(notebook_filename)\n"}
+,{"stream_name":"stderr","time":106.817966088,"data":"    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":106.81797129,"data":"  File \"/usr/local/lib/python3.13/dist-packages/nbconvert/nbconvertapp.py\", line 507, in convert_single_notebook\n"}
+,{"stream_name":"stderr","time":106.817978312,"data":"    write_results = self.write_single_notebook(output, resources)\n"}
+,{"stream_name":"stderr","time":106.817980786,"data":"  File \"/usr/local/lib/python3.13/dist-packages/nbconvert/nbconvertapp.py\", line 467, in write_single_notebook\n"}
+,{"stream_name":"stderr","time":106.817983322,"data":"    write_results = self.writer.write(\n"}
+,{"stream_name":"stderr","time":106.817985641,"data":"        output, resources, notebook_name=notebook_name)\n"}
+,{"stream_name":"stderr","time":106.817988077,"data":"  File \"/usr/local/lib/python3.13/dist-packages/nbconvert/writers/files.py\", line 129, in write\n"}
+,{"stream_name":"stderr","time":106.817990536,"data":"    f.write(output)\n"}
+,{"stream_name":"stderr","time":106.817992878,"data":"    ~~~~~~~^^^^^^^^\n"}
+,{"stream_name":"stderr","time":106.817996338,"data":"OSError: [Errno 28] No space left on device\n"}
+]

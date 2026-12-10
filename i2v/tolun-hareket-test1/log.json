@@ -1,0 +1,7 @@
+[
+ {
+  "ok": false,
+  "adim": "kurulum",
+  "err": "OSError(28, 'No space left on device')"
+ }
+]
