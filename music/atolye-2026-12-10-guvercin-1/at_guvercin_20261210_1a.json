@@ -1,0 +1,15 @@
+{
+ "id": "at_guvercin_20261210_1a",
+ "title": "İki Bardak Çay",
+ "bpm": 72,
+ "keyscale": "G minor",
+ "caption": "breathy bright high lyric soprano female voice, long ornamented melismas, natural human vocal performance, expressive, emotional, intimate breathing, not robotic",
+ "lyrics": "[Intro]\n\n[Verse 1]\nHer akşam iki bardak koydum\nbiri benim, biri senin yerin\nseninki soğudu, ben ısıttım\nyüreğimi koydum içine\n\n[Pre-Chorus]\nKaşığın hâlâ çekmecede\nadın hâlâ dilimde\n\n[Chorus]\nİki bardak çay, bir sandalye boş\ngel de bu akşam ısınsın\niki bardak çay, bir sandalye boş\ngelmezsen de dursun\n\n[Verse 2]\nMahalle değişti, bakkal kapandı\nşekeri artık uzaktan alıyorum\nyine de iki küp atarım\nsen tatlı içerdin, unutmadım\n\n[Chorus]\nİki bardak çay, bir sandalye boş\ngel de bu akşam ısınsın\niki bardak çay, bir sandalye boş\ngelmezsen de dursun\n\n[Bridge]\nBir gün kapı çalarsa\nilk bardak senin olsun\n\n[Chorus]\nİki bardak çay, bir sandalye boş\ngel de bu akşam ısınsın\niki bardak çay, bir sandalye boş\ngelmezsen de dursun\n\n[Outro]",
+ "duration": 95,
+ "steps": 24,
+ "lang": "tr",
+ "seed": 75744,
+ "gen_seconds": 374,
+ "model": "ACE-Step 1.5 turbo (MIT)",
+ "credit": "Music generated with ACE-Step 1.5 (MIT License)"
+}
