@@ -1,0 +1,62 @@
+{
+ "name": "tolun-sesrengi1",
+ "mode": "svc",
+ "steps": 16,
+ "vc_steps": 40,
+ "vc_cfg": 0.7,
+ "voices": {
+  "katip": {
+   "design": "man in his forties, husky raspy low baritone voice, smoky grit, tired late-night storyteller, slow and heavy",
+   "cfg": 2.0
+  },
+  "guvercin": {
+   "design": "young woman in her early twenties, very bright thin airy high voice, breathy and fragile, delicate",
+   "cfg": 2.0
+  },
+  "bozkir": {
+   "design": "old Anatolian village man in his sixties, weathered rough deep voice, slightly nasal rural timbre, earthy and worn",
+   "cfg": 2.0
+  },
+  "kul": {
+   "design": "woman in her forties, very deep smoky low contralto voice, velvety and dark, slow, intimate",
+   "cfg": 2.0
+  }
+ },
+ "songs": [
+  {
+   "id": "ses_katip",
+   "url": "https://raw.githubusercontent.com/darkpegasuslord28-cpu/tolun-farm/music-cache/music/tolun-ses-katip/ses_katip.ogg",
+   "voices": [
+    "katip"
+   ]
+  },
+  {
+   "id": "ses_guvercin",
+   "url": "https://raw.githubusercontent.com/darkpegasuslord28-cpu/tolun-farm/music-cache/music/tolun-ses-guvercin/ses_guvercin.ogg",
+   "voices": [
+    "guvercin"
+   ]
+  },
+  {
+   "id": "ses_bozkir",
+   "url": "https://raw.githubusercontent.com/darkpegasuslord28-cpu/tolun-farm/music-cache/music/tolun-ses-bozkir/ses_bozkir.ogg",
+   "voices": [
+    "bozkir"
+   ]
+  },
+  {
+   "id": "ses_kul",
+   "url": "https://raw.githubusercontent.com/darkpegasuslord28-cpu/tolun-farm/music-cache/music/tolun-ses-kul/ses_kul.ogg",
+   "voices": [
+    "kul"
+   ]
+  },
+  {
+   "id": "gv_pencere_acik_b",
+   "url": "https://raw.githubusercontent.com/darkpegasuslord28-cpu/tolun-farm/music-cache/music/tolun-guvercin1/gv_pencere_acik_b.ogg",
+   "voices": [
+    "guvercin"
+   ]
+  }
+ ]
+}

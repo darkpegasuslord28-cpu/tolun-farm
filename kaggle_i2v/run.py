@@ -46,6 +46,48 @@ if J.get("jobs"):   # TEK OTURUM, ÇOK İŞ: alt işler sırayla (ya da "paralle
         if ng == 1: running[-1].wait()
     for p in running: p.wait()
     sys.exit(0)
+if J.get("mode") == "svc":   # SANATÇI SES RENGİ (GPU): ACE-Step şarkısı → Demucs vokal ayır → Seed-VC (MIT) şarkı ses dönüşümü → sanatçının kendi tınısı → yeniden miks
+    OUT = OUT_ROOT; os.makedirs(OUT, exist_ok=True); log = []; W = "/tmp/svc"; os.makedirs(W, exist_ok=True); t0 = time.time()
+    def L_(d): log.append(d); json.dump(log, open(f"{OUT}/log.json", "w"), indent=1, ensure_ascii=False); print(d, flush=True)
+    try:
+        SV = W + "/seed-vc"
+        if not os.path.isdir(SV): subprocess.run(["git", "clone", "-q", "--depth", "1", "https://github.com/Plachtaa/seed-vc", SV], check=True)
+        subprocess.run([sys.executable, "-m", "pip", "install", "-q", "demucs", "munch", "einops", "descript-audio-codec", "pydub", "hydra-core", "voxcpm", "soundfile", "librosa"], check=False)
+        L_({"adim": "kurulum", "sn": round(time.time() - t0)})
+        import soundfile as sf, torch
+        REFS = {}
+        need = {v: V for v, V in J["voices"].items() if V.get("design") and not V.get("ref_url")}
+        for v, V in J["voices"].items():
+            if V.get("ref_url"): rp = f"{W}/ref_{v}.wav"; urllib.request.urlretrieve(V["ref_url"], rp); REFS[v] = rp
+        if need:   # tını referansı: VoxCPM2 ses tasarımı (bize ait, taklit değil), 15–20 sn konuşma
+            from voxcpm import VoxCPM
+            m = VoxCPM.from_pretrained(M("openbmb/VoxCPM2"), load_denoiser=False); SR = m.tts_model.sample_rate
+            TXT = "Akşam olmuştu ve şehrin uzun sokakları yavaş yavaş sessizleşiyordu. Kimse ne olacağını bilmiyordu, ama herkes bir şeylerin değişmek üzere olduğunu hissediyordu. Ben de o gece ilk kez kendi sesimi duydum."
+            for v, V in need.items():
+                w = m.generate(text=f"({V['design']})" + TXT, cfg_value=V.get("cfg", 2.0), inference_timesteps=J.get("steps", 16))
+                fn = f"{OUT}/ref_{v}.wav"; sf.write(fn, w, SR); REFS[v] = fn; L_({"ref": v, "sn": round(len(w) / SR, 1)})
+            del m; torch.cuda.empty_cache()
+        for S in J["songs"]:
+            sid = S["id"]; src = f"{W}/{sid}.wav"; t1 = time.time()
+            subprocess.run(["ffmpeg", "-nostdin", "-v", "error", "-y", "-i", S["url"], "-ar", "44100", "-ac", "2", src], check=True)
+            subprocess.run([sys.executable, "-m", "demucs", "--two-stems=vocals", "-n", "htdemucs", "-o", f"{W}/sep", src], check=True)
+            sep = f"{W}/sep/htdemucs/{sid}"; voc, inst = f"{sep}/vocals.wav", f"{sep}/no_vocals.wav"
+            for v in S["voices"]:
+                od = f"{W}/vc_{sid}_{v}"; shutil.rmtree(od, ignore_errors=True)
+                r = subprocess.run([sys.executable, "inference.py", "--source", voc, "--target", REFS[v], "--output", od, "--diffusion-steps", str(J.get("vc_steps", 40)),
+                                    "--length-adjust", "1.0", "--inference-cfg-rate", str(J.get("vc_cfg", 0.7)), "--f0-condition", "True", "--auto-f0-adjust", "False",
+                                    "--semi-tone-shift", str(S.get("shift", {}).get(v, 0)), "--fp16", "True"], cwd=SV, capture_output=True, text=True)
+                outs = [os.path.join(od, f) for f in os.listdir(od) if f.endswith(".wav")] if os.path.isdir(od) else []
+                if not outs: L_({"hata": f"{sid}/{v}", "log": (r.stdout + r.stderr)[-1500:]}); continue
+                vc = outs[0]
+                subprocess.run(["ffmpeg", "-nostdin", "-v", "error", "-y", "-i", inst, "-i", vc, "-filter_complex",
+                                "[1:a]aresample=44100,highpass=f=70,acompressor=threshold=-18dB:ratio=2.5:attack=8:release=120,volume=1.15[v];[0:a][v]amix=inputs=2:normalize=0,loudnorm=I=-14:TP=-1.5[o]",
+                                "-map", "[o]", "-b:a", "192k", f"{OUT}/{sid}__{v}.mp3"], check=True)
+                L_({"tamam": f"{sid}__{v}", "sn": round(time.time() - t1)})
+            subprocess.run(["ffmpeg", "-nostdin", "-v", "error", "-y", "-i", src, "-af", "loudnorm=I=-14:TP=-1.5", "-b:a", "192k", f"{OUT}/{sid}__orijinal.mp3"], check=False)
+    except Exception as e:
+        import traceback; L_({"hata": repr(e)[:400], "iz": traceback.format_exc()[-1500:]})
+    L_({"bitti": round(time.time() - t0)}); sys.exit(0)
 if J.get("mode") == "musepose":   # KARAKTER HAREKETİ (GPU): MusePose (TMElyralab) — stok videodaki insan hareketi → onaylı karakter görseli. Poz: rtmlib (DWPose, onnx)
     OUT = OUT_ROOT; os.makedirs(OUT, exist_ok=True); log = []; W = "/tmp/mp"; os.makedirs(W, exist_ok=True); MP = W + "/MusePose"; t0 = time.time()   # /kaggle/working 20 GB sınırı → ağırlıklar /tmp
     def L_(d): log.append(d); json.dump(log, open(f"{OUT}/log.json", "w"), indent=1, ensure_ascii=False); print(d, flush=True)
