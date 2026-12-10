@@ -1,0 +1,7 @@
+[
+ {
+  "ok": false,
+  "adim": "kurulum",
+  "err": "RepositoryNotFoundError('401 Client Error. (Request ID: Root=1-6b1a8200-756eaa36401d6d9b52488397;a8a7f88f-0040-4f05-a6bc-61a7b7df22d6)\\n\\nRepository Not Found for url: https://huggingface.co/api/models/lambdalabs/sd-image-variations-diffusers/revision/main.\\nPlease make sure you specified the correct `repo_id` and `repo_type`.\\nIf you are trying to access a private or gated repo, make sure you are authenticated.\\nInvalid username or password.')"
+ }
+]

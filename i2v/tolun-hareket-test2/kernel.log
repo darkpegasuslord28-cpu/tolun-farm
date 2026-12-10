@@ -1,0 +1,18 @@
+[{"stream_name":"stdout","time":1.187402476,"data":"hazır ortam yok; /kaggle/input: []\n"}
+,{"stream_name":"stderr","time":28.984123416,"data":"ERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.\n"}
+,{"stream_name":"stderr","time":28.984165876,"data":"litellm 1.109.1 requires huggingface-hub\u003c2.0,\u003e=0.34.0, but you have huggingface-hub 0.25.2 which is incompatible.\n"}
+,{"stream_name":"stderr","time":28.984171794,"data":"litellm 1.109.1 requires tokenizers\u003c1.0,\u003e=0.21.0, but you have tokenizers 0.15.2 which is incompatible.\n"}
+,{"stream_name":"stderr","time":28.984175617,"data":"gradio-client 2.7.2 requires huggingface-hub\u003c3.0,\u003e=1.16.0, but you have huggingface-hub 0.25.2 which is incompatible.\n"}
+,{"stream_name":"stderr","time":28.984179422,"data":"gradio 6.30.0 requires huggingface-hub\u003c3.0,\u003e=1.16.0, but you have huggingface-hub 0.25.2 which is incompatible.\n"}
+,{"stream_name":"stderr","time":28.984183328,"data":"gradio 6.30.0 requires pillow\u003c13.0,\u003e=8.0, but you have pillow 13.0.0 which is incompatible.\n"}
+,{"stream_name":"stderr","time":28.984187061,"data":"sentence-transformers 5.7.0 requires tokenizers\u003e=0.19, but you have tokenizers 0.15.2 which is incompatible.\n"}
+,{"stream_name":"stderr","time":28.984190822,"data":"sentence-transformers 5.7.0 requires transformers\u003c6.0.0,\u003e=4.41.0, but you have transformers 4.38.2 which is incompatible.\n"}
+,{"stream_name":"stderr","time":75.231369166,"data":"\rFetching 4 files:   0%|          | 0/4 [00:00\u003c?, ?it/s]\rFetching 4 files:  25%|██▌       | 1/4 [00:39\u003c01:57, 39.09s/it]\rFetching 4 files:  75%|███████▌  | 3/4 [00:44\u003c00:12, 12.08s/it]\rFetching 4 files: 100%|██████████| 4/4 [00:45\u003c00:00,  8.24s/it]\rFetching 4 files: 100%|██████████| 4/4 [00:45\u003c00:00, 11.33s/it]\n"}
+,{"stream_name":"stdout","time":75.295075754,"data":"{'ok': False, 'adim': 'kurulum', 'err': \"RepositoryNotFoundError('401 Client Error. (Request ID: Root=1-6b1a8200-756eaa36401d6d9b52488397;a8a7f88f-0040-4f05-a6bc-61a7b7df22d6)\\\\n\\\\nRepository Not Found for url: https://huggingface.co/api/models/lambdalabs/sd-image-variations-diffusers/revision/main.\\\\nPlease make sure you specified the correct `repo_id` and `repo_type`.\\\\nIf you are trying to access a private or gated repo, make sure you are authenticated.\\\\nInvalid username or password.')\"}\n"}
+,{"stream_name":"stderr","time":88.504030089,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":88.504065942,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":88.78764001,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":88.787664507,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":89.726643514,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":90.96108215,"data":"[NbConvertApp] Writing 500040 bytes to __results__.html\n"}
+]
