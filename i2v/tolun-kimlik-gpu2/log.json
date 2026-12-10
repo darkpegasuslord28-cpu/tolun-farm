@@ -1,0 +1,35 @@
+[
+ {
+  "id": "golge_aday",
+  "model": "t2i",
+  "ok": true,
+  "sec": 157,
+  "clip": [
+   21.109,
+   20.125,
+   19.266
+  ]
+ },
+ {
+  "id": "kirmizi_aday",
+  "model": "t2i",
+  "ok": true,
+  "sec": 98,
+  "clip": [
+   26.641,
+   27.125,
+   28.172
+  ]
+ },
+ {
+  "id": "mihenk_aday",
+  "model": "t2i",
+  "ok": true,
+  "sec": 98,
+  "clip": [
+   22.188,
+   23.047,
+   22.719
+  ]
+ }
+]
