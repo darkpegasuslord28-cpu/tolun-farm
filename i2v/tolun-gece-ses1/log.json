@@ -1,0 +1,642 @@
+[
+ {
+  "id": "g_katip_giris",
+  "ok": true,
+  "cer": -0.045,
+  "asr": " Adım Katip. Yıllardır her gece bir mektup yazdım. Hiçbirini göndermedim. Bu gece ilk kez yüksek sesle okuyacağım.",
+  "dur": 9.44,
+  "sec": 70
+ },
+ {
+  "id": "g_katip_cevap",
+  "ok": true,
+  "cer": -0.061,
+  "asr": " Adını söylemem ama bu salonda bir yerde bir zarfı açmamış biri varsa bu şarkı onun.",
+  "dur": 7.36,
+  "sec": 39
+ },
+ {
+  "id": "g_katip_gecti",
+  "ok": true,
+  "cer": -0.075,
+  "asr": " Bir mektup daha yazılacak demek. Teşekkür ederim.",
+  "dur": 3.68,
+  "sec": 21
+ },
+ {
+  "id": "g_katip_elendi",
+  "ok": true,
+  "cer": -0.073,
+  "asr": " Gönderilmemiş bir mektup daha. Alışkınım. Beni dinlediğiniz için sağ olun.",
+  "dur": 6.56,
+  "sec": 36
+ },
+ {
+  "id": "g_katip_sampiyon",
+  "ok": true,
+  "cer": -0.038,
+  "asr": " Yıllarca yazdım, kimse okumadı. Bu gece hepiniz okudunuz. Bu şarkı artık sizin...",
+  "dur": 7.84,
+  "sec": 42
+ },
+ {
+  "id": "g_golge_giris",
+  "ok": true,
+  "cer": -0.019,
+  "asr": " Ben C.Ö.L.C. Bu şehrin her sokağında yürüdüm, kimse başını çevirmedi. Bu gece çevirecek.",
+  "dur": 8.32,
+  "sec": 44
+ },
+ {
+  "id": "g_golge_cevap",
+  "ok": true,
+  "cer": -0.075,
+  "asr": " Işık beni göstermez muhafız. Sadece arkamda daha büyük bir gölge bırakır.",
+  "dur": 4.64,
+  "sec": 28
+ },
+ {
+  "id": "g_golge_gecti",
+  "ok": true,
+  "cer": -0.05,
+  "asr": " Gece uzadı. Ben de...",
+  "dur": 1.92,
+  "sec": 12
+ },
+ {
+  "id": "g_golge_elendi",
+  "ok": true,
+  "cer": -0.09,
+  "asr": " Gölgeler kaybolmaz. Sadece ışık değişince yer değiştirir. Görüşürüz.",
+  "dur": 5.44,
+  "sec": 33
+ },
+ {
+  "id": "g_golge_sampiyon",
+  "ok": true,
+  "cer": -0.09,
+  "asr": " Bu şehir ilk kez adımı söyledi. Hepinize sessizce teşekkür ederim.",
+  "dur": 5.28,
+  "sec": 29
+ },
+ {
+  "id": "g_guvercin_giris",
+  "ok": true,
+  "cer": -0.056,
+  "asr": " Ben Güvercin. Yıllardır bir pencerenin önünde bekliyorum. Bu gece pencereyi açıp şarkı söyleyeceğim.",
+  "dur": 6.88,
+  "sec": 35
+ },
+ {
+  "id": "g_guvercin_cevap",
+  "ok": true,
+  "cer": -0.066,
+  "asr": " O zaman şarkım ona gider. Kuşlar yolu benden iyi bilir.",
+  "dur": 3.36,
+  "sec": 20
+ },
+ {
+  "id": "g_guvercin_gecti",
+  "ok": true,
+  "cer": -0.017,
+  "asr": " Kanadım hala kırık ama uçuyorum. Sağ olun.",
+  "dur": 2.72,
+  "sec": 16
+ },
+ {
+  "id": "g_guvercin_elendi",
+  "ok": true,
+  "cer": -0.013,
+  "asr": " Pencere açık kalsın. Belki bir gün yine konarım.",
+  "dur": 2.72,
+  "sec": 17
+ },
+ {
+  "id": "g_guvercin_sampiyon",
+  "ok": true,
+  "cer": -0.025,
+  "asr": " Beklemek boşa değilmiş. Bu gece hepiniz geldiniz. Teşekkür ederim.",
+  "dur": 3.84,
+  "sec": 25
+ },
+ {
+  "id": "g_sureyya_giris",
+  "ok": true,
+  "cer": -0.007,
+  "asr": " Benim adım Süreyva. Boş salonlarda bile şarkımı bitirdim. Bu gece salon dolu.",
+  "dur": 5.12,
+  "sec": 28
+ },
+ {
+  "id": "g_sureyya_cevap",
+  "ok": true,
+  "cer": -0.09,
+  "asr": " Perde kapanabilir muhafız. Ama son nota havada kalır. Ben o notayım.",
+  "dur": 4.64,
+  "sec": 28
+ },
+ {
+  "id": "g_sureyya_gecti",
+  "ok": true,
+  "cer": -0.05,
+  "asr": " Bir perde daha. Alkışınız sahnemdir.",
+  "dur": 2.56,
+  "sec": 15
+ },
+ {
+  "id": "g_sureyya_elendi",
+  "ok": true,
+  "cer": -0.035,
+  "asr": " Perde indi ama son nota hala havada. Teşekkürler.",
+  "dur": 3.04,
+  "sec": 22
+ },
+ {
+  "id": "g_sureyya_sampiyon",
+  "ok": true,
+  "cer": -0.088,
+  "asr": " Bir ömür bu alkışı bekledim. Bu gece benim değil, hepinizin gecesi.",
+  "dur": 4.16,
+  "sec": 24
+ },
+ {
+  "id": "g_mihenk_giris",
+  "ok": true,
+  "cer": -0.078,
+  "asr": " Ben mihenk. Kalbim bir taş gibi. Kim dokunursa gerçeği gösterir. Bu gece bana dokunun.",
+  "dur": 6.24,
+  "sec": 34
+ },
+ {
+  "id": "g_mihenk_cevap",
+  "ok": true,
+  "cer": -0.09,
+  "asr": " Yoruyor. Ama yanmayan ses ısıtmaz ağabey.",
+  "dur": 2.88,
+  "sec": 18
+ },
+ {
+  "id": "g_mihenk_gecti",
+  "ok": true,
+  "cer": -0.088,
+  "asr": " Yandık ama söndürmediniz. Eyvallah.",
+  "dur": 2.24,
+  "sec": 15
+ },
+ {
+  "id": "g_mihenk_elendi",
+  "ok": true,
+  "cer": -0.084,
+  "asr": " Gönül kırılır, ses kırılmaz. Eyvallah hepinize.",
+  "dur": 3.36,
+  "sec": 20
+ },
+ {
+  "id": "g_mihenk_sampiyon",
+  "ok": true,
+  "cer": -0.066,
+  "asr": " Bu yük artık tek başıma değil. Hepinize binlerce teşekkür.",
+  "dur": 4.32,
+  "sec": 23
+ },
+ {
+  "id": "g_bozkir_giris",
+  "ok": true,
+  "cer": -0.05,
+  "asr": " Ben Beo Zekir. Köyümden çıktım. Bir türlü dönemedim. Türkülerim yol üstünde kaldı.",
+  "dur": 6.24,
+  "sec": 34
+ },
+ {
+  "id": "g_bozkir_cevap",
+  "ok": true,
+  "cer": -0.087,
+  "asr": " Anasının sesini, toprağın kokusunu, bir de kimsenin seni aceleye getirmediği akşamları.",
+  "dur": 5.92,
+  "sec": 34
+ },
+ {
+  "id": "g_bozkir_gecti",
+  "ok": true,
+  "cer": -0.08,
+  "asr": " Yol uzun, yürek dolu. Sağ olasınız.",
+  "dur": 2.4,
+  "sec": 16
+ },
+ {
+  "id": "g_bozkir_elendi",
+  "ok": true,
+  "cer": -0.067,
+  "asr": " Bozkırın rüzgarı beni yine alır götürür. Hakkınızı helal edin.",
+  "dur": 4.16,
+  "sec": 24
+ },
+ {
+  "id": "g_bozkir_sampiyon",
+  "ok": true,
+  "cer": -0.025,
+  "asr": " Bu türkü Slum'a ulaşsın. Hepinize gönülden sağ olun.",
+  "dur": 3.84,
+  "sec": 23
+ },
+ {
+  "id": "g_kirmizi_giris",
+  "ok": true,
+  "cer": -0.038,
+  "asr": " Ben Karamezi. Kırık aynaları topladım. Her parçasında başka bir ben gördüm. Bu gece hepsi şarkı söyleyecek.",
+  "dur": 6.88,
+  "sec": 38
+ },
+ {
+  "id": "g_kirmizi_cevap",
+  "ok": true,
+  "cer": -0.081,
+  "asr": " Öfke değil bu muhafız. Yıllarca sustuğum her şeyin sesi.",
+  "dur": 3.84,
+  "sec": 21
+ },
+ {
+  "id": "g_kirmizi_gecti",
+  "ok": true,
+  "cer": -0.029,
+  "asr": " Yandım ama küllenmedim. Devam.",
+  "dur": 1.92,
+  "sec": 12
+ },
+ {
+  "id": "g_kirmizi_elendi",
+  "ok": true,
+  "cer": -0.013,
+  "asr": " Söndüremezsiniz. Sadece ara verdim. Teşekkürler.",
+  "dur": 2.72,
+  "sec": 16
+ },
+ {
+  "id": "g_kirmizi_sampiyon",
+  "ok": true,
+  "cer": -0.038,
+  "asr": " Kırık aynalar bu gece tek parça oldu. Hepinize teşekkür ederim.",
+  "dur": 3.68,
+  "sec": 22
+ },
+ {
+  "id": "g_pasaj_giris",
+  "ok": true,
+  "cer": -0.08,
+  "asr": " Ben pasaje. Kapanmış bir pasajda eski kasetlerle büyüdüm. Bu gece kaseti ters çevirip baştan çalacağım.",
+  "dur": 7.04,
+  "sec": 40
+ },
+ {
+  "id": "g_pasaj_cevap",
+  "ok": true,
+  "cer": -0.09,
+  "asr": " İkisi de. Ama bu gece ikisini de geri getireceğiz.",
+  "dur": 3.36,
+  "sec": 19
+ },
+ {
+  "id": "g_pasaj_gecti",
+  "ok": true,
+  "cer": -0.09,
+  "asr": " Bant kopmadı. Sesi açın.",
+  "dur": 1.6,
+  "sec": 11
+ },
+ {
+  "id": "g_pasaj_elendi",
+  "ok": true,
+  "cer": -0.001,
+  "asr": " Kaset bitti ama B 100'ü hâlâ duruyor. Görüşürüz.",
+  "dur": 3.52,
+  "sec": 21
+ },
+ {
+  "id": "g_pasaj_sampiyon",
+  "ok": true,
+  "cer": -0.048,
+  "asr": " Bu gece bütün pasaj açıldı. Sesi sonuna kadar açın, teşekkürler.",
+  "dur": 4.48,
+  "sec": 24
+ },
+ {
+  "id": "g_lal_giris",
+  "ok": true,
+  "cer": -0.052,
+  "asr": " Ben Lal. Gece otobüslerinde şehri izlerim. Az konuşurum, o yüzden şarkı söylerim.",
+  "dur": 5.6,
+  "sec": 35
+ },
+ {
+  "id": "g_lal_cevap",
+  "ok": true,
+  "cer": -0.06,
+  "asr": " Herkesin sustuğu o bir saniyeyi, en sevdiğim an o.",
+  "dur": 4.32,
+  "sec": 24
+ },
+ {
+  "id": "g_lal_gecti",
+  "ok": true,
+  "cer": -0.08,
+  "asr": " Sessizlik bize yakıştı. Sağ olun.",
+  "dur": 2.08,
+  "sec": 13
+ },
+ {
+  "id": "g_lal_elendi",
+  "ok": true,
+  "cer": -0.09,
+  "asr": " Otobüs durağa geldi. İnme vakti. İyi geceler.",
+  "dur": 4.32,
+  "sec": 25
+ },
+ {
+  "id": "g_lal_sampiyon",
+  "ok": true,
+  "cer": -0.059,
+  "asr": " Söylemesek de anlaşıldı. Hepinize teşekkür ederim.",
+  "dur": 3.2,
+  "sec": 20
+ },
+ {
+  "id": "g_kul_giris",
+  "ok": true,
+  "cer": -0.047,
+  "asr": " Ben kül. Her aşkı bir kibrit gibi yaktım. Külünü sakladım. Bu gece bir kibrit daha çakacağım.",
+  "dur": 6.24,
+  "sec": 36
+ },
+ {
+  "id": "g_kul_cevap",
+  "ok": true,
+  "cer": -0.044,
+  "asr": " Yanmaktan değil, hiç yanmamaktan korktum.",
+  "dur": 2.88,
+  "sec": 18
+ },
+ {
+  "id": "g_kul_gecti",
+  "ok": true,
+  "cer": 0.024,
+  "asr": " Ateş hala yanıyor. Teşekkürler.",
+  "dur": 2.24,
+  "sec": 15
+ },
+ {
+  "id": "g_kul_elendi",
+  "ok": true,
+  "cer": -0.09,
+  "asr": " Yangın bitti, iz kaldı. Beni hatırlayın.",
+  "dur": 3.68,
+  "sec": 21
+ },
+ {
+  "id": "g_kul_sampiyon",
+  "ok": true,
+  "cer": -0.049,
+  "asr": " Küllerimden bir şarkı doğdu ve siz onu seçtiniz. Teşekkür ederim.",
+  "dur": 4.64,
+  "sec": 28
+ },
+ {
+  "id": "g_kivrak_giris",
+  "ok": true,
+  "cer": -0.037,
+  "asr": " Ben Kayıvrak. Yayılada büyüdüm, şehre sığamadım. Bu gece salonu horona kaldıracağım.",
+  "dur": 5.44,
+  "sec": 31
+ },
+ {
+  "id": "g_kivrak_cevap",
+  "ok": true,
+  "cer": -0.023,
+  "asr": " Dereden, rüzgardan bir de kemençeden muhafız durursam düşerim.",
+  "dur": 3.68,
+  "sec": 26
+ },
+ {
+  "id": "g_kivrak_gecti",
+  "ok": true,
+  "cer": -0.044,
+  "asr": " Hey hey, horon devam ediyor.",
+  "dur": 1.76,
+  "sec": 12
+ },
+ {
+  "id": "g_kivrak_elendi",
+  "ok": true,
+  "cer": -0.053,
+  "asr": " Horon bitmez. Ara verir. Sağ olun.",
+  "dur": 2.56,
+  "sec": 15
+ },
+ {
+  "id": "g_kivrak_sampiyon",
+  "ok": true,
+  "cer": -0.01,
+  "asr": " El ele, omuz omuza bu gece hepimizin. Teşekkürler.",
+  "dur": 3.2,
+  "sec": 21
+ },
+ {
+  "id": "g_efehan_giris",
+  "ok": true,
+  "cer": -0.013,
+  "asr": " Ben Efen, dağdan indim kimseye boyun eğmedim. Bu sahnede de eğmeyeceğim.",
+  "dur": 4.8,
+  "sec": 31
+ },
+ {
+  "id": "g_efehan_cevap",
+  "ok": true,
+  "cer": -0.024,
+  "asr": " Dik durarak kaybetmek ayıp değil, eğilmek ayıp.",
+  "dur": 3.52,
+  "sec": 22
+ },
+ {
+  "id": "g_efehan_gecti",
+  "ok": true,
+  "cer": -0.066,
+  "asr": " Zeybek dizi yere vurdu. Yürüyoruz.",
+  "dur": 2.72,
+  "sec": 16
+ },
+ {
+  "id": "g_efehan_elendi",
+  "ok": true,
+  "cer": -0.044,
+  "asr": " Dik geldim, dik gidiyorum. Hakkınızı helal edin.",
+  "dur": 3.2,
+  "sec": 19
+ },
+ {
+  "id": "g_efehan_sampiyon",
+  "ok": true,
+  "cer": 0.053,
+  "asr": " Bu toprak bu gece bize sordu, siz cevap verdiniz. Sağ olun.",
+  "dur": 3.04,
+  "sec": 22
+ },
+ {
+  "id": "g_neyzade_giris",
+  "ok": true,
+  "cer": -0.05,
+  "asr": " Ben Neyzade. Bir ney gibi içim boşaldıkça ses buldum. Bu gece nefesimi size bırakıyorum.",
+  "dur": 7.36,
+  "sec": 39
+ },
+ {
+  "id": "g_neyzade_cevap",
+  "ok": true,
+  "cer": -0.007,
+  "asr": " Ben yarışmıyorum muhafız. Sadece nefes alıyorum. Sizin kalbiniz karar verir.",
+  "dur": 6.08,
+  "sec": 35
+ },
+ {
+  "id": "g_neyzade_gecti",
+  "ok": true,
+  "cer": 0.034,
+  "asr": " Nefes devam ediyor. Hu.",
+  "dur": 2.56,
+  "sec": 15
+ },
+ {
+  "id": "g_neyzade_elendi",
+  "ok": true,
+  "cer": -0.085,
+  "asr": " Kamış kırılmaz, susar. Huzurla kalın.",
+  "dur": 3.2,
+  "sec": 20
+ },
+ {
+  "id": "g_neyzade_sampiyon",
+  "ok": true,
+  "cer": -0.062,
+  "asr": " Bu nefes sizindi. Hepinize huzur dilerim.",
+  "dur": 3.52,
+  "sec": 20
+ },
+ {
+  "id": "g_murekkep_giris",
+  "ok": true,
+  "cer": 0.009,
+  "asr": " Ben Mürekkepe eski bir defterde kendi hayatımı buldum. Bu gece o defterden bir sayfa okuyacağım.",
+  "dur": 6.56,
+  "sec": 35
+ },
+ {
+  "id": "g_murekkep_cevap",
+  "ok": true,
+  "cer": -0.041,
+  "asr": " Bilmiyorum ama her sayfada beni anlatıyordu. Belki de bir gün sizin defteriniz olur.",
+  "dur": 5.28,
+  "sec": 31
+ },
+ {
+  "id": "g_murekkep_gecti",
+  "ok": true,
+  "cer": -0.006,
+  "asr": " Bir sayfa daha çevrildi. Teşekkürler.",
+  "dur": 2.24,
+  "sec": 14
+ },
+ {
+  "id": "g_murekkep_elendi",
+  "ok": true,
+  "cer": 0.003,
+  "asr": " Defter kapanmadı sadece bu gecenin sayfası bitti.",
+  "dur": 2.88,
+  "sec": 19
+ },
+ {
+  "id": "g_murekkep_sampiyon",
+  "ok": true,
+  "cer": -0.078,
+  "asr": " Bu gece defterin en güzel sayfasını siz yazdınız. Teşekkür ederim.",
+  "dur": 4.0,
+  "sec": 24
+ },
+ {
+  "id": "g_nova_giris",
+  "ok": true,
+  "cer": -0.063,
+  "asr": " Beznova aynı gece doğmuş dört yıldızız. Işıkları kapatın biz parlayacağız.",
+  "dur": 4.8,
+  "sec": 28
+ },
+ {
+  "id": "g_nova_cevap",
+  "ok": true,
+  "cer": -0.041,
+  "asr": " Zor ama sahneye çıkınca kalbimiz aynı anda atıyor. O zaman kolay.",
+  "dur": 4.8,
+  "sec": 27
+ },
+ {
+  "id": "g_nova_gecti",
+  "ok": true,
+  "cer": -0.08,
+  "asr": " Parla parla devam ediyoruz.",
+  "dur": 2.24,
+  "sec": 14
+ },
+ {
+  "id": "g_nova_elendi",
+  "ok": true,
+  "cer": -0.044,
+  "asr": " Yıldızlar sönmez, gündüz olunca görünmez. Görüşürüz.",
+  "dur": 3.36,
+  "sec": 20
+ },
+ {
+  "id": "g_nova_sampiyon",
+  "ok": true,
+  "cer": -0.076,
+  "asr": " Bu gece gökyüzü bizim ve sizin hepinize teşekkürler.",
+  "dur": 3.2,
+  "sec": 20
+ },
+ {
+  "id": "g_frekans_giris",
+  "ok": true,
+  "cer": -0.09,
+  "asr": " Biz Frekans. Dört ses, tek dalga. Bu gece hepinizi aynı frekansa çekeceğiz.",
+  "dur": 5.6,
+  "sec": 33
+ },
+ {
+  "id": "g_frekans_cevap",
+  "ok": true,
+  "cer": -0.062,
+  "asr": " Kolay. Sesimizi duyunca aynı ritimde atan kalbi ararız.",
+  "dur": 3.52,
+  "sec": 21
+ },
+ {
+  "id": "g_frekans_gecti",
+  "ok": true,
+  "cer": -0.09,
+  "asr": " Sinyal güçlü. Kopmayın.",
+  "dur": 1.6,
+  "sec": 11
+ },
+ {
+  "id": "g_frekans_elendi",
+  "ok": true,
+  "cer": -0.09,
+  "asr": " Bağlantı koptu ama dalga sürüyor. Sağ olun.",
+  "dur": 2.56,
+  "sec": 15
+ },
+ {
+  "id": "g_frekans_sampiyon",
+  "ok": true,
+  "cer": 0.01,
+  "asr": " Bu gece herkes aynı frekanstaydı. Teşekkürler.",
+  "dur": 2.56,
+  "sec": 16
+ }
+]
