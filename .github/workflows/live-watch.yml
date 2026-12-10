@@ -2,6 +2,7 @@ name: STATION 09 yayın bekçisi
 # Makine ortada düşerse "Röle" adımı çalışmaz ve zincir kopar (9 Aralık 2026: ~12 saat). Bekçi bunu yakalar.
 # Yalnız HİÇ koşan/bekleyen yayın yoksa VE son koşu 'failure/timed_out' ise başlatır; elle iptal edilene (cancelled) dokunmaz.
 on:
+  workflow_run: { workflows: ["STATION 09 canlı yayın (7/24, canlı üretim)"], types: [completed] }   # asıl tetik: yayın koşusu biter bitmez (GitHub zamanlaması burada saatlerce gecikiyor)
   schedule: [{ cron: "7,22,37,52 * * * *" }]
   workflow_dispatch: {}
 permissions: { actions: write, contents: write }
