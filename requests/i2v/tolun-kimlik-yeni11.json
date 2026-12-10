@@ -1,0 +1,171 @@
+{
+ "name": "tolun-kimlik-yeni11",
+ "t2i_model": "SG161222/RealVisXL_V5.0",
+ "items": [
+  {
+   "id": "bozkir_aday",
+   "model": "t2i",
+   "size": [
+    832,
+    1216
+   ],
+   "cands": 2,
+   "seed": 4100,
+   "steps": 32,
+   "cfg": 5.0,
+   "action": "a man wearing a hand-carved wooden mask with Anatolian motifs",
+   "prompt": "a man wearing a hand-carved wooden mask with Anatolian motifs, the face is completely hidden behind the mask, old traveler's jacket, dusty boots, worn bag, full body, standing at the center of the stage of an abandoned grand opera theatre, facing the viewer, color palette of earth brown, wheat gold, dusk orange, low golden hour steppe light, cinematic dark fantasy photograph, realistic, film still, volumetric fog, dramatic stage lighting, antique gold and burgundy theatre world, ultra detailed, realistic photo, shot on 35mm film, high detail",
+   "negative": "bare face, visible human face, mouth, eyes without mask, different mask, cartoon, anime, childish, text, watermark, logo, extra limbs, deformed hands"
+  },
+  {
+   "id": "kivrak_aday",
+   "model": "t2i",
+   "size": [
+    832,
+    1216
+   ],
+   "cands": 2,
+   "seed": 4231,
+   "steps": 32,
+   "cfg": 5.0,
+   "action": "a man wearing a carved dark chestnut wood mask with Black Sea wave patterns and small silver coins",
+   "prompt": "a man wearing a carved dark chestnut wood mask with Black Sea wave patterns and small silver coins, the face is completely hidden behind the mask, black wool horon vest over white shirt, silver chain belt, full body, standing at the center of the stage of an abandoned grand opera theatre, facing the viewer, color palette of forest green, slate grey, silver, misty mountain morning light, wet stones, cinematic dark fantasy photograph, realistic, film still, volumetric fog, dramatic stage lighting, antique gold and burgundy theatre world, ultra detailed, realistic photo, shot on 35mm film, high detail",
+   "negative": "bare face, visible human face, mouth, eyes without mask, different mask, cartoon, anime, childish, text, watermark, logo, extra limbs, deformed hands"
+  },
+  {
+   "id": "efehan_aday",
+   "model": "t2i",
+   "size": [
+    832,
+    1216
+   ],
+   "cands": 2,
+   "seed": 4362,
+   "steps": 32,
+   "cfg": 5.0,
+   "action": "a man wearing a dark bronze half-helmet mask with Aegean zeybek engravings and a feathered crest",
+   "prompt": "a man wearing a dark bronze half-helmet mask with Aegean zeybek engravings and a feathered crest, the face is completely hidden behind the mask, zeybek costume: wide black trousers, embroidered vest, sash with silver ornaments, full body, standing at the center of the stage of an abandoned grand opera theatre, facing the viewer, color palette of olive, bronze, deep red, harsh noon sun on rocky Aegean hills, cinematic dark fantasy photograph, realistic, film still, volumetric fog, dramatic stage lighting, antique gold and burgundy theatre world, ultra detailed, realistic photo, shot on 35mm film, high detail",
+   "negative": "bare face, visible human face, mouth, eyes without mask, different mask, cartoon, anime, childish, text, watermark, logo, extra limbs, deformed hands"
+  },
+  {
+   "id": "sureyya_aday",
+   "model": "t2i",
+   "size": [
+    832,
+    1216
+   ],
+   "cands": 2,
+   "seed": 4493,
+   "steps": 32,
+   "cfg": 5.0,
+   "action": "a woman wearing an ivory porcelain mask with silver crystal filigree and a crown of white feathers",
+   "prompt": "a woman wearing an ivory porcelain mask with silver crystal filigree and a crown of white feathers, the face is completely hidden behind the mask, white silk opera gown with silver embroidery and a long train, full body, standing at the center of the stage of an abandoned grand opera theatre, facing the viewer, color palette of ivory, silver, pale gold, single follow spot in a dark opera house, dust in the beam, cinematic dark fantasy photograph, realistic, film still, volumetric fog, dramatic stage lighting, antique gold and burgundy theatre world, ultra detailed, realistic photo, shot on 35mm film, high detail",
+   "negative": "bare face, visible human face, mouth, eyes without mask, different mask, cartoon, anime, childish, text, watermark, logo, extra limbs, deformed hands"
+  },
+  {
+   "id": "neyzade_aday",
+   "model": "t2i",
+   "size": [
+    832,
+    1216
+   ],
+   "cands": 2,
+   "seed": 4624,
+   "steps": 32,
+   "cfg": 5.0,
+   "action": "a man wearing a smooth carved reed-colored mask with closed meditative eyes and fine calligraphic lines",
+   "prompt": "a man wearing a smooth carved reed-colored mask with closed meditative eyes and fine calligraphic lines, the face is completely hidden behind the mask, long cream-colored hırka robe, tall felt hat, prayer beads, full body, standing at the center of the stage of an abandoned grand opera theatre, facing the viewer, color palette of cream, sand, candle amber, dim candle light, incense smoke, dark wood, cinematic dark fantasy photograph, realistic, film still, volumetric fog, dramatic stage lighting, antique gold and burgundy theatre world, ultra detailed, realistic photo, shot on 35mm film, high detail",
+   "negative": "bare face, visible human face, mouth, eyes without mask, different mask, cartoon, anime, childish, text, watermark, logo, extra limbs, deformed hands"
+  },
+  {
+   "id": "murekkep_aday",
+   "model": "t2i",
+   "size": [
+    832,
+    1216
+   ],
+   "cands": 2,
+   "seed": 4755,
+   "steps": 32,
+   "cfg": 5.0,
+   "action": "a man wearing a matte black mask with ink drips running down from the eyes",
+   "prompt": "a man wearing a matte black mask with ink drips running down from the eyes, like a stained page, the face is completely hidden behind the mask, old cardigan, rolled shirt sleeves, ink-stained fingers, acoustic guitar, full body, standing at the center of the stage of an abandoned grand opera theatre, facing the viewer, color palette of black, off-white paper, faded blue, single bare bulb, small attic room at night, cinematic dark fantasy photograph, realistic, film still, volumetric fog, dramatic stage lighting, antique gold and burgundy theatre world, ultra detailed, realistic photo, shot on 35mm film, high detail",
+   "negative": "bare face, visible human face, mouth, eyes without mask, different mask, cartoon, anime, childish, text, watermark, logo, extra limbs, deformed hands"
+  },
+  {
+   "id": "pasaj_aday",
+   "model": "t2i",
+   "size": [
+    832,
+    1216
+   ],
+   "cands": 2,
+   "seed": 4886,
+   "steps": 32,
+   "cfg": 5.0,
+   "action": "a man wearing a scratched black leather mask with a cassette tape strip stitched across the eyes",
+   "prompt": "a man wearing a scratched black leather mask with a cassette tape strip stitched across the eyes, the face is completely hidden behind the mask, worn leather jacket, band t-shirt, chains, old headphones around the neck, full body, standing at the center of the stage of an abandoned grand opera theatre, facing the viewer, color palette of black, rust red, neon cyan, flickering neon in an old Istanbul arcade passage, cinematic dark fantasy photograph, realistic, film still, volumetric fog, dramatic stage lighting, antique gold and burgundy theatre world, ultra detailed, realistic photo, shot on 35mm film, high detail",
+   "negative": "bare face, visible human face, mouth, eyes without mask, different mask, cartoon, anime, childish, text, watermark, logo, extra limbs, deformed hands"
+  },
+  {
+   "id": "lal_aday",
+   "model": "t2i",
+   "size": [
+    832,
+    1216
+   ],
+   "cands": 2,
+   "seed": 5017,
+   "steps": 32,
+   "cfg": 5.0,
+   "action": "a woman wearing a deep red velvet half-mask covering mouth and nose",
+   "prompt": "a woman wearing a deep red velvet half-mask covering mouth and nose, eyes visible but in shadow, the face is completely hidden behind the mask, oversized dark coat, wool scarf, wired earphones, full body, standing at the center of the stage of an abandoned grand opera theatre, facing the viewer, color palette of burgundy, night blue, sodium orange, city lights through a rainy bus window at night, cinematic dark fantasy photograph, realistic, film still, volumetric fog, dramatic stage lighting, antique gold and burgundy theatre world, ultra detailed, realistic photo, shot on 35mm film, high detail",
+   "negative": "bare face, visible human face, mouth, eyes without mask, different mask, cartoon, anime, childish, text, watermark, logo, extra limbs, deformed hands"
+  },
+  {
+   "id": "nova_aday",
+   "model": "t2i",
+   "size": [
+    832,
+    1216
+   ],
+   "cands": 2,
+   "seed": 5148,
+   "steps": 32,
+   "cfg": 5.0,
+   "action": "a woman wearing matching glossy white masks with a small silver star on each forehead",
+   "prompt": "a woman wearing matching glossy white masks with a small silver star on each forehead, each member a different star color accent, the face is completely hidden behind the mask, coordinated black and silver stage outfits, platform boots, full body, standing at the center of the stage of an abandoned grand opera theatre, facing the viewer, color palette of black, silver, electric violet, LED stage wall, moving beams, confetti, cinematic dark fantasy photograph, realistic, film still, volumetric fog, dramatic stage lighting, antique gold and burgundy theatre world, ultra detailed, realistic photo, shot on 35mm film, high detail",
+   "negative": "bare face, visible human face, mouth, eyes without mask, different mask, cartoon, anime, childish, text, watermark, logo, extra limbs, deformed hands"
+  },
+  {
+   "id": "frekans_aday",
+   "model": "t2i",
+   "size": [
+    832,
+    1216
+   ],
+   "cands": 2,
+   "seed": 5279,
+   "steps": 32,
+   "cfg": 5.0,
+   "action": "a man wearing matching chrome masks with an engraved sound-wave line across the eyes",
+   "prompt": "a man wearing matching chrome masks with an engraved sound-wave line across the eyes, the face is completely hidden behind the mask, tailored dark streetwear suits with reflective details, full body, standing at the center of the stage of an abandoned grand opera theatre, facing the viewer, color palette of chrome, deep navy, ice blue, cold blue stage light with haze, sharp spotlights, cinematic dark fantasy photograph, realistic, film still, volumetric fog, dramatic stage lighting, antique gold and burgundy theatre world, ultra detailed, realistic photo, shot on 35mm film, high detail",
+   "negative": "bare face, visible human face, mouth, eyes without mask, different mask, cartoon, anime, childish, text, watermark, logo, extra limbs, deformed hands"
+  },
+  {
+   "id": "kul_aday",
+   "model": "t2i",
+   "size": [
+    832,
+    1216
+   ],
+   "cands": 2,
+   "seed": 5410,
+   "steps": 32,
+   "cfg": 5.0,
+   "action": "a woman wearing a black lace mask with gold ember-like flecks around the eyes",
+   "prompt": "a woman wearing a black lace mask with gold ember-like flecks around the eyes, the face is completely hidden behind the mask, long black velvet dress, gloves, a single burnt match in hand, full body, standing at the center of the stage of an abandoned grand opera theatre, facing the viewer, color palette of charcoal, ember gold, wine red, smoky jazz club, single warm spot, drifting ash, cinematic dark fantasy photograph, realistic, film still, volumetric fog, dramatic stage lighting, antique gold and burgundy theatre world, ultra detailed, realistic photo, shot on 35mm film, high detail",
+   "negative": "bare face, visible human face, mouth, eyes without mask, different mask, cartoon, anime, childish, text, watermark, logo, extra limbs, deformed hands"
+  }
+ ]
+}
