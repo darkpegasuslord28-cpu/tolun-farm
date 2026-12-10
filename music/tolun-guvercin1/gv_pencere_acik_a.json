@@ -1,0 +1,15 @@
+{
+ "id": "gv_pencere_acik_a",
+ "title": "Pencere Açık",
+ "bpm": 76,
+ "keyscale": "D minor",
+ "caption": "Turkish pop-arabesk ballad, breathy bright high lyric soprano female voice, long ornamented melismas, string orchestra and felt piano, soft kanun ornaments, slow 6/8 sway, wind and seagull ambience in the intro, intimate verses and a soaring emotional chorus, clear Turkish diction, vocals upfront",
+ "lyrics": "[Intro]\n\n[Verse 1]\nRüzgâr bu sabah da kapıyı denedi\naçılmadı, ben de açmadım\nmasada iki fincan, biri ters duruyor\nsen gelince düzeltirim diye\n\n[Verse 2]\nPencereden geçen her kuşu saydım\nyüz on yedi, yüz on sekiz\nher biri senin adını taşır sandım\nhiçbiri konmadı pervazıma\n\n[Pre-Chorus]\nSustum ki duyarsın diye\nbekledim ki gelirsin diye\n\n[Chorus]\nPencere açık, sen yoksun\nperdeler hâlâ seni sorar\nben bir kuş gibi bekledim\nkanadım kırık, gözüm yolda\n\n[Verse 3]\nTülü yıkadım, yine beyaz\nsanki hiç gitmemişsin gibi\naynaya baktım, maskem porselen\nçatlamasın diye gülmüyorum\n\n[Chorus]\nPencere açık, sen yoksun\nperdeler hâlâ seni sorar\nben bir kuş gibi bekledim\nkanadım kırık, gözüm yolda\n\n[Bridge]\nBu akşam kapattım pencereyi\nilk kez rüzgâr içeride kaldı\n\n[Chorus]\nPencere kapalı, sen yoksun\nperdeler artık sormuyor\nben bir kuş gibi uçtum\nkanadım kırık ama yolda\n\n[Outro]",
+ "duration": 170,
+ "steps": 24,
+ "lang": "tr",
+ "seed": 401,
+ "gen_seconds": 570,
+ "model": "ACE-Step 1.5 turbo (MIT)",
+ "credit": "Music generated with ACE-Step 1.5 (MIT License)"
+}
