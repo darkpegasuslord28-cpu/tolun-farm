@@ -1,0 +1,16 @@
+{
+ "id": "at_guvercin_20261210_2b",
+ "title": "Kanadımda Adres",
+ "bpm": 85,
+ "keyscale": "A minor",
+ "caption": "breathy bright high lyric soprano female voice, long ornamented melismas, natural human vocal performance, expressive, emotional, intimate breathing, not robotic",
+ "lyrics": "[Intro]\n\n[Verse 1]\nAdresini kanadıma yazdım\nmürekkep yağmurda aktı gitti\nşehrin üstünde üç tur attım\nhangi çatı senindi, bilemedim\n\n[Pre-Chorus]\nRüzgâr bana yol gösterir\nama rüzgâr da seni sevmez\n\n[Chorus]\nKanadımda adres, gözümde sen\nkondum kondum, kimse açmadı\nkanadımda adres, gözümde sen\nbu şehir beni hiç tanımadı\n\n[Verse 2]\nBir kubbeye kondum, ezan okundu\nbir balkona kondum, çamaşır asılı\nher penceren bir soru oldu\nher cevap başka bir kadının\n\n[Chorus]\nKanadımda adres, gözümde sen\nkondum kondum, kimse açmadı\nkanadımda adres, gözümde sen\nbu şehir beni hiç tanımadı\n\n[Bridge]\nDönerim yine pencereme\nkanadımda sadece ben kalırım\n\n[Chorus]\nKanadımda adres, gözümde sen\nkondum kondum, kimse açmadı\nkanadımda adres, gözümde sen\nbu şehir beni hiç tanımadı\n\n[Outro]",
+ "duration": 95,
+ "steps": 24,
+ "lang": "tr",
+ "seed": 86126,
+ "ref": "https://raw.githubusercontent.com/darkpegasuslord28-cpu/tolun-farm/music-cache/music/tolun-ses-guvercin/ses_guvercin.ogg",
+ "gen_seconds": 430,
+ "model": "ACE-Step 1.5 turbo (MIT)",
+ "credit": "Music generated with ACE-Step 1.5 (MIT License)"
+}
