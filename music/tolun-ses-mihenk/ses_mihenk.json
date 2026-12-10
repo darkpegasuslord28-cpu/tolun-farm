@@ -1,0 +1,15 @@
+{
+ "id": "ses_mihenk",
+ "title": "MİHENK ses örneği",
+ "bpm": 70,
+ "keyscale": "E phrygian",
+ "caption": "Modern Turkish arabesk, burning warm male high baritone voice, long throat ornaments and wide emotional vibrato, hicaz makam feel, lush string section, bağlama and kanun fills, slow darbuka groove, vocals upfront, clear Turkish diction",
+ "lyrics": "[Intro]\n\n[Verse]\nBir yüzük kaldı avucumda\nparmağımdan çıkardığım\nsen gittin, ben sustum\nkalbim mihenk taşı oldu\n\n[Chorus]\nAh ne zor, ah ne zor\nseni bende bırakmak\nah ne zor, ah ne zor\nbu yükü tek başıma taşımak\n\n[Outro]",
+ "duration": 75,
+ "steps": 24,
+ "lang": "tr",
+ "seed": 504,
+ "gen_seconds": 307,
+ "model": "ACE-Step 1.5 turbo (MIT)",
+ "credit": "Music generated with ACE-Step 1.5 (MIT License)"
+}
