@@ -1,0 +1,5 @@
+{"name": "tolun-hareket-test2", "mode": "musepose", "size": [384, 576], "L": 96, "S": 32, "steps": 20, "skip": 1, "cfg": 3.5,
+ "items": [
+  {"id": "katip1", "ref": "i2v/tolun-kimlik-gpu1/katip_aday.png", "drive": "https://assets.mixkit.co/videos/490/490-720.mp4", "start": 2, "dur": 4},
+  {"id": "guvercin1", "ref": "i2v/tolun-kimlik-gpu1/guvercin_aday.png", "drive": "https://assets.mixkit.co/videos/478/478-720.mp4", "start": 2, "dur": 4}
+ ]}

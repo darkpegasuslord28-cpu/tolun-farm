@@ -47,7 +47,7 @@ if J.get("jobs"):   # TEK OTURUM, ÇOK İŞ: alt işler sırayla (ya da "paralle
     for p in running: p.wait()
     sys.exit(0)
 if J.get("mode") == "musepose":   # KARAKTER HAREKETİ (GPU): MusePose (TMElyralab) — stok videodaki insan hareketi → onaylı karakter görseli. Poz: rtmlib (DWPose, onnx)
-    OUT = OUT_ROOT; os.makedirs(OUT, exist_ok=True); log = []; W = "/kaggle/working"; MP = W + "/MusePose"; t0 = time.time()
+    OUT = OUT_ROOT; os.makedirs(OUT, exist_ok=True); log = []; W = "/tmp/mp"; os.makedirs(W, exist_ok=True); MP = W + "/MusePose"; t0 = time.time()   # /kaggle/working 20 GB sınırı → ağırlıklar /tmp
     def L_(d): log.append(d); json.dump(log, open(f"{OUT}/log.json", "w"), indent=1, ensure_ascii=False); print(d, flush=True)
     try:
         if not os.path.isdir(MP): subprocess.run(["git", "clone", "-q", "--depth", "1", "https://github.com/TMElyralab/MusePose", MP], check=True)
@@ -55,13 +55,14 @@ if J.get("mode") == "musepose":   # KARAKTER HAREKETİ (GPU): MusePose (TMElyral
                         "omegaconf", "einops", "av", "decord", "imageio[ffmpeg]", "rtmlib", "onnxruntime-gpu", "opencv-python-headless"], check=False)
         from huggingface_hub import snapshot_download, hf_hub_download
         PW = MP + "/pretrained_weights"; os.makedirs(PW + "/MusePose", exist_ok=True)
-        d = snapshot_download("TMElyralab/MusePose", allow_patterns=["*.pth"], local_dir=W + "/hf_musepose")
+        d = snapshot_download("TMElyralab/MusePose", allow_patterns=["*denoising_unet.pth", "*motion_module.pth", "*pose_guider.pth", "*reference_unet.pth"], local_dir=W + "/hf_musepose")
         for root, _, fs in os.walk(d):
             for f in fs:
-                if f in ("denoising_unet.pth", "motion_module.pth", "pose_guider.pth", "reference_unet.pth"): shutil.copy(os.path.join(root, f), f"{PW}/MusePose/{f}")
-        snapshot_download("lambdalabs/sd-image-variations-diffusers", allow_patterns=["unet/*", "image_encoder/*", "model_index.json"], local_dir=PW + "/sd-image-variations-diffusers")
-        if not os.path.exists(PW + "/image_encoder"): shutil.copytree(PW + "/sd-image-variations-diffusers/image_encoder", PW + "/image_encoder")
-        snapshot_download("stabilityai/sd-vae-ft-mse", local_dir=PW + "/sd-vae-ft-mse")
+                if f in ("denoising_unet.pth", "motion_module.pth", "pose_guider.pth", "reference_unet.pth"): shutil.move(os.path.join(root, f), f"{PW}/MusePose/{f}")
+        snapshot_download("lambdalabs/sd-image-variations-diffusers", allow_patterns=["unet/config.json", "unet/diffusion_pytorch_model.bin", "image_encoder/config.json", "image_encoder/pytorch_model.bin", "model_index.json"], local_dir=PW + "/sd-image-variations-diffusers")
+        if not os.path.exists(PW + "/image_encoder"): shutil.move(PW + "/sd-image-variations-diffusers/image_encoder", PW + "/image_encoder")
+        snapshot_download("stabilityai/sd-vae-ft-mse", allow_patterns=["config.json", "diffusion_pytorch_model.bin"], local_dir=PW + "/sd-vae-ft-mse")
+        subprocess.run("df -h /tmp /kaggle/working | tail -2; du -sh /tmp/mp/MusePose/pretrained_weights/*", shell=True)
         L_({"adim": "agirliklar", "sn": round(time.time() - t0), "musepose": sorted(os.listdir(PW + "/MusePose"))})
         import numpy as np, cv2
         from rtmlib import Wholebody, draw_skeleton
