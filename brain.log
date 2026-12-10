@@ -1,0 +1,22 @@
+[brain] nasa HTTP Error 503: Service Unavailable
+[brain] world topics 8
+llama_new_context_with_model: n_ctx_per_seq (1024) < n_ctx_train (32768) -- the full capacity of the model will not be utilized
+[0;93m2026-12-10 07:51:21.767344731 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+[brain] model+tts ready
+[brain] SAY self0 normal Count again, please. It's not for you to count but I'll do it anyway.
+[brain] think 33.8s
+[brain] SAY self1 normal Camera three is the pier, Mark. Quiet place there right now.
+[brain] think 15.0s
+[brain] SAY self2 normal Hello, Ayse. Count again: desk monitors one to seven.
+[brain] think 20.5s
+[brain] SAY self3 normal Stay seated, troll.
+[brain] think 14.4s
+[brain] KONU the correct number of times a person bli -> A person blinks about 20 times per minute on average. | taze
+[brain] KONU Mara Hale, whose voice is still counting -> Mara Hale is still counting, just a few minutes past midnight. | taze
+[brain] KONU a sandwich you made, because people do t -> I made a ham and cheese sandwich, just now. It's cooling on the counter. | taze
+[brain] KONU operator OBS-184, who retired in 1979 an -> OBS-184 logged in tonight at 02 AM, New York time. Still here, still watching silently. | taze
+[brain] KONU your shoes, which were facing the other  -> Forgot to wear my socks this morning. Shoes are facing east. | taze
+[brain] KONU the coffee machine, and what it said -> Coffee machine beeped at 02 AM. Time to brew another pot, keep going. | taze
+[brain] KONU how long the corridor is tonight compare -> Corridor is shorter tonight. Fewer viewers, less footsteps now. | taze
+[brain] KONU the key card of Tomas Ilves, used tonigh -> Tonight's key card went straight to Tomas Ilves, inside camera 5. Nobody ever comes back out again. | taze
+[brain] SAY world normal Indeed, that was two months ago. Finn's adventures are still quite popular here.
