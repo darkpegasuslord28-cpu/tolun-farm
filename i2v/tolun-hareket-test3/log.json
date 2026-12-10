@@ -1,0 +1,33 @@
+[
+ {
+  "adim": "agirliklar",
+  "sn": 118,
+  "musepose": [
+   "denoising_unet.pth",
+   "motion_module.pth",
+   "pose_guider.pth",
+   "reference_unet.pth"
+  ]
+ },
+ {
+  "id": "katip1",
+  "adim": "poz",
+  "kare": 239,
+  "olcek": 1.483,
+  "sn": 228
+ },
+ {
+  "id": "guvercin1",
+  "adim": "poz",
+  "kare": 239,
+  "olcek": 1.691,
+  "sn": 177
+ },
+ {
+  "adim": "uretim",
+  "ok": false,
+  "dosyalar": [],
+  "sn": 776,
+  "err": "  File \"/usr/local/lib/python3.13/dist-packages/peft/config.py\", line 30, in <module>\n    from .utils import CONFIG_NAME, PeftType, TaskType\n  File \"/usr/local/lib/python3.13/dist-packages/peft/utils/__init__.py\", line 18, in <module>\n    from .loftq_utils import replace_lora_weights_loftq\n  File \"/usr/local/lib/python3.13/dist-packages/peft/utils/loftq_utils.py\", line 25, in <module>\n    from accelerate.utils.memory import clear_device_cache\nImportError: cannot import name 'clear_device_cache' from 'accelerate.utils.memory' (/usr/local/lib/python3.13/dist-packages/accelerate/utils/memory.py)\n"
+ }
+]
