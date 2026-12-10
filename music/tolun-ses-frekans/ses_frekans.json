@@ -1,0 +1,15 @@
+{
+ "id": "ses_frekans",
+ "title": "FREKANS ses örneği",
+ "bpm": 104,
+ "keyscale": "C minor",
+ "caption": "Turkish boy band modern pop R&B, polished male vocal ensemble, bright lead tenor contrasting warm baritones, layered harmonies, smooth falsetto transitions, rhythmic ad-libs, groovy synth bass, crisp electronic drums, contemporary pop R&B energy, clear Turkish diction, vocals upfront",
+ "lyrics": "[Intro]\n\n[Verse]\nTelefon çaldı, ekranda adın\nkalbim aynı frekansta\nbir mesaj yaz, bir şarkı yolla\nbekliyorum bu gece de\n\n[Chorus]\nAynı frekans, sen ve ben\nsesini duydum her yerden\naynı frekans, sen ve ben\nkopma, kopma benden\n\n[Outro]",
+ "duration": 75,
+ "steps": 24,
+ "lang": "tr",
+ "seed": 514,
+ "gen_seconds": 464,
+ "model": "ACE-Step 1.5 turbo (MIT)",
+ "credit": "Music generated with ACE-Step 1.5 (MIT License)"
+}
