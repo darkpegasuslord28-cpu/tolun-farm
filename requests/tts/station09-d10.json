@@ -1,0 +1,39 @@
+{
+ "name": "station09-d10",
+ "lang": "en",
+ "voices": {
+  "bcast": {
+   "ref": "url:https://raw.githubusercontent.com/darkpegasuslord28-cpu/tolun-farm/i2v-cache/i2v/cinema-ep001-vo/ref_bcast.wav",
+   "pitch": 0,
+   "exag": 0.3,
+   "cfg": 0.3
+  }
+ },
+ "lines": [
+  {
+   "id": "r1",
+   "voice": "bcast",
+   "text": "Lower level stairwell. Zero three zero six."
+  },
+  {
+   "id": "r2",
+   "voice": "bcast",
+   "text": "The stairwell has thirteen steps. The operator counted thirteen on the way down."
+  },
+  {
+   "id": "r3",
+   "voice": "bcast",
+   "text": "On the way up, the operator counted fourteen. The count was repeated. The result was fifteen."
+  },
+  {
+   "id": "r4",
+   "voice": "bcast",
+   "text": "The operator stopped counting. The count continued."
+  },
+  {
+   "id": "r5",
+   "voice": "bcast",
+   "text": "Do not count the steps aloud. Do not answer if the count continues."
+  }
+ ]
+}
