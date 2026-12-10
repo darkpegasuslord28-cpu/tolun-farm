@@ -108,8 +108,9 @@ def build(P):
             else:
                 L = [x for x in J["clips"].get(val, []) if x.get("shift", 0) < 0.5] or J["clips"].get(val, []); x = random.choice(L)
             ss = 0 if kind == "cam" else max(0, random.uniform(0, max(0, x["dur"] - seg - 0.3)))
+            lift = ",eq=gamma=1.7" if val.startswith("room3d/") and P["style"] in ("bulletin", "psa") else ""   # bu iki renk ayarı oda kamerasını karartıyor
             args += ["-ss", f"{ss:.2f}", "-stream_loop", "-1", "-t", f"{seg:.2f}", "-i", os.path.join(LIBD, x["path"])]
-            fc.append(f"[{i}:v]fps={FPS},scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},setsar=1,format=yuv420p[c{i}]")
+            fc.append(f"[{i}:v]fps={FPS},scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},setsar=1{lift},format=yuv420p[c{i}]")
     clips = segs
     nv = len(clips)
     fc.append("".join(f"[c{i}]" for i in range(nv)) + f"concat=n={nv}:v=1:a=0,{LOOK[P['style']]},{graphics(P['style'], P['brand'], P['cards'], T, cut)},"

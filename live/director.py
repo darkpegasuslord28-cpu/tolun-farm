@@ -422,6 +422,11 @@ STORIES = [   # kendi kurguladığımız olay dizileri: aynı oda, aynı kameral
                {"kind": "room", "clip": "room3d/cam07_door_anim.mp4", "note": "DOOR SENSOR  OPEN"},
                {"kind": "room", "clip": "room3d/cam08_figure.mp4"},
                {"kind": "room", "clip": "room3d/cam07_dark.mp4", "note": "POWER LOSS"}]),
+ ("WALK", [{"kind": "room", "clip": "room3d/cam07_sitting.mp4", "note": "OBSERVER STATUS  SEATED"},   # Operatör kalkar, yürümeyi dener, hiçbir şey olmamış gibi
+           {"kind": "grid", "anomaly": False},
+           {"kind": "room", "clip": "room3d/cam07_walk.mp4", "note": "OBSERVER STATUS  WALKING"},
+           {"kind": "room", "clip": "room3d/left_window.mp4"},
+           {"kind": "room", "clip": "room3d/cam07_sitting.mp4", "note": "OBSERVER STATUS  NEVER LEFT"}]),
 ]
 
 

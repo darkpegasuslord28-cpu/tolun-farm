@@ -2,7 +2,10 @@
 1. Kaggle Wan hareket klipleri (data/i2v/s09-operator-motion1.json → i2v-cache/i2v/s09-operator-motion1/): yüz/ağız/göz görünenleri ele, kalanları live-lib operator/motion/ altına koy; director'da Operatör penceresi bekleme döngüsü + olaya göre hareket (konuşurken eğilme/vurma, anomalide arkasına bakma, 03:00 seğirme/kafa yatırma, nadiren kalkıp gitme → boş sandalye ama ses sürer).
    - DURUM 12-06: motion1 Kaggle'da 5,5 sa QUEUED kaldı (12-04'ten beri i2v'lerin çoğu kuyrukta/başarısız → GPU kotası şüphesi). Yalnız-çıktı-al modunda yeniden toplanıyor; gelince yüz eleme + director bağlantısı.
 2. Blender gezinti: odada tam boy figür (garip, insanı taklit eden yürüyüş): kapıya gider, pencere önünde durur, sandalyeye döner; CAM 07/08 klipleri olarak room/room_anomaly'ye ekle.
+   - 12-10: İLK YÜRÜYÜŞ YAYINDA: blender/walk.py (112 kare, 8 fps) → room3d/cam07_walk.mp4, director "WALK" dizisi, Shorts inc-walk/inc-freeze. SIRADAKİ: aynı figürle (a) garip dans, (b) CAM 08 kapı/koridor (eski fig_door'un bacakları kopuk görünüyor, walk.py figürüyle değiştir).
+   - 12-10: motion1 hâlâ i2v-cache'te yok → Kaggle beklenmiyor, hareketler Blender'dan.
    - 12-06: beyin tonu düzeltildi (sunucu/YouTuber kalıpları ve ünlem filtrelenir; 'bugün tarihte' olguyu açıkça söyler).
+   - 12-10: beyin boş odada somut ARG konularından konuşur (SUBJECTS), tekrar ve klişe freni (fresh/CLICHE), sohbet ytchat.py ile okunur.
 3. Yeni Operatör numaraları (bits.json) ve GLITCH cümleleri; haftalık karakter gelişimi (CHARACTER.md).
 4. Yayın değişiklikleri bir sonraki röle (5,5 sa) ile kendiliğinden yayına girer — elle yeniden başlatma YOK.
 5. ŞARKILAR: requests/music/s09-operator-songs1.json (ACE-Step sözlü, music-cache) çıkınca dinle/ele; live-lib audio/songs/ + library "songs". Yönetmen: nadiren (2–3 saatte bir, gece daha sık) "THE OPERATOR SINGS" bloğu — müzik kapalı, sakin masa/oda çekimi, Operatör penceresi ON AIR, şarkı tam çalar, sonunda Operatör kuru bir yorum ("I've been practicing."). Shorts: ara sıra (haftada 1–2) şarkıdan 30–45 sn'lik dikey Short (sözler altyazı). Her hafta 2 yeni şarkı, sözleri karakter arkına göre (kendi sözlerimiz, telif yok).

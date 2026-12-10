@@ -118,7 +118,7 @@
    "brand": "MISSING PERSONS DESK",
    "segs": [
     "photo:portraits/mara_hale.png",
-    "clip:park"
+    "cam:clips/park_0409.mp4"
    ],
    "music": "night",
    "cards": [
