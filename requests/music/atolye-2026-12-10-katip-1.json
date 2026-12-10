@@ -1,0 +1,31 @@
+{
+ "name": "atolye-2026-12-10-katip-1",
+ "lang": "tr",
+ "tracks": [
+  {
+   "id": "at_katip_20261210_1a",
+   "title": "Pul Parası",
+   "bpm": 84,
+   "keyscale": "A minor",
+   "caption": "husky raspy baritone male rap voice, low register, spoken-word storytelling, natural human vocal performance, expressive, emotional, intimate breathing, not robotic",
+   "lyrics": "[Intro]\n\n[Verse 1]\nCebimde üç lira, bir pul parası\non iki yıldır aynı ceket cebinde\npostane kapandı, ben hâlâ sıradayım\nadresin silindi, elim hâlâ zarfında\n\n[Pre-Chorus]\nGişedeki kadın emekli oldu\nben bir cümleyi bitiremedim\n\n[Chorus]\nPul parası, pul parası\nharcayamadım seni\npul parası, pul parası\ncebimde paslandı ismin\n\n[Verse 2]\nKırtasiyeden aldım mavi kalem\nmürekkebi bitti, sözüm bitmedi\nher gece bir satır, sabah bir çöp kutusu\nbu şehrin çöpleri beni senden iyi bildi\n\n[Chorus]\nPul parası, pul parası\nharcayamadım seni\npul parası, pul parası\ncebimde paslandı ismin\n\n[Bridge]\nBelki yarın, dedim, belki yarın\nyarınlar da bir zarf gibi kapandı\n\n[Chorus]\nPul parası, pul parası\nharcayamadım seni\npul parası, pul parası\ncebimde paslandı ismin\n\n[Outro]",
+   "duration": 95,
+   "steps": 24,
+   "lang": "tr",
+   "seed": 63848
+  },
+  {
+   "id": "at_katip_20261210_1b",
+   "title": "Pul Parası",
+   "bpm": 84,
+   "keyscale": "A minor",
+   "caption": "husky raspy baritone male rap voice, low register, spoken-word storytelling, natural human vocal performance, expressive, emotional, intimate breathing, not robotic",
+   "lyrics": "[Intro]\n\n[Verse 1]\nCebimde üç lira, bir pul parası\non iki yıldır aynı ceket cebinde\npostane kapandı, ben hâlâ sıradayım\nadresin silindi, elim hâlâ zarfında\n\n[Pre-Chorus]\nGişedeki kadın emekli oldu\nben bir cümleyi bitiremedim\n\n[Chorus]\nPul parası, pul parası\nharcayamadım seni\npul parası, pul parası\ncebimde paslandı ismin\n\n[Verse 2]\nKırtasiyeden aldım mavi kalem\nmürekkebi bitti, sözüm bitmedi\nher gece bir satır, sabah bir çöp kutusu\nbu şehrin çöpleri beni senden iyi bildi\n\n[Chorus]\nPul parası, pul parası\nharcayamadım seni\npul parası, pul parası\ncebimde paslandı ismin\n\n[Bridge]\nBelki yarın, dedim, belki yarın\nyarınlar da bir zarf gibi kapandı\n\n[Chorus]\nPul parası, pul parası\nharcayamadım seni\npul parası, pul parası\ncebimde paslandı ismin\n\n[Outro]",
+   "duration": 95,
+   "steps": 24,
+   "lang": "tr",
+   "seed": 43354,
+   "ref": "https://raw.githubusercontent.com/darkpegasuslord28-cpu/tolun-farm/music-cache/music/tolun-ses-katip/ses_katip.ogg"
+  }
+ ]
+}

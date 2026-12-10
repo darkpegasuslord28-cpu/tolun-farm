@@ -79,7 +79,34 @@ def sira():
     bugun = [ROSTER[(i + k) % len(ROSTER)] for k in range(PER_DAY)]
     s["i"] = (i + PER_DAY) % len(ROSTER); W(f"{A}/sira.json", s); return bugun
 
-# ---------------- 1) YAZ ----------------
+# ---------------- 1a) BRİF: yazar için bugünün sanatçıları + hafızaları (söz yazarı: Claude zamanlanmış görevi) ----------------
+def brif():
+    out = [f"# Atölye brifi · {TODAY}\n\n{KURAL}\n"]
+    for a in sira():
+        H = hafiza(a)
+        out.append(f"\n## {a}\n{profil(a)}\nGeçmiş: " + ("; ".join(f"{s['baslik']} ({s.get('puan','?')})" for s in H['sarkilar'][-6:]) or "yok")
+                   + "\nDersler:\n" + ("\n".join('- ' + d for d in H['dersler'][-10:]) or "- yok")
+                   + "\nGeri bildirim:\n" + ("\n".join('- ' + d for d in H['geri_bildirim'][-8:]) or "- yok"))
+    open(f"{A}/brif.md", "w").write("\n".join(out)); print("\n".join(out))
+
+# ---------------- 1b) İSTEK: atolye/gun/<gün>.json (taslaklar + eleştiri + seçilen) → müzik istekleri ----------------
+def istek():
+    g = J(f"{A}/gun/{TODAY}.json")
+    for a, v in g["sanatcilar"].items():
+        c = CARDS[a]; vv = c.get("vokal", {}); n_ = re.findall(r"\d+", vv.get("ton_bpm", "90")); bpm = int(n_[0]) if n_ else 90
+        cap = vv.get("caption", "") + ", natural human vocal performance, expressive, emotional, intimate breathing, not robotic"
+        v["istekler"] = []
+        for n, i in enumerate(v["secilen"][:2]):
+            t = v["taslaklar"][i]; rid = f"atolye-{TODAY}-{a}-{n+1}"
+            tracks = [{"id": f"at_{a}_{TODAY.replace('-','')}_{n+1}{s_}", "title": t["baslik"], "bpm": t.get("bpm", bpm) + (0 if s_ == "a" else random.randint(-5, 5)),
+                       "keyscale": t.get("ton", "A minor"), "caption": cap, "lyrics": "[Intro]\n\n" + t["soz"].strip() + "\n\n[Outro]", "duration": 95, "steps": 24, "lang": "tr",
+                       "seed": random.randint(1, 99999), **({"ref": SREF[a]} if s_ == "b" else {})} for s_ in "ab"]
+            W(f"{ROOT}/requests/music/{rid}.json", {"name": rid, "lang": "tr", "tracks": tracks}); v["istekler"].append(rid)
+        e = v.get("elestiri", {}); H = hafiza(a)
+        if e.get("ders"): H["dersler"] = (H["dersler"] + [f"{TODAY}: {e['ders']}"])[-20:]; W(f"{A}/hafiza/{a}.json", H)
+    W(f"{A}/gun/{TODAY}.json", g); print(" ".join(r for v in g["sanatcilar"].values() for r in v["istekler"]))
+
+# ---------------- 1) YAZ (yedek: GitHub Models — Aralık 2026'da kapandı, kullanılmıyor) ----------------
 def yaz():
     gun = {"gun": TODAY, "sanatcilar": {}}
     for a in sira():
@@ -168,4 +195,4 @@ def degerlendir():
     os.makedirs(f"{A}/rapor", exist_ok=True); open(f"{A}/rapor/{TODAY}.md", "w").write("\n".join(rapor)); print("\n".join(rapor))
 
 if __name__ == "__main__":
-    {"yaz": yaz, "dispatch_music": dispatch_music, "topla": topla, "dispatch_test": dispatch_test, "degerlendir": degerlendir}[sys.argv[1]]()
+    {"brif": brif, "istek": istek, "yaz": yaz, "dispatch_music": dispatch_music, "topla": topla, "dispatch_test": dispatch_test, "degerlendir": degerlendir}[sys.argv[1]]()

@@ -1,4 +1,144 @@
 {
  "gun": "2026-12-10",
- "sanatcilar": {}
+ "yazar": "Claude (atölye ilk tur)",
+ "sanatcilar": {
+  "katip": {
+   "taslaklar": [
+    {
+     "baslik": "Pul Parası",
+     "konu": "Mektubu göndermek için cebinde taşıdığı bozuklukları hiç harcayamayan adam",
+     "bpm": 84,
+     "ton": "A minor",
+     "soz": "[Verse 1]\nCebimde üç lira, bir pul parası\non iki yıldır aynı ceket cebinde\npostane kapandı, ben hâlâ sıradayım\nadresin silindi, elim hâlâ zarfında\n\n[Pre-Chorus]\nGişedeki kadın emekli oldu\nben bir cümleyi bitiremedim\n\n[Chorus]\nPul parası, pul parası\nharcayamadım seni\npul parası, pul parası\ncebimde paslandı ismin\n\n[Verse 2]\nKırtasiyeden aldım mavi kalem\nmürekkebi bitti, sözüm bitmedi\nher gece bir satır, sabah bir çöp kutusu\nbu şehrin çöpleri beni senden iyi bildi\n\n[Chorus]\nPul parası, pul parası\nharcayamadım seni\npul parası, pul parası\ncebimde paslandı ismin\n\n[Bridge]\nBelki yarın, dedim, belki yarın\nyarınlar da bir zarf gibi kapandı\n\n[Chorus]\nPul parası, pul parası\nharcayamadım seni\npul parası, pul parası\ncebimde paslandı ismin"
+    },
+    {
+     "baslik": "Saat Üçü Geçe",
+     "konu": "Her gece aynı saatte uyanıp yazdığı ama sabah sildiği mesajlar",
+     "bpm": 80,
+     "ton": "D minor",
+     "soz": "[Verse 1]\nSaat üçü geçe, ekran mavi\nyazıyorum, siliyorum, yine yazıyorum\ntaslaklar klasörü bir mezarlık\nher gece bir cümle gömüyorum\n\n[Pre-Chorus]\nÇevrimiçi yazıyor altında\nben çevrimdışı bir pişmanlık\n\n[Chorus]\nSaat üçü geçe, uyanığım\nadın parmağımın ucunda\nsaat üçü geçe, sustuğum\nher şey taslakta duruyor\n\n[Verse 2]\nKomşunun köpeği havlar, ben dinlerim\nradyator tıkırdar, kalbim gibi\ngönder tuşu bir uçurum kenarı\nher gece yürürüm, düşmem, dönerim\n\n[Chorus]\nSaat üçü geçe, uyanığım\nadın parmağımın ucunda\nsaat üçü geçe, sustuğum\nher şey taslakta duruyor\n\n[Bridge]\nSabah olunca cesaret uyur\ngece olunca ben uyanırım\n\n[Chorus]\nSaat üçü geçe, uyanığım\nadın parmağımın ucunda\nsaat üçü geçe, sustuğum\nher şey taslakta duruyor"
+    },
+    {
+     "baslik": "Kâğıttan Ev",
+     "konu": "Gönderilmemiş mektuplardan bir oda dolusu ev kurmuş adam",
+     "bpm": 78,
+     "ton": "E minor",
+     "soz": "[Verse 1]\nMektuplarla duvar ördüm\nher biri bir tuğla, her biri bir özür\npencereye son mektubu astım\nışık girsin diye ama girmedi\n\n[Pre-Chorus]\nRüzgâr çıksa yıkılırım\nyine de içinde yaşarım\n\n[Chorus]\nKâğıttan ev, kâğıttan ev\nyağmur yağmasın bu gece\nkâğıttan ev, kâğıttan ev\nadın çatıda yazılı\n\n[Verse 2]\nMerdiven yaptım eski zarflardan\nçıktım çıktım, tavana vardım\ntavanda senin el yazın var\nbir tek onu ben yazmadım\n\n[Chorus]\nKâğıttan ev, kâğıttan ev\nyağmur yağmasın bu gece\nkâğıttan ev, kâğıttan ev\nadın çatıda yazılı\n\n[Bridge]\nBir kibrit yeter, biliyorum\nama ben kibriti de mektuba sardım\n\n[Chorus]\nKâğıttan ev, kâğıttan ev\nyağmur yağmasın bu gece\nkâğıttan ev, kâğıttan ev\nadın çatıda yazılı"
+    }
+   ],
+   "elestiri": {
+    "puanlar": [
+     {
+      "i": 0,
+      "imge": 9,
+      "ozgunluk": 9,
+      "soylenebilirlik": 8,
+      "kanca": 9,
+      "kimlik": 10,
+      "not": "Pul parası somut ve yeni bir kanca; postane/gişe imgeleri KÂTİP dünyasına tam oturuyor."
+     },
+     {
+      "i": 1,
+      "imge": 8,
+      "ozgunluk": 7,
+      "soylenebilirlik": 8,
+      "kanca": 7,
+      "kimlik": 8,
+      "not": "Taslak klasörü iyi ama 'gece mesaj' teması yaygın; nakarat biraz düz."
+     },
+     {
+      "i": 2,
+      "imge": 9,
+      "ozgunluk": 8,
+      "soylenebilirlik": 7,
+      "kanca": 8,
+      "kimlik": 9,
+      "not": "Güçlü metafor; bazı satırlar uzun (11+ hece), rap akışında sıkışabilir."
+     }
+    ],
+    "en_iyi": [
+     0,
+     2
+    ],
+    "ders": "KÂTİP en iyi gündelik, dokunulabilir eşyalarda (pul, zarf, gişe) parlıyor; metaforu tek nesneye bağla, satırları 10 hecede tut."
+   },
+   "secilen": [
+    0,
+    2
+   ],
+   "istekler": [
+    "atolye-2026-12-10-katip-1",
+    "atolye-2026-12-10-katip-2"
+   ]
+  },
+  "guvercin": {
+   "taslaklar": [
+    {
+     "baslik": "Pervazdaki Tuz",
+     "konu": "Pencere pervazında kuruyan gözyaşı tuzu yerine, beklerken tuttuğu küçük ritüeller",
+     "bpm": 76,
+     "ton": "D minor",
+     "soz": "[Verse 1]\nPervazda bir avuç tuz kurudu\nağlamadım, deniz geldi sandım\nsaksıdaki fesleğen boyunca\nseni bekledim, yaprak saydım\n\n[Pre-Chorus]\nGelen geçen bana bakar\npencerede bir kadın, bir mektup\n\n[Chorus]\nPervazdaki tuz, sen misin\ndenizden mi geldin, gözümden mi\npervazdaki tuz, sen misin\nbir dokunsam erir misin\n\n[Verse 2]\nÇay demledim iki bardak\nbirini soğuttum her akşam\nkapı zili bozuk yıllardır\nyine de her ses sen oldun\n\n[Chorus]\nPervazdaki tuz, sen misin\ndenizden mi geldin, gözümden mi\npervazdaki tuz, sen misin\nbir dokunsam erir misin\n\n[Bridge]\nAh, bu pencere benim sürgünüm\nah, bu pencere benim yuvam\n\n[Chorus]\nPervazdaki tuz, sen misin\ndenizden mi geldin, gözümden mi\npervazdaki tuz, sen misin\nbir dokunsam erir misin"
+    },
+    {
+     "baslik": "İki Bardak Çay",
+     "konu": "Her akşam iki bardak çay demleyip birini soğutan kadın",
+     "bpm": 72,
+     "ton": "G minor",
+     "soz": "[Verse 1]\nHer akşam iki bardak koydum\nbiri benim, biri senin yerin\nseninki soğudu, ben ısıttım\nyüreğimi koydum içine\n\n[Pre-Chorus]\nKaşığın hâlâ çekmecede\nadın hâlâ dilimde\n\n[Chorus]\nİki bardak çay, bir sandalye boş\ngel de bu akşam ısınsın\niki bardak çay, bir sandalye boş\ngelmezsen de dursun\n\n[Verse 2]\nMahalle değişti, bakkal kapandı\nşekeri artık uzaktan alıyorum\nyine de iki küp atarım\nsen tatlı içerdin, unutmadım\n\n[Chorus]\nİki bardak çay, bir sandalye boş\ngel de bu akşam ısınsın\niki bardak çay, bir sandalye boş\ngelmezsen de dursun\n\n[Bridge]\nBir gün kapı çalarsa\nilk bardak senin olsun\n\n[Chorus]\nİki bardak çay, bir sandalye boş\ngel de bu akşam ısınsın\niki bardak çay, bir sandalye boş\ngelmezsen de dursun"
+    },
+    {
+     "baslik": "Kanadımda Adres",
+     "konu": "Kendini posta güvercini gibi hayal edip adresi kanadına yazan kadın",
+     "bpm": 80,
+     "ton": "A minor",
+     "soz": "[Verse 1]\nAdresini kanadıma yazdım\nmürekkep yağmurda aktı gitti\nşehrin üstünde üç tur attım\nhangi çatı senindi, bilemedim\n\n[Pre-Chorus]\nRüzgâr bana yol gösterir\nama rüzgâr da seni sevmez\n\n[Chorus]\nKanadımda adres, gözümde sen\nkondum kondum, kimse açmadı\nkanadımda adres, gözümde sen\nbu şehir beni hiç tanımadı\n\n[Verse 2]\nBir kubbeye kondum, ezan okundu\nbir balkona kondum, çamaşır asılı\nher penceren bir soru oldu\nher cevap başka bir kadının\n\n[Chorus]\nKanadımda adres, gözümde sen\nkondum kondum, kimse açmadı\nkanadımda adres, gözümde sen\nbu şehir beni hiç tanımadı\n\n[Bridge]\nDönerim yine pencereme\nkanadımda sadece ben kalırım\n\n[Chorus]\nKanadımda adres, gözümde sen\nkondum kondum, kimse açmadı\nkanadımda adres, gözümde sen\nbu şehir beni hiç tanımadı"
+    }
+   ],
+   "elestiri": {
+    "puanlar": [
+     {
+      "i": 0,
+      "imge": 8,
+      "ozgunluk": 8,
+      "soylenebilirlik": 8,
+      "kanca": 7,
+      "kimlik": 8,
+      "not": "Tuz imgesi taze ama nakarat sorusu biraz soyut."
+     },
+     {
+      "i": 1,
+      "imge": 9,
+      "ozgunluk": 8,
+      "soylenebilirlik": 9,
+      "kanca": 9,
+      "kimlik": 9,
+      "not": "İki bardak çay herkesin evinde var; arabesk dinleyicisini doğrudan yakalar, nakarat çok söylenebilir."
+     },
+     {
+      "i": 2,
+      "imge": 9,
+      "ozgunluk": 9,
+      "soylenebilirlik": 7,
+      "kanca": 8,
+      "kimlik": 10,
+      "not": "GÜVERCİN kimliğine en özgü; ikinci kıta çok iyi, bazı satırlar uzun."
+     }
+    ],
+    "en_iyi": [
+     1,
+     2
+    ],
+    "ders": "GÜVERCİN'in gücü evin içindeki küçük ritüeller (çay, pencere, kanat); nakaratı uzun ünlüye bitir ki nağme yapabilsin."
+   },
+   "secilen": [
+    1,
+    2
+   ],
+   "istekler": [
+    "atolye-2026-12-10-guvercin-1",
+    "atolye-2026-12-10-guvercin-2"
+   ]
+  }
+ }
 }
