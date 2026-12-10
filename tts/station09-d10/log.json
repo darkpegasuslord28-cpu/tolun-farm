@@ -1,0 +1,37 @@
+[
+ {
+  "id": "r1",
+  "voice": "bcast",
+  "ok": true,
+  "sec": 37.5,
+  "dur": 3.52
+ },
+ {
+  "id": "r2",
+  "voice": "bcast",
+  "ok": true,
+  "sec": 41.6,
+  "dur": 5.4
+ },
+ {
+  "id": "r3",
+  "voice": "bcast",
+  "ok": true,
+  "sec": 50.3,
+  "dur": 6.92
+ },
+ {
+  "id": "r4",
+  "voice": "bcast",
+  "ok": true,
+  "sec": 32.9,
+  "dur": 4.0
+ },
+ {
+  "id": "r5",
+  "voice": "bcast",
+  "ok": true,
+  "sec": 34.8,
+  "dur": 4.32
+ }
+]
