@@ -1,0 +1,112 @@
+[
+ {
+  "id": "bozkir_aday",
+  "model": "t2i",
+  "ok": true,
+  "sec": 123,
+  "clip": [
+   20.766,
+   21.812
+  ]
+ },
+ {
+  "id": "kivrak_aday",
+  "model": "t2i",
+  "ok": true,
+  "sec": 59,
+  "clip": [
+   22.109,
+   23.031
+  ]
+ },
+ {
+  "id": "efehan_aday",
+  "model": "t2i",
+  "ok": true,
+  "sec": 60,
+  "clip": [
+   24.703,
+   26.094
+  ]
+ },
+ {
+  "id": "sureyya_aday",
+  "model": "t2i",
+  "ok": true,
+  "sec": 60,
+  "clip": [
+   24.047,
+   24.516
+  ]
+ },
+ {
+  "id": "neyzade_aday",
+  "model": "t2i",
+  "ok": true,
+  "sec": 60,
+  "clip": [
+   23.125,
+   25.094
+  ]
+ },
+ {
+  "id": "murekkep_aday",
+  "model": "t2i",
+  "ok": true,
+  "sec": 60,
+  "clip": [
+   19.078,
+   25.266
+  ]
+ },
+ {
+  "id": "pasaj_aday",
+  "model": "t2i",
+  "ok": true,
+  "sec": 60,
+  "clip": [
+   25.953,
+   26.594
+  ]
+ },
+ {
+  "id": "lal_aday",
+  "model": "t2i",
+  "ok": true,
+  "sec": 60,
+  "clip": [
+   24.609,
+   18.016
+  ]
+ },
+ {
+  "id": "nova_aday",
+  "model": "t2i",
+  "ok": true,
+  "sec": 60,
+  "clip": [
+   25.422,
+   22.469
+  ]
+ },
+ {
+  "id": "frekans_aday",
+  "model": "t2i",
+  "ok": true,
+  "sec": 60,
+  "clip": [
+   19.156,
+   18.797
+  ]
+ },
+ {
+  "id": "kul_aday",
+  "model": "t2i",
+  "ok": true,
+  "sec": 60,
+  "clip": [
+   21.016,
+   23.516
+  ]
+ }
+]
