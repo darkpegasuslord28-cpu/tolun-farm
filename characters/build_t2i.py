@@ -2,7 +2,7 @@
 python3 characters/build_t2i.py <istek_adı> <karakter>:<sahne>[:aday_sayısı] ...  → requests/i2v/<istek_adı>.json"""
 import json, sys
 B = json.load(open("characters/characters.json"))
-WHO = {"m": "a man", "f": "a woman", "mf": "a man and a woman", "?": "a mysterious figure"}
+WHO = {"m": "a man", "f": "a woman", "mf": "a man and a woman", "?": "a mysterious figure", "ff4": "a girl group of four young women standing together in formation", "mm4": "a boy band of four young men standing together in formation"}
 SCENE = {"aday": ("full body, standing at the center of the stage of an abandoned grand opera theatre, facing the viewer", [832, 1216]),
          "yakin": ("close-up portrait from chest up, the mask in sharp focus, shallow depth of field", [832, 1216]),
          "sahne": ("singing on the theatre stage under a spotlight, one hand reaching toward the dark audience", [832, 1216])}

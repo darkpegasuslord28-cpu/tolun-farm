@@ -1,0 +1,81 @@
+{
+ "name": "tolun-kimlik-duzelt5",
+ "t2i_model": "SG161222/RealVisXL_V5.0",
+ "items": [
+  {
+   "id": "kivrak_aday",
+   "model": "t2i",
+   "size": [
+    832,
+    1216
+   ],
+   "cands": 3,
+   "seed": 4100,
+   "steps": 32,
+   "cfg": 5.0,
+   "action": "a man wearing a carved dark chestnut wooden mask with Black Sea wave patterns and small silver coins along the edge",
+   "prompt": "a man wearing a carved dark chestnut wooden mask with Black Sea wave patterns and small silver coins along the edge, smooth young face shape, no beard, the face is completely hidden behind the mask, a young slim energetic man in his twenties, black wool horon vest over a white shirt, silver chain belt, black trousers, holding a kemençe, full body, standing at the center of the stage of an abandoned grand opera theatre, facing the viewer, color palette of forest green, slate grey, silver, misty mountain morning light, wet stones, cinematic dark fantasy photograph, realistic, film still, volumetric fog, dramatic stage lighting, antique gold and burgundy theatre world, ultra detailed, realistic photo, shot on 35mm film, high detail",
+   "negative": "bare face, visible human face, mouth, eyes without mask, different mask, cartoon, anime, childish, text, watermark, logo, extra limbs, deformed hands"
+  },
+  {
+   "id": "neyzade_aday",
+   "model": "t2i",
+   "size": [
+    832,
+    1216
+   ],
+   "cands": 3,
+   "seed": 4231,
+   "steps": 32,
+   "cfg": 5.0,
+   "action": "a man wearing a smooth carved cream reed-colored mask with closed meditative eyes and fine calligraphic lines",
+   "prompt": "a man wearing a smooth carved cream reed-colored mask with closed meditative eyes and fine calligraphic lines, the face is completely hidden behind the mask, a tall cylindrical brown felt dervish hat (sikke), long cream-colored hırka robe, prayer beads, holding a ney flute, full body, standing at the center of the stage of an abandoned grand opera theatre, facing the viewer, color palette of cream, sand, candle amber, dim candle light, incense smoke, dark wood, cinematic dark fantasy photograph, realistic, film still, volumetric fog, dramatic stage lighting, antique gold and burgundy theatre world, ultra detailed, realistic photo, shot on 35mm film, high detail",
+   "negative": "bare face, visible human face, mouth, eyes without mask, different mask, cartoon, anime, childish, text, watermark, logo, extra limbs, deformed hands"
+  },
+  {
+   "id": "lal_aday",
+   "model": "t2i",
+   "size": [
+    832,
+    1216
+   ],
+   "cands": 3,
+   "seed": 4362,
+   "steps": 32,
+   "cfg": 5.0,
+   "action": "a woman wearing a deep burgundy red velvet half-mask covering the mouth and nose",
+   "prompt": "a woman wearing a deep burgundy red velvet half-mask covering the mouth and nose, the upper face in deep shadow under a hood, the face is completely hidden behind the mask, oversized dark wool coat, burgundy scarf, wired earphones, standing by a rainy night bus window, full body, standing at the center of the stage of an abandoned grand opera theatre, facing the viewer, color palette of burgundy, night blue, sodium orange, city lights through a rainy bus window at night, cinematic dark fantasy photograph, realistic, film still, volumetric fog, dramatic stage lighting, antique gold and burgundy theatre world, ultra detailed, realistic photo, shot on 35mm film, high detail",
+   "negative": "bare face, visible human face, mouth, eyes without mask, different mask, cartoon, anime, childish, text, watermark, logo, extra limbs, deformed hands"
+  },
+  {
+   "id": "nova_aday",
+   "model": "t2i",
+   "size": [
+    832,
+    1216
+   ],
+   "cands": 3,
+   "seed": 4493,
+   "steps": 32,
+   "cfg": 5.0,
+   "action": "a girl group of four young women standing together in formation wearing matching glossy white masks with a small silver star on each forehead",
+   "prompt": "a girl group of four young women standing together in formation wearing matching glossy white masks with a small silver star on each forehead, the face is completely hidden behind the mask, coordinated black and silver stage outfits, platform boots, each member a different violet, silver, blue or pink accent, full body, standing at the center of the stage of an abandoned grand opera theatre, facing the viewer, color palette of black, silver, electric violet, LED stage wall, moving beams, confetti, cinematic dark fantasy photograph, realistic, film still, volumetric fog, dramatic stage lighting, antique gold and burgundy theatre world, ultra detailed, realistic photo, shot on 35mm film, high detail",
+   "negative": "bare face, visible human face, mouth, eyes without mask, different mask, cartoon, anime, childish, text, watermark, logo, extra limbs, deformed hands"
+  },
+  {
+   "id": "frekans_aday",
+   "model": "t2i",
+   "size": [
+    832,
+    1216
+   ],
+   "cands": 3,
+   "seed": 4624,
+   "steps": 32,
+   "cfg": 5.0,
+   "action": "a boy band of four young men standing together in formation wearing matching chrome masks with an engraved sound-wave line across the eyes",
+   "prompt": "a boy band of four young men standing together in formation wearing matching chrome masks with an engraved sound-wave line across the eyes, the face is completely hidden behind the mask, tailored dark navy streetwear suits with reflective details, each member a slightly different cut, full body, standing at the center of the stage of an abandoned grand opera theatre, facing the viewer, color palette of chrome, deep navy, ice blue, cold blue stage light with haze, sharp spotlights, cinematic dark fantasy photograph, realistic, film still, volumetric fog, dramatic stage lighting, antique gold and burgundy theatre world, ultra detailed, realistic photo, shot on 35mm film, high detail",
+   "negative": "bare face, visible human face, mouth, eyes without mask, different mask, cartoon, anime, childish, text, watermark, logo, extra limbs, deformed hands"
+  }
+ ]
+}
