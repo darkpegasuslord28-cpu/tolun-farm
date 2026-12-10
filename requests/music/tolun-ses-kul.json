@@ -1,0 +1,18 @@
+{
+ "name": "tolun-ses-kul",
+ "lang": "tr",
+ "tracks": [
+  {
+   "id": "ses_kul",
+   "title": "KÜL ses örneği",
+   "bpm": 72,
+   "keyscale": "G minor",
+   "caption": "Dark soul alternative jazz-pop, deep smoky female contralto, velvet chest resonance, soulful melodic turns, controlled vocal breaks, sparse wide vibrato, upright bass, piano, string pads, jazz drums with brushes, dark cinematic mood, clear Turkish diction, vocals upfront",
+   "lyrics": "[Intro]\n\n[Verse]\nBir kibrit çaktım karanlıkta\nyüzünü gördüm, sonra söndü\nduman kaldı parmaklarımda\nbütün gece seni sordu\n\n[Chorus]\nKül oldum, kül oldum\nrüzgâr beni sana taşır\nkül oldum, kül oldum\nyangın bitti, iz kalır\n\n[Outro]",
+   "duration": 75,
+   "steps": 24,
+   "lang": "tr",
+   "seed": 515
+  }
+ ]
+}

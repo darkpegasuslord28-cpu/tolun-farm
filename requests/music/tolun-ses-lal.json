@@ -1,0 +1,18 @@
+{
+ "name": "tolun-ses-lal",
+ "lang": "tr",
+ "tracks": [
+  {
+   "id": "ses_lal",
+   "title": "LÂL ses örneği",
+   "bpm": 86,
+   "keyscale": "F major",
+   "caption": "Turkish indie lo-fi pop, smoky female contralto, close-miked airy intimacy, understated melodic phrasing, minimal vibrato, soft conversational Turkish diction, electric piano, lo-fi guitar, warm analog synth, soft bass, light drums, nostalgic late-night mood, vocals upfront",
+   "lyrics": "[Intro]\n\n[Verse]\nGece otobüsü boş, ben camdayım\nşehir yanıyor, ben sakinim\nkulaklığımda eski bir mesaj\nokumadım, ezbere biliyorum\n\n[Chorus]\nSus biraz, sus biraz\nsessizlik bize yakışır\nsus biraz, sus biraz\nsöylemesek de anlaşılır\n\n[Outro]",
+   "duration": 75,
+   "steps": 24,
+   "lang": "tr",
+   "seed": 512
+  }
+ ]
+}

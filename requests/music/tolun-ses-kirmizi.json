@@ -1,0 +1,18 @@
+{
+ "name": "tolun-ses-kirmizi",
+ "lang": "tr",
+ "tracks": [
+  {
+   "id": "ses_kirmizi",
+   "title": "KIRMIZI ses örneği",
+   "bpm": 100,
+   "keyscale": "E minor",
+   "caption": "Turkish female pop-rock, powerful raspy mezzo-soprano chest belting voice, quiet tense verse then explosive chorus, distorted guitars, driving live drums, bass, big room reverb on chorus, clear Turkish diction, vocals upfront",
+   "lyrics": "[Intro]\n\n[Verse]\nAynada bir yüz var, tanımadım\nkırık bir camdan bakıyor bana\nsustum yıllarca, kimse duymadı\nbu gece sesim yakacak her yanı\n\n[Chorus]\nKırmızı, kırmızı\nyandım ama küllenmedim\nkırmızı, kırmızı\nkimse beni söndüremez\n\n[Outro]",
+   "duration": 75,
+   "steps": 24,
+   "lang": "tr",
+   "seed": 503
+  }
+ ]
+}

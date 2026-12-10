@@ -1,0 +1,18 @@
+{
+ "name": "tolun-ses-guvercin",
+ "lang": "tr",
+ "tracks": [
+  {
+   "id": "ses_guvercin",
+   "title": "GÜVERCİN ses örneği",
+   "bpm": 76,
+   "keyscale": "D minor",
+   "caption": "Turkish pop-arabesk ballad, breathy bright high lyric soprano female voice, long ornamented melismas, string orchestra and felt piano, soft kanun ornaments, slow 6/8 sway, intimate verse and soaring chorus, clear Turkish diction, vocals upfront",
+   "lyrics": "[Intro]\n\n[Verse]\nPervazda bir tüy bıraktın giderken\nrüzgâr her sabah onu sana sorar\nben camı silerim, sen gelirsin diye\nbulutlar bile yolunu bekler\n\n[Chorus]\nUç da gel, uç da gel\nkanadım sende kaldı\nuç da gel, uç da gel\nbu şehir sensiz dar\n\n[Outro]",
+   "duration": 75,
+   "steps": 24,
+   "lang": "tr",
+   "seed": 501
+  }
+ ]
+}

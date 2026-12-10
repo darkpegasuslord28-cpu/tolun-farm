@@ -1,0 +1,18 @@
+{
+ "name": "tolun-ses-kivrak",
+ "lang": "tr",
+ "tracks": [
+  {
+   "id": "ses_kivrak",
+   "title": "KIVRAK ses örneği",
+   "bpm": 140,
+   "keyscale": "D dorian",
+   "caption": "Black Sea folk rock, bright agile male tenor, forward nasal resonance, rapid syllables and quick ornaments, short fast vibrato, energetic kemençe lead, tulum, acoustic guitar, punchy drums and bass, horon dance rhythm, playful regional Turkish inflection, vocals upfront",
+   "lyrics": "[Intro]\n\n[Verse]\nDere aktı, ben akmadım\nyaylaya çıktım bakmadım\nkemençe çaldı durmadan\nyüreğimi yakmadan\n\n[Chorus]\nHey hey, horona gel\nel ele, omuz omuza\nhey hey, dağdan in gel\nbu gece bizimdir, sabaha\n\n[Outro]",
+   "duration": 75,
+   "steps": 24,
+   "lang": "tr",
+   "seed": 506
+  }
+ ]
+}

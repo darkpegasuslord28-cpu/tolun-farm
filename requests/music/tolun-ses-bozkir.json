@@ -1,0 +1,18 @@
+{
+ "name": "tolun-ses-bozkir",
+ "lang": "tr",
+ "tracks": [
+  {
+   "id": "ses_bozkir",
+   "title": "BOZKIR ses örneği",
+   "bpm": 62,
+   "keyscale": "A phrygian",
+   "caption": "Anatolian türkü and bozlak, deep expressive male baritone, weathered folk timbre, raw bozlak throat ornaments, spacious free-meter uzun hava opening, sustained emotional vibrato, solo bağlama and kabak kemane, soft bendir, earthy Turkish pronunciation, vocals upfront",
+   "lyrics": "[Intro]\n\n[Verse]\nBozkırın ortasında bir taş\nüstünde adım yazar\ngurbet dedikleri yol\nanamın dualarını azar\n\n[Chorus]\nAman aman, yolum uzak\ndağlar sizi kim koydu\naman aman, yüreğim tuzak\nsılam beni unuttu\n\n[Outro]",
+   "duration": 75,
+   "steps": 24,
+   "lang": "tr",
+   "seed": 505
+  }
+ ]
+}

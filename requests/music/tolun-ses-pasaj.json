@@ -1,0 +1,18 @@
+{
+ "name": "tolun-ses-pasaj",
+ "lang": "tr",
+ "tracks": [
+  {
+   "id": "ses_pasaj",
+   "title": "PASAJ ses örneği",
+   "bpm": 124,
+   "keyscale": "B minor",
+   "caption": "2000s Turkish alternative rock, edgy male tenor, gritty midrange rasp, expressive chest-driven choruses, restrained distortion, youthful urgency, electric guitars, bass, live drums, analog synth layers, alternative rock phrasing, natural Turkish articulation, vocals upfront",
+   "lyrics": "[Intro]\n\n[Verse]\nPasajın sonunda bir kaset buldum\nüstünde senin adın, silik\nkulaklıkta yüzyıllık bir şarkı\nyirmi yaşındayım yeniden\n\n[Chorus]\nBağır, bağır, kimse duymasın\nbu şehir bizi unutsun\nbağır, bağır, sabah olmasın\nbu gece bizim olsun\n\n[Outro]",
+   "duration": 75,
+   "steps": 24,
+   "lang": "tr",
+   "seed": 511
+  }
+ ]
+}

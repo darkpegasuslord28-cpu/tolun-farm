@@ -1,0 +1,18 @@
+{
+ "name": "tolun-ses-murekkep",
+ "lang": "tr",
+ "tracks": [
+  {
+   "id": "ses_murekkep",
+   "title": "MÜREKKEP ses örneği",
+   "bpm": 88,
+   "keyscale": "G major",
+   "caption": "Turkish singer-songwriter acoustic, intimate male tenor, conversational storytelling delivery, dry breathy texture, subtle vocal cracks, minimal vibrato, poetic pauses, fingerpicked acoustic guitar, soft piano, cello, harmonica, emotionally restrained, vocals upfront",
+   "lyrics": "[Intro]\n\n[Verse]\nBir defter buldum eski evde\nsayfalarında senin yazın\nkenarına çizdiğin kuşlar\nhâlâ uçmaya hazır\n\n[Chorus]\nYaz beni bir köşeye\nsilinmeyen kalemle\nyaz beni bir köşeye\nunutursan hatırla diye\n\n[Outro]",
+   "duration": 75,
+   "steps": 24,
+   "lang": "tr",
+   "seed": 510
+  }
+ ]
+}
