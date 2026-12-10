@@ -41,7 +41,8 @@
     "caption": "husky raspy baritone male rap voice, low register, spoken-word storytelling"
    },
    "hedef_kitle": "Türkçe rap / sözlü şiir dinleyicisi, 18–30, gece düşünen genç",
-   "memleket_not": "İstanbul · Beyoğlu, eski matbaalar"
+   "memleket_not": "İstanbul · Beyoğlu, eski matbaalar",
+   "ses_ornegi": "music/tolun-ses-katip/"
   },
   "guvercin": {
    "name": "GÜVERCİN",
@@ -71,7 +72,8 @@
     "caption": "breathy bright high lyric soprano female voice, long ornamented melismas"
    },
    "hedef_kitle": "Pop-arabesk ve duygusal balad dinleyen, 20–40, ayrılık/özlem",
-   "memleket_not": "Ege · rüzgârlı bir sahil kasabası"
+   "memleket_not": "Ege · rüzgârlı bir sahil kasabası",
+   "ses_ornegi": "music/tolun-ses-guvercin/"
   },
   "golge": {
    "name": "GÖLGE",
@@ -100,7 +102,8 @@
     "caption": "very deep dark bass male voice, cold controlled low rap, near-whisper"
    },
    "hedef_kitle": "Karanlık alternatif rap, şehir yalnızlığı, 16–28",
-   "memleket_not": "İstanbul · gece şehri, son otobüs"
+   "memleket_not": "İstanbul · gece şehri, son otobüs",
+   "ses_ornegi": "music/tolun-ses-golge/"
   },
   "kirmizi": {
    "name": "KIRMIZI",
@@ -129,7 +132,8 @@
     "caption": "powerful raspy mezzo-soprano female rock voice, chest belting chorus"
    },
    "hedef_kitle": "Kadın vokalli pop-rock, güçlü kadın hikâyesi, 18–35",
-   "memleket_not": "Ankara · başkentin soğuk gecesi"
+   "memleket_not": "Ankara · başkentin soğuk gecesi",
+   "ses_ornegi": "music/tolun-ses-kirmizi/"
   },
   "mihenk": {
    "name": "MİHENK",
@@ -158,36 +162,8 @@
     "caption": "burning warm male tenor-baritone arabesk voice, long vibrato melismas"
    },
    "hedef_kitle": "Modern arabesk, yanık ses sevenler, 22–45",
-   "memleket_not": "Güneydoğu · Urfa–Mardin ezgileri"
-  },
-  "ayaz": {
-   "name": "AYAZ",
-   "nick": "Sessizliğin Sesi",
-   "gender": "m",
-   "mask": "a half mask of frosted ice glass covering the upper face, cold translucent",
-   "costume": "grey night-shift coat, scarf",
-   "palette": "ice blue, white, grey",
-   "light": "cold blue dawn light, breath fog",
-   "voice": "fısıltıyla başlayıp nakaratta açılan temiz, güçlü erkek vokali",
-   "genre": "alternatif pop",
-   "music_identity": "—",
-   "story": "Herkesin derdini dinleyip kendi derdini anlatamayan gece çalışanı.",
-   "technique": "pastel",
-   "ref": null,
-   "forbidden": [
-    "maske tasarımını değiştirmek",
-    "yüzü göstermek",
-    "paleti değiştirmek"
-   ],
-   "vokal": {
-    "aralik": "tenor (D3–B4)",
-    "tini": "temiz, ince, kırılgan",
-    "teslim": "fısıltıyla başlar, nakaratta açılır",
-    "ton_bpm": "80–90 BPM",
-    "caption": "clean fragile male tenor voice starting in whisper, opening up on chorus"
-   },
-   "hedef_kitle": "Akustik / alternatif pop, gece çalışanları, 20–35",
-   "memleket_not": "Erzurum · ayaz gecelerde nöbet"
+   "memleket_not": "Güneydoğu · Urfa–Mardin ezgileri",
+   "ses_ornegi": "music/tolun-ses-mihenk/"
   },
   "bozkir": {
    "name": "BOZKIR",
@@ -197,9 +173,9 @@
    "costume": "old traveler's jacket, dusty boots, worn bag",
    "palette": "earth brown, wheat gold, dusk orange",
    "light": "low golden hour steppe light",
-   "voice": "hafif çatallı, Anadolu ezgili erkek",
-   "genre": "Anadolu rock",
-   "music_identity": "—",
+   "voice": "yanık, göğüsten gelen, hafif çatallı bariton",
+   "genre": "türkü / bozlak / uzun hava",
+   "music_identity": "bağlama + kabak kemane + bendir",
    "story": "Köyünden ayrılıp dönen ama ait hissedemeyen yolcu.",
    "technique": "linol baskı",
    "ref": null,
@@ -208,175 +184,307 @@
     "yüzü göstermek",
     "paleti değiştirmek"
    ],
-   "memleket_not": "İç Anadolu · bozkır yolu"
+   "memleket_not": "İç Anadolu · bozkır yolu",
+   "vokal": {
+    "aralik": "bariton",
+    "tini": "yanık, çatallı, yaşanmışlık",
+    "teslim": "bozlak açılışları, serbest uzun hava, gırtlak süsleri, uşşak/kürdi",
+    "ton_bpm": "55–105 BPM, serbest ölçülü bölümler",
+    "caption": "Anatolian türkü and bozlak, deep expressive male baritone, weathered folk timbre, raw bozlak throat ornaments, spacious free-meter uzun hava opening, sustained emotional vibrato, solo bağlama and kabak kemane, soft bendir, earthy Turkish pronunciation, vocals upfront"
+   },
+   "hedef_kitle": "türkü, bozlak, memleket, gurbet ve aile temalı müzik sevenler",
+   "ses_ornegi": "music/tolun-ses-bozkir/"
   },
-  "gunes": {
-   "name": "GÜNEŞ",
-   "nick": "Gülüşünün Ardındaki Kış",
+  "kivrak": {
+   "name": "KIVRAK",
+   "nick": "Dağın Rüzgârı",
+   "gender": "m",
+   "mask": "a carved dark chestnut wood mask with Black Sea wave patterns and small silver coins",
+   "costume": "black wool horon vest over white shirt, silver chain belt",
+   "palette": "forest green, slate grey, silver",
+   "light": "misty mountain morning light, wet stones",
+   "voice": "parlak, keskin, burunsu rezonanslı tenor",
+   "genre": "Karadeniz / modern halk rock",
+   "music_identity": "kemençe + tulum + davul",
+   "story": "Yaylada büyümüş, şehre sığamayan enerjik delikanlı.",
+   "technique": "sinematik gerçekçi",
+   "ref": null,
+   "forbidden": [
+    "maske tasarımını değiştirmek",
+    "yüzü göstermek",
+    "paleti değiştirmek"
+   ],
+   "vokal": {
+    "aralik": "tenor",
+    "tini": "parlak, keskin, hafif burunsu",
+    "teslim": "hızlı hece geçişleri, kıvrak dönüşler, kısa seri vibrato",
+    "ton_bpm": "105–155 BPM",
+    "caption": "Black Sea folk rock, bright agile male tenor, forward nasal resonance, rapid syllables and quick ornaments, short fast vibrato, energetic kemençe lead, tulum, acoustic guitar, punchy drums and bass, horon dance rhythm, playful regional Turkish inflection, vocals upfront"
+   },
+   "hedef_kitle": "Karadeniz müziği, enerjik halk-rock ve festival dinleyicileri",
+   "ses_ornegi": "music/tolun-ses-kivrak/"
+  },
+  "efehan": {
+   "name": "EFEHAN",
+   "nick": "Dağların Efesi",
+   "gender": "m",
+   "mask": "a dark bronze half-helmet mask with Aegean zeybek engravings and a feathered crest",
+   "costume": "zeybek costume: wide black trousers, embroidered vest, sash with silver ornaments",
+   "palette": "olive, bronze, deep red",
+   "light": "harsh noon sun on rocky Aegean hills",
+   "voice": "tok, gururlu, açık, hafif pürüzlü bariton",
+   "genre": "Ege / zeybek / epik halk",
+   "music_identity": "bağlama + zurna + davul",
+   "story": "Dağdan inen ve kimseye boyun eğmeyen efe.",
+   "technique": "sinematik gerçekçi",
+   "ref": null,
+   "forbidden": [
+    "maske tasarımını değiştirmek",
+    "yüzü göstermek",
+    "paleti değiştirmek"
+   ],
+   "vokal": {
+    "aralik": "bariton",
+    "tini": "tok, gururlu, geniş",
+    "teslim": "ağır vakur zeybek ezgileri, kontrollü geniş vibrato, uzun nefes",
+    "ton_bpm": "65–115 BPM",
+    "caption": "Aegean zeybek epic folk, proud resonant male baritone, grounded chest voice, controlled wide vibrato, slow heavy zeybek feel, davul and zurna, bağlama, kabak kemane, measured heroic delivery, intense emotion, clear Turkish diction, vocals upfront"
+   },
+   "hedef_kitle": "Ege kültürü, epik anlatı, özgürlük ve gurur temaları sevenler",
+   "ses_ornegi": "music/tolun-ses-efehan/"
+  },
+  "sureyya": {
+   "name": "SÜREYYA",
+   "nick": "Sahnenin Yıldızı",
    "gender": "f",
-   "mask": "a golden sun mask with radiating rays, smiling carved mouth, covering the face",
-   "costume": "bright yellow coat over a winter dress",
-   "palette": "sun gold, warm yellow, winter grey",
-   "light": "bright warm front light with cold blue shadows",
-   "voice": "parlak, sıcak, duygulu kadın pop",
-   "genre": "pop-rock",
-   "music_identity": "—",
-   "story": "Herkesi güldüren ama mutluluğunu erteleyen kadın.",
-   "technique": "pastel",
+   "mask": "an ivory porcelain mask with silver crystal filigree and a crown of white feathers",
+   "costume": "white silk opera gown with silver embroidery and a long train",
+   "palette": "ivory, silver, pale gold",
+   "light": "single follow spot in a dark opera house, dust in the beam",
+   "voice": "kristal berraklığında, metalik parlak soprano",
+   "genre": "opera / klasik vokal",
+   "music_identity": "senfoni orkestrası + piyano + koro",
+   "story": "Boş salonda bile şarkısını bitiren diva.",
+   "technique": "sinematik gerçekçi",
    "ref": null,
    "forbidden": [
     "maske tasarımını değiştirmek",
     "yüzü göstermek",
     "paleti değiştirmek"
    ],
-   "memleket_not": "Antalya · yazın bitmeyen kıyısı"
+   "vokal": {
+    "aralik": "soprano",
+    "tini": "kristal, metalik parlak, geniş",
+    "teslim": "bel canto legato, kontrollü klasik vibrato, açık rezonans, nihavent/hicaz",
+    "ton_bpm": "60–100 BPM",
+    "caption": "Turkish classical crossover aria, powerful female lyric soprano, crystalline projection, refined bel canto legato, controlled classical vibrato, dramatic dynamic range, full symphony orchestra, piano, choir in chorus, precise Turkish diction, vocals upfront"
+   },
+   "hedef_kitle": "film müziği, klasik crossover ve güçlü vokal performans sevenler",
+   "ses_ornegi": "music/tolun-ses-süreyya/"
   },
-  "mermer": {
-   "name": "MERMER",
-   "nick": "Taşlaşan Kalp",
+  "neyzade": {
+   "name": "NEYZADE",
+   "nick": "Nefesin Sahibi",
    "gender": "m",
-   "mask": "a white marble statue head, carved classical face, the whole head is stone",
-   "costume": "plain dark suit, marble dust on shoulders",
-   "palette": "marble white, grey, black",
-   "light": "museum spot light from above",
-   "voice": "sakin, düşük frekanslı, şiirsel erkek",
-   "genre": "felsefi alternatif rap",
-   "music_identity": "—",
-   "story": "Hiç ağlamayan adamın taşlaşan duyguları.",
-   "technique": "kömür kalem",
+   "mask": "a smooth carved reed-colored mask with closed meditative eyes and fine calligraphic lines",
+   "costume": "long cream-colored hırka robe, tall felt hat, prayer beads",
+   "palette": "cream, sand, candle amber",
+   "light": "dim candle light, incense smoke, dark wood",
+   "voice": "ipeksi, sakin, nefesli tenor",
+   "genre": "tasavvuf / ilahi / mistik ambient",
+   "music_identity": "ney + tanbur + kanun + bendir",
+   "story": "Bir ney gibi içi boşaldıkça ses bulan derviş.",
+   "technique": "sinematik gerçekçi",
    "ref": null,
    "forbidden": [
     "maske tasarımını değiştirmek",
     "yüzü göstermek",
     "paleti değiştirmek"
    ],
-   "memleket_not": "Afyon · mermer ocakları"
+   "vokal": {
+    "aralik": "tenor",
+    "tini": "ipeksi, sakin, hafif puslu",
+    "teslim": "makam seyri, hicaz/uşşak geçişleri, ölçülü melisma, uzun nefes",
+    "ton_bpm": "50–90 BPM",
+    "caption": "Turkish Sufi mystical ambient song, serene male lyric tenor, airy intimate resonance, restrained makam-inspired melismas, spiritual phrasing, gentle vibrato, meditative pauses, solo ney, tanbur, kanun, soft bendir, warm reverb pads, warm Turkish pronunciation, vocals upfront"
+   },
+   "hedef_kitle": "mistik atmosfer, manevi şiir, huzur ve meditasyon arayanlar",
+   "ses_ornegi": "music/tolun-ses-neyzade/"
   },
-  "menekse": {
-   "name": "MENEKŞE",
-   "nick": "Kışta Açan Çiçek",
+  "murekkep": {
+   "name": "MÜREKKEP",
+   "nick": "Defterin Sesi",
+   "gender": "m",
+   "mask": "a matte black mask with ink drips running down from the eyes, like a stained page",
+   "costume": "old cardigan, rolled shirt sleeves, ink-stained fingers, acoustic guitar",
+   "palette": "black, off-white paper, faded blue",
+   "light": "single bare bulb, small attic room at night",
+   "voice": "konuşur gibi, kuru, hafif nefesli, kırılgan tenor",
+   "genre": "şarkıcı-şair / akustik",
+   "music_identity": "akustik gitar + piyano + çello",
+   "story": "Eski bir defterde kendi hayatını bulan şair.",
+   "technique": "sinematik gerçekçi",
+   "ref": null,
+   "forbidden": [
+    "maske tasarımını değiştirmek",
+    "yüzü göstermek",
+    "paleti değiştirmek"
+   ],
+   "vokal": {
+    "aralik": "tenor",
+    "tini": "kuru, nefesli, kırılgan",
+    "teslim": "konuşma melodisi, şiirsel duraklar, hafif ses kırılmaları, az vibrato",
+    "ton_bpm": "65–105 BPM",
+    "caption": "Turkish singer-songwriter acoustic, intimate male tenor, conversational storytelling delivery, dry breathy texture, subtle vocal cracks, minimal vibrato, poetic pauses, fingerpicked acoustic guitar, soft piano, cello, harmonica, emotionally restrained, vocals upfront"
+   },
+   "hedef_kitle": "sözlere, hikâyelere, şiire ve içten anlatıma önem verenler",
+   "ses_ornegi": "music/tolun-ses-mürekkep/"
+  },
+  "pasaj": {
+   "name": "PASAJ",
+   "nick": "Kaset Çocuğu",
+   "gender": "m",
+   "mask": "a scratched black leather mask with a cassette tape strip stitched across the eyes",
+   "costume": "worn leather jacket, band t-shirt, chains, old headphones around the neck",
+   "palette": "black, rust red, neon cyan",
+   "light": "flickering neon in an old Istanbul arcade passage",
+   "voice": "hafif çatallı, orta frekansta güçlü, kirli, isyankâr tenor",
+   "genre": "2000'ler Türkçe alternatif rock",
+   "music_identity": "elektro gitar + bas + davul + analog synth",
+   "story": "Kapanmış bir pasajda eski kasetlerle büyümüş isyankâr.",
+   "technique": "sinematik gerçekçi",
+   "ref": null,
+   "forbidden": [
+    "maske tasarımını değiştirmek",
+    "yüzü göstermek",
+    "paleti değiştirmek"
+   ],
+   "vokal": {
+    "aralik": "tenor",
+    "tini": "çatallı, kirli, isyankâr",
+    "teslim": "göğüs sesinde yoğunluk, kontrollü rasp, nakaratta yükselen vokal",
+    "ton_bpm": "90–145 BPM",
+    "caption": "2000s Turkish alternative rock, edgy male tenor, gritty midrange rasp, expressive chest-driven choruses, restrained distortion, youthful urgency, electric guitars, bass, live drums, analog synth layers, alternative rock phrasing, natural Turkish articulation, vocals upfront"
+   },
+   "hedef_kitle": "2000'ler rock nostaljisi, gitar müziği, gençlik ve isyan duygusu arayanlar",
+   "ses_ornegi": "music/tolun-ses-pasaj/"
+  },
+  "lal": {
+   "name": "LÂL",
+   "nick": "Gece Otobüsü",
    "gender": "f",
-   "mask": "a purple stained glass mask with leaded glass segments, light shining through",
-   "costume": "black lace dress, violet velvet gloves",
-   "palette": "violet, black, stained glass jewel tones",
-   "light": "colored light through stained glass",
-   "voice": "kadifemsi, derin, buğulu kadın",
-   "genre": "alternatif arabesk-pop",
-   "music_identity": "—",
-   "story": "Her terk edilişte yeniden başlayan ama kendini seçemeyen kadın.",
-   "technique": "vitray",
+   "mask": "a deep red velvet half-mask covering mouth and nose, eyes visible but in shadow",
+   "costume": "oversized dark coat, wool scarf, wired earphones",
+   "palette": "burgundy, night blue, sodium orange",
+   "light": "city lights through a rainy bus window at night",
+   "voice": "buğulu, sıcak, hafif karanlık, yakın mikrofon kontralto",
+   "genre": "indie / lo-fi Türkçe pop",
+   "music_identity": "elektrikli piyano + lo-fi gitar + analog synth",
+   "story": "Gece otobüsünde şehri izleyen, az konuşan kız.",
+   "technique": "sinematik gerçekçi",
    "ref": null,
    "forbidden": [
     "maske tasarımını değiştirmek",
     "yüzü göstermek",
     "paleti değiştirmek"
    ],
-   "memleket_not": "Mersin · kışta açan Akdeniz"
+   "vokal": {
+    "aralik": "kontralto",
+    "tini": "buğulu, sıcak, nefesli",
+    "teslim": "düşük yoğunluk, küçük melodik kaymalar, neredeyse vibratosuz",
+    "ton_bpm": "70–115 BPM",
+    "caption": "Turkish indie lo-fi pop, smoky female contralto, close-miked airy intimacy, understated melodic phrasing, minimal vibrato, soft conversational Turkish diction, electric piano, lo-fi guitar, warm analog synth, soft bass, light drums, nostalgic late-night mood, vocals upfront"
+   },
+   "hedef_kitle": "indie pop, alternatif playlistler, gece yolculukları, melankolik ama sakin müzik sevenler",
+   "ses_ornegi": "music/tolun-ses-lâl/"
   },
-  "neon": {
-   "name": "NEON",
-   "nick": "Son Vapur",
-   "gender": "m",
-   "mask": "a face frame made of thin glowing neon tubes outlining a face, dark void inside",
-   "costume": "worn denim jacket, wet hair, Istanbul night",
-   "palette": "neon pink, cyan, dark navy",
-   "light": "neon glow, ferry lights on wet pier",
-   "voice": "hafif kirli, enerjik alternatif erkek",
-   "genre": "İstanbul alternatif rock",
-   "music_identity": "—",
-   "story": "Her gece son vapuru kaçırıp aynı sahilde aynı kişiyi bekleyen adam.",
-   "technique": "neon çizgi",
-   "ref": null,
-   "forbidden": [
-    "maske tasarımını değiştirmek",
-    "yüzü göstermek",
-    "paleti değiştirmek"
-   ],
-   "memleket_not": "İstanbul · Kadıköy, son vapur"
-  },
-  "kagit": {
-   "name": "KÂĞIT",
-   "nick": "Kırılgan Ruh",
+  "nova": {
+   "name": "NOVA",
+   "nick": "Yıldız Topluluğu",
    "gender": "f",
-   "mask": "a folded white paper origami mask with sharp geometric facets",
-   "costume": "paper-white dress with folded paper details",
-   "palette": "paper white, soft beige, ink black",
-   "light": "soft diffused window light",
-   "voice": "ince, narin, duygusal kadın",
-   "genre": "indie pop",
-   "music_identity": "—",
-   "story": "Başkalarının beklentisine göre şekil değiştiren, kimliğini arayan genç kadın.",
-   "technique": "kâğıt kolaj",
+   "mask": "matching glossy white masks with a small silver star on each forehead, each member a different star color accent",
+   "costume": "coordinated black and silver stage outfits, platform boots",
+   "palette": "black, silver, electric violet",
+   "light": "LED stage wall, moving beams, confetti",
+   "voice": "parlak, temiz, ritmik, katmanlı kız grubu",
+   "genre": "girlband / dans-pop",
+   "music_identity": "synth bass + elektronik davul + dans perküsyonu",
+   "story": "Aynı gece doğmuş dört yıldız; sahnede tek ses, ayrı karakterler.",
+   "technique": "sinematik gerçekçi",
    "ref": null,
    "forbidden": [
     "maske tasarımını değiştirmek",
     "yüzü göstermek",
     "paleti değiştirmek"
    ],
-   "memleket_not": "Eskişehir · öğrenci şehri"
+   "vokal": {
+    "aralik": "soprano + mezzo + kontralto",
+    "tini": "parlak, temiz, katmanlı",
+    "teslim": "ana vokal + ikili armoniler, cevap vokalleri, ad-lib, ortak nakarat",
+    "ton_bpm": "105–135 BPM",
+    "caption": "Turkish girl group dance-pop, bright layered female vocal group, lead soprano with mezzo and contralto harmonies, call and response vocals, short ad-libs, big unison chorus, punchy synth bass, electronic drums, dance percussion, modern Istanbul Turkish diction, vocals upfront"
+   },
+   "hedef_kitle": "genç pop, dans, koreografi ve hayran topluluğu sevenler",
+   "ses_ornegi": "music/tolun-ses-nova/"
   },
-  "saatci": {
-   "name": "SAATÇİ",
-   "nick": "Zamansız Adam",
+  "frekans": {
+   "name": "FREKANS",
+   "nick": "Aynı Dalga",
    "gender": "m",
-   "mask": "a mask made of old clock gears, watch faces and brass mechanisms",
-   "costume": "leather apron over a waistcoat, magnifying loupe",
-   "palette": "brass, copper, dark brown",
-   "light": "warm workshop lamp light",
-   "voice": "orta kalın, ritmik, dramatik erkek",
-   "genre": "melankolik pop-rap",
-   "music_identity": "—",
-   "story": "Geçmişte bir dakikayı değiştirmek için ömrünü veren saat tamircisi.",
-   "technique": "stop-motion",
+   "mask": "matching chrome masks with an engraved sound-wave line across the eyes",
+   "costume": "tailored dark streetwear suits with reflective details",
+   "palette": "chrome, deep navy, ice blue",
+   "light": "cold blue stage light with haze, sharp spotlights",
+   "voice": "parlak lead tenor, yumuşak armoniler, tok bariton arka vokal",
+   "genre": "boyband / modern pop-R&B",
+   "music_identity": "synth + modern davul + bas",
+   "story": "Aynı frekansta buluşmuş dört ses.",
+   "technique": "sinematik gerçekçi",
    "ref": null,
    "forbidden": [
     "maske tasarımını değiştirmek",
     "yüzü göstermek",
     "paleti değiştirmek"
    ],
-   "memleket_not": "İzmir · Saat Kulesi"
+   "vokal": {
+    "aralik": "tenor + yüksek bariton + bariton",
+    "tini": "parlak, yumuşak, katmanlı",
+    "teslim": "sırayla lead, çok sesli nakarat, falsetto geçişleri, ritmik konuşma",
+    "ton_bpm": "95–130 BPM",
+    "caption": "Turkish boy band modern pop R&B, polished male vocal ensemble, bright lead tenor contrasting warm baritones, layered harmonies, smooth falsetto transitions, rhythmic ad-libs, groovy synth bass, crisp electronic drums, contemporary pop R&B energy, clear Turkish diction, vocals upfront"
+   },
+   "hedef_kitle": "genç pop ve R&B dinleyicileri; dans, romantik hikâyeler ve grup kimliği arayanlar",
+   "ses_ornegi": "music/tolun-ses-frekans/"
   },
-  "esik": {
-   "name": "EŞİK",
-   "nick": "—",
-   "gender": "mf",
-   "mask": "two separate masks: one half black and one half white, worn by a man and a woman",
-   "costume": "man in black suit, woman in white dress",
-   "palette": "black, white, single red thread",
-   "light": "split lighting, one cold one warm",
-   "voice": "birbirine zıt erkek ve kadın vokalleri (düet)",
-   "genre": "alternatif pop-rock",
-   "music_identity": "—",
-   "story": "Aynı ayrılığı iki farklı gözden anlatan eski sevgililer.",
-   "technique": "gölge oyunu",
+  "kul": {
+   "name": "KÜL",
+   "nick": "Sönen Kibrit",
+   "gender": "f",
+   "mask": "a black lace mask with gold ember-like flecks around the eyes",
+   "costume": "long black velvet dress, gloves, a single burnt match in hand",
+   "palette": "charcoal, ember gold, wine red",
+   "light": "smoky jazz club, single warm spot, drifting ash",
+   "voice": "derin, kadifemsi, hafif metalik, göğüs rezonanslı kontralto",
+   "genre": "dark soul / alternatif caz-pop",
+   "music_identity": "kontrbas + piyano + yaylılar + caz davulu",
+   "story": "Her aşkı bir kibrit gibi yakıp külünü saklayan kadın.",
+   "technique": "sinematik gerçekçi",
    "ref": null,
    "forbidden": [
     "maske tasarımını değiştirmek",
     "yüzü göstermek",
     "paleti değiştirmek"
    ],
-   "memleket_not": "Çanakkale · Boğaz'ın iki yakası"
-  },
-  "sonbahar": {
-   "name": "SONBAHAR",
-   "nick": "Hatıraların Bekçisi",
-   "gender": "m",
-   "mask": "a mask made of silver autumn leaves layered over the face",
-   "costume": "old tweed coat, scarf, photographs in hand",
-   "palette": "silver, rust orange, faded brown",
-   "light": "soft late afternoon light, falling leaves",
-   "voice": "yaşanmışlık hissi veren derin, sıcak erkek",
-   "genre": "Anadolu rock + nostaljik balad",
-   "music_identity": "—",
-   "story": "Hayatının sonunda kaybettiklerine şarkı yazan adam.",
-   "technique": "yağlı boya",
-   "ref": null,
-   "forbidden": [
-    "maske tasarımını değiştirmek",
-    "yüzü göstermek",
-    "paleti değiştirmek"
-   ],
-   "memleket_not": "Karadeniz · yayla hatıraları"
+   "vokal": {
+    "aralik": "kontralto",
+    "tini": "derin, kadifemsi, hafif metalik",
+    "teslim": "soul kıvrımlar, cümle sonlarında kontrollü kırılma, nadir geniş vibrato",
+    "ton_bpm": "60–110 BPM",
+    "caption": "Dark soul alternative jazz-pop, deep smoky female contralto, velvet chest resonance, soulful melodic turns, controlled vocal breaks, sparse wide vibrato, upright bass, piano, string pads, jazz drums with brushes, dark cinematic mood, clear Turkish diction, vocals upfront"
+   },
+   "hedef_kitle": "güçlü kadın vokali, karanlık romantizm, caz ve alternatif müzik sevenler",
+   "ses_ornegi": "music/tolun-ses-kül/"
   }
- }
+ },
+ "kadro_notu": "10 Ara 2026: Oğulcan onayıyla eski 9 yedek kart (Ayaz, Güneş, Mermer, Menekşe, Neon, Kâğıt, Saatçi, Eşik, Sonbahar) çıkarıldı; ChatGPT ses-DNA analizindeki 10 yeni sanatçı eklendi, BOZKIR güncellendi. Toplam 16. Yeni kartların maske/kostümü taslak; görsel aday üretilince kilitlenecek."
 }
