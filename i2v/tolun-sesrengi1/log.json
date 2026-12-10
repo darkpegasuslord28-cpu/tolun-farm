@@ -1,0 +1,45 @@
+[
+ {
+  "adim": "kurulum",
+  "sn": 44
+ },
+ {
+  "ref": "katip",
+  "sn": 16.8
+ },
+ {
+  "ref": "guvercin",
+  "sn": 12.6
+ },
+ {
+  "ref": "bozkir",
+  "sn": 15.8
+ },
+ {
+  "ref": "kul",
+  "sn": 12.6
+ },
+ {
+  "hata": "ses_katip/katip",
+  "log": " 'estimator.res_projection.bias', 'estimator.t_embedder2.mlp.0.weight', 'estimator.t_embedder2.mlp.0.bias', 'estimator.conv1.weight', 'estimator.t_embedder2.mlp.2.bias'}\ncfm loaded\nlength_regulator loaded\nWarning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\nTraceback (most recent call last):\n  File \"/tmp/svc/seed-vc/inference.py\", line 425, in <module>\n    main(args)\n    ~~~~^^^^^^\n  File \"/usr/local/lib/python3.13/dist-packages/torch/utils/_contextlib.py\", line 124, in decorate_context\n    return func(*args, **kwargs)\n  File \"/tmp/svc/seed-vc/inference.py\", line 258, in main\n    model, semantic_fn, f0_fn, vocoder_fn, campplus_model, mel_fn, mel_fn_args = load_models(args)\n                                                                                 ~~~~~~~~~~~^^^^^^\n  File \"/tmp/svc/seed-vc/inference.py\", line 101, in load_models\n    bigvgan_model = bigvgan.BigVGAN.from_pretrained(bigvgan_name, use_cuda_kernel=False)\n  File \"/usr/local/lib/python3.13/dist-packages/huggingface_hub/utils/_validators.py\", line 89, in _inner_fn\n    return fn(*args, **kwargs)\n  File \"/usr/local/lib/python3.13/dist-packages/huggingface_hub/hub_mixin.py\", line 550, in from_pretrained\n    instance = cls._from_pretrained(\n        model_id=str(model_id),\n    ...<5 lines>...\n        **model_kwargs,\n    )\nTypeError: BigVGAN._from_pretrained() missing 2 required keyword-only arguments: 'proxies' and 'resume_download'\n"
+ },
+ {
+  "hata": "ses_guvercin/guvercin",
+  "log": "_embedder2.mlp.2.weight', 'estimator.t_embedder2.mlp.2.bias', 'estimator.conv1.weight', 'estimator.input_pos', 'estimator.res_projection.weight', 'estimator.conv1.bias'}\ncfm loaded\nlength_regulator loaded\nWarning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\nTraceback (most recent call last):\n  File \"/tmp/svc/seed-vc/inference.py\", line 425, in <module>\n    main(args)\n    ~~~~^^^^^^\n  File \"/usr/local/lib/python3.13/dist-packages/torch/utils/_contextlib.py\", line 124, in decorate_context\n    return func(*args, **kwargs)\n  File \"/tmp/svc/seed-vc/inference.py\", line 258, in main\n    model, semantic_fn, f0_fn, vocoder_fn, campplus_model, mel_fn, mel_fn_args = load_models(args)\n                                                                                 ~~~~~~~~~~~^^^^^^\n  File \"/tmp/svc/seed-vc/inference.py\", line 101, in load_models\n    bigvgan_model = bigvgan.BigVGAN.from_pretrained(bigvgan_name, use_cuda_kernel=False)\n  File \"/usr/local/lib/python3.13/dist-packages/huggingface_hub/utils/_validators.py\", line 89, in _inner_fn\n    return fn(*args, **kwargs)\n  File \"/usr/local/lib/python3.13/dist-packages/huggingface_hub/hub_mixin.py\", line 550, in from_pretrained\n    instance = cls._from_pretrained(\n        model_id=str(model_id),\n    ...<5 lines>...\n        **model_kwargs,\n    )\nTypeError: BigVGAN._from_pretrained() missing 2 required keyword-only arguments: 'proxies' and 'resume_download'\n"
+ },
+ {
+  "hata": "ses_bozkir/bozkir",
+  "log": ".t_embedder2.mlp.0.weight', 'estimator.t_embedder2.mlp.2.bias', 'estimator.conv2.bias', 'estimator.res_projection.bias', 'estimator.conv1.weight', 'estimator.input_pos'}\ncfm loaded\nlength_regulator loaded\nWarning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\nTraceback (most recent call last):\n  File \"/tmp/svc/seed-vc/inference.py\", line 425, in <module>\n    main(args)\n    ~~~~^^^^^^\n  File \"/usr/local/lib/python3.13/dist-packages/torch/utils/_contextlib.py\", line 124, in decorate_context\n    return func(*args, **kwargs)\n  File \"/tmp/svc/seed-vc/inference.py\", line 258, in main\n    model, semantic_fn, f0_fn, vocoder_fn, campplus_model, mel_fn, mel_fn_args = load_models(args)\n                                                                                 ~~~~~~~~~~~^^^^^^\n  File \"/tmp/svc/seed-vc/inference.py\", line 101, in load_models\n    bigvgan_model = bigvgan.BigVGAN.from_pretrained(bigvgan_name, use_cuda_kernel=False)\n  File \"/usr/local/lib/python3.13/dist-packages/huggingface_hub/utils/_validators.py\", line 89, in _inner_fn\n    return fn(*args, **kwargs)\n  File \"/usr/local/lib/python3.13/dist-packages/huggingface_hub/hub_mixin.py\", line 550, in from_pretrained\n    instance = cls._from_pretrained(\n        model_id=str(model_id),\n    ...<5 lines>...\n        **model_kwargs,\n    )\nTypeError: BigVGAN._from_pretrained() missing 2 required keyword-only arguments: 'proxies' and 'resume_download'\n"
+ },
+ {
+  "hata": "ses_kul/kul",
+  "log": "tion.bias', 'estimator.t_embedder2.mlp.2.bias', 'estimator.input_pos', 'estimator.conv1.weight', 'estimator.res_projection.weight', 'estimator.t_embedder2.mlp.0.weight'}\ncfm loaded\nlength_regulator loaded\nWarning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\nTraceback (most recent call last):\n  File \"/tmp/svc/seed-vc/inference.py\", line 425, in <module>\n    main(args)\n    ~~~~^^^^^^\n  File \"/usr/local/lib/python3.13/dist-packages/torch/utils/_contextlib.py\", line 124, in decorate_context\n    return func(*args, **kwargs)\n  File \"/tmp/svc/seed-vc/inference.py\", line 258, in main\n    model, semantic_fn, f0_fn, vocoder_fn, campplus_model, mel_fn, mel_fn_args = load_models(args)\n                                                                                 ~~~~~~~~~~~^^^^^^\n  File \"/tmp/svc/seed-vc/inference.py\", line 101, in load_models\n    bigvgan_model = bigvgan.BigVGAN.from_pretrained(bigvgan_name, use_cuda_kernel=False)\n  File \"/usr/local/lib/python3.13/dist-packages/huggingface_hub/utils/_validators.py\", line 89, in _inner_fn\n    return fn(*args, **kwargs)\n  File \"/usr/local/lib/python3.13/dist-packages/huggingface_hub/hub_mixin.py\", line 550, in from_pretrained\n    instance = cls._from_pretrained(\n        model_id=str(model_id),\n    ...<5 lines>...\n        **model_kwargs,\n    )\nTypeError: BigVGAN._from_pretrained() missing 2 required keyword-only arguments: 'proxies' and 'resume_download'\n"
+ },
+ {
+  "hata": "gv_pencere_acik_b/guvercin",
+  "log": "mlp.0.bias', 'estimator.conv1.bias', 'estimator.conv2.weight', 'estimator.res_projection.bias', 'estimator.t_embedder2.mlp.2.bias', 'estimator.t_embedder2.mlp.0.weight'}\ncfm loaded\nlength_regulator loaded\nWarning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\nTraceback (most recent call last):\n  File \"/tmp/svc/seed-vc/inference.py\", line 425, in <module>\n    main(args)\n    ~~~~^^^^^^\n  File \"/usr/local/lib/python3.13/dist-packages/torch/utils/_contextlib.py\", line 124, in decorate_context\n    return func(*args, **kwargs)\n  File \"/tmp/svc/seed-vc/inference.py\", line 258, in main\n    model, semantic_fn, f0_fn, vocoder_fn, campplus_model, mel_fn, mel_fn_args = load_models(args)\n                                                                                 ~~~~~~~~~~~^^^^^^\n  File \"/tmp/svc/seed-vc/inference.py\", line 101, in load_models\n    bigvgan_model = bigvgan.BigVGAN.from_pretrained(bigvgan_name, use_cuda_kernel=False)\n  File \"/usr/local/lib/python3.13/dist-packages/huggingface_hub/utils/_validators.py\", line 89, in _inner_fn\n    return fn(*args, **kwargs)\n  File \"/usr/local/lib/python3.13/dist-packages/huggingface_hub/hub_mixin.py\", line 550, in from_pretrained\n    instance = cls._from_pretrained(\n        model_id=str(model_id),\n    ...<5 lines>...\n        **model_kwargs,\n    )\nTypeError: BigVGAN._from_pretrained() missing 2 required keyword-only arguments: 'proxies' and 'resume_download'\n"
+ },
+ {
+  "bitti": 513
+ }
+]
