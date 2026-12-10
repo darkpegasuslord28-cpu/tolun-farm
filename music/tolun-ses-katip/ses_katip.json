@@ -1,0 +1,15 @@
+{
+ "id": "ses_katip",
+ "title": "KÂTİP ses örneği",
+ "bpm": 84,
+ "keyscale": "A minor",
+ "caption": "Melancholic philosophical Turkish rap, husky raspy low baritone male voice, spoken-word storytelling flow with dramatic pauses, sparse felt piano and dusty boom bap drums, warm vinyl texture, dry close vocal upfront, clear Turkish diction",
+ "lyrics": "[Intro]\n\n[Verse]\nMasada bir mektup, pulu yapışmamış\nadresin ezberimde, elim hiç alışmamış\nher satırda bir özür, her virgülde bir dur\nben yazdıkça büyüdü aramızdaki duvar\n\n[Chorus]\nGönderemedim, gönderemedim\nmürekkep kurudu, ben kurumadım\ngönderemedim, söyleyemedim\nyarım kalan ne varsa bende kaldı\n\n[Outro]",
+ "duration": 75,
+ "steps": 24,
+ "lang": "tr",
+ "seed": 500,
+ "gen_seconds": 385,
+ "model": "ACE-Step 1.5 turbo (MIT)",
+ "credit": "Music generated with ACE-Step 1.5 (MIT License)"
+}
