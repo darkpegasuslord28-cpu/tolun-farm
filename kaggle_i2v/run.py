@@ -53,6 +53,7 @@ if J.get("mode") == "musepose":   # KARAKTER HAREKETİ (GPU): MusePose (TMElyral
         if not os.path.isdir(MP): subprocess.run(["git", "clone", "-q", "--depth", "1", "https://github.com/TMElyralab/MusePose", MP], check=True)
         subprocess.run([sys.executable, "-m", "pip", "install", "-q", "diffusers==0.27.2", "transformers==4.38.2", "huggingface_hub==0.25.2", "accelerate==0.29.3",
                         "omegaconf", "einops", "av", "decord", "imageio[ffmpeg]", "rtmlib", "onnxruntime-gpu", "opencv-python-headless"], check=False)
+        subprocess.run([sys.executable, "-m", "pip", "uninstall", "-y", "-q", "peft"], check=False)   # hazır peft, eski accelerate ile çakışıyor (diffusers 0.27 için gereksiz)
         from huggingface_hub import snapshot_download, hf_hub_download
         PW = MP + "/pretrained_weights"; os.makedirs(PW + "/MusePose", exist_ok=True)
         # Tüm ağırlıklar tek aynada (jhj0517/MusePose: MusePose/, image_encoder/, sd-image-variations-diffusers/, sd-vae-ft-mse/) — lambdalabs deposu kaldırılmış
