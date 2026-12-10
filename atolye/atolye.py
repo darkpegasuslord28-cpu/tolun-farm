@@ -43,8 +43,13 @@ def llm(messages, temp=0.9, max_tokens=3500):
     body = json.dumps({"model": MODEL, "messages": messages, "temperature": temp, "max_tokens": max_tokens}).encode()
     req = urllib.request.Request("https://models.github.ai/inference/chat/completions", data=body,
                                  headers={"Authorization": f"Bearer {TOKEN}", "Content-Type": "application/json"})
-    out = json.load(urllib.request.urlopen(req, timeout=180))
-    return out["choices"][0]["message"]["content"]
+    try: raw = urllib.request.urlopen(req, timeout=180).read()
+    except urllib.error.HTTPError as e: raise RuntimeError(f"LLM HTTP {e.code}: {e.read()[:300]}")
+    try: out = json.loads(raw)
+    except Exception: raise RuntimeError(f"LLM cevabı JSON değil: {raw[:300]}")
+    c = out["choices"][0]["message"]["content"]
+    if not c: raise RuntimeError(f"LLM boş: {str(out)[:300]}")
+    return c
 
 def jparse(t):
     t = t.strip(); t = re.sub(r"^```(json)?|```$", "", t, flags=re.M).strip()
@@ -86,8 +91,9 @@ def yaz():
         usr = (f"Geçmiş şarkıların:\n{gecmis}\n\nÖğrendiğin dersler:\n{ders}\n\nYapımcının ve seyircinin geri bildirimi:\n{fb}\n\n"
                "Bugün 5 FARKLI yeni şarkı taslağı yaz (her biri farklı konu/açı). Sadece JSON döndür: "
                '[{"baslik": "...", "konu": "tek cümle", "soz": "[Verse 1]\\n...tam sözler..."}]')
-        try: taslak = jparse(llm([{"role": "system", "content": sys_m}, {"role": "user", "content": usr}]))
-        except Exception as e: print("yazım hatası", a, e); continue
+        raw = ""
+        try: raw = llm([{"role": "system", "content": sys_m}, {"role": "user", "content": usr}]); taslak = jparse(raw)
+        except Exception as e: print("yazım hatası", a, e, "| ham:", raw[:400]); continue
         # eleştirmen: ayrı bakış, sert
         kr = ("Sert ama adil bir Türk müzik yapımcısı ve söz eleştirmenisin. Taslakları 1-10 puanla: imge (somut mu), ozgunluk (klişe var mı), "
               "soylenebilirlik (hece/nefes/etiket kurallarına uyum), kanca (nakarat akılda kalır mı), kimlik (bu sanatçıya özgü mü). "
