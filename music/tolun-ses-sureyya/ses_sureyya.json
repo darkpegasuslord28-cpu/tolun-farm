@@ -1,0 +1,15 @@
+{
+ "id": "ses_sureyya",
+ "title": "SÜREYYA ses örneği",
+ "bpm": 64,
+ "keyscale": "C minor",
+ "caption": "Turkish classical crossover aria, powerful female lyric soprano, crystalline projection, refined bel canto legato, controlled classical vibrato, dramatic dynamic range, full symphony orchestra, piano, choir in chorus, precise Turkish diction, vocals upfront",
+ "lyrics": "[Intro]\n\n[Verse]\nSahne karanlık, perde kapalı\nben bir şarkıyla açtım gözümü\nkimse yoktu salonda\nyine de söyledim türkümü\n\n[Chorus]\nDuy beni, duy beni\nses olup yükselirim\nduy beni, duy beni\nbu gece ben ışık olurum\n\n[Outro]",
+ "duration": 75,
+ "steps": 24,
+ "lang": "tr",
+ "seed": 508,
+ "gen_seconds": 462,
+ "model": "ACE-Step 1.5 turbo (MIT)",
+ "credit": "Music generated with ACE-Step 1.5 (MIT License)"
+}
