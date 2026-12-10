@@ -52,6 +52,10 @@ if J.get("mode") == "svc":   # SANATÇI SES RENGİ (GPU): ACE-Step şarkısı �
     try:
         SV = W + "/seed-vc"
         if not os.path.isdir(SV): subprocess.run(["git", "clone", "-q", "--depth", "1", "https://github.com/Plachtaa/seed-vc", SV], check=True)
+        bg = SV + "/modules/bigvgan/bigvgan.py"   # yeni huggingface_hub: proxies/resume_download artık verilmiyor → varsayılan ver, iletme
+        if os.path.exists(bg):
+            t = open(bg).read().replace("proxies: Optional[Dict],", "proxies: Optional[Dict] = None,").replace("resume_download: bool,", "resume_download: bool = False,")
+            t = t.replace("proxies=proxies,", "").replace("resume_download=resume_download,", ""); open(bg, "w").write(t)
         subprocess.run([sys.executable, "-m", "pip", "install", "-q", "demucs", "munch", "einops", "descript-audio-codec", "pydub", "hydra-core", "voxcpm", "soundfile", "librosa"], check=False)
         L_({"adim": "kurulum", "sn": round(time.time() - t0)})
         import soundfile as sf, torch
