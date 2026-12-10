@@ -1,0 +1,18 @@
+{
+ "name": "tolun-plak-b",
+ "lang": "tr",
+ "tracks": [
+  {
+   "id": "gv_acimadi_mi_b",
+   "title": "Acımadı mı (eski plak)",
+   "bpm": 72,
+   "keyscale": "E phrygian",
+   "caption": "1970s Turkish arabesk fantasy ballad, vintage analog vinyl recording, emotional female mezzo-soprano with heartbroken sobbing throat ornaments and long dramatic melismas, wide old-school vibrato, hüzzam and hicaz makam feel, lush Yeşilçam-era string orchestra with sweeping violins, bağlama and kanun answers, darbuka and def, warm tape saturation, plate reverb, vocals upfront, clear Turkish diction",
+   "lyrics": "[Intro]\n\n[Verse 1]\nBir mektup geldi bu sabah, adı yok, pulu yok\nzarfın içinde bir resim, ardında tek söz yok\nyıllardır beklediğim kapı bugün çalındı\naçtım ki rüzgâr imiş, kalbim yine kandı\n\n[Pre-Chorus]\nAğlama gözlerim ağlama\no gelmez artık bu yollara\n\n[Chorus]\nAcımadı mı, acımadı mı\nbeni bu hâlde bırakırken\nacımadı mı, acımadı mı\ngözyaşımı kimse silmezken\nof of, yandı yüreğim\nof of, söndü dileğim\n\n[Verse 2]\nPencereye bir mum koydum, sabaha dek yandı\nben de onunla eridim, bir külüm kaldı\ngelen geçen sorar beni, yüzüm sararmış\nsöyleyin ona söyleyin, bir garip kalmış\n\n[Chorus]\nAcımadı mı, acımadı mı\nbeni bu hâlde bırakırken\nacımadı mı, acımadı mı\ngözyaşımı kimse silmezken\nof of, yandı yüreğim\nof of, söndü dileğim\n\n[Bridge]\nYeter dedim, yeter artık\nbu kader beni yordu\nbir gün değil, bin gün oldu\nkimse hâlimi sormadı\n\n[Chorus]\nAcımadı mı, acımadı mı\nbeni bu hâlde bırakırken\nacımadı mı, acımadı mı\ngözyaşımı kimse silmezken\n\n[Outro]",
+   "duration": 180,
+   "steps": 24,
+   "lang": "tr",
+   "seed": 612
+  }
+ ]
+}
