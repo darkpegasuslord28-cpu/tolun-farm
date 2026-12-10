@@ -1,0 +1,517 @@
+{
+ "name": "tolun-klip-kare1",
+ "t2i_model": "SG161222/RealVisXL_V5.0",
+ "ip_adapter": true,
+ "items": [
+  {
+   "id": "katip_k1",
+   "model": "t2i",
+   "size": [
+    832,
+    1216
+   ],
+   "cands": 2,
+   "seed": 5100,
+   "steps": 30,
+   "cfg": 5.0,
+   "ref": "i2v/tolun-kimlik-gpu1/katip_aday.png",
+   "ip_scale": 0.5,
+   "action": "a man wearing a full face mask made of old brass typewriter keys and type letters riveted together",
+   "prompt": "a man wearing a full face mask made of old brass typewriter keys and type letters riveted together, dark eye holes, letters A-Z embossed, the face is completely hidden behind the mask, long dark charcoal wool coat, loose white shirt, ink-stained fingers, old letters in his pocket, sitting at an old wooden desk at night writing a letter under a single brass lamp, typewriter beside him, cinematic wide shot, color palette of charcoal black, sepia paper, ink blue, dramatic side light from a single desk lamp, warm amber, cinematic film still, anamorphic, 35mm film, realistic photo, high detail, moody",
+   "negative": "bare face, visible human face, mouth, eyes without mask, different mask, cartoon, anime, childish, text, watermark, logo, extra limbs, deformed hands, text, watermark"
+  },
+  {
+   "id": "katip_k2",
+   "model": "t2i",
+   "size": [
+    832,
+    1216
+   ],
+   "cands": 2,
+   "seed": 5137,
+   "steps": 30,
+   "cfg": 5.0,
+   "ref": "i2v/tolun-kimlik-gpu1/katip_aday.png",
+   "ip_scale": 0.5,
+   "action": "a man wearing a full face mask made of old brass typewriter keys and type letters riveted together",
+   "prompt": "a man wearing a full face mask made of old brass typewriter keys and type letters riveted together, dark eye holes, letters A-Z embossed, the face is completely hidden behind the mask, long dark charcoal wool coat, loose white shirt, ink-stained fingers, old letters in his pocket, close-up of his hands pressing typewriter keys, ink-stained fingers, the masked face in soft focus behind, color palette of charcoal black, sepia paper, ink blue, dramatic side light from a single desk lamp, warm amber, cinematic film still, anamorphic, 35mm film, realistic photo, high detail, moody",
+   "negative": "bare face, visible human face, mouth, eyes without mask, different mask, cartoon, anime, childish, text, watermark, logo, extra limbs, deformed hands, text, watermark"
+  },
+  {
+   "id": "katip_k3",
+   "model": "t2i",
+   "size": [
+    832,
+    1216
+   ],
+   "cands": 2,
+   "seed": 5174,
+   "steps": 30,
+   "cfg": 5.0,
+   "ref": "i2v/tolun-kimlik-gpu1/katip_aday.png",
+   "ip_scale": 0.5,
+   "action": "a man wearing a full face mask made of old brass typewriter keys and type letters riveted together",
+   "prompt": "a man wearing a full face mask made of old brass typewriter keys and type letters riveted together, dark eye holes, letters A-Z embossed, the face is completely hidden behind the mask, long dark charcoal wool coat, loose white shirt, ink-stained fingers, old letters in his pocket, standing by a rain-streaked window at night holding an unsent envelope, city lights blurred outside, color palette of charcoal black, sepia paper, ink blue, dramatic side light from a single desk lamp, warm amber, cinematic film still, anamorphic, 35mm film, realistic photo, high detail, moody",
+   "negative": "bare face, visible human face, mouth, eyes without mask, different mask, cartoon, anime, childish, text, watermark, logo, extra limbs, deformed hands, text, watermark"
+  },
+  {
+   "id": "katip_k4",
+   "model": "t2i",
+   "size": [
+    832,
+    1216
+   ],
+   "cands": 2,
+   "seed": 5211,
+   "steps": 30,
+   "cfg": 5.0,
+   "ref": "i2v/tolun-kimlik-gpu1/katip_aday.png",
+   "ip_scale": 0.5,
+   "action": "a man wearing a full face mask made of old brass typewriter keys and type letters riveted together",
+   "prompt": "a man wearing a full face mask made of old brass typewriter keys and type letters riveted together, dark eye holes, letters A-Z embossed, the face is completely hidden behind the mask, long dark charcoal wool coat, loose white shirt, ink-stained fingers, old letters in his pocket, opening a wooden drawer overflowing with hundreds of unsent letters, warm lamp light, dust in the air, color palette of charcoal black, sepia paper, ink blue, dramatic side light from a single desk lamp, warm amber, cinematic film still, anamorphic, 35mm film, realistic photo, high detail, moody",
+   "negative": "bare face, visible human face, mouth, eyes without mask, different mask, cartoon, anime, childish, text, watermark, logo, extra limbs, deformed hands, text, watermark"
+  },
+  {
+   "id": "katip_k5",
+   "model": "t2i",
+   "size": [
+    832,
+    1216
+   ],
+   "cands": 2,
+   "seed": 5248,
+   "steps": 30,
+   "cfg": 5.0,
+   "ref": "i2v/tolun-kimlik-gpu1/katip_aday.png",
+   "ip_scale": 0.5,
+   "action": "a man wearing a full face mask made of old brass typewriter keys and type letters riveted together",
+   "prompt": "a man wearing a full face mask made of old brass typewriter keys and type letters riveted together, dark eye holes, letters A-Z embossed, the face is completely hidden behind the mask, long dark charcoal wool coat, loose white shirt, ink-stained fingers, old letters in his pocket, standing alone in front of a post office at night under a street lamp, envelope in hand, hesitating, color palette of charcoal black, sepia paper, ink blue, dramatic side light from a single desk lamp, warm amber, cinematic film still, anamorphic, 35mm film, realistic photo, high detail, moody",
+   "negative": "bare face, visible human face, mouth, eyes without mask, different mask, cartoon, anime, childish, text, watermark, logo, extra limbs, deformed hands, text, watermark"
+  },
+  {
+   "id": "katip_k6",
+   "model": "t2i",
+   "size": [
+    832,
+    1216
+   ],
+   "cands": 2,
+   "seed": 5285,
+   "steps": 30,
+   "cfg": 5.0,
+   "ref": "i2v/tolun-kimlik-gpu1/katip_aday.png",
+   "ip_scale": 0.5,
+   "action": "a man wearing a full face mask made of old brass typewriter keys and type letters riveted together",
+   "prompt": "a man wearing a full face mask made of old brass typewriter keys and type letters riveted together, dark eye holes, letters A-Z embossed, the face is completely hidden behind the mask, long dark charcoal wool coat, loose white shirt, ink-stained fingers, old letters in his pocket, on an empty theatre stage, spotlight from above, paper letters falling slowly around him like snow, color palette of charcoal black, sepia paper, ink blue, dramatic side light from a single desk lamp, warm amber, cinematic film still, anamorphic, 35mm film, realistic photo, high detail, moody",
+   "negative": "bare face, visible human face, mouth, eyes without mask, different mask, cartoon, anime, childish, text, watermark, logo, extra limbs, deformed hands, text, watermark"
+  },
+  {
+   "id": "guvercin_k1",
+   "model": "t2i",
+   "size": [
+    832,
+    1216
+   ],
+   "cands": 2,
+   "seed": 5100,
+   "steps": 30,
+   "cfg": 5.0,
+   "ref": "i2v/tolun-kimlik-gpu1/guvercin_aday.png",
+   "ip_scale": 0.5,
+   "action": "a woman wearing a white porcelain dove mask covering the whole face",
+   "prompt": "a woman wearing a white porcelain dove mask covering the whole face, small closed beak at the nose, fine gold hairline cracks, painted feather pattern at the temples, the face is completely hidden behind the mask, flowing white tulle gown, soft feather shawl, white gloves, sitting by a tall open window of a seaside house at dusk, white curtains blowing, waiting, wide cinematic shot, color palette of porcelain white, warm gold, pale blue, warm golden backlight, soft haze, cinematic film still, anamorphic, 35mm film, realistic photo, high detail, moody",
+   "negative": "bare face, visible human face, mouth, eyes without mask, different mask, cartoon, anime, childish, text, watermark, logo, extra limbs, deformed hands, text, watermark"
+  },
+  {
+   "id": "guvercin_k2",
+   "model": "t2i",
+   "size": [
+    832,
+    1216
+   ],
+   "cands": 2,
+   "seed": 5137,
+   "steps": 30,
+   "cfg": 5.0,
+   "ref": "i2v/tolun-kimlik-gpu1/guvercin_aday.png",
+   "ip_scale": 0.5,
+   "action": "a woman wearing a white porcelain dove mask covering the whole face",
+   "prompt": "a woman wearing a white porcelain dove mask covering the whole face, small closed beak at the nose, fine gold hairline cracks, painted feather pattern at the temples, the face is completely hidden behind the mask, flowing white tulle gown, soft feather shawl, white gloves, close-up of her porcelain dove mask lit by golden sunset light, a white feather drifting past, color palette of porcelain white, warm gold, pale blue, warm golden backlight, soft haze, cinematic film still, anamorphic, 35mm film, realistic photo, high detail, moody",
+   "negative": "bare face, visible human face, mouth, eyes without mask, different mask, cartoon, anime, childish, text, watermark, logo, extra limbs, deformed hands, text, watermark"
+  },
+  {
+   "id": "guvercin_k3",
+   "model": "t2i",
+   "size": [
+    832,
+    1216
+   ],
+   "cands": 2,
+   "seed": 5174,
+   "steps": 30,
+   "cfg": 5.0,
+   "ref": "i2v/tolun-kimlik-gpu1/guvercin_aday.png",
+   "ip_scale": 0.5,
+   "action": "a woman wearing a white porcelain dove mask covering the whole face",
+   "prompt": "a woman wearing a white porcelain dove mask covering the whole face, small closed beak at the nose, fine gold hairline cracks, painted feather pattern at the temples, the face is completely hidden behind the mask, flowing white tulle gown, soft feather shawl, white gloves, standing on a windy cliff above a grey sea, white gown and feathers flowing in the wind, seagulls, color palette of porcelain white, warm gold, pale blue, warm golden backlight, soft haze, cinematic film still, anamorphic, 35mm film, realistic photo, high detail, moody",
+   "negative": "bare face, visible human face, mouth, eyes without mask, different mask, cartoon, anime, childish, text, watermark, logo, extra limbs, deformed hands, text, watermark"
+  },
+  {
+   "id": "guvercin_k4",
+   "model": "t2i",
+   "size": [
+    832,
+    1216
+   ],
+   "cands": 2,
+   "seed": 5211,
+   "steps": 30,
+   "cfg": 5.0,
+   "ref": "i2v/tolun-kimlik-gpu1/guvercin_aday.png",
+   "ip_scale": 0.5,
+   "action": "a woman wearing a white porcelain dove mask covering the whole face",
+   "prompt": "a woman wearing a white porcelain dove mask covering the whole face, small closed beak at the nose, fine gold hairline cracks, painted feather pattern at the temples, the face is completely hidden behind the mask, flowing white tulle gown, soft feather shawl, white gloves, holding an empty envelope against her chest in a dim room, soft window light, color palette of porcelain white, warm gold, pale blue, warm golden backlight, soft haze, cinematic film still, anamorphic, 35mm film, realistic photo, high detail, moody",
+   "negative": "bare face, visible human face, mouth, eyes without mask, different mask, cartoon, anime, childish, text, watermark, logo, extra limbs, deformed hands, text, watermark"
+  },
+  {
+   "id": "guvercin_k5",
+   "model": "t2i",
+   "size": [
+    832,
+    1216
+   ],
+   "cands": 2,
+   "seed": 5248,
+   "steps": 30,
+   "cfg": 5.0,
+   "ref": "i2v/tolun-kimlik-gpu1/guvercin_aday.png",
+   "ip_scale": 0.5,
+   "action": "a woman wearing a white porcelain dove mask covering the whole face",
+   "prompt": "a woman wearing a white porcelain dove mask covering the whole face, small closed beak at the nose, fine gold hairline cracks, painted feather pattern at the temples, the face is completely hidden behind the mask, flowing white tulle gown, soft feather shawl, white gloves, white doves flying out of the window around her at golden hour, she raises her arms, color palette of porcelain white, warm gold, pale blue, warm golden backlight, soft haze, cinematic film still, anamorphic, 35mm film, realistic photo, high detail, moody",
+   "negative": "bare face, visible human face, mouth, eyes without mask, different mask, cartoon, anime, childish, text, watermark, logo, extra limbs, deformed hands, text, watermark"
+  },
+  {
+   "id": "guvercin_k6",
+   "model": "t2i",
+   "size": [
+    832,
+    1216
+   ],
+   "cands": 2,
+   "seed": 5285,
+   "steps": 30,
+   "cfg": 5.0,
+   "ref": "i2v/tolun-kimlik-gpu1/guvercin_aday.png",
+   "ip_scale": 0.5,
+   "action": "a woman wearing a white porcelain dove mask covering the whole face",
+   "prompt": "a woman wearing a white porcelain dove mask covering the whole face, small closed beak at the nose, fine gold hairline cracks, painted feather pattern at the temples, the face is completely hidden behind the mask, flowing white tulle gown, soft feather shawl, white gloves, on an empty theatre stage, white wings spread, soft backlight and haze, color palette of porcelain white, warm gold, pale blue, warm golden backlight, soft haze, cinematic film still, anamorphic, 35mm film, realistic photo, high detail, moody",
+   "negative": "bare face, visible human face, mouth, eyes without mask, different mask, cartoon, anime, childish, text, watermark, logo, extra limbs, deformed hands, text, watermark"
+  },
+  {
+   "id": "golge_k1",
+   "model": "t2i",
+   "size": [
+    832,
+    1216
+   ],
+   "cands": 2,
+   "seed": 5100,
+   "steps": 30,
+   "cfg": 5.0,
+   "ref": "i2v/tolun-kimlik-gpu2/golge_aday.png",
+   "ip_scale": 0.5,
+   "action": "a man wearing a black mirror mask",
+   "prompt": "a man wearing a black mirror mask, smooth glossy black glass reflecting city lights, no visible features, the face is completely hidden behind the mask, long black hooded coat, hood always up, standing alone at a rainy bus stop at night in a big city, streetlights reflecting on wet asphalt, wide cinematic shot, color palette of black, wet asphalt grey, sodium orange, street lamp light, rain reflections, cinematic film still, anamorphic, 35mm film, realistic photo, high detail, moody",
+   "negative": "bare face, visible human face, mouth, eyes without mask, different mask, cartoon, anime, childish, text, watermark, logo, extra limbs, deformed hands, text, watermark"
+  },
+  {
+   "id": "golge_k2",
+   "model": "t2i",
+   "size": [
+    832,
+    1216
+   ],
+   "cands": 2,
+   "seed": 5137,
+   "steps": 30,
+   "cfg": 5.0,
+   "ref": "i2v/tolun-kimlik-gpu2/golge_aday.png",
+   "ip_scale": 0.5,
+   "action": "a man wearing a black mirror mask",
+   "prompt": "a man wearing a black mirror mask, smooth glossy black glass reflecting city lights, no visible features, the face is completely hidden behind the mask, long black hooded coat, hood always up, sitting at the back of an empty night bus, city lights streaking past the window, color palette of black, wet asphalt grey, sodium orange, street lamp light, rain reflections, cinematic film still, anamorphic, 35mm film, realistic photo, high detail, moody",
+   "negative": "bare face, visible human face, mouth, eyes without mask, different mask, cartoon, anime, childish, text, watermark, logo, extra limbs, deformed hands, text, watermark"
+  },
+  {
+   "id": "golge_k3",
+   "model": "t2i",
+   "size": [
+    832,
+    1216
+   ],
+   "cands": 2,
+   "seed": 5174,
+   "steps": 30,
+   "cfg": 5.0,
+   "ref": "i2v/tolun-kimlik-gpu2/golge_aday.png",
+   "ip_scale": 0.5,
+   "action": "a man wearing a black mirror mask",
+   "prompt": "a man wearing a black mirror mask, smooth glossy black glass reflecting city lights, no visible features, the face is completely hidden behind the mask, long black hooded coat, hood always up, walking through a crowded street where everyone else is a motion blur and he is sharp and still, color palette of black, wet asphalt grey, sodium orange, street lamp light, rain reflections, cinematic film still, anamorphic, 35mm film, realistic photo, high detail, moody",
+   "negative": "bare face, visible human face, mouth, eyes without mask, different mask, cartoon, anime, childish, text, watermark, logo, extra limbs, deformed hands, text, watermark"
+  },
+  {
+   "id": "golge_k4",
+   "model": "t2i",
+   "size": [
+    832,
+    1216
+   ],
+   "cands": 2,
+   "seed": 5211,
+   "steps": 30,
+   "cfg": 5.0,
+   "ref": "i2v/tolun-kimlik-gpu2/golge_aday.png",
+   "ip_scale": 0.5,
+   "action": "a man wearing a black mirror mask",
+   "prompt": "a man wearing a black mirror mask, smooth glossy black glass reflecting city lights, no visible features, the face is completely hidden behind the mask, long black hooded coat, hood always up, standing under a single flickering street lamp in heavy rain, hood up, color palette of black, wet asphalt grey, sodium orange, street lamp light, rain reflections, cinematic film still, anamorphic, 35mm film, realistic photo, high detail, moody",
+   "negative": "bare face, visible human face, mouth, eyes without mask, different mask, cartoon, anime, childish, text, watermark, logo, extra limbs, deformed hands, text, watermark"
+  },
+  {
+   "id": "golge_k5",
+   "model": "t2i",
+   "size": [
+    832,
+    1216
+   ],
+   "cands": 2,
+   "seed": 5248,
+   "steps": 30,
+   "cfg": 5.0,
+   "ref": "i2v/tolun-kimlik-gpu2/golge_aday.png",
+   "ip_scale": 0.5,
+   "action": "a man wearing a black mirror mask",
+   "prompt": "a man wearing a black mirror mask, smooth glossy black glass reflecting city lights, no visible features, the face is completely hidden behind the mask, long black hooded coat, hood always up, on a rooftop at night overlooking the city lights, rain, his back to the camera, color palette of black, wet asphalt grey, sodium orange, street lamp light, rain reflections, cinematic film still, anamorphic, 35mm film, realistic photo, high detail, moody",
+   "negative": "bare face, visible human face, mouth, eyes without mask, different mask, cartoon, anime, childish, text, watermark, logo, extra limbs, deformed hands, text, watermark"
+  },
+  {
+   "id": "golge_k6",
+   "model": "t2i",
+   "size": [
+    832,
+    1216
+   ],
+   "cands": 2,
+   "seed": 5285,
+   "steps": 30,
+   "cfg": 5.0,
+   "ref": "i2v/tolun-kimlik-gpu2/golge_aday.png",
+   "ip_scale": 0.5,
+   "action": "a man wearing a black mirror mask",
+   "prompt": "a man wearing a black mirror mask, smooth glossy black glass reflecting city lights, no visible features, the face is completely hidden behind the mask, long black hooded coat, hood always up, on an empty theatre stage, a single cold spotlight, rain falling on stage, color palette of black, wet asphalt grey, sodium orange, street lamp light, rain reflections, cinematic film still, anamorphic, 35mm film, realistic photo, high detail, moody",
+   "negative": "bare face, visible human face, mouth, eyes without mask, different mask, cartoon, anime, childish, text, watermark, logo, extra limbs, deformed hands, text, watermark"
+  },
+  {
+   "id": "kirmizi_k1",
+   "model": "t2i",
+   "size": [
+    832,
+    1216
+   ],
+   "cands": 2,
+   "seed": 5100,
+   "steps": 30,
+   "cfg": 5.0,
+   "ref": "i2v/tolun-kimlik-gpu2/kirmizi_aday.png",
+   "ip_scale": 0.5,
+   "action": "a woman wearing a cracked red porcelain mask covering the full face",
+   "prompt": "a woman wearing a cracked red porcelain mask covering the full face, deep crack lines across, glossy crimson, the face is completely hidden behind the mask, black leather jacket over a red dress, standing in a room full of shattered mirrors, harsh red light, reflections everywhere, wide cinematic shot, color palette of crimson red, black, broken glass silver, hard red stage light, shattered mirror reflections, cinematic film still, anamorphic, 35mm film, realistic photo, high detail, moody",
+   "negative": "bare face, visible human face, mouth, eyes without mask, different mask, cartoon, anime, childish, text, watermark, logo, extra limbs, deformed hands, text, watermark"
+  },
+  {
+   "id": "kirmizi_k2",
+   "model": "t2i",
+   "size": [
+    832,
+    1216
+   ],
+   "cands": 2,
+   "seed": 5137,
+   "steps": 30,
+   "cfg": 5.0,
+   "ref": "i2v/tolun-kimlik-gpu2/kirmizi_aday.png",
+   "ip_scale": 0.5,
+   "action": "a woman wearing a cracked red porcelain mask covering the full face",
+   "prompt": "a woman wearing a cracked red porcelain mask covering the full face, deep crack lines across, glossy crimson, the face is completely hidden behind the mask, black leather jacket over a red dress, close-up of her cracked red porcelain mask reflected in a broken mirror shard, color palette of crimson red, black, broken glass silver, hard red stage light, shattered mirror reflections, cinematic film still, anamorphic, 35mm film, realistic photo, high detail, moody",
+   "negative": "bare face, visible human face, mouth, eyes without mask, different mask, cartoon, anime, childish, text, watermark, logo, extra limbs, deformed hands, text, watermark"
+  },
+  {
+   "id": "kirmizi_k3",
+   "model": "t2i",
+   "size": [
+    832,
+    1216
+   ],
+   "cands": 2,
+   "seed": 5174,
+   "steps": 30,
+   "cfg": 5.0,
+   "ref": "i2v/tolun-kimlik-gpu2/kirmizi_aday.png",
+   "ip_scale": 0.5,
+   "action": "a woman wearing a cracked red porcelain mask covering the full face",
+   "prompt": "a woman wearing a cracked red porcelain mask covering the full face, deep crack lines across, glossy crimson, the face is completely hidden behind the mask, black leather jacket over a red dress, sitting on the floor among mirror fragments, holding one shard up to the light, color palette of crimson red, black, broken glass silver, hard red stage light, shattered mirror reflections, cinematic film still, anamorphic, 35mm film, realistic photo, high detail, moody",
+   "negative": "bare face, visible human face, mouth, eyes without mask, different mask, cartoon, anime, childish, text, watermark, logo, extra limbs, deformed hands, text, watermark"
+  },
+  {
+   "id": "kirmizi_k4",
+   "model": "t2i",
+   "size": [
+    832,
+    1216
+   ],
+   "cands": 2,
+   "seed": 5211,
+   "steps": 30,
+   "cfg": 5.0,
+   "ref": "i2v/tolun-kimlik-gpu2/kirmizi_aday.png",
+   "ip_scale": 0.5,
+   "action": "a woman wearing a cracked red porcelain mask covering the full face",
+   "prompt": "a woman wearing a cracked red porcelain mask covering the full face, deep crack lines across, glossy crimson, the face is completely hidden behind the mask, black leather jacket over a red dress, lighting a match in a dark room, the flame reflected in many broken mirrors, color palette of crimson red, black, broken glass silver, hard red stage light, shattered mirror reflections, cinematic film still, anamorphic, 35mm film, realistic photo, high detail, moody",
+   "negative": "bare face, visible human face, mouth, eyes without mask, different mask, cartoon, anime, childish, text, watermark, logo, extra limbs, deformed hands, text, watermark"
+  },
+  {
+   "id": "kirmizi_k5",
+   "model": "t2i",
+   "size": [
+    832,
+    1216
+   ],
+   "cands": 2,
+   "seed": 5248,
+   "steps": 30,
+   "cfg": 5.0,
+   "ref": "i2v/tolun-kimlik-gpu2/kirmizi_aday.png",
+   "ip_scale": 0.5,
+   "action": "a woman wearing a cracked red porcelain mask covering the full face",
+   "prompt": "a woman wearing a cracked red porcelain mask covering the full face, deep crack lines across, glossy crimson, the face is completely hidden behind the mask, black leather jacket over a red dress, walking out of a burning red-lit corridor toward the camera, determined, color palette of crimson red, black, broken glass silver, hard red stage light, shattered mirror reflections, cinematic film still, anamorphic, 35mm film, realistic photo, high detail, moody",
+   "negative": "bare face, visible human face, mouth, eyes without mask, different mask, cartoon, anime, childish, text, watermark, logo, extra limbs, deformed hands, text, watermark"
+  },
+  {
+   "id": "kirmizi_k6",
+   "model": "t2i",
+   "size": [
+    832,
+    1216
+   ],
+   "cands": 2,
+   "seed": 5285,
+   "steps": 30,
+   "cfg": 5.0,
+   "ref": "i2v/tolun-kimlik-gpu2/kirmizi_aday.png",
+   "ip_scale": 0.5,
+   "action": "a woman wearing a cracked red porcelain mask covering the full face",
+   "prompt": "a woman wearing a cracked red porcelain mask covering the full face, deep crack lines across, glossy crimson, the face is completely hidden behind the mask, black leather jacket over a red dress, on an empty theatre stage, red spotlight, mirror shards floating in the air, color palette of crimson red, black, broken glass silver, hard red stage light, shattered mirror reflections, cinematic film still, anamorphic, 35mm film, realistic photo, high detail, moody",
+   "negative": "bare face, visible human face, mouth, eyes without mask, different mask, cartoon, anime, childish, text, watermark, logo, extra limbs, deformed hands, text, watermark"
+  },
+  {
+   "id": "mihenk_k1",
+   "model": "t2i",
+   "size": [
+    832,
+    1216
+   ],
+   "cands": 2,
+   "seed": 5100,
+   "steps": 30,
+   "cfg": 5.0,
+   "ref": "i2v/tolun-kimlik-gpu2/mihenk_aday.png",
+   "ip_scale": 0.5,
+   "action": "a man wearing a silver crescent moon metal mask",
+   "prompt": "a man wearing a silver crescent moon metal mask, polished hammered silver, covering forehead to mouth, the face is completely hidden behind the mask, dark burgundy velvet jacket, old prayer beads in hand, standing on a dark seashore at night, waves crashing, holding a small silver ring up to the moonlight, wide cinematic shot, color palette of silver, burgundy, night blue, cold moonlight, cinematic film still, anamorphic, 35mm film, realistic photo, high detail, moody",
+   "negative": "bare face, visible human face, mouth, eyes without mask, different mask, cartoon, anime, childish, text, watermark, logo, extra limbs, deformed hands, text, watermark"
+  },
+  {
+   "id": "mihenk_k2",
+   "model": "t2i",
+   "size": [
+    832,
+    1216
+   ],
+   "cands": 2,
+   "seed": 5137,
+   "steps": 30,
+   "cfg": 5.0,
+   "ref": "i2v/tolun-kimlik-gpu2/mihenk_aday.png",
+   "ip_scale": 0.5,
+   "action": "a man wearing a silver crescent moon metal mask",
+   "prompt": "a man wearing a silver crescent moon metal mask, polished hammered silver, covering forehead to mouth, the face is completely hidden behind the mask, dark burgundy velvet jacket, old prayer beads in hand, sitting at a kitchen table with two coffee cups, one untouched and cold, dim warm light, color palette of silver, burgundy, night blue, cold moonlight, cinematic film still, anamorphic, 35mm film, realistic photo, high detail, moody",
+   "negative": "bare face, visible human face, mouth, eyes without mask, different mask, cartoon, anime, childish, text, watermark, logo, extra limbs, deformed hands, text, watermark"
+  },
+  {
+   "id": "mihenk_k3",
+   "model": "t2i",
+   "size": [
+    832,
+    1216
+   ],
+   "cands": 2,
+   "seed": 5174,
+   "steps": 30,
+   "cfg": 5.0,
+   "ref": "i2v/tolun-kimlik-gpu2/mihenk_aday.png",
+   "ip_scale": 0.5,
+   "action": "a man wearing a silver crescent moon metal mask",
+   "prompt": "a man wearing a silver crescent moon metal mask, polished hammered silver, covering forehead to mouth, the face is completely hidden behind the mask, dark burgundy velvet jacket, old prayer beads in hand, standing on an old stone bridge over dark water at night, about to throw the ring, color palette of silver, burgundy, night blue, cold moonlight, cinematic film still, anamorphic, 35mm film, realistic photo, high detail, moody",
+   "negative": "bare face, visible human face, mouth, eyes without mask, different mask, cartoon, anime, childish, text, watermark, logo, extra limbs, deformed hands, text, watermark"
+  },
+  {
+   "id": "mihenk_k4",
+   "model": "t2i",
+   "size": [
+    832,
+    1216
+   ],
+   "cands": 2,
+   "seed": 5211,
+   "steps": 30,
+   "cfg": 5.0,
+   "ref": "i2v/tolun-kimlik-gpu2/mihenk_aday.png",
+   "ip_scale": 0.5,
+   "action": "a man wearing a silver crescent moon metal mask",
+   "prompt": "a man wearing a silver crescent moon metal mask, polished hammered silver, covering forehead to mouth, the face is completely hidden behind the mask, dark burgundy velvet jacket, old prayer beads in hand, close-up of the silver ring in his open palm, moonlight, waves blurred behind, color palette of silver, burgundy, night blue, cold moonlight, cinematic film still, anamorphic, 35mm film, realistic photo, high detail, moody",
+   "negative": "bare face, visible human face, mouth, eyes without mask, different mask, cartoon, anime, childish, text, watermark, logo, extra limbs, deformed hands, text, watermark"
+  },
+  {
+   "id": "mihenk_k5",
+   "model": "t2i",
+   "size": [
+    832,
+    1216
+   ],
+   "cands": 2,
+   "seed": 5248,
+   "steps": 30,
+   "cfg": 5.0,
+   "ref": "i2v/tolun-kimlik-gpu2/mihenk_aday.png",
+   "ip_scale": 0.5,
+   "action": "a man wearing a silver crescent moon metal mask",
+   "prompt": "a man wearing a silver crescent moon metal mask, polished hammered silver, covering forehead to mouth, the face is completely hidden behind the mask, dark burgundy velvet jacket, old prayer beads in hand, walking alone along the shore at dawn, the ring washed back at his feet by a wave, color palette of silver, burgundy, night blue, cold moonlight, cinematic film still, anamorphic, 35mm film, realistic photo, high detail, moody",
+   "negative": "bare face, visible human face, mouth, eyes without mask, different mask, cartoon, anime, childish, text, watermark, logo, extra limbs, deformed hands, text, watermark"
+  },
+  {
+   "id": "mihenk_k6",
+   "model": "t2i",
+   "size": [
+    832,
+    1216
+   ],
+   "cands": 2,
+   "seed": 5285,
+   "steps": 30,
+   "cfg": 5.0,
+   "ref": "i2v/tolun-kimlik-gpu2/mihenk_aday.png",
+   "ip_scale": 0.5,
+   "action": "a man wearing a silver crescent moon metal mask",
+   "prompt": "a man wearing a silver crescent moon metal mask, polished hammered silver, covering forehead to mouth, the face is completely hidden behind the mask, dark burgundy velvet jacket, old prayer beads in hand, on an empty theatre stage, silver moonlight spotlight, a crescent moon behind, color palette of silver, burgundy, night blue, cold moonlight, cinematic film still, anamorphic, 35mm film, realistic photo, high detail, moody",
+   "negative": "bare face, visible human face, mouth, eyes without mask, different mask, cartoon, anime, childish, text, watermark, logo, extra limbs, deformed hands, text, watermark"
+  }
+ ]
+}
