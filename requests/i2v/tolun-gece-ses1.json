@@ -1,0 +1,472 @@
+{
+ "name": "tolun-gece-ses1",
+ "mode": "voxcpm",
+ "tts_model": "openbmb/VoxCPM2",
+ "lang": "tr",
+ "takes": 2,
+ "steps": 16,
+ "voices": {
+  "katip": {
+   "ref_url": "https://raw.githubusercontent.com/darkpegasuslord28-cpu/tolun-farm/i2v-cache/i2v/tolun-sesrengi1/ref_katip.wav"
+  },
+  "guvercin": {
+   "ref_url": "https://raw.githubusercontent.com/darkpegasuslord28-cpu/tolun-farm/i2v-cache/i2v/tolun-sesrengi1/ref_guvercin.wav"
+  },
+  "bozkir": {
+   "ref_url": "https://raw.githubusercontent.com/darkpegasuslord28-cpu/tolun-farm/i2v-cache/i2v/tolun-sesrengi1/ref_bozkir.wav"
+  },
+  "kul": {
+   "ref_url": "https://raw.githubusercontent.com/darkpegasuslord28-cpu/tolun-farm/i2v-cache/i2v/tolun-sesrengi1/ref_kul.wav"
+  },
+  "golge": {
+   "design": "male, very deep calm controlled bass voice, cold and distant, quiet, slow",
+   "cfg": 2.0
+  },
+  "kirmizi": {
+   "design": "woman in her late twenties, strong slightly raspy voice, proud, intense, fast",
+   "cfg": 2.0
+  },
+  "mihenk": {
+   "design": "middle aged man, deep warm burning voice, sorrowful, slow, heavy-hearted, Istanbul street accent",
+   "cfg": 2.0
+  },
+  "sureyya": {
+   "design": "elegant woman in her thirties, clear resonant theatrical voice, dramatic diva, precise diction",
+   "cfg": 2.0
+  },
+  "pasaj": {
+   "design": "young man in his twenties, slightly raspy energetic rock voice, rebellious, casual",
+   "cfg": 2.0
+  },
+  "lal": {
+   "design": "young woman, low soft smoky voice, very calm, quiet and intimate, few words",
+   "cfg": 2.0
+  },
+  "kivrak": {
+   "design": "young energetic man, bright fast cheerful voice, playful, Black Sea style lively rhythm",
+   "cfg": 2.0
+  },
+  "efehan": {
+   "design": "strong man in his forties, deep proud resonant voice, slow, heroic and dignified",
+   "cfg": 2.0
+  },
+  "neyzade": {
+   "design": "calm man, soft airy gentle voice, serene, meditative, whispering warmth",
+   "cfg": 2.0
+  },
+  "murekkep": {
+   "design": "man in his thirties, dry soft conversational voice, shy poet, slightly fragile",
+   "cfg": 2.0
+  },
+  "nova": {
+   "design": "cheerful young woman, bright bubbly energetic voice, excited pop star",
+   "cfg": 2.0
+  },
+  "frekans": {
+   "design": "young man, smooth warm confident voice, charming pop singer, relaxed",
+   "cfg": 2.0
+  }
+ },
+ "lines": [
+  {
+   "id": "g_katip_giris",
+   "voice": "katip",
+   "text": "Adım KÂTİP. Yıllardır her gece bir mektup yazdım, hiçbirini göndermedim. Bu gece ilk kez yüksek sesle okuyacağım."
+  },
+  {
+   "id": "g_katip_cevap",
+   "voice": "katip",
+   "text": "Adını söylemem. Ama bu salonda bir yerde, bir zarfı açmamış biri varsa… bu şarkı onun."
+  },
+  {
+   "id": "g_katip_gecti",
+   "voice": "katip",
+   "text": "Bir mektup daha yazılacak demek. Teşekkür ederim."
+  },
+  {
+   "id": "g_katip_elendi",
+   "voice": "katip",
+   "text": "Gönderilmemiş bir mektup daha. Alışkınım. Beni dinlediğiniz için sağ olun."
+  },
+  {
+   "id": "g_katip_sampiyon",
+   "voice": "katip",
+   "text": "Yıllarca yazdım, kimse okumadı. Bu gece hepiniz okudunuz. Bu şarkı artık sizin."
+  },
+  {
+   "id": "g_golge_giris",
+   "voice": "golge",
+   "text": "Ben GÖLGE. Bu şehrin her sokağında yürüdüm, kimse başını çevirmedi. Bu gece çevirecek."
+  },
+  {
+   "id": "g_golge_cevap",
+   "voice": "golge",
+   "text": "Işık beni göstermez Muhafız. Sadece arkamda daha büyük bir gölge bırakır."
+  },
+  {
+   "id": "g_golge_gecti",
+   "voice": "golge",
+   "text": "Gece uzadı. Ben de."
+  },
+  {
+   "id": "g_golge_elendi",
+   "voice": "golge",
+   "text": "Gölgeler kaybolmaz. Sadece ışık değişince yer değiştirir. Görüşürüz."
+  },
+  {
+   "id": "g_golge_sampiyon",
+   "voice": "golge",
+   "text": "Bu şehir ilk kez adımı söyledi. Hepinize… sessizce teşekkür ederim."
+  },
+  {
+   "id": "g_guvercin_giris",
+   "voice": "guvercin",
+   "text": "Ben GÜVERCİN. Yıllardır bir pencerenin önünde bekliyorum. Bu gece pencereyi açıp şarkı söyleyeceğim."
+  },
+  {
+   "id": "g_guvercin_cevap",
+   "voice": "guvercin",
+   "text": "O zaman şarkım ona gider. Kuşlar yolu benden iyi bilir."
+  },
+  {
+   "id": "g_guvercin_gecti",
+   "voice": "guvercin",
+   "text": "Kanadım hâlâ kırık ama uçuyorum. Sağ olun."
+  },
+  {
+   "id": "g_guvercin_elendi",
+   "voice": "guvercin",
+   "text": "Pencere açık kalsın. Belki bir gün yine konarım."
+  },
+  {
+   "id": "g_guvercin_sampiyon",
+   "voice": "guvercin",
+   "text": "Beklemek boşa değilmiş. Bu gece hepiniz geldiniz. Teşekkür ederim."
+  },
+  {
+   "id": "g_sureyya_giris",
+   "voice": "sureyya",
+   "text": "Benim adım SÜREYYA. Boş salonlarda bile şarkımı bitirdim. Bu gece salon dolu."
+  },
+  {
+   "id": "g_sureyya_cevap",
+   "voice": "sureyya",
+   "text": "Perde kapanabilir Muhafız. Ama son nota havada kalır. Ben o notayım."
+  },
+  {
+   "id": "g_sureyya_gecti",
+   "voice": "sureyya",
+   "text": "Bir perde daha. Alkışınız sahnemdir."
+  },
+  {
+   "id": "g_sureyya_elendi",
+   "voice": "sureyya",
+   "text": "Perde indi. Ama son nota hâlâ havada. Teşekkürler."
+  },
+  {
+   "id": "g_sureyya_sampiyon",
+   "voice": "sureyya",
+   "text": "Bir ömür bu alkışı bekledim. Bu gece benim değil, hepinizin gecesi."
+  },
+  {
+   "id": "g_mihenk_giris",
+   "voice": "mihenk",
+   "text": "Ben MİHENK. Kalbim bir taş gibi; kim dokunursa gerçeği gösterir. Bu gece bana dokunun."
+  },
+  {
+   "id": "g_mihenk_cevap",
+   "voice": "mihenk",
+   "text": "Yoruyor. Ama yanmayan ses ısıtmaz, ağabey."
+  },
+  {
+   "id": "g_mihenk_gecti",
+   "voice": "mihenk",
+   "text": "Yandık ama söndürmediniz. Eyvallah."
+  },
+  {
+   "id": "g_mihenk_elendi",
+   "voice": "mihenk",
+   "text": "Gönül kırılır, ses kırılmaz. Eyvallah hepinize."
+  },
+  {
+   "id": "g_mihenk_sampiyon",
+   "voice": "mihenk",
+   "text": "Bu yük artık tek başıma değil. Hepinize binlerce teşekkür."
+  },
+  {
+   "id": "g_bozkir_giris",
+   "voice": "bozkir",
+   "text": "Ben BOZKIR. Köyümden çıktım, bir türlü dönemedim. Türkülerim yol üstünde kaldı."
+  },
+  {
+   "id": "g_bozkir_cevap",
+   "voice": "bozkir",
+   "text": "Anasının sesini, toprağın kokusunu… bir de kimsenin seni aceleye getirmediği akşamları."
+  },
+  {
+   "id": "g_bozkir_gecti",
+   "voice": "bozkir",
+   "text": "Yol uzun, yürek dolu. Sağ olasınız."
+  },
+  {
+   "id": "g_bozkir_elendi",
+   "voice": "bozkir",
+   "text": "Bozkırın rüzgârı beni yine alır götürür. Hakkınızı helal edin."
+  },
+  {
+   "id": "g_bozkir_sampiyon",
+   "voice": "bozkir",
+   "text": "Bu türkü sılama ulaşsın. Hepinize gönülden sağ olun."
+  },
+  {
+   "id": "g_kirmizi_giris",
+   "voice": "kirmizi",
+   "text": "Ben KIRMIZI. Kırık aynaları topladım, her parçasında başka bir ben gördüm. Bu gece hepsi şarkı söyleyecek."
+  },
+  {
+   "id": "g_kirmizi_cevap",
+   "voice": "kirmizi",
+   "text": "Öfke değil bu Muhafız. Yıllarca sustuğum her şeyin sesi."
+  },
+  {
+   "id": "g_kirmizi_gecti",
+   "voice": "kirmizi",
+   "text": "Yandım ama küllenmedim. Devam!"
+  },
+  {
+   "id": "g_kirmizi_elendi",
+   "voice": "kirmizi",
+   "text": "Söndüremezsiniz, sadece ara verdim. Teşekkürler."
+  },
+  {
+   "id": "g_kirmizi_sampiyon",
+   "voice": "kirmizi",
+   "text": "Kırık aynalar bu gece tek parça oldu. Hepinize teşekkür ederim."
+  },
+  {
+   "id": "g_pasaj_giris",
+   "voice": "pasaj",
+   "text": "Ben PASAJ. Kapanmış bir pasajda, eski kasetlerle büyüdüm. Bu gece kaseti ters çevirip baştan çalacağım."
+  },
+  {
+   "id": "g_pasaj_cevap",
+   "voice": "pasaj",
+   "text": "İkisi de. Ama bu gece ikisini de geri getireceğiz."
+  },
+  {
+   "id": "g_pasaj_gecti",
+   "voice": "pasaj",
+   "text": "Bant kopmadı! Sesi açın."
+  },
+  {
+   "id": "g_pasaj_elendi",
+   "voice": "pasaj",
+   "text": "Kaset bitti, ama B yüzü hâlâ duruyor. Görüşürüz."
+  },
+  {
+   "id": "g_pasaj_sampiyon",
+   "voice": "pasaj",
+   "text": "Bu gece bütün pasaj açıldı. Sesi sonuna kadar açın, teşekkürler!"
+  },
+  {
+   "id": "g_lal_giris",
+   "voice": "lal",
+   "text": "Ben LÂL. Gece otobüslerinde şehri izlerim. Az konuşurum… o yüzden şarkı söylerim."
+  },
+  {
+   "id": "g_lal_cevap",
+   "voice": "lal",
+   "text": "Herkesin sustuğu o bir saniyeyi. En sevdiğim an o."
+  },
+  {
+   "id": "g_lal_gecti",
+   "voice": "lal",
+   "text": "Sessizlik bize yakıştı. Sağ olun."
+  },
+  {
+   "id": "g_lal_elendi",
+   "voice": "lal",
+   "text": "Otobüs durağa geldi. İnme vakti. İyi geceler."
+  },
+  {
+   "id": "g_lal_sampiyon",
+   "voice": "lal",
+   "text": "Söylemesek de anlaşıldı. Hepinize teşekkür ederim."
+  },
+  {
+   "id": "g_kul_giris",
+   "voice": "kul",
+   "text": "Ben KÜL. Her aşkı bir kibrit gibi yaktım, külünü sakladım. Bu gece bir kibrit daha çakacağım."
+  },
+  {
+   "id": "g_kul_cevap",
+   "voice": "kul",
+   "text": "Yanmaktan değil, hiç yanmamaktan korktum."
+  },
+  {
+   "id": "g_kul_gecti",
+   "voice": "kul",
+   "text": "Ateş hâlâ yanıyor. Teşekkürler."
+  },
+  {
+   "id": "g_kul_elendi",
+   "voice": "kul",
+   "text": "Yangın bitti, iz kaldı. Beni hatırlayın."
+  },
+  {
+   "id": "g_kul_sampiyon",
+   "voice": "kul",
+   "text": "Küllerimden bir şarkı doğdu ve siz onu seçtiniz. Teşekkür ederim."
+  },
+  {
+   "id": "g_kivrak_giris",
+   "voice": "kivrak",
+   "text": "Ben KIVRAK! Yaylada büyüdüm, şehre sığamadım. Bu gece salonu horona kaldıracağım."
+  },
+  {
+   "id": "g_kivrak_cevap",
+   "voice": "kivrak",
+   "text": "Dereden, rüzgârdan, bir de kemençeden Muhafız! Durursam düşerim."
+  },
+  {
+   "id": "g_kivrak_gecti",
+   "voice": "kivrak",
+   "text": "Hey hey! Horon devam ediyor!"
+  },
+  {
+   "id": "g_kivrak_elendi",
+   "voice": "kivrak",
+   "text": "Horon bitmez, ara verir! Sağ olun!"
+  },
+  {
+   "id": "g_kivrak_sampiyon",
+   "voice": "kivrak",
+   "text": "El ele, omuz omuza! Bu gece hepimizin! Teşekkürler!"
+  },
+  {
+   "id": "g_efehan_giris",
+   "voice": "efehan",
+   "text": "Ben EFEHAN. Dağdan indim, kimseye boyun eğmedim. Bu sahnede de eğmeyeceğim."
+  },
+  {
+   "id": "g_efehan_cevap",
+   "voice": "efehan",
+   "text": "Dik durarak. Kaybetmek ayıp değil, eğilmek ayıp."
+  },
+  {
+   "id": "g_efehan_gecti",
+   "voice": "efehan",
+   "text": "Zeybek dizi yere vurdu. Yürüyoruz."
+  },
+  {
+   "id": "g_efehan_elendi",
+   "voice": "efehan",
+   "text": "Dik geldim, dik gidiyorum. Hakkınızı helal edin."
+  },
+  {
+   "id": "g_efehan_sampiyon",
+   "voice": "efehan",
+   "text": "Bu toprak bu gece bize sordu, siz cevap verdiniz. Sağ olun."
+  },
+  {
+   "id": "g_neyzade_giris",
+   "voice": "neyzade",
+   "text": "Ben NEYZADE. Bir ney gibi içim boşaldıkça ses buldum. Bu gece nefesimi size bırakıyorum."
+  },
+  {
+   "id": "g_neyzade_cevap",
+   "voice": "neyzade",
+   "text": "Ben yarışmıyorum Muhafız. Sadece nefes alıyorum. Sizin kalbiniz karar verir."
+  },
+  {
+   "id": "g_neyzade_gecti",
+   "voice": "neyzade",
+   "text": "Nefes devam ediyor. Hû."
+  },
+  {
+   "id": "g_neyzade_elendi",
+   "voice": "neyzade",
+   "text": "Kamış kırılmaz, susar. Huzurla kalın."
+  },
+  {
+   "id": "g_neyzade_sampiyon",
+   "voice": "neyzade",
+   "text": "Bu nefes sizindi. Hepinize huzur dilerim."
+  },
+  {
+   "id": "g_murekkep_giris",
+   "voice": "murekkep",
+   "text": "Ben MÜREKKEP. Eski bir defterde kendi hayatımı buldum. Bu gece o defterden bir sayfa okuyacağım."
+  },
+  {
+   "id": "g_murekkep_cevap",
+   "voice": "murekkep",
+   "text": "Bilmiyorum. Ama her sayfada beni anlatıyordu. Belki de bir gün sizin defteriniz olur."
+  },
+  {
+   "id": "g_murekkep_gecti",
+   "voice": "murekkep",
+   "text": "Bir sayfa daha çevrildi. Teşekkürler."
+  },
+  {
+   "id": "g_murekkep_elendi",
+   "voice": "murekkep",
+   "text": "Defter kapanmadı, sadece bu gecenin sayfası bitti."
+  },
+  {
+   "id": "g_murekkep_sampiyon",
+   "voice": "murekkep",
+   "text": "Bu gece defterin en güzel sayfasını siz yazdınız. Teşekkür ederim."
+  },
+  {
+   "id": "g_nova_giris",
+   "voice": "nova",
+   "text": "Biz NOVA! Aynı gece doğmuş dört yıldızız. Işıkları kapatın, biz parlayacağız!"
+  },
+  {
+   "id": "g_nova_cevap",
+   "voice": "nova",
+   "text": "Zor! Ama sahneye çıkınca kalbimiz aynı anda atıyor. O zaman kolay!"
+  },
+  {
+   "id": "g_nova_gecti",
+   "voice": "nova",
+   "text": "Parla parla! Devam ediyoruz!"
+  },
+  {
+   "id": "g_nova_elendi",
+   "voice": "nova",
+   "text": "Yıldızlar sönmez, gündüz olunca görünmez. Görüşürüz!"
+  },
+  {
+   "id": "g_nova_sampiyon",
+   "voice": "nova",
+   "text": "Bu gece gökyüzü bizim! Ve sizin! Hepinize teşekkürler!"
+  },
+  {
+   "id": "g_frekans_giris",
+   "voice": "frekans",
+   "text": "Biz FREKANS. Dört ses, tek dalga. Bu gece hepinizi aynı frekansa çekeceğiz."
+  },
+  {
+   "id": "g_frekans_cevap",
+   "voice": "frekans",
+   "text": "Kolay. Sesimizi duyunca aynı ritimde atan kalbi ararız."
+  },
+  {
+   "id": "g_frekans_gecti",
+   "voice": "frekans",
+   "text": "Sinyal güçlü! Kopmayın!"
+  },
+  {
+   "id": "g_frekans_elendi",
+   "voice": "frekans",
+   "text": "Bağlantı koptu ama dalga sürüyor. Sağ olun."
+  },
+  {
+   "id": "g_frekans_sampiyon",
+   "voice": "frekans",
+   "text": "Bu gece herkes aynı frekanstaydı. Teşekkürler!"
+  }
+ ]
+}
