@@ -1,0 +1,38 @@
+[
+ {
+  "adim": "agirliklar",
+  "sn": 114,
+  "musepose": [
+   "denoising_unet.pth",
+   "motion_module.pth",
+   "pose_guider.pth",
+   "reference_unet.pth"
+  ]
+ },
+ {
+  "id": "katip1",
+  "adim": "poz",
+  "kare": 239,
+  "olcek": 1.483,
+  "sn": 252
+ },
+ {
+  "id": "guvercin1",
+  "adim": "poz",
+  "kare": 239,
+  "olcek": 1.691,
+  "sn": 189
+ },
+ {
+  "adim": "uretim",
+  "ok": true,
+  "dosyalar": [
+   "guvercin1_anim.mp4",
+   "katip1_grid.mp4",
+   "guvercin1_grid.mp4",
+   "katip1_anim.mp4"
+  ],
+  "sn": 1311,
+  "err": ""
+ }
+]
