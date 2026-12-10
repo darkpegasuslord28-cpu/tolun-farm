@@ -1,0 +1,15 @@
+{
+ "id": "ses_nova",
+ "title": "NOVA ses örneği",
+ "bpm": 122,
+ "keyscale": "A minor",
+ "caption": "Turkish girl group dance-pop, bright layered female vocal group, lead soprano with mezzo and contralto harmonies, call and response vocals, short ad-libs, big unison chorus, punchy synth bass, electronic drums, dance percussion, modern Istanbul Turkish diction, vocals upfront",
+ "lyrics": "[Intro]\n\n[Verse]\nIşıklar söndü, kalp atışı tavan\nsahneye çıktık, durmak yasak\nherkes bize baksın bu gece\nbir yıldız doğdu, adı Nova\n\n[Chorus]\nNo-no-Nova, parla parla\nel ele ver, havaya kaldır\nNo-no-Nova, parla parla\nbu gece gökyüzü bizim\n\n[Outro]",
+ "duration": 75,
+ "steps": 24,
+ "lang": "tr",
+ "seed": 513,
+ "gen_seconds": 452,
+ "model": "ACE-Step 1.5 turbo (MIT)",
+ "credit": "Music generated with ACE-Step 1.5 (MIT License)"
+}
