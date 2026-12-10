@@ -1,0 +1,29 @@
+{
+ "name": "lib-20261210-nightcity",
+ "tracks": [
+  {
+   "id": "nightcity_20261210_0",
+   "caption": "night city lofi, mellow electric piano, soft bass, rain, chill, instrumental",
+   "duration": 60,
+   "bpm": 82,
+   "keyscale": "D minor",
+   "seed": 7399600
+  },
+  {
+   "id": "nightcity_20261210_1",
+   "caption": "night city lofi, mellow electric piano, soft bass, rain, chill, instrumental",
+   "duration": 60,
+   "bpm": 82,
+   "keyscale": "D minor",
+   "seed": 7399601
+  },
+  {
+   "id": "nightcity_20261210_2",
+   "caption": "night city lofi, mellow electric piano, soft bass, rain, chill, instrumental",
+   "duration": 60,
+   "bpm": 82,
+   "keyscale": "D minor",
+   "seed": 7399602
+  }
+ ]
+}
