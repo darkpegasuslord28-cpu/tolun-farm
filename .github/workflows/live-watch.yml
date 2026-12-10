@@ -1,0 +1,32 @@
+name: STATION 09 yayın bekçisi
+# Makine ortada düşerse "Röle" adımı çalışmaz ve zincir kopar (9 Aralık 2026: ~12 saat). Bekçi bunu yakalar.
+# Yalnız HİÇ koşan/bekleyen yayın yoksa VE son koşu 'failure/timed_out' ise başlatır; elle iptal edilene (cancelled) dokunmaz.
+on:
+  schedule: [{ cron: "7,22,37,52 * * * *" }]
+  workflow_dispatch: {}
+permissions: { actions: write, contents: write }
+concurrency: { group: live-watch, cancel-in-progress: false }
+jobs:
+  watch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    env: { GH_TOKEN: "${{ github.token }}", R: "${{ github.repository }}" }
+    steps:
+      - uses: actions/checkout@v4
+      - name: Röle zinciri
+        run: |
+          J=$(gh api "repos/$R/actions/workflows/live.yml/runs?per_page=10")
+          ACT=$(echo "$J" | jq '[.workflow_runs[]|select(.status!="completed")]|length')
+          LAST=$(echo "$J" | jq -r '.workflow_runs[0].conclusion')
+          echo "aktif=$ACT son=$LAST"
+          if [ "$ACT" = "0" ] && { [ "$LAST" = "failure" ] || [ "$LAST" = "timed_out" ]; }; then
+            echo "::warning::zincir kopmuş, yeniden başlatılıyor"; gh workflow run live.yml -R "$R" -f hours=5.5 -f relay=true
+          fi
+      - name: İzleyici kaydı (live-stats dalı)
+        continue-on-error: true
+        run: |
+          L=$(python3 live/operator/ytchat.py --probe); echo "$L"
+          U="https://x-access-token:$GH_TOKEN@github.com/$R.git"; rm -rf /tmp/s && mkdir /tmp/s && cd /tmp/s && git init -q -b live-stats && git config user.name bot && git config user.email actions@users.noreply.github.com
+          git fetch -q --depth 1 "$U" live-stats && git checkout -q FETCH_HEAD -- viewers.jsonl || true
+          echo "$L" | head -1 | jq -c --arg t "$(date -u +%FT%TZ)" '{t:$t}+.' >> viewers.jsonl; tail -n 3000 viewers.jsonl > v && mv v viewers.jsonl
+          git add -A && git commit -qm "viewers" && git push -q -f "$U" live-stats
