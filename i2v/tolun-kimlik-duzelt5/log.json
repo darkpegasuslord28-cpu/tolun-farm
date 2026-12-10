@@ -1,0 +1,57 @@
+[
+ {
+  "id": "kivrak_aday",
+  "model": "t2i",
+  "ok": true,
+  "sec": 147,
+  "clip": [
+   21.062,
+   23.766,
+   24.359
+  ]
+ },
+ {
+  "id": "neyzade_aday",
+  "model": "t2i",
+  "ok": true,
+  "sec": 95,
+  "clip": [
+   19.672,
+   21.578,
+   22.031
+  ]
+ },
+ {
+  "id": "lal_aday",
+  "model": "t2i",
+  "ok": true,
+  "sec": 96,
+  "clip": [
+   24.156,
+   25.031,
+   18.766
+  ]
+ },
+ {
+  "id": "nova_aday",
+  "model": "t2i",
+  "ok": true,
+  "sec": 97,
+  "clip": [
+   30.609,
+   30.078,
+   28.688
+  ]
+ },
+ {
+  "id": "frekans_aday",
+  "model": "t2i",
+  "ok": true,
+  "sec": 96,
+  "clip": [
+   30.281,
+   30.031,
+   30.641
+  ]
+ }
+]
