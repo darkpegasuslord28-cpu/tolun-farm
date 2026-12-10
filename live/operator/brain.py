@@ -12,7 +12,7 @@ CHANNEL = "https://www.youtube.com/channel/UC5s6BZe3oIGd1iFXx8A5ASQ/live"
 MODEL = os.environ.get("OP_MODEL", "/tmp/opm/qwen.gguf"); KOK = os.environ.get("OP_KOKORO", "/tmp/opm")
 SPOOL = "/tmp/opspool"; os.makedirs(SPOOL, exist_ok=True)
 BAD = re.compile(r"(n[i1]gg|f[a@]gg|retard|rape|kill yourself|kys|suicide|self.?harm|hitler|nazi|porn|sex|nude|cp\b|terror|bomb|shoot|murder|pedo|whore|slut|cunt|fuck|shit|bitch)", re.I)
-UNSAFE_TOPIC = re.compile(r"(war|kill|attack|bomb|massacre|died|death|dead|shoot|earthquake|crash|terror|genocide|election|president|minister|party|riot|execut|assassin|invasion|hostage|famine|epidemic|pandemic|murder|disaster|explosion|sank|flood)", re.I)
+UNSAFE_TOPIC = re.compile(r"(war|battle|army|troops|coup|revolution|kill|attack|bomb|massacre|died|death|dead|shoot|earthquake|crash|terror|genocide|election|president|minister|party|riot|execut|assassin|invasion|hostage|famine|epidemic|pandemic|murder|disaster|explosion|sank|flood)", re.I)
 
 SYSTEM = ("You are THE OPERATOR, the tired night-shift operator of STATION 09, a 24/7 analog horror live broadcast. "
           "You sit in a dark booth watching island security cameras and the strange S09 NETWORK channel. "
@@ -88,7 +88,7 @@ def speak(text, tag, voice=None, speed=0.92, fx="normal"):
     tmp = f"{SPOOL}/.{tag}.wav"; sf.write(tmp, samples, sr)
     out = f"{SPOOL}/{int(time.time()*1000)}_{tag}.wav"
     f = BITS["fx"].get(fx, ""); chain = (f + "," if f else "") + "highpass=f=150,lowpass=f=6000,acompressor=threshold=0.2:ratio=3,volume=1.6"
-    os.system(f"ffmpeg -v error -y -i {tmp} -af \"{chain}\" -ar 44100 -ac 2 {out}.tmp.wav && mv {out}.tmp.wav {out}; rm -f {tmp}")
+    os.system(f"ffmpeg -v error -y -i {tmp} -af \"{chain}\" -ar 44100 -ac 2 {tmp}.out.wav && mv {tmp}.out.wav {out}; rm -f {tmp}")   # yarım dosya noktayla başlar: mixer kapmasın
     log("SAY", tag, fx, text)
 
 # ---------- "bizden biri olmaya çalışan ama bizden olmayan": gece ilerledikçe bozulma ----------
@@ -118,6 +118,20 @@ GLITCH = [
  "I remember having a face. It was a nice one. I think.",
  "Help. Help me. Help me count the lamps. That's all. Just the lamps."]
 LAST = {"t": ""}
+# ---------- tekrar freni: son cümlelere benzeyen ve klişe benzetmeler elenir; boş odada hep somut bir şeyden söz eder ----------
+RECENT = []
+CLICHE = re.compile(r"(?i)(night.?s?( shifts?)?( is| are|'s)? (just )?(like|a|the) (a )?(ghost|shadow|moon|cycle|lonel|same)|stars? (twinkle|blink|are out)|silent vigil|imagination running|as usual, i suppose)")
+def words(t): return {w for w in re.findall(r"[a-z']+", t.lower()) if len(w) > 3}
+def fresh(t):
+    w = words(t)
+    if CLICHE.search(t) or any(len(w & r) >= 0.5 * max(1, min(len(w), len(r))) for r in RECENT): return False
+    RECENT.append(w); del RECENT[:-25]; return True
+SUBJECTS = ["the seventh cup on the break room table, which is warm again", "the second chair that camera seven does not have", "the key card of Tomas Ilves, used tonight from the inside",
+ "Mara Hale, whose voice is still counting lamps on lamp row", "Doctor Ada Voss, who checked your pulse and wrote down two numbers", "operator OBS-184, who retired in 1979 and logged in tonight",
+ "how long the corridor is tonight compared to yesterday", "a button on the desk with no label that you press anyway", "the telephone that rings once and is always for someone else",
+ "practicing a handshake with the desk lamp", "a birthday card in the drawer, signed by you, addressed to you", "your shoes, which were facing the other way this morning",
+ "the correct number of times a person blinks in a minute", "a sandwich you made, because people do that", "the window, and who keeps wiping it from the outside",
+ "a shift report that was finished before you started writing it", "which of your hands is the older one", "the coffee machine, and what it said"]
 MEMP = "/tmp/opmem.json"
 try: MEM = json.load(open(MEMP))
 except Exception: MEM = {"viewers": {}}
@@ -155,13 +169,15 @@ Q = queue.Queue(); SEEN = {}
 def chat_reader():
     while True:
         try:
-            from chat_downloader import ChatDownloader
-            for m in ChatDownloader().get_chat(CHANNEL, timeout=None, max_attempts=3):
-                name = re.sub(r"[^\w ]", "", (m.get("author") or {}).get("name", "someone"))[:20].strip() or "someone"
-                msg = (m.get("message") or "").strip()[:200]
+            sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); import ytchat
+            i = ytchat.info(); log("live", json.dumps(i, ensure_ascii=False))
+            if not i["id"]: raise RuntimeError("kanalda açık yayın yok")
+            for who, m in ytchat.messages(i["id"]):
+                name = re.sub(r"[^\w ]", "", who)[:20].strip() or "someone"
+                msg = m.strip()[:200]
                 if msg: Q.put((time.time(), name, msg))
         except Exception as e: log("chat", e)
-        time.sleep(15)
+        time.sleep(60)
 
 def safe_msg(msg):
     return not BAD.search(msg) and len(msg) >= 2 and not re.search(r"https?://|www\.|\.com", msg)
@@ -184,6 +200,8 @@ def main():
             else: u = f"Viewer {n} says in chat: \"{m}\". It is {hr} in New York. On screen: {screen()}. Answer them by name."
             t0 = time.time(); t = think(u) or f"I see you, {n or 'nobody'}."; dt = time.time() - t0
             speak(t, f"self{i}"); log(f"think {dt:.1f}s")
+        for s in random.sample(SUBJECTS, 8):
+            t = think(f"Nobody is chatting. It is 02 AM in New York. In one or two short sentences, calmly mention {s}. Be concrete. No similes."); log("KONU", s[:40], "->", t, "| taze" if t and fresh(t) else "| elendi")
         if WORLD: speak(think(f"Nobody is in the chat. Mention this calmly in your own dry way: {WORLD[0]}") or "Nothing new in the world. Good.", "world")
         return
     threading.Thread(target=chat_reader, daemon=True).start()
@@ -235,8 +253,9 @@ def main():
             r = random.random()
             if r < 0.25 and WORLD: u = f"Nobody is chatting. Out of nowhere, tell the viewers this fact in one short plain sentence (name the year and the thing), then add one dry, odd remark: {WORLD.pop()}"
             elif r < 0.6: u = f"Nobody is chatting. It is {hr} in New York. On screen right now: {screen()}. Comment on it briefly, deadpan."
-            else: u = f"Nobody is chatting. It is {hr} in New York. Make one lonely, dry, slightly unsettling remark about the night shift."
+            else: u = f"Nobody is chatting. It is {hr} in New York. In one or two short sentences, calmly mention {random.choice(SUBJECTS)}. Be concrete. No similes."
             t = think(u)
+            if t and not fresh(t): t = think(u.replace("Be concrete.", "Be very concrete and plain.")); t = t if t and fresh(t) else None
             if t: speak(t, "idle")
             last_talk = time.time()
 

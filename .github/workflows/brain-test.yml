@@ -8,7 +8,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - uses: actions/cache@v4
-        with: { path: ~/.cache/opm, key: opm-v1 }
+        with: { path: ~/.cache/opm, key: opm-v2 }
       - run: sudo apt-get -qq update >/dev/null && sudo apt-get -qq install -y ffmpeg espeak-ng >/dev/null
       - run: bash live/operator/setup.sh
       - run: |
