@@ -46,6 +46,83 @@ if J.get("jobs"):   # TEK OTURUM, ÇOK İŞ: alt işler sırayla (ya da "paralle
         if ng == 1: running[-1].wait()
     for p in running: p.wait()
     sys.exit(0)
+if J.get("mode") == "musepose":   # KARAKTER HAREKETİ (GPU): MusePose (TMElyralab) — stok videodaki insan hareketi → onaylı karakter görseli. Poz: rtmlib (DWPose, onnx)
+    OUT = OUT_ROOT; os.makedirs(OUT, exist_ok=True); log = []; W = "/kaggle/working"; MP = W + "/MusePose"; t0 = time.time()
+    def L_(d): log.append(d); json.dump(log, open(f"{OUT}/log.json", "w"), indent=1, ensure_ascii=False); print(d, flush=True)
+    try:
+        if not os.path.isdir(MP): subprocess.run(["git", "clone", "-q", "--depth", "1", "https://github.com/TMElyralab/MusePose", MP], check=True)
+        subprocess.run([sys.executable, "-m", "pip", "install", "-q", "diffusers==0.27.2", "transformers==4.38.2", "huggingface_hub==0.25.2", "accelerate==0.29.3",
+                        "omegaconf", "einops", "av", "decord", "imageio[ffmpeg]", "rtmlib", "onnxruntime-gpu", "opencv-python-headless"], check=False)
+        from huggingface_hub import snapshot_download, hf_hub_download
+        PW = MP + "/pretrained_weights"; os.makedirs(PW + "/MusePose", exist_ok=True)
+        d = snapshot_download("TMElyralab/MusePose", allow_patterns=["*.pth"], local_dir=W + "/hf_musepose")
+        for root, _, fs in os.walk(d):
+            for f in fs:
+                if f in ("denoising_unet.pth", "motion_module.pth", "pose_guider.pth", "reference_unet.pth"): shutil.copy(os.path.join(root, f), f"{PW}/MusePose/{f}")
+        snapshot_download("lambdalabs/sd-image-variations-diffusers", allow_patterns=["unet/*", "image_encoder/*", "model_index.json"], local_dir=PW + "/sd-image-variations-diffusers")
+        if not os.path.exists(PW + "/image_encoder"): shutil.copytree(PW + "/sd-image-variations-diffusers/image_encoder", PW + "/image_encoder")
+        snapshot_download("stabilityai/sd-vae-ft-mse", local_dir=PW + "/sd-vae-ft-mse")
+        L_({"adim": "agirliklar", "sn": round(time.time() - t0), "musepose": sorted(os.listdir(PW + "/MusePose"))})
+        import numpy as np, cv2
+        from rtmlib import Wholebody, draw_skeleton
+        wb = Wholebody(mode="performance", backend="onnxruntime", device="cuda", to_openpose=True)
+        def kp(img):
+            k, s = wb(img); i = int(np.argmax([(ss[:18] > 0.3).sum() for ss in s])) if len(k) else 0
+            return (k[i:i + 1], s[i:i + 1]) if len(k) else (None, None)
+        def body_box(k, s):   # gövde noktalarının (0–17) kutusu
+            m = s[0][:18] > 0.3; p = k[0][:18][m]; return p.min(0), p.max(0)
+        cases = {}
+        for it in J["items"]:
+            tid = it["id"]; ti = time.time()
+            try:
+                rp = f"{W}/{tid}_ref.png"; vp = f"{W}/{tid}_drive.mp4"
+                urllib.request.urlretrieve(it["ref"] if it["ref"].startswith("http") else "https://raw.githubusercontent.com/darkpegasuslord28-cpu/tolun-farm/i2v-cache/" + it["ref"], rp)
+                if not os.path.exists(vp): urllib.request.urlretrieve(it["drive"], vp)
+                ref = cv2.imread(rp); RH, RW = ref.shape[:2]
+                rk, rs = kp(ref); assert rk is not None, "referansta insan bulunamadı"
+                r0, r1 = body_box(rk, rs)
+                cap = cv2.VideoCapture(vp); fps = cap.get(cv2.CAP_PROP_FPS) or 25
+                cap.set(cv2.CAP_PROP_POS_MSEC, 1000 * it.get("start", 0)); frames = []
+                while len(frames) < int(fps * it.get("dur", 4)):
+                    ok, fr = cap.read()
+                    if not ok: break
+                    frames.append(fr)
+                assert frames, "sürücü videodan kare okunamadı"
+                dk, ds = kp(frames[0]); assert dk is not None, "sürücü videoda insan yok"
+                d0, d1 = body_box(dk, ds)
+                sc = float((r1 - r0)[1] / max(1.0, (d1 - d0)[1]))   # boy oranı
+                off = ((r0 + r1) / 2) - ((d0 + d1) / 2) * sc
+                pp = f"{W}/{tid}_kps.mp4"; vw = cv2.VideoWriter(pp, cv2.VideoWriter_fourcc(*"mp4v"), fps, (RW, RH))
+                last = (dk, ds)
+                for fr in frames:
+                    k, s = kp(fr)
+                    if k is None: k, s = last
+                    last = (k, s); k2 = k.copy(); k2[..., :2] = k2[..., :2] * sc + off
+                    canvas = np.zeros((RH, RW, 3), np.uint8)
+                    vw.write(draw_skeleton(canvas, k2, s, openpose_skeleton=True, kpt_thr=0.3))
+                vw.release()
+                cases[rp] = [pp]; L_({"id": tid, "adim": "poz", "kare": len(frames), "olcek": round(sc, 3), "sn": round(time.time() - ti)})
+            except Exception as e:
+                L_({"id": tid, "ok": False, "adim": "poz", "err": repr(e)[:400]})
+        if cases:
+            import yaml
+            cfg = yaml.safe_load(open(MP + "/configs/test_stage_2.yaml")); cfg["test_cases"] = cases
+            yaml.safe_dump(cfg, open(MP + "/configs/tolun.yaml", "w"), allow_unicode=True)
+            w, h = J.get("size", [384, 576])
+            r = subprocess.run([sys.executable, "test_stage_2.py", "--config", "./configs/tolun.yaml", "-W", str(w), "-H", str(h), "-L", str(J.get("L", 96)),
+                                "-S", str(J.get("S", 32)), "--steps", str(J.get("steps", 20)), "--skip", str(J.get("skip", 1)), "--cfg", str(J.get("cfg", 3.5))],
+                               cwd=MP, capture_output=True, text=True)
+            print(r.stdout[-3000:], r.stderr[-3000:], flush=True)
+            got = []
+            for root, _, fs in os.walk(MP + "/output"):
+                for f in fs:
+                    if f.endswith(".mp4"):
+                        tid = os.path.basename(f).split("_ref")[0]; kind = "grid" if f.count("_") > 6 else "anim"
+                        dst = f"{OUT}/{tid}_{kind}.mp4"; shutil.copy(os.path.join(root, f), dst); got.append(os.path.basename(dst))
+            L_({"adim": "uretim", "ok": r.returncode == 0 and bool(got), "dosyalar": got, "sn": round(time.time() - t0), "err": r.stderr[-600:] if r.returncode else ""})
+    except Exception as e:
+        L_({"ok": False, "adim": "kurulum", "err": repr(e)[:600]})
+    sys.exit(0)
 if J.get("mode") == "sfx":   # GERÇEKÇİ EFEKT/ORTAM SESİ (GPU): AudioLDM2 (cvssp, açık) — metinden ses
     OUT = OUT_ROOT; os.makedirs(OUT, exist_ok=True); log = []
     subprocess.run([sys.executable, "-m", "pip", "install", "-q", "diffusers==0.31.0", "transformers==4.46.3", "scipy"], check=False)
