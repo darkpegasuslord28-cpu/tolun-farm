@@ -1,0 +1,65 @@
+[
+ {
+  "adim": "kurulum",
+  "sn": 44
+ },
+ {
+  "tamam": "at_katip_20261210_1a__katip",
+  "sn": 176
+ },
+ {
+  "puan_hata": "TypeError(\"open() got an unexpected keyword argument 'metadata_errors'\")"
+ },
+ {
+  "tamam": "at_katip_20261210_1b__katip",
+  "sn": 125
+ },
+ {
+  "puan_hata": "TypeError(\"open() got an unexpected keyword argument 'metadata_errors'\")"
+ },
+ {
+  "tamam": "at_katip_20261210_2a__katip",
+  "sn": 118
+ },
+ {
+  "puan_hata": "TypeError(\"open() got an unexpected keyword argument 'metadata_errors'\")"
+ },
+ {
+  "tamam": "at_katip_20261210_2b__katip",
+  "sn": 118
+ },
+ {
+  "puan_hata": "TypeError(\"open() got an unexpected keyword argument 'metadata_errors'\")"
+ },
+ {
+  "tamam": "at_guvercin_20261210_1a__guvercin",
+  "sn": 105
+ },
+ {
+  "puan_hata": "TypeError(\"open() got an unexpected keyword argument 'metadata_errors'\")"
+ },
+ {
+  "tamam": "at_guvercin_20261210_1b__guvercin",
+  "sn": 105
+ },
+ {
+  "puan_hata": "TypeError(\"open() got an unexpected keyword argument 'metadata_errors'\")"
+ },
+ {
+  "tamam": "at_guvercin_20261210_2a__guvercin",
+  "sn": 105
+ },
+ {
+  "puan_hata": "TypeError(\"open() got an unexpected keyword argument 'metadata_errors'\")"
+ },
+ {
+  "tamam": "at_guvercin_20261210_2b__guvercin",
+  "sn": 105
+ },
+ {
+  "puan_hata": "TypeError(\"open() got an unexpected keyword argument 'metadata_errors'\")"
+ },
+ {
+  "bitti": 1057
+ }
+]
