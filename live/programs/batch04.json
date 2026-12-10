@@ -1,0 +1,355 @@
+{
+ "voices": {
+  "anchor": {
+   "ref": "piper:en_US-ryan-high",
+   "pitch": 0,
+   "exag": 0.45,
+   "cfg": 0.4
+  },
+  "cheer": {
+   "ref": "piper:en_US-joe-medium",
+   "pitch": 2,
+   "exag": 0.8,
+   "cfg": 0.5
+  },
+  "calm": {
+   "ref": "piper:en_GB-alan-medium",
+   "pitch": -1,
+   "exag": 0.3,
+   "cfg": 0.3
+  },
+  "system": {
+   "ref": "piper:en_US-lessac-medium",
+   "pitch": -1,
+   "exag": 0.2,
+   "cfg": 0.3
+  },
+  "deep": {
+   "ref": "piper:en_US-ryan-high",
+   "pitch": -5,
+   "exag": 0.35,
+   "cfg": 0.3
+  },
+  "caller": {
+   "ref": "piper:en_US-lessac-medium",
+   "pitch": -2,
+   "exag": 0.25,
+   "cfg": 0.3
+  },
+  "host": {
+   "ref": "piper:en_US-lessac-medium",
+   "pitch": 2,
+   "exag": 0.75,
+   "cfg": 0.5
+  }
+ },
+ "programs": [
+  {
+   "id": "log-cam7",
+   "style": "bulletin",
+   "brand": "CAMERA LOG REVIEW",
+   "segs": [
+    "cam:room3d/cam07_base.mp4",
+    "cam:room3d/cam07_sitting.mp4"
+   ],
+   "music": "night",
+   "cards": [
+    "CAM 07  2.40 AM  EMPTY",
+    "CAM 07  2.41 AM  OCCUPIED",
+    "DOOR  NOT OPENED"
+   ],
+   "hook": "The door never opened. The chair is not empty anymore.",
+   "lines": [
+    [
+     "calm",
+     "Camera log review. Camera seven."
+    ],
+    [
+     "calm",
+     "At two forty, the observer room is empty."
+    ],
+    [
+     "calm",
+     "At two forty one, the chair is occupied. The door was not opened."
+    ],
+    [
+     "calm",
+     "Whoever it is, they did not come in. They were already there."
+    ]
+   ]
+  },
+  {
+   "id": "log-cam8",
+   "style": "bulletin",
+   "brand": "CAMERA LOG REVIEW",
+   "segs": [
+    "cam:room3d/cam08_base.mp4",
+    "cam:room3d/cam08_figure.mp4"
+   ],
+   "music": "dread",
+   "cards": [
+    "CAM 08  CORRIDOR",
+    "LENGTH  9 METERS",
+    "DISTANCE TO FIGURE  14"
+   ],
+   "hook": "The corridor is nine meters long. He is standing at fourteen.",
+   "lines": [
+    [
+     "calm",
+     "Camera log review. Camera eight."
+    ],
+    [
+     "calm",
+     "The station corridor is nine meters long. It ends at a wall."
+    ],
+    [
+     "calm",
+     "The figure in this recording is standing fourteen meters away."
+    ],
+    [
+     "calm",
+     "Maintenance has been asked to measure the corridor again. Maintenance has not come back."
+    ]
+   ]
+  },
+  {
+   "id": "mpd-07",
+   "style": "missing",
+   "brand": "MISSING PERSONS DESK",
+   "segs": [
+    "photo:portraits/mara_hale.png",
+    "clip:park"
+   ],
+   "music": "night",
+   "cards": [
+    "FILE 09-021",
+    "MARA HALE",
+    "LAST COUNT  16"
+   ],
+   "hook": "Mara Hale is still counting. We can hear the numbers.",
+   "lines": [
+    [
+     "calm",
+     "Update to file zero nine, zero two one. Mara Hale."
+    ],
+    [
+     "calm",
+     "Miss Hale was last seen counting the lamps on lamp row."
+    ],
+    [
+     "calm",
+     "Microphones on lamp row still record a voice, every night. Last night it reached sixteen."
+    ],
+    [
+     "calm",
+     "Tonight it stopped counting lamps. It has started on windows."
+    ]
+   ]
+  },
+  {
+   "id": "mpd-08",
+   "style": "missing",
+   "brand": "MISSING PERSONS DESK",
+   "segs": [
+    "photo:portraits/tomas_ilves.png",
+    "cam:room3d/back_door.mp4",
+    "cam:room3d/back_door_open.mp4"
+   ],
+   "music": "night",
+   "cards": [
+    "FILE 09-027",
+    "TOMAS ILVES",
+    "KEY CARD  USED TONIGHT"
+   ],
+   "hook": "His key card still opens the door. From the inside.",
+   "lines": [
+    [
+     "calm",
+     "Update to file zero nine, zero two seven. Tomas Ilves."
+    ],
+    [
+     "calm",
+     "His key card was used again tonight, at the observer room door."
+    ],
+    [
+     "calm",
+     "The card reader is on the outside. The card was used from the inside."
+    ],
+    [
+     "calm",
+     "If you hear the lock, please remain facing the monitors."
+    ]
+   ]
+  },
+  {
+   "id": "voss-01",
+   "style": "psa",
+   "brand": "NIGHT SHIFT HEALTH CHECK",
+   "segs": [
+    "photo:portraits/ada_voss.png",
+    "cam:room3d/cam07_two.mp4"
+   ],
+   "music": "night",
+   "cards": [
+    "WITH DR. ADA VOSS",
+    "BREATHE IN",
+    "WHO BREATHED OUT"
+   ],
+   "hook": "Hold your breath. Is the room still breathing?",
+   "lines": [
+    [
+     "caller",
+     "Good evening. This is Doctor Voss, with your night shift health check."
+    ],
+    [
+     "caller",
+     "Breathe in. Now hold it, and listen to the room."
+    ],
+    [
+     "caller",
+     "If you can still hear breathing, that is normal. It is only the other observer."
+    ],
+    [
+     "caller",
+     "You may breathe out now. Please take turns."
+    ]
+   ]
+  },
+  {
+   "id": "st09-08",
+   "style": "signal",
+   "brand": "SIGNAL TEST 09",
+   "segs": [
+    "bars",
+    "cam:room3d/cam07_dark.mp4"
+   ],
+   "music": "none",
+   "cards": [
+    "VIEWER COUNT TEST",
+    "WATCHING  1",
+    "IN THE ROOM  2"
+   ],
+   "hook": "One person is watching this. Two are in the room.",
+   "lines": [
+    [
+     "system",
+     "Viewer count test. Please remain still."
+    ],
+    [
+     "system",
+     "Persons watching this screen: one."
+    ],
+    [
+     "system",
+     "Persons in the room with this screen: two."
+    ],
+    [
+     "system",
+     "Test complete. The second person has also been thanked."
+    ]
+   ]
+  },
+  {
+   "id": "news-window",
+   "style": "news",
+   "brand": "NIGHTLINE 09",
+   "segs": [
+    "cam:room3d/left_window.mp4",
+    "cam:room3d/left_window_figure.mp4"
+   ],
+   "music": "calm",
+   "cards": [
+    "THIRD FLOOR WINDOW",
+    "NO BALCONY  NO LADDER",
+    "HE WAVED FIRST"
+   ],
+   "hook": "A man knocked on a third floor window. There is no balcony.",
+   "lines": [
+    [
+     "anchor",
+     "Good evening. This is Nightline Nine."
+    ],
+    [
+     "anchor",
+     "Station staff report a man knocking politely at the observer room window."
+    ],
+    [
+     "anchor",
+     "The window is on the third floor. There is no balcony, and no ladder."
+    ],
+    [
+     "anchor",
+     "Staff were advised not to let him in. Staff say he was asking to be let out."
+    ]
+   ]
+  },
+  {
+   "id": "talk-184",
+   "style": "talk",
+   "brand": "THE GOOD NIGHT HOUR",
+   "clips": [
+    "interior",
+    "urban"
+   ],
+   "music": "night",
+   "cards": [
+    "LINE 4  CONNECTED",
+    "CALLER  OBS-184",
+    "RETIRED  1979"
+   ],
+   "hook": "He retired in 1979. He called to ask when his shift ends.",
+   "lines": [
+    [
+     "anchor",
+     "Line four, you're on the air. Who's this?"
+    ],
+    [
+     "deep",
+     "O B S, one eight four. I have a question about my shift."
+    ],
+    [
+     "anchor",
+     "Sir, our records say you retired in nineteen seventy nine."
+    ],
+    [
+     "deep",
+     "Yes. I was wondering when I get to leave."
+    ]
+   ]
+  },
+  {
+   "id": "hh-05",
+   "style": "ad",
+   "brand": "HOME & HARBOR",
+   "clips": [
+    "archive",
+    "archive"
+   ],
+   "music": "calm",
+   "cards": [
+    "THE HARBOR MIRROR",
+    "SHOWS THE WHOLE ROOM",
+    "INCLUDING HIM"
+   ],
+   "hook": "This mirror shows the whole room. Including him.",
+   "lines": [
+    [
+     "cheer",
+     "Is your hallway looking a little empty?"
+    ],
+    [
+     "cheer",
+     "The Harbor mirror shows you the whole room, from corner to corner!"
+    ],
+    [
+     "cheer",
+     "It even shows the gentleman standing in the corner, at no extra cost."
+    ],
+    [
+     "cheer",
+     "Turn the mirror to the wall at night. He prefers to choose when."
+    ]
+   ]
+  }
+ ]
+}

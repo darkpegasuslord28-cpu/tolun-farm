@@ -1,0 +1,230 @@
+{
+ "name": "s09-prog-b04",
+ "lang": "en",
+ "voices": {
+  "anchor": {
+   "ref": "piper:en_US-ryan-high",
+   "pitch": 0,
+   "exag": 0.45,
+   "cfg": 0.4
+  },
+  "cheer": {
+   "ref": "piper:en_US-joe-medium",
+   "pitch": 2,
+   "exag": 0.8,
+   "cfg": 0.5
+  },
+  "calm": {
+   "ref": "piper:en_GB-alan-medium",
+   "pitch": -1,
+   "exag": 0.3,
+   "cfg": 0.3
+  },
+  "system": {
+   "ref": "piper:en_US-lessac-medium",
+   "pitch": -1,
+   "exag": 0.2,
+   "cfg": 0.3
+  },
+  "deep": {
+   "ref": "piper:en_US-ryan-high",
+   "pitch": -5,
+   "exag": 0.35,
+   "cfg": 0.3
+  },
+  "caller": {
+   "ref": "piper:en_US-lessac-medium",
+   "pitch": -2,
+   "exag": 0.25,
+   "cfg": 0.3
+  },
+  "host": {
+   "ref": "piper:en_US-lessac-medium",
+   "pitch": 2,
+   "exag": 0.75,
+   "cfg": 0.5
+  }
+ },
+ "lines": [
+  {
+   "id": "log-cam7_0",
+   "voice": "calm",
+   "text": "Camera log review. Camera seven."
+  },
+  {
+   "id": "log-cam7_1",
+   "voice": "calm",
+   "text": "At two forty, the observer room is empty."
+  },
+  {
+   "id": "log-cam7_2",
+   "voice": "calm",
+   "text": "At two forty one, the chair is occupied. The door was not opened."
+  },
+  {
+   "id": "log-cam7_3",
+   "voice": "calm",
+   "text": "Whoever it is, they did not come in. They were already there."
+  },
+  {
+   "id": "log-cam8_0",
+   "voice": "calm",
+   "text": "Camera log review. Camera eight."
+  },
+  {
+   "id": "log-cam8_1",
+   "voice": "calm",
+   "text": "The station corridor is nine meters long. It ends at a wall."
+  },
+  {
+   "id": "log-cam8_2",
+   "voice": "calm",
+   "text": "The figure in this recording is standing fourteen meters away."
+  },
+  {
+   "id": "log-cam8_3",
+   "voice": "calm",
+   "text": "Maintenance has been asked to measure the corridor again. Maintenance has not come back."
+  },
+  {
+   "id": "mpd-07_0",
+   "voice": "calm",
+   "text": "Update to file zero nine, zero two one. Mara Hale."
+  },
+  {
+   "id": "mpd-07_1",
+   "voice": "calm",
+   "text": "Miss Hale was last seen counting the lamps on lamp row."
+  },
+  {
+   "id": "mpd-07_2",
+   "voice": "calm",
+   "text": "Microphones on lamp row still record a voice, every night. Last night it reached sixteen."
+  },
+  {
+   "id": "mpd-07_3",
+   "voice": "calm",
+   "text": "Tonight it stopped counting lamps. It has started on windows."
+  },
+  {
+   "id": "mpd-08_0",
+   "voice": "calm",
+   "text": "Update to file zero nine, zero two seven. Tomas Ilves."
+  },
+  {
+   "id": "mpd-08_1",
+   "voice": "calm",
+   "text": "His key card was used again tonight, at the observer room door."
+  },
+  {
+   "id": "mpd-08_2",
+   "voice": "calm",
+   "text": "The card reader is on the outside. The card was used from the inside."
+  },
+  {
+   "id": "mpd-08_3",
+   "voice": "calm",
+   "text": "If you hear the lock, please remain facing the monitors."
+  },
+  {
+   "id": "voss-01_0",
+   "voice": "caller",
+   "text": "Good evening. This is Doctor Voss, with your night shift health check."
+  },
+  {
+   "id": "voss-01_1",
+   "voice": "caller",
+   "text": "Breathe in. Now hold it, and listen to the room."
+  },
+  {
+   "id": "voss-01_2",
+   "voice": "caller",
+   "text": "If you can still hear breathing, that is normal. It is only the other observer."
+  },
+  {
+   "id": "voss-01_3",
+   "voice": "caller",
+   "text": "You may breathe out now. Please take turns."
+  },
+  {
+   "id": "st09-08_0",
+   "voice": "system",
+   "text": "Viewer count test. Please remain still."
+  },
+  {
+   "id": "st09-08_1",
+   "voice": "system",
+   "text": "Persons watching this screen: one."
+  },
+  {
+   "id": "st09-08_2",
+   "voice": "system",
+   "text": "Persons in the room with this screen: two."
+  },
+  {
+   "id": "st09-08_3",
+   "voice": "system",
+   "text": "Test complete. The second person has also been thanked."
+  },
+  {
+   "id": "news-window_0",
+   "voice": "anchor",
+   "text": "Good evening. This is Nightline Nine."
+  },
+  {
+   "id": "news-window_1",
+   "voice": "anchor",
+   "text": "Station staff report a man knocking politely at the observer room window."
+  },
+  {
+   "id": "news-window_2",
+   "voice": "anchor",
+   "text": "The window is on the third floor. There is no balcony, and no ladder."
+  },
+  {
+   "id": "news-window_3",
+   "voice": "anchor",
+   "text": "Staff were advised not to let him in. Staff say he was asking to be let out."
+  },
+  {
+   "id": "talk-184_0",
+   "voice": "anchor",
+   "text": "Line four, you're on the air. Who's this?"
+  },
+  {
+   "id": "talk-184_1",
+   "voice": "deep",
+   "text": "O B S, one eight four. I have a question about my shift."
+  },
+  {
+   "id": "talk-184_2",
+   "voice": "anchor",
+   "text": "Sir, our records say you retired in nineteen seventy nine."
+  },
+  {
+   "id": "talk-184_3",
+   "voice": "deep",
+   "text": "Yes. I was wondering when I get to leave."
+  },
+  {
+   "id": "hh-05_0",
+   "voice": "cheer",
+   "text": "Is your hallway looking a little empty?"
+  },
+  {
+   "id": "hh-05_1",
+   "voice": "cheer",
+   "text": "The Harbor mirror shows you the whole room, from corner to corner!"
+  },
+  {
+   "id": "hh-05_2",
+   "voice": "cheer",
+   "text": "It even shows the gentleman standing in the corner, at no extra cost."
+  },
+  {
+   "id": "hh-05_3",
+   "voice": "cheer",
+   "text": "Turn the mirror to the wall at night. He prefers to choose when."
+  }
+ ]
+}
