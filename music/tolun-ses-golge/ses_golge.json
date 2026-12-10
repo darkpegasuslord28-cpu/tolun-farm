@@ -1,0 +1,15 @@
+{
+ "id": "ses_golge",
+ "title": "GÖLGE ses örneği",
+ "bpm": 76,
+ "keyscale": "F minor",
+ "caption": "Dark alternative Turkish rap, very deep cold bass male voice, slow controlled low delivery with near-whisper passages, heavy sub bass, minimal trap hi-hats, dark ambient pads, dry intimate vocal upfront, clear Turkish diction",
+ "lyrics": "[Intro]\n\n[Verse]\nSokak lambası söndü, ben orda kaldım\nadımı kimse sormadı, ben de unuttum\nduvarlara yazdım, yağmur sildi\nşehir beni bir gölge sandı\n\n[Chorus]\nArkandayım, görmezsin\nadını fısıldarım, duymazsın\narkandayım, dönmezsin\nben gece olunca büyürüm\n\n[Outro]",
+ "duration": 75,
+ "steps": 24,
+ "lang": "tr",
+ "seed": 502,
+ "gen_seconds": 379,
+ "model": "ACE-Step 1.5 turbo (MIT)",
+ "credit": "Music generated with ACE-Step 1.5 (MIT License)"
+}
