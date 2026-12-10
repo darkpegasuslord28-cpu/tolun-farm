@@ -1,0 +1,31 @@
+name: atolye   # SANATÇI ATÖLYESİ: her gün 2 sanatçı yazar → söyler → kendi sesine çevrilir → test → en iyisi seçilir, hafıza güncellenir
+on:
+  schedule:
+    - cron: "17 1 * * *"    # yaz (04:17 TR)
+    - cron: "47 3 * * *"    # topla → Kaggle ses rengi + test (06:47 TR)
+    - cron: "47 8 * * *"    # değerlendir + rapor (11:47 TR)
+  workflow_dispatch: { inputs: { asama: { description: "yaz | topla | degerlendir", required: true, default: "yaz" }, gun: { description: "YYYY-MM-DD (boş = bugün)", required: false, default: "" }, kisi: { description: "bugün kaç sanatçı", required: false, default: "2" } } }
+permissions: { contents: write, actions: write, models: read }
+concurrency: { group: atolye, cancel-in-progress: false }
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - name: aşama
+        id: a
+        run: |
+          A="${{ inputs.asama }}"
+          if [ -z "$A" ]; then case "${{ github.event.schedule }}" in "17 1 * * *") A=yaz;; "47 3 * * *") A=topla;; *) A=degerlendir;; esac; fi
+          echo "asama=$A" >> $GITHUB_OUTPUT
+      - name: çalış
+        env: { GITHUB_TOKEN: "${{ github.token }}", ATOLYE_GUN: "${{ inputs.gun }}", ATOLYE_KISI: "${{ inputs.kisi || '2' }}" }
+        run: |
+          A=${{ steps.a.outputs.asama }}
+          python3 atolye/atolye.py $A
+          git config user.name "tolun-atolye" && git config user.email "actions@users.noreply.github.com"
+          git add -A atolye requests && (git commit -qm "atölye: $A $(date -u +%F)" || true)
+          for i in 1 2 3 4 5; do git pull -q --rebase && git push -q && break; sleep 7; done
+          [ "$A" = yaz ] && python3 atolye/atolye.py dispatch_music || true
+          [ "$A" = topla ] && python3 atolye/atolye.py dispatch_test || true

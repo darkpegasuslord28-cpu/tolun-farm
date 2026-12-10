@@ -71,6 +71,7 @@ if J.get("mode") == "svc":   # SANATÇI SES RENGİ (GPU): ACE-Step şarkısı �
                 w = m.generate(text=f"({V['design']})" + TXT, cfg_value=V.get("cfg", 2.0), inference_timesteps=J.get("steps", 16))
                 fn = f"{OUT}/ref_{v}.wav"; sf.write(fn, w, SR); REFS[v] = fn; L_({"ref": v, "sn": round(len(w) / SR, 1)})
             del m; torch.cuda.empty_cache()
+        SC = []
         for S in J["songs"]:
             sid = S["id"]; src = f"{W}/{sid}.wav"; t1 = time.time()
             subprocess.run(["ffmpeg", "-nostdin", "-v", "error", "-y", "-i", S["url"], "-ar", "44100", "-ac", "2", src], check=True)
@@ -88,7 +89,26 @@ if J.get("mode") == "svc":   # SANATÇI SES RENGİ (GPU): ACE-Step şarkısı �
                                 "[1:a]aresample=44100,highpass=f=70,acompressor=threshold=-18dB:ratio=2.5:attack=8:release=120,volume=1.15[v];[0:a][v]amix=inputs=2:normalize=0,loudnorm=I=-14:TP=-1.5[o]",
                                 "-map", "[o]", "-b:a", "192k", f"{OUT}/{sid}__{v}.mp3"], check=True)
                 L_({"tamam": f"{sid}__{v}", "sn": round(time.time() - t1)})
-            subprocess.run(["ffmpeg", "-nostdin", "-v", "error", "-y", "-i", src, "-af", "loudnorm=I=-14:TP=-1.5", "-b:a", "192k", f"{OUT}/{sid}__orijinal.mp3"], check=False)
+                if J.get("score"):   # ATÖLYE testi: sözler anlaşılıyor mu + ses sanatçının kendisi mi
+                    try:
+                        global _WH, _VE
+                        if "_WH" not in globals():
+                            subprocess.run([sys.executable, "-m", "pip", "install", "-q", "faster-whisper", "resemblyzer"], check=False)
+                            from faster_whisper import WhisperModel; from resemblyzer import VoiceEncoder
+                            _WH = WhisperModel("large-v3", device="cuda", compute_type="float16"); _VE = VoiceEncoder()
+                        from resemblyzer import preprocess_wav; import numpy as np, re as _re
+                        segs, _ = _WH.transcribe(vc, language="tr", beam_size=5, vad_filter=True)
+                        hyp = " ".join(x.text for x in segs).lower()
+                        norm = lambda t: _re.findall(r"[a-zçğıöşüâî]+", t.lower())
+                        lw = set(norm(_re.sub(r"\[[^\]]*\]", " ", S.get("lyrics", "")))); hw = norm(hyp)
+                        anl = round(sum(w in lw for w in hw) / max(1, len(hw)), 3) if hw else 0.0
+                        e1 = _VE.embed_utterance(preprocess_wav(vc)); e2 = _VE.embed_utterance(preprocess_wav(REFS[v]))
+                        cos = float(np.dot(e1, e2) / (np.linalg.norm(e1) * np.linalg.norm(e2)))
+                        ses = round(max(0.0, min(1.0, (cos - 0.5) / 0.4)), 3)
+                        SC.append({"id": sid, "artist": S.get("artist", v), "anlasilirlik": anl, "ses": ses, "kelime": len(hw), "puan": round(0.55 * anl + 0.45 * ses, 3), "duyulan": hyp[:300]})
+                        json.dump(SC, open(f"{OUT}/scores.json", "w"), ensure_ascii=False, indent=1)
+                    except Exception as e: L_({"puan_hata": repr(e)[:300]})
+            if not J.get("score"): subprocess.run(["ffmpeg", "-nostdin", "-v", "error", "-y", "-i", src, "-af", "loudnorm=I=-14:TP=-1.5", "-b:a", "192k", f"{OUT}/{sid}__orijinal.mp3"], check=False)
     except Exception as e:
         import traceback; L_({"hata": repr(e)[:400], "iz": traceback.format_exc()[-1500:]})
     L_({"bitti": round(time.time() - t0)}); sys.exit(0)
