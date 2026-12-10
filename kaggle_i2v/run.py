@@ -55,13 +55,9 @@ if J.get("mode") == "musepose":   # KARAKTER HAREKETİ (GPU): MusePose (TMElyral
                         "omegaconf", "einops", "av", "decord", "imageio[ffmpeg]", "rtmlib", "onnxruntime-gpu", "opencv-python-headless"], check=False)
         from huggingface_hub import snapshot_download, hf_hub_download
         PW = MP + "/pretrained_weights"; os.makedirs(PW + "/MusePose", exist_ok=True)
-        d = snapshot_download("TMElyralab/MusePose", allow_patterns=["*denoising_unet.pth", "*motion_module.pth", "*pose_guider.pth", "*reference_unet.pth"], local_dir=W + "/hf_musepose")
-        for root, _, fs in os.walk(d):
-            for f in fs:
-                if f in ("denoising_unet.pth", "motion_module.pth", "pose_guider.pth", "reference_unet.pth"): shutil.move(os.path.join(root, f), f"{PW}/MusePose/{f}")
-        snapshot_download("lambdalabs/sd-image-variations-diffusers", allow_patterns=["unet/config.json", "unet/diffusion_pytorch_model.bin", "image_encoder/config.json", "image_encoder/pytorch_model.bin", "model_index.json"], local_dir=PW + "/sd-image-variations-diffusers")
-        if not os.path.exists(PW + "/image_encoder"): shutil.move(PW + "/sd-image-variations-diffusers/image_encoder", PW + "/image_encoder")
-        snapshot_download("stabilityai/sd-vae-ft-mse", allow_patterns=["config.json", "diffusion_pytorch_model.bin"], local_dir=PW + "/sd-vae-ft-mse")
+        # Tüm ağırlıklar tek aynada (jhj0517/MusePose: MusePose/, image_encoder/, sd-image-variations-diffusers/, sd-vae-ft-mse/) — lambdalabs deposu kaldırılmış
+        snapshot_download("jhj0517/MusePose", allow_patterns=["MusePose/*.pth", "image_encoder/*", "sd-image-variations-diffusers/*", "sd-image-variations-diffusers/unet/*", "sd-vae-ft-mse/*"],
+                          ignore_patterns=["*.safetensors"], local_dir=PW)
         subprocess.run("df -h /tmp /kaggle/working | tail -2; du -sh /tmp/mp/MusePose/pretrained_weights/*", shell=True)
         L_({"adim": "agirliklar", "sn": round(time.time() - t0), "musepose": sorted(os.listdir(PW + "/MusePose"))})
         import numpy as np, cv2
