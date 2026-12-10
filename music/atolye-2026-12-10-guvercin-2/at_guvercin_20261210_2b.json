@@ -10,7 +10,7 @@
  "lang": "tr",
  "seed": 86126,
  "ref": "https://raw.githubusercontent.com/darkpegasuslord28-cpu/tolun-farm/music-cache/music/tolun-ses-guvercin/ses_guvercin.ogg",
- "gen_seconds": 430,
+ "gen_seconds": 649,
  "model": "ACE-Step 1.5 turbo (MIT)",
  "credit": "Music generated with ACE-Step 1.5 (MIT License)"
 }
