@@ -1,0 +1,33 @@
+[
+ {
+  "adim": "agirliklar",
+  "sn": 112,
+  "musepose": [
+   "denoising_unet.pth",
+   "motion_module.pth",
+   "pose_guider.pth",
+   "reference_unet.pth"
+  ]
+ },
+ {
+  "id": "katip1",
+  "adim": "poz",
+  "kare": 239,
+  "olcek": 1.483,
+  "sn": 246
+ },
+ {
+  "id": "guvercin1",
+  "adim": "poz",
+  "kare": 239,
+  "olcek": 1.691,
+  "sn": 194
+ },
+ {
+  "adim": "uretim",
+  "ok": false,
+  "dosyalar": [],
+  "sn": 762,
+  "err": ": \n ['conv_norm_out.weight, conv_norm_out.bias, conv_out.weight, conv_out.bias']\nTraceback (most recent call last):\n  File \"/tmp/mp/MusePose/test_stage_2.py\", line 237, in <module>\n    main()\n    ~~~~^^\n  File \"/tmp/mp/MusePose/test_stage_2.py\", line 231, in main\n    handle_single(ref_image_path, pose_video_path)\n    ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/tmp/mp/MusePose/test_stage_2.py\", line 154, in handle_single\n    src_fps = src_fps // (args.skip + 1)\n              ~~~~~~~~^^~~~~~~~~~~~~~~~~\nTypeError: unsupported operand type(s) for //: 'av.rational.AVRational' and 'int'\n"
+ }
+]
