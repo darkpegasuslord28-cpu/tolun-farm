@@ -97,7 +97,8 @@ if J.get("mode") == "svc":   # SANATÇI SES RENGİ (GPU): ACE-Step şarkısı �
                             from faster_whisper import WhisperModel; from resemblyzer import VoiceEncoder
                             _WH = WhisperModel("large-v3", device="cuda", compute_type="float16"); _VE = VoiceEncoder()
                         from resemblyzer import preprocess_wav; import numpy as np, re as _re
-                        segs, _ = _WH.transcribe(vc, language="tr", beam_size=5, vad_filter=True)
+                        import librosa as _lr; _au, _ = _lr.load(vc, sr=16000, mono=True)   # PyAV sürüm çakışmasına karşı numpy ile ver
+                        segs, _ = _WH.transcribe(_au, language="tr", beam_size=5, vad_filter=True)
                         hyp = " ".join(x.text for x in segs).lower()
                         norm = lambda t: _re.findall(r"[a-zçğıöşüâî]+", t.lower())
                         lw = set(norm(_re.sub(r"\[[^\]]*\]", " ", S.get("lyrics", "")))); hw = norm(hyp)
