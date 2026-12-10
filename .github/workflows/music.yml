@@ -45,12 +45,12 @@ jobs:
         run: python3 -u acemusic.py
       - run: |
           R="https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git"
-          for i in 1 2 3 4 5 6 7 8; do
+          for i in $(seq 1 25); do
             rm -rf /tmp/mc && mkdir -p /tmp/mc && cd /tmp/mc
             git init -q && git config user.name "tolun-farm-bot" && git config user.email "actions@users.noreply.github.com"
             if git fetch -q --depth 1 "$R" music-cache; then git checkout -q -b music-cache FETCH_HEAD; else git checkout -q -b music-cache; fi
             mkdir -p music && cp -r $GITHUB_WORKSPACE/music/* music/ && git add -A && git commit -qm "music: ${{ matrix.req }}" || exit 0
             git push -q "$R" music-cache && exit 0
-            sleep $((RANDOM % 25 + 5))
+            sleep $((RANDOM % 40 + 5))
           done
           exit 1
