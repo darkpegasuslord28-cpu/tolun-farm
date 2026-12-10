@@ -1,0 +1,15 @@
+{
+ "id": "at_katip_20261210_2a",
+ "title": "Kâğıttan Ev",
+ "bpm": 78,
+ "keyscale": "E minor",
+ "caption": "husky raspy baritone male rap voice, low register, spoken-word storytelling, natural human vocal performance, expressive, emotional, intimate breathing, not robotic",
+ "lyrics": "[Intro]\n\n[Verse 1]\nMektuplarla duvar ördüm\nher biri bir tuğla, her biri bir özür\npencereye son mektubu astım\nışık girsin diye ama girmedi\n\n[Pre-Chorus]\nRüzgâr çıksa yıkılırım\nyine de içinde yaşarım\n\n[Chorus]\nKâğıttan ev, kâğıttan ev\nyağmur yağmasın bu gece\nkâğıttan ev, kâğıttan ev\nadın çatıda yazılı\n\n[Verse 2]\nMerdiven yaptım eski zarflardan\nçıktım çıktım, tavana vardım\ntavanda senin el yazın var\nbir tek onu ben yazmadım\n\n[Chorus]\nKâğıttan ev, kâğıttan ev\nyağmur yağmasın bu gece\nkâğıttan ev, kâğıttan ev\nadın çatıda yazılı\n\n[Bridge]\nBir kibrit yeter, biliyorum\nama ben kibriti de mektuba sardım\n\n[Chorus]\nKâğıttan ev, kâğıttan ev\nyağmur yağmasın bu gece\nkâğıttan ev, kâğıttan ev\nadın çatıda yazılı\n\n[Outro]",
+ "duration": 95,
+ "steps": 24,
+ "lang": "tr",
+ "seed": 94005,
+ "gen_seconds": 323,
+ "model": "ACE-Step 1.5 turbo (MIT)",
+ "credit": "Music generated with ACE-Step 1.5 (MIT License)"
+}
