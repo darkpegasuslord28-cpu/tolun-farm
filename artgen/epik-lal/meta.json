@@ -1,0 +1,43 @@
+{
+ "name": "epik-lal",
+ "model": "SG161222/RealVisXL_V5.0",
+ "license": "CreativeML OpenRAIL-M (model); outputs ours",
+ "shots": [
+  {
+   "id": "lal_e1",
+   "prompt": "a woman wearing a deep burgundy red velvet half-mask covering the mouth and nose, the upper face in deep shadow under a hood, the face fully covered by the mask, oversized dark wool coat, burgundy scarf, wired earphones, standing by a rainy night bus window, standing on the edge of a colossal cliff above an ocean of clouds at golden sunrise, tiny figure, vast epic scale, color palette of burgundy, night blue, sodium orange, epic surreal cinematic film still, anamorphic, 35mm, photorealistic, volumetric light, awe",
+   "seed": 3120,
+   "sec": 234.0
+  },
+  {
+   "id": "lal_e2",
+   "prompt": "a woman wearing a deep burgundy red velvet half-mask covering the mouth and nose, the upper face in deep shadow under a hood, the face fully covered by the mask, oversized dark wool coat, burgundy scarf, wired earphones, standing by a rainy night bus window, standing in the center of a gigantic abandoned cathedral flooded with light beams and floating dust, epic scale, color palette of burgundy, night blue, sodium orange, epic surreal cinematic film still, anamorphic, 35mm, photorealistic, volumetric light, awe",
+   "seed": 3137,
+   "sec": 214.6
+  },
+  {
+   "id": "lal_e3",
+   "prompt": "a giant version of a deep burgundy red velvet half-mask covering the mouth and nose floating in a stormy sky above a dark sea, lightning, epic scale, color palette of burgundy, night blue, sodium orange, epic surreal cinematic film still, anamorphic, 35mm, photorealistic, volumetric light, awe",
+   "seed": 3154,
+   "sec": 215.7
+  },
+  {
+   "id": "lal_e4",
+   "prompt": "a woman wearing a deep burgundy red velvet half-mask covering the mouth and nose, the upper face in deep shadow under a hood, the face fully covered by the mask, oversized dark wool coat, burgundy scarf, wired earphones, standing by a rainy night bus window, walking through a desert of white sand under two giant moons, long shadow, surreal, color palette of burgundy, night blue, sodium orange, epic surreal cinematic film still, anamorphic, 35mm, photorealistic, volumetric light, awe",
+   "seed": 3171,
+   "sec": 212.2
+  },
+  {
+   "id": "lal_e5",
+   "prompt": "a woman wearing a deep burgundy red velvet half-mask covering the mouth and nose, the upper face in deep shadow under a hood, the face fully covered by the mask, oversized dark wool coat, burgundy scarf, wired earphones, standing by a rainy night bus window, standing among thousands of floating lanterns over a black mirror lake at night, color palette of burgundy, night blue, sodium orange, epic surreal cinematic film still, anamorphic, 35mm, photorealistic, volumetric light, awe",
+   "seed": 3188,
+   "sec": 214.1
+  },
+  {
+   "id": "lal_e6",
+   "prompt": "a massive grand theater stage standing alone in the middle of the ocean at night, spotlights cutting the fog, color palette of burgundy, night blue, sodium orange, epic surreal cinematic film still, anamorphic, 35mm, photorealistic, volumetric light, awe",
+   "seed": 3205,
+   "sec": 215.2
+  }
+ ]
+}
