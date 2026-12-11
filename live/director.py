@@ -427,6 +427,11 @@ STORIES = [   # kendi kurguladığımız olay dizileri: aynı oda, aynı kameral
            {"kind": "room", "clip": "room3d/cam07_walk.mp4", "note": "OBSERVER STATUS  WALKING"},
            {"kind": "room", "clip": "room3d/left_window.mp4"},
            {"kind": "room", "clip": "room3d/cam07_sitting.mp4", "note": "OBSERVER STATUS  NEVER LEFT"}]),
+ ("DANCE", [{"kind": "room", "clip": "room3d/cam07_base.mp4", "note": "ROOM AUDIO  SILENT"},   # 12-11: müzik yokken garip dans, birden donar
+            {"kind": "grid", "anomaly": False},
+            {"kind": "room", "clip": "room3d/cam07_dance.mp4", "note": "MOVEMENT  RHYTHMIC  AUDIO  NONE"},
+            {"kind": "grid", "anomaly": True},
+            {"kind": "room", "clip": "room3d/cam07_sitting.mp4", "note": "OBSERVER STATUS  SEATED  ALL NIGHT"}]),
 ]
 
 
