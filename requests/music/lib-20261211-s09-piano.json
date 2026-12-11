@@ -1,0 +1,29 @@
+{
+ "name": "lib-20261211-s09-piano",
+ "tracks": [
+  {
+   "id": "s09-piano_20261211_0",
+   "caption": "sparse detuned old piano notes, long silence between, cold empty hall reverb, melancholic dread, instrumental",
+   "duration": 60,
+   "bpm": 45,
+   "keyscale": "B minor",
+   "seed": 7399610
+  },
+  {
+   "id": "s09-piano_20261211_1",
+   "caption": "sparse detuned old piano notes, long silence between, cold empty hall reverb, melancholic dread, instrumental",
+   "duration": 60,
+   "bpm": 45,
+   "keyscale": "B minor",
+   "seed": 7399611
+  },
+  {
+   "id": "s09-piano_20261211_2",
+   "caption": "sparse detuned old piano notes, long silence between, cold empty hall reverb, melancholic dread, instrumental",
+   "duration": 60,
+   "bpm": 45,
+   "keyscale": "B minor",
+   "seed": 7399612
+  }
+ ]
+}
