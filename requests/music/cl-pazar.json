@@ -1,0 +1,18 @@
+{
+ "name": "cl-pazar",
+ "lang": "tr",
+ "tracks": [
+  {
+   "id": "cl_pazar",
+   "title": "Yüz Yıl Sonra Bir Pazar",
+   "bpm": 108,
+   "keyscale": "A minor",
+   "caption": "1970s Anatolian psychedelic rock groove, warm gritty baritone male vocal with folk ornaments, electric bağlama riff hook, fuzz guitar, Hammond organ, round bass guitar, loose funky live drums with tambourine, hypnotic repeating riff you remember after one listen, call-and-response backing choir, long organ and bağlama instrumental duel in the middle, vintage tape saturation, nostalgic and joyful, dancing in the street feeling, clear Turkish diction",
+   "lyrics": "[Intro]\n\n[Verse 1]\nYüz yıl sonra bir pazar\nbu sokaktan biri geçecek\nbalkonda bir sardunya\nbizi ona hatırlatacak\n\n[Pre-Chorus]\nHey, kimdi onlar\nhey, nasıl güldüler\n\n[Chorus]\nBiz buradaydık, biz buradaydık\ntaş duvara adımızı kazıdık\nbiz buradaydık, biz buradaydık\nbir şarkı bıraktık, sen de söyle\n\n[Verse 2]\nVapurun dumanı dağılır\nsimitçinin sesi kalır\nbir de bu nakarat kalır\nağızdan ağıza yayılır\n\n[Chorus]\nBiz buradaydık, biz buradaydık\ntaş duvara adımızı kazıdık\nbiz buradaydık, biz buradaydık\nbir şarkı bıraktık, sen de söyle\n\n[Instrumental Solo]\n\n[Final Chorus]\nBiz buradaydık, biz buradaydık\ntaş duvara adımızı kazıdık\nbiz buradaydık, biz buradaydık\nbir şarkı bıraktık, sen de söyle\n\n[Outro]",
+   "duration": 190,
+   "steps": 32,
+   "lang": "tr",
+   "seed": 1202
+  }
+ ]
+}
