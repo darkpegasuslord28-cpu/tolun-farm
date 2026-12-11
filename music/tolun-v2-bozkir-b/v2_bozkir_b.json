@@ -1,0 +1,15 @@
+{
+ "id": "v2_bozkir_b",
+ "title": "Gurbet Taşı",
+ "bpm": 70,
+ "keyscale": "A phrygian",
+ "caption": "Anatolian türkü and bozlak, deep expressive male baritone, weathered folk timbre, raw bozlak throat ornaments, spacious free-meter uzun hava opening, sustained emotional vibrato, solo bağlama and kabak kemane, soft bendir, earthy Turkish pronunciation, solo bağlama taksim and kabak kemane solo, dynamic arrangement: soft intimate intro, gradual build, explosive emotional chorus, dramatic breakdown before the final chorus, key change up in the last chorus, signature instrumental hook and a short instrumental solo, expressive vocal runs, melismas and ornaments, breaths and emotional cries, call-and-response backing vocals, wide dynamics, cinematic mix, vocals upfront",
+ "lyrics": "[Intro]\n\n[Verse 1]\nKapıdan çıktım bir sabah\nanam suyu döktü ardımdan\nbir torba ekmek, bir yorgan\nbir de türkü kaldı yaramdan\n\n[Pre-Chorus]\nOf, yol uzun, yük ağır\ndağlar bile bana sağır\n\n[Chorus]\nGurbet taşı, gurbet taşı\nkim yazdı alnıma bu yaşı\ngurbet taşı, söyle bana\ndönen olur mu bu yaşta sılaya\n\n[Verse 2]\nŞehrin ışığı göz alır\nama ısıtmaz yüreğimi\nher akşam bir mektup yazarım\npostacı bilmez köyümü\n\n[Chorus]\nGurbet taşı, gurbet taşı\nkim yazdı alnıma bu yaşı\ngurbet taşı, söyle bana\ndönen olur mu bu yaşta sılaya\n\n[Instrumental Solo]\n\n[Bridge]\nAman aman, bozkır rüzgârı\ngetir bana anamın sesini\n\n[Breakdown]\n\n[Final Chorus]\nGurbet taşı, gurbet taşı\nkim yazdı alnıma bu yaşı\ngurbet taşı, sen de bekle\nben dönerim bir gün, sabret\n\n[Outro]",
+ "duration": 185,
+ "steps": 32,
+ "lang": "tr",
+ "seed": 2070,
+ "gen_seconds": 726,
+ "model": "ACE-Step 1.5 turbo (MIT)",
+ "credit": "Music generated with ACE-Step 1.5 (MIT License)"
+}
