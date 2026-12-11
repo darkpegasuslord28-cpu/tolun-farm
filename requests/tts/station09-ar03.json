@@ -1,0 +1,94 @@
+{
+ "name": "station09-ar03",
+ "lang": "en",
+ "voices": {
+  "bcast": {
+   "ref": "url:https://raw.githubusercontent.com/darkpegasuslord28-cpu/tolun-farm/i2v-cache/i2v/cinema-ep001-vo/ref_bcast.wav",
+   "pitch": 0,
+   "exag": 0.3,
+   "cfg": 0.3
+  }
+ },
+ "lines": [
+  {
+   "id": "b00",
+   "voice": "bcast",
+   "text": "Archive zero zero zero three. Coastal zone C. Night shift. One operator on duty. This file contains every count recorded that night."
+  },
+  {
+   "id": "b01",
+   "voice": "bcast",
+   "text": "Zero zero forty. Control room. Personnel on duty: one. The operator confirmed the count and signed the log."
+  },
+  {
+   "id": "b02",
+   "voice": "bcast",
+   "text": "Zero one zero two. West shore. One light source was observed at sea. The distance did not change."
+  },
+  {
+   "id": "b02b",
+   "voice": "bcast",
+   "text": "A second light was recorded. The operator lamp was not detected."
+  },
+  {
+   "id": "b03",
+   "voice": "bcast",
+   "text": "Zero one twenty. Lighthouse path. The lighthouse has one lamp. Two beams were recorded, turning in opposite directions."
+  },
+  {
+   "id": "b04",
+   "voice": "bcast",
+   "text": "Zero one forty four. Lifeguard tower. The tower was locked. Occupancy was recorded as one. No staff were assigned."
+  },
+  {
+   "id": "b04b",
+   "voice": "bcast",
+   "text": "Seat occupancy was confirmed. Physical verification was not performed."
+  },
+  {
+   "id": "b05",
+   "voice": "bcast",
+   "text": "Twenty two minutes of this recording were not recovered. The operator's log for this period contains one word. Counted."
+  },
+  {
+   "id": "b06",
+   "voice": "bcast",
+   "text": "Zero two thirty one. Dune path. Footprints going in: two sets. Footprints coming out: one."
+  },
+  {
+   "id": "b06b",
+   "voice": "bcast",
+   "text": "The second set was recorded at zero two forty one. The operator was not present at that time."
+  },
+  {
+   "id": "b07",
+   "voice": "bcast",
+   "text": "Zero three zero six. Lower level stairwell. Thirteen steps were installed. Fifteen were counted. The count continued after the operator stopped."
+  },
+  {
+   "id": "b08",
+   "voice": "bcast",
+   "text": "Zero three seventeen. Locker room. Three raincoats were issued. Four were returned."
+  },
+  {
+   "id": "b09",
+   "voice": "bcast",
+   "text": "Zero three forty. Control room. Personnel on duty: one. Personnel recorded on all cameras: two."
+  },
+  {
+   "id": "b09b",
+   "voice": "bcast",
+   "text": "The operator's chair was recorded as occupied for the entire shift. The operator was in the field for the entire shift."
+  },
+  {
+   "id": "b10",
+   "voice": "bcast",
+   "text": "Procedure zero three. If the personnel count does not match, do not recount. Remain where you were counted."
+  },
+  {
+   "id": "b11",
+   "voice": "bcast",
+   "text": "End of observation. Procedure remains in effect. Do not submit an additional report."
+  }
+ ]
+}
