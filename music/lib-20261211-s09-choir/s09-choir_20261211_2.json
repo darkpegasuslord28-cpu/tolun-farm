@@ -1,0 +1,11 @@
+{
+ "id": "s09-choir_20261211_2",
+ "caption": "distant ghostly choir through radio static, analog horror, faint, cold, ominous, instrumental",
+ "duration": 60,
+ "bpm": 50,
+ "keyscale": "E minor",
+ "seed": 7399612,
+ "gen_seconds": 255,
+ "model": "ACE-Step 1.5 turbo (MIT)",
+ "credit": "Music generated with ACE-Step 1.5 (MIT License)"
+}
