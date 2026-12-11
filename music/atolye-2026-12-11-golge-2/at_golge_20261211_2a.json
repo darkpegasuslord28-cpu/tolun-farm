@@ -1,0 +1,15 @@
+{
+ "id": "at_golge_20261211_2a",
+ "title": "Turnike",
+ "bpm": 78,
+ "keyscale": "C minor",
+ "caption": "very deep dark bass male voice, cold controlled low rap, near-whisper, natural human vocal performance, expressive, emotional, intimate breathing, not robotic",
+ "lyrics": "[Intro]\n\n[Verse 1]\nYedi kırk, aynı kart, aynı bip sesi\nbakiye yetersiz, yüzüm de öyle\narkamdan iten omuz, önde ense\nbin kişi geçer, biri ben değilim\n\n[Pre-Chorus]\nDemir kol döner, sayar bizi\nsaydığı ben miyim, gölgem mi\n\n[Chorus]\nTurnike döner, ben dönmem\nüç kol, bir boşluk, bir nefes\nturnike döner, ben dönmem\nsayılırım ama görülmem\n\n[Verse 2]\nMerdiven iner, şehir iner\ntavandan damlayan su ensemde\nhoparlör bir istasyon adı söyler\nben hep bir önceki durakta\n\n[Chorus]\nTurnike döner, ben dönmem\nüç kol, bir boşluk, bir nefes\nturnike döner, ben dönmem\nsayılırım ama görülmem\n\n[Bridge]\nBir gün kart okumazsa\nbelki biri döner bakar\n\n[Chorus]\nTurnike döner, ben dönmem\nüç kol, bir boşluk, bir nefes\nturnike döner, ben dönmem\nsayılırım ama görülmem\n\n[Outro]",
+ "duration": 95,
+ "steps": 24,
+ "lang": "tr",
+ "seed": 84498,
+ "gen_seconds": 584,
+ "model": "ACE-Step 1.5 turbo (MIT)",
+ "credit": "Music generated with ACE-Step 1.5 (MIT License)"
+}
