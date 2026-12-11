@@ -1,0 +1,52 @@
+{
+ "name": "orkestra-2",
+ "model": "SG161222/RealVisXL_V5.0",
+ "style": "",
+ "negative": "bare faces, unmasked faces, cartoon, anime, childish, illustration, text, watermark, logo, deformed hands, extra fingers, distorted instruments, empty stage",
+ "width": 640,
+ "height": 1136,
+ "steps": 6,
+ "cfg": 1.5,
+ "shots": [
+  {
+   "id": "ork_kivrak",
+   "prompt": "a masked orchestra on an opulent grand theater stage, musicians wearing elegant venetian masks and black tailcoats playing kemençe fiddle, tulum bagpipe, acoustic guitar, drums, arranged in a semicircle behind an empty spotlit center microphone, red velvet curtains, giant crystal chandeliers, gold baroque balconies, warm golden spotlights and volumetric haze, accent light color #c9a052, luxurious, lavish, glamorous night show, wide shot, cinematic film still, anamorphic, 35mm, photorealistic, high detail",
+   "seed": 8904
+  },
+  {
+   "id": "ork_kul",
+   "prompt": "a masked orchestra on an opulent grand theater stage, musicians wearing elegant venetian masks and black tailcoats playing grand piano, upright double bass, trumpet, jazz drums, arranged in a semicircle behind an empty spotlit center microphone, red velvet curtains, giant crystal chandeliers, gold baroque balconies, warm golden spotlights and volumetric haze, accent light color #c9a052, luxurious, lavish, glamorous night show, wide shot, cinematic film still, anamorphic, 35mm, photorealistic, high detail",
+   "seed": 8917
+  },
+  {
+   "id": "ork_lal",
+   "prompt": "a masked orchestra on an opulent grand theater stage, musicians wearing elegant venetian masks and black tailcoats playing piano, electric guitar, synthesizer, drums, arranged in a semicircle behind an empty spotlit center microphone, red velvet curtains, giant crystal chandeliers, gold baroque balconies, warm golden spotlights and volumetric haze, accent light color #c9a052, luxurious, lavish, glamorous night show, wide shot, cinematic film still, anamorphic, 35mm, photorealistic, high detail",
+   "seed": 8930
+  },
+  {
+   "id": "ork_murekkep",
+   "prompt": "a masked orchestra on an opulent grand theater stage, musicians wearing elegant venetian masks and black tailcoats playing cello, piano, acoustic guitar, arranged in a semicircle behind an empty spotlit center microphone, red velvet curtains, giant crystal chandeliers, gold baroque balconies, warm golden spotlights and volumetric haze, accent light color #c9a052, luxurious, lavish, glamorous night show, wide shot, cinematic film still, anamorphic, 35mm, photorealistic, high detail",
+   "seed": 8943
+  },
+  {
+   "id": "ork_neyzade",
+   "prompt": "a masked orchestra on an opulent grand theater stage, musicians wearing elegant venetian masks and black tailcoats playing ney reed flutes, kanun, bendir frame drums, arranged in a semicircle behind an empty spotlit center microphone, red velvet curtains, giant crystal chandeliers, gold baroque balconies, warm golden spotlights and volumetric haze, accent light color #c9a052, luxurious, lavish, glamorous night show, wide shot, cinematic film still, anamorphic, 35mm, photorealistic, high detail",
+   "seed": 8956
+  },
+  {
+   "id": "ork_nova",
+   "prompt": "a masked orchestra on an opulent grand theater stage, musicians wearing elegant venetian masks and black tailcoats playing synthesizers, electronic drum pads, percussion, arranged in a semicircle behind an empty spotlit center microphone, red velvet curtains, giant crystal chandeliers, gold baroque balconies, warm golden spotlights and volumetric haze, accent light color #c9a052, luxurious, lavish, glamorous night show, wide shot, cinematic film still, anamorphic, 35mm, photorealistic, high detail",
+   "seed": 8969
+  },
+  {
+   "id": "ork_pasaj",
+   "prompt": "a masked orchestra on an opulent grand theater stage, musicians wearing elegant venetian masks and black tailcoats playing electric guitar, cassette deck synthesizer, drums, arranged in a semicircle behind an empty spotlit center microphone, red velvet curtains, giant crystal chandeliers, gold baroque balconies, warm golden spotlights and volumetric haze, accent light color #c9a052, luxurious, lavish, glamorous night show, wide shot, cinematic film still, anamorphic, 35mm, photorealistic, high detail",
+   "seed": 8982
+  },
+  {
+   "id": "ork_sureyya",
+   "prompt": "a masked orchestra on an opulent grand theater stage, musicians wearing elegant venetian masks and black tailcoats playing violins, grand piano, choir in robes, arranged in a semicircle behind an empty spotlit center microphone, red velvet curtains, giant crystal chandeliers, gold baroque balconies, warm golden spotlights and volumetric haze, accent light color #c9a052, luxurious, lavish, glamorous night show, wide shot, cinematic film still, anamorphic, 35mm, photorealistic, high detail",
+   "seed": 8995
+  }
+ ]
+}
