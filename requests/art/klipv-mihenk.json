@@ -1,0 +1,32 @@
+{
+ "name": "klipv-mihenk",
+ "model": "SG161222/RealVisXL_V5.0",
+ "style": "",
+ "negative": "bare face, visible human face, cartoon, anime, childish, illustration, text, watermark, logo, extra limbs, deformed hands, blurry, lowres",
+ "width": 640,
+ "height": 1136,
+ "steps": 6,
+ "cfg": 1.5,
+ "shots": [
+  {
+   "id": "mihenk_s1",
+   "prompt": "a giant silver crescent moon resting on a dark calm sea at night, waves touching it, surreal cinematic music video still, dreamlike, epic scale, anamorphic, 35mm film, photorealistic, high detail, volumetric light, striking composition, night blue and gold color grade",
+   "seed": 12537
+  },
+  {
+   "id": "mihenk_s2",
+   "prompt": "a man wearing a silver crescent moon metal mask, polished hammered silver, covering forehead to mouth, the face completely hidden behind the mask, dark burgundy velvet jacket, old prayer beads in hand, walking on a glowing silver path of moonlight across the dark sea, surreal cinematic music video still, dreamlike, epic scale, anamorphic, 35mm film, photorealistic, high detail, volumetric light, striking composition, night blue and gold color grade",
+   "seed": 12574
+  },
+  {
+   "id": "mihenk_s3",
+   "prompt": "a man wearing a silver crescent moon metal mask, polished hammered silver, covering forehead to mouth, the face completely hidden behind the mask, dark burgundy velvet jacket, old prayer beads in hand, his prayer beads scattering and rising into the sky as stars around him, surreal cinematic music video still, dreamlike, epic scale, anamorphic, 35mm film, photorealistic, high detail, volumetric light, striking composition, night blue and gold color grade",
+   "seed": 12611
+  },
+  {
+   "id": "mihenk_s4",
+   "prompt": "a small silver ring lying on black sand as a wave arrives, moonlight, surreal cinematic music video still, dreamlike, epic scale, anamorphic, 35mm film, photorealistic, high detail, volumetric light, striking composition, night blue and gold color grade",
+   "seed": 12648
+  }
+ ]
+}

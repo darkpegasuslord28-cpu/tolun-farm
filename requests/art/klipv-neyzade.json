@@ -1,0 +1,32 @@
+{
+ "name": "klipv-neyzade",
+ "model": "SG161222/RealVisXL_V5.0",
+ "style": "",
+ "negative": "bare face, visible human face, cartoon, anime, childish, illustration, text, watermark, logo, extra limbs, deformed hands, blurry, lowres",
+ "width": 640,
+ "height": 1136,
+ "steps": 6,
+ "cfg": 1.5,
+ "shots": [
+  {
+   "id": "neyzade_s1",
+   "prompt": "a field of tall reeds under a night sky full of whirling star trails, surreal cinematic music video still, dreamlike, epic scale, anamorphic, 35mm film, photorealistic, high detail, volumetric light, striking composition, night blue and gold color grade",
+   "seed": 15037
+  },
+  {
+   "id": "neyzade_s2",
+   "prompt": "a man wearing a smooth carved cream reed-colored mask with closed meditative eyes and fine calligraphic lines, the face completely hidden behind the mask, a tall cylindrical brown felt dervish hat (sikke), long cream-colored hırka robe, prayer beads, holding a ney flute, playing a ney flute on a floating rock, his breath becoming visible golden smoke, surreal cinematic music video still, dreamlike, epic scale, anamorphic, 35mm film, photorealistic, high detail, volumetric light, striking composition, night blue and gold color grade",
+   "seed": 15074
+  },
+  {
+   "id": "neyzade_s3",
+   "prompt": "a man wearing a smooth carved cream reed-colored mask with closed meditative eyes and fine calligraphic lines, the face completely hidden behind the mask, a tall cylindrical brown felt dervish hat (sikke), long cream-colored hırka robe, prayer beads, holding a ney flute, whirling like a dervish while his cream robe expands into a glowing cosmic disc, surreal cinematic music video still, dreamlike, epic scale, anamorphic, 35mm film, photorealistic, high detail, volumetric light, striking composition, night blue and gold color grade",
+   "seed": 15111
+  },
+  {
+   "id": "neyzade_s4",
+   "prompt": "a single reed flute floating in a beam of moonlight in darkness, surreal cinematic music video still, dreamlike, epic scale, anamorphic, 35mm film, photorealistic, high detail, volumetric light, striking composition, night blue and gold color grade",
+   "seed": 15148
+  }
+ ]
+}

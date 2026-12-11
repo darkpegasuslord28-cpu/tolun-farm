@@ -1,0 +1,32 @@
+{
+ "name": "klipv-guvercin",
+ "model": "SG161222/RealVisXL_V5.0",
+ "style": "",
+ "negative": "bare face, visible human face, cartoon, anime, childish, illustration, text, watermark, logo, extra limbs, deformed hands, blurry, lowres",
+ "width": 640,
+ "height": 1136,
+ "steps": 6,
+ "cfg": 1.5,
+ "shots": [
+  {
+   "id": "guvercin_s1",
+   "prompt": "an old wooden window frame floating alone among golden sunrise clouds, wide open, white lace curtains blowing, sun rays pouring through, surreal cinematic music video still, dreamlike, epic scale, anamorphic, 35mm film, photorealistic, high detail, volumetric light, striking composition",
+   "seed": 10141
+  },
+  {
+   "id": "guvercin_s2",
+   "prompt": "a woman wearing a white porcelain dove mask covering the whole face, fine gold hairline cracks, the face is completely hidden behind the mask, flowing white tulle gown, white gloves, standing on a giant tea glass floating above the Bosphorus at sunrise, ferries far below, mist, wide shot, surreal cinematic music video still, dreamlike, epic scale, anamorphic, 35mm film, photorealistic, high detail, volumetric light, striking composition",
+   "seed": 10182
+  },
+  {
+   "id": "guvercin_s3",
+   "prompt": "a woman wearing a white porcelain dove mask covering the whole face, fine gold hairline cracks, the face is completely hidden behind the mask, flowing white tulle gown, white gloves, her white tulle gown transforming into hundreds of white doves flying away from her body, golden backlight, wide shot, surreal cinematic music video still, dreamlike, epic scale, anamorphic, 35mm film, photorealistic, high detail, volumetric light, striking composition",
+   "seed": 10223
+  },
+  {
+   "id": "guvercin_s4",
+   "prompt": "an empty windowsill with a single white feather and an empty tea glass, soft morning light, curtains still, quiet, surreal cinematic music video still, dreamlike, epic scale, anamorphic, 35mm film, photorealistic, high detail, volumetric light, striking composition",
+   "seed": 10264
+  }
+ ]
+}

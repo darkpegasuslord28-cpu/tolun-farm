@@ -1,0 +1,32 @@
+{
+ "name": "klipv-sureyya",
+ "model": "SG161222/RealVisXL_V5.0",
+ "style": "",
+ "negative": "bare face, visible human face, cartoon, anime, childish, illustration, text, watermark, logo, extra limbs, deformed hands, blurry, lowres",
+ "width": 640,
+ "height": 1136,
+ "steps": 6,
+ "cfg": 1.5,
+ "shots": [
+  {
+   "id": "sureyya_s1",
+   "prompt": "an empty grand opera house with the seats flooded by perfectly still water mirroring crystal chandeliers, surreal cinematic music video still, dreamlike, epic scale, anamorphic, 35mm film, photorealistic, high detail, volumetric light, striking composition, night blue and gold color grade",
+   "seed": 14537
+  },
+  {
+   "id": "sureyya_s2",
+   "prompt": "a woman wearing an ivory porcelain mask with silver crystal filigree and a crown of white feathers, the face completely hidden behind the mask, white silk opera gown with silver embroidery and a long train, singing on a small stage floating on the flooded opera hall water, spotlight, surreal cinematic music video still, dreamlike, epic scale, anamorphic, 35mm film, photorealistic, high detail, volumetric light, striking composition, night blue and gold color grade",
+   "seed": 14574
+  },
+  {
+   "id": "sureyya_s3",
+   "prompt": "a woman wearing an ivory porcelain mask with silver crystal filigree and a crown of white feathers, the face completely hidden behind the mask, white silk opera gown with silver embroidery and a long train, her long gown train expanding into a galaxy of stars filling the whole opera hall, surreal cinematic music video still, dreamlike, epic scale, anamorphic, 35mm film, photorealistic, high detail, volumetric light, striking composition, night blue and gold color grade",
+   "seed": 14611
+  },
+  {
+   "id": "sureyya_s4",
+   "prompt": "a single white rose lying on an empty stage as the red curtain falls, surreal cinematic music video still, dreamlike, epic scale, anamorphic, 35mm film, photorealistic, high detail, volumetric light, striking composition, night blue and gold color grade",
+   "seed": 14648
+  }
+ ]
+}

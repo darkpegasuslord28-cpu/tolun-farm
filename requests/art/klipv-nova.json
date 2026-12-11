@@ -1,0 +1,32 @@
+{
+ "name": "klipv-nova",
+ "model": "SG161222/RealVisXL_V5.0",
+ "style": "",
+ "negative": "bare face, visible human face, cartoon, anime, childish, illustration, text, watermark, logo, extra limbs, deformed hands, blurry, lowres",
+ "width": 640,
+ "height": 1136,
+ "steps": 6,
+ "cfg": 1.5,
+ "shots": [
+  {
+   "id": "nova_s1",
+   "prompt": "a city skyline at night where lights rise from the windows and float up into the sky as stars, surreal cinematic music video still, dreamlike, epic scale, anamorphic, 35mm film, photorealistic, high detail, volumetric light, striking composition, night blue and gold color grade",
+   "seed": 17037
+  },
+  {
+   "id": "nova_s2",
+   "prompt": "four women wearing matching glossy white masks with a small silver star on each forehead, the face completely hidden behind the mask, coordinated black and silver stage outfits, platform boots, each member a different violet, silver, blue or pink accent, walking in a row on a glass bridge above the clouds at night, surreal cinematic music video still, dreamlike, epic scale, anamorphic, 35mm film, photorealistic, high detail, volumetric light, striking composition, night blue and gold color grade",
+   "seed": 17074
+  },
+  {
+   "id": "nova_s3",
+   "prompt": "four women wearing matching glossy white masks with a small silver star on each forehead, the face completely hidden behind the mask, coordinated black and silver stage outfits, platform boots, each member a different violet, silver, blue or pink accent, standing together as the sky behind them explodes in a violet supernova, surreal cinematic music video still, dreamlike, epic scale, anamorphic, 35mm film, photorealistic, high detail, volumetric light, striking composition, night blue and gold color grade",
+   "seed": 17111
+  },
+  {
+   "id": "nova_s4",
+   "prompt": "a dark empty room with a single small glowing star floating in the air, surreal cinematic music video still, dreamlike, epic scale, anamorphic, 35mm film, photorealistic, high detail, volumetric light, striking composition, night blue and gold color grade",
+   "seed": 17148
+  }
+ ]
+}

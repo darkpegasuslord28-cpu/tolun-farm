@@ -1,0 +1,32 @@
+{
+ "name": "klipv-efehan",
+ "model": "SG161222/RealVisXL_V5.0",
+ "style": "",
+ "negative": "bare face, visible human face, cartoon, anime, childish, illustration, text, watermark, logo, extra limbs, deformed hands, blurry, lowres",
+ "width": 640,
+ "height": 1136,
+ "steps": 6,
+ "cfg": 1.5,
+ "shots": [
+  {
+   "id": "efehan_s1",
+   "prompt": "an ancient olive tree burning with golden fire that does not consume it, Aegean hills at night, surreal cinematic music video still, dreamlike, epic scale, anamorphic, 35mm film, photorealistic, high detail, volumetric light, striking composition, night blue and gold color grade",
+   "seed": 14037
+  },
+  {
+   "id": "efehan_s2",
+   "prompt": "a man wearing a dark bronze half-helmet mask with Aegean zeybek engravings and a feathered crest, the face completely hidden behind the mask, zeybek costume: wide black trousers, embroidered vest, sash with silver ornaments, striding forward proudly among giant fallen marble columns of ancient ruins, dramatic light, surreal cinematic music video still, dreamlike, epic scale, anamorphic, 35mm film, photorealistic, high detail, volumetric light, striking composition, night blue and gold color grade",
+   "seed": 14074
+  },
+  {
+   "id": "efehan_s3",
+   "prompt": "a man wearing a dark bronze half-helmet mask with Aegean zeybek engravings and a feathered crest, the face completely hidden behind the mask, zeybek costume: wide black trousers, embroidered vest, sash with silver ornaments, spreading his arms as huge wings of fire unfold behind him like an eagle, surreal cinematic music video still, dreamlike, epic scale, anamorphic, 35mm film, photorealistic, high detail, volumetric light, striking composition, night blue and gold color grade",
+   "seed": 14111
+  },
+  {
+   "id": "efehan_s4",
+   "prompt": "the Aegean sea at dawn with a single eagle feather floating on the water, surreal cinematic music video still, dreamlike, epic scale, anamorphic, 35mm film, photorealistic, high detail, volumetric light, striking composition, night blue and gold color grade",
+   "seed": 14148
+  }
+ ]
+}

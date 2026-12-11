@@ -1,0 +1,32 @@
+{
+ "name": "klipv-kirmizi",
+ "model": "SG161222/RealVisXL_V5.0",
+ "style": "",
+ "negative": "bare face, visible human face, cartoon, anime, childish, illustration, text, watermark, logo, extra limbs, deformed hands, blurry, lowres",
+ "width": 640,
+ "height": 1136,
+ "steps": 6,
+ "cfg": 1.5,
+ "shots": [
+  {
+   "id": "kirmizi_s1",
+   "prompt": "a red porcelain mask shattering in slow motion into a thousand floating mirror shards in darkness, red light, surreal cinematic music video still, dreamlike, epic scale, anamorphic, 35mm film, photorealistic, high detail, volumetric light, striking composition, night blue and gold color grade",
+   "seed": 12037
+  },
+  {
+   "id": "kirmizi_s2",
+   "prompt": "a woman wearing a cracked red porcelain mask covering the full face, deep crack lines across, glossy crimson, the face completely hidden behind the mask, black leather jacket over a red dress, walking through a corridor of floating broken mirrors, each reflecting her in red light, surreal cinematic music video still, dreamlike, epic scale, anamorphic, 35mm film, photorealistic, high detail, volumetric light, striking composition, night blue and gold color grade",
+   "seed": 12074
+  },
+  {
+   "id": "kirmizi_s3",
+   "prompt": "a woman wearing a cracked red porcelain mask covering the full face, deep crack lines across, glossy crimson, the face completely hidden behind the mask, black leather jacket over a red dress, her red dress bursting into a spiral of flying red glass shards around her, surreal cinematic music video still, dreamlike, epic scale, anamorphic, 35mm film, photorealistic, high detail, volumetric light, striking composition, night blue and gold color grade",
+   "seed": 12111
+  },
+  {
+   "id": "kirmizi_s4",
+   "prompt": "a single cracked mirror on a wet black floor reflecting a full moon, surreal cinematic music video still, dreamlike, epic scale, anamorphic, 35mm film, photorealistic, high detail, volumetric light, striking composition, night blue and gold color grade",
+   "seed": 12148
+  }
+ ]
+}
