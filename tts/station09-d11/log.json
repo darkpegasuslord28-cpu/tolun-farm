@@ -1,0 +1,37 @@
+[
+ {
+  "id": "k1",
+  "voice": "bcast",
+  "ok": true,
+  "sec": 46.9,
+  "dur": 2.64
+ },
+ {
+  "id": "k2",
+  "voice": "bcast",
+  "ok": true,
+  "sec": 55.4,
+  "dur": 4.84
+ },
+ {
+  "id": "k3",
+  "voice": "bcast",
+  "ok": true,
+  "sec": 46.7,
+  "dur": 3.96
+ },
+ {
+  "id": "k4",
+  "voice": "bcast",
+  "ok": true,
+  "sec": 55.4,
+  "dur": 4.96
+ },
+ {
+  "id": "k5",
+  "voice": "bcast",
+  "ok": true,
+  "sec": 57.3,
+  "dur": 5.16
+ }
+]
