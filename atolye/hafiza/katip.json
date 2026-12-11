@@ -1,5 +1,16 @@
 {
- "sarkilar": [],
+ "sarkilar": [
+  {
+   "gun": "2026-12-10",
+   "baslik": "Kâğıttan Ev",
+   "id": "at_katip_20261210_2a",
+   "puan": 0.84,
+   "anlasilirlik": 0.714,
+   "ses_benzerligi": 1.0,
+   "mp3": "https://raw.githubusercontent.com/darkpegasuslord28-cpu/tolun-farm/i2v-cache/i2v/tolun-atolye-test-2026-12-10c/at_katip_20261210_2a__katip.mp3",
+   "not": "anlaşılırlık 0.714, ses 1.0"
+  }
+ ],
  "dersler": [
   "2026-12-10: KÂTİP en iyi gündelik, dokunulabilir eşyalarda (pul, zarf, gişe) parlıyor; metaforu tek nesneye bağla, satırları 10 hecede tut."
  ],

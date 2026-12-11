@@ -1,5 +1,16 @@
 {
- "sarkilar": [],
+ "sarkilar": [
+  {
+   "gun": "2026-12-10",
+   "baslik": "İki Bardak Çay",
+   "id": "at_guvercin_20261210_1a",
+   "puan": 0.83,
+   "anlasilirlik": 0.795,
+   "ses_benzerligi": 0.865,
+   "mp3": "https://raw.githubusercontent.com/darkpegasuslord28-cpu/tolun-farm/i2v-cache/i2v/tolun-atolye-test-2026-12-10c/at_guvercin_20261210_1a__guvercin.mp3",
+   "not": "anlaşılırlık 0.795, ses 0.865"
+  }
+ ],
  "dersler": [
   "2026-12-10: GÜVERCİN'in gücü evin içindeki küçük ritüeller (çay, pencere, kanat); nakaratı uzun ünlüye bitir ki nağme yapabilsin."
  ],
