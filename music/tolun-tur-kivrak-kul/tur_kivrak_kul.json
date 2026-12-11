@@ -1,0 +1,15 @@
+{
+ "id": "tur_kivrak_kul",
+ "title": "Kül Oldum (KIVRAK yorumu)",
+ "bpm": 140,
+ "keyscale": "D dorian",
+ "caption": "Black Sea folk rock, bright agile male tenor, forward nasal resonance, rapid syllables and quick ornaments, short fast vibrato, energetic kemençe lead, tulum, acoustic guitar, punchy drums and bass, horon dance rhythm, playful regional Turkish inflection, vocals upfront",
+ "lyrics": "[Intro]\n\n[Verse]\nBir kibrit çaktım karanlıkta\nyüzünü gördüm, sonra söndü\nduman kaldı parmaklarımda\nbütün gece seni sordu\n\n[Chorus]\nKül oldum, kül oldum\nrüzgâr beni sana taşır\nkül oldum, kül oldum\nyangın bitti, iz kalır\n\n[Outro]",
+ "duration": 75,
+ "steps": 24,
+ "lang": "tr",
+ "seed": 321,
+ "gen_seconds": 305,
+ "model": "ACE-Step 1.5 turbo (MIT)",
+ "credit": "Music generated with ACE-Step 1.5 (MIT License)"
+}
