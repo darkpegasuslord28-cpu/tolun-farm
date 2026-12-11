@@ -1,0 +1,15 @@
+{
+ "id": "v2_murekkep_a",
+ "title": "Kenar Notu",
+ "bpm": 88,
+ "keyscale": "G major",
+ "caption": "Turkish singer-songwriter acoustic, intimate male tenor, conversational storytelling delivery, dry breathy texture, subtle vocal cracks, minimal vibrato, poetic pauses, fingerpicked acoustic guitar, soft piano, cello, harmonica, emotionally restrained, fingerpicked guitar solo with harmonica, dynamic arrangement: soft intimate intro, gradual build, explosive emotional chorus, dramatic breakdown before the final chorus, key change up in the last chorus, signature instrumental hook and a short instrumental solo, expressive vocal runs, melismas and ornaments, breaths and emotional cries, call-and-response backing vocals, wide dynamics, cinematic mix, vocals upfront",
+ "lyrics": "[Intro]\n\n[Verse 1]\nKitabın kenarına yazmışsın\n\"burayı bir gün beraber okuruz\"\nsayfa sararmış, kalem silik\nben hâlâ o satırda dururum\n\n[Pre-Chorus]\nOkuyamadım sonrasını\nçevirmeye kıyamadım\n\n[Chorus]\nKenar notu, kenar notu\nen güzel cümle sendeydi\nkenar notu, kenar notu\nkitap değil, sen eksiktin\n\n[Verse 2]\nSahafta buldum o kitabı\nbaşka biri almış, satmış\nsenin el yazın hâlâ orada\nbir yabancı bile okumamış\n\n[Chorus]\nKenar notu, kenar notu\nen güzel cümle sendeydi\nkenar notu, kenar notu\nkitap değil, sen eksiktin\n\n[Instrumental Solo]\n\n[Bridge]\nBelki bir gün biri okur\nve anlar ne demek istedin\n\n[Breakdown]\n\n[Final Chorus]\nKenar notu, kenar notu\nen güzel cümle sendeydi\nkenar notu, kenar notu\nkitabı ben bitireyim\n\n[Outro]",
+ "duration": 185,
+ "steps": 32,
+ "lang": "tr",
+ "seed": 1088,
+ "gen_seconds": 781,
+ "model": "ACE-Step 1.5 turbo (MIT)",
+ "credit": "Music generated with ACE-Step 1.5 (MIT License)"
+}
