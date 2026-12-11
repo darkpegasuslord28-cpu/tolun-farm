@@ -1,0 +1,31 @@
+{
+ "name": "klipv-pasaj",
+ "model": "SG161222/RealVisXL_V5.0",
+ "license": "CreativeML OpenRAIL-M (model); outputs ours",
+ "shots": [
+  {
+   "id": "pasaj_s1",
+   "prompt": "an old Istanbul city bus driving through a night sky full of neon clouds, surreal cinematic music video still, dreamlike, epic scale, anamorphic, 35mm film, photorealistic, high detail, volumetric light, striking composition, night blue and gold color grade",
+   "seed": 16037,
+   "sec": 273.1
+  },
+  {
+   "id": "pasaj_s2",
+   "prompt": "a man wearing a scratched black leather mask with a cassette tape strip stitched across the eyes, the face completely hidden behind the mask, worn leather jacket, band t-shirt, chains, old headphones around the neck, sitting on the roof of a bus flying through the neon night sky, surreal cinematic music video still, dreamlike, epic scale, anamorphic, 35mm film, photorealistic, high detail, volumetric light, striking composition, night blue and gold color grade",
+   "seed": 16074,
+   "sec": 251.2
+  },
+  {
+   "id": "pasaj_s3",
+   "prompt": "a man wearing a scratched black leather mask with a cassette tape strip stitched across the eyes, the face completely hidden behind the mask, worn leather jacket, band t-shirt, chains, old headphones around the neck, a cassette tape unspooling into giant glowing ribbons of light swirling around him above the city, surreal cinematic music video still, dreamlike, epic scale, anamorphic, 35mm film, photorealistic, high detail, volumetric light, striking composition, night blue and gold color grade",
+   "seed": 16111,
+   "sec": 252.5
+  },
+  {
+   "id": "pasaj_s4",
+   "prompt": "an empty bus stop in the rain at night under a flickering neon sign, surreal cinematic music video still, dreamlike, epic scale, anamorphic, 35mm film, photorealistic, high detail, volumetric light, striking composition, night blue and gold color grade",
+   "seed": 16148,
+   "sec": 253.8
+  }
+ ]
+}
