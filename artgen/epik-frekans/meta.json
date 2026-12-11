@@ -1,0 +1,43 @@
+{
+ "name": "epik-frekans",
+ "model": "SG161222/RealVisXL_V5.0",
+ "license": "CreativeML OpenRAIL-M (model); outputs ours",
+ "shots": [
+  {
+   "id": "frekans_e1",
+   "prompt": "four men wearing matching chrome masks with an engraved sound-wave line across the eyes, the face fully covered by the mask, tailored dark navy streetwear suits with reflective details, each member a slightly different cut, standing on the edge of a colossal cliff above an ocean of clouds at golden sunrise, tiny figure, vast epic scale, color palette of chrome, deep navy, ice blue, epic surreal cinematic film still, anamorphic, 35mm, photorealistic, volumetric light, awe",
+   "seed": 3124,
+   "sec": 299.9
+  },
+  {
+   "id": "frekans_e2",
+   "prompt": "four men wearing matching chrome masks with an engraved sound-wave line across the eyes, the face fully covered by the mask, tailored dark navy streetwear suits with reflective details, each member a slightly different cut, standing in the center of a gigantic abandoned cathedral flooded with light beams and floating dust, epic scale, color palette of chrome, deep navy, ice blue, epic surreal cinematic film still, anamorphic, 35mm, photorealistic, volumetric light, awe",
+   "seed": 3141,
+   "sec": 266.0
+  },
+  {
+   "id": "frekans_e3",
+   "prompt": "a giant version of matching chrome masks with an engraved sound-wave line across the eyes floating in a stormy sky above a dark sea, lightning, epic scale, color palette of chrome, deep navy, ice blue, epic surreal cinematic film still, anamorphic, 35mm, photorealistic, volumetric light, awe",
+   "seed": 3158,
+   "sec": 273.6
+  },
+  {
+   "id": "frekans_e4",
+   "prompt": "four men wearing matching chrome masks with an engraved sound-wave line across the eyes, the face fully covered by the mask, tailored dark navy streetwear suits with reflective details, each member a slightly different cut, walking through a desert of white sand under two giant moons, long shadow, surreal, color palette of chrome, deep navy, ice blue, epic surreal cinematic film still, anamorphic, 35mm, photorealistic, volumetric light, awe",
+   "seed": 3175,
+   "sec": 266.2
+  },
+  {
+   "id": "frekans_e5",
+   "prompt": "four men wearing matching chrome masks with an engraved sound-wave line across the eyes, the face fully covered by the mask, tailored dark navy streetwear suits with reflective details, each member a slightly different cut, standing among thousands of floating lanterns over a black mirror lake at night, color palette of chrome, deep navy, ice blue, epic surreal cinematic film still, anamorphic, 35mm, photorealistic, volumetric light, awe",
+   "seed": 3192,
+   "sec": 259.8
+  },
+  {
+   "id": "frekans_e6",
+   "prompt": "a massive grand theater stage standing alone in the middle of the ocean at night, spotlights cutting the fog, color palette of chrome, deep navy, ice blue, epic surreal cinematic film still, anamorphic, 35mm, photorealistic, volumetric light, awe",
+   "seed": 3209,
+   "sec": 266.1
+  }
+ ]
+}
