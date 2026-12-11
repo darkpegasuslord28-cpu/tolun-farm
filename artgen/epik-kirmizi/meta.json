@@ -1,0 +1,43 @@
+{
+ "name": "epik-kirmizi",
+ "model": "SG161222/RealVisXL_V5.0",
+ "license": "CreativeML OpenRAIL-M (model); outputs ours",
+ "shots": [
+  {
+   "id": "kirmizi_e1",
+   "prompt": "a woman wearing a cracked red porcelain mask covering the full face, deep crack lines across, glossy crimson, the face fully covered by the mask, black leather jacket over a red dress, standing on the edge of a colossal cliff above an ocean of clouds at golden sunrise, tiny figure, vast epic scale, color palette of crimson red, black, broken glass silver, epic surreal cinematic film still, anamorphic, 35mm, photorealistic, volumetric light, awe",
+   "seed": 3124,
+   "sec": 214.7
+  },
+  {
+   "id": "kirmizi_e2",
+   "prompt": "a woman wearing a cracked red porcelain mask covering the full face, deep crack lines across, glossy crimson, the face fully covered by the mask, black leather jacket over a red dress, standing in the center of a gigantic abandoned cathedral flooded with light beams and floating dust, epic scale, color palette of crimson red, black, broken glass silver, epic surreal cinematic film still, anamorphic, 35mm, photorealistic, volumetric light, awe",
+   "seed": 3141,
+   "sec": 199.4
+  },
+  {
+   "id": "kirmizi_e3",
+   "prompt": "a giant version of a cracked red porcelain mask covering the full face floating in a stormy sky above a dark sea, lightning, epic scale, color palette of crimson red, black, broken glass silver, epic surreal cinematic film still, anamorphic, 35mm, photorealistic, volumetric light, awe",
+   "seed": 3158,
+   "sec": 202.1
+  },
+  {
+   "id": "kirmizi_e4",
+   "prompt": "a woman wearing a cracked red porcelain mask covering the full face, deep crack lines across, glossy crimson, the face fully covered by the mask, black leather jacket over a red dress, walking through a desert of white sand under two giant moons, long shadow, surreal, color palette of crimson red, black, broken glass silver, epic surreal cinematic film still, anamorphic, 35mm, photorealistic, volumetric light, awe",
+   "seed": 3175,
+   "sec": 200.6
+  },
+  {
+   "id": "kirmizi_e5",
+   "prompt": "a woman wearing a cracked red porcelain mask covering the full face, deep crack lines across, glossy crimson, the face fully covered by the mask, black leather jacket over a red dress, standing among thousands of floating lanterns over a black mirror lake at night, color palette of crimson red, black, broken glass silver, epic surreal cinematic film still, anamorphic, 35mm, photorealistic, volumetric light, awe",
+   "seed": 3192,
+   "sec": 202.4
+  },
+  {
+   "id": "kirmizi_e6",
+   "prompt": "a massive grand theater stage standing alone in the middle of the ocean at night, spotlights cutting the fog, color palette of crimson red, black, broken glass silver, epic surreal cinematic film still, anamorphic, 35mm, photorealistic, volumetric light, awe",
+   "seed": 3209,
+   "sec": 204.3
+  }
+ ]
+}
