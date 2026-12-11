@@ -1,0 +1,15 @@
+{
+ "id": "amb_tiyatro",
+ "title": "Kadife Gece",
+ "bpm": 64,
+ "keyscale": "D minor",
+ "caption": "Instrumental deep cinematic ambient, warm analog pads, distant felt piano notes, soft cello swells, slow evolving textures, velvet theater at midnight, gentle and spacious, no drums, no vocals, calm, immersive, wide reverb, low dynamics, loopable",
+ "lyrics": "[Instrumental]",
+ "duration": 150,
+ "steps": 32,
+ "lang": "tr",
+ "seed": 4884,
+ "gen_seconds": 767,
+ "model": "ACE-Step 1.5 turbo (MIT)",
+ "credit": "Music generated with ACE-Step 1.5 (MIT License)"
+}
