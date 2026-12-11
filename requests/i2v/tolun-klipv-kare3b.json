@@ -1,0 +1,392 @@
+{
+ "name": "tolun-klipv-kare3b",
+ "machine": "NvidiaTeslaT4",
+ "t2i_model": "SG161222/RealVisXL_V5.0",
+ "ip_adapter": true,
+ "items": [
+  {
+   "id": "murekkep_s1",
+   "model": "t2i",
+   "size": [
+    832,
+    1216
+   ],
+   "cands": 2,
+   "seed": 15537,
+   "steps": 30,
+   "cfg": 5.0,
+   "action": "black ink rising upward from an open notebook into the air and forming a miniature city",
+   "prompt": "black ink rising upward from an open notebook into the air and forming a miniature city, surreal cinematic music video still, dreamlike, epic scale, anamorphic, 35mm film, photorealistic, high detail, volumetric light, striking composition, night blue and gold color grade",
+   "negative": "people, person, face, cartoon, anime, childish, illustration, text, watermark, logo"
+  },
+  {
+   "id": "murekkep_s2",
+   "model": "t2i",
+   "size": [
+    832,
+    1216
+   ],
+   "cands": 2,
+   "seed": 15574,
+   "steps": 30,
+   "cfg": 5.0,
+   "ref": "i2v/tolun-kimlik-yeni11/murekkep_aday.png",
+   "ip_scale": 0.5,
+   "action": "a man wearing a matte black mask with ink drips running down from the eyes, like a stained page, the face completely hidden behind the mask, old cardigan, rolled shirt sleeves, ink-stained fingers, acoustic guitar",
+   "prompt": "a man wearing a matte black mask with ink drips running down from the eyes, like a stained page, the face completely hidden behind the mask, old cardigan, rolled shirt sleeves, ink-stained fingers, acoustic guitar, sitting with a guitar in a room whose walls are giant pages being written by invisible hands, surreal cinematic music video still, dreamlike, epic scale, anamorphic, 35mm film, photorealistic, high detail, volumetric light, striking composition, night blue and gold color grade",
+   "negative": "bare face, visible human face, mouth, eyes without mask, different mask, cartoon, anime, childish, illustration, text, watermark, logo, extra limbs, deformed hands"
+  },
+  {
+   "id": "murekkep_s3",
+   "model": "t2i",
+   "size": [
+    832,
+    1216
+   ],
+   "cands": 2,
+   "seed": 15611,
+   "steps": 30,
+   "cfg": 5.0,
+   "ref": "i2v/tolun-kimlik-yeni11/murekkep_aday.png",
+   "ip_scale": 0.5,
+   "action": "a man wearing a matte black mask with ink drips running down from the eyes, like a stained page, the face completely hidden behind the mask, old cardigan, rolled shirt sleeves, ink-stained fingers, acoustic guitar",
+   "prompt": "a man wearing a matte black mask with ink drips running down from the eyes, like a stained page, the face completely hidden behind the mask, old cardigan, rolled shirt sleeves, ink-stained fingers, acoustic guitar, huge waves of black ink crashing around him as he plays guitar, surreal cinematic music video still, dreamlike, epic scale, anamorphic, 35mm film, photorealistic, high detail, volumetric light, striking composition, night blue and gold color grade",
+   "negative": "bare face, visible human face, mouth, eyes without mask, different mask, cartoon, anime, childish, illustration, text, watermark, logo, extra limbs, deformed hands"
+  },
+  {
+   "id": "murekkep_s4",
+   "model": "t2i",
+   "size": [
+    832,
+    1216
+   ],
+   "cands": 2,
+   "seed": 15648,
+   "steps": 30,
+   "cfg": 5.0,
+   "action": "a closed old notebook on a wooden desk at dawn, a pen beside it",
+   "prompt": "a closed old notebook on a wooden desk at dawn, a pen beside it, surreal cinematic music video still, dreamlike, epic scale, anamorphic, 35mm film, photorealistic, high detail, volumetric light, striking composition, night blue and gold color grade",
+   "negative": "people, person, face, cartoon, anime, childish, illustration, text, watermark, logo"
+  },
+  {
+   "id": "pasaj_s1",
+   "model": "t2i",
+   "size": [
+    832,
+    1216
+   ],
+   "cands": 2,
+   "seed": 16037,
+   "steps": 30,
+   "cfg": 5.0,
+   "action": "an old Istanbul city bus driving through a night sky full of neon clouds",
+   "prompt": "an old Istanbul city bus driving through a night sky full of neon clouds, surreal cinematic music video still, dreamlike, epic scale, anamorphic, 35mm film, photorealistic, high detail, volumetric light, striking composition, night blue and gold color grade",
+   "negative": "people, person, face, cartoon, anime, childish, illustration, text, watermark, logo"
+  },
+  {
+   "id": "pasaj_s2",
+   "model": "t2i",
+   "size": [
+    832,
+    1216
+   ],
+   "cands": 2,
+   "seed": 16074,
+   "steps": 30,
+   "cfg": 5.0,
+   "ref": "i2v/tolun-kimlik-yeni11/pasaj_aday.png",
+   "ip_scale": 0.5,
+   "action": "a man wearing a scratched black leather mask with a cassette tape strip stitched across the eyes, the face completely hidden behind the mask, worn leather jacket, band t-shirt, chains, old headphones around the neck",
+   "prompt": "a man wearing a scratched black leather mask with a cassette tape strip stitched across the eyes, the face completely hidden behind the mask, worn leather jacket, band t-shirt, chains, old headphones around the neck, sitting on the roof of a bus flying through the neon night sky, surreal cinematic music video still, dreamlike, epic scale, anamorphic, 35mm film, photorealistic, high detail, volumetric light, striking composition, night blue and gold color grade",
+   "negative": "bare face, visible human face, mouth, eyes without mask, different mask, cartoon, anime, childish, illustration, text, watermark, logo, extra limbs, deformed hands"
+  },
+  {
+   "id": "pasaj_s3",
+   "model": "t2i",
+   "size": [
+    832,
+    1216
+   ],
+   "cands": 2,
+   "seed": 16111,
+   "steps": 30,
+   "cfg": 5.0,
+   "ref": "i2v/tolun-kimlik-yeni11/pasaj_aday.png",
+   "ip_scale": 0.5,
+   "action": "a man wearing a scratched black leather mask with a cassette tape strip stitched across the eyes, the face completely hidden behind the mask, worn leather jacket, band t-shirt, chains, old headphones around the neck",
+   "prompt": "a man wearing a scratched black leather mask with a cassette tape strip stitched across the eyes, the face completely hidden behind the mask, worn leather jacket, band t-shirt, chains, old headphones around the neck, a cassette tape unspooling into giant glowing ribbons of light swirling around him above the city, surreal cinematic music video still, dreamlike, epic scale, anamorphic, 35mm film, photorealistic, high detail, volumetric light, striking composition, night blue and gold color grade",
+   "negative": "bare face, visible human face, mouth, eyes without mask, different mask, cartoon, anime, childish, illustration, text, watermark, logo, extra limbs, deformed hands"
+  },
+  {
+   "id": "pasaj_s4",
+   "model": "t2i",
+   "size": [
+    832,
+    1216
+   ],
+   "cands": 2,
+   "seed": 16148,
+   "steps": 30,
+   "cfg": 5.0,
+   "action": "an empty bus stop in the rain at night under a flickering neon sign",
+   "prompt": "an empty bus stop in the rain at night under a flickering neon sign, surreal cinematic music video still, dreamlike, epic scale, anamorphic, 35mm film, photorealistic, high detail, volumetric light, striking composition, night blue and gold color grade",
+   "negative": "people, person, face, cartoon, anime, childish, illustration, text, watermark, logo"
+  },
+  {
+   "id": "lal_s1",
+   "model": "t2i",
+   "size": [
+    832,
+    1216
+   ],
+   "cands": 2,
+   "seed": 16537,
+   "steps": 30,
+   "cfg": 5.0,
+   "action": "a lone bus stop with a glowing lamp standing in the middle of a calm ocean at night",
+   "prompt": "a lone bus stop with a glowing lamp standing in the middle of a calm ocean at night, surreal cinematic music video still, dreamlike, epic scale, anamorphic, 35mm film, photorealistic, high detail, volumetric light, striking composition, night blue and gold color grade",
+   "negative": "people, person, face, cartoon, anime, childish, illustration, text, watermark, logo"
+  },
+  {
+   "id": "lal_s2",
+   "model": "t2i",
+   "size": [
+    832,
+    1216
+   ],
+   "cands": 2,
+   "seed": 16574,
+   "steps": 30,
+   "cfg": 5.0,
+   "ref": "i2v/tolun-kimlik-duzelt5/lal_aday.png",
+   "ip_scale": 0.5,
+   "action": "a woman wearing a deep burgundy red velvet half-mask covering the mouth and nose, the upper face in deep shadow under a hood, the face completely hidden behind the mask, oversized dark wool coat, burgundy scarf, wired earphones, standing by a rainy night bus window",
+   "prompt": "a woman wearing a deep burgundy red velvet half-mask covering the mouth and nose, the upper face in deep shadow under a hood, the face completely hidden behind the mask, oversized dark wool coat, burgundy scarf, wired earphones, standing by a rainy night bus window, waiting at a bus stop in the middle of the ocean as a bus made of light arrives over the water, surreal cinematic music video still, dreamlike, epic scale, anamorphic, 35mm film, photorealistic, high detail, volumetric light, striking composition, night blue and gold color grade",
+   "negative": "bare face, visible human face, mouth, eyes without mask, different mask, cartoon, anime, childish, illustration, text, watermark, logo, extra limbs, deformed hands"
+  },
+  {
+   "id": "lal_s3",
+   "model": "t2i",
+   "size": [
+    832,
+    1216
+   ],
+   "cands": 2,
+   "seed": 16611,
+   "steps": 30,
+   "cfg": 5.0,
+   "ref": "i2v/tolun-kimlik-duzelt5/lal_aday.png",
+   "ip_scale": 0.5,
+   "action": "a woman wearing a deep burgundy red velvet half-mask covering the mouth and nose, the upper face in deep shadow under a hood, the face completely hidden behind the mask, oversized dark wool coat, burgundy scarf, wired earphones, standing by a rainy night bus window",
+   "prompt": "a woman wearing a deep burgundy red velvet half-mask covering the mouth and nose, the upper face in deep shadow under a hood, the face completely hidden behind the mask, oversized dark wool coat, burgundy scarf, wired earphones, standing by a rainy night bus window, her burgundy scarf becoming an endless river flowing up into the night sky, surreal cinematic music video still, dreamlike, epic scale, anamorphic, 35mm film, photorealistic, high detail, volumetric light, striking composition, night blue and gold color grade",
+   "negative": "bare face, visible human face, mouth, eyes without mask, different mask, cartoon, anime, childish, illustration, text, watermark, logo, extra limbs, deformed hands"
+  },
+  {
+   "id": "lal_s4",
+   "model": "t2i",
+   "size": [
+    832,
+    1216
+   ],
+   "cands": 2,
+   "seed": 16648,
+   "steps": 30,
+   "cfg": 5.0,
+   "action": "an empty bench with a pair of wired earphones left on it, night rain",
+   "prompt": "an empty bench with a pair of wired earphones left on it, night rain, surreal cinematic music video still, dreamlike, epic scale, anamorphic, 35mm film, photorealistic, high detail, volumetric light, striking composition, night blue and gold color grade",
+   "negative": "people, person, face, cartoon, anime, childish, illustration, text, watermark, logo"
+  },
+  {
+   "id": "nova_s1",
+   "model": "t2i",
+   "size": [
+    832,
+    1216
+   ],
+   "cands": 2,
+   "seed": 17037,
+   "steps": 30,
+   "cfg": 5.0,
+   "action": "a city skyline at night where lights rise from the windows and float up into the sky as stars",
+   "prompt": "a city skyline at night where lights rise from the windows and float up into the sky as stars, surreal cinematic music video still, dreamlike, epic scale, anamorphic, 35mm film, photorealistic, high detail, volumetric light, striking composition, night blue and gold color grade",
+   "negative": "people, person, face, cartoon, anime, childish, illustration, text, watermark, logo"
+  },
+  {
+   "id": "nova_s2",
+   "model": "t2i",
+   "size": [
+    832,
+    1216
+   ],
+   "cands": 2,
+   "seed": 17074,
+   "steps": 30,
+   "cfg": 5.0,
+   "ref": "i2v/tolun-kimlik-duzelt5/nova_aday.png",
+   "ip_scale": 0.5,
+   "action": "four women wearing matching glossy white masks with a small silver star on each forehead, the face completely hidden behind the mask, coordinated black and silver stage outfits, platform boots, each member a different violet, silver, blue or pink accent",
+   "prompt": "four women wearing matching glossy white masks with a small silver star on each forehead, the face completely hidden behind the mask, coordinated black and silver stage outfits, platform boots, each member a different violet, silver, blue or pink accent, walking in a row on a glass bridge above the clouds at night, surreal cinematic music video still, dreamlike, epic scale, anamorphic, 35mm film, photorealistic, high detail, volumetric light, striking composition, night blue and gold color grade",
+   "negative": "bare face, visible human face, mouth, eyes without mask, different mask, cartoon, anime, childish, illustration, text, watermark, logo, extra limbs, deformed hands"
+  },
+  {
+   "id": "nova_s3",
+   "model": "t2i",
+   "size": [
+    832,
+    1216
+   ],
+   "cands": 2,
+   "seed": 17111,
+   "steps": 30,
+   "cfg": 5.0,
+   "ref": "i2v/tolun-kimlik-duzelt5/nova_aday.png",
+   "ip_scale": 0.5,
+   "action": "four women wearing matching glossy white masks with a small silver star on each forehead, the face completely hidden behind the mask, coordinated black and silver stage outfits, platform boots, each member a different violet, silver, blue or pink accent",
+   "prompt": "four women wearing matching glossy white masks with a small silver star on each forehead, the face completely hidden behind the mask, coordinated black and silver stage outfits, platform boots, each member a different violet, silver, blue or pink accent, standing together as the sky behind them explodes in a violet supernova, surreal cinematic music video still, dreamlike, epic scale, anamorphic, 35mm film, photorealistic, high detail, volumetric light, striking composition, night blue and gold color grade",
+   "negative": "bare face, visible human face, mouth, eyes without mask, different mask, cartoon, anime, childish, illustration, text, watermark, logo, extra limbs, deformed hands"
+  },
+  {
+   "id": "nova_s4",
+   "model": "t2i",
+   "size": [
+    832,
+    1216
+   ],
+   "cands": 2,
+   "seed": 17148,
+   "steps": 30,
+   "cfg": 5.0,
+   "action": "a dark empty room with a single small glowing star floating in the air",
+   "prompt": "a dark empty room with a single small glowing star floating in the air, surreal cinematic music video still, dreamlike, epic scale, anamorphic, 35mm film, photorealistic, high detail, volumetric light, striking composition, night blue and gold color grade",
+   "negative": "people, person, face, cartoon, anime, childish, illustration, text, watermark, logo"
+  },
+  {
+   "id": "frekans_s1",
+   "model": "t2i",
+   "size": [
+    832,
+    1216
+   ],
+   "cands": 2,
+   "seed": 17537,
+   "steps": 30,
+   "cfg": 5.0,
+   "action": "a giant radio tower emitting visible sound waves rippling through storm clouds at night",
+   "prompt": "a giant radio tower emitting visible sound waves rippling through storm clouds at night, surreal cinematic music video still, dreamlike, epic scale, anamorphic, 35mm film, photorealistic, high detail, volumetric light, striking composition, night blue and gold color grade",
+   "negative": "people, person, face, cartoon, anime, childish, illustration, text, watermark, logo"
+  },
+  {
+   "id": "frekans_s2",
+   "model": "t2i",
+   "size": [
+    832,
+    1216
+   ],
+   "cands": 2,
+   "seed": 17574,
+   "steps": 30,
+   "cfg": 5.0,
+   "ref": "i2v/tolun-kimlik-duzelt5/frekans_aday.png",
+   "ip_scale": 0.5,
+   "action": "four men wearing matching chrome masks with an engraved sound-wave line across the eyes, the face completely hidden behind the mask, tailored dark navy streetwear suits with reflective details, each member a slightly different cut",
+   "prompt": "four men wearing matching chrome masks with an engraved sound-wave line across the eyes, the face completely hidden behind the mask, tailored dark navy streetwear suits with reflective details, each member a slightly different cut, standing on a rooftop as visible sound waves pass through their bodies, surreal cinematic music video still, dreamlike, epic scale, anamorphic, 35mm film, photorealistic, high detail, volumetric light, striking composition, night blue and gold color grade",
+   "negative": "bare face, visible human face, mouth, eyes without mask, different mask, cartoon, anime, childish, illustration, text, watermark, logo, extra limbs, deformed hands"
+  },
+  {
+   "id": "frekans_s3",
+   "model": "t2i",
+   "size": [
+    832,
+    1216
+   ],
+   "cands": 2,
+   "seed": 17611,
+   "steps": 30,
+   "cfg": 5.0,
+   "ref": "i2v/tolun-kimlik-duzelt5/frekans_aday.png",
+   "ip_scale": 0.5,
+   "action": "four men wearing matching chrome masks with an engraved sound-wave line across the eyes, the face completely hidden behind the mask, tailored dark navy streetwear suits with reflective details, each member a slightly different cut",
+   "prompt": "four men wearing matching chrome masks with an engraved sound-wave line across the eyes, the face completely hidden behind the mask, tailored dark navy streetwear suits with reflective details, each member a slightly different cut, standing still while the whole city around them bends and pulses like a sound wave, surreal cinematic music video still, dreamlike, epic scale, anamorphic, 35mm film, photorealistic, high detail, volumetric light, striking composition, night blue and gold color grade",
+   "negative": "bare face, visible human face, mouth, eyes without mask, different mask, cartoon, anime, childish, illustration, text, watermark, logo, extra limbs, deformed hands"
+  },
+  {
+   "id": "frekans_s4",
+   "model": "t2i",
+   "size": [
+    832,
+    1216
+   ],
+   "cands": 2,
+   "seed": 17648,
+   "steps": 30,
+   "cfg": 5.0,
+   "action": "an old radio glowing alone in a dark room, dust in the light",
+   "prompt": "an old radio glowing alone in a dark room, dust in the light, surreal cinematic music video still, dreamlike, epic scale, anamorphic, 35mm film, photorealistic, high detail, volumetric light, striking composition, night blue and gold color grade",
+   "negative": "people, person, face, cartoon, anime, childish, illustration, text, watermark, logo"
+  },
+  {
+   "id": "kul_s1",
+   "model": "t2i",
+   "size": [
+    832,
+    1216
+   ],
+   "cands": 2,
+   "seed": 18037,
+   "steps": 30,
+   "cfg": 5.0,
+   "action": "a giant burning match in a dark room, its smoke forming the silhouette of a woman",
+   "prompt": "a giant burning match in a dark room, its smoke forming the silhouette of a woman, surreal cinematic music video still, dreamlike, epic scale, anamorphic, 35mm film, photorealistic, high detail, volumetric light, striking composition, night blue and gold color grade",
+   "negative": "people, person, face, cartoon, anime, childish, illustration, text, watermark, logo"
+  },
+  {
+   "id": "kul_s2",
+   "model": "t2i",
+   "size": [
+    832,
+    1216
+   ],
+   "cands": 2,
+   "seed": 18074,
+   "steps": 30,
+   "cfg": 5.0,
+   "ref": "i2v/tolun-kimlik-yeni11/kul_aday.png",
+   "ip_scale": 0.5,
+   "action": "a woman wearing a black lace mask with gold ember-like flecks around the eyes, the face completely hidden behind the mask, long black velvet dress, gloves, a single burnt match in hand",
+   "prompt": "a woman wearing a black lace mask with gold ember-like flecks around the eyes, the face completely hidden behind the mask, long black velvet dress, gloves, a single burnt match in hand, walking through a long corridor where smoke drifts along the floor like water, surreal cinematic music video still, dreamlike, epic scale, anamorphic, 35mm film, photorealistic, high detail, volumetric light, striking composition, night blue and gold color grade",
+   "negative": "bare face, visible human face, mouth, eyes without mask, different mask, cartoon, anime, childish, illustration, text, watermark, logo, extra limbs, deformed hands"
+  },
+  {
+   "id": "kul_s3",
+   "model": "t2i",
+   "size": [
+    832,
+    1216
+   ],
+   "cands": 2,
+   "seed": 18111,
+   "steps": 30,
+   "cfg": 5.0,
+   "ref": "i2v/tolun-kimlik-yeni11/kul_aday.png",
+   "ip_scale": 0.5,
+   "action": "a woman wearing a black lace mask with gold ember-like flecks around the eyes, the face completely hidden behind the mask, long black velvet dress, gloves, a single burnt match in hand",
+   "prompt": "a woman wearing a black lace mask with gold ember-like flecks around the eyes, the face completely hidden behind the mask, long black velvet dress, gloves, a single burnt match in hand, her velvet dress dissolving into smoke and glowing embers, surreal cinematic music video still, dreamlike, epic scale, anamorphic, 35mm film, photorealistic, high detail, volumetric light, striking composition, night blue and gold color grade",
+   "negative": "bare face, visible human face, mouth, eyes without mask, different mask, cartoon, anime, childish, illustration, text, watermark, logo, extra limbs, deformed hands"
+  },
+  {
+   "id": "kul_s4",
+   "model": "t2i",
+   "size": [
+    832,
+    1216
+   ],
+   "cands": 2,
+   "seed": 18148,
+   "steps": 30,
+   "cfg": 5.0,
+   "action": "an ashtray with a still-burning cigarette, a slow curl of smoke, wine glass, dark",
+   "prompt": "an ashtray with a still-burning cigarette, a slow curl of smoke, wine glass, dark, surreal cinematic music video still, dreamlike, epic scale, anamorphic, 35mm film, photorealistic, high detail, volumetric light, striking composition, night blue and gold color grade",
+   "negative": "people, person, face, cartoon, anime, childish, illustration, text, watermark, logo"
+  }
+ ]
+}
