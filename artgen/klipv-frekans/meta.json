@@ -1,0 +1,31 @@
+{
+ "name": "klipv-frekans",
+ "model": "SG161222/RealVisXL_V5.0",
+ "license": "CreativeML OpenRAIL-M (model); outputs ours",
+ "shots": [
+  {
+   "id": "frekans_s1",
+   "prompt": "a giant radio tower emitting visible sound waves rippling through storm clouds at night, surreal cinematic music video still, dreamlike, epic scale, anamorphic, 35mm film, photorealistic, high detail, volumetric light, striking composition, night blue and gold color grade",
+   "seed": 17537,
+   "sec": 461.2
+  },
+  {
+   "id": "frekans_s2",
+   "prompt": "four men wearing matching chrome masks with an engraved sound-wave line across the eyes, the face completely hidden behind the mask, tailored dark navy streetwear suits with reflective details, each member a slightly different cut, standing on a rooftop as visible sound waves pass through their bodies, surreal cinematic music video still, dreamlike, epic scale, anamorphic, 35mm film, photorealistic, high detail, volumetric light, striking composition, night blue and gold color grade",
+   "seed": 17574,
+   "sec": 449.7
+  },
+  {
+   "id": "frekans_s3",
+   "prompt": "four men wearing matching chrome masks with an engraved sound-wave line across the eyes, the face completely hidden behind the mask, tailored dark navy streetwear suits with reflective details, each member a slightly different cut, standing still while the whole city around them bends and pulses like a sound wave, surreal cinematic music video still, dreamlike, epic scale, anamorphic, 35mm film, photorealistic, high detail, volumetric light, striking composition, night blue and gold color grade",
+   "seed": 17611,
+   "sec": 447.8
+  },
+  {
+   "id": "frekans_s4",
+   "prompt": "an old radio glowing alone in a dark room, dust in the light, surreal cinematic music video still, dreamlike, epic scale, anamorphic, 35mm film, photorealistic, high detail, volumetric light, striking composition, night blue and gold color grade",
+   "seed": 17648,
+   "sec": 453.8
+  }
+ ]
+}
