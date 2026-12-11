@@ -1,0 +1,31 @@
+{
+ "name": "klipv-golge",
+ "model": "SG161222/RealVisXL_V5.0",
+ "license": "CreativeML OpenRAIL-M (model); outputs ours",
+ "shots": [
+  {
+   "id": "golge_s1",
+   "prompt": "the enormous shadow of a hooded man stretching across an entire night city skyline, as tall as the skyscrapers, wet streets, neon haze, surreal cinematic music video still, dreamlike, epic scale, anamorphic, 35mm film, photorealistic, high detail, volumetric light, striking composition",
+   "seed": 9641,
+   "sec": 315.0
+  },
+  {
+   "id": "golge_s2",
+   "prompt": "a man in a long black hooded coat, hood always up, the face hidden in total darkness inside the hood with only two faint glowing amber eyes, walking on a street while the whole city hangs upside down in the sky above him like a mirror, night, rain, wide shot, surreal cinematic music video still, dreamlike, epic scale, anamorphic, 35mm film, photorealistic, high detail, volumetric light, striking composition",
+   "seed": 9682,
+   "sec": 276.0
+  },
+  {
+   "id": "golge_s3",
+   "prompt": "a long avenue at night where the street lamps switch off one by one into darkness toward the camera, rain, wet asphalt reflections, surreal cinematic music video still, dreamlike, epic scale, anamorphic, 35mm film, photorealistic, high detail, volumetric light, striking composition",
+   "seed": 9723,
+   "sec": 274.4
+  },
+  {
+   "id": "golge_s4",
+   "prompt": "a man in a long black hooded coat, hood always up, the face hidden in total darkness inside the hood with only two faint glowing amber eyes, standing in heavy rain, his black coat and silhouette slowly dissolving into dark smoke and raindrops, neon backlight, surreal cinematic music video still, dreamlike, epic scale, anamorphic, 35mm film, photorealistic, high detail, volumetric light, striking composition",
+   "seed": 9764,
+   "sec": 280.2
+  }
+ ]
+}
