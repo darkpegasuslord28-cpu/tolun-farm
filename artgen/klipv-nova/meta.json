@@ -1,0 +1,31 @@
+{
+ "name": "klipv-nova",
+ "model": "SG161222/RealVisXL_V5.0",
+ "license": "CreativeML OpenRAIL-M (model); outputs ours",
+ "shots": [
+  {
+   "id": "nova_s1",
+   "prompt": "a city skyline at night where lights rise from the windows and float up into the sky as stars, surreal cinematic music video still, dreamlike, epic scale, anamorphic, 35mm film, photorealistic, high detail, volumetric light, striking composition, night blue and gold color grade",
+   "seed": 17037,
+   "sec": 273.7
+  },
+  {
+   "id": "nova_s2",
+   "prompt": "four women wearing matching glossy white masks with a small silver star on each forehead, the face completely hidden behind the mask, coordinated black and silver stage outfits, platform boots, each member a different violet, silver, blue or pink accent, walking in a row on a glass bridge above the clouds at night, surreal cinematic music video still, dreamlike, epic scale, anamorphic, 35mm film, photorealistic, high detail, volumetric light, striking composition, night blue and gold color grade",
+   "seed": 17074,
+   "sec": 238.6
+  },
+  {
+   "id": "nova_s3",
+   "prompt": "four women wearing matching glossy white masks with a small silver star on each forehead, the face completely hidden behind the mask, coordinated black and silver stage outfits, platform boots, each member a different violet, silver, blue or pink accent, standing together as the sky behind them explodes in a violet supernova, surreal cinematic music video still, dreamlike, epic scale, anamorphic, 35mm film, photorealistic, high detail, volumetric light, striking composition, night blue and gold color grade",
+   "seed": 17111,
+   "sec": 246.6
+  },
+  {
+   "id": "nova_s4",
+   "prompt": "a dark empty room with a single small glowing star floating in the air, surreal cinematic music video still, dreamlike, epic scale, anamorphic, 35mm film, photorealistic, high detail, volumetric light, striking composition, night blue and gold color grade",
+   "seed": 17148,
+   "sec": 241.1
+  }
+ ]
+}
