@@ -1,0 +1,15 @@
+{
+ "id": "kam_ruzgar_b",
+ "title": "Rüzgâr Benim Sesim",
+ "bpm": 92,
+ "keyscale": "D minor",
+ "caption": "Tuvan and Altai throat singing, deep kargyraa undertone voice and whistling sygyt overtones, male, hypnotic shamanic chant, dark cinematic electronic beat, deep sub bass, frame drum, igil horsehead fiddle drone, wind ambience, mystical and powerful, sparse Turkish words",
+ "lyrics": "[Intro]\n\n[Verse 1]\nDağ uyur, rüzgâr uyanık\ntaş üstünde bir ateş yanık\nata sesi, kurt sesi\nboğazımdan çıkar ikisi\n\n[Chorus]\nHey, gök tanrı\nrüzgâr benim sesim\nhey, kara dağ\nyankın benim nefesim\n\n[Instrumental]\n\n[Verse 2]\nAk bulut, kara bulut\nyolcu ol, yolunu unut\nbir ses gelir derinden\nyüz yıl önce gelmiş yerinden\n\n[Chorus]\nHey, gök tanrı\nrüzgâr benim sesim\nhey, kara dağ\nyankın benim nefesim\n\n[Outro]",
+ "duration": 150,
+ "steps": 24,
+ "lang": "tr",
+ "seed": 332,
+ "gen_seconds": 790,
+ "model": "ACE-Step 1.5 turbo (MIT)",
+ "credit": "Music generated with ACE-Step 1.5 (MIT License)"
+}
