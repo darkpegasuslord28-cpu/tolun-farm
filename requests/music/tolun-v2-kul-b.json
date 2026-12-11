@@ -1,0 +1,18 @@
+{
+ "name": "tolun-v2-kul-b",
+ "lang": "tr",
+ "tracks": [
+  {
+   "id": "v2_kul_b",
+   "title": "Duman",
+   "bpm": 70,
+   "keyscale": "G minor",
+   "caption": "Dark soul alternative jazz-pop, deep smoky female contralto, velvet chest resonance, soulful melodic turns, controlled vocal breaks, sparse wide vibrato, upright bass, piano, string pads, jazz drums with brushes, dark cinematic mood, clear Turkish diction, smoky muted trumpet solo and upright bass walk, dynamic arrangement: soft intimate intro, gradual build, explosive emotional chorus, dramatic breakdown before the final chorus, key change up in the last chorus, signature instrumental hook and a short instrumental solo, expressive vocal runs, melismas and ornaments, breaths and emotional cries, call-and-response backing vocals, wide dynamics, cinematic mix, vocals upfront",
+   "lyrics": "[Intro]\n\n[Verse 1]\nKül tablası taşıyor gece\nradyoda eski bir caz çalıyor\nsenin bıraktığın son sigara\nhâlâ masada, yanmadan duruyor\n\n[Pre-Chorus]\nYakmadım, yakamadım\nkibriti avucumda tuttum\n\n[Chorus]\nDuman oldum, duman\npencereden süzüldüm sana\nduman oldum, duman\ndokunamazsın, ama buradayım\n\n[Verse 2]\nKadife perdeler kapalı\nayna bile beni tanımıyor\ndudağımda kırmızı bir iz\nkime ait, kimse sormuyor\n\n[Chorus]\nDuman oldum, duman\npencereden süzüldüm sana\nduman oldum, duman\ndokunamazsın, ama buradayım\n\n[Instrumental Solo]\n\n[Bridge]\nBir kibrit, bir nefes\nbir de sen\n\n[Breakdown]\n\n[Final Chorus]\nDuman oldum, duman\npencereden süzüldüm sana\nduman oldum, duman\nrüzgâr esince kayboluyorum\n\n[Outro]",
+   "duration": 185,
+   "steps": 32,
+   "lang": "tr",
+   "seed": 2070
+  }
+ ]
+}

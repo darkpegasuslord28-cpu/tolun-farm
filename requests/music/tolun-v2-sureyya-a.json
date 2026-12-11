@@ -1,0 +1,18 @@
+{
+ "name": "tolun-v2-sureyya-a",
+ "lang": "tr",
+ "tracks": [
+  {
+   "id": "v2_sureyya_a",
+   "title": "Son Perde",
+   "bpm": 66,
+   "keyscale": "C minor",
+   "caption": "Turkish classical crossover aria, powerful female lyric soprano, crystalline projection, refined bel canto legato, controlled classical vibrato, dramatic dynamic range, full symphony orchestra, piano, choir in chorus, precise Turkish diction, soaring violin solo and full orchestra swell, dynamic arrangement: soft intimate intro, gradual build, explosive emotional chorus, dramatic breakdown before the final chorus, key change up in the last chorus, signature instrumental hook and a short instrumental solo, expressive vocal runs, melismas and ornaments, breaths and emotional cries, call-and-response backing vocals, wide dynamics, cinematic mix, vocals upfront",
+   "lyrics": "[Intro]\n\n[Verse 1]\nSalon boş, ışık tek bir sütun\ntozlar uçuşur sesimin içinde\nbir zamanlar binler dinlerdi\nşimdi bir sandalye, bir de gece\n\n[Pre-Chorus]\nAma ben söylerim yine de\nses kalır, insan gitse de\n\n[Chorus]\nSon perde, açıl son kez\nbu nota sizin olsun\nson perde, açıl son kez\nsesim göğe ulaşsın\n\n[Verse 2]\nKostümüm soldu, maskem çatladı\nalkışlar yankı oldu duvarda\nama ciğerimde bir nefes var\nonu da bırakacağım burada\n\n[Chorus]\nSon perde, açıl son kez\nbu nota sizin olsun\nson perde, açıl son kez\nsesim göğe ulaşsın\n\n[Instrumental Solo]\n\n[Bridge]\nDuyun beni, duyun beni\nson kez, son kez yükseliyorum\n\n[Breakdown]\n\n[Final Chorus]\nSon perde, açıl son kez\nbu nota sizin olsun\nson perde, kapanırken\nsesim burada kalsın\n\n[Outro]",
+   "duration": 185,
+   "steps": 32,
+   "lang": "tr",
+   "seed": 1066
+  }
+ ]
+}

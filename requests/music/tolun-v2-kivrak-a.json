@@ -1,0 +1,18 @@
+{
+ "name": "tolun-v2-kivrak-a",
+ "lang": "tr",
+ "tracks": [
+  {
+   "id": "v2_kivrak_a",
+   "title": "Yaylaya Dön",
+   "bpm": 142,
+   "keyscale": "D dorian",
+   "caption": "Black Sea folk rock, bright agile male tenor, forward nasal resonance, rapid syllables and quick ornaments, short fast vibrato, energetic kemençe lead, tulum, acoustic guitar, punchy drums and bass, horon dance rhythm, playful regional Turkish inflection, fast kemençe solo and tulum riff, dynamic arrangement: soft intimate intro, gradual build, explosive emotional chorus, dramatic breakdown before the final chorus, key change up in the last chorus, signature instrumental hook and a short instrumental solo, expressive vocal runs, melismas and ornaments, breaths and emotional cries, call-and-response backing vocals, wide dynamics, cinematic mix, vocals upfront",
+   "lyrics": "[Intro]\n\n[Verse 1]\nSis indi dereye, kemençe uyandı\nyayla yolu çamur, ayaklar yorgun\nama bir türkü düştü ağzımdan\nbütün köy duydu, kimse durmadı\n\n[Pre-Chorus]\nHey uşaklar, el ele\nomuz omuza, gel gele\n\n[Chorus]\nYaylaya dön, yaylaya dön\nşehir seni unutsun\nyaylaya dön, yaylaya dön\nhoron seni bulsun\n\n[Verse 2]\nAnnem çay koydu taş ocakta\nbabam ağzında eski bir mani\nkızlar güldü, rüzgâr dağıttı\ngönlüm kaldı yamaçta bir yeri\n\n[Chorus]\nYaylaya dön, yaylaya dön\nşehir seni unutsun\nyaylaya dön, yaylaya dön\nhoron seni bulsun\n\n[Instrumental Solo]\n\n[Bridge]\nDurursan düşersin, durma\nkemençe sustu mu, kurma\n\n[Breakdown]\n\n[Final Chorus]\nYaylaya dön, yaylaya dön\nşehir seni unutsun\nyaylaya dön, yaylaya dön\nhoron seni bulsun\n\n[Outro]",
+   "duration": 185,
+   "steps": 32,
+   "lang": "tr",
+   "seed": 1142
+  }
+ ]
+}

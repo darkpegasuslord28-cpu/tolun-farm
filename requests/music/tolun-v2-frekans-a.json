@@ -1,0 +1,18 @@
+{
+ "name": "tolun-v2-frekans-a",
+ "lang": "tr",
+ "tracks": [
+  {
+   "id": "v2_frekans_a",
+   "title": "Sinyal",
+   "bpm": 104,
+   "keyscale": "C minor",
+   "caption": "Turkish boy band modern pop R&B, polished male vocal ensemble, bright lead tenor contrasting warm baritones, layered harmonies, smooth falsetto transitions, rhythmic ad-libs, groovy synth bass, crisp electronic drums, contemporary pop R&B energy, clear Turkish diction, smooth guitar riff and falsetto harmony break, dynamic arrangement: soft intimate intro, gradual build, explosive emotional chorus, dramatic breakdown before the final chorus, key change up in the last chorus, signature instrumental hook and a short instrumental solo, expressive vocal runs, melismas and ornaments, breaths and emotional cries, call-and-response backing vocals, wide dynamics, cinematic mix, vocals upfront",
+   "lyrics": "[Intro]\n\n[Verse 1]\nMesajın geldi gece ikide\n\"uyanık mısın\" sadece iki kelime\ncevap yazdım sildim yazdım\nkalbim aynı frekansta yine\n\n[Pre-Chorus]\nKopma, kopma\nsinyal zayıf ama var\n\n[Chorus]\nSinyal sende, sinyal bende\naynı dalgada buluşalım\nsinyal sende, sinyal bende\nbu gece kopmadan konuşalım\n\n[Verse 2]\nŞarj yüzde üç, yağmur camda\nyine de kapatmam telefonu\nsesini duymak yeter bana\nşehrin bütün gürültüsünden çok\n\n[Chorus]\nSinyal sende, sinyal bende\naynı dalgada buluşalım\nsinyal sende, sinyal bende\nbu gece kopmadan konuşalım\n\n[Instrumental Break]\n\n[Bridge]\nDört ses, tek kalp\ndinle, dinle\n\n[Breakdown]\n\n[Final Chorus]\nSinyal sende, sinyal bende\naynı dalgada buluşalım\nsinyal sende, sinyal bende\nbu gece kopmadan konuşalım\n\n[Outro]",
+   "duration": 185,
+   "steps": 32,
+   "lang": "tr",
+   "seed": 1104
+  }
+ ]
+}

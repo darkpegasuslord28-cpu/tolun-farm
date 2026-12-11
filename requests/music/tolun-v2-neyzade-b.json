@@ -1,0 +1,18 @@
+{
+ "name": "tolun-v2-neyzade-b",
+ "lang": "tr",
+ "tracks": [
+  {
+   "id": "v2_neyzade_b",
+   "title": "Kamışın Sırrı",
+   "bpm": 58,
+   "keyscale": "D minor",
+   "caption": "Turkish Sufi mystical ambient song, serene male lyric tenor, airy intimate resonance, restrained makam-inspired melismas, spiritual phrasing, gentle vibrato, meditative pauses, solo ney, tanbur, kanun, soft bendir, warm reverb pads, warm Turkish pronunciation, long ney taksim and kanun ornaments, dynamic arrangement: soft intimate intro, gradual build, explosive emotional chorus, dramatic breakdown before the final chorus, key change up in the last chorus, signature instrumental hook and a short instrumental solo, expressive vocal runs, melismas and ornaments, breaths and emotional cries, call-and-response backing vocals, wide dynamics, cinematic mix, vocals upfront",
+   "lyrics": "[Intro]\n\n[Verse 1]\nBir kamış kestim sazlıktan\niçini boşalttım yavaşça\ndokuz delik açtım göğsüne\ndokuz ah çıktı aynı anda\n\n[Pre-Chorus]\nSus dedim nefsime, sus\ndinle şimdi, dinle\n\n[Chorus]\nKamışın sırrı ayrılıktır\nyanmayan ses vermez\nkamışın sırrı ayrılıktır\nağlamayan kalp söylemez\n\n[Verse 2]\nMum eridi gece yarısı\ngölgem duvarda döndü durdu\nbir nefes verdim karanlığa\nkaranlık bana nur oldu\n\n[Chorus]\nKamışın sırrı ayrılıktır\nyanmayan ses vermez\nkamışın sırrı ayrılıktır\nağlamayan kalp söylemez\n\n[Instrumental Solo]\n\n[Bridge]\nHû, hû\nyol içimde, yolcu benim\n\n[Breakdown]\n\n[Final Chorus]\nKamışın sırrı ayrılıktır\nyanmayan ses vermez\nkamışın sırrı kavuşmaktır\nnefes nefese değince\n\n[Outro]",
+   "duration": 185,
+   "steps": 32,
+   "lang": "tr",
+   "seed": 2058
+  }
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "name": "tolun-v2-pasaj-a",
+ "lang": "tr",
+ "tracks": [
+  {
+   "id": "v2_pasaj_a",
+   "title": "Gece Yarısı Otobüsü",
+   "bpm": 128,
+   "keyscale": "B minor",
+   "caption": "2000s Turkish alternative rock, edgy male tenor, gritty midrange rasp, expressive chest-driven choruses, restrained distortion, youthful urgency, electric guitars, bass, live drums, analog synth layers, alternative rock phrasing, natural Turkish articulation, raw electric guitar solo with analog synth, dynamic arrangement: soft intimate intro, gradual build, explosive emotional chorus, dramatic breakdown before the final chorus, key change up in the last chorus, signature instrumental hook and a short instrumental solo, expressive vocal runs, melismas and ornaments, breaths and emotional cries, call-and-response backing vocals, wide dynamics, cinematic mix, vocals upfront",
+   "lyrics": "[Intro]\n\n[Verse 1]\nSon otobüs kaçtı, cebimde jeton\nyağmur yağıyor neon tabelaya\nkulaklıkta yirmi yıl önceki şarkı\nhâlâ aynı yerinde kırılıyor bant\n\n[Pre-Chorus]\nBağır, bağır, kimse duymasın\nbu şehir bizi unutsun\n\n[Chorus]\nGece yarısı otobüsü\ngeç kaldık yine hayata\ngece yarısı otobüsü\ngötür bizi en başa\n\n[Verse 2]\nPasajın kapısı kilitli artık\nduvarda hâlâ adımız yazılı\no gün söz verdik, büyümeyeceğiz\nbüyüdük, ama söz hâlâ yazılı\n\n[Chorus]\nGece yarısı otobüsü\ngeç kaldık yine hayata\ngece yarısı otobüsü\ngötür bizi en başa\n\n[Instrumental Solo]\n\n[Bridge]\nSesi aç, sesi aç\nbu gece bitmesin\n\n[Breakdown]\n\n[Final Chorus]\nGece yarısı otobüsü\ngeç kaldık yine hayata\ngece yarısı otobüsü\nbu sefer ben sürerim\n\n[Outro]",
+   "duration": 185,
+   "steps": 32,
+   "lang": "tr",
+   "seed": 1128
+  }
+ ]
+}
