@@ -1,0 +1,43 @@
+{
+ "name": "epik-katip",
+ "model": "SG161222/RealVisXL_V5.0",
+ "license": "CreativeML OpenRAIL-M (model); outputs ours",
+ "shots": [
+  {
+   "id": "katip_e1",
+   "prompt": "a man wearing a full face mask made of old brass typewriter keys and type letters riveted together, dark eye holes, letters A-Z embossed, the face fully covered by the mask, long dark charcoal wool coat, loose white shirt, ink-stained fingers, old letters in his pocket, standing on the edge of a colossal cliff above an ocean of clouds at golden sunrise, tiny figure, vast epic scale, color palette of charcoal black, sepia paper, ink blue, epic surreal cinematic film still, anamorphic, 35mm, photorealistic, volumetric light, awe",
+   "seed": 3122,
+   "sec": 204.1
+  },
+  {
+   "id": "katip_e2",
+   "prompt": "a man wearing a full face mask made of old brass typewriter keys and type letters riveted together, dark eye holes, letters A-Z embossed, the face fully covered by the mask, long dark charcoal wool coat, loose white shirt, ink-stained fingers, old letters in his pocket, standing in the center of a gigantic abandoned cathedral flooded with light beams and floating dust, epic scale, color palette of charcoal black, sepia paper, ink blue, epic surreal cinematic film still, anamorphic, 35mm, photorealistic, volumetric light, awe",
+   "seed": 3139,
+   "sec": 204.2
+  },
+  {
+   "id": "katip_e3",
+   "prompt": "a giant version of a full face mask made of old brass typewriter keys and type letters riveted together floating in a stormy sky above a dark sea, lightning, epic scale, color palette of charcoal black, sepia paper, ink blue, epic surreal cinematic film still, anamorphic, 35mm, photorealistic, volumetric light, awe",
+   "seed": 3156,
+   "sec": 205.5
+  },
+  {
+   "id": "katip_e4",
+   "prompt": "a man wearing a full face mask made of old brass typewriter keys and type letters riveted together, dark eye holes, letters A-Z embossed, the face fully covered by the mask, long dark charcoal wool coat, loose white shirt, ink-stained fingers, old letters in his pocket, walking through a desert of white sand under two giant moons, long shadow, surreal, color palette of charcoal black, sepia paper, ink blue, epic surreal cinematic film still, anamorphic, 35mm, photorealistic, volumetric light, awe",
+   "seed": 3173,
+   "sec": 205.7
+  },
+  {
+   "id": "katip_e5",
+   "prompt": "a man wearing a full face mask made of old brass typewriter keys and type letters riveted together, dark eye holes, letters A-Z embossed, the face fully covered by the mask, long dark charcoal wool coat, loose white shirt, ink-stained fingers, old letters in his pocket, standing among thousands of floating lanterns over a black mirror lake at night, color palette of charcoal black, sepia paper, ink blue, epic surreal cinematic film still, anamorphic, 35mm, photorealistic, volumetric light, awe",
+   "seed": 3190,
+   "sec": 202.3
+  },
+  {
+   "id": "katip_e6",
+   "prompt": "a massive grand theater stage standing alone in the middle of the ocean at night, spotlights cutting the fog, color palette of charcoal black, sepia paper, ink blue, epic surreal cinematic film still, anamorphic, 35mm, photorealistic, volumetric light, awe",
+   "seed": 3207,
+   "sec": 206.1
+  }
+ ]
+}
