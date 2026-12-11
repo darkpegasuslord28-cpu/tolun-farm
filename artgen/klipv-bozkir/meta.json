@@ -1,0 +1,31 @@
+{
+ "name": "klipv-bozkir",
+ "model": "SG161222/RealVisXL_V5.0",
+ "license": "CreativeML OpenRAIL-M (model); outputs ours",
+ "shots": [
+  {
+   "id": "bozkir_s1",
+   "prompt": "a huge rock floating above an endless golden steppe at dusk, long shadows, dust, surreal cinematic music video still, dreamlike, epic scale, anamorphic, 35mm film, photorealistic, high detail, volumetric light, striking composition, night blue and gold color grade",
+   "seed": 13037,
+   "sec": 264.2
+  },
+  {
+   "id": "bozkir_s2",
+   "prompt": "a man wearing a hand-carved wooden mask with Anatolian motifs, the face completely hidden behind the mask, old traveler's jacket, dusty boots, worn bag, walking alone on a dirt road that rises up into the clouds, golden hour, surreal cinematic music video still, dreamlike, epic scale, anamorphic, 35mm film, photorealistic, high detail, volumetric light, striking composition, night blue and gold color grade",
+   "seed": 13074,
+   "sec": 233.6
+  },
+  {
+   "id": "bozkir_s3",
+   "prompt": "a man wearing a hand-carved wooden mask with Anatolian motifs, the face completely hidden behind the mask, old traveler's jacket, dusty boots, worn bag, his long shadow on the ground turning into a herd of wild horses galloping across the steppe, surreal cinematic music video still, dreamlike, epic scale, anamorphic, 35mm film, photorealistic, high detail, volumetric light, striking composition, night blue and gold color grade",
+   "seed": 13111,
+   "sec": 237.4
+  },
+  {
+   "id": "bozkir_s4",
+   "prompt": "a lone old wooden door standing in the middle of the steppe, wind, dusk, surreal cinematic music video still, dreamlike, epic scale, anamorphic, 35mm film, photorealistic, high detail, volumetric light, striking composition, night blue and gold color grade",
+   "seed": 13148,
+   "sec": 235.5
+  }
+ ]
+}
