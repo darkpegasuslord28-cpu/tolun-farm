@@ -1,0 +1,15 @@
+{
+ "id": "cl_sessizlik",
+ "title": "Sessizliğin Haritası",
+ "bpm": 72,
+ "keyscale": "D major",
+ "caption": "Cinematic ambient pop ballad, breathy intimate female vocal close to the mic, felt piano with soft pedal noise, distant cello, slow swelling strings, heartbeat-like low kick that enters late, starts almost silent and builds for three minutes into a huge wall of strings, choir and big tom drums in the final chorus, then everything drops to a single piano note and a whisper, goosebumps, wide stereo, reverb tails, emotional crescendo, clear Turkish diction, vocals upfront",
+ "lyrics": "[Intro]\n\n[Verse 1]\nBir oda düşün, saat yok\nperdenin ardında sabah bekliyor\nkimse konuşmuyor ama\nher şey bir şey anlatıyor\n\n[Pre-Chorus]\nKulak ver,\nsessizlik de bir yol\n\n[Chorus]\nSessizliğin haritasında\nseni buldum, en ıssız yerde\nkalbim pusula, susuyor\nama hep sana dönüyor\n\n[Verse 2]\nÇaydanlığın ilk ıslığı\nbir kuşun kanat sesi\nkapı aralığından düşen ışık\nhepsi senin adını heceliyor\n\n[Chorus]\nSessizliğin haritasında\nseni buldum, en ıssız yerde\nkalbim pusula, susuyor\nama hep sana dönüyor\n\n[Bridge]\nAh, bağırsam duyulmazdı\nfısıldadım, dünya durdu\n\n[Final Chorus]\nSessizliğin haritasında\nseni buldum, en ıssız yerde\nkalbim pusula, susuyor\nama hep sana dönüyor\n\n[Outro]\nhep sana...",
+ "duration": 190,
+ "steps": 32,
+ "lang": "tr",
+ "seed": 1201,
+ "gen_seconds": 782,
+ "model": "ACE-Step 1.5 turbo (MIT)",
+ "credit": "Music generated with ACE-Step 1.5 (MIT License)"
+}
