@@ -1,0 +1,31 @@
+{
+ "name": "klipv-kul",
+ "model": "SG161222/RealVisXL_V5.0",
+ "license": "CreativeML OpenRAIL-M (model); outputs ours",
+ "shots": [
+  {
+   "id": "kul_s1",
+   "prompt": "a giant burning match in a dark room, its smoke forming the silhouette of a woman, surreal cinematic music video still, dreamlike, epic scale, anamorphic, 35mm film, photorealistic, high detail, volumetric light, striking composition, night blue and gold color grade",
+   "seed": 18037,
+   "sec": 423.5
+  },
+  {
+   "id": "kul_s2",
+   "prompt": "a woman wearing a black lace mask with gold ember-like flecks around the eyes, the face completely hidden behind the mask, long black velvet dress, gloves, a single burnt match in hand, walking through a long corridor where smoke drifts along the floor like water, surreal cinematic music video still, dreamlike, epic scale, anamorphic, 35mm film, photorealistic, high detail, volumetric light, striking composition, night blue and gold color grade",
+   "seed": 18074,
+   "sec": 399.5
+  },
+  {
+   "id": "kul_s3",
+   "prompt": "a woman wearing a black lace mask with gold ember-like flecks around the eyes, the face completely hidden behind the mask, long black velvet dress, gloves, a single burnt match in hand, her velvet dress dissolving into smoke and glowing embers, surreal cinematic music video still, dreamlike, epic scale, anamorphic, 35mm film, photorealistic, high detail, volumetric light, striking composition, night blue and gold color grade",
+   "seed": 18111,
+   "sec": 405.6
+  },
+  {
+   "id": "kul_s4",
+   "prompt": "an ashtray with a still-burning cigarette, a slow curl of smoke, wine glass, dark, surreal cinematic music video still, dreamlike, epic scale, anamorphic, 35mm film, photorealistic, high detail, volumetric light, striking composition, night blue and gold color grade",
+   "seed": 18148,
+   "sec": 423.6
+  }
+ ]
+}
