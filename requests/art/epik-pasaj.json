@@ -1,0 +1,42 @@
+{
+ "name": "epik-pasaj",
+ "model": "SG161222/RealVisXL_V5.0",
+ "style": "",
+ "negative": "bare face, visible human face, eyes without mask, cigarette, cartoon, anime, childish, illustration, text, letters, watermark, logo, extra limbs, deformed hands, blurry, lowres",
+ "width": 640,
+ "height": 1136,
+ "steps": 6,
+ "cfg": 1.5,
+ "shots": [
+  {
+   "id": "pasaj_e1",
+   "prompt": "a man wearing a scratched black leather mask with a cassette tape strip stitched across the eyes, the face fully covered by the mask, worn leather jacket, band t-shirt, chains, old headphones around the neck, standing on the edge of a colossal cliff above an ocean of clouds at golden sunrise, tiny figure, vast epic scale, color palette of black, rust red, neon cyan, epic surreal cinematic film still, anamorphic, 35mm, photorealistic, volumetric light, awe",
+   "seed": 3122
+  },
+  {
+   "id": "pasaj_e2",
+   "prompt": "a man wearing a scratched black leather mask with a cassette tape strip stitched across the eyes, the face fully covered by the mask, worn leather jacket, band t-shirt, chains, old headphones around the neck, standing in the center of a gigantic abandoned cathedral flooded with light beams and floating dust, epic scale, color palette of black, rust red, neon cyan, epic surreal cinematic film still, anamorphic, 35mm, photorealistic, volumetric light, awe",
+   "seed": 3139
+  },
+  {
+   "id": "pasaj_e3",
+   "prompt": "a giant version of a scratched black leather mask with a cassette tape strip stitched across the eyes floating in a stormy sky above a dark sea, lightning, epic scale, color palette of black, rust red, neon cyan, epic surreal cinematic film still, anamorphic, 35mm, photorealistic, volumetric light, awe",
+   "seed": 3156
+  },
+  {
+   "id": "pasaj_e4",
+   "prompt": "a man wearing a scratched black leather mask with a cassette tape strip stitched across the eyes, the face fully covered by the mask, worn leather jacket, band t-shirt, chains, old headphones around the neck, walking through a desert of white sand under two giant moons, long shadow, surreal, color palette of black, rust red, neon cyan, epic surreal cinematic film still, anamorphic, 35mm, photorealistic, volumetric light, awe",
+   "seed": 3173
+  },
+  {
+   "id": "pasaj_e5",
+   "prompt": "a man wearing a scratched black leather mask with a cassette tape strip stitched across the eyes, the face fully covered by the mask, worn leather jacket, band t-shirt, chains, old headphones around the neck, standing among thousands of floating lanterns over a black mirror lake at night, color palette of black, rust red, neon cyan, epic surreal cinematic film still, anamorphic, 35mm, photorealistic, volumetric light, awe",
+   "seed": 3190
+  },
+  {
+   "id": "pasaj_e6",
+   "prompt": "a massive grand theater stage standing alone in the middle of the ocean at night, spotlights cutting the fog, color palette of black, rust red, neon cyan, epic surreal cinematic film still, anamorphic, 35mm, photorealistic, volumetric light, awe",
+   "seed": 3207
+  }
+ ]
+}

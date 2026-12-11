@@ -1,0 +1,42 @@
+{
+ "name": "epik-kul",
+ "model": "SG161222/RealVisXL_V5.0",
+ "style": "",
+ "negative": "bare face, visible human face, eyes without mask, cigarette, cartoon, anime, childish, illustration, text, letters, watermark, logo, extra limbs, deformed hands, blurry, lowres",
+ "width": 640,
+ "height": 1136,
+ "steps": 6,
+ "cfg": 1.5,
+ "shots": [
+  {
+   "id": "kul_e1",
+   "prompt": "a woman wearing a black lace mask with gold ember-like flecks around the eyes, the face fully covered by the mask, long black velvet dress, gloves, a single burnt match in hand, standing on the edge of a colossal cliff above an ocean of clouds at golden sunrise, tiny figure, vast epic scale, color palette of charcoal, ember gold, wine red, epic surreal cinematic film still, anamorphic, 35mm, photorealistic, volumetric light, awe",
+   "seed": 3120
+  },
+  {
+   "id": "kul_e2",
+   "prompt": "a woman wearing a black lace mask with gold ember-like flecks around the eyes, the face fully covered by the mask, long black velvet dress, gloves, a single burnt match in hand, standing in the center of a gigantic abandoned cathedral flooded with light beams and floating dust, epic scale, color palette of charcoal, ember gold, wine red, epic surreal cinematic film still, anamorphic, 35mm, photorealistic, volumetric light, awe",
+   "seed": 3137
+  },
+  {
+   "id": "kul_e3",
+   "prompt": "a giant version of a black lace mask with gold ember-like flecks around the eyes floating in a stormy sky above a dark sea, lightning, epic scale, color palette of charcoal, ember gold, wine red, epic surreal cinematic film still, anamorphic, 35mm, photorealistic, volumetric light, awe",
+   "seed": 3154
+  },
+  {
+   "id": "kul_e4",
+   "prompt": "a woman wearing a black lace mask with gold ember-like flecks around the eyes, the face fully covered by the mask, long black velvet dress, gloves, a single burnt match in hand, walking through a desert of white sand under two giant moons, long shadow, surreal, color palette of charcoal, ember gold, wine red, epic surreal cinematic film still, anamorphic, 35mm, photorealistic, volumetric light, awe",
+   "seed": 3171
+  },
+  {
+   "id": "kul_e5",
+   "prompt": "a woman wearing a black lace mask with gold ember-like flecks around the eyes, the face fully covered by the mask, long black velvet dress, gloves, a single burnt match in hand, standing among thousands of floating lanterns over a black mirror lake at night, color palette of charcoal, ember gold, wine red, epic surreal cinematic film still, anamorphic, 35mm, photorealistic, volumetric light, awe",
+   "seed": 3188
+  },
+  {
+   "id": "kul_e6",
+   "prompt": "a massive grand theater stage standing alone in the middle of the ocean at night, spotlights cutting the fog, color palette of charcoal, ember gold, wine red, epic surreal cinematic film still, anamorphic, 35mm, photorealistic, volumetric light, awe",
+   "seed": 3205
+  }
+ ]
+}

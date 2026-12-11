@@ -1,0 +1,42 @@
+{
+ "name": "epik-mihenk",
+ "model": "SG161222/RealVisXL_V5.0",
+ "style": "",
+ "negative": "bare face, visible human face, eyes without mask, cigarette, cartoon, anime, childish, illustration, text, letters, watermark, logo, extra limbs, deformed hands, blurry, lowres",
+ "width": 640,
+ "height": 1136,
+ "steps": 6,
+ "cfg": 1.5,
+ "shots": [
+  {
+   "id": "mihenk_e1",
+   "prompt": "a man wearing a silver crescent moon metal mask, polished hammered silver, covering forehead to mouth, the face fully covered by the mask, dark burgundy velvet jacket, old prayer beads in hand, standing on the edge of a colossal cliff above an ocean of clouds at golden sunrise, tiny figure, vast epic scale, color palette of silver, burgundy, night blue, epic surreal cinematic film still, anamorphic, 35mm, photorealistic, volumetric light, awe",
+   "seed": 3123
+  },
+  {
+   "id": "mihenk_e2",
+   "prompt": "a man wearing a silver crescent moon metal mask, polished hammered silver, covering forehead to mouth, the face fully covered by the mask, dark burgundy velvet jacket, old prayer beads in hand, standing in the center of a gigantic abandoned cathedral flooded with light beams and floating dust, epic scale, color palette of silver, burgundy, night blue, epic surreal cinematic film still, anamorphic, 35mm, photorealistic, volumetric light, awe",
+   "seed": 3140
+  },
+  {
+   "id": "mihenk_e3",
+   "prompt": "a giant version of a silver crescent moon metal mask floating in a stormy sky above a dark sea, lightning, epic scale, color palette of silver, burgundy, night blue, epic surreal cinematic film still, anamorphic, 35mm, photorealistic, volumetric light, awe",
+   "seed": 3157
+  },
+  {
+   "id": "mihenk_e4",
+   "prompt": "a man wearing a silver crescent moon metal mask, polished hammered silver, covering forehead to mouth, the face fully covered by the mask, dark burgundy velvet jacket, old prayer beads in hand, walking through a desert of white sand under two giant moons, long shadow, surreal, color palette of silver, burgundy, night blue, epic surreal cinematic film still, anamorphic, 35mm, photorealistic, volumetric light, awe",
+   "seed": 3174
+  },
+  {
+   "id": "mihenk_e5",
+   "prompt": "a man wearing a silver crescent moon metal mask, polished hammered silver, covering forehead to mouth, the face fully covered by the mask, dark burgundy velvet jacket, old prayer beads in hand, standing among thousands of floating lanterns over a black mirror lake at night, color palette of silver, burgundy, night blue, epic surreal cinematic film still, anamorphic, 35mm, photorealistic, volumetric light, awe",
+   "seed": 3191
+  },
+  {
+   "id": "mihenk_e6",
+   "prompt": "a massive grand theater stage standing alone in the middle of the ocean at night, spotlights cutting the fog, color palette of silver, burgundy, night blue, epic surreal cinematic film still, anamorphic, 35mm, photorealistic, volumetric light, awe",
+   "seed": 3208
+  }
+ ]
+}

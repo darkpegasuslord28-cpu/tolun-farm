@@ -1,0 +1,42 @@
+{
+ "name": "epik-bozkir",
+ "model": "SG161222/RealVisXL_V5.0",
+ "style": "",
+ "negative": "bare face, visible human face, eyes without mask, cigarette, cartoon, anime, childish, illustration, text, letters, watermark, logo, extra limbs, deformed hands, blurry, lowres",
+ "width": 640,
+ "height": 1136,
+ "steps": 6,
+ "cfg": 1.5,
+ "shots": [
+  {
+   "id": "bozkir_e1",
+   "prompt": "a man wearing a hand-carved wooden mask with Anatolian motifs, the face fully covered by the mask, old traveler's jacket, dusty boots, worn bag, standing on the edge of a colossal cliff above an ocean of clouds at golden sunrise, tiny figure, vast epic scale, color palette of earth brown, wheat gold, dusk orange, epic surreal cinematic film still, anamorphic, 35mm, photorealistic, volumetric light, awe",
+   "seed": 3123
+  },
+  {
+   "id": "bozkir_e2",
+   "prompt": "a man wearing a hand-carved wooden mask with Anatolian motifs, the face fully covered by the mask, old traveler's jacket, dusty boots, worn bag, standing in the center of a gigantic abandoned cathedral flooded with light beams and floating dust, epic scale, color palette of earth brown, wheat gold, dusk orange, epic surreal cinematic film still, anamorphic, 35mm, photorealistic, volumetric light, awe",
+   "seed": 3140
+  },
+  {
+   "id": "bozkir_e3",
+   "prompt": "a giant version of a hand-carved wooden mask with Anatolian motifs floating in a stormy sky above a dark sea, lightning, epic scale, color palette of earth brown, wheat gold, dusk orange, epic surreal cinematic film still, anamorphic, 35mm, photorealistic, volumetric light, awe",
+   "seed": 3157
+  },
+  {
+   "id": "bozkir_e4",
+   "prompt": "a man wearing a hand-carved wooden mask with Anatolian motifs, the face fully covered by the mask, old traveler's jacket, dusty boots, worn bag, walking through a desert of white sand under two giant moons, long shadow, surreal, color palette of earth brown, wheat gold, dusk orange, epic surreal cinematic film still, anamorphic, 35mm, photorealistic, volumetric light, awe",
+   "seed": 3174
+  },
+  {
+   "id": "bozkir_e5",
+   "prompt": "a man wearing a hand-carved wooden mask with Anatolian motifs, the face fully covered by the mask, old traveler's jacket, dusty boots, worn bag, standing among thousands of floating lanterns over a black mirror lake at night, color palette of earth brown, wheat gold, dusk orange, epic surreal cinematic film still, anamorphic, 35mm, photorealistic, volumetric light, awe",
+   "seed": 3191
+  },
+  {
+   "id": "bozkir_e6",
+   "prompt": "a massive grand theater stage standing alone in the middle of the ocean at night, spotlights cutting the fog, color palette of earth brown, wheat gold, dusk orange, epic surreal cinematic film still, anamorphic, 35mm, photorealistic, volumetric light, awe",
+   "seed": 3208
+  }
+ ]
+}

@@ -1,0 +1,42 @@
+{
+ "name": "epik-kivrak",
+ "model": "SG161222/RealVisXL_V5.0",
+ "style": "",
+ "negative": "bare face, visible human face, eyes without mask, cigarette, cartoon, anime, childish, illustration, text, letters, watermark, logo, extra limbs, deformed hands, blurry, lowres",
+ "width": 640,
+ "height": 1136,
+ "steps": 6,
+ "cfg": 1.5,
+ "shots": [
+  {
+   "id": "kivrak_e1",
+   "prompt": "a man wearing a carved dark chestnut wooden mask with Black Sea wave patterns and small silver coins along the edge, smooth young face shape, no beard, the face fully covered by the mask, a young slim energetic man in his twenties, black wool horon vest over a white shirt, silver chain belt, black trousers, holding a kemençe, standing on the edge of a colossal cliff above an ocean of clouds at golden sunrise, tiny figure, vast epic scale, color palette of forest green, slate grey, silver, epic surreal cinematic film still, anamorphic, 35mm, photorealistic, volumetric light, awe",
+   "seed": 3123
+  },
+  {
+   "id": "kivrak_e2",
+   "prompt": "a man wearing a carved dark chestnut wooden mask with Black Sea wave patterns and small silver coins along the edge, smooth young face shape, no beard, the face fully covered by the mask, a young slim energetic man in his twenties, black wool horon vest over a white shirt, silver chain belt, black trousers, holding a kemençe, standing in the center of a gigantic abandoned cathedral flooded with light beams and floating dust, epic scale, color palette of forest green, slate grey, silver, epic surreal cinematic film still, anamorphic, 35mm, photorealistic, volumetric light, awe",
+   "seed": 3140
+  },
+  {
+   "id": "kivrak_e3",
+   "prompt": "a giant version of a carved dark chestnut wooden mask with Black Sea wave patterns and small silver coins along the edge floating in a stormy sky above a dark sea, lightning, epic scale, color palette of forest green, slate grey, silver, epic surreal cinematic film still, anamorphic, 35mm, photorealistic, volumetric light, awe",
+   "seed": 3157
+  },
+  {
+   "id": "kivrak_e4",
+   "prompt": "a man wearing a carved dark chestnut wooden mask with Black Sea wave patterns and small silver coins along the edge, smooth young face shape, no beard, the face fully covered by the mask, a young slim energetic man in his twenties, black wool horon vest over a white shirt, silver chain belt, black trousers, holding a kemençe, walking through a desert of white sand under two giant moons, long shadow, surreal, color palette of forest green, slate grey, silver, epic surreal cinematic film still, anamorphic, 35mm, photorealistic, volumetric light, awe",
+   "seed": 3174
+  },
+  {
+   "id": "kivrak_e5",
+   "prompt": "a man wearing a carved dark chestnut wooden mask with Black Sea wave patterns and small silver coins along the edge, smooth young face shape, no beard, the face fully covered by the mask, a young slim energetic man in his twenties, black wool horon vest over a white shirt, silver chain belt, black trousers, holding a kemençe, standing among thousands of floating lanterns over a black mirror lake at night, color palette of forest green, slate grey, silver, epic surreal cinematic film still, anamorphic, 35mm, photorealistic, volumetric light, awe",
+   "seed": 3191
+  },
+  {
+   "id": "kivrak_e6",
+   "prompt": "a massive grand theater stage standing alone in the middle of the ocean at night, spotlights cutting the fog, color palette of forest green, slate grey, silver, epic surreal cinematic film still, anamorphic, 35mm, photorealistic, volumetric light, awe",
+   "seed": 3208
+  }
+ ]
+}
