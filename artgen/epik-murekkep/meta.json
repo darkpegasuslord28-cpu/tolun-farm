@@ -1,0 +1,43 @@
+{
+ "name": "epik-murekkep",
+ "model": "SG161222/RealVisXL_V5.0",
+ "license": "CreativeML OpenRAIL-M (model); outputs ours",
+ "shots": [
+  {
+   "id": "murekkep_e1",
+   "prompt": "a man wearing a matte black mask with ink drips running down from the eyes, like a stained page, the face fully covered by the mask, old cardigan, rolled shirt sleeves, ink-stained fingers, acoustic guitar, standing on the edge of a colossal cliff above an ocean of clouds at golden sunrise, tiny figure, vast epic scale, color palette of black, off-white paper, faded blue, epic surreal cinematic film still, anamorphic, 35mm, photorealistic, volumetric light, awe",
+   "seed": 3125,
+   "sec": 456.1
+  },
+  {
+   "id": "murekkep_e2",
+   "prompt": "a man wearing a matte black mask with ink drips running down from the eyes, like a stained page, the face fully covered by the mask, old cardigan, rolled shirt sleeves, ink-stained fingers, acoustic guitar, standing in the center of a gigantic abandoned cathedral flooded with light beams and floating dust, epic scale, color palette of black, off-white paper, faded blue, epic surreal cinematic film still, anamorphic, 35mm, photorealistic, volumetric light, awe",
+   "seed": 3142,
+   "sec": 438.6
+  },
+  {
+   "id": "murekkep_e3",
+   "prompt": "a giant version of a matte black mask with ink drips running down from the eyes floating in a stormy sky above a dark sea, lightning, epic scale, color palette of black, off-white paper, faded blue, epic surreal cinematic film still, anamorphic, 35mm, photorealistic, volumetric light, awe",
+   "seed": 3159,
+   "sec": 437.6
+  },
+  {
+   "id": "murekkep_e4",
+   "prompt": "a man wearing a matte black mask with ink drips running down from the eyes, like a stained page, the face fully covered by the mask, old cardigan, rolled shirt sleeves, ink-stained fingers, acoustic guitar, walking through a desert of white sand under two giant moons, long shadow, surreal, color palette of black, off-white paper, faded blue, epic surreal cinematic film still, anamorphic, 35mm, photorealistic, volumetric light, awe",
+   "seed": 3176,
+   "sec": 440.2
+  },
+  {
+   "id": "murekkep_e5",
+   "prompt": "a man wearing a matte black mask with ink drips running down from the eyes, like a stained page, the face fully covered by the mask, old cardigan, rolled shirt sleeves, ink-stained fingers, acoustic guitar, standing among thousands of floating lanterns over a black mirror lake at night, color palette of black, off-white paper, faded blue, epic surreal cinematic film still, anamorphic, 35mm, photorealistic, volumetric light, awe",
+   "seed": 3193,
+   "sec": 439.8
+  },
+  {
+   "id": "murekkep_e6",
+   "prompt": "a massive grand theater stage standing alone in the middle of the ocean at night, spotlights cutting the fog, color palette of black, off-white paper, faded blue, epic surreal cinematic film still, anamorphic, 35mm, photorealistic, volumetric light, awe",
+   "seed": 3210,
+   "sec": 435.9
+  }
+ ]
+}
