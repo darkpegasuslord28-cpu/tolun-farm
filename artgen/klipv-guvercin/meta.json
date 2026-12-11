@@ -1,0 +1,31 @@
+{
+ "name": "klipv-guvercin",
+ "model": "SG161222/RealVisXL_V5.0",
+ "license": "CreativeML OpenRAIL-M (model); outputs ours",
+ "shots": [
+  {
+   "id": "guvercin_s1",
+   "prompt": "an old wooden window frame floating alone among golden sunrise clouds, wide open, white lace curtains blowing, sun rays pouring through, surreal cinematic music video still, dreamlike, epic scale, anamorphic, 35mm film, photorealistic, high detail, volumetric light, striking composition",
+   "seed": 10141,
+   "sec": 296.9
+  },
+  {
+   "id": "guvercin_s2",
+   "prompt": "a woman wearing a white porcelain dove mask covering the whole face, fine gold hairline cracks, the face is completely hidden behind the mask, flowing white tulle gown, white gloves, standing on a giant tea glass floating above the Bosphorus at sunrise, ferries far below, mist, wide shot, surreal cinematic music video still, dreamlike, epic scale, anamorphic, 35mm film, photorealistic, high detail, volumetric light, striking composition",
+   "seed": 10182,
+   "sec": 282.6
+  },
+  {
+   "id": "guvercin_s3",
+   "prompt": "a woman wearing a white porcelain dove mask covering the whole face, fine gold hairline cracks, the face is completely hidden behind the mask, flowing white tulle gown, white gloves, her white tulle gown transforming into hundreds of white doves flying away from her body, golden backlight, wide shot, surreal cinematic music video still, dreamlike, epic scale, anamorphic, 35mm film, photorealistic, high detail, volumetric light, striking composition",
+   "seed": 10223,
+   "sec": 285.5
+  },
+  {
+   "id": "guvercin_s4",
+   "prompt": "an empty windowsill with a single white feather and an empty tea glass, soft morning light, curtains still, quiet, surreal cinematic music video still, dreamlike, epic scale, anamorphic, 35mm film, photorealistic, high detail, volumetric light, striking composition",
+   "seed": 10264,
+   "sec": 281.7
+  }
+ ]
+}
