@@ -1,0 +1,15 @@
+{
+ "id": "amb_yildiz",
+ "title": "Yıldız Tozu",
+ "bpm": 70,
+ "keyscale": "A major",
+ "caption": "Instrumental dreamy space ambient, shimmering glass bells, slow synth arpeggios, airy choir pads without words, starlight, weightless floating feeling, no vocals, no drums, soft, immersive, loopable",
+ "lyrics": "[Instrumental]",
+ "duration": 150,
+ "steps": 32,
+ "lang": "tr",
+ "seed": 1556,
+ "gen_seconds": 571,
+ "model": "ACE-Step 1.5 turbo (MIT)",
+ "credit": "Music generated with ACE-Step 1.5 (MIT License)"
+}
