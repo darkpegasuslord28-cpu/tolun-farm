@@ -1,0 +1,31 @@
+{
+ "name": "klipv-sureyya",
+ "model": "SG161222/RealVisXL_V5.0",
+ "license": "CreativeML OpenRAIL-M (model); outputs ours",
+ "shots": [
+  {
+   "id": "sureyya_s1",
+   "prompt": "an empty grand opera house with the seats flooded by perfectly still water mirroring crystal chandeliers, surreal cinematic music video still, dreamlike, epic scale, anamorphic, 35mm film, photorealistic, high detail, volumetric light, striking composition, night blue and gold color grade",
+   "seed": 14537,
+   "sec": 361.5
+  },
+  {
+   "id": "sureyya_s2",
+   "prompt": "a woman wearing an ivory porcelain mask with silver crystal filigree and a crown of white feathers, the face completely hidden behind the mask, white silk opera gown with silver embroidery and a long train, singing on a small stage floating on the flooded opera hall water, spotlight, surreal cinematic music video still, dreamlike, epic scale, anamorphic, 35mm film, photorealistic, high detail, volumetric light, striking composition, night blue and gold color grade",
+   "seed": 14574,
+   "sec": 286.1
+  },
+  {
+   "id": "sureyya_s3",
+   "prompt": "a woman wearing an ivory porcelain mask with silver crystal filigree and a crown of white feathers, the face completely hidden behind the mask, white silk opera gown with silver embroidery and a long train, her long gown train expanding into a galaxy of stars filling the whole opera hall, surreal cinematic music video still, dreamlike, epic scale, anamorphic, 35mm film, photorealistic, high detail, volumetric light, striking composition, night blue and gold color grade",
+   "seed": 14611,
+   "sec": 308.5
+  },
+  {
+   "id": "sureyya_s4",
+   "prompt": "a single white rose lying on an empty stage as the red curtain falls, surreal cinematic music video still, dreamlike, epic scale, anamorphic, 35mm film, photorealistic, high detail, volumetric light, striking composition, night blue and gold color grade",
+   "seed": 14648,
+   "sec": 285.0
+  }
+ ]
+}
