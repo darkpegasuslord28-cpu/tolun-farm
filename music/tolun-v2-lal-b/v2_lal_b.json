@@ -1,0 +1,15 @@
+{
+ "id": "v2_lal_b",
+ "title": "Yanlış Durak",
+ "bpm": 84,
+ "keyscale": "F major",
+ "caption": "Turkish indie lo-fi pop, smoky female contralto, close-miked airy intimacy, understated melodic phrasing, minimal vibrato, soft conversational Turkish diction, electric piano, lo-fi guitar, warm analog synth, soft bass, light drums, nostalgic late-night mood, dreamy electric piano solo with tape saturation, dynamic arrangement: soft intimate intro, gradual build, explosive emotional chorus, dramatic breakdown before the final chorus, key change up in the last chorus, signature instrumental hook and a short instrumental solo, expressive vocal runs, melismas and ornaments, breaths and emotional cries, call-and-response backing vocals, wide dynamics, cinematic mix, vocals upfront",
+ "lyrics": "[Intro]\n\n[Verse 1]\nBir durak erken indim bu gece\nyürümek istedim sana doğru\nsokak lambaları tek tek\nbana senin adını sordu\n\n[Pre-Chorus]\nSöylemedim, gülümsedim\nsustum, sustum\n\n[Chorus]\nYanlış durak, doğru gece\nkalbim biraz yorgun\nyanlış durak, doğru gece\nsen orada mısın\n\n[Verse 2]\nKapında durdum üç dakika\nışığın yanıyordu, açmadım\nbelki de en güzel şey\nhiç çalmadığım o kapıydı\n\n[Chorus]\nYanlış durak, doğru gece\nkalbim biraz yorgun\nyanlış durak, doğru gece\nsen orada mısın\n\n[Instrumental Solo]\n\n[Bridge]\nSus biraz, sus biraz\ngece bize yeter\n\n[Breakdown]\n\n[Final Chorus]\nYanlış durak, doğru gece\nkalbim biraz yorgun\nyanlış durak, doğru gece\nben buradayım\n\n[Outro]",
+ "duration": 185,
+ "steps": 32,
+ "lang": "tr",
+ "seed": 2084,
+ "gen_seconds": 605,
+ "model": "ACE-Step 1.5 turbo (MIT)",
+ "credit": "Music generated with ACE-Step 1.5 (MIT License)"
+}
