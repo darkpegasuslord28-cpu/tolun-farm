@@ -1,0 +1,230 @@
+{
+ "name": "s09-prog-b05",
+ "lang": "en",
+ "voices": {
+  "anchor": {
+   "ref": "piper:en_US-ryan-high",
+   "pitch": 0,
+   "exag": 0.45,
+   "cfg": 0.4
+  },
+  "cheer": {
+   "ref": "piper:en_US-joe-medium",
+   "pitch": 2,
+   "exag": 0.8,
+   "cfg": 0.5
+  },
+  "calm": {
+   "ref": "piper:en_GB-alan-medium",
+   "pitch": -1,
+   "exag": 0.3,
+   "cfg": 0.3
+  },
+  "system": {
+   "ref": "piper:en_US-lessac-medium",
+   "pitch": -1,
+   "exag": 0.2,
+   "cfg": 0.3
+  },
+  "deep": {
+   "ref": "piper:en_US-ryan-high",
+   "pitch": -5,
+   "exag": 0.35,
+   "cfg": 0.3
+  },
+  "caller": {
+   "ref": "piper:en_US-lessac-medium",
+   "pitch": -2,
+   "exag": 0.25,
+   "cfg": 0.3
+  },
+  "host": {
+   "ref": "piper:en_US-lessac-medium",
+   "pitch": 2,
+   "exag": 0.75,
+   "cfg": 0.5
+  }
+ },
+ "lines": [
+  {
+   "id": "log-dance_0",
+   "voice": "calm",
+   "text": "Camera log review. Camera seven, three twelve A M."
+  },
+  {
+   "id": "log-dance_1",
+   "voice": "calm",
+   "text": "Room audio is silent. No radio, no music, no voices."
+  },
+  {
+   "id": "log-dance_2",
+   "voice": "calm",
+   "text": "The observer stands up and begins to move, in time with something."
+  },
+  {
+   "id": "log-dance_3",
+   "voice": "calm",
+   "text": "At three twelve and ten seconds, he stops. As if someone turned it off."
+  },
+  {
+   "id": "mpd-09_0",
+   "voice": "calm",
+   "text": "Update to file zero nine, zero one four. Elias Rowe."
+  },
+  {
+   "id": "mpd-09_1",
+   "voice": "calm",
+   "text": "Mister Rowe's chair was never reassigned. It stays at the desk."
+  },
+  {
+   "id": "mpd-09_2",
+   "voice": "calm",
+   "text": "Every night at two fourteen, the chair turns to face the door."
+  },
+  {
+   "id": "mpd-09_3",
+   "voice": "calm",
+   "text": "Staff have stopped turning it back. It seems to be waiting for someone."
+  },
+  {
+   "id": "hh-06_0",
+   "voice": "cheer",
+   "text": "Entertaining guests this winter?"
+  },
+  {
+   "id": "hh-06_1",
+   "voice": "cheer",
+   "text": "The Harbor tea set comes with six fine porcelain cups!"
+  },
+  {
+   "id": "hh-06_2",
+   "voice": "cheer",
+   "text": "Customers report receiving seven. We do not know where the seventh comes from."
+  },
+  {
+   "id": "hh-06_3",
+   "voice": "cheer",
+   "text": "Please pour the seventh cup first. It gets impatient."
+  },
+  {
+   "id": "st09-09_0",
+   "voice": "system",
+   "text": "Headcount test. Please remain seated."
+  },
+  {
+   "id": "st09-09_1",
+   "voice": "system",
+   "text": "Staff registered at this station: six."
+  },
+  {
+   "id": "st09-09_2",
+   "voice": "system",
+   "text": "Chairs at the desk that are warm: seven."
+  },
+  {
+   "id": "st09-09_3",
+   "voice": "system",
+   "text": "Test complete. Do not ask the seventh chair to stand."
+  },
+  {
+   "id": "news-lamp_0",
+   "voice": "anchor",
+   "text": "Good evening. This is Nightline Nine."
+  },
+  {
+   "id": "news-lamp_1",
+   "voice": "anchor",
+   "text": "The desk lamp in the observer room has been on since the station opened."
+  },
+  {
+   "id": "news-lamp_2",
+   "voice": "anchor",
+   "text": "Maintenance confirms the lamp has never been plugged in."
+  },
+  {
+   "id": "news-lamp_3",
+   "voice": "anchor",
+   "text": "Tonight at three thirty three, it turned off. Staff are asking who it was lighting up for."
+  },
+  {
+   "id": "talk-voss_0",
+   "voice": "anchor",
+   "text": "Line two, you're on the air."
+  },
+  {
+   "id": "talk-voss_1",
+   "voice": "caller",
+   "text": "This is Doctor Voss. Is your observer at his desk tonight?"
+  },
+  {
+   "id": "talk-voss_2",
+   "voice": "anchor",
+   "text": "Yes, he's right there. We can all see him."
+  },
+  {
+   "id": "talk-voss_3",
+   "voice": "caller",
+   "text": "Good. Then who is standing behind your camera?"
+  },
+  {
+   "id": "wx-fog_0",
+   "voice": "host",
+   "text": "Here's your overnight forecast!"
+  },
+  {
+   "id": "wx-fog_1",
+   "voice": "host",
+   "text": "Expect thick fog, mostly indoors, building from the corridor after four."
+  },
+  {
+   "id": "wx-fog_2",
+   "voice": "host",
+   "text": "Visibility drops to three meters. You may see figures standing in the fog."
+  },
+  {
+   "id": "wx-fog_3",
+   "voice": "host",
+   "text": "Please don't count them. They notice when you get the number right."
+  },
+  {
+   "id": "eas-door_0",
+   "voice": "system",
+   "text": "This is an emergency relay for Station Nine."
+  },
+  {
+   "id": "eas-door_1",
+   "voice": "system",
+   "text": "All staff are accounted for and inside the building."
+  },
+  {
+   "id": "eas-door_2",
+   "voice": "system",
+   "text": "A person at the back door is identifying as staff. He knows the door code."
+  },
+  {
+   "id": "eas-door_3",
+   "voice": "system",
+   "text": "Do not open the door. Do not tell him how many of you there are."
+  },
+  {
+   "id": "mpd-10_0",
+   "voice": "calm",
+   "text": "Update to file zero nine, zero two one. Mara Hale."
+  },
+  {
+   "id": "mpd-10_1",
+   "voice": "calm",
+   "text": "Last night, the voice on lamp row stopped counting lamps."
+  },
+  {
+   "id": "mpd-10_2",
+   "voice": "calm",
+   "text": "Tonight it is counting windows. It reached nine at two A M."
+  },
+  {
+   "id": "mpd-10_3",
+   "voice": "calm",
+   "text": "The observer room window is number nine. Please keep the blind down."
+  }
+ ]
+}

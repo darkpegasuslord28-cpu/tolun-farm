@@ -1,0 +1,354 @@
+{
+ "voices": {
+  "anchor": {
+   "ref": "piper:en_US-ryan-high",
+   "pitch": 0,
+   "exag": 0.45,
+   "cfg": 0.4
+  },
+  "cheer": {
+   "ref": "piper:en_US-joe-medium",
+   "pitch": 2,
+   "exag": 0.8,
+   "cfg": 0.5
+  },
+  "calm": {
+   "ref": "piper:en_GB-alan-medium",
+   "pitch": -1,
+   "exag": 0.3,
+   "cfg": 0.3
+  },
+  "system": {
+   "ref": "piper:en_US-lessac-medium",
+   "pitch": -1,
+   "exag": 0.2,
+   "cfg": 0.3
+  },
+  "deep": {
+   "ref": "piper:en_US-ryan-high",
+   "pitch": -5,
+   "exag": 0.35,
+   "cfg": 0.3
+  },
+  "caller": {
+   "ref": "piper:en_US-lessac-medium",
+   "pitch": -2,
+   "exag": 0.25,
+   "cfg": 0.3
+  },
+  "host": {
+   "ref": "piper:en_US-lessac-medium",
+   "pitch": 2,
+   "exag": 0.75,
+   "cfg": 0.5
+  }
+ },
+ "programs": [
+  {
+   "id": "log-dance",
+   "style": "bulletin",
+   "brand": "CAMERA LOG REVIEW",
+   "segs": [
+    "cam:room3d/cam07_base.mp4",
+    "cam:room3d/cam07_dance.mp4"
+   ],
+   "music": "none",
+   "cards": [
+    "CAM 07  3.12 AM",
+    "AUDIO  SILENT",
+    "MOVEMENT  RHYTHMIC"
+   ],
+   "hook": "There was no music in the room. He danced anyway.",
+   "lines": [
+    [
+     "calm",
+     "Camera log review. Camera seven, three twelve A M."
+    ],
+    [
+     "calm",
+     "Room audio is silent. No radio, no music, no voices."
+    ],
+    [
+     "calm",
+     "The observer stands up and begins to move, in time with something."
+    ],
+    [
+     "calm",
+     "At three twelve and ten seconds, he stops. As if someone turned it off."
+    ]
+   ]
+  },
+  {
+   "id": "mpd-09",
+   "style": "missing",
+   "brand": "MISSING PERSONS DESK",
+   "segs": [
+    "photo:portraits/elias_rowe.png",
+    "cam:room3d/cam07_empty_turned.mp4"
+   ],
+   "music": "night",
+   "cards": [
+    "FILE 09-014",
+    "ELIAS ROWE",
+    "CHAIR TURNED  2.14 AM"
+   ],
+   "hook": "His chair still turns toward the door. Every night at 2:14.",
+   "lines": [
+    [
+     "calm",
+     "Update to file zero nine, zero one four. Elias Rowe."
+    ],
+    [
+     "calm",
+     "Mister Rowe's chair was never reassigned. It stays at the desk."
+    ],
+    [
+     "calm",
+     "Every night at two fourteen, the chair turns to face the door."
+    ],
+    [
+     "calm",
+     "Staff have stopped turning it back. It seems to be waiting for someone."
+    ]
+   ]
+  },
+  {
+   "id": "hh-06",
+   "style": "ad",
+   "brand": "HOME & HARBOR",
+   "clips": [
+    "archive",
+    "interior"
+   ],
+   "music": "calm",
+   "cards": [
+    "THE HARBOR TEA SET",
+    "SIX CUPS",
+    "YOU WILL RECEIVE SEVEN"
+   ],
+   "hook": "We sell sets of six. Everyone receives seven.",
+   "lines": [
+    [
+     "cheer",
+     "Entertaining guests this winter?"
+    ],
+    [
+     "cheer",
+     "The Harbor tea set comes with six fine porcelain cups!"
+    ],
+    [
+     "cheer",
+     "Customers report receiving seven. We do not know where the seventh comes from."
+    ],
+    [
+     "cheer",
+     "Please pour the seventh cup first. It gets impatient."
+    ]
+   ]
+  },
+  {
+   "id": "st09-09",
+   "style": "signal",
+   "brand": "SIGNAL TEST 09",
+   "segs": [
+    "bars",
+    "cam:room3d/cam07_two.mp4"
+   ],
+   "music": "none",
+   "cards": [
+    "HEADCOUNT TEST",
+    "STAFF  6",
+    "CHAIRS WARM  7"
+   ],
+   "hook": "Six people work here. Seven chairs are warm.",
+   "lines": [
+    [
+     "system",
+     "Headcount test. Please remain seated."
+    ],
+    [
+     "system",
+     "Staff registered at this station: six."
+    ],
+    [
+     "system",
+     "Chairs at the desk that are warm: seven."
+    ],
+    [
+     "system",
+     "Test complete. Do not ask the seventh chair to stand."
+    ]
+   ]
+  },
+  {
+   "id": "news-lamp",
+   "style": "news",
+   "brand": "NIGHTLINE 09",
+   "segs": [
+    "cam:room3d/cam07_base.mp4",
+    "cam:room3d/cam07_lampoff.mp4"
+   ],
+   "music": "calm",
+   "cards": [
+    "OBSERVER ROOM",
+    "LAMP  NEVER PLUGGED IN",
+    "TURNED OFF  3.33 AM"
+   ],
+   "hook": "The lamp was never plugged in. Tonight, it turned off.",
+   "lines": [
+    [
+     "anchor",
+     "Good evening. This is Nightline Nine."
+    ],
+    [
+     "anchor",
+     "The desk lamp in the observer room has been on since the station opened."
+    ],
+    [
+     "anchor",
+     "Maintenance confirms the lamp has never been plugged in."
+    ],
+    [
+     "anchor",
+     "Tonight at three thirty three, it turned off. Staff are asking who it was lighting up for."
+    ]
+   ]
+  },
+  {
+   "id": "talk-voss",
+   "style": "talk",
+   "brand": "THE GOOD NIGHT HOUR",
+   "clips": [
+    "interior",
+    "room"
+   ],
+   "music": "night",
+   "cards": [
+    "LINE 2  CONNECTED",
+    "CALLER  DR. A. VOSS",
+    "QUESTION  ABOUT YOUR CAMERA"
+   ],
+   "hook": "\"Then who is standing behind your camera?\"",
+   "lines": [
+    [
+     "anchor",
+     "Line two, you're on the air."
+    ],
+    [
+     "caller",
+     "This is Doctor Voss. Is your observer at his desk tonight?"
+    ],
+    [
+     "anchor",
+     "Yes, he's right there. We can all see him."
+    ],
+    [
+     "caller",
+     "Good. Then who is standing behind your camera?"
+    ]
+   ]
+  },
+  {
+   "id": "wx-fog",
+   "style": "weather",
+   "brand": "STATION 09 FORECAST",
+   "clips": [
+    "coast",
+    "forest"
+   ],
+   "music": "calm",
+   "cards": [
+    "FOG  INDOORS",
+    "VISIBILITY  3 METERS",
+    "FIGURES  DO NOT COUNT"
+   ],
+   "hook": "Fog is expected inside the building tonight.",
+   "lines": [
+    [
+     "host",
+     "Here's your overnight forecast!"
+    ],
+    [
+     "host",
+     "Expect thick fog, mostly indoors, building from the corridor after four."
+    ],
+    [
+     "host",
+     "Visibility drops to three meters. You may see figures standing in the fog."
+    ],
+    [
+     "host",
+     "Please don't count them. They notice when you get the number right."
+    ]
+   ]
+  },
+  {
+   "id": "eas-door",
+   "style": "emergency",
+   "brand": "EMERGENCY RELAY",
+   "segs": [
+    "cam:room3d/back_door.mp4",
+    "cam:room3d/back_door_figure.mp4"
+   ],
+   "music": "dread",
+   "cards": [
+    "ALL STAFF  ACCOUNTED FOR",
+    "BACK DOOR  KNOCKING",
+    "DO NOT OPEN"
+   ],
+   "hook": "All staff are inside. Someone at the back door says they're staff.",
+   "lines": [
+    [
+     "system",
+     "This is an emergency relay for Station Nine."
+    ],
+    [
+     "system",
+     "All staff are accounted for and inside the building."
+    ],
+    [
+     "system",
+     "A person at the back door is identifying as staff. He knows the door code."
+    ],
+    [
+     "system",
+     "Do not open the door. Do not tell him how many of you there are."
+    ]
+   ]
+  },
+  {
+   "id": "mpd-10",
+   "style": "missing",
+   "brand": "MISSING PERSONS DESK",
+   "segs": [
+    "photo:portraits/mara_hale.png",
+    "cam:room3d/left_window_figure.mp4"
+   ],
+   "music": "night",
+   "cards": [
+    "FILE 09-021",
+    "MARA HALE",
+    "WINDOW COUNT  9"
+   ],
+   "hook": "Mara Hale is counting windows. She just reached yours.",
+   "lines": [
+    [
+     "calm",
+     "Update to file zero nine, zero two one. Mara Hale."
+    ],
+    [
+     "calm",
+     "Last night, the voice on lamp row stopped counting lamps."
+    ],
+    [
+     "calm",
+     "Tonight it is counting windows. It reached nine at two A M."
+    ],
+    [
+     "calm",
+     "The observer room window is number nine. Please keep the blind down."
+    ]
+   ]
+  }
+ ]
+}
