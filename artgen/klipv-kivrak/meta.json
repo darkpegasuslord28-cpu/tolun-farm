@@ -1,0 +1,31 @@
+{
+ "name": "klipv-kivrak",
+ "model": "SG161222/RealVisXL_V5.0",
+ "license": "CreativeML OpenRAIL-M (model); outputs ours",
+ "shots": [
+  {
+   "id": "kivrak_s1",
+   "prompt": "Black Sea green mountains with thick clouds pouring down the slopes like waterfalls, surreal cinematic music video still, dreamlike, epic scale, anamorphic, 35mm film, photorealistic, high detail, volumetric light, striking composition, night blue and gold color grade",
+   "seed": 13537,
+   "sec": 481.5
+  },
+  {
+   "id": "kivrak_s2",
+   "prompt": "a man wearing a carved dark chestnut wooden mask with Black Sea wave patterns and small silver coins along the edge, smooth young face shape, no beard, the face completely hidden behind the mask, a young slim energetic man in his twenties, black wool horon vest over a white shirt, silver chain belt, black trousers, holding a kemen\u00e7e, dancing horon on a cliff edge above a sea of clouds, arms raised, energetic, surreal cinematic music video still, dreamlike, epic scale, anamorphic, 35mm film, photorealistic, high detail, volumetric light, striking composition, night blue and gold color grade",
+   "seed": 13574,
+   "sec": 462.2
+  },
+  {
+   "id": "kivrak_s3",
+   "prompt": "a man wearing a carved dark chestnut wooden mask with Black Sea wave patterns and small silver coins along the edge, smooth young face shape, no beard, the face completely hidden behind the mask, a young slim energetic man in his twenties, black wool horon vest over a white shirt, silver chain belt, black trousers, holding a kemen\u00e7e, spinning while a storm of fog and tea leaves swirls around him like a tornado, surreal cinematic music video still, dreamlike, epic scale, anamorphic, 35mm film, photorealistic, high detail, volumetric light, striking composition, night blue and gold color grade",
+   "seed": 13611,
+   "sec": 465.4
+  },
+  {
+   "id": "kivrak_s4",
+   "prompt": "a wooden highland yayla house in fog with smoke rising from the chimney, surreal cinematic music video still, dreamlike, epic scale, anamorphic, 35mm film, photorealistic, high detail, volumetric light, striking composition, night blue and gold color grade",
+   "seed": 13648,
+   "sec": 463.6
+  }
+ ]
+}
