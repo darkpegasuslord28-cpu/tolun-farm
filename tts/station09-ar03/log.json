@@ -1,0 +1,114 @@
+[
+ {
+  "id": "b00",
+  "voice": "bcast",
+  "ok": true,
+  "sec": 119.9,
+  "dur": 10.88
+ },
+ {
+  "id": "b01",
+  "voice": "bcast",
+  "ok": true,
+  "sec": 82.5,
+  "dur": 8.4
+ },
+ {
+  "id": "b02",
+  "voice": "bcast",
+  "ok": true,
+  "sec": 78.3,
+  "dur": 7.92
+ },
+ {
+  "id": "b02b",
+  "voice": "bcast",
+  "ok": true,
+  "sec": 58.7,
+  "dur": 5.68
+ },
+ {
+  "id": "b03",
+  "voice": "bcast",
+  "ok": true,
+  "sec": 90.1,
+  "dur": 9.0
+ },
+ {
+  "id": "b04",
+  "voice": "bcast",
+  "ok": true,
+  "sec": 98.0,
+  "dur": 10.08
+ },
+ {
+  "id": "b04b",
+  "voice": "bcast",
+  "ok": true,
+  "sec": 58.8,
+  "dur": 5.44
+ },
+ {
+  "id": "b05",
+  "voice": "bcast",
+  "ok": true,
+  "sec": 89.2,
+  "dur": 9.0
+ },
+ {
+  "id": "b06",
+  "voice": "bcast",
+  "ok": true,
+  "sec": 75.7,
+  "dur": 7.68
+ },
+ {
+  "id": "b06b",
+  "voice": "bcast",
+  "ok": true,
+  "sec": 66.9,
+  "dur": 6.48
+ },
+ {
+  "id": "b07",
+  "voice": "bcast",
+  "ok": true,
+  "sec": 103.3,
+  "dur": 10.68
+ },
+ {
+  "id": "b08",
+  "voice": "bcast",
+  "ok": true,
+  "sec": 68.0,
+  "dur": 6.76
+ },
+ {
+  "id": "b09",
+  "voice": "bcast",
+  "ok": true,
+  "sec": 84.6,
+  "dur": 8.52
+ },
+ {
+  "id": "b09b",
+  "voice": "bcast",
+  "ok": true,
+  "sec": 82.7,
+  "dur": 8.48
+ },
+ {
+  "id": "b10",
+  "voice": "bcast",
+  "ok": true,
+  "sec": 72.6,
+  "dur": 7.16
+ },
+ {
+  "id": "b11",
+  "voice": "bcast",
+  "ok": true,
+  "sec": 66.0,
+  "dur": 6.4
+ }
+]
