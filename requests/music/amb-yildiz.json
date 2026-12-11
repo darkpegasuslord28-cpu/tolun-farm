@@ -1,0 +1,18 @@
+{
+ "name": "amb-yildiz",
+ "lang": "tr",
+ "tracks": [
+  {
+   "id": "amb_yildiz",
+   "title": "Yıldız Tozu",
+   "bpm": 70,
+   "keyscale": "A major",
+   "caption": "Instrumental dreamy space ambient, shimmering glass bells, slow synth arpeggios, airy choir pads without words, starlight, weightless floating feeling, no vocals, no drums, soft, immersive, loopable",
+   "lyrics": "[Instrumental]",
+   "duration": 150,
+   "steps": 32,
+   "lang": "tr",
+   "seed": 1556
+  }
+ ]
+}

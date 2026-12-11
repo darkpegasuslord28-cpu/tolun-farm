@@ -1,0 +1,18 @@
+{
+ "name": "amb-ney",
+ "lang": "tr",
+ "tracks": [
+  {
+   "id": "amb_ney",
+   "title": "Derin Nefes",
+   "bpm": 60,
+   "keyscale": "E Phrygian",
+   "caption": "Instrumental meditative Anatolian ambient, soft ney flute phrases far away, low drone of tanpura-like strings, gentle kanun shimmer, mystical deep calm, no vocals, no percussion, spacious cave reverb, loopable",
+   "lyrics": "[Instrumental]",
+   "duration": 150,
+   "steps": 32,
+   "lang": "tr",
+   "seed": 1268
+  }
+ ]
+}
