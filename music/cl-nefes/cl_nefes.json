@@ -1,0 +1,15 @@
+{
+ "id": "cl_nefes",
+ "title": "Nefes",
+ "bpm": 64,
+ "keyscale": "E Phrygian",
+ "caption": "Sacred meditative Sufi-inspired vocal piece, deep male solo voice with long melismatic makam ornaments, ney flute breaths, kanun shimmering runs, low frame drum heartbeat, a choir of layered voices humming that slowly rises like a wave, starts with a single breath and ney, builds into an ecstatic whirling climax with full choir and fast frame drums, then returns to one breath, trance-like, spiritual, timeless, huge cathedral reverb, clear Turkish diction",
+ "lyrics": "[Intro]\n\n[Verse 1]\nBir nefes aldım, dünya girdi\nbir nefes verdim, sen çıktın\ndağlar, denizler arasında\nbir nefeslik yolculuk\n\n[Chorus]\nHu... nefes, nefes\nsen içimde, ben dışarda\nhu... nefes, nefes\ndön, dön, dön, döndükçe\n\n[Verse 2]\nKamış ağlar, kesildiği yere\nben ağlarım, geldiğim yere\nbir ses kalır geriye\nbir ses, bir nefes\n\n[Chorus]\nHu... nefes, nefes\nsen içimde, ben dışarda\nhu... nefes, nefes\ndön, dön, dön, döndükçe\n\n[Instrumental Solo]\n\n[Final Chorus]\nHu... nefes, nefes\nsen içimde, ben dışarda\nhu... nefes, nefes\ndön, dön, dön, döndükçe\n\n[Outro]\nbir nefes...",
+ "duration": 190,
+ "steps": 32,
+ "lang": "tr",
+ "seed": 1204,
+ "gen_seconds": 779,
+ "model": "ACE-Step 1.5 turbo (MIT)",
+ "credit": "Music generated with ACE-Step 1.5 (MIT License)"
+}
