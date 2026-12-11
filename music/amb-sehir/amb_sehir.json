@@ -1,0 +1,15 @@
+{
+ "id": "amb_sehir",
+ "title": "Gece Şehri",
+ "bpm": 80,
+ "keyscale": "F minor",
+ "caption": "Instrumental lo-fi night city ambient, soft rhodes chords, subtle vinyl crackle, warm bass, very soft brushed beat, rain atmosphere, calm late night, no vocals, gentle, loopable",
+ "lyrics": "[Instrumental]",
+ "duration": 150,
+ "steps": 32,
+ "lang": "tr",
+ "seed": 3369,
+ "gen_seconds": 779,
+ "model": "ACE-Step 1.5 turbo (MIT)",
+ "credit": "Music generated with ACE-Step 1.5 (MIT License)"
+}
