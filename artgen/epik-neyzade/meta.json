@@ -1,0 +1,43 @@
+{
+ "name": "epik-neyzade",
+ "model": "SG161222/RealVisXL_V5.0",
+ "license": "CreativeML OpenRAIL-M (model); outputs ours",
+ "shots": [
+  {
+   "id": "neyzade_e1",
+   "prompt": "a man wearing a smooth carved cream reed-colored mask with closed meditative eyes and fine calligraphic lines, the face fully covered by the mask, a tall cylindrical brown felt dervish hat (sikke), long cream-colored h\u0131rka robe, prayer beads, holding a ney flute, standing on the edge of a colossal cliff above an ocean of clouds at golden sunrise, tiny figure, vast epic scale, color palette of cream, sand, candle amber, epic surreal cinematic film still, anamorphic, 35mm, photorealistic, volumetric light, awe",
+   "seed": 3124,
+   "sec": 447.6
+  },
+  {
+   "id": "neyzade_e2",
+   "prompt": "a man wearing a smooth carved cream reed-colored mask with closed meditative eyes and fine calligraphic lines, the face fully covered by the mask, a tall cylindrical brown felt dervish hat (sikke), long cream-colored h\u0131rka robe, prayer beads, holding a ney flute, standing in the center of a gigantic abandoned cathedral flooded with light beams and floating dust, epic scale, color palette of cream, sand, candle amber, epic surreal cinematic film still, anamorphic, 35mm, photorealistic, volumetric light, awe",
+   "seed": 3141,
+   "sec": 434.9
+  },
+  {
+   "id": "neyzade_e3",
+   "prompt": "a giant version of a smooth carved cream reed-colored mask with closed meditative eyes and fine calligraphic lines floating in a stormy sky above a dark sea, lightning, epic scale, color palette of cream, sand, candle amber, epic surreal cinematic film still, anamorphic, 35mm, photorealistic, volumetric light, awe",
+   "seed": 3158,
+   "sec": 436.4
+  },
+  {
+   "id": "neyzade_e4",
+   "prompt": "a man wearing a smooth carved cream reed-colored mask with closed meditative eyes and fine calligraphic lines, the face fully covered by the mask, a tall cylindrical brown felt dervish hat (sikke), long cream-colored h\u0131rka robe, prayer beads, holding a ney flute, walking through a desert of white sand under two giant moons, long shadow, surreal, color palette of cream, sand, candle amber, epic surreal cinematic film still, anamorphic, 35mm, photorealistic, volumetric light, awe",
+   "seed": 3175,
+   "sec": 435.0
+  },
+  {
+   "id": "neyzade_e5",
+   "prompt": "a man wearing a smooth carved cream reed-colored mask with closed meditative eyes and fine calligraphic lines, the face fully covered by the mask, a tall cylindrical brown felt dervish hat (sikke), long cream-colored h\u0131rka robe, prayer beads, holding a ney flute, standing among thousands of floating lanterns over a black mirror lake at night, color palette of cream, sand, candle amber, epic surreal cinematic film still, anamorphic, 35mm, photorealistic, volumetric light, awe",
+   "seed": 3192,
+   "sec": 434.0
+  },
+  {
+   "id": "neyzade_e6",
+   "prompt": "a massive grand theater stage standing alone in the middle of the ocean at night, spotlights cutting the fog, color palette of cream, sand, candle amber, epic surreal cinematic film still, anamorphic, 35mm, photorealistic, volumetric light, awe",
+   "seed": 3209,
+   "sec": 436.5
+  }
+ ]
+}
