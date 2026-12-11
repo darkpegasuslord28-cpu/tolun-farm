@@ -1,0 +1,15 @@
+{
+ "id": "amb_deniz",
+ "title": "Kıyı",
+ "bpm": 66,
+ "keyscale": "G major",
+ "caption": "Instrumental oceanic ambient, slow evolving string pads, distant piano, soft waves-like swells, nostalgic and hopeful, sunrise over sea, no vocals, no drums, immersive, loopable",
+ "lyrics": "[Instrumental]",
+ "duration": 150,
+ "steps": 32,
+ "lang": "tr",
+ "seed": 8261,
+ "gen_seconds": 621,
+ "model": "ACE-Step 1.5 turbo (MIT)",
+ "credit": "Music generated with ACE-Step 1.5 (MIT License)"
+}
