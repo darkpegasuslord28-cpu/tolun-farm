@@ -1,0 +1,31 @@
+{
+ "name": "klipv-lal",
+ "model": "SG161222/RealVisXL_V5.0",
+ "license": "CreativeML OpenRAIL-M (model); outputs ours",
+ "shots": [
+  {
+   "id": "lal_s1",
+   "prompt": "a lone bus stop with a glowing lamp standing in the middle of a calm ocean at night, surreal cinematic music video still, dreamlike, epic scale, anamorphic, 35mm film, photorealistic, high detail, volumetric light, striking composition, night blue and gold color grade",
+   "seed": 16537,
+   "sec": 208.8
+  },
+  {
+   "id": "lal_s2",
+   "prompt": "a woman wearing a deep burgundy red velvet half-mask covering the mouth and nose, the upper face in deep shadow under a hood, the face completely hidden behind the mask, oversized dark wool coat, burgundy scarf, wired earphones, standing by a rainy night bus window, waiting at a bus stop in the middle of the ocean as a bus made of light arrives over the water, surreal cinematic music video still, dreamlike, epic scale, anamorphic, 35mm film, photorealistic, high detail, volumetric light, striking composition, night blue and gold color grade",
+   "seed": 16574,
+   "sec": 207.9
+  },
+  {
+   "id": "lal_s3",
+   "prompt": "a woman wearing a deep burgundy red velvet half-mask covering the mouth and nose, the upper face in deep shadow under a hood, the face completely hidden behind the mask, oversized dark wool coat, burgundy scarf, wired earphones, standing by a rainy night bus window, her burgundy scarf becoming an endless river flowing up into the night sky, surreal cinematic music video still, dreamlike, epic scale, anamorphic, 35mm film, photorealistic, high detail, volumetric light, striking composition, night blue and gold color grade",
+   "seed": 16611,
+   "sec": 215.0
+  },
+  {
+   "id": "lal_s4",
+   "prompt": "an empty bench with a pair of wired earphones left on it, night rain, surreal cinematic music video still, dreamlike, epic scale, anamorphic, 35mm film, photorealistic, high detail, volumetric light, striking composition, night blue and gold color grade",
+   "seed": 16648,
+   "sec": 217.7
+  }
+ ]
+}
