@@ -1,0 +1,15 @@
+{
+ "id": "alt_atisma_rap",
+ "title": "Atışma altyapısı (rap)",
+ "bpm": 86,
+ "keyscale": "F minor",
+ "caption": "instrumental only, no vocals, dark Turkish boom bap rap battle beat, dusty drums, deep sub bass, minor piano loop, sparse bağlama stabs, leaves space for spoken verses",
+ "lyrics": "[Instrumental]",
+ "duration": 150,
+ "steps": 24,
+ "lang": "tr",
+ "seed": 312,
+ "gen_seconds": 680,
+ "model": "ACE-Step 1.5 turbo (MIT)",
+ "credit": "Music generated with ACE-Step 1.5 (MIT License)"
+}
