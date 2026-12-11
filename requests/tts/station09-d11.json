@@ -1,0 +1,39 @@
+{
+ "name": "station09-d11",
+ "lang": "en",
+ "voices": {
+  "bcast": {
+   "ref": "url:https://raw.githubusercontent.com/darkpegasuslord28-cpu/tolun-farm/i2v-cache/i2v/cinema-ep001-vo/ref_bcast.wav",
+   "pitch": 0,
+   "exag": 0.3,
+   "cfg": 0.3
+  }
+ },
+ "lines": [
+  {
+   "id": "k1",
+   "voice": "bcast",
+   "text": "Locker room. Zero three seventeen."
+  },
+  {
+   "id": "k2",
+   "voice": "bcast",
+   "text": "Three raincoats were issued for the shore inspection. Three personnel returned."
+  },
+  {
+   "id": "k3",
+   "voice": "bcast",
+   "text": "Four raincoats were returned. All four are wet."
+  },
+  {
+   "id": "k4",
+   "voice": "bcast",
+   "text": "The fourth raincoat is assigned to the operator. The operator did not leave the station."
+  },
+  {
+   "id": "k5",
+   "voice": "bcast",
+   "text": "Do not wear a coat you did not sign for. Do not check whether it is still warm."
+  }
+ ]
+}
