@@ -1,0 +1,31 @@
+{
+ "name": "atolye-2026-12-11-golge-1",
+ "lang": "tr",
+ "tracks": [
+  {
+   "id": "at_golge_20261211_1a",
+   "title": "Kayıp Eşya",
+   "bpm": 74,
+   "keyscale": "E minor",
+   "caption": "very deep dark bass male voice, cold controlled low rap, near-whisper, natural human vocal performance, expressive, emotional, intimate breathing, not robotic",
+   "lyrics": "[Intro]\n\n[Verse 1]\nGarın altında dar bir oda\nrafta tek eldiven, kırık şemsiye\nmemur sorar: ne kaybettin, adın ne\nsusarım, kalem havada kalır\n\n[Pre-Chorus]\nFişe bir numara yazdılar\nkimse gelmedi, otuz gün doldu\n\n[Chorus]\nKayıp eşya, rafta beklerim\netiketim solar, tozum birikir\nkayıp eşya, kimse sormaz\nakşam altıda ışık söner\n\n[Verse 2]\nBir çocuğun mavi bereliği\nbir yaşlının gözlüğü, tek cam\nhepsinin sahibi koşup geldi\nbenim için kapı hiç çalmadı\n\n[Chorus]\nKayıp eşya, rafta beklerim\netiketim solar, tozum birikir\nkayıp eşya, kimse sormaz\nakşam altıda ışık söner\n\n[Bridge]\nOtuzuncu gün depoya inerim\nkaranlıkta adımı okurum\n\n[Chorus]\nKayıp eşya, rafta beklerim\netiketim solar, tozum birikir\nkayıp eşya, kimse sormaz\nakşam altıda ışık söner\n\n[Outro]",
+   "duration": 95,
+   "steps": 24,
+   "lang": "tr",
+   "seed": 42386
+  },
+  {
+   "id": "at_golge_20261211_1b",
+   "title": "Kayıp Eşya",
+   "bpm": 71,
+   "keyscale": "E minor",
+   "caption": "very deep dark bass male voice, cold controlled low rap, near-whisper, natural human vocal performance, expressive, emotional, intimate breathing, not robotic",
+   "lyrics": "[Intro]\n\n[Verse 1]\nGarın altında dar bir oda\nrafta tek eldiven, kırık şemsiye\nmemur sorar: ne kaybettin, adın ne\nsusarım, kalem havada kalır\n\n[Pre-Chorus]\nFişe bir numara yazdılar\nkimse gelmedi, otuz gün doldu\n\n[Chorus]\nKayıp eşya, rafta beklerim\netiketim solar, tozum birikir\nkayıp eşya, kimse sormaz\nakşam altıda ışık söner\n\n[Verse 2]\nBir çocuğun mavi bereliği\nbir yaşlının gözlüğü, tek cam\nhepsinin sahibi koşup geldi\nbenim için kapı hiç çalmadı\n\n[Chorus]\nKayıp eşya, rafta beklerim\netiketim solar, tozum birikir\nkayıp eşya, kimse sormaz\nakşam altıda ışık söner\n\n[Bridge]\nOtuzuncu gün depoya inerim\nkaranlıkta adımı okurum\n\n[Chorus]\nKayıp eşya, rafta beklerim\netiketim solar, tozum birikir\nkayıp eşya, kimse sormaz\nakşam altıda ışık söner\n\n[Outro]",
+   "duration": 95,
+   "steps": 24,
+   "lang": "tr",
+   "seed": 94801,
+   "ref": "https://raw.githubusercontent.com/darkpegasuslord28-cpu/tolun-farm/music-cache/music/tolun-ses-golge/ses_golge.ogg"
+  }
+ ]
+}

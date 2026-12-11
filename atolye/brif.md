@@ -1,4 +1,4 @@
-# Atölye brifi · 2026-12-10
+# Atölye brifi · 2026-12-11
 
 Türkçe şarkı sözü yazım kuralları (TOLUN):
 - Bölüm etiketleri YALNIZ düz İngilizce: [Verse 1] [Pre-Chorus] [Chorus] [Verse 2] [Bridge] [Outro]. Etikete açıklama, Türkçe kelime, parantez YAZMA (model okur, şarkıya karışır).
@@ -10,24 +10,24 @@ Türkçe şarkı sözü yazım kuralları (TOLUN):
 - Sanatçının kendi dünyası ve kelime dağarcığı hissedilmeli; başka sanatçıya benzemesin.
 
 
-## katip
-SANATÇI: KÂTİP — Yarım Kalan Adam
-Tür: melankolik felsefi rap
-Hikâye: Yıllarca gönderemediği mektupları yazan adam; her şarkısı geçmişte söyleyemediği bir cümle.
-Ses: bariton (G2–E4), kısık, pürüzlü, anlatıcı; okuyuş: konuşur gibi rap, dramatik duraklar; tempo minör, 78–88 BPM
-Hedef kitle: Türkçe rap / sözlü şiir dinleyicisi, 18–30, gece düşünen genç
+## golge
+SANATÇI: GÖLGE — Şehrin Vicdanı
+Tür: alternatif rap
+Hikâye: Kalabalıkta kimsenin fark etmediği adam; şehrin seslerini yalnızlığına dönüştürür.
+Ses: bas (E2–C4), derin, tok, soğuk, kontrollü; okuyuş: alçak sesli, ağır ritim, fısıltı geçişleri; tempo minör, 72–80 BPM
+Hedef kitle: Karanlık alternatif rap, şehir yalnızlığı, 16–28
 Geçmiş: yok
 Dersler:
 - yok
 Geri bildirim:
 - yok
 
-## guvercin
-SANATÇI: GÜVERCİN — Son Mektubun Sahibi
-Tür: pop-arabesk
-Hikâye: Gelmeyen mektubun penceresinde yıllardır bekleyen kadın.
-Ses: lirik soprano (C4–A5), nefesli, parlak, ince; okuyuş: uzun süslemeli nağmeler, yumuşak girişler; tempo minör, 70–84 BPM
-Hedef kitle: Pop-arabesk ve duygusal balad dinleyen, 20–40, ayrılık/özlem
+## kirmizi
+SANATÇI: KIRMIZI — Kırık Camların Kadını
+Tür: kadın vokalli pop-rock
+Hikâye: Herkesin güçlü sandığı ama geceleri kendiyle savaşan kadın; öfke ile özlemin çarpışması.
+Ses: mezzo-soprano belting (A3–E5), güçlü, hafif çatallı, sert; okuyuş: sessiz kıta, patlayan nakarat; tempo minör, 92–104 BPM
+Hedef kitle: Kadın vokalli pop-rock, güçlü kadın hikâyesi, 18–35
 Geçmiş: yok
 Dersler:
 - yok
