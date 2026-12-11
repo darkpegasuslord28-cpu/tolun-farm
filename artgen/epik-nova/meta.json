@@ -1,0 +1,43 @@
+{
+ "name": "epik-nova",
+ "model": "SG161222/RealVisXL_V5.0",
+ "license": "CreativeML OpenRAIL-M (model); outputs ours",
+ "shots": [
+  {
+   "id": "nova_e1",
+   "prompt": "four women wearing matching glossy white masks with a small silver star on each forehead, the face fully covered by the mask, coordinated black and silver stage outfits, platform boots, each member a different violet, silver, blue or pink accent, standing on the edge of a colossal cliff above an ocean of clouds at golden sunrise, tiny figure, vast epic scale, color palette of black, silver, electric violet, epic surreal cinematic film still, anamorphic, 35mm, photorealistic, volumetric light, awe",
+   "seed": 3121,
+   "sec": 205.5
+  },
+  {
+   "id": "nova_e2",
+   "prompt": "four women wearing matching glossy white masks with a small silver star on each forehead, the face fully covered by the mask, coordinated black and silver stage outfits, platform boots, each member a different violet, silver, blue or pink accent, standing in the center of a gigantic abandoned cathedral flooded with light beams and floating dust, epic scale, color palette of black, silver, electric violet, epic surreal cinematic film still, anamorphic, 35mm, photorealistic, volumetric light, awe",
+   "seed": 3138,
+   "sec": 205.0
+  },
+  {
+   "id": "nova_e3",
+   "prompt": "a giant version of matching glossy white masks with a small silver star on each forehead floating in a stormy sky above a dark sea, lightning, epic scale, color palette of black, silver, electric violet, epic surreal cinematic film still, anamorphic, 35mm, photorealistic, volumetric light, awe",
+   "seed": 3155,
+   "sec": 209.5
+  },
+  {
+   "id": "nova_e4",
+   "prompt": "four women wearing matching glossy white masks with a small silver star on each forehead, the face fully covered by the mask, coordinated black and silver stage outfits, platform boots, each member a different violet, silver, blue or pink accent, walking through a desert of white sand under two giant moons, long shadow, surreal, color palette of black, silver, electric violet, epic surreal cinematic film still, anamorphic, 35mm, photorealistic, volumetric light, awe",
+   "seed": 3172,
+   "sec": 208.7
+  },
+  {
+   "id": "nova_e5",
+   "prompt": "four women wearing matching glossy white masks with a small silver star on each forehead, the face fully covered by the mask, coordinated black and silver stage outfits, platform boots, each member a different violet, silver, blue or pink accent, standing among thousands of floating lanterns over a black mirror lake at night, color palette of black, silver, electric violet, epic surreal cinematic film still, anamorphic, 35mm, photorealistic, volumetric light, awe",
+   "seed": 3189,
+   "sec": 211.6
+  },
+  {
+   "id": "nova_e6",
+   "prompt": "a massive grand theater stage standing alone in the middle of the ocean at night, spotlights cutting the fog, color palette of black, silver, electric violet, epic surreal cinematic film still, anamorphic, 35mm, photorealistic, volumetric light, awe",
+   "seed": 3206,
+   "sec": 208.6
+  }
+ ]
+}
