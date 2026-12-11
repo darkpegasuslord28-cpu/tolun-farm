@@ -1,0 +1,11 @@
+{
+ "id": "s09-tension_20261211_2",
+ "caption": "horror tension rising, tremolo strings, low piano clusters, slow build, suspense, cinematic, instrumental",
+ "duration": 60,
+ "bpm": 70,
+ "keyscale": "D minor",
+ "seed": 7399612,
+ "gen_seconds": 247,
+ "model": "ACE-Step 1.5 turbo (MIT)",
+ "credit": "Music generated with ACE-Step 1.5 (MIT License)"
+}
