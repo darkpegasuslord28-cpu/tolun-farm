@@ -1,0 +1,15 @@
+{
+ "id": "at_kirmizi_20261211_1a",
+ "title": "Cam Kırığı",
+ "bpm": 96,
+ "keyscale": "E minor",
+ "caption": "powerful raspy mezzo-soprano female rock voice, chest belting chorus, natural human vocal performance, expressive, emotional, intimate breathing, not robotic",
+ "lyrics": "[Intro]\n\n[Verse 1]\nMutfakta bir bardak, yere düştü\nsüpürge köşede, dokunmadım\nçıplak ayakla dolaşırım\nkanarsam belki hatırlarım\n\n[Pre-Chorus]\nSen kapıyı çarptın, ben sustum\nsusmak benim en sert çığlığım\n\n[Chorus]\nCam kırığı, toplamam\nher parçada bir yüzün var\ncam kırığı, toplamam\nbasarım, yine de durmam\n\n[Verse 2]\nLavabo damlar, saat dördü geçer\ntelefon ters dönmüş tezgâhta\nçay soğudu, ruj bardağında\no iz bile senden sıcak\n\n[Chorus]\nCam kırığı, toplamam\nher parçada bir yüzün var\ncam kırığı, toplamam\nbasarım, yine de durmam\n\n[Bridge]\nSabah olunca güçlüyüm yine\ngece mutfakta çıplak ayak\n\n[Chorus]\nCam kırığı, toplamam\nher parçada bir yüzün var\ncam kırığı, toplamam\nbasarım, yine de durmam\n\n[Outro]",
+ "duration": 95,
+ "steps": 24,
+ "lang": "tr",
+ "seed": 92582,
+ "gen_seconds": 496,
+ "model": "ACE-Step 1.5 turbo (MIT)",
+ "credit": "Music generated with ACE-Step 1.5 (MIT License)"
+}
