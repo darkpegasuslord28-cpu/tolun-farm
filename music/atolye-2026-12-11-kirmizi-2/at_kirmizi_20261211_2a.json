@@ -9,7 +9,7 @@
  "steps": 24,
  "lang": "tr",
  "seed": 81624,
- "gen_seconds": 580,
+ "gen_seconds": 583,
  "model": "ACE-Step 1.5 turbo (MIT)",
  "credit": "Music generated with ACE-Step 1.5 (MIT License)"
 }
