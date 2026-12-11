@@ -1,0 +1,18 @@
+{
+ "name": "tolun-sahra-a",
+ "lang": "ar",
+ "tracks": [
+  {
+   "id": "sh_ya_mawj_a",
+   "title": "Ya Mawj (Ey Dalga)",
+   "bpm": 70,
+   "keyscale": "D minor",
+   "caption": "Khaleeji Arabic romantic ballad, warm emotional female mezzo voice with soft Arabic ornaments and gentle vibrato, oud and qanun lead, lush string section, slow khaleeji percussion with daff, sea waves ambience in the intro, intimate and longing, clear Arabic pronunciation, vocals upfront",
+   "lyrics": "[Intro]\n\n[Verse 1]\nعلى شط البحر وقفت\nوالشمس تغيب وحدها\nسفينتك راحت بعيد\nوأنا بقيت أعدّ الموج\n\n[Pre-Chorus]\nكل ورده في يدي\nتسأل عنك ولا ترد\n\n[Chorus]\nيا موج قل له إني\nما زلت أنتظر\nيا موج قل له إني\nعلى الشط أنتظر\n\n[Verse 2]\nكتبت اسمك على الرمل\nوجاء الموج وانتثر\nالليل طال بلا قمر\nوقلبي ما تغيّر\n\n[Chorus]\nيا موج قل له إني\nما زلت أنتظر\nيا موج قل له إني\nعلى الشط أنتظر\n\n[Bridge]\nلو ترجع يوم واحد\nأعطيك عمري كله\n\n[Chorus]\nيا موج قل له إني\nما زلت أنتظر\nيا موج قل له إني\nعلى الشط أنتظر\n\n[Outro]",
+   "duration": 170,
+   "steps": 24,
+   "lang": "ar",
+   "seed": 411
+  }
+ ]
+}

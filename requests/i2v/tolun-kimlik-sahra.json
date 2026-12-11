@@ -1,0 +1,21 @@
+{
+ "name": "tolun-kimlik-sahra",
+ "t2i_model": "SG161222/RealVisXL_V5.0",
+ "items": [
+  {
+   "id": "sahra_aday",
+   "model": "t2i",
+   "size": [
+    832,
+    1216
+   ],
+   "cands": 2,
+   "seed": 4100,
+   "steps": 32,
+   "cfg": 5.0,
+   "action": "a woman wearing an ornate gold filigree half-mask with tiny pearls",
+   "prompt": "a woman wearing an ornate gold filigree half-mask with tiny pearls, covering the upper face, dark kohl shadows, the face is completely hidden behind the mask, long flowing black abaya-style silk dress with gold embroidery at the cuffs, a sheer black veil moving in the sea wind, full body, standing at the center of the stage of an abandoned grand opera theatre, facing the viewer, color palette of black, gold, rose red, sunset over the sea, warm backlight, red roses on a stone balcony, cinematic dark fantasy photograph, realistic, film still, volumetric fog, dramatic stage lighting, antique gold and burgundy theatre world, ultra detailed, realistic photo, shot on 35mm film, high detail",
+   "negative": "bare face, visible human face, mouth, eyes without mask, different mask, cartoon, anime, childish, text, watermark, logo, extra limbs, deformed hands"
+  }
+ ]
+}

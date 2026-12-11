@@ -512,6 +512,34 @@
    },
    "hedef_kitle": "farklı ve gizemli sesler arayanlar, dünya müziği ve sinematik müzik sevenler",
    "ses_ornegi": "music/tolun-kam-a/"
+  },
+  "sahra": {
+   "name": "SAHRA",
+   "nick": "Kıyıdaki Kadın",
+   "gender": "f",
+   "mask": "an ornate gold filigree half-mask with tiny pearls, covering the upper face, dark kohl shadows",
+   "costume": "long flowing black abaya-style silk dress with gold embroidery at the cuffs, a sheer black veil moving in the sea wind",
+   "palette": "black, gold, rose red",
+   "light": "sunset over the sea, warm backlight, red roses on a stone balcony",
+   "voice": "sıcak, duygulu mezzo, Arap süslemeleri",
+   "genre": "Körfez Arapçası balad (khaleeji)",
+   "music_identity": "ud + kanun + yaylılar + def",
+   "story": "Her akşam kıyıda, gitmiş bir gemiyi bekleyen kadın. Türkçe bilir ama yalnızca anadilinde ağlar.",
+   "technique": "sinematik gerçekçi",
+   "ref": null,
+   "forbidden": [
+    "maske tasarımını değiştirmek",
+    "yüzü göstermek"
+   ],
+   "vokal": {
+    "aralik": "mezzo",
+    "tini": "sıcak, buğulu",
+    "teslim": "Arap makam süslemeleri, yumuşak vibrato",
+    "ton_bpm": "65–90",
+    "caption": "Khaleeji Arabic romantic ballad, warm emotional female mezzo voice with soft Arabic ornaments and gentle vibrato, oud and qanun lead, lush string section, slow khaleeji percussion with daff, sea waves ambience in the intro, intimate and longing, clear Arabic pronunciation, vocals upfront"
+   },
+   "hedef_kitle": "Arapça romantik balad dinleyenler; Türkiye'de de çok dinlenen Körfez şarkıları",
+   "dil": "ar"
   }
  },
  "kadro_notu": "10 Ara 2026: Oğulcan onayıyla eski 9 yedek kart (Ayaz, Güneş, Mermer, Menekşe, Neon, Kâğıt, Saatçi, Eşik, Sonbahar) çıkarıldı; ChatGPT ses-DNA analizindeki 10 yeni sanatçı eklendi, BOZKIR güncellendi. Toplam 16. Yeni kartların maske/kostümü taslak; görsel aday üretilince kilitlenecek."
