@@ -112,6 +112,30 @@ if J.get("mode") == "svc":   # SANATÇI SES RENGİ (GPU): ACE-Step şarkısı �
     except Exception as e:
         import traceback; L_({"hata": repr(e)[:400], "iz": traceback.format_exc()[-1500:]})
     L_({"bitti": round(time.time() - t0)}); sys.exit(0)
+if J.get("mode") == "heartmula":   # ŞARKI (GPU): HeartMuLa-oss-3B (Apache-2.0) — etiket + söz → tam şarkı; mula cuda:0 fp16, codec cuda:1 fp32
+    OUT = OUT_ROOT; os.makedirs(OUT, exist_ok=True); log = []; W = "/tmp/hm"; t0 = time.time()
+    def L_(d): log.append(d); json.dump(log, open(f"{OUT}/log.json", "w"), indent=1, ensure_ascii=False); print(d, flush=True)
+    try:
+        subprocess.run(f"rm -rf {W} && git clone -q --depth 1 https://github.com/HeartMuLa/heartlib {W} && cd {W} && pip -q install -e . && pip -q install -U 'huggingface_hub[cli]'", shell=True, check=True)
+        for a, b in [("./ckpt", "HeartMuLa/HeartMuLaGen"), ("./ckpt/HeartMuLa-oss-3B", "HeartMuLa/HeartMuLa-oss-3B-happy-new-year"), ("./ckpt/HeartCodec-oss", "HeartMuLa/HeartCodec-oss-20260123")]:
+            subprocess.run(f"cd {W} && hf download --local-dir '{a}' '{b}'", shell=True, check=True)
+        L_({"kurulum_sn": round(time.time() - t0)})
+        ng = int(subprocess.run("nvidia-smi -L | wc -l", shell=True, capture_output=True, text=True).stdout.strip() or 1)
+        for it in J["tracks"]:
+            t1 = time.time(); tid = it["id"]
+            open(f"{W}/l_{tid}.txt", "w").write(it["lyrics"]); open(f"{W}/t_{tid}.txt", "w").write(it["tags"])
+            for dt in (it.get("dtype", "fp16"), "fp32"):
+                cmd = (f"cd {W} && python ./examples/run_music_generation.py --model_path=./ckpt --version=3B --lyrics l_{tid}.txt --tags t_{tid}.txt "
+                       f"--save_path {OUT}/{tid}.mp3 --max_audio_length_ms {int(it.get('duration', 180) * 1000)} --cfg_scale {it.get('cfg', 1.5)} --temperature {it.get('temp', 1.0)} --topk {it.get('topk', 50)} "
+                       f"--mula_device cuda:0 --codec_device {'cuda:1' if ng > 1 else 'cuda:0'} --mula_dtype {dt} --codec_dtype fp32")
+                r = subprocess.run(cmd, shell=True, capture_output=True, text=True)
+                ok = r.returncode == 0 and os.path.exists(f"{OUT}/{tid}.mp3")
+                L_({"id": tid, "dtype": dt, "ok": ok, "sn": round(time.time() - t1), "hata": (r.stderr or "")[-1500:] if not ok else ""})
+                if ok: break
+    except Exception as e:
+        L_({"HATA": repr(e)[:1500]})
+    sys.exit(0)
+
 if J.get("mode") == "musepose":   # KARAKTER HAREKETİ (GPU): MusePose (TMElyralab) — stok videodaki insan hareketi → onaylı karakter görseli. Poz: rtmlib (DWPose, onnx)
     OUT = OUT_ROOT; os.makedirs(OUT, exist_ok=True); log = []; W = "/tmp/mp"; os.makedirs(W, exist_ok=True); MP = W + "/MusePose"; t0 = time.time()   # /kaggle/working 20 GB sınırı → ağırlıklar /tmp
     def L_(d): log.append(d); json.dump(log, open(f"{OUT}/log.json", "w"), indent=1, ensure_ascii=False); print(d, flush=True)

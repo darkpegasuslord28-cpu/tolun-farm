@@ -1,0 +1,19 @@
+{
+ "name": "tolun-heartmula-test1",
+ "mode": "heartmula",
+ "machine": "NvidiaTeslaT4",
+ "tracks": [
+  {
+   "id": "hm_kul_duman",
+   "tags": "female,contralto,smoky,soul,jazz,piano,upright bass,trumpet,dark,romantic,turkish",
+   "lyrics": "[Intro]\n\n[Verse 1]\nKül tablası taşıyor gece\nradyoda eski bir caz çalıyor\nsenin bıraktığın son sigara\nhâlâ masada, yanmadan duruyor\n\n[Pre-Chorus]\nYakmadım, yakamadım\nkibriti avucumda tuttum\n\n[Chorus]\nDuman oldum, duman\npencereden süzüldüm sana\nduman oldum, duman\ndokunamazsın, ama buradayım\n\n[Verse 2]\nKadife perdeler kapalı\nayna bile beni tanımıyor\ndudağımda kırmızı bir iz\nkime ait, kimse sormuyor\n\n[Chorus]\nDuman oldum, duman\npencereden süzüldüm sana\nduman oldum, duman\ndokunamazsın, ama buradayım\n\n[Instrumental Solo]\n\n[Bridge]\nBir kibrit, bir nefes\nbir de sen\n\n[Breakdown]\n\n[Final Chorus]\nDuman oldum, duman\npencereden süzüldüm sana\nduman oldum, duman\nrüzgâr esince kayboluyorum\n\n[Outro]",
+   "duration": 180
+  },
+  {
+   "id": "hm_dunya_donerken",
+   "tags": "female,energetic,turkish folk,pop,dance,darbuka,clarinet,happy,wedding,party",
+   "lyrics": "[Intro]\n\n[Verse 1]\nDert dediğin bir sabah gider\nkahve biter, gece biter\nbak kapıda bir davul var\nkalk ayağa, hadi gel\n\n[Pre-Chorus]\nOmuz omuza, el ele\nbir daha, bir daha\n\n[Chorus]\nDünya dönerken biz de dönelim\nyorulursak sabaha ölelim\ndünya dönerken hey hey\nbu gece kimse evine gitmesin\n\n[Verse 2]\nKomşu teyze pencereden\nbaşladı alkışa\ntopuklar taşa vurdu\nyıldızlar indi aşağı\n\n[Chorus]\nDünya dönerken biz de dönelim\nyorulursak sabaha ölelim\ndünya dönerken hey hey\nbu gece kimse evine gitmesin\n\n[Instrumental Solo]\n\n[Final Chorus]\nDünya dönerken biz de dönelim\nyorulursak sabaha ölelim\ndünya dönerken hey hey\nbu gece kimse evine gitmesin\n\n[Outro]\nhey!",
+   "duration": 180
+  }
+ ]
+}
