@@ -1,0 +1,31 @@
+{
+ "name": "klipv-murekkep",
+ "model": "SG161222/RealVisXL_V5.0",
+ "license": "CreativeML OpenRAIL-M (model); outputs ours",
+ "shots": [
+  {
+   "id": "murekkep_s1",
+   "prompt": "black ink rising upward from an open notebook into the air and forming a miniature city, surreal cinematic music video still, dreamlike, epic scale, anamorphic, 35mm film, photorealistic, high detail, volumetric light, striking composition, night blue and gold color grade",
+   "seed": 15537,
+   "sec": 437.8
+  },
+  {
+   "id": "murekkep_s2",
+   "prompt": "a man wearing a matte black mask with ink drips running down from the eyes, like a stained page, the face completely hidden behind the mask, old cardigan, rolled shirt sleeves, ink-stained fingers, acoustic guitar, sitting with a guitar in a room whose walls are giant pages being written by invisible hands, surreal cinematic music video still, dreamlike, epic scale, anamorphic, 35mm film, photorealistic, high detail, volumetric light, striking composition, night blue and gold color grade",
+   "seed": 15574,
+   "sec": 411.9
+  },
+  {
+   "id": "murekkep_s3",
+   "prompt": "a man wearing a matte black mask with ink drips running down from the eyes, like a stained page, the face completely hidden behind the mask, old cardigan, rolled shirt sleeves, ink-stained fingers, acoustic guitar, huge waves of black ink crashing around him as he plays guitar, surreal cinematic music video still, dreamlike, epic scale, anamorphic, 35mm film, photorealistic, high detail, volumetric light, striking composition, night blue and gold color grade",
+   "seed": 15611,
+   "sec": 403.9
+  },
+  {
+   "id": "murekkep_s4",
+   "prompt": "a closed old notebook on a wooden desk at dawn, a pen beside it, surreal cinematic music video still, dreamlike, epic scale, anamorphic, 35mm film, photorealistic, high detail, volumetric light, striking composition, night blue and gold color grade",
+   "seed": 15648,
+   "sec": 421.7
+  }
+ ]
+}
