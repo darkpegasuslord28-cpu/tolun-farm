@@ -1,0 +1,15 @@
+{
+ "id": "amb_saray",
+ "title": "Altın Salon",
+ "bpm": 72,
+ "keyscale": "C minor",
+ "caption": "Instrumental luxurious lounge ambient, soft jazz harp glissandos, warm muted brass pads, velvet double bass, elegant and opulent night club before the show, slow, no vocals, low dynamics, loopable",
+ "lyrics": "[Instrumental]",
+ "duration": 150,
+ "steps": 32,
+ "lang": "tr",
+ "seed": 1510,
+ "gen_seconds": 924,
+ "model": "ACE-Step 1.5 turbo (MIT)",
+ "credit": "Music generated with ACE-Step 1.5 (MIT License)"
+}
