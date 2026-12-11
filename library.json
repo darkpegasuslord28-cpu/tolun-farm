@@ -810,6 +810,11 @@
     "path": "room3d/cam08_open.mp4",
     "dur": 16.0,
     "shift": 0.0
+   },
+   {
+    "path": "room3d/cam07_dance.mp4",
+    "dur": 20.0,
+    "shift": 0.0
    }
   ],
   "interior": [
@@ -3676,12 +3681,21 @@
    "hook": "Please close it. Do not check who is standing behind you."
   },
   {
+   "id": "log-dance",
+   "path": "programs/log-dance.mp4",
+   "dur": 26.37,
+   "title": "CAMERA LOG REVIEW",
+   "style": "bulletin",
+   "hook": "There was no music in the room. He danced anyway.",
+   "num": 15
+  },
+  {
    "id": "st09-06",
    "path": "programs/st09-06.mp4",
    "dur": 14.49,
    "title": "SIGNAL TEST 09",
    "style": "signal",
-   "num": 15,
+   "num": 16,
    "hook": "We can see you now."
   },
   {
@@ -3690,7 +3704,7 @@
    "dur": 19.61,
    "title": "SIGNAL TEST 09",
    "style": "signal",
-   "num": 16,
+   "num": 17,
    "hook": "No action is required."
   },
   {
@@ -3699,7 +3713,7 @@
    "dur": 19.93,
    "title": "MISSING PERSONS DESK",
    "style": "missing",
-   "num": 17,
+   "num": 18,
    "hook": "The file will remain open while the subject is watching."
   },
   {
@@ -3709,7 +3723,7 @@
    "title": "SIGNAL TEST 09",
    "style": "signal",
    "hook": "Operator OBS-184 logged in tonight. He retired in 1979.",
-   "num": 18
+   "num": 19
   },
   {
    "id": "hh-04",
@@ -3718,7 +3732,7 @@
    "title": "HOME & HARBOR",
    "style": "ad",
    "hook": "Buy one chair. The seventh one comes free.",
-   "num": 19
+   "num": 20
   },
   {
    "id": "mpd-05",
@@ -3727,7 +3741,7 @@
    "title": "MISSING PERSONS DESK",
    "style": "missing",
    "hook": "Her last patient was the observer.",
-   "num": 20
+   "num": 21
   },
   {
    "id": "mpd-07",
@@ -3736,7 +3750,7 @@
    "title": "MISSING PERSONS DESK",
    "style": "missing",
    "hook": "Mara Hale is still counting. We can hear the numbers.",
-   "num": 21
+   "num": 22
   },
   {
    "id": "csf-02",
@@ -3744,7 +3758,7 @@
    "dur": 21.89,
    "title": "CIVIC SAFETY FILMS",
    "style": "psa",
-   "num": 22,
+   "num": 23,
    "hook": "If you count seven again, do not look at who you counted."
   },
   {
@@ -3753,7 +3767,7 @@
    "dur": 22.53,
    "title": "MISSING PERSONS DESK",
    "style": "bulletin",
-   "num": 23,
+   "num": 24,
    "hook": "After midnight, it will collect you."
   },
   {
@@ -3763,7 +3777,7 @@
    "title": "STATION 09 FORECAST",
    "style": "weather",
    "hook": "Fog is expected inside the building tonight.",
-   "num": 24
+   "num": 25
   },
   {
    "id": "ad-chair",
@@ -3771,7 +3785,7 @@
    "dur": 20.33,
    "title": "HOME & HARBOR",
    "style": "ad",
-   "num": 25,
+   "num": 26,
    "hook": "Restwell. You were always sitting here."
   },
   {
@@ -3781,7 +3795,7 @@
    "title": "SIGNAL TEST 09",
    "style": "signal",
    "hook": "One person is watching this. Two are in the room.",
-   "num": 26
+   "num": 27
   },
   {
    "id": "csf-04",
@@ -3790,7 +3804,7 @@
    "title": "CIVIC SAFETY FILMS",
    "style": "psa",
    "hook": "Do not drink from the seventh cup.",
-   "num": 27
+   "num": 28
   },
   {
    "id": "talk-184",
@@ -3799,7 +3813,7 @@
    "title": "THE GOOD NIGHT HOUR",
    "style": "talk",
    "hook": "He retired in 1979. He called to ask when his shift ends.",
-   "num": 28
+   "num": 29
   },
   {
    "id": "voss-01",
@@ -3808,7 +3822,7 @@
    "title": "NIGHT SHIFT HEALTH CHECK",
    "style": "psa",
    "hook": "Hold your breath. Is the room still breathing?",
-   "num": 29
+   "num": 30
   },
   {
    "id": "news-window",
@@ -3817,7 +3831,7 @@
    "title": "NIGHTLINE 09",
    "style": "news",
    "hook": "A man knocked on a third floor window. There is no balcony.",
-   "num": 30
+   "num": 31
   },
   {
    "id": "mpd-09",
@@ -3826,7 +3840,7 @@
    "title": "MISSING PERSONS DESK",
    "style": "missing",
    "hook": "His chair still turns toward the door. Every night at 2:14.",
-   "num": 31
+   "num": 32
   },
   {
    "id": "doc-deer",
@@ -3834,7 +3848,7 @@
    "dur": 22.69,
    "title": "COASTAL FIELD NOTES",
    "style": "doc",
-   "num": 32,
+   "num": 33,
    "hook": "Recent footage suggests it is waiting for you to blink."
   },
   {
@@ -3843,7 +3857,7 @@
    "dur": 19.13,
    "title": "ISLAND WEATHER SERVICE",
    "style": "weather",
-   "num": 33,
+   "num": 34,
    "hook": "And yet, the trees on camera one are still moving. Please do not ask why."
   },
   {
@@ -3852,7 +3866,7 @@
    "dur": 21.13,
    "title": "MISSING PERSONS DESK",
    "style": "missing",
-   "num": 34,
+   "num": 35,
    "hook": "His status has been changed to present."
   },
   {
@@ -3862,7 +3876,7 @@
    "title": "NIGHTLINE 09",
    "style": "news",
    "hook": "The lamp was never plugged in. Tonight, it turned off.",
-   "num": 35
+   "num": 36
   },
   {
    "id": "shop-hour",
@@ -3870,7 +3884,7 @@
    "dur": 23.21,
    "title": "THE OPEN MARKET",
    "style": "ad",
-   "num": 36,
+   "num": 37,
    "hook": "Only three left! And the phones... the phones have been ringing by themselves."
   },
   {
@@ -3880,7 +3894,7 @@
    "title": "EMERGENCY RELAY",
    "style": "emergency",
    "hook": "Camera seven has lost light. Do not turn around.",
-   "num": 37
+   "num": 38
   },
   {
    "id": "st09-03",
@@ -3888,7 +3902,7 @@
    "dur": 17.09,
    "title": "SIGNAL TEST 09",
    "style": "signal",
-   "num": 38,
+   "num": 39,
    "hook": "Channel seven is not a broadcast channel. Please do not adjust your picture."
   },
   {
@@ -3897,7 +3911,7 @@
    "dur": 21.65,
    "title": "HOME & HARBOR",
    "style": "ad",
-   "num": 39,
+   "num": 40,
    "hook": "Your order has already been received."
   },
   {
@@ -3907,7 +3921,7 @@
    "title": "HOME & HARBOR",
    "style": "ad",
    "hook": "We sell sets of six. Everyone receives seven.",
-   "num": 40
+   "num": 41
   },
   {
    "id": "cook-soup",
@@ -3915,7 +3929,7 @@
    "dur": 20.85,
    "title": "THE MIDNIGHT TABLE",
    "style": "cook",
-   "num": 41,
+   "num": 42,
    "hook": "They will be very hungry when they arrive."
   },
   {
@@ -3924,7 +3938,7 @@
    "dur": 21.21,
    "title": "ISLAND WEATHER SERVICE",
    "style": "weather",
-   "num": 42,
+   "num": 43,
    "hook": "This is consistent with the current arrangement."
   },
   {
@@ -3934,7 +3948,7 @@
    "title": "NIGHTLINE 09",
    "style": "news",
    "hook": "Lamp row has twelve lamps. Fifteen are lit.",
-   "num": 43
+   "num": 44
   },
   {
    "id": "hh-03",
@@ -3942,7 +3956,7 @@
    "dur": 16.97,
    "title": "HOME & HARBOR",
    "style": "ad",
-   "num": 44,
+   "num": 45,
    "hook": "We hope you enjoy your stay."
   },
   {
@@ -3952,7 +3966,7 @@
    "title": "SIGNAL TEST 09",
    "style": "signal",
    "hook": "Six people work here. Seven chairs are warm.",
-   "num": 45
+   "num": 46
   },
   {
    "id": "st09-01",
@@ -3960,7 +3974,7 @@
    "dur": 17.05,
    "title": "SIGNAL TEST 09",
    "style": "signal",
-   "num": 46,
+   "num": 47,
    "hook": "Thank you for remaining in position."
   },
   {
@@ -3969,7 +3983,7 @@
    "dur": 18.21,
    "title": "ISLAND WEATHER SERVICE",
    "style": "weather",
-   "num": 47,
+   "num": 48,
    "hook": "Please keep your feet off the floor."
   },
   {
@@ -3979,7 +3993,7 @@
    "title": "MISSING PERSONS DESK",
    "style": "missing",
    "hook": "Mara Hale is counting windows. She just reached yours.",
-   "num": 48
+   "num": 49
   },
   {
    "id": "log-cam8",
@@ -3988,7 +4002,7 @@
    "title": "CAMERA LOG REVIEW",
    "style": "bulletin",
    "hook": "The corridor is nine meters long. He is standing at fourteen.",
-   "num": 49
+   "num": 50
   },
   {
    "id": "mpd-08",
@@ -3997,7 +4011,7 @@
    "title": "MISSING PERSONS DESK",
    "style": "missing",
    "hook": "His key card still opens the door. From the inside.",
-   "num": 50
+   "num": 51
   },
   {
    "id": "travel-pier",
@@ -4005,7 +4019,7 @@
    "dur": 20.33,
    "title": "FOUNDATION FOR TOMORROW",
    "style": "ad",
-   "num": 51,
+   "num": 52,
    "hook": "The return ferry is not currently in service."
   },
   {
@@ -4014,7 +4028,7 @@
    "dur": 21.77,
    "title": "HOME & HARBOR",
    "style": "ad",
-   "num": 52,
+   "num": 53,
    "hook": "If the rope pulls back, that is not included in the warranty."
   },
   {
@@ -4023,7 +4037,7 @@
    "dur": 21.89,
    "title": "EMERGENCY RELAY",
    "style": "emergency",
-   "num": 53,
+   "num": 54,
    "hook": "Someone will come to count you."
   },
   {
@@ -4032,7 +4046,7 @@
    "dur": 21.93,
    "title": "CIVIC SAFETY FILMS",
    "style": "psa",
-   "num": 54,
+   "num": 55,
    "hook": "Do not answer it. Do not go closer. Thank you for your cooperation."
   },
   {
@@ -4042,7 +4056,7 @@
    "title": "THE GOOD NIGHT HOUR",
    "style": "talk",
    "hook": "A missing man called in. From your desk.",
-   "num": 55
+   "num": 56
   },
   {
    "id": "iws-01",
@@ -4050,7 +4064,7 @@
    "dur": 21.61,
    "title": "ISLAND WEATHER SERVICE",
    "style": "weather",
-   "num": 56,
+   "num": 57,
    "hook": "Visibility inside the station is currently clear. For now."
   },
   {
@@ -4060,7 +4074,7 @@
    "title": "LITTLE LANTERN CLUB",
    "style": "kids",
    "hook": "Count the chairs with Mister Lantern. Do not count seven.",
-   "num": 57
+   "num": 58
   },
   {
    "id": "kids-count",
@@ -4068,7 +4082,7 @@
    "dur": 21.0,
    "title": "LITTLE LANTERN CLUB",
    "style": "kids",
-   "num": 58,
+   "num": 59,
    "hook": "There should be six."
   },
   {
@@ -4078,7 +4092,7 @@
    "title": "HOME & HARBOR",
    "style": "ad",
    "hook": "This mirror shows the whole room. Including him.",
-   "num": 59
+   "num": 60
   }
  ],
  "credits": [
