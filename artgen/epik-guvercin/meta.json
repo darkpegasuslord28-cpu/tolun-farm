@@ -1,0 +1,43 @@
+{
+ "name": "epik-guvercin",
+ "model": "SG161222/RealVisXL_V5.0",
+ "license": "CreativeML OpenRAIL-M (model); outputs ours",
+ "shots": [
+  {
+   "id": "guvercin_e1",
+   "prompt": "a woman wearing a white porcelain dove mask covering the whole face, small closed beak at the nose, fine gold hairline cracks, painted feather pattern at the temples, the face fully covered by the mask, flowing white tulle gown, soft feather shawl, white gloves, standing on the edge of a colossal cliff above an ocean of clouds at golden sunrise, tiny figure, vast epic scale, color palette of porcelain white, warm gold, pale blue, epic surreal cinematic film still, anamorphic, 35mm, photorealistic, volumetric light, awe",
+   "seed": 3125,
+   "sec": 511.2
+  },
+  {
+   "id": "guvercin_e2",
+   "prompt": "a woman wearing a white porcelain dove mask covering the whole face, small closed beak at the nose, fine gold hairline cracks, painted feather pattern at the temples, the face fully covered by the mask, flowing white tulle gown, soft feather shawl, white gloves, standing in the center of a gigantic abandoned cathedral flooded with light beams and floating dust, epic scale, color palette of porcelain white, warm gold, pale blue, epic surreal cinematic film still, anamorphic, 35mm, photorealistic, volumetric light, awe",
+   "seed": 3142,
+   "sec": 496.8
+  },
+  {
+   "id": "guvercin_e3",
+   "prompt": "a giant version of a white porcelain dove mask covering the whole face floating in a stormy sky above a dark sea, lightning, epic scale, color palette of porcelain white, warm gold, pale blue, epic surreal cinematic film still, anamorphic, 35mm, photorealistic, volumetric light, awe",
+   "seed": 3159,
+   "sec": 498.1
+  },
+  {
+   "id": "guvercin_e4",
+   "prompt": "a woman wearing a white porcelain dove mask covering the whole face, small closed beak at the nose, fine gold hairline cracks, painted feather pattern at the temples, the face fully covered by the mask, flowing white tulle gown, soft feather shawl, white gloves, walking through a desert of white sand under two giant moons, long shadow, surreal, color palette of porcelain white, warm gold, pale blue, epic surreal cinematic film still, anamorphic, 35mm, photorealistic, volumetric light, awe",
+   "seed": 3176,
+   "sec": 506.0
+  },
+  {
+   "id": "guvercin_e5",
+   "prompt": "a woman wearing a white porcelain dove mask covering the whole face, small closed beak at the nose, fine gold hairline cracks, painted feather pattern at the temples, the face fully covered by the mask, flowing white tulle gown, soft feather shawl, white gloves, standing among thousands of floating lanterns over a black mirror lake at night, color palette of porcelain white, warm gold, pale blue, epic surreal cinematic film still, anamorphic, 35mm, photorealistic, volumetric light, awe",
+   "seed": 3193,
+   "sec": 499.5
+  },
+  {
+   "id": "guvercin_e6",
+   "prompt": "a massive grand theater stage standing alone in the middle of the ocean at night, spotlights cutting the fog, color palette of porcelain white, warm gold, pale blue, epic surreal cinematic film still, anamorphic, 35mm, photorealistic, volumetric light, awe",
+   "seed": 3210,
+   "sec": 504.8
+  }
+ ]
+}
