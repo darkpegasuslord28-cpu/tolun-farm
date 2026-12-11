@@ -1,0 +1,18 @@
+{
+ "name": "tolun-alt-rap",
+ "lang": "tr",
+ "tracks": [
+  {
+   "id": "alt_atisma_rap",
+   "title": "Atışma altyapısı (rap)",
+   "bpm": 86,
+   "keyscale": "F minor",
+   "caption": "instrumental only, no vocals, dark Turkish boom bap rap battle beat, dusty drums, deep sub bass, minor piano loop, sparse bağlama stabs, leaves space for spoken verses",
+   "lyrics": "[Instrumental]",
+   "duration": 150,
+   "steps": 24,
+   "lang": "tr",
+   "seed": 312
+  }
+ ]
+}

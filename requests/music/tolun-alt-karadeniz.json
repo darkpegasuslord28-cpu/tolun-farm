@@ -1,0 +1,18 @@
+{
+ "name": "tolun-alt-karadeniz",
+ "lang": "tr",
+ "tracks": [
+  {
+   "id": "alt_atisma_halk",
+   "title": "Atışma altyapısı (halk)",
+   "bpm": 104,
+   "keyscale": "D dorian",
+   "caption": "instrumental only, no vocals, Turkish folk call and response groove, kemençe and zurna alternating phrases, davul and bendir rhythm, lively but leaves space for spoken verses",
+   "lyrics": "[Instrumental]",
+   "duration": 150,
+   "steps": 24,
+   "lang": "tr",
+   "seed": 311
+  }
+ ]
+}

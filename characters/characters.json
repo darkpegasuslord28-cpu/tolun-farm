@@ -484,6 +484,34 @@
    },
    "hedef_kitle": "güçlü kadın vokali, karanlık romantizm, caz ve alternatif müzik sevenler",
    "ses_ornegi": "music/tolun-ses-kül/"
+  },
+  "kam": {
+   "name": "KAM",
+   "nick": "Rüzgârın Sesi",
+   "gender": "m",
+   "mask": "a dark carved wooden shaman mask with long fur fringe, bronze mirror disc on the forehead, deep eye holes with no visible eyes",
+   "costume": "long dark leather shaman coat covered with hanging bronze bells, ribbons and small iron charms, holding a large round frame drum",
+   "palette": "charcoal, bronze, deep red",
+   "light": "bonfire light on a windy mountain plateau at dusk, sparks in the air",
+   "voice": "çok derin gırtlak (kargyraa) + ıslık gibi üst ses (sygyt)",
+   "genre": "gırtlak sesi · karanlık elektronik",
+   "music_identity": "igil + kopuz + davul + elektronik bas",
+   "story": "Altay dağlarından inen, sesinde dağın yankısını taşıyan son kam.",
+   "technique": "sinematik gerçekçi",
+   "ref": null,
+   "forbidden": [
+    "maske tasarımını değiştirmek",
+    "yüzü göstermek"
+   ],
+   "vokal": {
+    "aralik": "bas",
+    "tini": "gırtlak, çift ses, ıslık üst ses",
+    "teslim": "khoomei/kargyraa/sygyt, uzun nefes, ritüel tekrar",
+    "ton_bpm": "80–100",
+    "caption": ""
+   },
+   "hedef_kitle": "farklı ve gizemli sesler arayanlar, dünya müziği ve sinematik müzik sevenler",
+   "ses_ornegi": "music/tolun-kam-a/"
   }
  },
  "kadro_notu": "10 Ara 2026: Oğulcan onayıyla eski 9 yedek kart (Ayaz, Güneş, Mermer, Menekşe, Neon, Kâğıt, Saatçi, Eşik, Sonbahar) çıkarıldı; ChatGPT ses-DNA analizindeki 10 yeni sanatçı eklendi, BOZKIR güncellendi. Toplam 16. Yeni kartların maske/kostümü taslak; görsel aday üretilince kilitlenecek."

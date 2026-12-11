@@ -1,0 +1,18 @@
+{
+ "name": "tolun-tur-kul-kivrak",
+ "lang": "tr",
+ "tracks": [
+  {
+   "id": "tur_kul_kivrak",
+   "title": "Horona Gel (KÜL yorumu)",
+   "bpm": 72,
+   "keyscale": "G minor",
+   "caption": "Dark soul alternative jazz-pop, deep smoky female contralto, velvet chest resonance, soulful melodic turns, controlled vocal breaks, sparse wide vibrato, upright bass, piano, string pads, jazz drums with brushes, dark cinematic mood, clear Turkish diction, vocals upfront",
+   "lyrics": "[Intro]\n\n[Verse]\nDere aktı, ben akmadım\nyaylaya çıktım bakmadım\nkemençe çaldı durmadan\nyüreğimi yakmadan\n\n[Chorus]\nHey hey, horona gel\nel ele, omuz omuza\nhey hey, dağdan in gel\nbu gece bizimdir, sabaha\n\n[Outro]",
+   "duration": 75,
+   "steps": 24,
+   "lang": "tr",
+   "seed": 322
+  }
+ ]
+}

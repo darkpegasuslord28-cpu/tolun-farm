@@ -1,0 +1,123 @@
+{
+ "name": "tolun-atisma-ses1",
+ "mode": "voxcpm",
+ "tts_model": "openbmb/VoxCPM2",
+ "lang": "tr",
+ "takes": 2,
+ "steps": 16,
+ "voices": {
+  "kivrak": {
+   "ref_url": "https://raw.githubusercontent.com/darkpegasuslord28-cpu/tolun-farm/i2v-cache/i2v/tolun-gece-ses1/ref_kivrak.wav"
+  },
+  "efehan": {
+   "ref_url": "https://raw.githubusercontent.com/darkpegasuslord28-cpu/tolun-farm/i2v-cache/i2v/tolun-gece-ses1/ref_efehan.wav"
+  },
+  "katip": {
+   "ref_url": "https://raw.githubusercontent.com/darkpegasuslord28-cpu/tolun-farm/i2v-cache/i2v/tolun-sesrengi1/ref_katip.wav"
+  },
+  "golge": {
+   "ref_url": "https://raw.githubusercontent.com/darkpegasuslord28-cpu/tolun-farm/i2v-cache/i2v/tolun-gece-ses1/ref_golge.wav"
+  },
+  "kam": {
+   "design": "man in his fifties, very deep low resonant gravelly voice, calm and ancient, slow, mystical shaman storyteller",
+   "cfg": 2.0
+  }
+ },
+ "lines": [
+  {
+   "id": "at_kivrak_1",
+   "voice": "kivrak",
+   "text": "Kemençemi kurdum da, tel üstünde yel eser. Ege'den bir efe gelmiş, bakalım ne söz keser!"
+  },
+  {
+   "id": "at_kivrak_2",
+   "voice": "kivrak",
+   "text": "Senin sözün dağa gitsin, benimki denize dalar. Dağda yankı bir kez söyler, denizde bin kere kalar!"
+  },
+  {
+   "id": "at_kivrak_3",
+   "voice": "kivrak",
+   "text": "Ömür dediğin horondur, el ele tutar gideriz. Sen tek başına dik durursun, biz bin kişi döneriz!"
+  },
+  {
+   "id": "at_kivrak_4",
+   "voice": "kivrak",
+   "text": "Hadi efem, el sıkış, deniz dağa kavuşsun. Kemençe zurnaya dursun, bu gece herkes coşsun!"
+  },
+  {
+   "id": "at_efehan_1",
+   "voice": "efehan",
+   "text": "Zeybek dizi yere vurur, toprak bana selam eder. Senin dalgan köpük köpük, benim sözüm dağa gider."
+  },
+  {
+   "id": "at_efehan_2",
+   "voice": "efehan",
+   "text": "Bin kere söyleyen dil, bir kerede yorulur. Efe bir kez söz verir, o söz ömür boyu durur."
+  },
+  {
+   "id": "at_efehan_3",
+   "voice": "efehan",
+   "text": "Bin kişi dönsün varsın, ben tek başıma yeterim. Dağ yalnızdır ama, bütün ovayı görürüm."
+  },
+  {
+   "id": "at_efehan_4",
+   "voice": "efehan",
+   "text": "Elimi verdim sana, yaylan da benim olsun. Karadeniz Ege'ye, bir türkü borçlu olsun."
+  },
+  {
+   "id": "at_katip_1",
+   "voice": "katip",
+   "text": "Mürekkebim kurudu ama kalemim hâlâ keskin. Sen gölgede saklanırsın, ben kâğıtta ölürüm sessiz. Bu sahnede iki adam: biri yazar, biri kaçar. Bak bakalım hangisinin sözü daha çok acıtır."
+  },
+  {
+   "id": "at_katip_2",
+   "voice": "katip",
+   "text": "Gece açık, kapı açık, ama kimse girmiyor. Gölgen kadar büyüksün, ışık yanınca bitiyor. Ben bir satır bırakırım, yüz yıl sonra okunur. Sen bir iz bırakırsın, sabah olunca silinir."
+  },
+  {
+   "id": "at_katip_3",
+   "voice": "katip",
+   "text": "Saydım, çoktu, hepsi senin korkun kadar. Ama bir tanesi bile ağlamadı senin için. Ben bir kişiyi ağlattım, ona yazdım ömür boyu. Kazanan kim bilmem ama kalan benim, Gölge."
+  },
+  {
+   "id": "at_golge_1",
+   "voice": "golge",
+   "text": "Kaçan değil, gizlenen. Farkı ince ama derin. Sen mektubu yazarsın, ben okurum kimse görmeden. Her sokak lambası sönünce bana kalır şehir. Senin zarfın kapalı, benim gecem her yer."
+  },
+  {
+   "id": "at_golge_2",
+   "voice": "golge",
+   "text": "Sabah olunca silinirim, doğru. Ama her akşam yeniden doğarım şehrin en karanlık köşesinde. Sen yüz yıl beklersin bir okuyucu gelsin diye. Ben her gece buradayım. Sayın bakalım kaç kişi."
+  },
+  {
+   "id": "at_golge_3",
+   "voice": "golge",
+   "text": "Kalan sen ol, ben giderim, gölgeler hep böyle. Ama bu gece seyirci, sen söyle hangimiz. Işıkları kapatın, sonra yakın tekrar. Gördüğünüz kimse, oyu ona verin."
+  },
+  {
+   "id": "g_kam_giris",
+   "voice": "kam",
+   "text": "Ben KAM. Altay dağlarından, rüzgârın içinden geldim. Benim sesimde iki ses var: biri benim, biri dağın."
+  },
+  {
+   "id": "g_kam_cevap",
+   "voice": "kam",
+   "text": "Bir boğazdan iki ses nasıl çıkar, diye soruyorsun. Rüzgâr da tek ağızdan eser ama bin yaprağı titretir."
+  },
+  {
+   "id": "g_kam_gecti",
+   "voice": "kam",
+   "text": "Dağ beni bıraktı, ben de size geldim. Sağ olun."
+  },
+  {
+   "id": "g_kam_elendi",
+   "voice": "kam",
+   "text": "Rüzgâr dinmez, sadece yön değiştirir. Hoşça kalın."
+  },
+  {
+   "id": "g_kam_sampiyon",
+   "voice": "kam",
+   "text": "Bu gece dağ da sizi duydu. Teşekkür ederim."
+  }
+ ]
+}
