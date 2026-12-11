@@ -1,0 +1,197 @@
+{
+ "name": "tolun-klipv-kare2b",
+ "t2i_model": "SG161222/RealVisXL_V5.0",
+ "ip_adapter": true,
+ "items": [
+  {
+   "id": "katip_s1",
+   "model": "t2i",
+   "size": [
+    832,
+    1216
+   ],
+   "cands": 2,
+   "seed": 9141,
+   "steps": 30,
+   "cfg": 5.0,
+   "action": "thousands of white paper letters and envelopes swirling like a giant flock of starlings in a dark stormy sky above the silhouette of old Istanbul domes and minarets",
+   "prompt": "thousands of white paper letters and envelopes swirling like a giant flock of starlings in a dark stormy sky above the silhouette of old Istanbul domes and minarets, surreal cinematic music video still, dreamlike, epic scale, anamorphic, 35mm film, photorealistic, high detail, volumetric light, striking composition",
+   "negative": "people, person, face, cartoon, anime, childish, illustration, text, watermark, logo"
+  },
+  {
+   "id": "katip_s2",
+   "model": "t2i",
+   "size": [
+    832,
+    1216
+   ],
+   "cands": 2,
+   "seed": 9182,
+   "steps": 30,
+   "cfg": 5.0,
+   "ref": "i2v/tolun-kimlik-gpu1/katip_aday.png",
+   "ip_scale": 0.5,
+   "action": "a man wearing a full face mask made of old brass typewriter keys and type letters riveted together, the face is completely hidden behind the mask, long dark charcoal wool coat, white shirt",
+   "prompt": "a man wearing a full face mask made of old brass typewriter keys and type letters riveted together, the face is completely hidden behind the mask, long dark charcoal wool coat, white shirt, sitting at an old wooden desk with a typewriter in the middle of the open dark sea, waves around the desk, a single lamp glowing, wide shot, surreal cinematic music video still, dreamlike, epic scale, anamorphic, 35mm film, photorealistic, high detail, volumetric light, striking composition",
+   "negative": "bare face, visible human face, mouth, eyes without mask, different mask, cartoon, anime, childish, illustration, text, watermark, logo, extra limbs, deformed hands"
+  },
+  {
+   "id": "katip_s3",
+   "model": "t2i",
+   "size": [
+    832,
+    1216
+   ],
+   "cands": 2,
+   "seed": 9223,
+   "steps": 30,
+   "cfg": 5.0,
+   "action": "burning letters turning into birds made of fire flying up into the night sky, embers and sparks, dark background",
+   "prompt": "burning letters turning into birds made of fire flying up into the night sky, embers and sparks, dark background, surreal cinematic music video still, dreamlike, epic scale, anamorphic, 35mm film, photorealistic, high detail, volumetric light, striking composition",
+   "negative": "people, person, face, cartoon, anime, childish, illustration, text, watermark, logo"
+  },
+  {
+   "id": "katip_s4",
+   "model": "t2i",
+   "size": [
+    832,
+    1216
+   ],
+   "cands": 2,
+   "seed": 9264,
+   "steps": 30,
+   "cfg": 5.0,
+   "action": "a single sealed envelope floating on a perfectly calm mirror-like sea at blue dawn, soft mist, minimal",
+   "prompt": "a single sealed envelope floating on a perfectly calm mirror-like sea at blue dawn, soft mist, minimal, surreal cinematic music video still, dreamlike, epic scale, anamorphic, 35mm film, photorealistic, high detail, volumetric light, striking composition",
+   "negative": "people, person, face, cartoon, anime, childish, illustration, text, watermark, logo"
+  },
+  {
+   "id": "golge_s1",
+   "model": "t2i",
+   "size": [
+    832,
+    1216
+   ],
+   "cands": 2,
+   "seed": 9641,
+   "steps": 30,
+   "cfg": 5.0,
+   "action": "the enormous shadow of a hooded man stretching across an entire night city skyline, as tall as the skyscrapers, wet streets, neon haze",
+   "prompt": "the enormous shadow of a hooded man stretching across an entire night city skyline, as tall as the skyscrapers, wet streets, neon haze, surreal cinematic music video still, dreamlike, epic scale, anamorphic, 35mm film, photorealistic, high detail, volumetric light, striking composition",
+   "negative": "people, person, face, cartoon, anime, childish, illustration, text, watermark, logo"
+  },
+  {
+   "id": "golge_s2",
+   "model": "t2i",
+   "size": [
+    832,
+    1216
+   ],
+   "cands": 2,
+   "seed": 9682,
+   "steps": 30,
+   "cfg": 5.0,
+   "ref": "i2v/tolun-kimlik-gpu2/golge_aday.png",
+   "ip_scale": 0.5,
+   "action": "a man in a long black hooded coat, hood always up, the face hidden in total darkness inside the hood with only two faint glowing amber eyes",
+   "prompt": "a man in a long black hooded coat, hood always up, the face hidden in total darkness inside the hood with only two faint glowing amber eyes, walking on a street while the whole city hangs upside down in the sky above him like a mirror, night, rain, wide shot, surreal cinematic music video still, dreamlike, epic scale, anamorphic, 35mm film, photorealistic, high detail, volumetric light, striking composition",
+   "negative": "bare face, visible human face, mouth, eyes without mask, different mask, cartoon, anime, childish, illustration, text, watermark, logo, extra limbs, deformed hands"
+  },
+  {
+   "id": "golge_s3",
+   "model": "t2i",
+   "size": [
+    832,
+    1216
+   ],
+   "cands": 2,
+   "seed": 9723,
+   "steps": 30,
+   "cfg": 5.0,
+   "action": "a long avenue at night where the street lamps switch off one by one into darkness toward the camera, rain, wet asphalt reflections",
+   "prompt": "a long avenue at night where the street lamps switch off one by one into darkness toward the camera, rain, wet asphalt reflections, surreal cinematic music video still, dreamlike, epic scale, anamorphic, 35mm film, photorealistic, high detail, volumetric light, striking composition",
+   "negative": "people, person, face, cartoon, anime, childish, illustration, text, watermark, logo"
+  },
+  {
+   "id": "golge_s4",
+   "model": "t2i",
+   "size": [
+    832,
+    1216
+   ],
+   "cands": 2,
+   "seed": 9764,
+   "steps": 30,
+   "cfg": 5.0,
+   "ref": "i2v/tolun-kimlik-gpu2/golge_aday.png",
+   "ip_scale": 0.5,
+   "action": "a man in a long black hooded coat, hood always up, the face hidden in total darkness inside the hood with only two faint glowing amber eyes",
+   "prompt": "a man in a long black hooded coat, hood always up, the face hidden in total darkness inside the hood with only two faint glowing amber eyes, standing in heavy rain, his black coat and silhouette slowly dissolving into dark smoke and raindrops, neon backlight, surreal cinematic music video still, dreamlike, epic scale, anamorphic, 35mm film, photorealistic, high detail, volumetric light, striking composition",
+   "negative": "bare face, visible human face, mouth, eyes without mask, different mask, cartoon, anime, childish, illustration, text, watermark, logo, extra limbs, deformed hands"
+  },
+  {
+   "id": "guvercin_s1",
+   "model": "t2i",
+   "size": [
+    832,
+    1216
+   ],
+   "cands": 2,
+   "seed": 10141,
+   "steps": 30,
+   "cfg": 5.0,
+   "action": "an old wooden window frame floating alone among golden sunrise clouds, wide open, white lace curtains blowing, sun rays pouring through",
+   "prompt": "an old wooden window frame floating alone among golden sunrise clouds, wide open, white lace curtains blowing, sun rays pouring through, surreal cinematic music video still, dreamlike, epic scale, anamorphic, 35mm film, photorealistic, high detail, volumetric light, striking composition",
+   "negative": "people, person, face, cartoon, anime, childish, illustration, text, watermark, logo"
+  },
+  {
+   "id": "guvercin_s2",
+   "model": "t2i",
+   "size": [
+    832,
+    1216
+   ],
+   "cands": 2,
+   "seed": 10182,
+   "steps": 30,
+   "cfg": 5.0,
+   "ref": "i2v/tolun-kimlik-gpu1/guvercin_aday.png",
+   "ip_scale": 0.5,
+   "action": "a woman wearing a white porcelain dove mask covering the whole face, fine gold hairline cracks, the face is completely hidden behind the mask, flowing white tulle gown, white gloves",
+   "prompt": "a woman wearing a white porcelain dove mask covering the whole face, fine gold hairline cracks, the face is completely hidden behind the mask, flowing white tulle gown, white gloves, standing on a giant tea glass floating above the Bosphorus at sunrise, ferries far below, mist, wide shot, surreal cinematic music video still, dreamlike, epic scale, anamorphic, 35mm film, photorealistic, high detail, volumetric light, striking composition",
+   "negative": "bare face, visible human face, mouth, eyes without mask, different mask, cartoon, anime, childish, illustration, text, watermark, logo, extra limbs, deformed hands"
+  },
+  {
+   "id": "guvercin_s3",
+   "model": "t2i",
+   "size": [
+    832,
+    1216
+   ],
+   "cands": 2,
+   "seed": 10223,
+   "steps": 30,
+   "cfg": 5.0,
+   "ref": "i2v/tolun-kimlik-gpu1/guvercin_aday.png",
+   "ip_scale": 0.5,
+   "action": "a woman wearing a white porcelain dove mask covering the whole face, fine gold hairline cracks, the face is completely hidden behind the mask, flowing white tulle gown, white gloves",
+   "prompt": "a woman wearing a white porcelain dove mask covering the whole face, fine gold hairline cracks, the face is completely hidden behind the mask, flowing white tulle gown, white gloves, her white tulle gown transforming into hundreds of white doves flying away from her body, golden backlight, wide shot, surreal cinematic music video still, dreamlike, epic scale, anamorphic, 35mm film, photorealistic, high detail, volumetric light, striking composition",
+   "negative": "bare face, visible human face, mouth, eyes without mask, different mask, cartoon, anime, childish, illustration, text, watermark, logo, extra limbs, deformed hands"
+  },
+  {
+   "id": "guvercin_s4",
+   "model": "t2i",
+   "size": [
+    832,
+    1216
+   ],
+   "cands": 2,
+   "seed": 10264,
+   "steps": 30,
+   "cfg": 5.0,
+   "action": "an empty windowsill with a single white feather and an empty tea glass, soft morning light, curtains still, quiet",
+   "prompt": "an empty windowsill with a single white feather and an empty tea glass, soft morning light, curtains still, quiet, surreal cinematic music video still, dreamlike, epic scale, anamorphic, 35mm film, photorealistic, high detail, volumetric light, striking composition",
+   "negative": "people, person, face, cartoon, anime, childish, illustration, text, watermark, logo"
+  }
+ ]
+}
