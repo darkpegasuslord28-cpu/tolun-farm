@@ -1,0 +1,31 @@
+{
+ "name": "klipv-katip",
+ "model": "SG161222/RealVisXL_V5.0",
+ "license": "CreativeML OpenRAIL-M (model); outputs ours",
+ "shots": [
+  {
+   "id": "katip_s1",
+   "prompt": "thousands of white paper letters and envelopes swirling like a giant flock of starlings in a dark stormy sky above the silhouette of old Istanbul domes and minarets, surreal cinematic music video still, dreamlike, epic scale, anamorphic, 35mm film, photorealistic, high detail, volumetric light, striking composition",
+   "seed": 9141,
+   "sec": 323.9
+  },
+  {
+   "id": "katip_s2",
+   "prompt": "a man wearing a full face mask made of old brass typewriter keys and type letters riveted together, the face is completely hidden behind the mask, long dark charcoal wool coat, white shirt, sitting at an old wooden desk with a typewriter in the middle of the open dark sea, waves around the desk, a single lamp glowing, wide shot, surreal cinematic music video still, dreamlike, epic scale, anamorphic, 35mm film, photorealistic, high detail, volumetric light, striking composition",
+   "seed": 9182,
+   "sec": 304.3
+  },
+  {
+   "id": "katip_s3",
+   "prompt": "burning letters turning into birds made of fire flying up into the night sky, embers and sparks, dark background, surreal cinematic music video still, dreamlike, epic scale, anamorphic, 35mm film, photorealistic, high detail, volumetric light, striking composition",
+   "seed": 9223,
+   "sec": 301.9
+  },
+  {
+   "id": "katip_s4",
+   "prompt": "a single sealed envelope floating on a perfectly calm mirror-like sea at blue dawn, soft mist, minimal, surreal cinematic music video still, dreamlike, epic scale, anamorphic, 35mm film, photorealistic, high detail, volumetric light, striking composition",
+   "seed": 9264,
+   "sec": 302.4
+  }
+ ]
+}
