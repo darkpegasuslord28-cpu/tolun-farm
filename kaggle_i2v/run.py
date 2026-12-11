@@ -93,13 +93,12 @@ if J.get("mode") == "svc":   # SANATÇI SES RENGİ (GPU): ACE-Step şarkısı �
                     try:
                         global _WH, _VE
                         if "_WH" not in globals():
-                            subprocess.run([sys.executable, "-m", "pip", "install", "-q", "faster-whisper", "resemblyzer"], check=False)
-                            from faster_whisper import WhisperModel; from resemblyzer import VoiceEncoder
-                            _WH = WhisperModel("large-v3", device="cuda", compute_type="float16"); _VE = VoiceEncoder()
+                            subprocess.run([sys.executable, "-m", "pip", "install", "-q", "resemblyzer"], check=False)
+                            from resemblyzer import VoiceEncoder; from transformers import pipeline as _pl; import torch as _t
+                            _WH = _pl("automatic-speech-recognition", model=M("openai/whisper-large-v3-turbo"), torch_dtype=_t.float16, device=0); _VE = VoiceEncoder()
                         from resemblyzer import preprocess_wav; import numpy as np, re as _re
                         import librosa as _lr; _au, _ = _lr.load(vc, sr=16000, mono=True)   # PyAV sürüm çakışmasına karşı numpy ile ver
-                        segs, _ = _WH.transcribe(_au, language="tr", beam_size=5, vad_filter=True)
-                        hyp = " ".join(x.text for x in segs).lower()
+                        hyp = _WH({"raw": _au, "sampling_rate": 16000}, chunk_length_s=30, batch_size=4, generate_kwargs={"language": "turkish", "task": "transcribe"})["text"].lower()
                         norm = lambda t: _re.findall(r"[a-zçğıöşüâî]+", t.lower())
                         lw = set(norm(_re.sub(r"\[[^\]]*\]", " ", S.get("lyrics", "")))); hw = norm(hyp)
                         anl = round(sum(w in lw for w in hw) / max(1, len(hw)), 3) if hw else 0.0
