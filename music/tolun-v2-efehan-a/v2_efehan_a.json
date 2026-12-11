@@ -1,0 +1,15 @@
+{
+ "id": "v2_efehan_a",
+ "title": "Efenin Yemini",
+ "bpm": 64,
+ "keyscale": "D minor",
+ "caption": "Aegean zeybek epic folk, proud resonant male baritone, grounded chest voice, controlled wide vibrato, slow heavy zeybek feel, davul and zurna, bağlama, kabak kemane, measured heroic delivery, intense emotion, clear Turkish diction, heavy davul and zurna solo, bağlama answers, dynamic arrangement: soft intimate intro, gradual build, explosive emotional chorus, dramatic breakdown before the final chorus, key change up in the last chorus, signature instrumental hook and a short instrumental solo, expressive vocal runs, melismas and ornaments, breaths and emotional cries, call-and-response backing vocals, wide dynamics, cinematic mix, vocals upfront",
+ "lyrics": "[Intro]\n\n[Verse 1]\nBir yemin ettim dağ başında\ntaş tanık oldu, rüzgâr yazdı\nkimseye boyun eğmeyecektim\neğilen sadece başaklar oldu\n\n[Pre-Chorus]\nAğır ağır, yere vurur dizim\ndağlar susar, konuşur izim\n\n[Chorus]\nEfenin yemini bozulmaz\nsöz verdiyse dönülmez\nefenin yemini bozulmaz\ntoprak bunu unutmaz\n\n[Verse 2]\nZeytin dalı kırıldı bir gece\novada bir ateş yandı sessiz\nkaçmadım, saklanmadım\ndik durdum, yandım, yine de eksiksiz\n\n[Chorus]\nEfenin yemini bozulmaz\nsöz verdiyse dönülmez\nefenin yemini bozulmaz\ntoprak bunu unutmaz\n\n[Instrumental Solo]\n\n[Bridge]\nEy Ege, sen de şahit ol\nbu yürek senden aldı bu yolu\n\n[Breakdown]\n\n[Final Chorus]\nEfenin yemini bozulmaz\nsöz verdiyse dönülmez\nefenin yemini bozulmaz\ntoprak bunu unutmaz\n\n[Outro]",
+ "duration": 185,
+ "steps": 32,
+ "lang": "tr",
+ "seed": 1064,
+ "gen_seconds": 727,
+ "model": "ACE-Step 1.5 turbo (MIT)",
+ "credit": "Music generated with ACE-Step 1.5 (MIT License)"
+}
