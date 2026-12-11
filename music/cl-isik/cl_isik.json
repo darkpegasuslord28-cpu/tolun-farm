@@ -1,0 +1,15 @@
+{
+ "id": "cl_isik",
+ "title": "Işık Hızında Yavaş",
+ "bpm": 96,
+ "keyscale": "F# minor",
+ "caption": "Dreamy downtempo synthwave, soft androgynous falsetto vocal, hypnotic analog bassline, shimmering arpeggiated synths, gated reverb snare, warm pads, night drive through an empty neon city, floating weightless feeling, slow motion, signature synth lead hook, breakdown with only vocal and pad, final chorus with layered harmonies, polished modern mix, clear Turkish diction",
+ "lyrics": "[Intro]\n\n[Verse 1]\nŞehir uyurken uyanığız\nfarlar akıyor camlarda\nhiçbir yere yetişmiyoruz\nzaman bizi bekliyor arkada\n\n[Pre-Chorus]\nYavaşla,\nbu an bitmesin\n\n[Chorus]\nIşık hızında yavaş\nsenle düşüyoruz uzaya\nışık hızında yavaş\nhiç inmesin bu gece aşağıya\n\n[Verse 2]\nRadyo cızırdıyor hafif\nbir yıldız sönüyor sessiz\nelin elimde, bu kadar\ngerisi ayrıntı, gerisi hiç\n\n[Chorus]\nIşık hızında yavaş\nsenle düşüyoruz uzaya\nışık hızında yavaş\nhiç inmesin bu gece aşağıya\n\n[Breakdown]\n\n[Final Chorus]\nIşık hızında yavaş\nsenle düşüyoruz uzaya\nışık hızında yavaş\nhiç inmesin bu gece aşağıya\n\n[Outro]",
+ "duration": 190,
+ "steps": 32,
+ "lang": "tr",
+ "seed": 1203,
+ "gen_seconds": 750,
+ "model": "ACE-Step 1.5 turbo (MIT)",
+ "credit": "Music generated with ACE-Step 1.5 (MIT License)"
+}
