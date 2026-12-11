@@ -1,0 +1,19 @@
+{
+ "name": "tolun-sonvapur-b",
+ "lang": "tr",
+ "tracks": [
+  {
+   "id": "gv_son_vapur_b",
+   "title": "Son Vapur",
+   "bpm": 76,
+   "keyscale": "D minor",
+   "caption": "Turkish pop-arabesk ballad, breathy bright high lyric soprano female voice, long ornamented melismas, string orchestra and felt piano, soft kanun ornaments, slow 6/8 sway, distant ferry horn and sea ambience in the intro, intimate verses and a soaring emotional chorus, clear Turkish diction, vocals upfront",
+   "lyrics": "[Intro]\n\n[Verse 1]\nİskelede bir bank, ucunda ben\nelimde ıslak bir bilet\nmartılar simidimi paylaştı\nsen gelmedin, ben gitmedim\n\n[Verse 2]\nSaat on biri çeyrek geçe\nışıklar tek tek söndü\ngişedeki adam başını salladı\n\"bekleme kızım\" der gibi\n\n[Pre-Chorus]\nBen beklemeyi senden öğrendim\nsen gitmeyi kimden öğrendin\n\n[Chorus]\nSon vapur kalktı, sen yoktun\ndenizde bir iz kaldı benden\nson vapur kalktı, ağlamadım\ngözüm tuzlu, sebebi deniz\n\n[Verse 3]\nPaltomun cebinde eski bir mendil\nkokunu hâlâ saklıyor\nrüzgâr bir gün geri getirir\nbelki adını, belki seni\n\n[Chorus]\nSon vapur kalktı, sen yoktun\ndenizde bir iz kaldı benden\nson vapur kalktı, ağlamadım\ngözüm tuzlu, sebebi deniz\n\n[Bridge]\nYarın yine gelirim buraya\naynı bank, aynı bilet\nbelki bir gün sen beklersin\nben gelmem, sen anlarsın\n\n[Chorus]\nSon vapur kalktı, sen yoktun\ndenizde bir iz kaldı benden\nson vapur kalktı, ağlamadım\ngözüm tuzlu, sebebi deniz\n\n[Outro]",
+   "duration": 170,
+   "steps": 24,
+   "lang": "tr",
+   "seed": 4207,
+   "ref": "https://raw.githubusercontent.com/darkpegasuslord28-cpu/tolun-farm/music-cache/music/tolun-guvercin1/gv_pencere_acik_b.ogg"
+  }
+ ]
+}
