@@ -4,6 +4,7 @@
 2. Blender gezinti: odada tam boy figür (garip, insanı taklit eden yürüyüş): kapıya gider, pencere önünde durur, sandalyeye döner; CAM 07/08 klipleri olarak room/room_anomaly'ye ekle.
    - 12-10: İLK YÜRÜYÜŞ YAYINDA: blender/walk.py (112 kare, 8 fps) → room3d/cam07_walk.mp4, director "WALK" dizisi, Shorts inc-walk/inc-freeze. SIRADAKİ: aynı figürle (a) garip dans, (b) CAM 08 kapı/koridor (eski fig_door'un bacakları kopuk görünüyor, walk.py figürüyle değiştir).
    - 12-11: (a) garip dans: blender/dance.py (14 sn; önce kesik kukla adımları, sonra akıcı; kollar aynı anda kalkar, kendi etrafında kesik döner, 10. sn'de donar, baş omza düşer) → room3d/cam07_dance.mp4, director "DANCE" dizisi, Short inc-dance. SIRADAKİ: (b) CAM 08 kapı/koridor yürüyüşü.
+   - 12-12: (b) CAM 08 kapı/koridor: blender/door.py (walk.py figürü; kapı açılır, aydınlık koridordan içeri yürür, durur, başı omza düşer, tek karede yok olur, kapı çarpar) → room3d/cam08_walkin.mp4 (8 parça paralel render), director "WALKIN" dizisi, Short inc-walkin. SIRADAKİ: Operatör pencere önünde uzun süre hareketsiz durur (CAM 07, 'standing perfectly still'), sonra yeni numaralar (madde 3).
    - 12-10: motion1 hâlâ i2v-cache'te yok → Kaggle beklenmiyor, hareketler Blender'dan.
    - 12-06: beyin tonu düzeltildi (sunucu/YouTuber kalıpları ve ünlem filtrelenir; 'bugün tarihte' olguyu açıkça söyler).
    - 12-10: beyin boş odada somut ARG konularından konuşur (SUBJECTS), tekrar ve klişe freni (fresh/CLICHE), sohbet ytchat.py ile okunur.

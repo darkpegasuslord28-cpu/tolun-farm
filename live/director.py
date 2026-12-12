@@ -432,6 +432,11 @@ STORIES = [   # kendi kurguladığımız olay dizileri: aynı oda, aynı kameral
             {"kind": "room", "clip": "room3d/cam07_dance.mp4", "note": "MOVEMENT  RHYTHMIC  AUDIO  NONE"},
             {"kind": "grid", "anomaly": True},
             {"kind": "room", "clip": "room3d/cam07_sitting.mp4", "note": "OBSERVER STATUS  SEATED  ALL NIGHT"}]),
+ ("WALKIN", [{"kind": "room", "clip": "room3d/cam07_sitting.mp4", "note": "OBSERVER STATUS  SEATED"},   # 12-12: Operatör masada; CAM 08'de koridordan biri içeri yürür, bakar, yok olur
+             {"kind": "grid", "anomaly": False},
+             {"kind": "room", "clip": "room3d/cam08_walkin.mp4", "note": "CAM 08  CORRIDOR  MOTION"},
+             {"kind": "grid", "anomaly": True, "alt": "desk_dark.png"},
+             {"kind": "room", "clip": "room3d/cam07_two.mp4", "note": "PERSONNEL PRESENT  2"}]),
 ]
 
 
