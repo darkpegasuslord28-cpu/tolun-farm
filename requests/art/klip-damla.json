@@ -1,0 +1,62 @@
+{
+ "name": "klip-damla",
+ "model": "SG161222/RealVisXL_V5.0",
+ "style": "",
+ "negative": "visible face, face, close-up face, text, letters, logo, watermark, cartoon, anime, childish, illustration, deformed hands, extra fingers, blurry, lowres",
+ "width": 640,
+ "height": 1136,
+ "steps": 6,
+ "cfg": 1.5,
+ "shots": [
+  {
+   "id": "d01",
+   "prompt": "a night city with two distant apartment windows glowing, a phone screen light in each window, rain, wide shot, cinematic film still, romantic, moody night blue and warm amber lights, anamorphic, 35mm, photorealistic, shallow depth of field, high detail",
+   "seed": 5200
+  },
+  {
+   "id": "d02",
+   "prompt": "close-up of a young man's hands holding a smartphone in the dark, screen glow on his hands, raindrops on the window behind, face not visible, cinematic film still, romantic, moody night blue and warm amber lights, anamorphic, 35mm, photorealistic, shallow depth of field, high detail",
+   "seed": 5219
+  },
+  {
+   "id": "d03",
+   "prompt": "close-up of a young woman's hands holding a smartphone, warm fairy lights in a cozy bedroom, soft smile light, face not visible, cinematic film still, romantic, moody night blue and warm amber lights, anamorphic, 35mm, photorealistic, shallow depth of field, high detail",
+   "seed": 5238
+  },
+  {
+   "id": "d04",
+   "prompt": "a glowing thread of golden light connecting two phones across a night city skyline, magical, surreal, cinematic film still, romantic, moody night blue and warm amber lights, anamorphic, 35mm, photorealistic, shallow depth of field, high detail",
+   "seed": 5257
+  },
+  {
+   "id": "d05",
+   "prompt": "silhouette of a young man sitting on a rooftop at night looking at his glowing phone, stars and city lights, seen from behind, cinematic film still, romantic, moody night blue and warm amber lights, anamorphic, 35mm, photorealistic, shallow depth of field, high detail",
+   "seed": 5276
+  },
+  {
+   "id": "d06",
+   "prompt": "silhouette of a young woman by a rainy window at night holding a glowing phone to her chest, seen from behind, city bokeh, cinematic film still, romantic, moody night blue and warm amber lights, anamorphic, 35mm, photorealistic, shallow depth of field, high detail",
+   "seed": 5295
+  },
+  {
+   "id": "d07",
+   "prompt": "two smartphones on a dark surface with screens almost touching, warm light and sparks of light between them, macro shot, cinematic film still, romantic, moody night blue and warm amber lights, anamorphic, 35mm, photorealistic, shallow depth of field, high detail",
+   "seed": 5314
+  },
+  {
+   "id": "d08",
+   "prompt": "night rain on a window with two blurred warm lights reflected like two hearts, bokeh, dreamy, cinematic film still, romantic, moody night blue and warm amber lights, anamorphic, 35mm, photorealistic, shallow depth of field, high detail",
+   "seed": 5333
+  },
+  {
+   "id": "d09",
+   "prompt": "two silhouettes on opposite ends of a long bridge at blue dawn walking toward each other, mist, wide shot, faces not visible, cinematic film still, romantic, moody night blue and warm amber lights, anamorphic, 35mm, photorealistic, shallow depth of field, high detail",
+   "seed": 5352
+  },
+  {
+   "id": "d10",
+   "prompt": "two silhouettes meeting under a single streetlight in the rain, sharing one umbrella, seen from behind, romantic, wide shot, cinematic film still, romantic, moody night blue and warm amber lights, anamorphic, 35mm, photorealistic, shallow depth of field, high detail",
+   "seed": 5371
+  }
+ ]
+}
