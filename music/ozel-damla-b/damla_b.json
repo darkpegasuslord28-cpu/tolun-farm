@@ -1,0 +1,15 @@
+{
+ "id": "damla_b",
+ "title": "Tolun ile Damla",
+ "bpm": 78,
+ "keyscale": "E major",
+ "caption": "Romantic modern Turkish pop ballad duet feeling, warm intimate male lead vocal with emotional rises and a soft female harmony on the chorus, soft piano and acoustic guitar intro, gentle rain-like synth pads, builds into a big emotional chorus with strings and drums, catchy singable hook on the names Tolun and Damla, heartfelt love story, cinematic, clear Turkish diction, vocals upfront, polished radio mix",
+ "lyrics": "[Intro]\n\n[Verse 1]\nBir gece yarısı, ekranda bir isim\nTolun yazıyordu, karşısında Damla\nBir oyunda başladı, sesin geldi kulaklıktan\nGülüşün yetti bana, kazandık mı kaybettik mi, bilmem\n\n[Pre-Chorus]\nHaritada değil, kalbimde savaş\nSen yanımdaysan korkmam, yavaş yavaş\n\n[Chorus]\nTolun ile Damla, bir masal gibi\nBir damla yağmurdun, sel oldun içimde\nTolun ile Damla, kaderin seçimi\nBütün oyunlar biter, biz kalırız bu hikâyede\n\n[Verse 2]\n\"Bir el daha\" dedik, sabah oldu fark etmeden\nYorgun gözlerimde senin adın, uykumdan önce\nKaç kahraman seçtim, hiçbiri sen değil\nTolun'un tek zaferi, Damla'yla tanışmak işte\n\n[Pre-Chorus]\nHaritada değil, kalbimde savaş\nSen yanımdaysan korkmam, yavaş yavaş\n\n[Chorus]\nTolun ile Damla, bir masal gibi\nBir damla yağmurdun, sel oldun içimde\nTolun ile Damla, kaderin seçimi\nBütün oyunlar biter, biz kalırız bu hikâyede\n\n[Bridge]\nEkran kararsa da\nIşığın bende kalır\nBir damla düştü kalbime\nOkyanus oldu, adın Damla\n\n[Final Chorus]\nTolun ile Damla, bir masal gibi\nBir damla yağmurdun, sel oldun içimde\nTolun ile Damla, kaderin seçimi\nBütün oyunlar biter, biz kalırız bu hikâyede\n\n[Outro]\nBiz kalırız bu hikâyede...",
+ "duration": 170,
+ "steps": 32,
+ "lang": "tr",
+ "seed": 4412,
+ "gen_seconds": 652,
+ "model": "ACE-Step 1.5 turbo (MIT)",
+ "credit": "Music generated with ACE-Step 1.5 (MIT License)"
+}
