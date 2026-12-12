@@ -1,0 +1,230 @@
+{
+ "name": "s09-prog-b06",
+ "lang": "en",
+ "voices": {
+  "anchor": {
+   "ref": "piper:en_US-ryan-high",
+   "pitch": 0,
+   "exag": 0.45,
+   "cfg": 0.4
+  },
+  "cheer": {
+   "ref": "piper:en_US-joe-medium",
+   "pitch": 2,
+   "exag": 0.8,
+   "cfg": 0.5
+  },
+  "calm": {
+   "ref": "piper:en_GB-alan-medium",
+   "pitch": -1,
+   "exag": 0.3,
+   "cfg": 0.3
+  },
+  "system": {
+   "ref": "piper:en_US-lessac-medium",
+   "pitch": -1,
+   "exag": 0.2,
+   "cfg": 0.3
+  },
+  "deep": {
+   "ref": "piper:en_US-ryan-high",
+   "pitch": -5,
+   "exag": 0.35,
+   "cfg": 0.3
+  },
+  "caller": {
+   "ref": "piper:en_US-lessac-medium",
+   "pitch": -2,
+   "exag": 0.25,
+   "cfg": 0.3
+  },
+  "host": {
+   "ref": "piper:en_US-lessac-medium",
+   "pitch": 2,
+   "exag": 0.75,
+   "cfg": 0.5
+  }
+ },
+ "lines": [
+  {
+   "id": "log-walk2_0",
+   "voice": "calm",
+   "text": "Camera log review. Camera seven, two forty one A M."
+  },
+  {
+   "id": "log-walk2_1",
+   "voice": "calm",
+   "text": "The observer stands and walks to the window. Gait analysis was run on the footage."
+  },
+  {
+   "id": "log-walk2_2",
+   "voice": "calm",
+   "text": "Result: sixty one percent match to a human walk."
+  },
+  {
+   "id": "log-walk2_3",
+   "voice": "calm",
+   "text": "The same test last month returned forty. He is practicing."
+  },
+  {
+   "id": "mpd-11_0",
+   "voice": "calm",
+   "text": "Update to file zero nine, zero two seven. Tomas Ilves."
+  },
+  {
+   "id": "mpd-11_1",
+   "voice": "calm",
+   "text": "Tonight Mister Ilves signed out at one forty and walked down the east corridor."
+  },
+  {
+   "id": "mpd-11_2",
+   "voice": "calm",
+   "text": "The corridor is eleven meters long. Camera eight shows him still walking it."
+  },
+  {
+   "id": "mpd-11_3",
+   "voice": "calm",
+   "text": "It is now four A M. He has not reached the door. He has not stopped."
+  },
+  {
+   "id": "hh-07_0",
+   "voice": "cheer",
+   "text": "Make room at the table this winter!"
+  },
+  {
+   "id": "hh-07_1",
+   "voice": "cheer",
+   "text": "The Harbor dining set includes six solid oak chairs."
+  },
+  {
+   "id": "hh-07_2",
+   "voice": "cheer",
+   "text": "A seventh chair will arrive separately. You don't need to order it. It already knows your address."
+  },
+  {
+   "id": "hh-07_3",
+   "voice": "cheer",
+   "text": "Leave it at the head of the table. It prefers to face the door."
+  },
+  {
+   "id": "talk-rowe_0",
+   "voice": "anchor",
+   "text": "Line three, you're on the air."
+  },
+  {
+   "id": "talk-rowe_1",
+   "voice": "caller",
+   "text": "Hi. It's Elias. Elias Rowe. I'm at my desk."
+  },
+  {
+   "id": "talk-rowe_2",
+   "voice": "anchor",
+   "text": "Mister Rowe, your desk has been empty since October."
+  },
+  {
+   "id": "talk-rowe_3",
+   "voice": "caller",
+   "text": "Then why does my chair keep turning toward the door? I'm trying to sit in it."
+  },
+  {
+   "id": "kids-walk_0",
+   "voice": "host",
+   "text": "Hi friends! Today we're learning how people walk!"
+  },
+  {
+   "id": "kids-walk_1",
+   "voice": "host",
+   "text": "First the left foot, then the right foot. Then the left foot again!"
+  },
+  {
+   "id": "kids-walk_2",
+   "voice": "host",
+   "text": "Our friend in camera seven is still learning. He forgets the knees!"
+  },
+  {
+   "id": "kids-walk_3",
+   "voice": "host",
+   "text": "Let's all show him. Walk to your window, nice and slow. He's watching how you do it."
+  },
+  {
+   "id": "eas-cam8_0",
+   "voice": "system",
+   "text": "This is an emergency relay for Station Nine."
+  },
+  {
+   "id": "eas-cam8_1",
+   "voice": "system",
+   "text": "At three oh four, the corridor door on camera eight opened from the inside."
+  },
+  {
+   "id": "eas-cam8_2",
+   "voice": "system",
+   "text": "The room behind that door was locked and empty at the time."
+  },
+  {
+   "id": "eas-cam8_3",
+   "voice": "system",
+   "text": "Do not walk toward the door. Wait for it to close itself."
+  },
+  {
+   "id": "psa-obs_0",
+   "voice": "calm",
+   "text": "A message for Observer one eight four."
+  },
+  {
+   "id": "psa-obs_1",
+   "voice": "calm",
+   "text": "Your shift has been extended. Thank you for your continued attention."
+  },
+  {
+   "id": "psa-obs_2",
+   "voice": "calm",
+   "text": "You have filed zero reports. That is fine. We know you saw things."
+  },
+  {
+   "id": "psa-obs_3",
+   "voice": "calm",
+   "text": "Please do not close this window. The desk counts you as present."
+  },
+  {
+   "id": "voss-02_0",
+   "voice": "calm",
+   "text": "Good evening. Doctor Voss again, with your second health check."
+  },
+  {
+   "id": "voss-02_1",
+   "voice": "calm",
+   "text": "In a moment the screen will go dark for two seconds. Look at your reflection."
+  },
+  {
+   "id": "voss-02_2",
+   "voice": "calm",
+   "text": "You should see one face. If you see one face, you are healthy."
+  },
+  {
+   "id": "voss-02_3",
+   "voice": "calm",
+   "text": "If you see none, please stay seated. Someone will come to check on you."
+  },
+  {
+   "id": "news-cups_0",
+   "voice": "anchor",
+   "text": "Good evening. This is Nightline Nine."
+  },
+  {
+   "id": "news-cups_1",
+   "voice": "anchor",
+   "text": "The break room sink held seven used cups this morning. Six staff were on shift."
+  },
+  {
+   "id": "news-cups_2",
+   "voice": "anchor",
+   "text": "The seventh cup had lipstick on the rim. No one on the night shift wears lipstick."
+  },
+  {
+   "id": "news-cups_3",
+   "voice": "anchor",
+   "text": "The cup was still warm at six A M. The observer had been alone since midnight."
+  }
+ ]
+}

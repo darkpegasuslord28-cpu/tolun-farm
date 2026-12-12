@@ -1,0 +1,353 @@
+{
+ "voices": {
+  "anchor": {
+   "ref": "piper:en_US-ryan-high",
+   "pitch": 0,
+   "exag": 0.45,
+   "cfg": 0.4
+  },
+  "cheer": {
+   "ref": "piper:en_US-joe-medium",
+   "pitch": 2,
+   "exag": 0.8,
+   "cfg": 0.5
+  },
+  "calm": {
+   "ref": "piper:en_GB-alan-medium",
+   "pitch": -1,
+   "exag": 0.3,
+   "cfg": 0.3
+  },
+  "system": {
+   "ref": "piper:en_US-lessac-medium",
+   "pitch": -1,
+   "exag": 0.2,
+   "cfg": 0.3
+  },
+  "deep": {
+   "ref": "piper:en_US-ryan-high",
+   "pitch": -5,
+   "exag": 0.35,
+   "cfg": 0.3
+  },
+  "caller": {
+   "ref": "piper:en_US-lessac-medium",
+   "pitch": -2,
+   "exag": 0.25,
+   "cfg": 0.3
+  },
+  "host": {
+   "ref": "piper:en_US-lessac-medium",
+   "pitch": 2,
+   "exag": 0.75,
+   "cfg": 0.5
+  }
+ },
+ "programs": [
+  {
+   "id": "log-walk2",
+   "style": "bulletin",
+   "brand": "CAMERA LOG REVIEW",
+   "segs": [
+    "cam:room3d/cam07_sitting.mp4",
+    "cam:room3d/cam07_walk.mp4"
+   ],
+   "music": "none",
+   "cards": [
+    "CAM 07  2.41 AM",
+    "GAIT ANALYSIS",
+    "MATCH TO HUMAN  61%"
+   ],
+   "hook": "Gait analysis: 61% human. The rest is still learning.",
+   "lines": [
+    [
+     "calm",
+     "Camera log review. Camera seven, two forty one A M."
+    ],
+    [
+     "calm",
+     "The observer stands and walks to the window. Gait analysis was run on the footage."
+    ],
+    [
+     "calm",
+     "Result: sixty one percent match to a human walk."
+    ],
+    [
+     "calm",
+     "The same test last month returned forty. He is practicing."
+    ]
+   ]
+  },
+  {
+   "id": "mpd-11",
+   "style": "missing",
+   "brand": "MISSING PERSONS DESK",
+   "segs": [
+    "photo:portraits/tomas_ilves.png",
+    "cam:room3d/cam08_figure.mp4"
+   ],
+   "music": "night",
+   "cards": [
+    "FILE 09-027",
+    "TOMAS ILVES",
+    "CORRIDOR  STILL WALKING"
+   ],
+   "hook": "He left the building at 1:40. The corridor camera says he's still walking.",
+   "lines": [
+    [
+     "calm",
+     "Update to file zero nine, zero two seven. Tomas Ilves."
+    ],
+    [
+     "calm",
+     "Tonight Mister Ilves signed out at one forty and walked down the east corridor."
+    ],
+    [
+     "calm",
+     "The corridor is eleven meters long. Camera eight shows him still walking it."
+    ],
+    [
+     "calm",
+     "It is now four A M. He has not reached the door. He has not stopped."
+    ]
+   ]
+  },
+  {
+   "id": "hh-07",
+   "style": "ad",
+   "brand": "HOME & HARBOR",
+   "clips": [
+    "archive",
+    "interior"
+   ],
+   "music": "calm",
+   "cards": [
+    "THE HARBOR DINING SET",
+    "SIX CHAIRS",
+    "THE SEVENTH SHIPS ITSELF"
+   ],
+   "hook": "Six chairs. The seventh one arrives on its own.",
+   "lines": [
+    [
+     "cheer",
+     "Make room at the table this winter!"
+    ],
+    [
+     "cheer",
+     "The Harbor dining set includes six solid oak chairs."
+    ],
+    [
+     "cheer",
+     "A seventh chair will arrive separately. You don't need to order it. It already knows your address."
+    ],
+    [
+     "cheer",
+     "Leave it at the head of the table. It prefers to face the door."
+    ]
+   ]
+  },
+  {
+   "id": "talk-rowe",
+   "style": "talk",
+   "brand": "THE GOOD NIGHT HOUR",
+   "clips": [
+    "interior",
+    "room"
+   ],
+   "music": "night",
+   "cards": [
+    "LINE 3  CONNECTED",
+    "CALLER  E. ROWE",
+    "FILE 09-014"
+   ],
+   "hook": "A missing man called in to ask who moved his chair.",
+   "lines": [
+    [
+     "anchor",
+     "Line three, you're on the air."
+    ],
+    [
+     "caller",
+     "Hi. It's Elias. Elias Rowe. I'm at my desk."
+    ],
+    [
+     "anchor",
+     "Mister Rowe, your desk has been empty since October."
+    ],
+    [
+     "caller",
+     "Then why does my chair keep turning toward the door? I'm trying to sit in it."
+    ]
+   ]
+  },
+  {
+   "id": "kids-walk",
+   "style": "kids",
+   "brand": "COUNTING CORNER",
+   "segs": [
+    "cam:room3d/cam07_walk.mp4"
+   ],
+   "music": "calm",
+   "cards": [
+    "TODAY  WALKING",
+    "LEFT  THEN RIGHT",
+    "DON'T FORGET THE KNEES"
+   ],
+   "hook": "Today we learn how people walk. Watch him. Then copy.",
+   "lines": [
+    [
+     "host",
+     "Hi friends! Today we're learning how people walk!"
+    ],
+    [
+     "host",
+     "First the left foot, then the right foot. Then the left foot again!"
+    ],
+    [
+     "host",
+     "Our friend in camera seven is still learning. He forgets the knees!"
+    ],
+    [
+     "host",
+     "Let's all show him. Walk to your window, nice and slow. He's watching how you do it."
+    ]
+   ]
+  },
+  {
+   "id": "eas-cam8",
+   "style": "emergency",
+   "brand": "EMERGENCY RELAY",
+   "segs": [
+    "cam:room3d/cam08_base.mp4",
+    "cam:room3d/cam08_open.mp4"
+   ],
+   "music": "dread",
+   "cards": [
+    "CAM 08  CORRIDOR",
+    "DOOR  OPENED FROM INSIDE",
+    "ROOM  WAS EMPTY"
+   ],
+   "hook": "The corridor door opened from the inside. The room behind it was empty.",
+   "lines": [
+    [
+     "system",
+     "This is an emergency relay for Station Nine."
+    ],
+    [
+     "system",
+     "At three oh four, the corridor door on camera eight opened from the inside."
+    ],
+    [
+     "system",
+     "The room behind that door was locked and empty at the time."
+    ],
+    [
+     "system",
+     "Do not walk toward the door. Wait for it to close itself."
+    ]
+   ]
+  },
+  {
+   "id": "psa-obs",
+   "style": "psa",
+   "brand": "A MESSAGE FROM STATION 09",
+   "clips": [
+    "archive",
+    "interior"
+   ],
+   "music": "calm",
+   "cards": [
+    "OBSERVER 184",
+    "SHIFT STATUS  EXTENDED",
+    "REPORTS FILED  00"
+   ],
+   "hook": "Observer 184, your shift has been extended. Indefinitely.",
+   "lines": [
+    [
+     "calm",
+     "A message for Observer one eight four."
+    ],
+    [
+     "calm",
+     "Your shift has been extended. Thank you for your continued attention."
+    ],
+    [
+     "calm",
+     "You have filed zero reports. That is fine. We know you saw things."
+    ],
+    [
+     "calm",
+     "Please do not close this window. The desk counts you as present."
+    ]
+   ]
+  },
+  {
+   "id": "voss-02",
+   "style": "talk",
+   "brand": "NIGHT SHIFT HEALTH CHECK",
+   "clips": [
+    "interior",
+    "room"
+   ],
+   "music": "night",
+   "cards": [
+    "DR. A. VOSS",
+    "FILE 09-031",
+    "CHECK 2  REFLECTION"
+   ],
+   "hook": "Look at your screen when it goes dark. Count the faces.",
+   "lines": [
+    [
+     "calm",
+     "Good evening. Doctor Voss again, with your second health check."
+    ],
+    [
+     "calm",
+     "In a moment the screen will go dark for two seconds. Look at your reflection."
+    ],
+    [
+     "calm",
+     "You should see one face. If you see one face, you are healthy."
+    ],
+    [
+     "calm",
+     "If you see none, please stay seated. Someone will come to check on you."
+    ]
+   ]
+  },
+  {
+   "id": "news-cups",
+   "style": "news",
+   "brand": "NIGHTLINE 09",
+   "segs": [
+    "cam:room3d/cam07_base.mp4",
+    "cam:room3d/cam07_empty_turned.mp4"
+   ],
+   "music": "calm",
+   "cards": [
+    "BREAK ROOM",
+    "CUPS WASHED  7",
+    "STAFF ON SHIFT  6"
+   ],
+   "hook": "Seven cups in the sink tonight. Six people on shift. One cup was still warm.",
+   "lines": [
+    [
+     "anchor",
+     "Good evening. This is Nightline Nine."
+    ],
+    [
+     "anchor",
+     "The break room sink held seven used cups this morning. Six staff were on shift."
+    ],
+    [
+     "anchor",
+     "The seventh cup had lipstick on the rim. No one on the night shift wears lipstick."
+    ],
+    [
+     "anchor",
+     "The cup was still warm at six A M. The observer had been alone since midnight."
+    ]
+   ]
+  }
+ ]
+}
