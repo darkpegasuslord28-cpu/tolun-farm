@@ -2053,6 +2053,11 @@
     "path": "room3d/cam07_walk.mp4",
     "dur": 20.0,
     "shift": 0.0
+   },
+   {
+    "path": "room3d/cam08_walkin.mp4",
+    "dur": 14.0,
+    "shift": 0.0
    }
   ],
   "archive": [
