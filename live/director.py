@@ -437,6 +437,11 @@ STORIES = [   # kendi kurguladığımız olay dizileri: aynı oda, aynı kameral
              {"kind": "room", "clip": "room3d/cam08_walkin.mp4", "note": "CAM 08  CORRIDOR  MOTION"},
              {"kind": "grid", "anomaly": True, "alt": "desk_dark.png"},
              {"kind": "room", "clip": "room3d/cam07_two.mp4", "note": "PERSONNEL PRESENT  2"}]),
+ ("STILL", [{"kind": "room", "clip": "room3d/cam07_base.mp4", "note": "OBSERVER STATUS  AWAY FROM DESK"},   # 12-13: duvara dönük kıpırtısız; bir kesmede odanın öbür ucunda, sonra yok
+            {"kind": "grid", "anomaly": False},
+            {"kind": "room", "clip": "room3d/cam07_still.mp4", "note": "MOVEMENT  NONE  41 MIN"},
+            {"kind": "grid", "anomaly": True, "alt": "desk_lampoff.png"},
+            {"kind": "room", "clip": "room3d/cam07_sitting.mp4", "note": "OBSERVER STATUS  SEATED"}]),
 ]
 
 

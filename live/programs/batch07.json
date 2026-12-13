@@ -58,7 +58,7 @@
     "OBSERVER  STANDING",
     "MOVEMENT  NONE  41 MIN"
    ],
-   "hook": "He faced the wall for 41 minutes. Then he was closer.",
+   "hook": "He faced the wall for 41 minutes. Then he was across the room.",
    "lines": [
     [
      "calm",
