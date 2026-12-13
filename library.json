@@ -3808,175 +3808,13 @@
  ],
  "programs": [
   {
-   "id": "news-cups",
-   "path": "programs/news-cups.mp4",
-   "dur": 24.05,
-   "title": "NIGHTLINE 09",
-   "style": "news",
-   "hook": "Seven cups in the sink tonight. Six people on shift. One cup was still warm.",
-   "num": 1
-  },
-  {
-   "id": "talk-ilves",
-   "path": "programs/talk-ilves.mp4",
-   "dur": 19.29,
-   "title": "THE GOOD NIGHT HOUR",
-   "style": "talk",
-   "hook": "A missing man called in. From your desk.",
-   "num": 2
-  },
-  {
-   "id": "hh-07",
-   "path": "programs/hh-07.mp4",
-   "dur": 22.21,
-   "title": "HOME & HARBOR",
-   "style": "ad",
-   "hook": "Six chairs. The seventh one arrives on its own.",
-   "num": 3
-  },
-  {
-   "id": "news-reflection",
-   "path": "programs/news-reflection.mp4",
-   "dur": 24.61,
-   "title": "NIGHTLINE 09",
-   "style": "news",
-   "num": 4,
-   "hook": "Officials remind residents: if your reflection is late, do not wait for it."
-  },
-  {
-   "id": "iws-05",
-   "path": "programs/iws-05.mp4",
-   "dur": 22.73,
-   "title": "ISLAND WEATHER SERVICE",
-   "style": "weather",
-   "hook": "No rain tonight. The puddles are still rising.",
-   "num": 5
-  },
-  {
-   "id": "mpd-12",
-   "path": "programs/mpd-12.mp4",
-   "dur": 24.93,
+   "id": "mpd-03",
+   "path": "programs/mpd-03.mp4",
+   "dur": 21.13,
    "title": "MISSING PERSONS DESK",
    "style": "missing",
-   "hook": "Missing since March. At 4:12 she walked in through the locked door.",
-   "num": 6
-  },
-  {
-   "id": "mpd-01",
-   "path": "programs/mpd-01.mp4",
-   "dur": 24.77,
-   "title": "MISSING PERSONS DESK",
-   "style": "missing",
-   "num": 7,
-   "hook": "If located, please do not confirm visual contact."
-  },
-  {
-   "id": "log-still",
-   "path": "programs/log-still.mp4",
-   "dur": 25.05,
-   "title": "CAMERA LOG REVIEW",
-   "style": "bulletin",
-   "hook": "He faced the wall for 41 minutes. Then he was across the room.",
-   "num": 8
-  },
-  {
-   "id": "mpd-11",
-   "path": "programs/mpd-11.mp4",
-   "dur": 26.57,
-   "title": "MISSING PERSONS DESK",
-   "style": "missing",
-   "hook": "He left the building at 1:40. The corridor camera says he's still walking.",
-   "num": 9
-  },
-  {
-   "id": "talk-rowe",
-   "path": "programs/talk-rowe.mp4",
-   "dur": 21.81,
-   "title": "THE GOOD NIGHT HOUR",
-   "style": "talk",
-   "hook": "A missing man called in to ask who moved his chair.",
-   "num": 10
-  },
-  {
-   "id": "cook-soup",
-   "path": "programs/cook-soup.mp4",
-   "dur": 20.85,
-   "title": "THE MIDNIGHT TABLE",
-   "style": "cook",
-   "num": 11,
-   "hook": "They will be very hungry when they arrive."
-  },
-  {
-   "id": "log-cam7",
-   "path": "programs/log-cam7.mp4",
-   "dur": 22.93,
-   "title": "CAMERA LOG REVIEW",
-   "style": "bulletin",
-   "hook": "The door never opened. The chair is not empty anymore.",
-   "num": 12
-  },
-  {
-   "id": "travel-pier",
-   "path": "programs/travel-pier.mp4",
-   "dur": 20.33,
-   "title": "FOUNDATION FOR TOMORROW",
-   "style": "ad",
-   "num": 13,
-   "hook": "The return ferry is not currently in service."
-  },
-  {
-   "id": "news-window",
-   "path": "programs/news-window.mp4",
-   "dur": 23.49,
-   "title": "NIGHTLINE 09",
-   "style": "news",
-   "hook": "A man knocked on a third floor window. There is no balcony.",
-   "num": 14
-  },
-  {
-   "id": "hh-08",
-   "path": "programs/hh-08.mp4",
-   "dur": 20.17,
-   "title": "HOME & HARBOR",
-   "style": "ad",
-   "hook": "It keeps the corner lit. So you never have to look at it.",
-   "num": 15
-  },
-  {
-   "id": "mpd-07",
-   "path": "programs/mpd-07.mp4",
-   "dur": 27.13,
-   "title": "MISSING PERSONS DESK",
-   "style": "missing",
-   "hook": "Mara Hale is still counting. We can hear the numbers.",
-   "num": 16
-  },
-  {
-   "id": "kids-walk",
-   "path": "programs/kids-walk.mp4",
-   "dur": 22.33,
-   "title": "COUNTING CORNER",
-   "style": "kids",
-   "hook": "Today we learn how people walk. Watch him. Then copy.",
-   "num": 17
-  },
-  {
-   "id": "eas-two",
-   "path": "programs/eas-two.mp4",
-   "dur": 20.85,
-   "title": "EMERGENCY RELAY",
-   "style": "emergency",
-   "hook": "Observer count: 2. Do not greet the second one. It is learning your voice.",
-   "num": 18
-  },
-  {
-   "id": "mpd-08",
-   "path": "programs/mpd-08.mp4",
-   "dur": 25.05,
-   "title": "MISSING PERSONS DESK",
-   "style": "missing",
-   "hook": "His key card still opens the door. From the inside.",
-   "num": 19
+   "num": 1,
+   "hook": "His status has been changed to present."
   },
   {
    "id": "hh-04",
@@ -3985,7 +3823,673 @@
    "title": "HOME & HARBOR",
    "style": "ad",
    "hook": "Buy one chair. The seventh one comes free.",
-   "num": 20
+   "num": 2
+  },
+  {
+   "id": "mpd-11",
+   "path": "programs/mpd-11.mp4",
+   "dur": 26.57,
+   "title": "MISSING PERSONS DESK",
+   "style": "missing",
+   "hook": "He left the building at 1:40. The corridor camera says he's still walking.",
+   "num": 3
+  },
+  {
+   "id": "hh-07",
+   "path": "programs/hh-07.mp4",
+   "dur": 22.21,
+   "title": "HOME & HARBOR",
+   "style": "ad",
+   "hook": "Six chairs. The seventh one arrives on its own.",
+   "num": 4
+  },
+  {
+   "id": "st09-10",
+   "path": "programs/st09-10.mp4",
+   "dur": 22.65,
+   "title": "SIGNAL TEST 09",
+   "style": "signal",
+   "hook": "Observer 184 has been logged in since 1979. Do not log him out.",
+   "num": 5
+  },
+  {
+   "id": "mpd-02",
+   "path": "programs/mpd-02.mp4",
+   "dur": 21.21,
+   "title": "MISSING PERSONS DESK",
+   "style": "missing",
+   "num": 6,
+   "hook": "The two additional lamps remain lit."
+  },
+  {
+   "id": "st09-08",
+   "path": "programs/st09-08.mp4",
+   "dur": 18.01,
+   "title": "SIGNAL TEST 09",
+   "style": "signal",
+   "hook": "One person is watching this. Two are in the room.",
+   "num": 7
+  },
+  {
+   "id": "ad-chair",
+   "path": "programs/ad-chair.mp4",
+   "dur": 20.33,
+   "title": "HOME & HARBOR",
+   "style": "ad",
+   "num": 8,
+   "hook": "Restwell. You were always sitting here."
+  },
+  {
+   "id": "mpd-10",
+   "path": "programs/mpd-10.mp4",
+   "dur": 24.37,
+   "title": "MISSING PERSONS DESK",
+   "style": "missing",
+   "hook": "Mara Hale is counting windows. She just reached yours.",
+   "num": 9
+  },
+  {
+   "id": "hh-05",
+   "path": "programs/hh-05.mp4",
+   "dur": 20.73,
+   "title": "HOME & HARBOR",
+   "style": "ad",
+   "hook": "This mirror shows the whole room. Including him.",
+   "num": 10
+  },
+  {
+   "id": "iws-03",
+   "path": "programs/iws-03.mp4",
+   "dur": 19.13,
+   "title": "ISLAND WEATHER SERVICE",
+   "style": "weather",
+   "num": 11,
+   "hook": "And yet, the trees on camera one are still moving. Please do not ask why."
+  },
+  {
+   "id": "voss-02",
+   "path": "programs/voss-02.mp4",
+   "dur": 23.93,
+   "title": "NIGHT SHIFT HEALTH CHECK",
+   "style": "talk",
+   "hook": "Look at your screen when it goes dark. Count the faces.",
+   "num": 12
+  },
+  {
+   "id": "st09-06",
+   "path": "programs/st09-06.mp4",
+   "dur": 14.49,
+   "title": "SIGNAL TEST 09",
+   "style": "signal",
+   "num": 13,
+   "hook": "We can see you now."
+  },
+  {
+   "id": "mpd-12",
+   "path": "programs/mpd-12.mp4",
+   "dur": 24.93,
+   "title": "MISSING PERSONS DESK",
+   "style": "missing",
+   "hook": "Missing since March. At 4:12 she walked in through the locked door.",
+   "num": 14
+  },
+  {
+   "id": "hh-06",
+   "path": "programs/hh-06.mp4",
+   "dur": 20.65,
+   "title": "HOME & HARBOR",
+   "style": "ad",
+   "hook": "We sell sets of six. Everyone receives seven.",
+   "num": 15
+  },
+  {
+   "id": "talk-184",
+   "path": "programs/talk-184.mp4",
+   "dur": 20.77,
+   "title": "THE GOOD NIGHT HOUR",
+   "style": "talk",
+   "hook": "He retired in 1979. He called to ask when his shift ends.",
+   "num": 16
+  },
+  {
+   "id": "st09-07",
+   "path": "programs/st09-07.mp4",
+   "dur": 19.29,
+   "title": "SIGNAL TEST 09",
+   "style": "signal",
+   "hook": "Operator OBS-184 logged in tonight. He retired in 1979.",
+   "num": 17
+  },
+  {
+   "id": "mpd-06",
+   "path": "programs/mpd-06.mp4",
+   "dur": 20.81,
+   "title": "MISSING PERSONS DESK",
+   "style": "missing",
+   "hook": "Elias Rowe has been found. On camera seven.",
+   "num": 18
+  },
+  {
+   "id": "csf-02",
+   "path": "programs/csf-02.mp4",
+   "dur": 21.89,
+   "title": "CIVIC SAFETY FILMS",
+   "style": "psa",
+   "num": 19,
+   "hook": "If you count seven again, do not look at who you counted."
+  },
+  {
+   "id": "iws-04",
+   "path": "programs/iws-04.mp4",
+   "dur": 18.21,
+   "title": "ISLAND WEATHER SERVICE",
+   "style": "weather",
+   "num": 20,
+   "hook": "Please keep your feet off the floor."
+  },
+  {
+   "id": "mpd-01",
+   "path": "programs/mpd-01.mp4",
+   "dur": 24.77,
+   "title": "MISSING PERSONS DESK",
+   "style": "missing",
+   "num": 21,
+   "hook": "If located, please do not confirm visual contact."
+  },
+  {
+   "id": "talk-rowe",
+   "path": "programs/talk-rowe.mp4",
+   "dur": 21.81,
+   "title": "THE GOOD NIGHT HOUR",
+   "style": "talk",
+   "hook": "A missing man called in to ask who moved his chair.",
+   "num": 22
+  },
+  {
+   "id": "travel-pier",
+   "path": "programs/travel-pier.mp4",
+   "dur": 20.33,
+   "title": "FOUNDATION FOR TOMORROW",
+   "style": "ad",
+   "num": 23,
+   "hook": "The return ferry is not currently in service."
+  },
+  {
+   "id": "weather-fog",
+   "path": "programs/weather-fog.mp4",
+   "dur": 23.01,
+   "title": "ISLAND WEATHER SERVICE",
+   "style": "weather",
+   "num": 24,
+   "hook": "Tomorrow, clear skies. For most of you."
+  },
+  {
+   "id": "st09-04",
+   "path": "programs/st09-04.mp4",
+   "dur": 17.89,
+   "title": "SIGNAL TEST 09",
+   "style": "signal",
+   "num": 25,
+   "hook": "Do not describe the eighth colour to other personnel."
+  },
+  {
+   "id": "csf-03",
+   "path": "programs/csf-03.mp4",
+   "dur": 20.77,
+   "title": "CIVIC SAFETY FILMS",
+   "style": "psa",
+   "num": 26,
+   "hook": "Please close it. Do not check who is standing behind you."
+  },
+  {
+   "id": "log-walk2",
+   "path": "programs/log-walk2.mp4",
+   "dur": 22.17,
+   "title": "CAMERA LOG REVIEW",
+   "style": "bulletin",
+   "hook": "Gait analysis: 61% human. The rest is still learning.",
+   "num": 27
+  },
+  {
+   "id": "voss-03",
+   "path": "programs/voss-03.mp4",
+   "dur": 25.49,
+   "title": "NIGHT SHIFT HEALTH CHECK",
+   "style": "talk",
+   "hook": "Close your eyes for three seconds. Something in the room moves when you do.",
+   "num": 28
+  },
+  {
+   "id": "psa-obs",
+   "path": "programs/psa-obs.mp4",
+   "dur": 21.45,
+   "title": "A MESSAGE FROM STATION 09",
+   "style": "psa",
+   "hook": "Observer 184, your shift has been extended. Indefinitely.",
+   "num": 29
+  },
+  {
+   "id": "mpd-05",
+   "path": "programs/mpd-05.mp4",
+   "dur": 25.17,
+   "title": "MISSING PERSONS DESK",
+   "style": "missing",
+   "hook": "Her last patient was the observer.",
+   "num": 30
+  },
+  {
+   "id": "news-lamp",
+   "path": "programs/news-lamp.mp4",
+   "dur": 21.29,
+   "title": "NIGHTLINE 09",
+   "style": "news",
+   "hook": "The lamp was never plugged in. Tonight, it turned off.",
+   "num": 31
+  },
+  {
+   "id": "eas-door",
+   "path": "programs/eas-door.mp4",
+   "dur": 22.97,
+   "title": "EMERGENCY RELAY",
+   "style": "emergency",
+   "hook": "All staff are inside. Someone at the back door says they're staff.",
+   "num": 32
+  },
+  {
+   "id": "hh-01",
+   "path": "programs/hh-01.mp4",
+   "dur": 21.65,
+   "title": "HOME & HARBOR",
+   "style": "ad",
+   "num": 33,
+   "hook": "Your order has already been received."
+  },
+  {
+   "id": "log-cam7",
+   "path": "programs/log-cam7.mp4",
+   "dur": 22.93,
+   "title": "CAMERA LOG REVIEW",
+   "style": "bulletin",
+   "hook": "The door never opened. The chair is not empty anymore.",
+   "num": 34
+  },
+  {
+   "id": "st09-03",
+   "path": "programs/st09-03.mp4",
+   "dur": 17.09,
+   "title": "SIGNAL TEST 09",
+   "style": "signal",
+   "num": 35,
+   "hook": "Channel seven is not a broadcast channel. Please do not adjust your picture."
+  },
+  {
+   "id": "iws-01",
+   "path": "programs/iws-01.mp4",
+   "dur": 21.61,
+   "title": "ISLAND WEATHER SERVICE",
+   "style": "weather",
+   "num": 36,
+   "hook": "Visibility inside the station is currently clear. For now."
+  },
+  {
+   "id": "kids-count",
+   "path": "programs/kids-count.mp4",
+   "dur": 21.0,
+   "title": "LITTLE LANTERN CLUB",
+   "style": "kids",
+   "num": 37,
+   "hook": "There should be six."
+  },
+  {
+   "id": "psa-lamp",
+   "path": "programs/psa-lamp.mp4",
+   "dur": 21.93,
+   "title": "CIVIC SAFETY FILMS",
+   "style": "psa",
+   "num": 38,
+   "hook": "Do not answer it. Do not go closer. Thank you for your cooperation."
+  },
+  {
+   "id": "hh-03",
+   "path": "programs/hh-03.mp4",
+   "dur": 16.97,
+   "title": "HOME & HARBOR",
+   "style": "ad",
+   "num": 39,
+   "hook": "We hope you enjoy your stay."
+  },
+  {
+   "id": "log-cam8",
+   "path": "programs/log-cam8.mp4",
+   "dur": 21.53,
+   "title": "CAMERA LOG REVIEW",
+   "style": "bulletin",
+   "hook": "The corridor is nine meters long. He is standing at fourteen.",
+   "num": 40
+  },
+  {
+   "id": "mpd-07",
+   "path": "programs/mpd-07.mp4",
+   "dur": 27.13,
+   "title": "MISSING PERSONS DESK",
+   "style": "missing",
+   "hook": "Mara Hale is still counting. We can hear the numbers.",
+   "num": 41
+  },
+  {
+   "id": "talk-ilves",
+   "path": "programs/talk-ilves.mp4",
+   "dur": 19.29,
+   "title": "THE GOOD NIGHT HOUR",
+   "style": "talk",
+   "hook": "A missing man called in. From your desk.",
+   "num": 42
+  },
+  {
+   "id": "st09-02",
+   "path": "programs/st09-02.mp4",
+   "dur": 19.61,
+   "title": "SIGNAL TEST 09",
+   "style": "signal",
+   "num": 43,
+   "hook": "No action is required."
+  },
+  {
+   "id": "news-reflection",
+   "path": "programs/news-reflection.mp4",
+   "dur": 24.61,
+   "title": "NIGHTLINE 09",
+   "style": "news",
+   "num": 44,
+   "hook": "Officials remind residents: if your reflection is late, do not wait for it."
+  },
+  {
+   "id": "eas-cam7",
+   "path": "programs/eas-cam7.mp4",
+   "dur": 23.93,
+   "title": "EMERGENCY RELAY",
+   "style": "emergency",
+   "hook": "Camera seven has lost light. Do not turn around.",
+   "num": 45
+  },
+  {
+   "id": "wx-fog",
+   "path": "programs/wx-fog.mp4",
+   "dur": 21.81,
+   "title": "STATION 09 FORECAST",
+   "style": "weather",
+   "hook": "Fog is expected inside the building tonight.",
+   "num": 46
+  },
+  {
+   "id": "shop-hour",
+   "path": "programs/shop-hour.mp4",
+   "dur": 23.21,
+   "title": "THE OPEN MARKET",
+   "style": "ad",
+   "num": 47,
+   "hook": "Only three left! And the phones... the phones have been ringing by themselves."
+  },
+  {
+   "id": "kids-still",
+   "path": "programs/kids-still.mp4",
+   "dur": 21.57,
+   "title": "COUNTING CORNER",
+   "style": "kids",
+   "hook": "Let's play statues! Whoever moves first... he gets closer.",
+   "num": 48
+  },
+  {
+   "id": "talk-voss",
+   "path": "programs/talk-voss.mp4",
+   "dur": 18.73,
+   "title": "THE GOOD NIGHT HOUR",
+   "style": "talk",
+   "hook": "\"Then who is standing behind your camera?\"",
+   "num": 49
+  },
+  {
+   "id": "iws-02",
+   "path": "programs/iws-02.mp4",
+   "dur": 21.21,
+   "title": "ISLAND WEATHER SERVICE",
+   "style": "weather",
+   "num": 50,
+   "hook": "This is consistent with the current arrangement."
+  },
+  {
+   "id": "eas-cam5",
+   "path": "programs/eas-cam5.mp4",
+   "dur": 21.89,
+   "title": "EMERGENCY RELAY",
+   "style": "emergency",
+   "num": 51,
+   "hook": "Someone will come to count you."
+  },
+  {
+   "id": "news-window",
+   "path": "programs/news-window.mp4",
+   "dur": 23.49,
+   "title": "NIGHTLINE 09",
+   "style": "news",
+   "hook": "A man knocked on a third floor window. There is no balcony.",
+   "num": 52
+  },
+  {
+   "id": "csf-04",
+   "path": "programs/csf-04.mp4",
+   "dur": 23.21,
+   "title": "CIVIC SAFETY FILMS",
+   "style": "psa",
+   "hook": "Do not drink from the seventh cup.",
+   "num": 53
+  },
+  {
+   "id": "st09-09",
+   "path": "programs/st09-09.mp4",
+   "dur": 18.97,
+   "title": "SIGNAL TEST 09",
+   "style": "signal",
+   "hook": "Six people work here. Seven chairs are warm.",
+   "num": 54
+  },
+  {
+   "id": "lost-shadow",
+   "path": "programs/lost-shadow.mp4",
+   "dur": 22.53,
+   "title": "MISSING PERSONS DESK",
+   "style": "bulletin",
+   "num": 55,
+   "hook": "After midnight, it will collect you."
+  },
+  {
+   "id": "mpd-04",
+   "path": "programs/mpd-04.mp4",
+   "dur": 19.93,
+   "title": "MISSING PERSONS DESK",
+   "style": "missing",
+   "num": 56,
+   "hook": "The file will remain open while the subject is watching."
+  },
+  {
+   "id": "hh-08",
+   "path": "programs/hh-08.mp4",
+   "dur": 20.17,
+   "title": "HOME & HARBOR",
+   "style": "ad",
+   "hook": "It keeps the corner lit. So you never have to look at it.",
+   "num": 57
+  },
+  {
+   "id": "st09-01",
+   "path": "programs/st09-01.mp4",
+   "dur": 17.05,
+   "title": "SIGNAL TEST 09",
+   "style": "signal",
+   "num": 58,
+   "hook": "Thank you for remaining in position."
+  },
+  {
+   "id": "log-dance",
+   "path": "programs/log-dance.mp4",
+   "dur": 26.37,
+   "title": "CAMERA LOG REVIEW",
+   "style": "bulletin",
+   "hook": "There was no music in the room. He danced anyway.",
+   "num": 59
+  },
+  {
+   "id": "wx-breath",
+   "path": "programs/wx-breath.mp4",
+   "dur": 21.81,
+   "title": "STATION 09 FORECAST",
+   "style": "weather",
+   "hook": "Tonight: fog on the outside of third floor windows. Something is breathing on them.",
+   "num": 60
+  },
+  {
+   "id": "talk-ilves2",
+   "path": "programs/talk-ilves2.mp4",
+   "dur": 21.61,
+   "title": "THE GOOD NIGHT HOUR",
+   "style": "talk",
+   "hook": "A missing man finally reached the door. He asked us to open the one behind you.",
+   "num": 61
+  },
+  {
+   "id": "kids-chairs",
+   "path": "programs/kids-chairs.mp4",
+   "dur": 17.21,
+   "title": "LITTLE LANTERN CLUB",
+   "style": "kids",
+   "hook": "Count the chairs with Mister Lantern. Do not count seven.",
+   "num": 62
+  },
+  {
+   "id": "csf-01",
+   "path": "programs/csf-01.mp4",
+   "dur": 21.13,
+   "title": "CIVIC SAFETY FILMS",
+   "style": "psa",
+   "num": 63,
+   "hook": "This concludes the coastal safety reminder."
+  },
+  {
+   "id": "eas-cam8",
+   "path": "programs/eas-cam8.mp4",
+   "dur": 23.65,
+   "title": "EMERGENCY RELAY",
+   "style": "emergency",
+   "hook": "The corridor door opened from the inside. The room behind it was empty.",
+   "num": 64
+  },
+  {
+   "id": "news-cups",
+   "path": "programs/news-cups.mp4",
+   "dur": 24.05,
+   "title": "NIGHTLINE 09",
+   "style": "news",
+   "hook": "Seven cups in the sink tonight. Six people on shift. One cup was still warm.",
+   "num": 65
+  },
+  {
+   "id": "mpd-08",
+   "path": "programs/mpd-08.mp4",
+   "dur": 25.05,
+   "title": "MISSING PERSONS DESK",
+   "style": "missing",
+   "hook": "His key card still opens the door. From the inside.",
+   "num": 66
+  },
+  {
+   "id": "hh-02",
+   "path": "programs/hh-02.mp4",
+   "dur": 21.77,
+   "title": "HOME & HARBOR",
+   "style": "ad",
+   "num": 67,
+   "hook": "If the rope pulls back, that is not included in the warranty."
+  },
+  {
+   "id": "st09-05",
+   "path": "programs/st09-05.mp4",
+   "dur": 16.13,
+   "title": "SIGNAL TEST 09",
+   "style": "signal",
+   "num": 68,
+   "hook": "Synchronisation was successful on the second attempt."
+  },
+  {
+   "id": "kids-walk",
+   "path": "programs/kids-walk.mp4",
+   "dur": 22.33,
+   "title": "COUNTING CORNER",
+   "style": "kids",
+   "hook": "Today we learn how people walk. Watch him. Then copy.",
+   "num": 69
+  },
+  {
+   "id": "talk-caller",
+   "path": "programs/talk-caller.mp4",
+   "dur": 18.01,
+   "title": "THE GOOD NIGHT HOUR",
+   "style": "talk",
+   "num": 70,
+   "hook": "I know. I can see you from here."
+  },
+  {
+   "id": "eas-two",
+   "path": "programs/eas-two.mp4",
+   "dur": 20.85,
+   "title": "EMERGENCY RELAY",
+   "style": "emergency",
+   "hook": "Observer count: 2. Do not greet the second one. It is learning your voice.",
+   "num": 71
+  },
+  {
+   "id": "cook-soup",
+   "path": "programs/cook-soup.mp4",
+   "dur": 20.85,
+   "title": "THE MIDNIGHT TABLE",
+   "style": "cook",
+   "num": 72,
+   "hook": "They will be very hungry when they arrive."
+  },
+  {
+   "id": "news-lamps",
+   "path": "programs/news-lamps.mp4",
+   "dur": 21.89,
+   "title": "NIGHTLINE 09",
+   "style": "news",
+   "hook": "Lamp row has twelve lamps. Fifteen are lit.",
+   "num": 73
+  },
+  {
+   "id": "mpd-09",
+   "path": "programs/mpd-09.mp4",
+   "dur": 24.45,
+   "title": "MISSING PERSONS DESK",
+   "style": "missing",
+   "hook": "His chair still turns toward the door. Every night at 2:14.",
+   "num": 74
+  },
+  {
+   "id": "log-still",
+   "path": "programs/log-still.mp4",
+   "dur": 25.05,
+   "title": "CAMERA LOG REVIEW",
+   "style": "bulletin",
+   "hook": "He faced the wall for 41 minutes. Then he was across the room.",
+   "num": 75
+  },
+  {
+   "id": "iws-05",
+   "path": "programs/iws-05.mp4",
+   "dur": 22.73,
+   "title": "ISLAND WEATHER SERVICE",
+   "style": "weather",
+   "hook": "No rain tonight. The puddles are still rising.",
+   "num": 76
   },
   {
    "id": "doc-deer",
@@ -3993,7 +4497,7 @@
    "dur": 22.69,
    "title": "COASTAL FIELD NOTES",
    "style": "doc",
-   "num": 21,
+   "num": 77,
    "hook": "Recent footage suggests it is waiting for you to blink."
   },
   {
@@ -4003,510 +4507,6 @@
    "title": "NIGHT SHIFT HEALTH CHECK",
    "style": "psa",
    "hook": "Hold your breath. Is the room still breathing?",
-   "num": 22
-  },
-  {
-   "id": "log-walk2",
-   "path": "programs/log-walk2.mp4",
-   "dur": 22.17,
-   "title": "CAMERA LOG REVIEW",
-   "style": "bulletin",
-   "hook": "Gait analysis: 61% human. The rest is still learning.",
-   "num": 23
-  },
-  {
-   "id": "voss-02",
-   "path": "programs/voss-02.mp4",
-   "dur": 23.93,
-   "title": "NIGHT SHIFT HEALTH CHECK",
-   "style": "talk",
-   "hook": "Look at your screen when it goes dark. Count the faces.",
-   "num": 24
-  },
-  {
-   "id": "eas-cam7",
-   "path": "programs/eas-cam7.mp4",
-   "dur": 23.93,
-   "title": "EMERGENCY RELAY",
-   "style": "emergency",
-   "hook": "Camera seven has lost light. Do not turn around.",
-   "num": 25
-  },
-  {
-   "id": "mpd-02",
-   "path": "programs/mpd-02.mp4",
-   "dur": 21.21,
-   "title": "MISSING PERSONS DESK",
-   "style": "missing",
-   "num": 26,
-   "hook": "The two additional lamps remain lit."
-  },
-  {
-   "id": "log-dance",
-   "path": "programs/log-dance.mp4",
-   "dur": 26.37,
-   "title": "CAMERA LOG REVIEW",
-   "style": "bulletin",
-   "hook": "There was no music in the room. He danced anyway.",
-   "num": 27
-  },
-  {
-   "id": "st09-08",
-   "path": "programs/st09-08.mp4",
-   "dur": 18.01,
-   "title": "SIGNAL TEST 09",
-   "style": "signal",
-   "hook": "One person is watching this. Two are in the room.",
-   "num": 28
-  },
-  {
-   "id": "hh-01",
-   "path": "programs/hh-01.mp4",
-   "dur": 21.65,
-   "title": "HOME & HARBOR",
-   "style": "ad",
-   "num": 29,
-   "hook": "Your order has already been received."
-  },
-  {
-   "id": "voss-03",
-   "path": "programs/voss-03.mp4",
-   "dur": 25.49,
-   "title": "NIGHT SHIFT HEALTH CHECK",
-   "style": "talk",
-   "hook": "Close your eyes for three seconds. Something in the room moves when you do.",
-   "num": 30
-  },
-  {
-   "id": "st09-03",
-   "path": "programs/st09-03.mp4",
-   "dur": 17.09,
-   "title": "SIGNAL TEST 09",
-   "style": "signal",
-   "num": 31,
-   "hook": "Channel seven is not a broadcast channel. Please do not adjust your picture."
-  },
-  {
-   "id": "st09-01",
-   "path": "programs/st09-01.mp4",
-   "dur": 17.05,
-   "title": "SIGNAL TEST 09",
-   "style": "signal",
-   "num": 32,
-   "hook": "Thank you for remaining in position."
-  },
-  {
-   "id": "hh-02",
-   "path": "programs/hh-02.mp4",
-   "dur": 21.77,
-   "title": "HOME & HARBOR",
-   "style": "ad",
-   "num": 33,
-   "hook": "If the rope pulls back, that is not included in the warranty."
-  },
-  {
-   "id": "shop-hour",
-   "path": "programs/shop-hour.mp4",
-   "dur": 23.21,
-   "title": "THE OPEN MARKET",
-   "style": "ad",
-   "num": 34,
-   "hook": "Only three left! And the phones... the phones have been ringing by themselves."
-  },
-  {
-   "id": "csf-04",
-   "path": "programs/csf-04.mp4",
-   "dur": 23.21,
-   "title": "CIVIC SAFETY FILMS",
-   "style": "psa",
-   "hook": "Do not drink from the seventh cup.",
-   "num": 35
-  },
-  {
-   "id": "news-lamps",
-   "path": "programs/news-lamps.mp4",
-   "dur": 21.89,
-   "title": "NIGHTLINE 09",
-   "style": "news",
-   "hook": "Lamp row has twelve lamps. Fifteen are lit.",
-   "num": 36
-  },
-  {
-   "id": "st09-06",
-   "path": "programs/st09-06.mp4",
-   "dur": 14.49,
-   "title": "SIGNAL TEST 09",
-   "style": "signal",
-   "num": 37,
-   "hook": "We can see you now."
-  },
-  {
-   "id": "eas-door",
-   "path": "programs/eas-door.mp4",
-   "dur": 22.97,
-   "title": "EMERGENCY RELAY",
-   "style": "emergency",
-   "hook": "All staff are inside. Someone at the back door says they're staff.",
-   "num": 38
-  },
-  {
-   "id": "talk-ilves2",
-   "path": "programs/talk-ilves2.mp4",
-   "dur": 21.61,
-   "title": "THE GOOD NIGHT HOUR",
-   "style": "talk",
-   "hook": "A missing man finally reached the door. He asked us to open the one behind you.",
-   "num": 39
-  },
-  {
-   "id": "iws-01",
-   "path": "programs/iws-01.mp4",
-   "dur": 21.61,
-   "title": "ISLAND WEATHER SERVICE",
-   "style": "weather",
-   "num": 40,
-   "hook": "Visibility inside the station is currently clear. For now."
-  },
-  {
-   "id": "mpd-03",
-   "path": "programs/mpd-03.mp4",
-   "dur": 21.13,
-   "title": "MISSING PERSONS DESK",
-   "style": "missing",
-   "num": 41,
-   "hook": "His status has been changed to present."
-  },
-  {
-   "id": "lost-shadow",
-   "path": "programs/lost-shadow.mp4",
-   "dur": 22.53,
-   "title": "MISSING PERSONS DESK",
-   "style": "bulletin",
-   "num": 42,
-   "hook": "After midnight, it will collect you."
-  },
-  {
-   "id": "st09-04",
-   "path": "programs/st09-04.mp4",
-   "dur": 17.89,
-   "title": "SIGNAL TEST 09",
-   "style": "signal",
-   "num": 43,
-   "hook": "Do not describe the eighth colour to other personnel."
-  },
-  {
-   "id": "mpd-04",
-   "path": "programs/mpd-04.mp4",
-   "dur": 19.93,
-   "title": "MISSING PERSONS DESK",
-   "style": "missing",
-   "num": 44,
-   "hook": "The file will remain open while the subject is watching."
-  },
-  {
-   "id": "mpd-09",
-   "path": "programs/mpd-09.mp4",
-   "dur": 24.45,
-   "title": "MISSING PERSONS DESK",
-   "style": "missing",
-   "hook": "His chair still turns toward the door. Every night at 2:14.",
-   "num": 45
-  },
-  {
-   "id": "mpd-10",
-   "path": "programs/mpd-10.mp4",
-   "dur": 24.37,
-   "title": "MISSING PERSONS DESK",
-   "style": "missing",
-   "hook": "Mara Hale is counting windows. She just reached yours.",
-   "num": 46
-  },
-  {
-   "id": "csf-03",
-   "path": "programs/csf-03.mp4",
-   "dur": 20.77,
-   "title": "CIVIC SAFETY FILMS",
-   "style": "psa",
-   "num": 47,
-   "hook": "Please close it. Do not check who is standing behind you."
-  },
-  {
-   "id": "st09-05",
-   "path": "programs/st09-05.mp4",
-   "dur": 16.13,
-   "title": "SIGNAL TEST 09",
-   "style": "signal",
-   "num": 48,
-   "hook": "Synchronisation was successful on the second attempt."
-  },
-  {
-   "id": "st09-07",
-   "path": "programs/st09-07.mp4",
-   "dur": 19.29,
-   "title": "SIGNAL TEST 09",
-   "style": "signal",
-   "hook": "Operator OBS-184 logged in tonight. He retired in 1979.",
-   "num": 49
-  },
-  {
-   "id": "hh-05",
-   "path": "programs/hh-05.mp4",
-   "dur": 20.73,
-   "title": "HOME & HARBOR",
-   "style": "ad",
-   "hook": "This mirror shows the whole room. Including him.",
-   "num": 50
-  },
-  {
-   "id": "kids-chairs",
-   "path": "programs/kids-chairs.mp4",
-   "dur": 17.21,
-   "title": "LITTLE LANTERN CLUB",
-   "style": "kids",
-   "hook": "Count the chairs with Mister Lantern. Do not count seven.",
-   "num": 51
-  },
-  {
-   "id": "csf-02",
-   "path": "programs/csf-02.mp4",
-   "dur": 21.89,
-   "title": "CIVIC SAFETY FILMS",
-   "style": "psa",
-   "num": 52,
-   "hook": "If you count seven again, do not look at who you counted."
-  },
-  {
-   "id": "news-lamp",
-   "path": "programs/news-lamp.mp4",
-   "dur": 21.29,
-   "title": "NIGHTLINE 09",
-   "style": "news",
-   "hook": "The lamp was never plugged in. Tonight, it turned off.",
-   "num": 53
-  },
-  {
-   "id": "st09-02",
-   "path": "programs/st09-02.mp4",
-   "dur": 19.61,
-   "title": "SIGNAL TEST 09",
-   "style": "signal",
-   "num": 54,
-   "hook": "No action is required."
-  },
-  {
-   "id": "st09-10",
-   "path": "programs/st09-10.mp4",
-   "dur": 22.65,
-   "title": "SIGNAL TEST 09",
-   "style": "signal",
-   "hook": "Observer 184 has been logged in since 1979. Do not log him out.",
-   "num": 55
-  },
-  {
-   "id": "talk-voss",
-   "path": "programs/talk-voss.mp4",
-   "dur": 18.73,
-   "title": "THE GOOD NIGHT HOUR",
-   "style": "talk",
-   "hook": "\"Then who is standing behind your camera?\"",
-   "num": 56
-  },
-  {
-   "id": "kids-count",
-   "path": "programs/kids-count.mp4",
-   "dur": 21.0,
-   "title": "LITTLE LANTERN CLUB",
-   "style": "kids",
-   "num": 57,
-   "hook": "There should be six."
-  },
-  {
-   "id": "talk-184",
-   "path": "programs/talk-184.mp4",
-   "dur": 20.77,
-   "title": "THE GOOD NIGHT HOUR",
-   "style": "talk",
-   "hook": "He retired in 1979. He called to ask when his shift ends.",
-   "num": 58
-  },
-  {
-   "id": "hh-06",
-   "path": "programs/hh-06.mp4",
-   "dur": 20.65,
-   "title": "HOME & HARBOR",
-   "style": "ad",
-   "hook": "We sell sets of six. Everyone receives seven.",
-   "num": 59
-  },
-  {
-   "id": "psa-obs",
-   "path": "programs/psa-obs.mp4",
-   "dur": 21.45,
-   "title": "A MESSAGE FROM STATION 09",
-   "style": "psa",
-   "hook": "Observer 184, your shift has been extended. Indefinitely.",
-   "num": 60
-  },
-  {
-   "id": "csf-01",
-   "path": "programs/csf-01.mp4",
-   "dur": 21.13,
-   "title": "CIVIC SAFETY FILMS",
-   "style": "psa",
-   "num": 61,
-   "hook": "This concludes the coastal safety reminder."
-  },
-  {
-   "id": "psa-lamp",
-   "path": "programs/psa-lamp.mp4",
-   "dur": 21.93,
-   "title": "CIVIC SAFETY FILMS",
-   "style": "psa",
-   "num": 62,
-   "hook": "Do not answer it. Do not go closer. Thank you for your cooperation."
-  },
-  {
-   "id": "wx-fog",
-   "path": "programs/wx-fog.mp4",
-   "dur": 21.81,
-   "title": "STATION 09 FORECAST",
-   "style": "weather",
-   "hook": "Fog is expected inside the building tonight.",
-   "num": 63
-  },
-  {
-   "id": "iws-04",
-   "path": "programs/iws-04.mp4",
-   "dur": 18.21,
-   "title": "ISLAND WEATHER SERVICE",
-   "style": "weather",
-   "num": 64,
-   "hook": "Please keep your feet off the floor."
-  },
-  {
-   "id": "eas-cam8",
-   "path": "programs/eas-cam8.mp4",
-   "dur": 23.65,
-   "title": "EMERGENCY RELAY",
-   "style": "emergency",
-   "hook": "The corridor door opened from the inside. The room behind it was empty.",
-   "num": 65
-  },
-  {
-   "id": "mpd-06",
-   "path": "programs/mpd-06.mp4",
-   "dur": 20.81,
-   "title": "MISSING PERSONS DESK",
-   "style": "missing",
-   "hook": "Elias Rowe has been found. On camera seven.",
-   "num": 66
-  },
-  {
-   "id": "log-cam8",
-   "path": "programs/log-cam8.mp4",
-   "dur": 21.53,
-   "title": "CAMERA LOG REVIEW",
-   "style": "bulletin",
-   "hook": "The corridor is nine meters long. He is standing at fourteen.",
-   "num": 67
-  },
-  {
-   "id": "weather-fog",
-   "path": "programs/weather-fog.mp4",
-   "dur": 23.01,
-   "title": "ISLAND WEATHER SERVICE",
-   "style": "weather",
-   "num": 68,
-   "hook": "Tomorrow, clear skies. For most of you."
-  },
-  {
-   "id": "eas-cam5",
-   "path": "programs/eas-cam5.mp4",
-   "dur": 21.89,
-   "title": "EMERGENCY RELAY",
-   "style": "emergency",
-   "num": 69,
-   "hook": "Someone will come to count you."
-  },
-  {
-   "id": "wx-breath",
-   "path": "programs/wx-breath.mp4",
-   "dur": 21.81,
-   "title": "STATION 09 FORECAST",
-   "style": "weather",
-   "hook": "Tonight: fog on the outside of third floor windows. Something is breathing on them.",
-   "num": 70
-  },
-  {
-   "id": "ad-chair",
-   "path": "programs/ad-chair.mp4",
-   "dur": 20.33,
-   "title": "HOME & HARBOR",
-   "style": "ad",
-   "num": 71,
-   "hook": "Restwell. You were always sitting here."
-  },
-  {
-   "id": "st09-09",
-   "path": "programs/st09-09.mp4",
-   "dur": 18.97,
-   "title": "SIGNAL TEST 09",
-   "style": "signal",
-   "hook": "Six people work here. Seven chairs are warm.",
-   "num": 72
-  },
-  {
-   "id": "mpd-05",
-   "path": "programs/mpd-05.mp4",
-   "dur": 25.17,
-   "title": "MISSING PERSONS DESK",
-   "style": "missing",
-   "hook": "Her last patient was the observer.",
-   "num": 73
-  },
-  {
-   "id": "hh-03",
-   "path": "programs/hh-03.mp4",
-   "dur": 16.97,
-   "title": "HOME & HARBOR",
-   "style": "ad",
-   "num": 74,
-   "hook": "We hope you enjoy your stay."
-  },
-  {
-   "id": "iws-02",
-   "path": "programs/iws-02.mp4",
-   "dur": 21.21,
-   "title": "ISLAND WEATHER SERVICE",
-   "style": "weather",
-   "num": 75,
-   "hook": "This is consistent with the current arrangement."
-  },
-  {
-   "id": "talk-caller",
-   "path": "programs/talk-caller.mp4",
-   "dur": 18.01,
-   "title": "THE GOOD NIGHT HOUR",
-   "style": "talk",
-   "num": 76,
-   "hook": "I know. I can see you from here."
-  },
-  {
-   "id": "iws-03",
-   "path": "programs/iws-03.mp4",
-   "dur": 19.13,
-   "title": "ISLAND WEATHER SERVICE",
-   "style": "weather",
-   "num": 77,
-   "hook": "And yet, the trees on camera one are still moving. Please do not ask why."
-  },
-  {
-   "id": "kids-still",
-   "path": "programs/kids-still.mp4",
-   "dur": 21.57,
-   "title": "COUNTING CORNER",
-   "style": "kids",
-   "hook": "Let's play statues! Whoever moves first... he gets closer.",
    "num": 78
   }
  ],
