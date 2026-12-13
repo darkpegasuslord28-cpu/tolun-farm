@@ -1,0 +1,254 @@
+[
+ {
+  "id": "log-still_0",
+  "voice": "calm",
+  "ok": true,
+  "sec": 55.4,
+  "dur": 3.44
+ },
+ {
+  "id": "log-still_1",
+  "voice": "calm",
+  "ok": true,
+  "sec": 61.4,
+  "dur": 5.68
+ },
+ {
+  "id": "log-still_2",
+  "voice": "calm",
+  "ok": true,
+  "sec": 54.0,
+  "dur": 4.76
+ },
+ {
+  "id": "log-still_3",
+  "voice": "calm",
+  "ok": true,
+  "sec": 52.8,
+  "dur": 4.52
+ },
+ {
+  "id": "mpd-12_0",
+  "voice": "calm",
+  "ok": true,
+  "sec": 50.2,
+  "dur": 4.28
+ },
+ {
+  "id": "mpd-12_1",
+  "voice": "calm",
+  "ok": true,
+  "sec": 57.1,
+  "dur": 5.04
+ },
+ {
+  "id": "mpd-12_2",
+  "voice": "calm",
+  "ok": true,
+  "sec": 51.9,
+  "dur": 4.6
+ },
+ {
+  "id": "mpd-12_3",
+  "voice": "calm",
+  "ok": true,
+  "sec": 51.7,
+  "dur": 4.36
+ },
+ {
+  "id": "talk-ilves2_0",
+  "voice": "anchor",
+  "ok": true,
+  "sec": 32.5,
+  "dur": 2.16
+ },
+ {
+  "id": "talk-ilves2_1",
+  "voice": "caller",
+  "ok": true,
+  "sec": 52.6,
+  "dur": 4.36
+ },
+ {
+  "id": "talk-ilves2_2",
+  "voice": "anchor",
+  "ok": true,
+  "sec": 51.7,
+  "dur": 4.32
+ },
+ {
+  "id": "talk-ilves2_3",
+  "voice": "caller",
+  "ok": true,
+  "sec": 50.2,
+  "dur": 4.12
+ },
+ {
+  "id": "hh-08_0",
+  "voice": "cheer",
+  "ok": true,
+  "sec": 40.7,
+  "dur": 2.92
+ },
+ {
+  "id": "hh-08_1",
+  "voice": "cheer",
+  "ok": true,
+  "sec": 44.2,
+  "dur": 3.36
+ },
+ {
+  "id": "hh-08_2",
+  "voice": "cheer",
+  "ok": true,
+  "sec": 47.2,
+  "dur": 3.76
+ },
+ {
+  "id": "hh-08_3",
+  "voice": "cheer",
+  "ok": true,
+  "sec": 46.9,
+  "dur": 3.48
+ },
+ {
+  "id": "kids-still_0",
+  "voice": "host",
+  "ok": true,
+  "sec": 39.4,
+  "dur": 2.6
+ },
+ {
+  "id": "kids-still_1",
+  "voice": "host",
+  "ok": true,
+  "sec": 52.2,
+  "dur": 4.2
+ },
+ {
+  "id": "kids-still_2",
+  "voice": "host",
+  "ok": true,
+  "sec": 44.2,
+  "dur": 3.48
+ },
+ {
+  "id": "kids-still_3",
+  "voice": "host",
+  "ok": true,
+  "sec": 55.4,
+  "dur": 4.64
+ },
+ {
+  "id": "eas-two_0",
+  "voice": "system",
+  "ok": true,
+  "sec": 40.3,
+  "dur": 2.88
+ },
+ {
+  "id": "eas-two_1",
+  "voice": "system",
+  "ok": true,
+  "sec": 41.8,
+  "dur": 2.92
+ },
+ {
+  "id": "eas-two_2",
+  "voice": "system",
+  "ok": true,
+  "sec": 50.0,
+  "dur": 3.92
+ },
+ {
+  "id": "eas-two_3",
+  "voice": "system",
+  "ok": true,
+  "sec": 43.4,
+  "dur": 3.28
+ },
+ {
+  "id": "voss-03_0",
+  "voice": "calm",
+  "ok": true,
+  "sec": 45.6,
+  "dur": 3.44
+ },
+ {
+  "id": "voss-03_1",
+  "voice": "calm",
+  "ok": true,
+  "sec": 59.9,
+  "dur": 5.08
+ },
+ {
+  "id": "voss-03_2",
+  "voice": "calm",
+  "ok": true,
+  "sec": 56.0,
+  "dur": 4.72
+ },
+ {
+  "id": "voss-03_3",
+  "voice": "calm",
+  "ok": true,
+  "sec": 62.8,
+  "dur": 5.6
+ },
+ {
+  "id": "wx-breath_0",
+  "voice": "host",
+  "ok": true,
+  "sec": 30.2,
+  "dur": 1.84
+ },
+ {
+  "id": "wx-breath_1",
+  "voice": "host",
+  "ok": true,
+  "sec": 53.8,
+  "dur": 4.52
+ },
+ {
+  "id": "wx-breath_2",
+  "voice": "host",
+  "ok": true,
+  "sec": 51.0,
+  "dur": 4.08
+ },
+ {
+  "id": "wx-breath_3",
+  "voice": "host",
+  "ok": true,
+  "sec": 56.9,
+  "dur": 4.72
+ },
+ {
+  "id": "st09-10_0",
+  "voice": "system",
+  "ok": true,
+  "sec": 41.6,
+  "dur": 2.88
+ },
+ {
+  "id": "st09-10_1",
+  "voice": "system",
+  "ok": true,
+  "sec": 52.5,
+  "dur": 4.2
+ },
+ {
+  "id": "st09-10_2",
+  "voice": "system",
+  "ok": true,
+  "sec": 50.1,
+  "dur": 4.16
+ },
+ {
+  "id": "st09-10_3",
+  "voice": "system",
+  "ok": true,
+  "sec": 56.6,
+  "dur": 4.76
+ }
+]
