@@ -1,0 +1,230 @@
+{
+ "name": "s09-prog-b07",
+ "lang": "en",
+ "voices": {
+  "anchor": {
+   "ref": "piper:en_US-ryan-high",
+   "pitch": 0,
+   "exag": 0.45,
+   "cfg": 0.4
+  },
+  "cheer": {
+   "ref": "piper:en_US-joe-medium",
+   "pitch": 2,
+   "exag": 0.8,
+   "cfg": 0.5
+  },
+  "calm": {
+   "ref": "piper:en_GB-alan-medium",
+   "pitch": -1,
+   "exag": 0.3,
+   "cfg": 0.3
+  },
+  "system": {
+   "ref": "piper:en_US-lessac-medium",
+   "pitch": -1,
+   "exag": 0.2,
+   "cfg": 0.3
+  },
+  "deep": {
+   "ref": "piper:en_US-ryan-high",
+   "pitch": -5,
+   "exag": 0.35,
+   "cfg": 0.3
+  },
+  "caller": {
+   "ref": "piper:en_US-lessac-medium",
+   "pitch": -2,
+   "exag": 0.25,
+   "cfg": 0.3
+  },
+  "host": {
+   "ref": "piper:en_US-lessac-medium",
+   "pitch": 2,
+   "exag": 0.75,
+   "cfg": 0.5
+  }
+ },
+ "lines": [
+  {
+   "id": "log-still_0",
+   "voice": "calm",
+   "text": "Camera log review. Camera seven, three twenty A M."
+  },
+  {
+   "id": "log-still_1",
+   "voice": "calm",
+   "text": "The observer stands and faces the wall beside the window. He does not move for forty one minutes."
+  },
+  {
+   "id": "log-still_2",
+   "voice": "calm",
+   "text": "There is no recorded movement between frame one and frame forty nine thousand."
+  },
+  {
+   "id": "log-still_3",
+   "voice": "calm",
+   "text": "In frame forty nine thousand and one, he is standing in the middle of the room."
+  },
+  {
+   "id": "mpd-12_0",
+   "voice": "calm",
+   "text": "Update to file zero nine, zero two one. Mara Hale."
+  },
+  {
+   "id": "mpd-12_1",
+   "voice": "calm",
+   "text": "At four twelve, camera eight recorded a figure of her height entering from the corridor."
+  },
+  {
+   "id": "mpd-12_2",
+   "voice": "calm",
+   "text": "The corridor door was locked from our side. The key has not left the desk."
+  },
+  {
+   "id": "mpd-12_3",
+   "voice": "calm",
+   "text": "She stopped, tilted her head, and counted to one. Then she was not there."
+  },
+  {
+   "id": "talk-ilves2_0",
+   "voice": "anchor",
+   "text": "Line two, you're on the air."
+  },
+  {
+   "id": "talk-ilves2_1",
+   "voice": "caller",
+   "text": "It's Tomas. Tomas Ilves. I finally reached the end of the corridor."
+  },
+  {
+   "id": "talk-ilves2_2",
+   "voice": "anchor",
+   "text": "Mister Ilves, that's wonderful. The corridor door is open."
+  },
+  {
+   "id": "talk-ilves2_3",
+   "voice": "caller",
+   "text": "Not that door. The one behind your chair. Could you open it? I'm right here."
+  },
+  {
+   "id": "hh-08_0",
+   "voice": "cheer",
+   "text": "Long nights? Meet the Harbor corner lamp!"
+  },
+  {
+   "id": "hh-08_1",
+   "voice": "cheer",
+   "text": "It keeps the darkest corner of your room lit, all night long."
+  },
+  {
+   "id": "hh-08_2",
+   "voice": "cheer",
+   "text": "That way you never have to turn around and check it yourself."
+  },
+  {
+   "id": "hh-08_3",
+   "voice": "cheer",
+   "text": "Harbor corner lamp. Because some corners should stay where they are."
+  },
+  {
+   "id": "kids-still_0",
+   "voice": "host",
+   "text": "Hi friends! Today we're playing statues!"
+  },
+  {
+   "id": "kids-still_1",
+   "voice": "host",
+   "text": "Stand very, very still, just like our friend by the window."
+  },
+  {
+   "id": "kids-still_2",
+   "voice": "host",
+   "text": "He's very good at this game. He's been practicing all night!"
+  },
+  {
+   "id": "kids-still_3",
+   "voice": "host",
+   "text": "Remember the rule. Whoever moves first, he gets one step closer!"
+  },
+  {
+   "id": "eas-two_0",
+   "voice": "system",
+   "text": "This is an emergency relay for Station Nine."
+  },
+  {
+   "id": "eas-two_1",
+   "voice": "system",
+   "text": "The observer count at this station is now two."
+  },
+  {
+   "id": "eas-two_2",
+   "voice": "system",
+   "text": "Do not greet the second observer. Do not answer if it greets you."
+  },
+  {
+   "id": "eas-two_3",
+   "voice": "system",
+   "text": "It is learning your voice. It is almost finished."
+  },
+  {
+   "id": "voss-03_0",
+   "voice": "calm",
+   "text": "Good evening. Doctor Voss, with your third health check."
+  },
+  {
+   "id": "voss-03_1",
+   "voice": "calm",
+   "text": "Please close your eyes and count to three. Then open them."
+  },
+  {
+   "id": "voss-03_2",
+   "voice": "calm",
+   "text": "Is everything in the room the same distance away as before?"
+  },
+  {
+   "id": "voss-03_3",
+   "voice": "calm",
+   "text": "If something is closer, that is normal. It only moves when you blink. Try not to."
+  },
+  {
+   "id": "wx-breath_0",
+   "voice": "host",
+   "text": "Here's your overnight forecast!"
+  },
+  {
+   "id": "wx-breath_1",
+   "voice": "host",
+   "text": "Clear skies, light wind, and condensation on the third floor windows."
+  },
+  {
+   "id": "wx-breath_2",
+   "voice": "host",
+   "text": "On the outside of the glass, in small round patches, at head height."
+  },
+  {
+   "id": "wx-breath_3",
+   "voice": "host",
+   "text": "The patches come and go about every four seconds. Please keep the blinds closed!"
+  },
+  {
+   "id": "st09-10_0",
+   "voice": "system",
+   "text": "Session check. Please remain seated."
+  },
+  {
+   "id": "st09-10_1",
+   "voice": "system",
+   "text": "Observer one eight four. Logged in since nineteen seventy nine."
+  },
+  {
+   "id": "st09-10_2",
+   "voice": "system",
+   "text": "Session idle time: zero. He is still watching."
+  },
+  {
+   "id": "st09-10_3",
+   "voice": "system",
+   "text": "Do not log him out. The last person who tried is now observer one eight five."
+  }
+ ]
+}

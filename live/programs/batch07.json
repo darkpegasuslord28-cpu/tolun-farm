@@ -1,0 +1,353 @@
+{
+ "voices": {
+  "anchor": {
+   "ref": "piper:en_US-ryan-high",
+   "pitch": 0,
+   "exag": 0.45,
+   "cfg": 0.4
+  },
+  "cheer": {
+   "ref": "piper:en_US-joe-medium",
+   "pitch": 2,
+   "exag": 0.8,
+   "cfg": 0.5
+  },
+  "calm": {
+   "ref": "piper:en_GB-alan-medium",
+   "pitch": -1,
+   "exag": 0.3,
+   "cfg": 0.3
+  },
+  "system": {
+   "ref": "piper:en_US-lessac-medium",
+   "pitch": -1,
+   "exag": 0.2,
+   "cfg": 0.3
+  },
+  "deep": {
+   "ref": "piper:en_US-ryan-high",
+   "pitch": -5,
+   "exag": 0.35,
+   "cfg": 0.3
+  },
+  "caller": {
+   "ref": "piper:en_US-lessac-medium",
+   "pitch": -2,
+   "exag": 0.25,
+   "cfg": 0.3
+  },
+  "host": {
+   "ref": "piper:en_US-lessac-medium",
+   "pitch": 2,
+   "exag": 0.75,
+   "cfg": 0.5
+  }
+ },
+ "programs": [
+  {
+   "id": "log-still",
+   "style": "bulletin",
+   "brand": "CAMERA LOG REVIEW",
+   "segs": [
+    "cam:room3d/cam07_sitting.mp4",
+    "cam:room3d/cam07_still.mp4"
+   ],
+   "music": "none",
+   "cards": [
+    "CAM 07  3.20 AM",
+    "OBSERVER  STANDING",
+    "MOVEMENT  NONE  41 MIN"
+   ],
+   "hook": "He faced the wall for 41 minutes. Then he was closer.",
+   "lines": [
+    [
+     "calm",
+     "Camera log review. Camera seven, three twenty A M."
+    ],
+    [
+     "calm",
+     "The observer stands and faces the wall beside the window. He does not move for forty one minutes."
+    ],
+    [
+     "calm",
+     "There is no recorded movement between frame one and frame forty nine thousand."
+    ],
+    [
+     "calm",
+     "In frame forty nine thousand and one, he is standing in the middle of the room."
+    ]
+   ]
+  },
+  {
+   "id": "mpd-12",
+   "style": "missing",
+   "brand": "MISSING PERSONS DESK",
+   "segs": [
+    "photo:portraits/mara_hale.png",
+    "cam:room3d/cam08_walkin.mp4"
+   ],
+   "music": "night",
+   "cards": [
+    "FILE 09-021",
+    "MARA HALE",
+    "CAM 08  ENTERED 4.12 AM"
+   ],
+   "hook": "Missing since March. At 4:12 she walked in through the locked door.",
+   "lines": [
+    [
+     "calm",
+     "Update to file zero nine, zero two one. Mara Hale."
+    ],
+    [
+     "calm",
+     "At four twelve, camera eight recorded a figure of her height entering from the corridor."
+    ],
+    [
+     "calm",
+     "The corridor door was locked from our side. The key has not left the desk."
+    ],
+    [
+     "calm",
+     "She stopped, tilted her head, and counted to one. Then she was not there."
+    ]
+   ]
+  },
+  {
+   "id": "talk-ilves2",
+   "style": "talk",
+   "brand": "THE GOOD NIGHT HOUR",
+   "clips": [
+    "interior",
+    "room"
+   ],
+   "music": "night",
+   "cards": [
+    "LINE 2  CONNECTED",
+    "CALLER  T. ILVES",
+    "FILE 09-027"
+   ],
+   "hook": "A missing man finally reached the door. He asked us to open the one behind you.",
+   "lines": [
+    [
+     "anchor",
+     "Line two, you're on the air."
+    ],
+    [
+     "caller",
+     "It's Tomas. Tomas Ilves. I finally reached the end of the corridor."
+    ],
+    [
+     "anchor",
+     "Mister Ilves, that's wonderful. The corridor door is open."
+    ],
+    [
+     "caller",
+     "Not that door. The one behind your chair. Could you open it? I'm right here."
+    ]
+   ]
+  },
+  {
+   "id": "hh-08",
+   "style": "ad",
+   "brand": "HOME & HARBOR",
+   "clips": [
+    "archive",
+    "interior"
+   ],
+   "music": "calm",
+   "cards": [
+    "THE HARBOR CORNER LAMP",
+    "LIGHTS THE CORNER",
+    "SO YOU NEVER LOOK THERE"
+   ],
+   "hook": "It keeps the corner lit. So you never have to look at it.",
+   "lines": [
+    [
+     "cheer",
+     "Long nights? Meet the Harbor corner lamp!"
+    ],
+    [
+     "cheer",
+     "It keeps the darkest corner of your room lit, all night long."
+    ],
+    [
+     "cheer",
+     "That way you never have to turn around and check it yourself."
+    ],
+    [
+     "cheer",
+     "Harbor corner lamp. Because some corners should stay where they are."
+    ]
+   ]
+  },
+  {
+   "id": "kids-still",
+   "style": "kids",
+   "brand": "COUNTING CORNER",
+   "segs": [
+    "cam:room3d/cam07_still.mp4"
+   ],
+   "music": "calm",
+   "cards": [
+    "TODAY  STATUES",
+    "STAND VERY STILL",
+    "DON'T BLINK"
+   ],
+   "hook": "Let's play statues! Whoever moves first... he gets closer.",
+   "lines": [
+    [
+     "host",
+     "Hi friends! Today we're playing statues!"
+    ],
+    [
+     "host",
+     "Stand very, very still, just like our friend by the window."
+    ],
+    [
+     "host",
+     "He's very good at this game. He's been practicing all night!"
+    ],
+    [
+     "host",
+     "Remember the rule. Whoever moves first, he gets one step closer!"
+    ]
+   ]
+  },
+  {
+   "id": "eas-two",
+   "style": "emergency",
+   "brand": "EMERGENCY RELAY",
+   "segs": [
+    "cam:room3d/cam07_sitting.mp4",
+    "cam:room3d/cam07_two.mp4"
+   ],
+   "music": "dread",
+   "cards": [
+    "OBSERVER COUNT  2",
+    "DO NOT GREET",
+    "THE SECOND OBSERVER"
+   ],
+   "hook": "Observer count: 2. Do not greet the second one. It is learning your voice.",
+   "lines": [
+    [
+     "system",
+     "This is an emergency relay for Station Nine."
+    ],
+    [
+     "system",
+     "The observer count at this station is now two."
+    ],
+    [
+     "system",
+     "Do not greet the second observer. Do not answer if it greets you."
+    ],
+    [
+     "system",
+     "It is learning your voice. It is almost finished."
+    ]
+   ]
+  },
+  {
+   "id": "voss-03",
+   "style": "talk",
+   "brand": "NIGHT SHIFT HEALTH CHECK",
+   "clips": [
+    "interior",
+    "room"
+   ],
+   "music": "night",
+   "cards": [
+    "DR. A. VOSS",
+    "FILE 09-031",
+    "CHECK 3  BLINK"
+   ],
+   "hook": "Close your eyes for three seconds. Something in the room moves when you do.",
+   "lines": [
+    [
+     "calm",
+     "Good evening. Doctor Voss, with your third health check."
+    ],
+    [
+     "calm",
+     "Please close your eyes and count to three. Then open them."
+    ],
+    [
+     "calm",
+     "Is everything in the room the same distance away as before?"
+    ],
+    [
+     "calm",
+     "If something is closer, that is normal. It only moves when you blink. Try not to."
+    ]
+   ]
+  },
+  {
+   "id": "wx-breath",
+   "style": "weather",
+   "brand": "STATION 09 FORECAST",
+   "clips": [
+    "urban",
+    "coast"
+   ],
+   "music": "calm",
+   "cards": [
+    "THIRD FLOOR",
+    "CONDENSATION  OUTSIDE",
+    "SOURCE  BREATHING"
+   ],
+   "hook": "Tonight: fog on the outside of third floor windows. Something is breathing on them.",
+   "lines": [
+    [
+     "host",
+     "Here's your overnight forecast!"
+    ],
+    [
+     "host",
+     "Clear skies, light wind, and condensation on the third floor windows."
+    ],
+    [
+     "host",
+     "On the outside of the glass, in small round patches, at head height."
+    ],
+    [
+     "host",
+     "The patches come and go about every four seconds. Please keep the blinds closed!"
+    ]
+   ]
+  },
+  {
+   "id": "st09-10",
+   "style": "signal",
+   "brand": "SIGNAL TEST 09",
+   "segs": [
+    "bars",
+    "cam:room3d/cam07_sitting.mp4"
+   ],
+   "music": "none",
+   "cards": [
+    "SESSION CHECK",
+    "OBSERVER 184",
+    "LOGGED IN SINCE  1979"
+   ],
+   "hook": "Observer 184 has been logged in since 1979. Do not log him out.",
+   "lines": [
+    [
+     "system",
+     "Session check. Please remain seated."
+    ],
+    [
+     "system",
+     "Observer one eight four. Logged in since nineteen seventy nine."
+    ],
+    [
+     "system",
+     "Session idle time: zero. He is still watching."
+    ],
+    [
+     "system",
+     "Do not log him out. The last person who tried is now observer one eight five."
+    ]
+   ]
+  }
+ ]
+}
