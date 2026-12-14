@@ -1,0 +1,29 @@
+{
+ "name": "lib-20261214-sleep",
+ "tracks": [
+  {
+   "id": "sleep_20261214_0",
+   "caption": "sleep music, very soft piano and warm pads, slow, peaceful, no drums, instrumental",
+   "duration": 60,
+   "bpm": 50,
+   "keyscale": "C major",
+   "seed": 7399640
+  },
+  {
+   "id": "sleep_20261214_1",
+   "caption": "sleep music, very soft piano and warm pads, slow, peaceful, no drums, instrumental",
+   "duration": 60,
+   "bpm": 50,
+   "keyscale": "C major",
+   "seed": 7399641
+  },
+  {
+   "id": "sleep_20261214_2",
+   "caption": "sleep music, very soft piano and warm pads, slow, peaceful, no drums, instrumental",
+   "duration": 60,
+   "bpm": 50,
+   "keyscale": "C major",
+   "seed": 7399642
+  }
+ ]
+}
