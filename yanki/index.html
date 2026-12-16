@@ -301,9 +301,13 @@ const fmtDur=s=>{s=Math.max(0,Math.round(s||0));return Math.floor(s/60)+':'+Stri
 
 /* ---------- ayarlar ---------- */
 const FARM='darkpegasuslord28-cpu/tolun-farm';
-const DEF={gh:'',repo:'darkpegasuslord28-cpu/yanki-veri',lim:60,txt:true,auto:true};
+let RELAY='';   // Cloudflare Worker adresi (ör. https://yanki.xxx.workers.dev) — doluysa token gerekmez, davet kodu yeter
+const DEF={davet:'',gh:'',repo:'darkpegasuslord28-cpu/yanki-veri',lim:60,txt:true,auto:true};
 let S={...DEF};
 try{Object.assign(S,JSON.parse(localStorage.getItem('yanki_s')||'{}'))}catch(e){}
+{const dm=location.hash.match(/^#davet=([A-Za-z0-9_\-]{3,64})(?:&r=([a-z0-9.\-]{4,80}\.workers\.dev))?$/);if(dm){S.davet=dm[1];if(dm[2])S.relay='https://'+dm[2];try{localStorage.setItem('yanki_s',JSON.stringify(S))}catch(e){}history.replaceState(null,'',location.pathname)}}
+RELAY=S.relay||RELAY;
+const connected=()=>!!((RELAY&&S.davet)||S.gh);
 {const m=String(S.gh||'').match(/(github_pat_[A-Za-z0-9_]{20,}|gh[pousr]_[A-Za-z0-9]{20,})/);if(m)S.gh=m[1]}
 const saveS=()=>{try{localStorage.setItem('yanki_s',JSON.stringify(S))}catch(e){}};
 
@@ -320,7 +324,17 @@ const msgsOf=cid=>tx('msgs','readonly',s=>s.index('c').getAll(cid)).then(a=>(a||
 /* ---------- GitHub (gizli veri reposu + çiftlik tetikleme) ---------- */
 const encP=p=>p.split('/').map(encodeURIComponent).join('/');
 async function gh(method,path,body,raw){
-  if(!S.gh)throw new Error('Ayarlar\'dan GitHub anahtarını gir.');
+  if(RELAY&&S.davet){
+    let rp=null;const cp='/repos/'+S.repo+'/contents/';const base=path.split('?')[0];
+    if(base.startsWith(cp))rp='/r/contents/'+base.slice(cp.length);else if(base==='/repos/'+S.repo)rp='/r/repo';
+    else if(base==='/repos/'+FARM+'/actions/workflows/yanki.yml')rp='/r/workflow';else if(base==='/repos/'+FARM+'/actions/workflows/yanki.yml/runs')rp='/r/runs';
+    else if(base==='/repos/'+FARM+'/actions/workflows/yanki.yml/dispatches')rp='/r/dispatch';
+    if(!rp)throw new Error('Bu işlem aracı sunucuda yok');
+    const r=await fetch(RELAY+rp,{method,cache:'no-store',headers:{'X-Davet':S.davet,Accept:raw?'application/vnd.github.raw+json':'application/vnd.github+json',...(body?{'Content-Type':'application/json'}:{})},body:body?JSON.stringify(body):undefined});
+    if(r.status===404&&rp.startsWith('/r/contents'))return null;
+    if(!r.ok){let m=r.status+'';try{m=(await r.json()).message||m}catch(e){}throw Object.assign(new Error((r.status===401?'Davet kodu geçersiz':'Sunucu: '+m)),{status:r.status})}
+    if(raw)return r;return r.status===204?{}:r.json()}
+  if(!S.gh)throw new Error('Bağlantı yok: davet linkiyle gir.');
   if(/[^\x21-\x7E]/.test(S.gh)||!/^(github_pat_|gh[pousr]_)/.test(S.gh))throw new Error('Token yanlış yapıştırılmış. Sadece github_pat_ ile başlayan kodu yapıştır');
   const r=await fetch('https://api.github.com'+path,{method,cache:'no-store',headers:{Authorization:'Bearer '+S.gh,Accept:raw?'application/vnd.github.raw+json':'application/vnd.github+json','X-GitHub-Api-Version':'2022-11-28',...(body?{'Content-Type':'application/json'}:{})},body:body?JSON.stringify(body):undefined});
   if(r.status===404)return null;
@@ -360,7 +374,7 @@ function avatar(el,c){el.textContent='';el.style.backgroundImage='';if(c.photo)e
 /* ---------- depodaki karakterleri bu cihaza getir ---------- */
 let synced=false;
 async function syncChars(){
-  if(synced||!S.gh)return;synced=true;
+  if(synced||!connected())return;synced=true;
   try{const local=new Set((await all('chars')).map(c=>c.id));let n=0;
     for(const d of await rls('chars')){if(d.type!=='dir'||local.has(d.name))continue;
       const meta=await rjson('chars/'+d.name+'/meta.json');if(!meta||!meta.name)continue;
@@ -372,7 +386,7 @@ async function syncChars(){
 /* ---------- ana ekran ---------- */
 async function renderHome(){
   syncChars();
-  $('keywarn').textContent=!S.gh?'⚠ Önce Ayarlar\'dan bağlantıyı kur':'';
+  $('keywarn').textContent=!connected()?'⚠ Davet linkiyle gir':'';
   const cs=(await all('chars')).sort((a,b)=>(b.last||b.created)-(a.last||a.created));const L=$('chatlist');
   if(!cs.length){L.innerHTML='<div class="empty">Henüz kimse yok.<br>İlk karakterini oluştur: ses kayıtlarını ve sohbet dökümünü yükle, karşında o kişi olsun.</div>';return}
   L.innerHTML=cs.map(c=>'<div class="row"><div class="av'+(SESS[c.id]&&live(SESS[c.id])?' on':'')+'"></div><div style="flex:1"><b>'+esc(c.name)+'</b><small>'+esc(c.lastText||'Sesli mesaj gönder 🎙')+'</small></div><span class="t">'+(c.last?hm(c.last):'')+'</span></div>').join('');
@@ -399,7 +413,7 @@ $('n-go').addEventListener('click',async()=>{
   const name=$('n-name').value.trim(),rel=$('n-rel').value.trim(),extra=$('n-extra').value.trim();
   if(!name)return toast('Karaktere bir ad ver.');if(!nAudio.length)return toast('En az bir ses kaydı ekle.');
   if(!$('n-consent').checked)return toast('Kişinin izni olduğunu onayla.');
-  if(!S.gh){toast('Önce Ayarlar\'dan bağlantıyı kur.');return go('settings')}
+  if(!connected()){toast('Bağlantı yok: davet linkiyle gir.');return}
   const btn=$('n-go');btn.disabled=true;$('n-prog').innerHTML='';
   const id=uid();const c={id,name,rel,photo:nPhoto,created:Date.now(),samples:[],usage:{}};
   try{
@@ -512,7 +526,7 @@ async function send({text,blob,dur}){
 /* cevap bekleme döngüsü */
 let polling=false;
 async function poll(){
-  if(polling||!S.gh)return;polling=true;
+  if(polling||!connected())return;polling=true;
   try{
     if(cur){await refreshStatus(cur);paintStatus()}
     for(const c of await all('chars')){
@@ -583,7 +597,7 @@ $('s-save').addEventListener('click',()=>{readSettings();saveS();toast('Kaydedil
 $('s-test').addEventListener('click',async()=>{readSettings();const r=$('s-testr');r.textContent='Kontrol ediliyor…';const out=[];
   try{const a=await gh('GET','/repos/'+S.repo);out.push(a?(a.private?'✓ Veri reposu bulundu (gizli)':'⚠ Veri reposu herkese AÇIK, gizli yap!'):'✗ Veri reposu bulunamadı ('+S.repo+')');
     const t=await gh('GET','/repos/'+FARM+'/actions/workflows/yanki.yml');out.push(t?'✓ Çiftlik iş akışı görünüyor':'✗ tolun-farm iş akışına erişim yok (anahtara tolun-farm Actions izni ver)');
-    if(a){await rput('sessions/_test.json',JSON.stringify({ts:Date.now()}));await rdel('sessions/_test.json');out.push('✓ Veri reposuna yazma çalışıyor')}}
+    if(a){await rput('sessions/test0000/t.json',JSON.stringify({ts:Date.now()}));await rdel('sessions/test0000/t.json');out.push('✓ Veri reposuna yazma çalışıyor')}}
   catch(e){out.push('✗ '+e.message)}
   r.textContent=out.join(' · ')});
 
@@ -594,7 +608,7 @@ $('s-qr').addEventListener('click',async()=>{readSettings();if(!S.gh)return toas
   $('s-qrimg').innerHTML='';if(window.QRCode)new QRCode($('s-qrimg'),{text:kurLink(),width:220,height:220,correctLevel:QRCode.CorrectLevel.L})});
 $('s-qrcopy').addEventListener('click',async()=>{try{await navigator.clipboard.writeText(kurLink());toast('Link kopyalandı. Sadece kendi telefonunda aç.')}catch(e){toast('Kopyalanamadı.')}});
 renderHome();
-if(!S.gh)setTimeout(()=>toast('Hoş geldin. Önce ⚙ Ayarlar\'dan bağlantıyı kur.'),900);
+if(!connected())setTimeout(()=>toast(RELAY?'Hoş geldin. Davet linkiyle gir.':'Hoş geldin. Önce ⚙ Ayarlar\'dan bağlantıyı kur.'),900);
 }
 </script>
 </body>
