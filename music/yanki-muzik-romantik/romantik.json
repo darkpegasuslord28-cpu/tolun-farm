@@ -1,0 +1,13 @@
+{
+ "id": "romantik",
+ "title": "Romantik",
+ "caption": "soft romantic solo piano with gentle strings, tender and warm, slow emotional melody, intimate late night feeling, cinematic but calm, loopable, no vocals",
+ "duration": 150,
+ "bpm": 68,
+ "keyscale": "C major",
+ "seed": 4203,
+ "steps": 8,
+ "gen_seconds": 554,
+ "model": "ACE-Step 1.5 turbo (MIT)",
+ "credit": "Music generated with ACE-Step 1.5 (MIT License)"
+}
