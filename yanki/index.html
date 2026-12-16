@@ -361,7 +361,7 @@ async function syncChars(){
       const samples=(await rls('chars/'+d.name+'/samples')).map(f=>({name:f.name,mood:((f.name.match(/^s\d+_([a-z]+)/)||[])[1])||'gunluk',key:''}));
       await put('chars',{id:d.name,name:meta.name,rel:meta.rel||'',created:meta.created||Date.now(),samples,usage:{},pending:[]});n++}
     if(n){toast(n+' karakter depodan getirildi.');renderHome()}}
-  catch(e){synced=false}}
+  catch(e){synced=false;$('keywarn').textContent='⚠ Depo okunamadı: '+e.message.replace('GitHub: ','');toast('Karakterler getirilemedi: '+e.message+'. Ayarlar → Bağlantıyı test et.')}}
 
 /* ---------- ana ekran ---------- */
 async function renderHome(){
