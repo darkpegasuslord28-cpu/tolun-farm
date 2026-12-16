@@ -1,0 +1,29 @@
+{
+ "name": "lib-20261216-battle",
+ "tracks": [
+  {
+   "id": "battle_20261216_0",
+   "caption": "epic dark fantasy battle music, war drums, low brass, choir, cinematic, intense, instrumental",
+   "duration": 60,
+   "bpm": 120,
+   "keyscale": "D minor",
+   "seed": 7399660
+  },
+  {
+   "id": "battle_20261216_1",
+   "caption": "epic dark fantasy battle music, war drums, low brass, choir, cinematic, intense, instrumental",
+   "duration": 60,
+   "bpm": 120,
+   "keyscale": "D minor",
+   "seed": 7399661
+  },
+  {
+   "id": "battle_20261216_2",
+   "caption": "epic dark fantasy battle music, war drums, low brass, choir, cinematic, intense, instrumental",
+   "duration": 60,
+   "bpm": 120,
+   "keyscale": "D minor",
+   "seed": 7399662
+  }
+ ]
+}
