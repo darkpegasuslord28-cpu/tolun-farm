@@ -446,17 +446,17 @@ async function connect(cid){
   const s=await refreshStatus(cid);
   if(live(s)||(busyS(s)&&!(s.state==='sirada'&&Date.now()-s.ts>4*60e3))){paintStatus();return}
   try{await dispatch(cid);await rput('sessions/'+cid+'/status.json',JSON.stringify({state:'sirada',ts:Date.now(),msg:'Kaggle sırası bekleniyor'}));
-    SESS[cid]={state:'sirada',ts:Date.now(),msg:'Kaggle sırası bekleniyor'};toast('Bağlanılıyor… İlk bağlantı birkaç dakika sürebilir.')}
+    SESS[cid]={state:'sirada',ts:Date.now(),msg:'Kaggle sırası bekleniyor'};0}
   catch(e){toast(e.message+(e.status===403||e.status===404?' (anahtarın tolun-farm için Actions izni olmalı)':''))}
   paintStatus()}
 function paintStatus(){
-  if(!cur||!chr)return;const s=SESS[cur];let t='çevrimdışı',L=false,btn=true;
-  if(live(s)){btn=false;L=s.state==='yaziyor';t=L?((s.msg||'').includes('ses')?'ses kaydediyor…':'yazıyor…'):'çevrimiçi'}
-  else if(busyS(s)){btn=s.state==='sirada'&&Date.now()-s.ts>4*60e3;L=true;const m=Math.floor((Date.now()-s.ts)/60e3);t=(s.state==='sirada'?(s.msg?s.msg.replace('Kaggle: ','').toLocaleLowerCase('tr'):'bağlanıyor'):(s.msg||'hazırlanıyor').toLocaleLowerCase('tr'))+'…'+(m?' ('+m+' dk)':'')}
-  else if(s&&s.state==='hata'){t='hata: '+(s.msg||'').slice(0,60)}
-  setStatus(t,L);$('c-conn').style.display=btn?'':'none';$('c-av').classList.toggle('on',live(s));
+  if(!cur||!chr)return;const s=SESS[cur];let t,L=false,btn=false;
+  const seen=chr.last?('son görülme '+(new Date(chr.last).toDateString()===new Date().toDateString()?'bugün ':'')+hm(chr.last)):'çevrimdışı';
+  if(live(s)){L=s.state==='yaziyor';t=L?((s.msg||'').includes('ses')?'ses kaydediyor…':'yazıyor…'):'çevrimiçi'}
+  else{t=seen;btn=!!(s&&s.state==='hata')&&!(chr.pending||[]).length}
+  setStatus(t,L);$('c-conn').style.display=btn?'':'none';$('c-conn').textContent='Tekrar dene';$('c-av').classList.toggle('on',live(s));
   const pend=(chr.pending||[]).length;
-  if(pend){typing(true,live(s)?(s.state==='yaziyor'?((s.msg||'').includes('ses')?chr.name+' ses kaydediyor…':chr.name+' yazıyor…'):chr.name+' okuyor…'):busyS(s)?chr.name+'\'e bağlanılıyor…':'Bağlantı bekleniyor…')}else typing(false)}
+  if(pend&&live(s))typing(true,s.state==='yaziyor'?((s.msg||'').includes('ses')?chr.name+' ses kaydediyor…':chr.name+' yazıyor…'):chr.name+' okuyor…');else typing(false)}
 $('c-conn').addEventListener('click',()=>chr&&connect(chr.id));
 
 /* ---------- sohbet ---------- */
