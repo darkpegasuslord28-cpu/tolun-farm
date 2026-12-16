@@ -33,7 +33,7 @@ export default {
       if (path.includes("..") || !PATH_OK.test(path)) return out(JSON.stringify({ message: "yol izinli değil" }), 403, { "Content-Type": "application/json" });
       if (!["GET", "PUT", "DELETE"].includes(method)) return out("", 405);
       target = `https://api.github.com/repos/${DATA}/contents/${path.split("/").map(encodeURIComponent).join("/")}?ref=main&t=${Date.now()}`;
-      if (method !== "GET") body = await req.text();
+      if (method !== "GET") body = req.body;   // akış olarak geçir: büyük dosyada işlemci süresi harcanmaz
     } else if (p === "r/repo" && method === "GET") {
       target = `https://api.github.com/repos/${DATA}`;
     } else if (p === "r/workflow" && method === "GET") {
@@ -51,7 +51,7 @@ export default {
     } else return out(JSON.stringify({ message: "bulunamadı" }), 404, { "Content-Type": "application/json" });
 
     const r = await fetch(target, {
-      method, body,
+      method, body, ...(body && typeof body !== "string" ? { duplex: "half" } : {}),
       headers: {
         "Authorization": "Bearer " + env.GH_TOKEN, "User-Agent": "yanki-relay", "X-GitHub-Api-Version": "2022-11-28",
         "Accept": req.headers.get("Accept") === "application/vnd.github.raw+json" ? "application/vnd.github.raw+json" : "application/vnd.github+json",
@@ -76,12 +76,15 @@ async function chatReply(body, env, DATA) {
   const cid = String(body.char || ""); if (!/^[a-z0-9]{4,40}$/.test(cid)) return { error: "karakter" };
   const text = String(body.text || "").slice(0, 1500);
   const hist = (Array.isArray(body.history) ? body.history : []).slice(-16).filter(h => h && h.t).map(h => ({ role: h.r === "u" ? "user" : "assistant", content: String(h.t).slice(0, 800) }));
-  const [pj, mj, bj] = await Promise.all([ghRaw(env, DATA, `chars/${cid}/persona.json`), ghRaw(env, DATA, `chars/${cid}/meta.json`), ghRaw(env, DATA, `chars/${cid}/bank.json`)]);
-  const P = JSON.parse(pj || "{}"), M = JSON.parse(mj || "{}"), BANK = JSON.parse(bj || "[]"); const NAME = M.name || "Karakter";
+  const [pj, mj, bj, wj] = await Promise.all([ghRaw(env, DATA, `chars/${cid}/persona.json`), ghRaw(env, DATA, `chars/${cid}/meta.json`), ghRaw(env, DATA, `chars/${cid}/bank.json`), ghRaw(env, DATA, `chars/${cid}/wa_ornek.json`)]);
+  const P = JSON.parse(pj || "{}"), M = JSON.parse(mj || "{}"), W = JSON.parse(wj || "{}"); const NAME = M.name || "Karakter";
+  const BANK = JSON.parse(bj || "[]").slice(-600).concat((W.pairs || []).map(x => ({ q: x.q, a: x.a, wa: 1 })));
   const sents = (P.samples || []).flatMap(s => String(s.text || "").split(/(?<=[.!?…])\s+/)).filter(x => norm(x).length >= 3);
   const BAN = new Set(); for (const x of sents) { const w = norm(x); for (let i = 0; i + 4 <= w.length; i++) BAN.add(w.slice(i, i + 4).join(" ")); }
   const copies = t => { const w = norm(t); for (let i = 0; i + 4 <= w.length; i++) if (BAN.has(w.slice(i, i + 4).join(" "))) return true; return false; };
-  const kart = String(P.kart || "Samimi, doğal konuşan biri.").split("\n").filter(l => !copies(l)).join("\n").slice(0, 7000);
+  const kart = P.kart ? String(P.kart).split("\n").filter(l => !copies(l)).join("\n").slice(0, 7000)
+    : `(Kişilik kartı henüz çıkarılmadı. ${NAME}'ı aşağıdaki GERÇEK mesajlarından ve notlardan tanı: kelime seçimi, yazım tarzı (küçük harf, kısaltma, harf uzatma, emoji), mizah, tepki biçimi.)`;
+  const real = (W.lines || []).slice(-120).sort(() => Math.random() - 0.5).slice(0, 45);
   const qt = new Set(toks(text));
   const ex = BANK.map(x => ({ x, s: toks(x.q).filter(w => qt.has(w)).length + 0.5 * toks(x.a).filter(w => qt.has(w)).length })).sort((a, b) => b.s - a.s).slice(0, 5).map(o => o.x)
     .concat(BANK.sort(() => Math.random() - 0.5).slice(0, 3));
@@ -90,7 +93,8 @@ async function chatReply(body, env, DATA) {
 KİŞİLİK KARTIN:
 ${kart}
 ${M.extra ? "\nNOTLAR:\n" + String(M.extra).slice(0, 2500) : ""}
-${ex.length ? "\nTARZ ÖRNEKLERİ (sadece üslup; aynen kopyalama):\n" + ex.map(e => "Arkadaş: " + e.q + "\n" + NAME + ": " + e.a).join("\n\n") : ""}
+${real.length ? "\n" + NAME + "'IN GERÇEK WHATSAPP MESAJLARINDAN ÖRNEKLER (yazım tarzını, kelimelerini, kısaltmalarını AYNEN bu şekilde kullan; ama cümleleri kopyalama, yeni şeyler yaz):\n" + real.map(x => "- " + String(x).slice(0, 200)).join("\n") : ""}
+${ex.length ? "\nTARZ ÖRNEKLERİ (sadece üslup; aynen kopyalama):\n" + ex.map(e => "Karşıdaki: " + e.q + "\n" + NAME + ": " + e.a).join("\n\n") : ""}
 
 YASAK CÜMLELER (ses kayıtlarından; içeriklerini, deyimlerini ve kalıplarını ASLA kullanma):
 ${sents.slice(0, 30).map(x => "- " + x).join("\n")}

@@ -136,7 +136,7 @@ a{color:var(--gold)}
     <div class="card">
       <h3>3 · Konuşma tarzı (WhatsApp)</h3>
       <p class="hint">WhatsApp → sohbet → ⋮ → Diğer → Sohbeti dışa aktar → <b>Medya olmadan</b>. Gelen .txt dosyasını yükle. Karakter o kişinin yazış tarzını, kelimelerini, esprilerini buradan öğrenir.</p>
-      <label class="drop" style="margin-top:12px"><input type="file" id="n-wa" accept=".txt,text/plain,.zip"><span id="n-wa-l">💬 Sohbet dökümü (.txt) seç</span></label>
+      <label class="drop" style="margin-top:12px"><input type="file" id="n-wa" accept=".txt,text/plain,.zip,application/zip"><span id="n-wa-l">💬 Sohbet dökümü (.txt ya da .zip) seç</span></label>
       <div id="n-wa-who" style="display:none">
         <label class="f" for="n-wa-sel">Bu sohbette karakter hangisi?</label>
         <select id="n-wa-sel"></select>
@@ -414,8 +414,15 @@ function renderAudio(){$('n-audio-list').innerHTML=nAudio.map((a,i)=>'<div class
   $('n-audio-list').querySelectorAll('[data-x]').forEach(b=>b.addEventListener('click',()=>{nAudio.splice(+b.dataset.x,1);renderAudio()}))}
 $('n-audio').addEventListener('change',e=>{addAudio(e.target.files);e.target.value=''});
 document.querySelectorAll('.drop').forEach(d=>{d.addEventListener('dragover',e=>e.preventDefault());d.addEventListener('drop',e=>{e.preventDefault();const inp=d.querySelector('input');if(inp.id==='n-audio')addAudio(e.dataTransfer.files);else if(inp.id==='n-wa')loadWA(e.dataTransfer.files[0])})});
-async function loadWA(f){if(!f)return;if(/\.zip$/i.test(f.name)){toast('Zip yerine içindeki .txt dosyasını seç (Medya olmadan aktar).');return}
-  const t=await f.text();const msgs=parseWA(t);if(msgs.length<5){toast('Bu dosyada WhatsApp mesajı bulunamadı.');return}
+function waPairs(msgs,me){const pairs=[];let q=[],a=[];const flush=()=>{if(a.length)pairs.push({q:q.join('\n').slice(-300),a:a.join('\n').slice(0,400)});q=[];a=[]};
+  for(const m of msgs){if(m.who===me)a.push(m.t);else{if(a.length)flush();q.push(m.t);if(q.length>3)q.shift()}}flush();return pairs}
+async function uploadWA(id,raw,who){   // ham döküm (son ~600 KB) + hızlı sohbet için küçük özet (karakterin gerçek mesajları ve örnek konuşmalar)
+  const txt=raw.slice(-600000);await rput('chars/'+id+'/wa.txt',txt);
+  const ms=parseWA(txt),mine=ms.filter(m=>m.who===who).map(m=>m.t).filter(t=>t.length>1&&t.length<220);
+  await rput('chars/'+id+'/wa_ornek.json',JSON.stringify({who,lines:mine.slice(-300),pairs:waPairs(ms,who).slice(-400)}))}
+async function waFromFile(f){if(/\.zip$/i.test(f.name)){if(!window.JSZip)await new Promise((res,rej)=>{const sc=document.createElement('script');sc.src='https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js';sc.onload=res;sc.onerror=rej;document.head.appendChild(sc)});
+  const z=await JSZip.loadAsync(f);const e=Object.values(z.files).find(x=>/\.txt$/i.test(x.name)&&!x.dir);if(!e)throw new Error('Zip içinde .txt yok');return await e.async('string')}return await f.text()}
+async function loadWA(f){if(!f)return;let t;try{t=await waFromFile(f)}catch(e){return toast('Döküm okunamadı: '+e.message)}const msgs=parseWA(t);if(msgs.length<5){toast('Bu dosyada WhatsApp mesajı bulunamadı.');return}
   const cnt={};msgs.forEach(m=>cnt[m.who]=(cnt[m.who]||0)+1);const who=Object.entries(cnt).sort((a,b)=>b[1]-a[1]);
   nWA={raw:t,cnt};$('n-wa-l').textContent='✓ '+msgs.length+' mesaj okundu';const nm=$('n-name').value.trim().toLocaleLowerCase('tr');
   $('n-wa-sel').innerHTML=who.map(([w,c])=>'<option value="'+esc(w)+'"'+(nm&&w.toLocaleLowerCase('tr').includes(nm)?' selected':'')+'>'+esc(w)+' · '+c+' mesaj</option>').join('');
@@ -430,16 +437,16 @@ $('n-go').addEventListener('click',async()=>{
   const btn=$('n-go');btn.disabled=true;$('n-prog').innerHTML='';
   const id=uid();const c={id,name,rel,photo:nPhoto,created:Date.now(),samples:[],usage:{},hasNotes:!!extra};
   try{
+    const meta={name,rel,extra,created:c.created};if(nWA){meta.waName=$('n-wa-sel').value;c.waCount=nWA.cnt[meta.waName]||0;meta.waCount=c.waCount}
+    await rput('chars/'+id+'/meta.json',JSON.stringify(meta,null,1),true);await put('chars',c);   // önce kimlik: yarıda kalsa bile karakter kaybolmaz
     const s1=step(null,'Ses kayıtları gizli depoya yükleniyor (0/'+nAudio.length+')…');
     for(let i=0;i<nAudio.length;i++){const a=nAudio[i];const ext=((a.name.match(/\.([a-z0-9]{2,5})$/i)||[])[1]||'m4a').toLowerCase();const fn='s'+i+'_'+a.mood+'.'+ext;
       await rput('chars/'+id+'/samples/'+fn,a.blob,true);await put('blobs',a.blob,id+'_s'+i);c.samples.push({name:fn,orig:a.name,mood:a.mood,key:id+'_s'+i});s1.textContent='Ses kayıtları gizli depoya yükleniyor ('+(i+1)+'/'+nAudio.length+')…'}
     step(s1,nAudio.length+' ses kaydı yüklendi','ok');
-    const meta={name,rel,extra,created:c.created};
-    if(nWA){meta.waName=$('n-wa-sel').value;c.waCount=nWA.cnt[meta.waName]||0;meta.waCount=c.waCount;await rput('chars/'+id+'/wa.txt',nWA.raw.slice(-2000000),true);step(null,'WhatsApp dökümü yüklendi ('+c.waCount+' mesajı)','ok')}
-    await rput('chars/'+id+'/meta.json',JSON.stringify(meta,null,1),true);
+    if(nWA){const sw=step(null,'WhatsApp dökümü yükleniyor…');await uploadWA(id,nWA.raw,meta.waName);step(sw,'WhatsApp dökümü yüklendi ('+c.waCount+' mesajı)','ok')}
     await put('chars',c);
     step(null,name+' kaydedildi. İlk bağlantıda sesi ve kişiliği hazırlanacak.','ok');
-    nAudio=[];nWA=null;nPhoto='';['n-name','n-rel','n-extra'].forEach(i=>$(i).value='');$('n-consent').checked=false;renderAudio();$('n-wa-who').style.display='none';$('n-wa-l').textContent='💬 Sohbet dökümü (.txt) seç';$('n-photo-l').textContent='Fotoğraf seç';
+    nAudio=[];nWA=null;nPhoto='';['n-name','n-rel','n-extra'].forEach(i=>$(i).value='');$('n-consent').checked=false;renderAudio();$('n-wa-who').style.display='none';$('n-wa-l').textContent='💬 Sohbet dökümü (.txt ya da .zip) seç';$('n-photo-l').textContent='Fotoğraf seç';
     await sleep(600);await openChat(id);connect(id);
   }catch(e){step(null,'Hata: '+e.message,'err')}finally{btn.disabled=false}});
 
@@ -621,8 +628,8 @@ async function addData(c,card){const st=card.querySelector('.ad-st'),btn=card.qu
   if(!af.length&&!wf&&!note)return toast('Eklemek için kayıt, döküm ya da not seç.');btn.disabled=true;
   try{const meta=(await rjson('chars/'+c.id+'/meta.json'))||{name:c.name};let i=(c.samples||[]).reduce((m,s)=>Math.max(m,+((s.name.match(/^s(\d+)/)||[])[1]||-1)),-1)+1;c.samples=c.samples||[];
     for(const f of af){const mood=moodFromName(f.name),ext=((f.name.match(/\.([a-z0-9]{2,5})$/i)||[])[1]||'m4a').toLowerCase(),fn='s'+i+'_'+mood+'.'+ext;st.textContent='Yükleniyor: '+f.name;await rput('chars/'+c.id+'/samples/'+fn,f,true);await put('blobs',f,c.id+'_s'+i);c.samples.push({name:fn,orig:f.name,mood,key:c.id+'_s'+i});i++}
-    if(wf){const t=await wf.text(),ms=parseWA(t);if(ms.length<5)throw new Error('Dökümde WhatsApp mesajı bulunamadı');const who=card.querySelector('.ad-ws').value||meta.waName;
-      const old=await rget('chars/'+c.id+'/wa.txt');const merged=((old?await old.text()+'\n':'')+t).slice(-2000000);st.textContent='Döküm yükleniyor…';await rput('chars/'+c.id+'/wa.txt',merged);meta.waName=who;c.waCount=parseWA(merged).filter(m=>m.who===who).length;meta.waCount=c.waCount}
+    if(wf){const t=await waFromFile(wf),ms=parseWA(t);if(ms.length<5)throw new Error('Dökümde WhatsApp mesajı bulunamadı');const who=card.querySelector('.ad-ws').value||meta.waName;
+      const old=await rget('chars/'+c.id+'/wa.txt');const merged=((old?await old.text()+'\n':'')+t).slice(-600000);st.textContent='Döküm yükleniyor…';await uploadWA(c.id,merged,who);meta.waName=who;c.waCount=parseWA(merged).filter(m=>m.who===who).length;meta.waCount=c.waCount}
     if(note){meta.extra=((meta.extra?meta.extra+'\n':'')+note).slice(-6000);c.hasNotes=true}
     await rput('chars/'+c.id+'/meta.json',JSON.stringify(meta,null,1));
     const P=(await rjson('chars/'+c.id+'/persona.json'))||{};if(P.kart){delete P.kart;await rput('chars/'+c.id+'/persona.json',JSON.stringify(P,null,1))}
@@ -637,7 +644,7 @@ async function renderData(){
     '<div class="gauge"><div class="gl"><span>Gerçeklik</span><b>'+realism(c).score+'%</b></div><div class="gb"><i style="width:'+realism(c).score+'%"></i></div><ul class="gh">'+realism(c).tips.map(t=>'<li>'+esc(t)+'</li>').join('')+'</ul></div>'+
     '<details class="dadd"><summary>Veri ekle / karakteri güçlendir</summary>'+
       '<label class="f">Yeni ses kayıtları (isteğe bağlı)</label><label class="drop" style="padding:14px"><input type="file" class="ad-a" accept="audio/*,.m4a,.mp3,.wav,.ogg,.opus" multiple><span class="ad-al">🎙 Kayıt seç</span></label>'+
-      '<label class="f">WhatsApp dökümü (.txt, isteğe bağlı)</label><label class="drop" style="padding:14px"><input type="file" class="ad-w" accept=".txt,text/plain"><span class="ad-wl">💬 Döküm seç</span></label><select class="ad-ws" style="display:none;margin-top:8px"></select>'+
+      '<label class="f">WhatsApp dökümü (.txt, isteğe bağlı)</label><label class="drop" style="padding:14px"><input type="file" class="ad-w" accept=".txt,text/plain,.zip,application/zip"><span class="ad-wl">💬 Döküm seç</span></label><select class="ad-ws" style="display:none;margin-top:8px"></select>'+
       '<label class="f">Ek notlar (isteğe bağlı)</label><textarea class="ad-n" style="min-height:80px" placeholder="Örn. sinirlenince kısa konuşur, kahve bağımlısı, \'kanka\' der…"></textarea>'+
       '<div class="acts"><button class="btn" data-add>Kaydet ve güncelle</button></div><p class="hint ad-st"></p></details>'+
     '<details class="ds"><summary>Ses örnekleri</summary><div class="sl"></div></details>'+
@@ -652,7 +659,7 @@ async function renderData(){
     card.querySelector('.dp').addEventListener('toggle',async e=>{if(!e.target.open)return;const p=await lp();card.querySelector('.pp').value=p.kart||'';if(p.ozet)card.querySelector('.pz').textContent=p.ozet});
     card.querySelector('[data-save]').addEventListener('click',async()=>{try{await savePersona(c,card.querySelector('.pp').value);P=null;toast('Kaydedildi.')}catch(err){toast(err.message)}});
     card.querySelector('.ad-a').addEventListener('change',e=>{card.querySelector('.ad-al').textContent=e.target.files.length?'✓ '+e.target.files.length+' kayıt seçildi':'🎙 Kayıt seç'});
-    card.querySelector('.ad-w').addEventListener('change',async e=>{const f=e.target.files[0];if(!f)return;const ms=parseWA(await f.text());const cnt={};ms.forEach(m=>cnt[m.who]=(cnt[m.who]||0)+1);const who=Object.entries(cnt).sort((a,b)=>b[1]-a[1]);
+    card.querySelector('.ad-w').addEventListener('change',async e=>{const f=e.target.files[0];if(!f)return;let ms=[];try{ms=parseWA(await waFromFile(f))}catch(err){return toast(err.message)}const cnt={};ms.forEach(m=>cnt[m.who]=(cnt[m.who]||0)+1);const who=Object.entries(cnt).sort((a,b)=>b[1]-a[1]);
       card.querySelector('.ad-wl').textContent='✓ '+ms.length+' mesaj';const sel=card.querySelector('.ad-ws');sel.style.display=who.length?'block':'none';
       sel.innerHTML=who.map(([w,n])=>'<option value="'+esc(w)+'"'+(w.toLocaleLowerCase('tr').includes(c.name.toLocaleLowerCase('tr'))?' selected':'')+'>Karakter: '+esc(w)+' · '+n+' mesaj</option>').join('')});
     card.querySelector('[data-add]').addEventListener('click',()=>addData(c,card));
