@@ -517,12 +517,18 @@ async function poll(){
         const fresh=await get('chars',c.id);fresh.pending=(fresh.pending||[]).filter(x=>x!==mid);
         if(r.error){toast(c.name+': cevap üretilemedi ('+String(r.error).slice(0,80)+')');await put('chars',fresh);if(chr&&chr.id===c.id)chr=fresh;continue}
         if(r.heard){const um=(await msgsOf(c.id)).find(m=>m.id===mid);if(um&&um.audio&&!um.text){um.text=r.heard;await put('msgs',um);const el=document.querySelector('.m[data-id="'+mid+'"]');if(el&&!el.querySelector('.sub')){const sub=document.createElement('div');sub.className='sub';sub.textContent=r.heard;el.insertBefore(sub,el.querySelector('.tm'))}}}
-        const ab=await rget('sessions/'+c.id+'/outbox/'+r.audio);if(!ab){continue}
-        const blob=new Blob([ab],{type:'audio/mpeg'});const am={id:mid+'r',charId:c.id,role:'assistant',ts:Date.now(),text:r.text||'',mood:r.mood,audio:mid+'r_a'};
-        await put('blobs',blob,am.audio);const pk=await peaks(blob);am.peaks=pk.p;am.dur=pk.dur||r.dur;await put('msgs',am);
-        fresh.last=am.ts;fresh.lastText='🎙 Sesli mesaj ('+fmtDur(am.dur)+')';await put('chars',fresh);
-        rdel('sessions/'+c.id+'/outbox/'+mid+'.json');rdel('sessions/'+c.id+'/outbox/'+r.audio);
-        if(chr&&chr.id===c.id){chr=fresh;const e2=await addMsg(am);paintStatus();if(S.auto&&e2._play)e2._play()}else toast(c.name+' sana sesli mesaj gönderdi 🎙')}}
+        const parts=Array.isArray(r.parts)&&r.parts.length?r.parts:[{type:'ses',text:r.text||'',audio:r.audio,dur:r.dur}];
+        const blobs=[];let okAll=true;
+        for(const p of parts){if(p.type==='ses'&&p.audio){const ab=await rget('sessions/'+c.id+'/outbox/'+p.audio);if(!ab){okAll=false;break}blobs.push(new Blob([ab],{type:'audio/mpeg'}))}else blobs.push(null)}
+        if(!okAll)continue;
+        const ams=[];let ts=Date.now();
+        for(let i=0;i<parts.length;i++){const p=parts[i];const am={id:mid+'r'+(i||''),charId:c.id,role:'assistant',ts:ts+i,text:p.text||'',mood:r.mood};
+          if(blobs[i]){am.audio=am.id+'_a';await put('blobs',blobs[i],am.audio);const pk=await peaks(blobs[i]);am.peaks=pk.p;am.dur=pk.dur||p.dur}
+          await put('msgs',am);ams.push(am)}
+        const lastA=ams[ams.length-1];fresh.last=lastA.ts;fresh.lastText=lastA.audio?'🎙 Sesli mesaj ('+fmtDur(lastA.dur)+')':lastA.text.slice(0,60);await put('chars',fresh);
+        rdel('sessions/'+c.id+'/outbox/'+mid+'.json');for(const p of parts)if(p.audio)rdel('sessions/'+c.id+'/outbox/'+p.audio);
+        if(chr&&chr.id===c.id){chr=fresh;let first=null;for(let i=0;i<ams.length;i++){if(i)await sleep(900);const e2=await addMsg(ams[i]);if(!first&&e2._play)first=e2}paintStatus();if(S.auto&&first)first._play()}
+        else toast(c.name+' sana mesaj gönderdi')}}
   }catch(e){if(e.status===401)toast('GitHub anahtarı geçersiz.')}
   finally{polling=false}}
 setInterval(()=>{if(!document.hidden)poll()},3500);

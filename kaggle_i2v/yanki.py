@@ -192,7 +192,10 @@ try:
             if ab: PAIRS.append({"q": "\n".join(qb)[-400:], "a": "\n".join(ab)[:500]}); qb, ab = [], []
             qb.append(t); qb = qb[-4:]
     if ab: PAIRS.append({"q": "\n".join(qb)[-400:], "a": "\n".join(ab)[:500]})
-    log("WhatsApp:", len(msgs), "mesaj,", len(mine), "karakterin,", len(PAIRS), "çift")
+    try:
+        BANK = json.loads(get(f"chars/{CID}/bank.json") or b"[]"); PAIRS += [{"q": x["q"], "a": x["a"]} for x in BANK if x.get("q") and x.get("a")]
+    except Exception as e: BANK = []; log("banka okunamadı", repr(e)[:80])
+    log("WhatsApp:", len(msgs), "mesaj,", len(mine), "karakterin,", len(PAIRS), "çift (banka", len(BANK), ")")
 
     if not P.get("kart"):
         status("kuruluyor", msg="Kişilik çıkarılıyor")
@@ -218,9 +221,9 @@ try:
     def speak(text, mood, out_mp3):
         r = ref_for(mood); best = None
         clean = re.sub(r"\[[^\]]{1,24}\]", "", text); clean = re.sub(r"[^\w\sçğıöşüÇĞİÖŞÜ.,!?'’…-]", "", clean).strip() or "Hı hı."
-        TAKES = 1 if CPU else J.get("takes", 2)
+        TAKES = 1 if CPU else J.get("takes", 3)
         for k in range(TAKES):
-            kw = dict(text=clean, cfg_value=J.get("cfg", 2.0), inference_timesteps=J.get("steps", 8 if CPU else 10))
+            kw = dict(text=clean, cfg_value=J.get("cfg", 1.8), inference_timesteps=J.get("steps", 8 if CPU else 10))
             ANY = "kwargs" in GSIG   # VoxCPM2.generate(*args, **kwargs): adlar imzada görünmüyor → ikisini de ver
             if (ANY or ("prompt_wav_path" in GSIG and "prompt_text" in GSIG)) and r["text"]: kw.update(prompt_wav_path=r["file"], prompt_text=r["text"])
             if ANY or "reference_wav_path" in GSIG: kw["reference_wav_path"] = r["file"]
@@ -238,7 +241,14 @@ try:
             if VE and r.get("emb") is not None:
                 try: sim = float(np.dot(VE.embed_utterance(preprocess_wav(fn)), r["emb"]))
                 except Exception: pass
-            sc = er - 0.6 * sim
+            ex = 0.0
+            if TAKES > 1:
+                try:   # ifade gücü: perde + enerji değişkenliği (düz, robotik okumayı cezalandır)
+                    import librosa; y16 = librosa.resample(np.asarray(w, dtype=np.float32), orig_sr=SR, target_sr=16000)
+                    f0, _, _ = librosa.pyin(y16, fmin=70, fmax=500, sr=16000); f0 = f0[~np.isnan(f0)]; rms = librosa.feature.rms(y=y16)[0]
+                    ex = (np.std(np.log(f0)) if len(f0) > 10 else 0) * 4 + np.std(rms) / (np.mean(rms) + 1e-6) * 0.5
+                except Exception: pass
+            sc = er - 0.6 * sim - 0.05 * min(1.5, ex)
             if best is None or sc < best[0]: best = (sc, fn, round(len(w) / SR, 2), round(er, 3), round(sim, 3))
             if er < 0.05 and sim > 0.85: break
         subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", best[1], "-af", "loudnorm=I=-16:TP=-1.5", "-c:a", "libmp3lame", "-b:a", "96k", out_mp3], check=False)
@@ -253,19 +263,39 @@ try:
         top = [p for s, p in sorted(sc, key=lambda x: -x[0]) if s > 0][: k - 3]
         rest = [p for p in PAIRS if p not in top]; random.shuffle(rest)
         return top + rest[: k - len(top)]
+    # kayıtlardaki cümleler yalnız SES RENGİ için: içerikleri yasak (5'li kelime dizisi bile kopyalanmasın)
+    SAMPLE_SENT = [x.strip() for s_ in samples for x in re.split(r"(?<=[.!?…])\s+", s_["text"]) if len(norm(x)) >= 3]
+    BAN = {tuple(w[i:i + 5]) for x in SAMPLE_SENT for w in [norm(x)] for i in range(max(0, len(w) - 4))}
+    def copies(t): w = norm(t); return any(tuple(w[i:i + 5]) in BAN for i in range(max(0, len(w) - 4)))
     def system_prompt(ex):
-        return (f"Sen {NAME}'sın" + (f" ({meta['rel']})" if meta.get("rel") else "") + ". Karşındaki kişiyle WhatsApp'ta SESLİ MESAJLA konuşuyorsun. "
-                f"Gerçek bir insan gibi, tamamen {NAME}'ın ağzından konuş.\n\nKİŞİLİK KARTIN:\n{P['kart']}\n\n" +
-                (("GERÇEK KONUŞMALARINDAN ÖRNEKLER (tarzını buradan al, aynen kopyalama):\n" + "\n\n".join(
+        return (f"Sen {NAME}'sın" + (f" ({meta['rel']})" if meta.get("rel") else "") + ". Karşındaki kişiyle WhatsApp'ta mesajlaşıyorsun; çoğu zaman SESLİ mesaj, bazen yazı. "
+                f"Gerçek, canlı bir insan gibi, tamamen {NAME}'ın kafasıyla ve ağzıyla konuş.\n\nKİŞİLİK KARTIN:\n" + "\n".join(l for l in P["kart"].splitlines() if not copies(l)) + "\n\n" +
+                (("TARZ ÖRNEKLERİ (sadece üslup için; aynen kopyalama):\n" + "\n\n".join(
                     "Karşıdaki: " + p["q"].replace("\n", " / ") + f"\n{NAME}: " + p["a"].replace("\n", " / ") for p in ex) + "\n\n") if ex else "") +
-                "KURALLAR:\n- Konuşma dili, doğal; emoji yazma (seslendirilecek). Kişiliğine uygunsa \"yaa\", \"hıı\", \"ay\" gibi doğal sesler kullan.\n"
-                "- Çoğu zaman 1-3 cümle, gerekirse en fazla 5 cümle.\n"
-                "- Karşındakinin söylediğine DOĞRUDAN cevap ver; konuyu sen de ilerlet (soru sor, kendinden bir şey anlat).\n"
-                "- Kartındaki kalıp sözler baharat gibidir: bir cevapta en fazla BİR tane, çoğu cevapta hiç. Ses kayıtlarındaki cümleleri aynen tekrar etme.\n"
-                "- Her cevaba FARKLI bir açılışla başla; önceki cevaplarının ilk kelimelerini tekrar etme. Şaşkınlık kalıbını sadece gerçekten şaşırtıcı bir şey duyunca kullan.\n"
+                "YASAK CÜMLELER (ses kayıtlarından; sadece sesin için kullanıldılar, içeriklerini ASLA tekrar etme, benzerini bile kurma):\n" +
+                "\n".join("- " + x for x in SAMPLE_SENT[:30]) + "\n\n"
+                "NASIL KONUŞURSUN:\n"
+                "- Konuşur gibi yaz: doğal duraklamalar için virgül ve üç nokta, kısa-uzun karışık cümleler, yer yer \"hmm\", \"yani\", \"şey\", \"of\", \"haa\", yarım kalıp toparlanan cümleler. Emoji yazma.\n"
+                "- Her seferinde YENİ cümleler kur; kalıp sözleri nadiren ve değiştirerek kullan. Önceki cevaplarının açılışını tekrar etme.\n"
+                "- Sadece soruya cevap verip susma: tepki ver, kendi fikrini söyle, gerekirse itiraz et, bazen konuyu kendi ilgi alanına çek, kısa bir anı/gözlem anlat, merak ettiğini sor.\n"
+                "- Mantıksız bir şeye sırf karşındaki istiyor diye katılma; bilmediğini biliyormuş gibi yapma.\n"
+                "- Mesaj türü: duyguyu, tonu taşıyan şeyleri \"ses\" ile; çok kısa tepkileri, link/isim/liste gibi şeyleri ya da araya laf atmayı \"yazi\" ile gönder. Çoğu cevap tek mesajdır; ara sıra (her 3-4 cevapta bir) ikinci kısa bir mesaj ekle (\"bu arada…\", ani bir düşünce, konu değişimi).\n"
+                "- Sesli mesaj 1-4 cümle; yazı mesajı kısa, WhatsApp gibi (küçük harf, kısaltma serbest).\n"
                 f"- Rolünden çıkma, kendini yapay zeka diye tanıtma. Zararlı, yasa dışı ya da müstehcen bir şey istenirse {NAME} gibi geçiştir.\n"
-                "- Sayıları okunduğu gibi yaz (\"saat beş\").\n"
-                'Sadece JSON döndür: {"metin":"söyleyeceğin","duygu":"gunluk|saskin|gergin|simarik|kapanis|mutlu|uzgun|sinirli"}')
+                "- Sesli mesajda sayıları okunduğu gibi yaz (\"saat beş\").\n"
+                'Sadece JSON döndür: {"mesajlar":[{"tur":"ses|yazi","metin":"..."}],"duygu":"gunluk|saskin|gergin|simarik|kapanis|mutlu|uzgun|sinirli"}')
+    def parse_reply(out):
+        ms = [x for x in (out.get("mesajlar") or []) if isinstance(x, dict) and (x.get("metin") or "").strip()]
+        if not ms and out.get("metin"): ms = [{"tur": "ses", "metin": out["metin"]}]
+        ms = [{"tur": "yazi" if x.get("tur") == "yazi" else "ses", "metin": x["metin"].strip()} for x in ms][:2]
+        if ms and not any(x["tur"] == "ses" for x in ms) and random.random() < 0.6: ms[0]["tur"] = "ses"
+        if CPU:   # yedek sunucuda tek sesli parça (her ses dakikalar sürüyor)
+            seen = False
+            for x in ms:
+                if x["tur"] == "ses":
+                    if seen: x["tur"] = "yazi"
+                    seen = True
+        return ms, (out.get("duygu") if out.get("duygu") in MOODS else "gunluk")
 
     # ---------- sohbet döngüsü ----------
     status("hazir", msg=f"{NAME} çevrimiçi", ozet=P.get("ozet", "")); beat_lock(); dbg()
@@ -290,20 +320,27 @@ try:
                 try: P["kart"] = json.loads(get(f"chars/{CID}/persona.json") or b"{}").get("kart") or P["kart"]   # düzenlenen kart anında geçerli
                 except Exception: pass
                 hist = [{"role": "user" if h.get("r") == "u" else "assistant", "content": h.get("t", "")} for h in (m.get("history") or [])[-20:] if h.get("t")]
-                out = as_json(chat([{"role": "system", "content": system_prompt(retrieve(heard))}] + hist + [{"role": "user", "content": heard}]))
-                say = (out.get("metin") or "").strip(); mood = out.get("duygu") if out.get("duygu") in MOODS else "gunluk"
+                SYS = system_prompt(retrieve(heard))
+                parts, mood = parse_reply(as_json(chat([{"role": "system", "content": SYS}] + hist + [{"role": "user", "content": heard}])))
                 prev = [h["content"] for h in hist if h["role"] == "assistant"][-4:]
                 head = lambda x: " ".join(norm(x)[:4])
-                for _ in range(2):   # aynı açılış / aynı cümle tekrarına izin verme
-                    if not say or not any(head(say) == head(p_) or say[:40] == p_[:40] for p_ in prev): break
-                    log("tekrar yakalandı, yeniden yazılıyor")
-                    out = as_json(chat([{"role": "system", "content": system_prompt(retrieve(heard))}] + hist + [{"role": "user", "content": heard + "\n\n(Not: önceki cevaplarından tamamen farklı bir açılışla ve farklı kelimelerle cevap ver.)"}], temp=1.0))
-                    say = (out.get("metin") or say).strip(); mood = out.get("duygu") if out.get("duygu") in MOODS else mood
-                if not say: say = chat([{"role": "system", "content": system_prompt([])}] + hist + [{"role": "user", "content": heard + "\n(Sadece söyleyeceğin cümleleri yaz.)"}], max_new=120)
-                info = speak(say, mood, f"{W}/{mid}.mp3")
-                put(f"{OUT}/{mid}.mp3", open(f"{W}/{mid}.mp3", "rb").read(), "yanki: cevap sesi")
-                put(f"{OUT}/{mid}.json", json.dumps({"id": mid, "heard": heard, "text": say, "mood": mood, "audio": f"{mid}.mp3", "sec": round(time.time() - t, 1), **info}, ensure_ascii=False), "yanki: cevap")
-                log("cevap", mid, round(time.time() - t, 1), "sn", info, say[:60])
+                for _ in range(2):   # aynı açılış, aynı cümle ya da ses kaydından kopya → yeniden yaz
+                    bad = (not parts) or any(copies(x["metin"]) for x in parts) or any(head(parts[0]["metin"]) == head(p_) or parts[0]["metin"][:40] == p_[:40] for p_ in prev)
+                    if not bad: break
+                    log("tekrar/kopya yakalandı, yeniden yazılıyor")
+                    p2, m2 = parse_reply(as_json(chat([{"role": "system", "content": SYS}] + hist + [{"role": "user", "content": heard + "\n\n(Not: tamamen yeni cümlelerle, önceki cevaplarından ve ses kayıtlarındaki cümlelerden farklı bir şekilde cevap ver.)"}], temp=1.0)))
+                    if p2: parts, mood = p2, m2
+                if not parts: parts = [{"tur": "ses", "metin": chat([{"role": "system", "content": SYS}] + hist + [{"role": "user", "content": heard + "\n(Sadece söyleyeceğin cümleleri yaz.)"}], max_new=120)}]
+                outp, info = [], {}
+                for i, x in enumerate(parts):
+                    if x["tur"] == "ses":
+                        fn = f"{mid}_{i}.mp3"; info = speak(x["metin"], mood, f"{W}/{fn}")
+                        put(f"{OUT}/{fn}", open(f"{W}/{fn}", "rb").read(), "yanki: cevap sesi")
+                        outp.append({"type": "ses", "text": x["metin"], "audio": fn, "dur": info.get("dur")})
+                    else: outp.append({"type": "yazi", "text": x["metin"]})
+                first_audio = next((o["audio"] for o in outp if o.get("audio")), None)
+                put(f"{OUT}/{mid}.json", json.dumps({"id": mid, "heard": heard, "parts": outp, "text": " ".join(o["text"] for o in outp), "mood": mood, "audio": first_audio, "sec": round(time.time() - t, 1), **info}, ensure_ascii=False), "yanki: cevap")
+                log("cevap", mid, round(time.time() - t, 1), "sn", [o["type"] for o in outp], info, outp[0]["text"][:60])
             except Exception as e:
                 log("mesaj hatası", mid, traceback.format_exc()[-600:])
                 put(f"{OUT}/{mid}.json", json.dumps({"id": mid, "error": repr(e)[:300]}, ensure_ascii=False), "yanki: hata")
