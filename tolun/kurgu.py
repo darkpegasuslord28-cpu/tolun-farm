@@ -12,7 +12,7 @@ def esc(t):   # drawtext metni dosyadan okunur; burada yalnız sarma
     return t
 
 def tf(n, t, w=30):
-    p = f'{TMP}/{n}.txt'; open(p, 'w').write('\n'.join(textwrap.wrap(t, w)) if w else t); return p
+    p = f'{TMP}/{n}.txt'; open(p, 'w').write(t.replace('\n', ' ').strip()); return p
 
 def audio_env(path, st, L):
     raw = subprocess.run(['ffmpeg', '-nostdin', '-v', 'error', '-ss', str(st), '-t', str(L), '-i', path, '-ac', '1', '-ar', '11025', '-f', 's16le', '-'], capture_output=True).stdout
@@ -141,15 +141,16 @@ def render(audio, imgs, depth_dir, meta, out, st, L, END, vertical, seed=7):
     TD = {'whip': 0.24, 'flash': 0.18, 'zoom': 0.3, 'glitch': 0.16, 'fade': 0.45 if vertical else 0.8}
     part = Particles(meta.get('particle', 'dust'), rnd); grade = Grade(); pulse_t = np.array(bts)
     title = meta['title_latin']; place = meta['country_en']
+    fsz = int(max(46, min(92, 960 / (0.56 * max(1, len(title))))))   # tek satır (runner ffmpeg'de satır sonu kutu çiziyor)
     if vertical:
-        dt = [f"drawtext=fontfile={FB}:textfile={tf('t1', title, 18)}:fontsize=92:line_spacing=10:fontcolor=white:x=(w-text_w)/2:y=300:box=1:boxcolor=black@0.4:boxborderw=24:enable='lt(t,2.2)'",
+        dt = [f"drawtext=fontfile={FB}:textfile={tf('t1', title, 0)}:fontsize={fsz}:fontcolor=white:x=(w-text_w)/2:y=300:box=1:boxcolor=black@0.4:boxborderw=24:enable='lt(t,2.2)'",
               f"drawtext=fontfile={FS}:textfile={tf('t2', place, 0)}:fontsize=46:fontcolor=0xF3E2B8:x=(w-text_w)/2:y=h-300:shadowcolor=black:shadowx=2:shadowy=2:enable='lt(t,{L:.2f})'",
               f"drawtext=fontfile={FB}:text='TOLUN':fontsize=34:fontcolor=white@0.8:x=w-text_w-40:y=60",
-              f"drawtext=fontfile={FB}:textfile={tf('t3', title, 18)}:fontsize=84:line_spacing=10:fontcolor=0xF3E2B8:x=(w-text_w)/2:y=700:shadowcolor=black:shadowx=4:shadowy=4:enable='gte(t,{L:.2f})'",
+              f"drawtext=fontfile={FB}:textfile={tf('t3', title, 0)}:fontsize={int(fsz*0.92)}:fontcolor=0xF3E2B8:x=(w-text_w)/2:y=700:shadowcolor=black:shadowx=4:shadowy=4:enable='gte(t,{L:.2f})'",
               f"drawtext=fontfile={FB}:text='Full song on YouTube':fontsize=58:fontcolor=0xC9A052:x=(w-text_w)/2:y=1000:box=1:boxcolor=black@0.5:boxborderw=18:enable='gte(t,{L:.2f})'",
               f"drawtext=fontfile={FS}:text='A new country every day':fontsize=40:fontcolor=0xE8DCC4:x=(w-text_w)/2:y=1160:enable='gte(t,{L:.2f})'"]
     else:
-        dt = [f"drawtext=fontfile={FB}:textfile={tf('t1', title, 34)}:fontsize=96:line_spacing=10:fontcolor=white:x=(w-text_w)/2:y=(h-text_h)/2-40:shadowcolor=black:shadowx=4:shadowy=4:alpha='if(lt(t,0.6),t/0.6,if(lt(t,4.5),1,max(0,1-(t-4.5)/0.8)))':enable='lt(t,5.4)'",
+        dt = [f"drawtext=fontfile={FB}:textfile={tf('t1', title, 0)}:fontsize={int(min(96, 1700 / (0.56 * max(1, len(title)))))}:fontcolor=white:x=(w-text_w)/2:y=(h-text_h)/2-40:shadowcolor=black:shadowx=4:shadowy=4:alpha='if(lt(t,0.6),t/0.6,if(lt(t,4.5),1,max(0,1-(t-4.5)/0.8)))':enable='lt(t,5.4)'",
               f"drawtext=fontfile={FS}:textfile={tf('t2', place, 0)}:fontsize=44:fontcolor=0xF3E2B8:x=(w-text_w)/2:y=h/2+90:alpha='if(lt(t,0.8),0,if(lt(t,4.5),1,max(0,1-(t-4.5)/0.8)))':enable='lt(t,5.4)'",
               f"drawtext=fontfile={FS}:textfile={tf('t4', title + '  ·  ' + place, 0)}:fontsize=30:fontcolor=white@0.85:x=50:y=h-70:shadowcolor=black:shadowx=2:shadowy=2:enable='between(t,6,{L:.2f})'",
               f"drawtext=fontfile={FB}:text='TOLUN':fontsize=34:fontcolor=white@0.8:x=w-text_w-50:y=40",
