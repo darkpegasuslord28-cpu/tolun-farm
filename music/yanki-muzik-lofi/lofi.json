@@ -1,0 +1,13 @@
+{
+ "id": "lofi",
+ "title": "Lo-fi",
+ "caption": "warm lo-fi hip hop beat, dusty vinyl crackle, mellow rhodes chords, soft boom bap drums, relaxed late night chill, cozy texting vibe, loopable, no vocals",
+ "duration": 150,
+ "bpm": 82,
+ "keyscale": "F major",
+ "seed": 4202,
+ "steps": 8,
+ "gen_seconds": 605,
+ "model": "ACE-Step 1.5 turbo (MIT)",
+ "credit": "Music generated with ACE-Step 1.5 (MIT License)"
+}
