@@ -52,6 +52,17 @@ def rm(p):
         except Exception as e: log("silinemedi", p, repr(e)[:120])
 def status(state, **kw): put(f"sessions/{CID}/status.json", json.dumps({"state": state, "ts": int(time.time() * 1000), **kw}, ensure_ascii=False), "yanki: durum " + state)
 
+SID = J.get("sid") or str(int(time.time()))
+LOCK = f"sessions/{CID}/lock.json"
+def take_lock():   # aynı karakter için tek oturum: ilk gelen kilidi alır, ikincisi çıkar
+    body = json.dumps({"sid": SID, "ts": int(time.time())})
+    try:
+        gh("PUT", f"/contents/{q(LOCK)}", {"message": "yanki: kilit", "content": base64.b64encode(body.encode()).decode(), "branch": "main"}, tries=1); return True
+    except Exception:
+        old = json.loads(get(LOCK) or b"{}")
+        if time.time() - old.get("ts", 0) > (MAX_MIN + 10) * 60: put(LOCK, body, "yanki: eski kilit devralındı"); return True
+        return old.get("sid") == SID
+if not take_lock(): log("bu karakter için başka oturum açık, çıkılıyor"); sys.exit(0)
 try:
     status("kuruluyor", msg="Modeller yükleniyor")
     # ---------- ortam (tolun-env: VoxCPM2 + Whisper önbelleği) ----------
@@ -238,8 +249,9 @@ try:
         if time.time() - beat > 90: status("hazir", msg=f"{NAME} çevrimiçi", ozet=P.get("ozet", "")); beat = time.time()
         time.sleep(J.get("poll", 3))
     status("kapandi", msg=f"{NAME} çevrimdışı oldu")
+    rm(LOCK)
 except Exception as e:
     log("OTURUM HATASI", traceback.format_exc())
-    try: status("hata", msg=repr(e)[:300])
+    try: status("hata", msg=repr(e)[:300]); rm(LOCK)
     except Exception: pass
     raise
