@@ -351,8 +351,21 @@ function go(v){document.querySelectorAll('.view').forEach(e=>e.classList.toggle(
 document.querySelectorAll('[data-go]').forEach(b=>b.addEventListener('click',()=>go(b.dataset.go)));
 function avatar(el,c){el.textContent='';el.style.backgroundImage='';if(c.photo)el.style.backgroundImage='url('+c.photo+')';else el.textContent=(c.name||'?').charAt(0).toLocaleUpperCase('tr')}
 
+/* ---------- depodaki karakterleri bu cihaza getir ---------- */
+let synced=false;
+async function syncChars(){
+  if(synced||!S.gh)return;synced=true;
+  try{const local=new Set((await all('chars')).map(c=>c.id));let n=0;
+    for(const d of await rls('chars')){if(d.type!=='dir'||local.has(d.name))continue;
+      const meta=await rjson('chars/'+d.name+'/meta.json');if(!meta||!meta.name)continue;
+      const samples=(await rls('chars/'+d.name+'/samples')).map(f=>({name:f.name,mood:((f.name.match(/^s\d+_([a-z]+)/)||[])[1])||'gunluk',key:''}));
+      await put('chars',{id:d.name,name:meta.name,rel:meta.rel||'',created:meta.created||Date.now(),samples,usage:{},pending:[]});n++}
+    if(n){toast(n+' karakter depodan getirildi.');renderHome()}}
+  catch(e){synced=false}}
+
 /* ---------- ana ekran ---------- */
 async function renderHome(){
+  syncChars();
   $('keywarn').textContent=!S.gh?'⚠ Önce Ayarlar\'dan bağlantıyı kur':'';
   const cs=(await all('chars')).sort((a,b)=>(b.last||b.created)-(a.last||a.created));const L=$('chatlist');
   if(!cs.length){L.innerHTML='<div class="empty">Henüz kimse yok.<br>İlk karakterini oluştur: ses kayıtlarını ve sohbet dökümünü yükle, karşında o kişi olsun.</div>';return}
