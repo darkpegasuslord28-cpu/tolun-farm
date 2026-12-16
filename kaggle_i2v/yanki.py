@@ -221,11 +221,16 @@ try:
         TAKES = 1 if CPU else J.get("takes", 2)
         for k in range(TAKES):
             kw = dict(text=clean, cfg_value=J.get("cfg", 2.0), inference_timesteps=J.get("steps", 8 if CPU else 10))
-            if "prompt_wav_path" in GSIG and "prompt_text" in GSIG and r["text"]: kw.update(prompt_wav_path=r["file"], prompt_text=r["text"])
-            if "reference_wav_path" in GSIG: kw["reference_wav_path"] = r["file"]
+            ANY = "kwargs" in GSIG   # VoxCPM2.generate(*args, **kwargs): adlar imzada görünmüyor → ikisini de ver
+            if (ANY or ("prompt_wav_path" in GSIG and "prompt_text" in GSIG)) and r["text"]: kw.update(prompt_wav_path=r["file"], prompt_text=r["text"])
+            if ANY or "reference_wav_path" in GSIG: kw["reference_wav_path"] = r["file"]
             try: w = tts.generate(**kw)
             except Exception as e:
-                log("tts denemesi düştü", repr(e)[:150]); kw.pop("prompt_wav_path", None); kw.pop("prompt_text", None); w = tts.generate(**kw)
+                log("tts: prompt+referans olmadı", repr(e)[:200]); kw.pop("prompt_wav_path", None); kw.pop("prompt_text", None)
+                try: w = tts.generate(**kw)
+                except Exception as e2:
+                    log("tts: referans olmadı", repr(e2)[:200]); kw.pop("reference_wav_path", None); kw.update(prompt_wav_path=r["file"], prompt_text=r["text"]); w = tts.generate(**kw)
+            log("tts kw", sorted(k for k in kw if k.endswith(("path", "text")) and k != "text"))
             fn = f"{W}/take{k}.wav"; sf.write(fn, w, SR)
             if TAKES > 1: hyp = transcribe(fn); er = jiwer.cer(" ".join(norm(clean)) or "-", " ".join(norm(hyp)) or "-")
             else: er = 0.0
