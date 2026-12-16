@@ -450,9 +450,10 @@ async function connect(cid){
   catch(e){toast(e.message+(e.status===403||e.status===404?' (anahtarın tolun-farm için Actions izni olmalı)':''))}
   paintStatus()}
 function paintStatus(){
-  if(!cur||!chr)return;const s=SESS[cur];let t,L=false,btn=false;
+  if(!cur||!chr||fastBusy)return;const s=SESS[cur];let t,L=false,btn=false;
   const seen=chr.last?('son görülme '+(new Date(chr.last).toDateString()===new Date().toDateString()?'bugün ':'')+hm(chr.last)):'çevrimdışı';
   if(live(s)){L=s.state==='yaziyor';t=L?((s.msg||'').includes('ses')?'ses kaydediyor…':'yazıyor…'):'çevrimiçi'}
+  else if(Date.now()<fastOnlineUntil){t='çevrimiçi'}
   else{t=seen;btn=!!(s&&s.state==='hata')&&!(chr.pending||[]).length}
   setStatus(t,L);$('c-conn').style.display=btn?'':'none';$('c-conn').textContent='Tekrar dene';$('c-av').classList.toggle('on',live(s));
   const pend=(chr.pending||[]).length;
@@ -514,6 +515,19 @@ $('c-text').addEventListener('input',e=>{const t=e.target;t.style.height='48px';
   $('c-mic').innerHTML=t.value.trim()?'<svg viewBox="0 0 24 24" fill="#fff"><path d="M3 20l18-8L3 4v6l12 2-12 2z"/></svg>':MIC_SVG});
 $('c-text').addEventListener('keydown',e=>{if(e.key==='Enter'&&!e.shiftKey){e.preventDefault();$('c-mic').click()}});
 
+const VOICE_RE=/\bses\s*(at|gönder|kayd|yolla)|\bsesli\b|\bsesini\b|\bsesinle\b|\bsesle\b|konuşarak/i;
+async function fastReply(c,text,hist){fastBusy=true;try{return await fastReply2(c,text,hist)}finally{fastBusy=false}}
+async function fastReply2(c,text,hist){
+  setStatus('çevrimiçi');await sleep(700+Math.random()*900);setStatus('yazıyor…',true);typing(true,c.name+' yazıyor…');
+  let r=null;try{const x=await fetch(RELAY+'/r/chat',{method:'POST',headers:{'X-Davet':S.davet,'Content-Type':'application/json'},body:JSON.stringify({char:c.id,text,history:hist})});if(x.ok)r=await x.json()}catch(e){}
+  if(!r||!Array.isArray(r.parts)||!r.parts.length){typing(false);return false}
+  const fresh=await get('chars',c.id);let ts=Date.now();
+  for(let i=0;i<r.parts.length;i++){const p=r.parts[i];await sleep(Math.min(5000,600+p.text.length*35));
+    const am={id:uid()+'f',charId:c.id,role:'assistant',ts:ts+i,text:p.text};await put('msgs',am);
+    if(chr&&chr.id===c.id){typing(false);await addMsg(am);if(i<r.parts.length-1)typing(true,c.name+' yazıyor…')}
+    fresh.last=am.ts;fresh.lastText=p.text.slice(0,60)}
+  await put('chars',fresh);if(chr&&chr.id===c.id)chr=fresh;typing(false);setStatus('çevrimiçi');fastOnlineUntil=Date.now()+120000;return true}
+let fastOnlineUntil=0,fastBusy=false;
 async function send({text,blob,dur}){
   const c=chr;if(!c)return;const d=today();c.usage=c.usage||{};const used=c.usage[d]||0;
   if(used>=S.lim)return toast('Günlük sınır doldu ('+S.lim+'). Ayarlar\'dan değiştirebilirsin.');
@@ -522,6 +536,7 @@ async function send({text,blob,dur}){
     const hist=(await msgsOf(c.id)).slice(-20).filter(m=>m.text).map(m=>({r:m.role==='user'?'u':'a',t:m.text}));
     if(blob){um.audio=mid+'_a';await put('blobs',blob,um.audio);const pk=await peaks(blob);um.peaks=pk.p;um.dur=pk.dur||dur}
     await put('msgs',um);await addMsg(um);
+    if(!blob&&RELAY&&S.davet&&!VOICE_RE.test(text)){c.usage[d]=used+1;await put('chars',c);if(await fastReply(c,text,hist))return}   // anında yazılı cevap
     c.pending=[...(c.pending||[]),mid];c.usage[d]=used+1;await put('chars',c);paintStatus();
     const job={id:mid,ts:um.ts,history:hist};
     if(blob){const ext=blob.type.includes('mp4')?'m4a':blob.type.includes('ogg')?'ogg':'webm';job.audio=mid+'.'+ext;await rput('sessions/'+c.id+'/inbox/'+job.audio,blob,true)}else job.text=text;
