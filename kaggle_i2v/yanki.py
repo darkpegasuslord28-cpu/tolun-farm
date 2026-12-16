@@ -335,15 +335,22 @@ try:
                 want_voice = bool(re.search(r"\bses\s*(at|gönder|kayd|yolla)|\bsesli\b|\bsesini\b|\bsesinle\b|\bsesle\b|konuşarak", heard.lower()))
                 for k_, x in enumerate(parts): x["tur"] = "ses" if (want_voice and k_ == 0) else "yazi"
                 outp, info = [], {}
+                if want_voice:   # önce gerçek insan gibi kısa bir "birazdan atıyorum" yazısı, ses arkadan gelsin
+                    ex = chat([{"role": "system", "content": SYS}] + hist + [{"role": "user", "content": heard + "\n\n(Şu an sesli mesajı HEMEN atamıyorsun. Kişiliğine uygun, gerçekçi ve her seferinde farklı bir bahaneyle birazdan atacağını söyleyen ÇOK kısa bir WhatsApp yazısı yaz (ör. yoldayım, elim dolu, kalabalıktayım, bi saniye). Sadece mesajı yaz, JSON yok.)"}], max_new=40, temp=1.05)
+                    ex = re.sub(r"^[\s\"'{]+|[\s\"'}]+$", "", ex.split("\n")[0])[:160] or "bi dk, atıyorum birazdan"
+                    put(f"{OUT}/{mid}.json", json.dumps({"id": mid, "heard": heard, "parts": [{"type": "yazi", "text": ex}], "text": ex, "mood": mood, "follow": mid + "b"}, ensure_ascii=False), "yanki: kısa cevap")
+                    log("bahane gönderildi", round(time.time() - t, 1), "sn")
+                    mid_out, heard_out = mid + "b", ""
+                else: mid_out, heard_out = mid, heard
                 for i, x in enumerate(parts):
                     if x["tur"] == "ses":
                         status("yaziyor", mid=mid, msg=f"{NAME} ses kaydediyor")
-                        fn = f"{mid}_{i}.mp3"; info = speak(x["metin"], mood, f"{W}/{fn}")
+                        fn = f"{mid_out}_{i}.mp3"; info = speak(x["metin"], mood, f"{W}/{fn}")
                         put(f"{OUT}/{fn}", open(f"{W}/{fn}", "rb").read(), "yanki: cevap sesi")
                         outp.append({"type": "ses", "text": x["metin"], "audio": fn, "dur": info.get("dur")})
                     else: outp.append({"type": "yazi", "text": x["metin"]})
                 first_audio = next((o["audio"] for o in outp if o.get("audio")), None)
-                put(f"{OUT}/{mid}.json", json.dumps({"id": mid, "heard": heard, "parts": outp, "text": " ".join(o["text"] for o in outp), "mood": mood, "audio": first_audio, "sec": round(time.time() - t, 1), **info}, ensure_ascii=False), "yanki: cevap")
+                put(f"{OUT}/{mid_out}.json", json.dumps({"id": mid_out, "heard": heard_out, "parts": outp, "text": " ".join(o["text"] for o in outp), "mood": mood, "audio": first_audio, "sec": round(time.time() - t, 1), **info}, ensure_ascii=False), "yanki: cevap")
                 log("cevap", mid, round(time.time() - t, 1), "sn", [o["type"] for o in outp], info, outp[0]["text"][:60])
             except Exception as e:
                 log("mesaj hatası", mid, traceback.format_exc()[-600:])

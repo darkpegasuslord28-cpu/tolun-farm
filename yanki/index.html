@@ -514,7 +514,7 @@ async function poll(){
     for(const c of await all('chars')){
       for(const mid of [...(c.pending||[])]){
         const r=await rjson('sessions/'+c.id+'/outbox/'+mid+'.json');if(!r)continue;
-        const fresh=await get('chars',c.id);fresh.pending=(fresh.pending||[]).filter(x=>x!==mid);
+        const fresh=await get('chars',c.id);fresh.pending=(fresh.pending||[]).filter(x=>x!==mid);if(r.follow&&/^[a-z0-9]{4,40}$/.test(r.follow)&&!fresh.pending.includes(r.follow))fresh.pending.push(r.follow);
         if(r.error){toast(c.name+': cevap üretilemedi ('+String(r.error).slice(0,80)+')');await put('chars',fresh);if(chr&&chr.id===c.id)chr=fresh;continue}
         if(r.heard){const um=(await msgsOf(c.id)).find(m=>m.id===mid);if(um&&um.audio&&!um.text){um.text=r.heard;await put('msgs',um);const el=document.querySelector('.m[data-id="'+mid+'"]');if(el&&!el.querySelector('.sub')){const sub=document.createElement('div');sub.className='sub';sub.textContent=r.heard;el.insertBefore(sub,el.querySelector('.tm'))}}}
         const parts=Array.isArray(r.parts)&&r.parts.length?r.parts:[{type:'ses',text:r.text||'',audio:r.audio,dur:r.dur}];
