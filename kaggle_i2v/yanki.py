@@ -11,17 +11,21 @@ TOK, REPO, CID = J["token"], J["repo"], J["char"]
 MAX_MIN, IDLE_MIN = J.get("max_min", 60), J.get("idle_min", 12)
 LM_ID = J.get("llm", "Qwen/Qwen3-8B")
 API = "https://api.github.com/repos/" + REPO
-W = "/kaggle/working/yanki"; os.makedirs(W, exist_ok=True)
+CPU = os.environ.get("YANKI_MODE") == "cpu"   # GitHub Actions yedeği: ekran kartı yok, kayıtlar herkese açık → içerik yazdırılmaz
+W = "/tmp/yanki" if CPU else "/kaggle/working/yanki"; os.makedirs(W, exist_ok=True)
 MOODS = {"gunluk": "Günlük", "saskin": "Şaşırmış", "gergin": "Gergin", "simarik": "Şımarık", "kapanis": "Kapanış", "mutlu": "Mutlu", "uzgun": "Üzgün", "sinirli": "Sinirli"}
 T0 = time.time()
-def log(*a): print(f"[{round(time.time() - T0)}s]", *a, flush=True)
+DBG = []
+def log(*a):
+    line = f"[{round(time.time() - T0)}s] " + " ".join(str(x) for x in a); DBG.append(line[:600])
+    print(line[:48] if CPU else line, flush=True)
 
 # ---------- GitHub (contents API) ----------
 def gh(method, path, data=None, raw=False, tries=4):
     for k in range(tries):
         req = urllib.request.Request(API + path, method=method, data=json.dumps(data).encode() if data is not None else None,
             headers={"Authorization": "Bearer " + TOK, "Accept": "application/vnd.github.raw+json" if raw else "application/vnd.github+json",
-                     "User-Agent": "yanki-kaggle", "X-GitHub-Api-Version": "2022-11-28", "Cache-Control": "no-cache"})
+                     "User-Agent": "yanki", "X-GitHub-Api-Version": "2022-11-28", "Cache-Control": "no-cache"})
         try:
             with urllib.request.urlopen(req, timeout=90) as r:
                 b = r.read(); return b if raw else (json.loads(b) if b else {})
@@ -54,17 +58,28 @@ def status(state, **kw): put(f"sessions/{CID}/status.json", json.dumps({"state":
 
 SID = J.get("sid") or str(int(time.time()))
 LOCK = f"sessions/{CID}/lock.json"
-def take_lock():   # aynı karakter için tek oturum: ilk gelen kilidi alır, ikincisi çıkar
-    body = json.dumps({"sid": SID, "ts": int(time.time())})
+def take_lock():   # aynı karakter için tek oturum: ilk gelen kilidi alır; kalp atışı 5 dk kesilirse kilit devralınır
+    body = json.dumps({"sid": SID, "ts": int(time.time()), "mode": "cpu" if CPU else "gpu"})
     try:
         gh("PUT", f"/contents/{q(LOCK)}", {"message": "yanki: kilit", "content": base64.b64encode(body.encode()).decode(), "branch": "main"}, tries=1); return True
     except Exception:
         old = json.loads(get(LOCK) or b"{}")
-        if time.time() - old.get("ts", 0) > (MAX_MIN + 10) * 60: put(LOCK, body, "yanki: eski kilit devralındı"); return True
-        return old.get("sid") == SID
-if not take_lock(): log("bu karakter için başka oturum açık, çıkılıyor"); sys.exit(0)
+        if old.get("sid") == SID: return True
+        if time.time() - old.get("ts", 0) > 300: put(LOCK, body, "yanki: eski kilit devralındı"); return True
+        return False
+def beat_lock(): put(LOCK, json.dumps({"sid": SID, "ts": int(time.time()), "mode": "cpu" if CPU else "gpu"}), "yanki: kilit")
+def dbg():
+    try: put(f"sessions/{CID}/debug.log", "\n".join(DBG[-400:]), "yanki: kayıt")
+    except Exception: pass
+def live_other():
+    try: c = json.loads(get(f"sessions/{CID}/status.json") or b"{}")
+    except Exception: return False
+    return c.get("state") in ("kuruluyor", "hazir", "yaziyor") and time.time() * 1000 - c.get("ts", 0) < 180000
+if not CPU and not take_lock(): log("bu karakter için başka oturum açık, çıkılıyor"); sys.exit(0)
+if CPU and live_other(): log("Kaggle oturumu zaten açık, yedek çıkıyor"); sys.exit(0)
 try:
-    status("kuruluyor", msg="Modeller yükleniyor")
+    if CPU: status("sirada", msg="Yedek sunucu hazırlanıyor")
+    else: status("kuruluyor", msg="Modeller yükleniyor")
     # ---------- ortam (tolun-env: VoxCPM2 + Whisper önbelleği) ----------
     def _find_env():
         for root, dirs, _ in os.walk("/kaggle/input"):
@@ -74,33 +89,58 @@ try:
     MODELS = (ENV + "/models") if ENV else "/nonexistent"
     def M(rid): d = os.path.join(MODELS, rid.replace("/", "__")); return d if os.path.isdir(d) else rid
     t = time.time()
-    subprocess.run([sys.executable, "-m", "pip", "install", "-q", "-U", "voxcpm", "openai-whisper", "jiwer", "bitsandbytes", "accelerate", "transformers", "resemblyzer"], check=False)
+    if CPU:
+        subprocess.run([sys.executable, "-m", "pip", "install", "-q", "voxcpm", "faster-whisper", "jiwer", "resemblyzer", "huggingface_hub"], check=False)
+        subprocess.run([sys.executable, "-m", "pip", "install", "-q", "llama-cpp-python", "--prefer-binary", "--extra-index-url", "https://abetlen.github.io/llama-cpp-python/whl/cpu"], check=False)
+    else:
+        subprocess.run([sys.executable, "-m", "pip", "install", "-q", "-U", "voxcpm", "openai-whisper", "jiwer", "bitsandbytes", "accelerate", "transformers", "resemblyzer"], check=False)
     log("paketler", round(time.time() - t), "sn · ortam:", ENV)
-    import torch, numpy as np, soundfile as sf, whisper, jiwer
-    NG = torch.cuda.device_count(); D0 = "cuda:0"; D1 = "cuda:1" if NG > 1 else "cuda:0"
+    import torch, numpy as np, soundfile as sf, jiwer
+    NG = torch.cuda.device_count(); D0 = "cuda:0" if NG else "cpu"; D1 = ("cuda:1" if NG > 1 else D0)
+    if CPU: torch.set_num_threads(os.cpu_count() or 4)
     from voxcpm import VoxCPM
-    tts = VoxCPM.from_pretrained(M("openbmb/VoxCPM2"), load_denoiser=False); SR = tts.tts_model.sample_rate
+    _kw = {"load_denoiser": False}
+    if CPU and "device" in inspect.signature(VoxCPM.from_pretrained).parameters: _kw["device"] = "cpu"
+    tts = VoxCPM.from_pretrained(M("openbmb/VoxCPM2"), **_kw); SR = tts.tts_model.sample_rate
     GSIG = set(inspect.signature(tts.generate).parameters)
     log("VoxCPM2 hazır", SR, sorted(GSIG))
-    asr = whisper.load_model("large-v3-turbo", download_root=(ENV + "/whisper") if ENV else None, device=D0)
+    if CPU:
+        from faster_whisper import WhisperModel
+        try: _fw = WhisperModel("large-v3-turbo", device="cpu", compute_type="int8", cpu_threads=os.cpu_count() or 4)
+        except Exception as e: log("turbo yok", repr(e)[:80]); _fw = WhisperModel("small", device="cpu", compute_type="int8")
+        def transcribe(p): segs, _ = _fw.transcribe(p, language="tr", beam_size=1, vad_filter=True); return " ".join(x.text for x in segs).strip()
+    else:
+        import whisper
+        asr = whisper.load_model("large-v3-turbo", download_root=(ENV + "/whisper") if ENV else None, device=D0)
+        def transcribe(p): return asr.transcribe(p, language="tr", fp16=True)["text"].strip()
     log("Whisper hazır")
     try:
         from resemblyzer import VoiceEncoder, preprocess_wav; VE = VoiceEncoder(device="cpu")
     except Exception as e: VE = None; log("resemblyzer yok", repr(e)[:100])
-    status("kuruluyor", msg="Beyin yükleniyor")
-    from transformers import AutoTokenizer, AutoModelForCausalLM, BitsAndBytesConfig
-    tok = AutoTokenizer.from_pretrained(LM_ID)
-    lm = AutoModelForCausalLM.from_pretrained(LM_ID, device_map={"": D1}, torch_dtype=torch.float16,
-        quantization_config=BitsAndBytesConfig(load_in_4bit=True, bnb_4bit_quant_type="nf4", bnb_4bit_compute_dtype=torch.float16))
-    log("LLM hazır", LM_ID)
+    if not CPU: status("kuruluyor", msg="Beyin yükleniyor")
+    if CPU:
+        from llama_cpp import Llama
+        from huggingface_hub import hf_hub_download
+        _gg = hf_hub_download(J.get("gguf_repo", "unsloth/Qwen3-4B-Instruct-2507-GGUF"), J.get("gguf_file", "Qwen3-4B-Instruct-2507-Q4_K_M.gguf"))
+        _ll = Llama(model_path=_gg, n_ctx=8192, n_threads=os.cpu_count() or 4, verbose=False)
+        log("LLM hazır (CPU)")
+        def chat(msgs, max_new=300, temp=0.85):
+            r = _ll.create_chat_completion(messages=msgs, max_tokens=max_new, temperature=temp, top_p=0.9, repeat_penalty=1.07)
+            return re.sub(r"<think>.*?</think>", "", r["choices"][0]["message"]["content"] or "", flags=re.S).strip()
+    if not CPU:
+      from transformers import AutoTokenizer, AutoModelForCausalLM, BitsAndBytesConfig
+      tok = AutoTokenizer.from_pretrained(LM_ID)
+      lm = AutoModelForCausalLM.from_pretrained(LM_ID, device_map={"": D1}, torch_dtype=torch.float16,
+          quantization_config=BitsAndBytesConfig(load_in_4bit=True, bnb_4bit_quant_type="nf4", bnb_4bit_compute_dtype=torch.float16))
+      log("LLM hazır", LM_ID)
 
-    def chat(msgs, max_new=300, temp=0.85):
-        try: ids = tok.apply_chat_template(msgs, add_generation_prompt=True, return_tensors="pt", enable_thinking=False)
-        except TypeError: ids = tok.apply_chat_template(msgs, add_generation_prompt=True, return_tensors="pt")
-        ids = ids.to(lm.device)
-        with torch.no_grad(): out = lm.generate(ids, max_new_tokens=max_new, do_sample=True, temperature=temp, top_p=0.9, repetition_penalty=1.07, pad_token_id=tok.eos_token_id)
-        s = tok.decode(out[0][ids.shape[1]:], skip_special_tokens=True)
-        return re.sub(r"<think>.*?</think>", "", s, flags=re.S).strip()
+      def chat(msgs, max_new=300, temp=0.85):
+          try: ids = tok.apply_chat_template(msgs, add_generation_prompt=True, return_tensors="pt", enable_thinking=False)
+          except TypeError: ids = tok.apply_chat_template(msgs, add_generation_prompt=True, return_tensors="pt")
+          ids = ids.to(lm.device)
+          with torch.no_grad(): out = lm.generate(ids, max_new_tokens=max_new, do_sample=True, temperature=temp, top_p=0.9, repetition_penalty=1.07, pad_token_id=tok.eos_token_id)
+          s = tok.decode(out[0][ids.shape[1]:], skip_special_tokens=True)
+          return re.sub(r"<think>.*?</think>", "", s, flags=re.S).strip()
     def as_json(s):
         m = re.search(r"\{[\s\S]*\}", s)
         if m:
@@ -108,8 +148,10 @@ try:
             except Exception: pass
         return {}
 
+    if CPU:
+        if live_other() or not take_lock(): log("Kaggle oturumu önce açıldı, yedek çıkıyor"); sys.exit(0)
     # ---------- karakter ----------
-    status("kuruluyor", msg="Karakter hazırlanıyor")
+    status("kuruluyor", msg="Karakter hazırlanıyor" + (" (yedek sunucu)" if CPU else ""))
     meta = json.loads(get(f"chars/{CID}/meta.json") or b"{}"); NAME = meta.get("name", "Karakter")
     samples = []
     for f in sorted(ls(f"chars/{CID}/samples"), key=lambda x: x["name"]):
@@ -122,7 +164,7 @@ try:
     P = json.loads(get(f"chars/{CID}/persona.json") or b"{}")
     tr_cache = P.get("transcripts", {})
     for s in samples:
-        s["text"] = tr_cache.get(s["name"]) or asr.transcribe(s["file"], language="tr", fp16=True)["text"].strip()
+        s["text"] = tr_cache.get(s["name"]) or transcribe(s["file"])
         tr_cache[s["name"]] = s["text"]
         if VE: s["emb"] = VE.embed_utterance(preprocess_wav(s["file"]))
     log("örnekler", [(s["mood"], s["text"][:40]) for s in samples])
@@ -171,15 +213,17 @@ try:
     def speak(text, mood, out_mp3):
         r = ref_for(mood); best = None
         clean = re.sub(r"\[[^\]]{1,24}\]", "", text); clean = re.sub(r"[^\w\sçğıöşüÇĞİÖŞÜ.,!?'’…-]", "", clean).strip() or "Hı hı."
-        for k in range(J.get("takes", 2)):
-            kw = dict(text=clean, cfg_value=J.get("cfg", 2.0), inference_timesteps=J.get("steps", 10))
+        TAKES = 1 if CPU else J.get("takes", 2)
+        for k in range(TAKES):
+            kw = dict(text=clean, cfg_value=J.get("cfg", 2.0), inference_timesteps=J.get("steps", 8 if CPU else 10))
             if "prompt_wav_path" in GSIG and "prompt_text" in GSIG and r["text"]: kw.update(prompt_wav_path=r["file"], prompt_text=r["text"])
             if "reference_wav_path" in GSIG: kw["reference_wav_path"] = r["file"]
             try: w = tts.generate(**kw)
             except Exception as e:
                 log("tts denemesi düştü", repr(e)[:150]); kw.pop("prompt_wav_path", None); kw.pop("prompt_text", None); w = tts.generate(**kw)
             fn = f"{W}/take{k}.wav"; sf.write(fn, w, SR)
-            hyp = asr.transcribe(fn, language="tr", fp16=True)["text"]; er = jiwer.cer(" ".join(norm(clean)) or "-", " ".join(norm(hyp)) or "-")
+            if TAKES > 1: hyp = transcribe(fn); er = jiwer.cer(" ".join(norm(clean)) or "-", " ".join(norm(hyp)) or "-")
+            else: er = 0.0
             sim = 0.0
             if VE and r.get("emb") is not None:
                 try: sim = float(np.dot(VE.embed_utterance(preprocess_wav(fn)), r["emb"]))
@@ -211,7 +255,7 @@ try:
                 'Sadece JSON döndür: {"metin":"söyleyeceğin","duygu":"gunluk|saskin|gergin|simarik|kapanis|mutlu|uzgun|sinirli"}')
 
     # ---------- sohbet döngüsü ----------
-    status("hazir", msg=f"{NAME} çevrimiçi", ozet=P.get("ozet", ""))
+    status("hazir", msg=f"{NAME} çevrimiçi", ozet=P.get("ozet", "")); beat_lock(); dbg()
     last, beat = time.time(), time.time()
     IN, OUT = f"sessions/{CID}/inbox", f"sessions/{CID}/outbox"
     while True:
@@ -229,7 +273,7 @@ try:
                 heard = m.get("text", "")
                 if m.get("audio") and m["audio"] in names:
                     raw = get(names[m["audio"]]["path"]); src = f"{W}/in_{m['audio']}"; open(src, "wb").write(raw)
-                    heard = asr.transcribe(src, language="tr", fp16=True)["text"].strip() or "(anlaşılamadı)"
+                    heard = transcribe(src) or "(anlaşılamadı)"
                 try: P["kart"] = json.loads(get(f"chars/{CID}/persona.json") or b"{}").get("kart") or P["kart"]   # düzenlenen kart anında geçerli
                 except Exception: pass
                 hist = [{"role": "user" if h.get("r") == "u" else "assistant", "content": h.get("t", "")} for h in (m.get("history") or [])[-20:] if h.get("t")]
@@ -245,13 +289,13 @@ try:
                 put(f"{OUT}/{mid}.json", json.dumps({"id": mid, "error": repr(e)[:300]}, ensure_ascii=False), "yanki: hata")
             rm(names[jn]["path"])
             if m.get("audio") and m["audio"] in names: rm(names[m["audio"]]["path"])
-            last = time.time(); status("hazir", msg=f"{NAME} çevrimiçi", ozet=P.get("ozet", "")); beat = time.time()
-        if time.time() - beat > 90: status("hazir", msg=f"{NAME} çevrimiçi", ozet=P.get("ozet", "")); beat = time.time()
+            last = time.time(); status("hazir", msg=f"{NAME} çevrimiçi", ozet=P.get("ozet", "")); beat_lock(); dbg(); beat = time.time()
+        if time.time() - beat > 90: status("hazir", msg=f"{NAME} çevrimiçi", ozet=P.get("ozet", "")); beat_lock(); beat = time.time()
         time.sleep(J.get("poll", 3))
     status("kapandi", msg=f"{NAME} çevrimdışı oldu")
-    rm(LOCK)
+    dbg(); rm(LOCK)
 except Exception as e:
     log("OTURUM HATASI", traceback.format_exc())
-    try: status("hata", msg=repr(e)[:300]); rm(LOCK)
+    try: status("hata", msg=repr(e)[:300]); dbg(); rm(LOCK)
     except Exception: pass
     raise

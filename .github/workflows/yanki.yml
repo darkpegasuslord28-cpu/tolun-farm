@@ -69,7 +69,7 @@ jobs:
               except Exception as e: print("durum yazılamadı", e)
           now = lambda: int(time.time() * 1000)
           if os.environ["ST"] == "hata":
-              write({"state": "hata", "ts": now(), "msg": os.environ["MSG"][:240]}); raise SystemExit(1)
+              print(os.environ["MSG"][:200]); write({"state": "sirada", "ts": now(), "msg": "Yedek sunucu hazırlanıyor (Kaggle dolu)"}); raise SystemExit(0)
           kref = open("kref.txt").read().strip(); t0 = time.time(); first = None
           while time.time() - t0 < 34 * 60:
               time.sleep(30)
@@ -82,8 +82,15 @@ jobs:
                   for f in glob.glob("o/*.log"):
                       try: tail = " ".join(json.loads(l).get("data", "") for l in open(f).read().splitlines()[-1:] if l.strip().startswith("{"))
                       except Exception: tail = open(f).read()[-300:]
-                  write({"state": "hata", "ts": now(), "msg": ("Kaggle hatası: " + (tail or st))[-240:]}); raise SystemExit(1)
+                  print("kaggle hatası"); _, c2 = cur()
+                  if c2.get("state") in (None, "yok", "sirada") and not str(c2.get("msg", "")).startswith("Yedek"): write({"state": "sirada", "ts": now(), "msg": "Yedek sunucu hazırlanıyor (Kaggle hata verdi)"})
+                  raise SystemExit(0)
               if "complete" in st: break
               first = first or c.get("ts") or now()
+              if str(c.get("msg", "")).startswith("Yedek"): continue
               write({"state": "sirada", "ts": first, "msg": "Kaggle: sırada bekliyor" if "queued" in st else "Kaggle: açılıyor"})
           PY
+  cpu:
+    uses: ./.github/workflows/yanki-cpu.yml
+    with: { char: "${{ inputs.char }}", repo: "${{ inputs.repo }}" }
+    secrets: inherit

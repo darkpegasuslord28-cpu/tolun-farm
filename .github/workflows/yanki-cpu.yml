@@ -1,0 +1,43 @@
+name: yanki-cpu
+# YANKI yedek oturumu (GitHub Actions, ekran kartısız): Kaggle sırası uzunsa konuşmayı bu başlatır.
+# Aynı kaggle_i2v/yanki.py, YANKI_MODE=cpu: faster-whisper + Qwen3-4B (GGUF, llama.cpp) + VoxCPM2 (CPU).
+# Kilit (sessions/<id>/lock.json): Kaggle önce açılırsa bu çıkar; bu önce açılırsa Kaggle çıkar.
+# Kayıtlar herkese açık: betik içerik yazdırmaz, ayrıntı gizli repoda sessions/<id>/debug.log.
+on:
+  workflow_call:
+    inputs:
+      char: { type: string, required: true }
+      repo: { type: string, required: true }
+  workflow_dispatch:
+    inputs:
+      char: { description: "karakter kimliği", required: true }
+      repo: { description: "gizli veri reposu", required: true, default: "darkpegasuslord28-cpu/yanki-veri" }
+  push: { branches: [main], paths: ["requests/yanki/*.json"] }
+permissions: { contents: read }
+concurrency: { group: "yanki-cpu-${{ inputs.char || github.sha }}", cancel-in-progress: false }
+jobs:
+  cpu:
+    runs-on: ubuntu-latest
+    timeout-minutes: 80
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 2 }
+      - uses: actions/cache@v4
+        with:
+          path: ~/.cache/huggingface
+          key: yanki-hf-v1
+      - env:
+          YANKI_TOKEN: "${{ secrets.YANKI_TOKEN }}"
+          CHAR: "${{ inputs.char }}"
+          DREPO: "${{ inputs.repo }}"
+        run: |
+          [ -n "$YANKI_TOKEN" ] || { echo "YANKI_TOKEN yok"; exit 1; }
+          if [ -z "$CHAR" ]; then F=$(git diff --name-only --diff-filter=AM HEAD~1 HEAD -- 'requests/yanki/*.json' | head -1); [ -n "$F" ] || exit 0
+            CHAR=$(python3 -c "import json;print(json.load(open('$F'))['char'])"); DREPO=$(python3 -c "import json;print(json.load(open('$F')).get('repo','darkpegasuslord28-cpu/yanki-veri'))"); fi
+          echo "$CHAR" | grep -qE '^[a-z0-9]{4,40}$' || { echo "geçersiz karakter"; exit 1; }
+          echo "$DREPO" | grep -qE '^[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+$' || { echo "geçersiz repo"; exit 1; }
+          which ffmpeg >/dev/null || { sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null; }
+          mkdir -p y && cp kaggle_i2v/yanki.py y/yanki.py
+          CHAR="$CHAR" DREPO="$DREPO" python3 -c "import json,os,time;json.dump({'token':os.environ['YANKI_TOKEN'],'repo':os.environ['DREPO'],'char':os.environ['CHAR'],'sid':'cpu'+str(int(time.time()))},open('y/job.json','w'))"
+          YANKI_MODE=cpu python3 y/yanki.py || echo "oturum hata ile bitti (ayrıntı gizli repoda debug.log)"
+          rm -f y/job.json
