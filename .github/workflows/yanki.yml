@@ -29,6 +29,8 @@ jobs:
           [ -n "$YANKI_TOKEN" ] || { echo "YANKI_TOKEN secret yok (gizli yanki-veri reposu için GitHub anahtarı)"; exit 1; }
           echo "$CHAR" | grep -qE '^[a-z0-9]{4,40}$' || { echo "geçersiz karakter kimliği"; exit 1; }
           echo "$DREPO" | grep -qE '^[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+$' || { echo "geçersiz repo"; exit 1; }
+          C=$(curl -s -o /dev/null -w '%{http_code}' -H "Authorization: Bearer $YANKI_TOKEN" "https://api.github.com/repos/$DREPO/contents/chars")
+          [ "$C" = "200" ] || { echo "::error::YANKI_TOKEN gizli veri reposuna erişemiyor (HTTP $C). Secret'a yeni token'ı gir."; exit 1; }
           pip install -q kaggle
           KAGGLE_USERNAME=$(echo "$KAGGLE_USERNAME" | tr -d ' \r\n' | sed -E 's#^https?://##; s#/+$##; s#.*/##; s#^@##'); export KAGGLE_USERNAME
           RU=$(kaggle kernels list --mine --page-size 5 -v 2>/dev/null | sed -n 2p | cut -d, -f1 | cut -d/ -f1); [ -n "$RU" ] && [ "${RU,,}" = "${KAGGLE_USERNAME,,}" ] && KAGGLE_USERNAME="$RU"

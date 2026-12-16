@@ -416,7 +416,11 @@ $('n-go').addEventListener('click',async()=>{
 const SESS={};   // cid → {state,ts,msg}
 const live=s=>s&&['hazir','yaziyor'].includes(s.state)&&Date.now()-s.ts<4*60e3;
 const busyS=s=>s&&['sirada','kuruluyor'].includes(s.state)&&Date.now()-s.ts<25*60e3;
-async function refreshStatus(cid){try{const s=await rjson('sessions/'+cid+'/status.json');SESS[cid]=s||{state:'yok',ts:0};}catch(e){}return SESS[cid]}
+async function refreshStatus(cid){try{const s=await rjson('sessions/'+cid+'/status.json');SESS[cid]=s||{state:'yok',ts:0};
+  const S2=SESS[cid];if(S2.state==='sirada'&&Date.now()-S2.ts>60e3&&Date.now()-(S2.chk||0)>30e3){S2.chk=Date.now();
+    const r=await gh('GET','/repos/'+FARM+'/actions/workflows/yanki.yml/runs?per_page=1&t='+Date.now());const run=r&&r.workflow_runs&&r.workflow_runs[0];
+    if(run&&run.conclusion==='failure'&&new Date(run.created_at).getTime()>S2.ts-120e3){SESS[cid]={state:'hata',ts:Date.now(),msg:'Başlatma başarısız. YANKI_TOKEN secret\'ını yeni token\'la güncelle'}}}
+  }catch(e){}return SESS[cid]}
 async function connect(cid){
   const s=await refreshStatus(cid);
   if(live(s)||(busyS(s)&&!(s.state==='sirada'&&Date.now()-s.ts>4*60e3))){paintStatus();return}
