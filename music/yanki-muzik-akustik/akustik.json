@@ -1,0 +1,13 @@
+{
+ "id": "akustik",
+ "title": "Akustik",
+ "caption": "warm fingerpicked acoustic guitar, light shaker and soft hand percussion, sunny relaxed cafe atmosphere, gentle and positive, loopable, no vocals",
+ "duration": 150,
+ "bpm": 90,
+ "keyscale": "G major",
+ "seed": 4205,
+ "steps": 8,
+ "gen_seconds": 596,
+ "model": "ACE-Step 1.5 turbo (MIT)",
+ "credit": "Music generated with ACE-Step 1.5 (MIT License)"
+}
