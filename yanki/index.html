@@ -246,7 +246,7 @@ details summary{cursor:pointer;color:var(--gold);margin-top:10px;font-size:14.5p
       <h3>Bağlantı (TOLUN çiftliği)</h3>
       <p class="hint">Sesler ve sohbet gizli <b>yanki-veri</b> reposunda durur; cevapları Kaggle'daki modellerimiz üretir (Whisper + Qwen3 + VoxCPM2). Anahtar sadece bu tarayıcıda kalır.</p>
       <label class="f" for="s-gh">GitHub anahtarı (fine-grained token)</label>
-      <input type="password" id="s-gh" autocomplete="off" placeholder="github_pat_…">
+      <div style="display:flex;gap:8px"><input type="password" id="s-gh" autocomplete="off" placeholder="github_pat_…"><button class="ib" id="s-eye" type="button" aria-label="Göster">👁</button></div>
       <label class="f" for="s-repo">Gizli veri reposu</label>
       <input type="text" id="s-repo" placeholder="darkpegasuslord28-cpu/yanki-veri">
       <button class="btn ghost w" id="s-test" style="margin-top:14px">Bağlantıyı test et</button>
@@ -607,6 +607,7 @@ $('s-qr').addEventListener('click',async()=>{readSettings();if(!S.gh)return toas
   if(!window.QRCode){await new Promise((res,rej)=>{const sc=document.createElement('script');sc.src='https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js';sc.onload=res;sc.onerror=rej;document.head.appendChild(sc)}).catch(()=>toast('QR yüklenemedi, linki kopyala.'))}
   $('s-qrimg').innerHTML='';if(window.QRCode)new QRCode($('s-qrimg'),{text:kurLink(),width:220,height:220,correctLevel:QRCode.CorrectLevel.L})});
 $('s-qrcopy').addEventListener('click',async()=>{try{await navigator.clipboard.writeText(kurLink());toast('Link kopyalandı. Sadece kendi telefonunda aç.')}catch(e){toast('Kopyalanamadı.')}});
+$('s-eye').addEventListener('click',()=>{const i=$('s-gh');i.type=i.type==='password'?'text':'password'});
 renderHome();
 if(!connected())setTimeout(()=>toast(RELAY?'Hoş geldin. Davet linkiyle gir.':'Hoş geldin. Önce ⚙ Ayarlar\'dan bağlantıyı kur.'),900);
 }
