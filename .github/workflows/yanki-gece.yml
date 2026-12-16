@@ -1,0 +1,41 @@
+name: yanki-gece
+# YANKI gece bankası: her gece 02:17 (İstanbul) Kaggle GPU'da kaggle_i2v/yanki_gece.py → her karakter için yeni örnek sohbetler + stil notları (gizli yanki-veri).
+on:
+  schedule: [{ cron: "17 23 * * *" }]
+  workflow_dispatch:
+    inputs:
+      minutes: { description: "GPU süresi (dk)", required: false, default: "40" }
+permissions: { contents: read }
+concurrency: { group: yanki-gece, cancel-in-progress: false }
+jobs:
+  gece:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - env:
+          KAGGLE_USERNAME: "${{ secrets.KAGGLE_USERNAME }}"
+          KAGGLE_KEY: "${{ secrets.KAGGLE_KEY }}"
+          KAGGLE_API_TOKEN: "${{ secrets.KAGGLE_API_TOKEN }}"
+          YANKI_TOKEN: "${{ secrets.YANKI_TOKEN }}"
+          MINUTES: "${{ inputs.minutes || '40' }}"
+        run: |
+          [ -n "$KAGGLE_KEY$KAGGLE_API_TOKEN" ] && [ -n "$YANKI_TOKEN" ] || { echo "anahtar eksik"; exit 1; }
+          echo "$MINUTES" | grep -qE '^[0-9]{1,3}$' || MINUTES=40
+          pip install -q kaggle
+          KAGGLE_USERNAME=$(echo "$KAGGLE_USERNAME" | tr -d ' \r\n' | sed -E 's#^https?://##; s#/+$##; s#.*/##; s#^@##'); export KAGGLE_USERNAME
+          RU=$(kaggle kernels list --mine --page-size 5 -v 2>/dev/null | sed -n 2p | cut -d, -f1 | cut -d/ -f1); [ -n "$RU" ] && [ "${RU,,}" = "${KAGGLE_USERNAME,,}" ] && KAGGLE_USERNAME="$RU"
+          export SLUG="tolun-yanki-gece-$(date -u +%m%d%H%M)" MINUTES
+          mkdir -p k && cp kaggle_i2v/yanki_gece.py k/run.py
+          python3 - <<'PY'
+          import json, os
+          job = {"token": os.environ["YANKI_TOKEN"], "repo": "darkpegasuslord28-cpu/yanki-veri", "minutes": int(os.environ["MINUTES"])}
+          s = open("k/run.py").read(); old = 'J = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "job.json")))'
+          assert old in s; open("k/run.py", "w").write(s.replace(old, "J = json.loads(" + repr(json.dumps(job)) + ")"))
+          u, slug = os.environ["KAGGLE_USERNAME"], os.environ["SLUG"]
+          json.dump({"id": f"{u}/{slug}", "title": slug, "code_file": "run.py", "language": "python", "kernel_type": "script", "is_private": True,
+                     "enable_gpu": True, "enable_internet": True, "machine_shape": "NvidiaTeslaT4", "dataset_sources": [], "kernel_sources": [], "competition_sources": []}, open("k/kernel-metadata.json", "w"))
+          PY
+          kaggle kernels push -p k 2>&1 | tee push.log; rm -f k/run.py
+          grep -qiE "error|limit|maximum|denied|409|403" push.log && { echo "Kaggle kabul etmedi"; exit 1; }
+          echo "gece işi gönderildi: $SLUG"
