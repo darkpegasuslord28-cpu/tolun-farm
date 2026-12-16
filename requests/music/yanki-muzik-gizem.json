@@ -1,0 +1,15 @@
+{
+ "name": "yanki-muzik-gizem",
+ "tracks": [
+  {
+   "id": "gizem",
+   "title": "Gizem",
+   "caption": "mysterious noir ambient, smoky muted trumpet hints, soft brushed drums, deep upright bass, reverb piano, late night city mystery mood, slow and intriguing, loopable background, no vocals",
+   "duration": 150,
+   "bpm": 70,
+   "keyscale": "E minor",
+   "seed": 4201,
+   "steps": 8
+  }
+ ]
+}

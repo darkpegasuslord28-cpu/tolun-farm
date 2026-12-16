@@ -1,0 +1,15 @@
+{
+ "name": "yanki-muzik-gece",
+ "tracks": [
+  {
+   "id": "gece",
+   "title": "Gece sürüşü",
+   "caption": "dreamy synthwave night drive, warm analog pads, gated reverb drums, pulsing arpeggio bass, nostalgic neon city at night, mid tempo, loopable, no vocals",
+   "duration": 150,
+   "bpm": 96,
+   "keyscale": "A minor",
+   "seed": 4204,
+   "steps": 8
+  }
+ ]
+}

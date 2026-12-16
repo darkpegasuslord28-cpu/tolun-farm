@@ -1,0 +1,15 @@
+{
+ "name": "yanki-muzik-gerilim",
+ "tracks": [
+  {
+   "id": "gerilim",
+   "title": "Gerilim",
+   "caption": "dark cinematic suspense underscore, slow pulsing heartbeat-like low synth bass, tense high string drones, subtle ticking percussion, ominous piano notes, building tension without resolution, thriller film ambience, seamless loopable, no vocals",
+   "duration": 150,
+   "bpm": 80,
+   "keyscale": "D minor",
+   "seed": 4200,
+   "steps": 8
+  }
+ ]
+}
