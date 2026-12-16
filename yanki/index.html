@@ -201,6 +201,7 @@ a{color:var(--gold)}
     <button class="ib" data-go="home" aria-label="Geri"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 18l-6-6 6-6"/></svg></button>
     <div class="av on" id="c-av"></div>
     <div class="who"><b id="c-name"></b><small id="c-status">çevrimiçi</small></div>
+    <button class="btn" id="c-conn" style="min-height:40px;padding:0 14px;font-size:14px;display:none">Bağlan</button>
     <button class="ib" id="c-info" aria-label="Karakter kartı"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.5"/></svg></button>
   </div>
   <div class="msgs" id="c-msgs"></div>
@@ -231,7 +232,7 @@ details summary{cursor:pointer;color:var(--gold);margin-top:10px;font-size:14.5p
     <div id="d-list"></div>
     <div class="card">
       <h3>Yedek</h3>
-      <p class="hint">Karakterleri (ses örnekleri hariç) başka cihaza taşı.</p>
+      <p class="hint">Karakter listesini başka cihaza taşı. Sesler ve kişilik kartları zaten gizli repoda.</p>
       <div class="acts"><button class="btn ghost" id="d-exp">Dışa aktar</button><label class="btn ghost">İçe aktar<input type="file" id="d-imp" accept=".json" hidden></label></div>
     </div>
   </div>
@@ -242,33 +243,14 @@ details summary{cursor:pointer;color:var(--gold);margin-top:10px;font-size:14.5p
   <div class="top"><button class="ib" data-go="home" aria-label="Geri"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 18l-6-6 6-6"/></svg></button><h2>Ayarlar</h2></div>
   <div class="scrollv">
     <div class="card">
-      <h3>ElevenLabs (ses klonu + ses tanıma)</h3>
-      <p class="hint">Anahtar: <a href="https://elevenlabs.io/app/settings/api-keys" target="_blank" rel="noopener">elevenlabs.io → API Keys</a>. Ses klonlama için ücretli plan gerekir. Anahtar sadece bu tarayıcıda durur.</p>
-      <label class="f" for="s-el">API anahtarı</label>
-      <input type="password" id="s-el" autocomplete="off" placeholder="sk_…">
-      <label class="f" for="s-elm">Ses modeli</label>
-      <select id="s-elm">
-        <option value="eleven_multilingual_v2">Multilingual v2: klona en sadık (önerilen)</option>
-        <option value="eleven_v3">v3: en duygulu (gülme, şaşırma etiketleri)</option>
-        <option value="eleven_flash_v2_5">Flash 2.5: en hızlı</option>
-      </select>
-      <label class="f" for="s-sim">Ses benzerliği: <span id="s-simv"></span></label>
-      <input type="range" id="s-sim" min="0.5" max="1" step="0.05" style="width:100%;accent-color:#ff3d7f">
-      <label class="f" for="s-stab">Kararlılık (düşük = daha duygulu): <span id="s-stabv"></span></label>
-      <input type="range" id="s-stab" min="0" max="1" step="0.05" style="width:100%;accent-color:#ff3d7f">
-    </div>
-    <div class="card">
-      <h3>Beyin (konuşma mantığı)</h3>
-      <label class="f" for="s-llm">Sağlayıcı</label>
-      <select id="s-llm">
-        <option value="gemini">Google Gemini (ücretsiz katman var)</option>
-        <option value="claude">Anthropic Claude</option>
-      </select>
-      <p class="hint" id="s-llmh"></p>
-      <label class="f" for="s-lk">API anahtarı</label>
-      <input type="password" id="s-lk" autocomplete="off">
-      <label class="f" for="s-lm">Model</label>
-      <input type="text" id="s-lm">
+      <h3>Bağlantı (TOLUN çiftliği)</h3>
+      <p class="hint">Sesler ve sohbet gizli <b>yanki-veri</b> reposunda durur; cevapları Kaggle'daki modellerimiz üretir (Whisper + Qwen3 + VoxCPM2). Anahtar sadece bu tarayıcıda kalır.</p>
+      <label class="f" for="s-gh">GitHub anahtarı (fine-grained token)</label>
+      <input type="password" id="s-gh" autocomplete="off" placeholder="github_pat_…">
+      <label class="f" for="s-repo">Gizli veri reposu</label>
+      <input type="text" id="s-repo" placeholder="darkpegasuslord28-cpu/yanki-veri">
+      <button class="btn ghost w" id="s-test" style="margin-top:14px">Bağlantıyı test et</button>
+      <p class="hint" id="s-testr"></p>
     </div>
     <div class="card">
       <h3>Sınırlar</h3>
@@ -291,7 +273,7 @@ details summary{cursor:pointer;color:var(--gold);margin-top:10px;font-size:14.5p
 </style>
 <div class="modal" id="m-card"><div class="sheet">
   <h3 id="mc-title"></h3>
-  <p class="hint">Karakterin "beyni". Burayı düzenlersen bir sonraki mesajdan itibaren böyle konuşur.</p>
+  <p class="hint" id="mc-h">Karakterin "beyni". Burayı düzenlersen bir sonraki mesajdan itibaren böyle konuşur.</p>
   <label class="f" for="mc-p">Kişilik kartı</label>
   <textarea id="mc-p" style="min-height:280px;font-size:14.5px"></textarea>
   <div class="acts"><button class="btn" id="mc-save">Kaydet</button><button class="btn ghost" id="mc-clear">Sohbeti temizle</button><button class="btn ghost" id="mc-close">Kapat</button></div>
@@ -308,18 +290,19 @@ const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&
 const uid=()=>Date.now().toString(36)+Math.random().toString(36).slice(2,7);
 const sleep=ms=>new Promise(r=>setTimeout(r,ms));
 let toastT;
-function toast(t){const e=$('toast');e.textContent=t;e.classList.add('on');clearTimeout(toastT);toastT=setTimeout(()=>e.classList.remove('on'),3800)}
+function toast(t){const e=$('toast');e.textContent=t;e.classList.add('on');clearTimeout(toastT);toastT=setTimeout(()=>e.classList.remove('on'),4200)}
 const hm=ts=>{const d=new Date(ts);return d.getHours().toString().padStart(2,'0')+':'+d.getMinutes().toString().padStart(2,'0')};
 const today=()=>{const d=new Date();return d.getFullYear()+'-'+(d.getMonth()+1)+'-'+d.getDate()};
 const fmtDur=s=>{s=Math.max(0,Math.round(s||0));return Math.floor(s/60)+':'+String(s%60).padStart(2,'0')};
 
 /* ---------- ayarlar ---------- */
-const DEF={el:'',elm:'eleven_multilingual_v2',sim:0.95,stab:0.45,llm:'gemini',lk_gemini:'',lk_claude:'',lm_gemini:'gemini-flash-latest',lm_claude:'claude-sonnet-5-5',lim:60,txt:true,auto:true};
+const FARM='darkpegasuslord28-cpu/tolun-farm';
+const DEF={gh:'',repo:'darkpegasuslord28-cpu/yanki-veri',lim:60,txt:true,auto:true};
 let S={...DEF};
 try{Object.assign(S,JSON.parse(localStorage.getItem('yanki_s')||'{}'))}catch(e){}
 const saveS=()=>{try{localStorage.setItem('yanki_s',JSON.stringify(S))}catch(e){}};
 
-/* ---------- IndexedDB ---------- */
+/* ---------- IndexedDB (bu cihazdaki önbellek) ---------- */
 let dbp;
 function db(){return dbp||(dbp=new Promise((res,rej)=>{const r=indexedDB.open('yanki',1);r.onupgradeneeded=()=>{const d=r.result;d.createObjectStore('chars',{keyPath:'id'});const m=d.createObjectStore('msgs',{keyPath:'id'});m.createIndex('c','charId');d.createObjectStore('blobs')};r.onsuccess=()=>res(r.result);r.onerror=()=>rej(r.error)}))}
 async function tx(store,mode,fn){const d=await db();return new Promise((res,rej)=>{const t=d.transaction(store,mode);const s=t.objectStore(store);let out;const r=fn(s);if(r&&'onsuccess' in r)r.onsuccess=()=>{out=r.result};t.oncomplete=()=>res(out);t.onerror=()=>rej(t.error)})}
@@ -329,92 +312,51 @@ const all=st=>tx(st,'readonly',s=>s.getAll());
 const del=(st,k)=>tx(st,'readwrite',s=>s.delete(k));
 const msgsOf=cid=>tx('msgs','readonly',s=>s.index('c').getAll(cid)).then(a=>(a||[]).sort((x,y)=>x.ts-y.ts));
 
-/* ---------- WhatsApp dökümü ayrıştırma ---------- */
+/* ---------- GitHub (gizli veri reposu + çiftlik tetikleme) ---------- */
+const encP=p=>p.split('/').map(encodeURIComponent).join('/');
+async function gh(method,path,body,raw){
+  if(!S.gh)throw new Error('Ayarlar\'dan GitHub anahtarını gir.');
+  const r=await fetch('https://api.github.com'+path,{method,cache:'no-store',headers:{Authorization:'Bearer '+S.gh,Accept:raw?'application/vnd.github.raw+json':'application/vnd.github+json','X-GitHub-Api-Version':'2022-11-28',...(body?{'Content-Type':'application/json'}:{})},body:body?JSON.stringify(body):undefined});
+  if(r.status===404)return null;
+  if(!r.ok){let m=r.status+'';try{m=(await r.json()).message||m}catch(e){}if(r.status===401)m='anahtar geçersiz';if(r.status===403&&/Resource not accessible/i.test(m))m='anahtarın bu repoya izni yok';throw Object.assign(new Error('GitHub: '+m),{status:r.status})}
+  if(raw)return r;return r.status===204?{}:r.json()}
+const cpath=p=>'/repos/'+S.repo+'/contents/'+encP(p);
+const rget=async p=>{const r=await gh('GET',cpath(p)+'?ref=main&t='+Date.now(),null,true);return r?r.blob():null};
+const rjson=async p=>{const b=await rget(p);if(!b)return null;try{return JSON.parse(await b.text())}catch(e){return null}};
+const rls=async d=>{const r=await gh('GET',cpath(d)+'?ref=main&t='+Date.now());return Array.isArray(r)?r:[]};
+const b64=blob=>new Promise((res,rej)=>{const fr=new FileReader();fr.onload=()=>res(String(fr.result).split(',')[1]||'');fr.onerror=()=>rej(fr.error);fr.readAsDataURL(blob)});
+async function rput(p,data,fresh){
+  const content=await b64(data instanceof Blob?data:new Blob([data]));
+  for(let k=0;k<4;k++){
+    const body={message:'yanki: '+p.split('/').pop(),content,branch:'main'};
+    if(!fresh||k>0){const m=await gh('GET',cpath(p)+'?ref=main&t='+Date.now());if(m&&m.sha)body.sha=m.sha}
+    try{return await gh('PUT',cpath(p),body)}catch(e){if(k===3||![409,422,500,502].includes(e.status))throw e;await sleep(1200*(k+1))}}}
+async function rdel(p){try{const m=await gh('GET',cpath(p)+'?ref=main&t='+Date.now());if(m&&m.sha)await gh('DELETE',cpath(p),{message:'yanki: sil',sha:m.sha,branch:'main'})}catch(e){}}
+async function rdelTree(d){for(const f of await rls(d)){if(f.type==='dir')await rdelTree(f.path);else await rdel(f.path)}}
+const dispatch=cid=>gh('POST','/repos/'+FARM+'/actions/workflows/yanki.yml/dispatches',{ref:'main',inputs:{char:cid,repo:S.repo}});
+
+/* ---------- WhatsApp dökümü ---------- */
 const WA_RE=/^‎?\[?(\d{1,2}[./-]\d{1,2}[./-]\d{2,4}),?\s+(\d{1,2}[:.]\d{2}(?:[:.]\d{2})?)\]?\s*(?:-\s*)?([^:]{1,40}?):\s?(.*)$/;
-const SKIP=/(medya dahil edilmedi|media omitted|bu mesaj silindi|this message was deleted|görüntü dahil edilmedi|ses dahil edilmedi|çıkartma dahil edilmedi|<eklendi>|uçtan uca şifreli|end-to-end encrypted|\.(opus|jpg|webp|mp4|pdf) \(dosya eklendi\))/i;
-function parseWA(txt){
-  const lines=txt.replace(/\r/g,'').split('\n');const out=[];
-  for(const raw of lines){const l=raw.replace(/[‎‏‪-‮]/g,'');const m=l.match(WA_RE);
-    if(m){out.push({who:m[3].trim(),t:m[4]})}else if(out.length&&l.trim())out[out.length-1].t+='\n'+l}
-  return out.filter(x=>x.t&&!SKIP.test(x.t))}
-function waPairs(msgs,me){
-  const pairs=[];let q=[],a=[];
-  const flush=()=>{if(a.length){pairs.push({q:q.join('\n').slice(-400),a:a.join('\n').slice(0,500)})}q=[];a=[]};
-  for(const m of msgs){if(m.who===me){a.push(m.t)}else{if(a.length)flush();q.push(m.t);if(q.length>4)q.shift()}}
-  flush();return pairs}
-const TR_STOP=new Set('ve ile bir bu şu o da de mi mı mu mü ne ki ben sen için ama gibi çok daha var yok evet hayır ya şey'.split(' '));
-const toks=s=>(s||'').toLocaleLowerCase('tr').replace(/[^a-zçğıöşü0-9 ]+/gi,' ').split(/\s+/).filter(w=>w.length>1&&!TR_STOP.has(w));
-function retrieve(pairs,query,k=8){
-  if(!pairs?.length)return[];const qt=new Set(toks(query));
-  const scored=pairs.map((p,i)=>{let sc=0;for(const w of toks(p.q))if(qt.has(w))sc+=1;for(const w of toks(p.a))if(qt.has(w))sc+=.5;return{p,sc,i}});
-  const top=scored.filter(x=>x.sc>0).sort((a,b)=>b.sc-a.sc).slice(0,k-3).map(x=>x.p);
-  const rest=pairs.filter(p=>!top.includes(p));
-  while(top.length<k&&rest.length)top.push(rest.splice(Math.floor(Math.random()*rest.length),1)[0]);
-  return top}
+const SKIP=/(medya dahil edilmedi|media omitted|bu mesaj silindi|this message was deleted|dahil edilmedi|uçtan uca şifreli|end-to-end encrypted|\(dosya eklendi\))/i;
+function parseWA(txt){const out=[];for(const raw of txt.replace(/\r/g,'').split('\n')){const l=raw.replace(/[‎‏‪-‮]/g,'');const m=l.match(WA_RE);if(m)out.push({who:m[3].trim(),t:m[4]});else if(out.length&&l.trim())out[out.length-1].t+='\n'+l}return out.filter(x=>x.t&&!SKIP.test(x.t))}
 const MOODS={gunluk:'Günlük',saskin:'Şaşırmış',gergin:'Gergin',simarik:'Şımarık',kapanis:'Kapanış',mutlu:'Mutlu',uzgun:'Üzgün',sinirli:'Sinirli'};
 function moodFromName(n){const s=n.toLocaleLowerCase('tr');
   if(/şaşır|sasir|saskin|şaşkın/.test(s))return'saskin';if(/gergin|stres/.test(s))return'gergin';if(/şımar|simar|naz/.test(s))return'simarik';
-  if(/kapan|veda|bye/.test(s))return'kapanis';if(/mutlu|sevin/.test(s))return'mutlu';if(/üzgün|uzgun/.test(s))return'uzgun';if(/sinir|kız/.test(s))return'sinirli';return'gunluk'}
-const V3TAG={gunluk:'',saskin:'[surprised]',gergin:'[nervous]',simarik:'[playful]',kapanis:'[warmly]',mutlu:'[happy]',uzgun:'[sad]',sinirli:'[annoyed]'};
-
-/* ---------- API'ler ---------- */
-const EL='https://api.elevenlabs.io/v1';
-async function elFetch(path,opt={}){
-  if(!S.el)throw new Error('Ayarlar\'dan ElevenLabs anahtarını gir.');
-  const r=await fetch(EL+path,{...opt,headers:{'xi-api-key':S.el,...(opt.headers||{})}});
-  if(!r.ok){let m=r.status+'';try{const j=await r.json();m=j.detail?.message||j.detail?.status||JSON.stringify(j.detail||j).slice(0,200)}catch(e){}throw new Error('ElevenLabs: '+m)}
-  return r}
-async function stt(blob,name='ses.webm'){
-  const f=new FormData();f.append('model_id','scribe_v1');f.append('language_code','tur');f.append('file',blob,name);
-  const j=await (await elFetch('/speech-to-text',{method:'POST',body:f})).json();return(j.text||'').trim()}
-async function cloneVoice(name,samples,desc){
-  const f=new FormData();f.append('name','Yankı · '+name);f.append('description',(desc||'Yankı demo karakteri').slice(0,500));
-  f.append('remove_background_noise','false');
-  samples.forEach((s,i)=>f.append('files',s.blob,s.name||('ornek'+i+'.m4a')));
-  const j=await (await elFetch('/voices/add',{method:'POST',body:f})).json();return j.voice_id}
-async function tts(voiceId,text){
-  const v3=S.elm==='eleven_v3';
-  const clean=v3?text:text.replace(/\[[^\]]{1,24}\]/g,'').replace(/\s{2,}/g,' ').trim();
-  const stab=v3?(S.stab<.34?0:S.stab<.67?.5:1):S.stab;
-  const body={text:clean,model_id:S.elm,language_code:S.elm==='eleven_flash_v2_5'?'tr':undefined,voice_settings:{stability:stab,similarity_boost:S.sim,style:v3?undefined:0.35,use_speaker_boost:true}};
-  const r=await elFetch('/text-to-speech/'+encodeURIComponent(voiceId)+'?output_format=mp3_44100_128',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(body)});
-  return await r.blob()}
-async function llm(system,history,json=true){
-  const prov=S.llm,key=S['lk_'+prov],model=S['lm_'+prov];
-  if(!key)throw new Error('Ayarlar\'dan beyin (Gemini/Claude) anahtarını gir.');
-  let text='';
-  if(prov==='gemini'){
-    const contents=history.map(h=>({role:h.role==='assistant'?'model':'user',parts:[{text:h.content}]}));
-    const r=await fetch('https://generativelanguage.googleapis.com/v1beta/models/'+encodeURIComponent(model)+':generateContent?key='+encodeURIComponent(key),{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({systemInstruction:{parts:[{text:system}]},contents,generationConfig:{temperature:.95,responseMimeType:json?'application/json':'text/plain'}})});
-    const j=await r.json();if(!r.ok)throw new Error('Gemini: '+(j.error?.message||r.status));
-    text=(j.candidates?.[0]?.content?.parts||[]).map(p=>p.text||'').join('');
-  }else{
-    const msgs=[];for(const h of history){const role=h.role==='assistant'?'assistant':'user';if(msgs.length&&msgs[msgs.length-1].role===role)msgs[msgs.length-1].content+='\n'+h.content;else msgs.push({role,content:h.content})}
-    if(msgs[0]?.role!=='user')msgs.unshift({role:'user',content:'(sohbet başlıyor)'});
-    const r=await fetch('https://api.anthropic.com/v1/messages',{method:'POST',headers:{'Content-Type':'application/json','x-api-key':key,'anthropic-version':'2023-06-01','anthropic-dangerous-direct-browser-access':'true'},body:JSON.stringify({model,max_tokens:1500,temperature:.9,system,messages:msgs})});
-    const j=await r.json();if(!r.ok)throw new Error('Claude: '+(j.error?.message||r.status));
-    text=(j.content||[]).map(c=>c.text||'').join('');
-  }
-  if(!json)return text;
-  const m=text.match(/\{[\s\S]*\}/);if(!m)throw new Error('Beyin geçersiz cevap verdi.');
-  return JSON.parse(m[0])}
+  if(/kapan|veda|bye/.test(s))return'kapanis';if(/mutlu|sevin/.test(s))return'mutlu';if(/üzgün|uzgun/.test(s))return'uzgun';if(/sinir/.test(s))return'sinirli';return'gunluk'}
 
 /* ---------- gezinme ---------- */
 let cur=null;
 function go(v){document.querySelectorAll('.view').forEach(e=>e.classList.toggle('on',e.id==='v-'+v));
   if(v==='home')renderHome();if(v==='data')renderData();if(v==='settings')loadSettings();if(v!=='chat'){cur=null;stopAudio()}}
 document.querySelectorAll('[data-go]').forEach(b=>b.addEventListener('click',()=>go(b.dataset.go)));
-
-function avatar(el,c){el.textContent='';el.style.backgroundImage='';
-  if(c.photo){el.style.backgroundImage='url('+c.photo+')'}else el.textContent=(c.name||'?').charAt(0).toLocaleUpperCase('tr')}
+function avatar(el,c){el.textContent='';el.style.backgroundImage='';if(c.photo)el.style.backgroundImage='url('+c.photo+')';else el.textContent=(c.name||'?').charAt(0).toLocaleUpperCase('tr')}
 
 /* ---------- ana ekran ---------- */
 async function renderHome(){
-  $('keywarn').textContent=(!S.el||!S['lk_'+S.llm])?'⚠ Önce Ayarlar\'dan anahtarları gir':'';
-  const cs=(await all('chars')).sort((a,b)=>(b.last||b.created)-(a.last||a.created));
-  const L=$('chatlist');
+  $('keywarn').textContent=!S.gh?'⚠ Önce Ayarlar\'dan bağlantıyı kur':'';
+  const cs=(await all('chars')).sort((a,b)=>(b.last||b.created)-(a.last||a.created));const L=$('chatlist');
   if(!cs.length){L.innerHTML='<div class="empty">Henüz kimse yok.<br>İlk karakterini oluştur: ses kayıtlarını ve sohbet dökümünü yükle, karşında o kişi olsun.</div>';return}
-  L.innerHTML=cs.map(c=>'<div class="row" data-id="'+esc(c.id)+'"><div class="av on"></div><div style="flex:1"><b>'+esc(c.name)+'</b><small>'+esc(c.lastText||'Sesli mesaj gönder 🎙')+'</small></div><span class="t">'+(c.last?hm(c.last):'')+'</span></div>').join('');
+  L.innerHTML=cs.map(c=>'<div class="row"><div class="av'+(SESS[c.id]&&live(SESS[c.id])?' on':'')+'"></div><div style="flex:1"><b>'+esc(c.name)+'</b><small>'+esc(c.lastText||'Sesli mesaj gönder 🎙')+'</small></div><span class="t">'+(c.last?hm(c.last):'')+'</span></div>').join('');
   L.querySelectorAll('.row').forEach((r,i)=>{avatar(r.querySelector('.av'),cs[i]);r.addEventListener('click',()=>openChat(cs[i].id))})}
 
 /* ---------- yeni karakter ---------- */
@@ -425,88 +367,78 @@ function renderAudio(){$('n-audio-list').innerHTML=nAudio.map((a,i)=>'<div class
   $('n-audio-list').querySelectorAll('select').forEach(s=>s.addEventListener('change',()=>{nAudio[+s.dataset.i].mood=s.value}));
   $('n-audio-list').querySelectorAll('[data-x]').forEach(b=>b.addEventListener('click',()=>{nAudio.splice(+b.dataset.x,1);renderAudio()}))}
 $('n-audio').addEventListener('change',e=>{addAudio(e.target.files);e.target.value=''});
-document.querySelectorAll('.drop').forEach(d=>{d.addEventListener('dragover',e=>{e.preventDefault()});d.addEventListener('drop',e=>{e.preventDefault();const inp=d.querySelector('input');if(inp.id==='n-audio')addAudio(e.dataTransfer.files);else if(inp.id==='n-wa')loadWA(e.dataTransfer.files[0])})});
+document.querySelectorAll('.drop').forEach(d=>{d.addEventListener('dragover',e=>e.preventDefault());d.addEventListener('drop',e=>{e.preventDefault();const inp=d.querySelector('input');if(inp.id==='n-audio')addAudio(e.dataTransfer.files);else if(inp.id==='n-wa')loadWA(e.dataTransfer.files[0])})});
 async function loadWA(f){if(!f)return;if(/\.zip$/i.test(f.name)){toast('Zip yerine içindeki .txt dosyasını seç (Medya olmadan aktar).');return}
   const t=await f.text();const msgs=parseWA(t);if(msgs.length<5){toast('Bu dosyada WhatsApp mesajı bulunamadı.');return}
   const cnt={};msgs.forEach(m=>cnt[m.who]=(cnt[m.who]||0)+1);const who=Object.entries(cnt).sort((a,b)=>b[1]-a[1]);
-  nWA={msgs};$('n-wa-l').textContent='✓ '+msgs.length+' mesaj okundu';
-  const nm=$('n-name').value.trim().toLocaleLowerCase('tr');
+  nWA={raw:t,cnt};$('n-wa-l').textContent='✓ '+msgs.length+' mesaj okundu';const nm=$('n-name').value.trim().toLocaleLowerCase('tr');
   $('n-wa-sel').innerHTML=who.map(([w,c])=>'<option value="'+esc(w)+'"'+(nm&&w.toLocaleLowerCase('tr').includes(nm)?' selected':'')+'>'+esc(w)+' · '+c+' mesaj</option>').join('');
   $('n-wa-who').style.display='block'}
 $('n-wa').addEventListener('change',e=>loadWA(e.target.files[0]));
-
 function step(el,txt,st='run'){let d=el;if(!d){d=document.createElement('div');$('n-prog').appendChild(d)}d.className=st;d.textContent=txt;return d}
-const PERSONA_SYS=`Sen bir karakter analistisin. Sana bir kişinin gerçek ses kayıtlarının yazıya dökümü ve WhatsApp mesajları verilecek. Görevin, bu kişiyi bir yapay zekanın birebir taklit edebilmesi için ayrıntılı bir KİŞİLİK KARTI yazmak.
-Türkçe yaz. Uydurma; sadece verilen veriden çıkar. Kart şu başlıkları içersin:
-- Genel enerji ve karakter (2-3 cümle)
-- Konuşma ritmi (cümle uzunluğu, hızlı/yavaş, dolgu sesleri: "yaa", "şey", "hıı")
-- Sık kullandığı kelimeler/kalıplar ve hitaplar (aynen, tırnak içinde)
-- Yazım tarzı (küçük harf, harf uzatma "çokkk", noktalama, kısaltmalar, emoji ve hangileri)
-- Mizah ve tepki tarzı
-- Ruh hallerine göre konuşması (şaşırınca, gerginken, şımarıkken, günlük, vedalaşırken; kayıt etiketlerinden de yararlan)
-- İlgi alanları ve sık konular (varsa)
-- Asla yapmadığı şeyler (örn. resmî konuşmaz)
-- 8-12 örnek replik (onun ağzından, gerçek verideki gibi)
-Sadece JSON döndür: {"kart":"...tam metin...","ozet":"tek cümle"}`;
 $('n-go').addEventListener('click',async()=>{
   const name=$('n-name').value.trim(),rel=$('n-rel').value.trim(),extra=$('n-extra').value.trim();
-  if(!name)return toast('Karaktere bir ad ver.');
-  if(!nAudio.length)return toast('En az bir ses kaydı ekle.');
+  if(!name)return toast('Karaktere bir ad ver.');if(!nAudio.length)return toast('En az bir ses kaydı ekle.');
   if(!$('n-consent').checked)return toast('Kişinin izni olduğunu onayla.');
-  if(!S.el||!S['lk_'+S.llm]){toast('Önce Ayarlar\'dan anahtarları gir.');return go('settings')}
+  if(!S.gh){toast('Önce Ayarlar\'dan bağlantıyı kur.');return go('settings')}
   const btn=$('n-go');btn.disabled=true;$('n-prog').innerHTML='';
-  const c={id:uid(),name,rel,photo:nPhoto,created:Date.now(),samples:[],pairs:[],waStyle:[],persona:'',voiceId:'',usage:{}};
+  const id=uid();const c={id,name,rel,photo:nPhoto,created:Date.now(),samples:[],usage:{}};
   try{
-    // 1) ses örneklerini dök
-    const s1=step(null,'Ses kayıtları dinleniyor (0/'+nAudio.length+')…');const trans=[];
-    for(let i=0;i<nAudio.length;i++){const a=nAudio[i];let t='';try{t=await stt(a.blob,a.name)}catch(e){if(i===0)throw e}
-      trans.push({mood:a.mood,text:t});c.samples.push({name:a.name,mood:a.mood,text:t,key:c.id+'_s'+i});await put('blobs',a.blob,c.id+'_s'+i);s1.textContent='Ses kayıtları dinleniyor ('+(i+1)+'/'+nAudio.length+')…'}
-    step(s1,'Ses kayıtları yazıya döküldü ('+nAudio.length+')','ok');
-    // 2) whatsapp
-    let waSample='';
-    if(nWA){const me=$('n-wa-sel').value;const mine=nWA.msgs.filter(m=>m.who===me);
-      c.pairs=waPairs(nWA.msgs,me).slice(-1500);c.waName=me;c.waCount=mine.length;
-      c.waStyle=mine.slice(-400).map(m=>m.t).filter(t=>t.length<220);
-      const pick=mine.slice(-350).map(m=>m.t);waSample=pick.join('\n').slice(-14000);
-      step(null,'WhatsApp: '+mine.length+' mesaj, '+c.pairs.length+' örnek konuşma çıkarıldı','ok')}
-    // 3) kişilik
-    const s3=step(null,'Kişilik kartı çıkarılıyor…');
-    const input='KİŞİ: '+name+(rel?' (kullanıcıya göre: '+rel+')':'')+'\n\nSES KAYITLARI (etiket: metin):\n'+trans.map(t=>'['+MOODS[t.mood]+'] '+(t.text||'(anlaşılamadı)')).join('\n')+(waSample?'\n\nWHATSAPP MESAJLARI ('+name+' yazdı, son mesajlar):\n'+waSample:'')+(extra?'\n\nKULLANICININ NOTLARI:\n'+extra:'');
-    const p=await llm(PERSONA_SYS,[{role:'user',content:input}]);
-    c.persona=(p.kart||'').trim()+(extra?'\n\nEk notlar: '+extra:'');c.ozet=p.ozet||'';
-    step(s3,'Kişilik kartı hazır','ok');
-    // 4) klon
-    const s4=step(null,'Ses klonlanıyor…');
-    c.voiceId=await cloneVoice(name,nAudio,c.ozet);
-    step(s4,'Ses klonlandı','ok');
+    const s1=step(null,'Ses kayıtları gizli depoya yükleniyor (0/'+nAudio.length+')…');
+    for(let i=0;i<nAudio.length;i++){const a=nAudio[i];const ext=((a.name.match(/\.([a-z0-9]{2,5})$/i)||[])[1]||'m4a').toLowerCase();const fn='s'+i+'_'+a.mood+'.'+ext;
+      await rput('chars/'+id+'/samples/'+fn,a.blob,true);await put('blobs',a.blob,id+'_s'+i);c.samples.push({name:fn,orig:a.name,mood:a.mood,key:id+'_s'+i});s1.textContent='Ses kayıtları gizli depoya yükleniyor ('+(i+1)+'/'+nAudio.length+')…'}
+    step(s1,nAudio.length+' ses kaydı yüklendi','ok');
+    const meta={name,rel,extra,created:c.created};
+    if(nWA){meta.waName=$('n-wa-sel').value;c.waCount=nWA.cnt[meta.waName]||0;await rput('chars/'+id+'/wa.txt',nWA.raw.slice(-2000000),true);step(null,'WhatsApp dökümü yüklendi ('+c.waCount+' mesajı)','ok')}
+    await rput('chars/'+id+'/meta.json',JSON.stringify(meta,null,1),true);
     await put('chars',c);
-    step(null,name+' hazır. Sohbet açılıyor…','ok');
+    step(null,name+' kaydedildi. İlk bağlantıda sesi ve kişiliği hazırlanacak.','ok');
     nAudio=[];nWA=null;nPhoto='';['n-name','n-rel','n-extra'].forEach(i=>$(i).value='');$('n-consent').checked=false;renderAudio();$('n-wa-who').style.display='none';$('n-wa-l').textContent='💬 Sohbet dökümü (.txt) seç';$('n-photo-l').textContent='Fotoğraf seç';
-    await sleep(700);openChat(c.id);
-  }catch(e){step(null,'Hata: '+e.message,'err');if(c.persona||c.samples.length){/* yarım kalanı sakla */}}
-  finally{btn.disabled=false}
-});
+    await sleep(600);await openChat(id);connect(id);
+  }catch(e){step(null,'Hata: '+e.message,'err')}finally{btn.disabled=false}});
+
+/* ---------- oturum (Kaggle) durumu ---------- */
+const SESS={};   // cid → {state,ts,msg}
+const live=s=>s&&['hazir','yaziyor'].includes(s.state)&&Date.now()-s.ts<4*60e3;
+const busyS=s=>s&&['sirada','kuruluyor'].includes(s.state)&&Date.now()-s.ts<25*60e3;
+async function refreshStatus(cid){try{const s=await rjson('sessions/'+cid+'/status.json');SESS[cid]=s||{state:'yok',ts:0};}catch(e){}return SESS[cid]}
+async function connect(cid){
+  const s=await refreshStatus(cid);
+  if(live(s)||busyS(s)){paintStatus();return}
+  try{await rput('sessions/'+cid+'/status.json',JSON.stringify({state:'sirada',ts:Date.now(),msg:'Kaggle sırası bekleniyor'}));await dispatch(cid);
+    SESS[cid]={state:'sirada',ts:Date.now(),msg:'Kaggle sırası bekleniyor'};toast('Bağlanılıyor… İlk bağlantı birkaç dakika sürebilir.')}
+  catch(e){toast(e.message+(e.status===403||e.status===404?' (anahtarın tolun-farm için Actions izni olmalı)':''))}
+  paintStatus()}
+function paintStatus(){
+  if(!cur||!chr)return;const s=SESS[cur];let t='çevrimdışı',L=false,btn=true;
+  if(live(s)){btn=false;L=s.state==='yaziyor';t=L?'ses kaydediyor…':'çevrimiçi'}
+  else if(busyS(s)){btn=false;L=true;const m=Math.floor((Date.now()-s.ts)/60e3);t=(s.state==='sirada'?'bağlanıyor':(s.msg||'hazırlanıyor').toLocaleLowerCase('tr'))+'…'+(m?' ('+m+' dk)':'')}
+  else if(s&&s.state==='hata'){t='hata: '+(s.msg||'').slice(0,60)}
+  setStatus(t,L);$('c-conn').style.display=btn?'':'none';$('c-av').classList.toggle('on',live(s));
+  const pend=(chr.pending||[]).length;
+  if(pend){typing(true,live(s)?(s.state==='yaziyor'?chr.name+' ses kaydediyor…':chr.name+' dinliyor…'):busyS(s)?chr.name+'\'e bağlanılıyor…':'Bağlantı bekleniyor…')}else typing(false)}
+$('c-conn').addEventListener('click',()=>chr&&connect(chr.id));
 
 /* ---------- sohbet ---------- */
-let chr=null,busy=false,audioEl=null,playingBtn=null;
-async function openChat(id){chr=await get('chars',id);if(!chr)return;cur=id;go('chat');cur=id;
-  avatar($('c-av'),chr);$('c-name').textContent=chr.name;setStatus('çevrimiçi');
+let chr=null,audioEl=null,playingBtn=null;
+async function openChat(id){chr=await get('chars',id);if(!chr)return;go('chat');cur=id;
+  avatar($('c-av'),chr);$('c-name').textContent=chr.name;setStatus('…');
   const ms=await msgsOf(id);$('c-msgs').innerHTML='';let lastDay='';
   for(const m of ms){const d=new Date(m.ts).toLocaleDateString('tr-TR',{day:'numeric',month:'long'});if(d!==lastDay){addDay(d);lastDay=d}await addMsg(m,false)}
-  if(!ms.length){addDay('Bugün');const hi=document.createElement('div');hi.className='day';hi.textContent=chr.name+' ile sohbet başladı. Sesli mesaj gönder 🎙';$('c-msgs').appendChild(hi)}
-  ensureTyping();scrollEnd()}
-function setStatus(t,live){const s=$('c-status');s.textContent=t;s.classList.toggle('live',!!live)}
-function addDay(t){const d=document.createElement('div');d.className='day';d.textContent=t;$('c-msgs').appendChild(d)}
+  if(!ms.length){addDay('Bugün');addDay(chr.name+' ile sohbet başladı. Sesli mesaj gönder 🎙')}
+  ensureTyping();scrollEnd();await refreshStatus(id);paintStatus()}
+function setStatus(t,L){const s=$('c-status');s.textContent=t;s.classList.toggle('live',!!L)}
+function addDay(t){const d=document.createElement('div');d.className='day';d.textContent=t;$('c-msgs').insertBefore(d,$('c-typing'))}
 function ensureTyping(){let t=$('c-typing');if(!t){t=document.createElement('div');t.id='c-typing';t.className='typing';t.innerHTML='<span class="bars"><i></i><i></i><i></i><i></i></span><span id="c-typt"></span>'}$('c-msgs').appendChild(t);return t}
-function typing(on,txt){const t=ensureTyping();t.classList.toggle('on',on);$('c-typt').textContent=txt||'';if(on)scrollEnd()}
+function typing(on,txt){const t=ensureTyping();const was=t.classList.contains('on');t.classList.toggle('on',on);$('c-typt').textContent=txt||'';if(on&&!was)scrollEnd()}
 const scrollEnd=()=>{const m=$('c-msgs');requestAnimationFrame(()=>m.scrollTop=m.scrollHeight)};
-async function peaks(blob,n=34){try{const ac=new (window.AudioContext||window.webkitAudioContext)();const buf=await ac.decodeAudioData(await blob.arrayBuffer());const d=buf.getChannelData(0);const step=Math.floor(d.length/n);const out=[];for(let i=0;i<n;i++){let mx=0;for(let j=i*step;j<(i+1)*step;j+=16)mx=Math.max(mx,Math.abs(d[j]));out.push(mx)}const top=Math.max(...out,.01);ac.close();return{p:out.map(v=>v/top),dur:buf.duration}}catch(e){return{p:Array.from({length:n},()=>.3+Math.random()*.7),dur:0}}}
+async function peaks(blob,n=34){try{const ac=new (window.AudioContext||window.webkitAudioContext)();const buf=await ac.decodeAudioData(await blob.arrayBuffer());const d=buf.getChannelData(0);const st=Math.floor(d.length/n);const out=[];for(let i=0;i<n;i++){let mx=0;for(let j=i*st;j<(i+1)*st;j+=16)mx=Math.max(mx,Math.abs(d[j]));out.push(mx)}const top=Math.max(...out,.01);ac.close();return{p:out.map(v=>v/top),dur:buf.duration}}catch(e){return{p:Array.from({length:n},()=>.3+Math.random()*.7),dur:0}}}
 async function addMsg(m,anim=true){
-  const el=document.createElement('div');el.className='m '+(m.role==='user'?'me':'them');if(!anim)el.style.animation='none';
+  const el=document.createElement('div');el.className='m '+(m.role==='user'?'me':'them');el.dataset.id=m.id;if(!anim)el.style.animation='none';
   if(m.audio){const blob=await get('blobs',m.audio);
-    el.innerHTML='<div class="vn"><button class="pl" aria-label="Çal"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></button><div class="wave">'+(m.peaks||[]).map(v=>'<i style="height:'+Math.round(8+v*92)+'%"></i>').join('')+'</div><span class="d">'+fmtDur(m.dur)+'</span></div>'+((m.role!=='user'&&S.txt||m.role==='user')&&m.text?'<div class="sub"></div>':'')+'<span class="tm">'+hm(m.ts)+'</span>';
-    const sub=el.querySelector('.sub');if(sub)sub.textContent=m.role==='user'?m.text:m.text.replace(/\[[^\]]{1,24}\]\s*/g,'');
-    const pb=el.querySelector('.pl');if(blob){pb.addEventListener('click',()=>play(blob,pb,el.querySelector('.wave')));el._play=()=>play(blob,pb,el.querySelector('.wave'))}
+    el.innerHTML='<div class="vn"><button class="pl" aria-label="Çal"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></button><div class="wave">'+(m.peaks||[]).map(v=>'<i style="height:'+Math.round(8+v*92)+'%"></i>').join('')+'</div><span class="d">'+fmtDur(m.dur)+'</span></div>'+((m.role==='user'||S.txt)&&m.text?'<div class="sub"></div>':'')+'<span class="tm">'+hm(m.ts)+'</span>';
+    const sub=el.querySelector('.sub');if(sub)sub.textContent=m.text;
+    const pb=el.querySelector('.pl');if(blob){const go_=()=>play(blob,pb,el.querySelector('.wave'));pb.addEventListener('click',go_);el._play=go_}
   }else{el.innerHTML='<div class="tx"></div><span class="tm">'+hm(m.ts)+'</span>';el.querySelector('.tx').textContent=m.text}
   $('c-msgs').insertBefore(el,$('c-typing'));if(anim)scrollEnd();return el}
 const PLAY='<svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>',PAUSE='<svg viewBox="0 0 24 24" fill="currentColor"><path d="M7 5h4v14H7zM13 5h4v14h-4z"/></svg>';
@@ -518,119 +450,115 @@ function play(blob,btn,wave){if(playingBtn===btn){stopAudio();return}stopAudio()
 
 /* kayıt */
 let rec=null,recChunks=[],recStart=0,recTimer=null,recStream=null,recAn=null,recCancel=false;
+const MIC_SVG='<svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></svg>';
 $('c-mic').addEventListener('click',async()=>{
   const txt=$('c-text').value.trim();
-  if(!rec&&txt){$('c-text').value='';$('c-text').style.height='48px';return send({text:txt})}
+  if(!rec&&txt){$('c-text').value='';$('c-text').style.height='48px';$('c-mic').innerHTML=MIC_SVG;return send({text:txt})}
   if(rec){recCancel=false;rec.stop();return}
-  if(busy)return toast(chr.name+' cevap veriyor, biraz bekle…');
   try{recStream=await navigator.mediaDevices.getUserMedia({audio:{echoCancellation:true,noiseSuppression:true}})}catch(e){return toast('Mikrofon izni gerekli.')}
   const mt=['audio/webm;codecs=opus','audio/mp4','audio/webm'].find(t=>window.MediaRecorder&&MediaRecorder.isTypeSupported(t))||'';
   rec=new MediaRecorder(recStream,mt?{mimeType:mt}:undefined);recChunks=[];
   rec.ondataavailable=e=>e.data.size&&recChunks.push(e.data);
-  rec.onstop=()=>{const dur=(Date.now()-recStart)/1000;const blob=new Blob(recChunks,{type:rec.mimeType||'audio/webm'});recStream.getTracks().forEach(t=>t.stop());clearInterval(recTimer);recAn&&recAn.close();rec=null;
+  rec.onstop=()=>{const dur=(Date.now()-recStart)/1000;const blob=new Blob(recChunks,{type:rec.mimeType||'audio/webm'});recStream.getTracks().forEach(t=>t.stop());clearInterval(recTimer);try{recAn&&recAn.close()}catch(e){}rec=null;
     $('c-mic').classList.remove('rec');$('c-rec').classList.remove('on');$('c-text').style.display='';
     if(!recCancel&&dur>0.6)send({blob,dur});recCancel=false};
   rec.start();recStart=Date.now();$('c-mic').classList.add('rec');$('c-rec').classList.add('on');$('c-text').style.display='none';
   recTimer=setInterval(()=>$('c-rect').textContent=fmtDur((Date.now()-recStart)/1000),250);
   try{recAn=new (window.AudioContext||window.webkitAudioContext)();const src=recAn.createMediaStreamSource(recStream);const an=recAn.createAnalyser();an.fftSize=256;src.connect(an);const cv=$('c-recc'),x=cv.getContext('2d');const data=new Uint8Array(an.frequencyBinCount);
-    const draw=()=>{if(!rec)return;cv.width=cv.clientWidth*devicePixelRatio;cv.height=cv.clientHeight*devicePixelRatio;an.getByteFrequencyData(data);x.clearRect(0,0,cv.width,cv.height);const n=28,w=cv.width/n;x.fillStyle='#ff8fb6';for(let i=0;i<n;i++){const v=data[i*2]/255;const h=Math.max(3,v*cv.height);x.fillRect(i*w+1,(cv.height-h)/2,w-3,h)}requestAnimationFrame(draw)};draw()}catch(e){}
-});
+    const draw=()=>{if(!rec)return;cv.width=cv.clientWidth*devicePixelRatio;cv.height=cv.clientHeight*devicePixelRatio;an.getByteFrequencyData(data);x.clearRect(0,0,cv.width,cv.height);const n=28,w=cv.width/n;x.fillStyle='#ff8fb6';for(let i=0;i<n;i++){const v=data[i*2]/255;const h=Math.max(3,v*cv.height);x.fillRect(i*w+1,(cv.height-h)/2,w-3,h)}requestAnimationFrame(draw)};draw()}catch(e){}});
 $('c-cancel').addEventListener('click',()=>{if(rec){recCancel=true;rec.stop()}});
 $('c-text').addEventListener('input',e=>{const t=e.target;t.style.height='48px';t.style.height=Math.min(140,t.scrollHeight)+'px';
-  $('c-mic').innerHTML=t.value.trim()?'<svg viewBox="0 0 24 24" fill="#fff"><path d="M3 20l18-8L3 4v6l12 2-12 2z"/></svg>':'<svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></svg>'});
+  $('c-mic').innerHTML=t.value.trim()?'<svg viewBox="0 0 24 24" fill="#fff"><path d="M3 20l18-8L3 4v6l12 2-12 2z"/></svg>':MIC_SVG});
 $('c-text').addEventListener('keydown',e=>{if(e.key==='Enter'&&!e.shiftKey){e.preventDefault();$('c-mic').click()}});
 
-function chatSystem(c,examples){
-  const v3=S.elm==='eleven_v3';
-  return `Sen ${c.name}'sın${c.rel?' ('+c.rel+')':''}. Karşındaki kişiyle WhatsApp'ta SESLİ MESAJLA konuşuyorsun. Gerçek bir insan gibi, tamamen ${c.name}'ın ağzından konuş.
-
-KİŞİLİK KARTIN:
-${c.persona}
-
-${examples.length?`GERÇEK KONUŞMALARINDAN ÖRNEKLER (tarzını buradan al, aynen kopyalama):
-${examples.map(p=>'Karşıdaki: '+p.q.replace(/\n/g,' / ')+'\n'+c.name+': '+p.a.replace(/\n/g,' / ')).join('\n\n')}
-`:''}
-KURALLAR:
-- Sesli mesaj konuşuyorsun: konuşma dili, doğal, yazı dili değil. Emoji yazma (seslendirilecek). "yaa", "hıı", "ay", gülme gibi doğal sesleri kişiliğine uygunsa kullan.
-- Uzunluk: çoğu zaman 1-3 cümle; konu gerektirirse en fazla 5-6 cümle.
-- Kişilik kartındaki kelimeleri, hitapları ve ruh hallerini kullan. Her cevapta aynı kalıbı tekrarlama.
-- Rolünden çıkma, kendini yapay zeka olarak tanıtma. Zararlı, yasa dışı veya müstehcen içerik üretme; böyle bir şey istenirse ${c.name} gibi geçiştir.
-- Sayıları ve kısaltmaları okunduğu gibi yaz (örn. "saat beş").
-${v3?'- Duyguyu sesle vermek için metnin içine İngilizce ses etiketleri koyabilirsin: [laughs], [giggles], [sighs], [surprised], [whispers], [excited], [nervous]. Az ve yerinde kullan.':''}
-Sadece JSON döndür: {"metin":"söyleyeceğin cümleler","duygu":"gunluk|saskin|gergin|simarik|kapanis|mutlu|uzgun|sinirli"}`}
-
 async function send({text,blob,dur}){
-  if(busy)return;const c=chr;if(!c)return;
-  const d=today();c.usage=c.usage||{};const used=c.usage[d]||0;
-  if(used>=S.lim){toast('Günlük sınır doldu ('+S.lim+'). Ayarlar\'dan değiştirebilirsin.');return}
-  busy=true;
-  const um={id:uid(),charId:c.id,role:'user',ts:Date.now(),text:text||''};
-  let el;
+  const c=chr;if(!c)return;const d=today();c.usage=c.usage||{};const used=c.usage[d]||0;
+  if(used>=S.lim)return toast('Günlük sınır doldu ('+S.lim+'). Ayarlar\'dan değiştirebilirsin.');
+  const mid=uid();const um={id:mid,charId:c.id,role:'user',ts:Date.now(),text:text||''};
   try{
-    if(blob){um.audio=um.id+'_a';await put('blobs',blob,um.audio);const pk=await peaks(blob);um.peaks=pk.p;um.dur=pk.dur||dur;el=await addMsg(um);
-      setStatus('dinliyor…',true);um.text=await stt(blob,'mesaj.'+(blob.type.includes('mp4')?'m4a':'webm'));
-      if(!um.text){um.text='(anlaşılamadı)'}const sub=document.createElement('div');sub.className='sub';sub.textContent=um.text;el.insertBefore(sub,el.querySelector('.tm'))}
-    else{el=await addMsg(um)}
-    await put('msgs',um);
-    // cevap
-    await sleep(500+Math.random()*700);setStatus('ses kaydediyor…',true);typing(true,c.name+' ses kaydediyor…');
-    const hist=(await msgsOf(c.id)).slice(-24).map(m=>({role:m.role==='user'?'user':'assistant',content:m.text||''}));
-    const ex=retrieve(c.pairs,um.text,8);
-    const r=await llm(chatSystem(c,ex),hist);
-    let say=(r.metin||'').trim();const mood=MOODS[r.duygu]?r.duygu:'gunluk';
-    if(!say)throw new Error('Boş cevap geldi.');
-    if(S.elm==='eleven_v3'&&V3TAG[mood]&&!/^\[/.test(say))say=V3TAG[mood]+' '+say;
-    const ab=await tts(c.voiceId,say);
-    const am={id:uid(),charId:c.id,role:'assistant',ts:Date.now(),text:say,mood,audio:''};am.audio=am.id+'_a';await put('blobs',ab,am.audio);
-    const pk=await peaks(ab);am.peaks=pk.p;am.dur=pk.dur;
-    // gerçekçi kayıt süresi
-    await sleep(Math.min(2500,Math.max(0,pk.dur*250)));
-    await put('msgs',am);typing(false);setStatus('çevrimiçi');
-    c.usage[d]=used+1;c.last=am.ts;c.lastText='🎙 Sesli mesaj ('+fmtDur(am.dur)+')';await put('chars',c);
-    if(cur===c.id){const e2=await addMsg(am);if(S.auto&&e2._play)e2._play()}
-  }catch(e){typing(false);setStatus('çevrimiçi');toast(e.message)}
-  finally{busy=false}}
+    const hist=(await msgsOf(c.id)).slice(-20).filter(m=>m.text).map(m=>({r:m.role==='user'?'u':'a',t:m.text}));
+    if(blob){um.audio=mid+'_a';await put('blobs',blob,um.audio);const pk=await peaks(blob);um.peaks=pk.p;um.dur=pk.dur||dur}
+    await put('msgs',um);await addMsg(um);
+    c.pending=[...(c.pending||[]),mid];c.usage[d]=used+1;await put('chars',c);paintStatus();
+    const job={id:mid,ts:um.ts,history:hist};
+    if(blob){const ext=blob.type.includes('mp4')?'m4a':blob.type.includes('ogg')?'ogg':'webm';job.audio=mid+'.'+ext;await rput('sessions/'+c.id+'/inbox/'+job.audio,blob,true)}else job.text=text;
+    await rput('sessions/'+c.id+'/inbox/'+mid+'.json',JSON.stringify(job),true);
+    const s=SESS[c.id];if(!live(s)&&!busyS(s))connect(c.id);
+  }catch(e){toast(e.message);c.pending=(c.pending||[]).filter(x=>x!==mid);await put('chars',c);paintStatus()}}
+
+/* cevap bekleme döngüsü */
+let polling=false;
+async function poll(){
+  if(polling||!S.gh)return;polling=true;
+  try{
+    if(cur){await refreshStatus(cur);paintStatus()}
+    for(const c of await all('chars')){
+      for(const mid of [...(c.pending||[])]){
+        const r=await rjson('sessions/'+c.id+'/outbox/'+mid+'.json');if(!r)continue;
+        const fresh=await get('chars',c.id);fresh.pending=(fresh.pending||[]).filter(x=>x!==mid);
+        if(r.error){toast(c.name+': cevap üretilemedi ('+String(r.error).slice(0,80)+')');await put('chars',fresh);if(chr&&chr.id===c.id)chr=fresh;continue}
+        if(r.heard){const um=(await msgsOf(c.id)).find(m=>m.id===mid);if(um&&um.audio&&!um.text){um.text=r.heard;await put('msgs',um);const el=document.querySelector('.m[data-id="'+mid+'"]');if(el&&!el.querySelector('.sub')){const sub=document.createElement('div');sub.className='sub';sub.textContent=r.heard;el.insertBefore(sub,el.querySelector('.tm'))}}}
+        const ab=await rget('sessions/'+c.id+'/outbox/'+r.audio);if(!ab){continue}
+        const blob=new Blob([ab],{type:'audio/mpeg'});const am={id:mid+'r',charId:c.id,role:'assistant',ts:Date.now(),text:r.text||'',mood:r.mood,audio:mid+'r_a'};
+        await put('blobs',blob,am.audio);const pk=await peaks(blob);am.peaks=pk.p;am.dur=pk.dur||r.dur;await put('msgs',am);
+        fresh.last=am.ts;fresh.lastText='🎙 Sesli mesaj ('+fmtDur(am.dur)+')';await put('chars',fresh);
+        rdel('sessions/'+c.id+'/outbox/'+mid+'.json');rdel('sessions/'+c.id+'/outbox/'+r.audio);
+        if(chr&&chr.id===c.id){chr=fresh;const e2=await addMsg(am);paintStatus();if(S.auto&&e2._play)e2._play()}else toast(c.name+' sana sesli mesaj gönderdi 🎙')}}
+  }catch(e){if(e.status===401)toast('GitHub anahtarı geçersiz.')}
+  finally{polling=false}}
+setInterval(()=>{if(!document.hidden)poll()},3500);
+document.addEventListener('visibilitychange',()=>{if(!document.hidden)poll()});
 
 /* karakter kartı */
-$('c-info').addEventListener('click',()=>{if(!chr)return;$('mc-title').textContent=chr.name;$('mc-p').value=chr.persona||'';$('m-card').classList.add('on')});
+async function loadPersona(c){try{return await rjson('chars/'+c.id+'/persona.json')}catch(e){return null}}
+$('c-info').addEventListener('click',async()=>{if(!chr)return;$('mc-title').textContent=chr.name;$('mc-p').value='Yükleniyor…';$('m-card').classList.add('on');
+  const p=await loadPersona(chr);$('mc-p').value=p&&p.kart?p.kart:'';$('mc-h').textContent=p&&p.kart?'Karakterin "beyni". Düzenlersen bir sonraki mesajdan itibaren böyle konuşur.':'Kişilik kartı ilk bağlantıda kayıtlardan ve WhatsApp dökümünden otomatik çıkarılır.'});
 $('mc-close').addEventListener('click',()=>$('m-card').classList.remove('on'));
 $('m-card').addEventListener('click',e=>{if(e.target.id==='m-card')$('m-card').classList.remove('on')});
-$('mc-save').addEventListener('click',async()=>{chr.persona=$('mc-p').value;await put('chars',chr);$('m-card').classList.remove('on');toast('Kişilik güncellendi.')});
-$('mc-clear').addEventListener('click',async()=>{const ms=await msgsOf(chr.id);for(const m of ms){await del('msgs',m.id);if(m.audio)await del('blobs',m.audio)}$('m-card').classList.remove('on');openChat(chr.id);toast('Sohbet temizlendi.')});
+async function savePersona(c,kart){const p=(await loadPersona(c))||{};p.kart=kart;await rput('chars/'+c.id+'/persona.json',JSON.stringify(p,null,1))}
+$('mc-save').addEventListener('click',async()=>{try{await savePersona(chr,$('mc-p').value);$('m-card').classList.remove('on');toast('Kişilik güncellendi.')}catch(e){toast(e.message)}});
+$('mc-clear').addEventListener('click',async()=>{const ms=await msgsOf(chr.id);for(const m of ms){await del('msgs',m.id);if(m.audio)await del('blobs',m.audio)}chr.pending=[];await put('chars',chr);$('m-card').classList.remove('on');openChat(chr.id);toast('Sohbet temizlendi.')});
 
 /* ---------- veri merkezi ---------- */
 async function renderData(){
   const cs=await all('chars');const L=$('d-list');
   if(!cs.length){L.innerHTML='<div class="card empty">Henüz karakter yok.</div>';return}
   const counts={};for(const m of await all('msgs'))counts[m.charId]=(counts[m.charId]||0)+1;
-  L.innerHTML=cs.map(c=>'<div class="card" data-id="'+esc(c.id)+'"><div class="dch"><div class="av"></div><div><h3>'+esc(c.name)+'</h3><p class="hint">'+esc(c.ozet||c.rel||'')+'</p></div></div>'+
+  L.innerHTML=cs.map(c=>'<div class="card"><div class="dch"><div class="av"></div><div><h3>'+esc(c.name)+'</h3><p class="hint pz">'+esc(c.rel||'')+'</p></div></div>'+
     '<div class="stat"><div><b>'+(c.samples?.length||0)+'</b><small>ses örneği</small></div><div><b>'+(c.waCount||0)+'</b><small>WA mesajı</small></div><div><b>'+(counts[c.id]||0)+'</b><small>sohbet mesajı</small></div></div>'+
-    '<details><summary>Ses örnekleri ve dökümleri</summary>'+(c.samples||[]).map((s,i)=>'<div class="samp"><button class="ib" data-play="'+i+'" style="width:36px;height:36px">▶</button><span>'+esc(MOODS[s.mood]||'')+': '+esc((s.text||'').slice(0,90))+'</span></div>').join('')+'</details>'+
-    '<details><summary>Kişilik kartı</summary><textarea class="pp" style="min-height:240px;margin-top:10px;font-size:14px"></textarea><div class="acts"><button class="btn" data-save>Kaydet</button></div></details>'+
-    '<div class="acts"><button class="btn" data-open>Sohbet</button><button class="btn ghost" data-reclone>Sesi yeniden klonla</button><button class="btn ghost" data-del>Sil</button></div></div>').join('');
-  L.querySelectorAll('.card[data-id]').forEach((card,i)=>{const c=cs[i];avatar(card.querySelector('.av'),c);card.querySelector('.pp').value=c.persona||'';
+    '<details class="ds"><summary>Ses örnekleri</summary><div class="sl"></div></details>'+
+    '<details class="dp"><summary>Kişilik kartı</summary><textarea class="pp" style="min-height:240px;margin-top:10px;font-size:14px" placeholder="İlk bağlantıda otomatik çıkarılacak."></textarea><div class="acts"><button class="btn" data-save>Kaydet</button></div></details>'+
+    '<div class="acts"><button class="btn" data-open>Sohbet</button><button class="btn ghost" data-reclone>Kişiliği yeniden çıkar</button><button class="btn ghost" data-del>Sil</button></div></div>').join('');
+  L.querySelectorAll('.card').forEach((card,i)=>{const c=cs[i];if(!c)return;avatar(card.querySelector('.av'),c);
     card.querySelector('[data-open]').addEventListener('click',()=>openChat(c.id));
-    card.querySelector('[data-save]').addEventListener('click',async()=>{c.persona=card.querySelector('.pp').value;await put('chars',c);toast('Kaydedildi.')});
-    card.querySelectorAll('[data-play]').forEach(b=>b.addEventListener('click',async()=>{const bl=await get('blobs',c.samples[+b.dataset.play].key);if(bl){stopAudio();audioEl=new Audio(URL.createObjectURL(bl));audioEl.play().catch(()=>{})}}));
-    card.querySelector('[data-reclone]').addEventListener('click',async e=>{const b=e.target;b.disabled=true;b.textContent='Klonlanıyor…';try{const ss=[];for(const s of c.samples){const bl=await get('blobs',s.key);if(bl)ss.push({name:s.name,blob:bl})}if(!ss.length)throw new Error('Ses örneği yok.');const old=c.voiceId;c.voiceId=await cloneVoice(c.name,ss,c.ozet);await put('chars',c);if(old)elFetch('/voices/'+encodeURIComponent(old),{method:'DELETE'}).catch(()=>{});toast('Ses yeniden klonlandı.')}catch(err){toast(err.message)}b.disabled=false;b.textContent='Sesi yeniden klonla'});
+    let P=null;const lp=async()=>P||(P=await loadPersona(c)||{});
+    card.querySelector('.ds').addEventListener('toggle',async e=>{if(!e.target.open)return;const p=await lp();const tr=Object.fromEntries((p.samples||[]).map(s=>[s.name,s.text]));
+      const sl=card.querySelector('.sl');sl.innerHTML=(c.samples||[]).map((s,j)=>'<div class="samp"><button class="ib" data-play="'+j+'" style="width:36px;height:36px">▶</button><span>'+esc(MOODS[s.mood]||'')+': '+esc((tr[s.name]||'(ilk bağlantıda yazıya dökülecek)').slice(0,90))+'</span></div>').join('');
+      sl.querySelectorAll('[data-play]').forEach(b=>b.addEventListener('click',async()=>{const bl=await get('blobs',c.samples[+b.dataset.play].key);if(bl){stopAudio();audioEl=new Audio(URL.createObjectURL(bl));audioEl.play().catch(()=>{})}}))});
+    card.querySelector('.dp').addEventListener('toggle',async e=>{if(!e.target.open)return;const p=await lp();card.querySelector('.pp').value=p.kart||'';if(p.ozet)card.querySelector('.pz').textContent=p.ozet});
+    card.querySelector('[data-save]').addEventListener('click',async()=>{try{await savePersona(c,card.querySelector('.pp').value);P=null;toast('Kaydedildi.')}catch(err){toast(err.message)}});
+    card.querySelector('[data-reclone]').addEventListener('click',async()=>{try{const p=await lp();delete p.kart;await rput('chars/'+c.id+'/persona.json',JSON.stringify(p,null,1));P=null;toast('Bir sonraki bağlantıda kişilik yeniden çıkarılacak.')}catch(err){toast(err.message)}});
     card.querySelector('[data-del]').addEventListener('click',async e=>{const b=e.target;if(b.dataset.sure!=='1'){b.dataset.sure='1';b.textContent='Emin misin? Tekrar dokun';return}
+      b.disabled=true;b.textContent='Siliniyor…';
       const ms=await msgsOf(c.id);for(const m of ms){await del('msgs',m.id);if(m.audio)await del('blobs',m.audio)}for(const s of c.samples||[])await del('blobs',s.key);
-      if(c.voiceId&&S.el)elFetch('/voices/'+encodeURIComponent(c.voiceId),{method:'DELETE'}).catch(()=>{});await del('chars',c.id);toast(c.name+' silindi.');renderData()})})}
-$('d-exp').addEventListener('click',async()=>{const cs=await all('chars');const data=JSON.stringify({app:'yanki',v:1,chars:cs},null,1);const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([data],{type:'application/json'}));a.download='yanki-yedek.json';a.click()});
+      try{await rdelTree('chars/'+c.id);await rdelTree('sessions/'+c.id)}catch(err){}
+      await del('chars',c.id);toast(c.name+' ve tüm verisi silindi.');renderData()})})}
+$('d-exp').addEventListener('click',async()=>{const cs=(await all('chars')).map(c=>({...c,pending:[]}));const data=JSON.stringify({app:'yanki',v:2,repo:S.repo,chars:cs},null,1);const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([data],{type:'application/json'}));a.download='yanki-yedek.json';a.click()});
 $('d-imp').addEventListener('change',async e=>{const f=e.target.files[0];if(!f)return;try{const j=JSON.parse(await f.text());for(const c of j.chars||[]){if(c.id&&c.name)await put('chars',c)}toast((j.chars||[]).length+' karakter içe aktarıldı.');renderData()}catch(err){toast('Dosya okunamadı.')}});
 
-/* ---------- ayarlar ekranı ---------- */
-function llmHint(){const g=$('s-llm').value==='gemini';
-  $('s-llmh').innerHTML=g?'Anahtar: <a href="https://aistudio.google.com/apikey" target="_blank" rel="noopener">aistudio.google.com/apikey</a>. Ücretsiz katman demo için yeterli.':'Anahtar: <a href="https://console.anthropic.com/settings/keys" target="_blank" rel="noopener">console.anthropic.com → API Keys</a>. Kişiliği en iyi taklit eden seçenek.';
-  $('s-lk').value=S['lk_'+$('s-llm').value]||'';$('s-lm').value=S['lm_'+$('s-llm').value]||DEF['lm_'+$('s-llm').value]}
-function loadSettings(){$('s-el').value=S.el;$('s-elm').value=S.elm;$('s-sim').value=S.sim;$('s-stab').value=S.stab;$('s-llm').value=S.llm;$('s-lim').value=S.lim;$('s-txt').checked=S.txt;$('s-auto').checked=S.auto;llmHint();rng()}
-function rng(){$('s-simv').textContent=Math.round($('s-sim').value*100)+'%';$('s-stabv').textContent=Math.round($('s-stab').value*100)+'%'}
-$('s-sim').addEventListener('input',rng);$('s-stab').addEventListener('input',rng);
-$('s-llm').addEventListener('change',()=>{S['lk_'+S.llm]=$('s-lk').value.trim();S['lm_'+S.llm]=$('s-lm').value.trim();S.llm=$('s-llm').value;llmHint()});
-$('s-save').addEventListener('click',()=>{S.el=$('s-el').value.trim();S.elm=$('s-elm').value;S.sim=+$('s-sim').value;S.stab=+$('s-stab').value;S.llm=$('s-llm').value;S['lk_'+S.llm]=$('s-lk').value.trim();S['lm_'+S.llm]=$('s-lm').value.trim()||DEF['lm_'+S.llm];S.lim=Math.max(1,+$('s-lim').value||60);S.txt=$('s-txt').checked;S.auto=$('s-auto').checked;saveS();toast('Kaydedildi.');go('home')});
+/* ---------- ayarlar ---------- */
+function loadSettings(){$('s-gh').value=S.gh;$('s-repo').value=S.repo;$('s-lim').value=S.lim;$('s-txt').checked=S.txt;$('s-auto').checked=S.auto;$('s-testr').textContent=''}
+function readSettings(){S.gh=$('s-gh').value.trim();S.repo=$('s-repo').value.trim().replace(/^https?:\/\/github\.com\//,'').replace(/\/+$/,'')||DEF.repo;S.lim=Math.max(1,+$('s-lim').value||60);S.txt=$('s-txt').checked;S.auto=$('s-auto').checked}
+$('s-save').addEventListener('click',()=>{readSettings();saveS();toast('Kaydedildi.');go('home')});
+$('s-test').addEventListener('click',async()=>{readSettings();const r=$('s-testr');r.textContent='Kontrol ediliyor…';const out=[];
+  try{const a=await gh('GET','/repos/'+S.repo);out.push(a?(a.private?'✓ Veri reposu bulundu (gizli)':'⚠ Veri reposu herkese AÇIK, gizli yap!'):'✗ Veri reposu bulunamadı ('+S.repo+')');
+    const t=await gh('GET','/repos/'+FARM+'/actions/workflows/yanki.yml');out.push(t?'✓ Çiftlik iş akışı görünüyor':'✗ tolun-farm iş akışına erişim yok (anahtara tolun-farm Actions izni ver)');
+    if(a){await rput('sessions/_test.json',JSON.stringify({ts:Date.now()}));await rdel('sessions/_test.json');out.push('✓ Veri reposuna yazma çalışıyor')}}
+  catch(e){out.push('✗ '+e.message)}
+  r.textContent=out.join(' · ')});
 
 renderHome();
-if(!S.el)setTimeout(()=>toast('Hoş geldin. Önce ⚙ Ayarlar\'dan anahtarlarını gir.'),900);
+if(!S.gh)setTimeout(()=>toast('Hoş geldin. Önce ⚙ Ayarlar\'dan bağlantıyı kur.'),900);
 }
 </script>
 </body>

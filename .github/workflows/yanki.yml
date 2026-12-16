@@ -1,0 +1,52 @@
+name: yanki
+# YANKI sohbet oturumu: uygulama (yanki/index.html) bu iş akışını tetikler → Kaggle'da kaggle_i2v/yanki.py oturumu başlar ve kendi kendine çalışır.
+# Secrets (Oğulcan girer): KAGGLE_USERNAME + KAGGLE_API_TOKEN/KAGGLE_KEY (zaten var) · YANKI_TOKEN = gizli yanki-veri reposuna yazabilen GitHub anahtarı.
+# Kişisel veri (ses, WhatsApp) bu public repoya YAZILMAZ; yalnız gizli repoda ve özel Kaggle çekirdeğinde durur.
+on:
+  workflow_dispatch:
+    inputs:
+      char: { description: "karakter kimliği", required: true }
+      repo: { description: "gizli veri reposu (sahip/ad)", required: true, default: "darkpegasuslord28-cpu/yanki-veri" }
+      llm: { description: "beyin modeli", required: false, default: "Qwen/Qwen3-8B" }
+permissions: { contents: read }
+concurrency: { group: "yanki-${{ inputs.char }}", cancel-in-progress: false }
+jobs:
+  start:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - env:
+          KAGGLE_USERNAME: "${{ secrets.KAGGLE_USERNAME }}"
+          KAGGLE_KEY: "${{ secrets.KAGGLE_KEY }}"
+          KAGGLE_API_TOKEN: "${{ secrets.KAGGLE_API_TOKEN }}"
+          YANKI_TOKEN: "${{ secrets.YANKI_TOKEN }}"
+          CHAR: "${{ inputs.char }}"
+          DREPO: "${{ inputs.repo }}"
+          LLM: "${{ inputs.llm }}"
+        run: |
+          [ -n "$KAGGLE_KEY$KAGGLE_API_TOKEN" ] || { echo "KAGGLE anahtarı yok"; exit 1; }
+          [ -n "$YANKI_TOKEN" ] || { echo "YANKI_TOKEN secret yok (gizli yanki-veri reposu için GitHub anahtarı)"; exit 1; }
+          echo "$CHAR" | grep -qE '^[a-z0-9]{4,40}$' || { echo "geçersiz karakter kimliği"; exit 1; }
+          echo "$DREPO" | grep -qE '^[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+$' || { echo "geçersiz repo"; exit 1; }
+          pip install -q kaggle
+          KAGGLE_USERNAME=$(echo "$KAGGLE_USERNAME" | tr -d ' \r\n' | sed -E 's#^https?://##; s#/+$##; s#.*/##; s#^@##'); export KAGGLE_USERNAME
+          RU=$(kaggle kernels list --mine --page-size 5 -v 2>/dev/null | sed -n 2p | cut -d, -f1 | cut -d/ -f1); [ -n "$RU" ] && [ "${RU,,}" = "${KAGGLE_USERNAME,,}" ] && KAGGLE_USERNAME="$RU"
+          export SLUG="tolun-yanki-$(date -u +%m%d%H%M%S)"
+          mkdir -p k && cp kaggle_i2v/yanki.py k/run.py
+          python3 - <<'PY'
+          import json, os
+          job = {"token": os.environ["YANKI_TOKEN"], "repo": os.environ["DREPO"], "char": os.environ["CHAR"], "llm": os.environ.get("LLM") or "Qwen/Qwen3-8B"}
+          s = open("k/run.py").read()
+          old = 'J = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "job.json")))'
+          assert old in s
+          open("k/run.py", "w").write(s.replace(old, "J = json.loads(" + repr(json.dumps(job)) + ")"))
+          u, slug = os.environ["KAGGLE_USERNAME"], os.environ["SLUG"]
+          json.dump({"id": f"{u}/{slug}", "title": slug, "code_file": "run.py", "language": "python", "kernel_type": "script", "is_private": True,
+                     "enable_gpu": True, "enable_internet": True, "machine_shape": "NvidiaTeslaT4", "dataset_sources": [],
+                     "kernel_sources": [f"{u}/tolun-i2v-tolun-env"], "competition_sources": []}, open("k/kernel-metadata.json", "w"))
+          PY
+          kaggle kernels push -p k 2>&1 | tee push.log
+          rm -f k/run.py
+          grep -qiE "error|limit|maximum|denied|409|403" push.log && { echo "PUSH HATASI (muhtemelen Kaggle eşzamanlı GPU sınırı: aynı anda en fazla 2 iş)"; exit 1; }
+          echo "oturum başlatıldı: $SLUG"

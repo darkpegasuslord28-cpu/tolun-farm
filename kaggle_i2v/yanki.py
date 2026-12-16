@@ -1,0 +1,245 @@
+"""YANKI SOHBET OTURUMU (Kaggle GPU): bir karakterle sesli sohbet.
+Modeller tek kez yüklenir, sonra gizli veri reposundaki (yanki-veri) gelen kutusu birkaç saniyede bir okunur:
+  ses → Whisper large-v3-turbo (yazıya) → Qwen3-8B (karakterin ağzından cevap) → VoxCPM2 (karakterin klon sesi) → giden kutusu.
+Veri yerleşimi (yanki-veri, main):
+  chars/<cid>/meta.json · chars/<cid>/samples/s<i>_<duygu>.<uzantı> · chars/<cid>/wa.txt · chars/<cid>/persona.json (bu betik yazar)
+  sessions/<cid>/status.json · sessions/<cid>/inbox/<mid>.json (+ ses) · sessions/<cid>/outbox/<mid>.json + <mid>.mp3
+Kişisel veri yalnız gizli repoda ve bu özel çekirdekte; tolun-farm'a hiçbir şey yazılmaz."""
+import json, os, sys, time, base64, subprocess, re, random, urllib.request, urllib.error, urllib.parse, traceback, inspect, unicodedata
+J = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "job.json")))
+TOK, REPO, CID = J["token"], J["repo"], J["char"]
+MAX_MIN, IDLE_MIN = J.get("max_min", 60), J.get("idle_min", 12)
+LM_ID = J.get("llm", "Qwen/Qwen3-8B")
+API = "https://api.github.com/repos/" + REPO
+W = "/kaggle/working/yanki"; os.makedirs(W, exist_ok=True)
+MOODS = {"gunluk": "Günlük", "saskin": "Şaşırmış", "gergin": "Gergin", "simarik": "Şımarık", "kapanis": "Kapanış", "mutlu": "Mutlu", "uzgun": "Üzgün", "sinirli": "Sinirli"}
+T0 = time.time()
+def log(*a): print(f"[{round(time.time() - T0)}s]", *a, flush=True)
+
+# ---------- GitHub (contents API) ----------
+def gh(method, path, data=None, raw=False, tries=4):
+    for k in range(tries):
+        req = urllib.request.Request(API + path, method=method, data=json.dumps(data).encode() if data is not None else None,
+            headers={"Authorization": "Bearer " + TOK, "Accept": "application/vnd.github.raw+json" if raw else "application/vnd.github+json",
+                     "User-Agent": "yanki-kaggle", "X-GitHub-Api-Version": "2022-11-28", "Cache-Control": "no-cache"})
+        try:
+            with urllib.request.urlopen(req, timeout=90) as r:
+                b = r.read(); return b if raw else (json.loads(b) if b else {})
+        except urllib.error.HTTPError as e:
+            if e.code == 404: return None
+            if e.code in (409, 422, 500, 502, 503) and k < tries - 1: time.sleep(1.5 * (k + 1)); continue
+            raise RuntimeError(f"GitHub {method} {path} → {e.code} {e.read()[:200]}")
+        except Exception:
+            if k < tries - 1: time.sleep(2 * (k + 1)); continue
+            raise
+q = lambda p: urllib.parse.quote(p)
+def ls(d): r = gh("GET", f"/contents/{q(d)}?ref=main&t={time.time()}"); return r if isinstance(r, list) else []
+def get(p): return gh("GET", f"/contents/{q(p)}?ref=main&t={time.time()}", raw=True)
+def sha_of(p): r = gh("GET", f"/contents/{q(p)}?ref=main&t={time.time()}"); return r.get("sha") if isinstance(r, dict) else None
+def put(p, b, msg="yanki"):
+    if isinstance(b, str): b = b.encode()
+    for k in range(4):
+        d = {"message": msg, "content": base64.b64encode(b).decode(), "branch": "main"}; s = sha_of(p)
+        if s: d["sha"] = s
+        try: return gh("PUT", f"/contents/{q(p)}", d, tries=1)
+        except Exception as e:
+            if k == 3: raise
+            time.sleep(1.5 * (k + 1))
+def rm(p):
+    s = sha_of(p)
+    if s:
+        try: gh("DELETE", f"/contents/{q(p)}", {"message": "yanki: işlendi", "sha": s, "branch": "main"})
+        except Exception as e: log("silinemedi", p, repr(e)[:120])
+def status(state, **kw): put(f"sessions/{CID}/status.json", json.dumps({"state": state, "ts": int(time.time() * 1000), **kw}, ensure_ascii=False), "yanki: durum " + state)
+
+try:
+    status("kuruluyor", msg="Modeller yükleniyor")
+    # ---------- ortam (tolun-env: VoxCPM2 + Whisper önbelleği) ----------
+    def _find_env():
+        for root, dirs, _ in os.walk("/kaggle/input"):
+            if root.count(os.sep) > 6: dirs[:] = []; continue
+            if "whisper" in dirs and "models" in dirs: return root
+    ENV = _find_env() if os.path.isdir("/kaggle/input") else None
+    MODELS = (ENV + "/models") if ENV else "/nonexistent"
+    def M(rid): d = os.path.join(MODELS, rid.replace("/", "__")); return d if os.path.isdir(d) else rid
+    t = time.time()
+    subprocess.run([sys.executable, "-m", "pip", "install", "-q", "-U", "voxcpm", "openai-whisper", "jiwer", "bitsandbytes", "accelerate", "transformers", "resemblyzer"], check=False)
+    log("paketler", round(time.time() - t), "sn · ortam:", ENV)
+    import torch, numpy as np, soundfile as sf, whisper, jiwer
+    NG = torch.cuda.device_count(); D0 = "cuda:0"; D1 = "cuda:1" if NG > 1 else "cuda:0"
+    from voxcpm import VoxCPM
+    tts = VoxCPM.from_pretrained(M("openbmb/VoxCPM2"), load_denoiser=False); SR = tts.tts_model.sample_rate
+    GSIG = set(inspect.signature(tts.generate).parameters)
+    log("VoxCPM2 hazır", SR, sorted(GSIG))
+    asr = whisper.load_model("large-v3-turbo", download_root=(ENV + "/whisper") if ENV else None, device=D0)
+    log("Whisper hazır")
+    try:
+        from resemblyzer import VoiceEncoder, preprocess_wav; VE = VoiceEncoder(device="cpu")
+    except Exception as e: VE = None; log("resemblyzer yok", repr(e)[:100])
+    status("kuruluyor", msg="Beyin yükleniyor")
+    from transformers import AutoTokenizer, AutoModelForCausalLM, BitsAndBytesConfig
+    tok = AutoTokenizer.from_pretrained(LM_ID)
+    lm = AutoModelForCausalLM.from_pretrained(LM_ID, device_map={"": D1}, torch_dtype=torch.float16,
+        quantization_config=BitsAndBytesConfig(load_in_4bit=True, bnb_4bit_quant_type="nf4", bnb_4bit_compute_dtype=torch.float16))
+    log("LLM hazır", LM_ID)
+
+    def chat(msgs, max_new=300, temp=0.85):
+        try: ids = tok.apply_chat_template(msgs, add_generation_prompt=True, return_tensors="pt", enable_thinking=False)
+        except TypeError: ids = tok.apply_chat_template(msgs, add_generation_prompt=True, return_tensors="pt")
+        ids = ids.to(lm.device)
+        with torch.no_grad(): out = lm.generate(ids, max_new_tokens=max_new, do_sample=True, temperature=temp, top_p=0.9, repetition_penalty=1.07, pad_token_id=tok.eos_token_id)
+        s = tok.decode(out[0][ids.shape[1]:], skip_special_tokens=True)
+        return re.sub(r"<think>.*?</think>", "", s, flags=re.S).strip()
+    def as_json(s):
+        m = re.search(r"\{[\s\S]*\}", s)
+        if m:
+            try: return json.loads(m.group(0))
+            except Exception: pass
+        return {}
+
+    # ---------- karakter ----------
+    status("kuruluyor", msg="Karakter hazırlanıyor")
+    meta = json.loads(get(f"chars/{CID}/meta.json") or b"{}"); NAME = meta.get("name", "Karakter")
+    samples = []
+    for f in sorted(ls(f"chars/{CID}/samples"), key=lambda x: x["name"]):
+        raw = get(f["path"]); src = f"{W}/{f['name']}"; open(src, "wb").write(raw)
+        wav = re.sub(r"\.[^.]+$", ".wav", src) if not src.endswith(".wav") else src.replace(".wav", "_m.wav")
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", src, "-ac", "1", "-ar", "24000", wav], check=False)
+        mood = (re.match(r"s\d+_([a-z]+)", f["name"]) or [None, "gunluk"])[1]
+        samples.append({"file": wav, "name": f["name"], "mood": mood if mood in MOODS else "gunluk"})
+    if not samples: raise RuntimeError("Ses örneği yok (chars/<id>/samples boş).")
+    P = json.loads(get(f"chars/{CID}/persona.json") or b"{}")
+    tr_cache = P.get("transcripts", {})
+    for s in samples:
+        s["text"] = tr_cache.get(s["name"]) or asr.transcribe(s["file"], language="tr", fp16=True)["text"].strip()
+        tr_cache[s["name"]] = s["text"]
+        if VE: s["emb"] = VE.embed_utterance(preprocess_wav(s["file"]))
+    log("örnekler", [(s["mood"], s["text"][:40]) for s in samples])
+    # WhatsApp dökümü → karakterin mesajları + örnek konuşma çiftleri
+    WA_RE = re.compile(r"^‎?\[?(\d{1,2}[./-]\d{1,2}[./-]\d{2,4}),?\s+(\d{1,2}[:.]\d{2}(?:[:.]\d{2})?)\]?\s*(?:-\s*)?([^:]{1,40}?):\s?(.*)$")
+    SKIP = re.compile(r"(medya dahil edilmedi|media omitted|bu mesaj silindi|this message was deleted|dahil edilmedi|uçtan uca şifreli|end-to-end encrypted|\(dosya eklendi\))", re.I)
+    wa_raw = get(f"chars/{CID}/wa.txt"); msgs = []
+    if wa_raw:
+        for l in wa_raw.decode("utf-8", "ignore").replace("\r", "").split("\n"):
+            l = re.sub(r"[‎‏‪-‮]", "", l); m = WA_RE.match(l)
+            if m: msgs.append([m.group(3).strip(), m.group(4)])
+            elif msgs and l.strip(): msgs[-1][1] += "\n" + l
+        msgs = [x for x in msgs if x[1] and not SKIP.search(x[1])]
+    ME = meta.get("waName") or NAME
+    mine = [t for w, t in msgs if w == ME]
+    PAIRS, qb, ab = [], [], []
+    for w, t in msgs:
+        if w == ME: ab.append(t)
+        else:
+            if ab: PAIRS.append({"q": "\n".join(qb)[-400:], "a": "\n".join(ab)[:500]}); qb, ab = [], []
+            qb.append(t); qb = qb[-4:]
+    if ab: PAIRS.append({"q": "\n".join(qb)[-400:], "a": "\n".join(ab)[:500]})
+    log("WhatsApp:", len(msgs), "mesaj,", len(mine), "karakterin,", len(PAIRS), "çift")
+
+    if not P.get("kart"):
+        status("kuruluyor", msg="Kişilik çıkarılıyor")
+        sysP = ("Sen bir karakter analistisin. Verilen gerçek ses kaydı dökümleri ve WhatsApp mesajlarından, bir yapay zekanın bu kişiyi birebir taklit edebilmesi için "
+                "Türkçe ve ayrıntılı bir KİŞİLİK KARTI yaz. Uydurma, sadece veriden çıkar. Başlıklar: Genel enerji; Konuşma ritmi ve dolgu sesleri; Sık kelimeler, kalıplar ve hitaplar (tırnak içinde); "
+                "Yazım/konuşma tarzı; Mizah ve tepkiler; Ruh hallerine göre konuşma (şaşkın, gergin, şımarık, günlük, vedalaşırken); İlgi alanları; Asla yapmadıkları; 8-12 örnek replik.")
+        inp = (f"KİŞİ: {NAME}" + (f" (kullanıcıya göre: {meta['rel']})" if meta.get("rel") else "") + "\n\nSES KAYITLARI:\n" +
+               "\n".join(f"[{MOODS[s['mood']]}] {s['text']}" for s in samples) +
+               (("\n\nWHATSAPP MESAJLARI (" + NAME + " yazdı):\n" + "\n".join(mine[-300:])[-12000:]) if mine else "") +
+               (("\n\nKULLANICI NOTLARI:\n" + meta["extra"]) if meta.get("extra") else ""))
+        kart = chat([{"role": "system", "content": sysP}, {"role": "user", "content": inp}], max_new=1100, temp=0.6)
+        oz = chat([{"role": "user", "content": "Bu kişilik kartını tek cümleyle özetle, sadece cümleyi yaz:\n" + kart}], max_new=60, temp=0.5)
+        P = {"kart": kart + (("\n\nEk notlar: " + meta["extra"]) if meta.get("extra") else ""), "ozet": oz.split("\n")[0][:200]}
+    P["transcripts"] = tr_cache; P["samples"] = [{"name": s["name"], "mood": s["mood"], "text": s["text"]} for s in samples]
+    put(f"chars/{CID}/persona.json", json.dumps(P, ensure_ascii=False, indent=1), "yanki: kişilik kartı")
+    log("kişilik hazır:", P.get("ozet"))
+
+    # ---------- ses üretimi ----------
+    def ref_for(mood):
+        c = [s for s in samples if s["mood"] == mood] or [s for s in samples if s["mood"] == "gunluk"] or samples
+        return max(c, key=lambda s: len(s["text"]))
+    def norm(t): t = unicodedata.normalize("NFC", t.lower()); return re.sub(r"[^\wçğıöşü ]", " ", t).split()
+    def speak(text, mood, out_mp3):
+        r = ref_for(mood); best = None
+        clean = re.sub(r"\[[^\]]{1,24}\]", "", text); clean = re.sub(r"[^\w\sçğıöşüÇĞİÖŞÜ.,!?'’…-]", "", clean).strip() or "Hı hı."
+        for k in range(J.get("takes", 2)):
+            kw = dict(text=clean, cfg_value=J.get("cfg", 2.0), inference_timesteps=J.get("steps", 10))
+            if "prompt_wav_path" in GSIG and "prompt_text" in GSIG and r["text"]: kw.update(prompt_wav_path=r["file"], prompt_text=r["text"])
+            if "reference_wav_path" in GSIG: kw["reference_wav_path"] = r["file"]
+            try: w = tts.generate(**kw)
+            except Exception as e:
+                log("tts denemesi düştü", repr(e)[:150]); kw.pop("prompt_wav_path", None); kw.pop("prompt_text", None); w = tts.generate(**kw)
+            fn = f"{W}/take{k}.wav"; sf.write(fn, w, SR)
+            hyp = asr.transcribe(fn, language="tr", fp16=True)["text"]; er = jiwer.cer(" ".join(norm(clean)) or "-", " ".join(norm(hyp)) or "-")
+            sim = 0.0
+            if VE and r.get("emb") is not None:
+                try: sim = float(np.dot(VE.embed_utterance(preprocess_wav(fn)), r["emb"]))
+                except Exception: pass
+            sc = er - 0.6 * sim
+            if best is None or sc < best[0]: best = (sc, fn, round(len(w) / SR, 2), round(er, 3), round(sim, 3))
+            if er < 0.05 and sim > 0.85: break
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", best[1], "-af", "loudnorm=I=-16:TP=-1.5", "-c:a", "libmp3lame", "-b:a", "96k", out_mp3], check=False)
+        return {"dur": best[2], "cer": best[3], "sim": best[4], "ref": r["name"]}
+
+    TR_STOP = set("ve ile bir bu şu o da de mi mı mu mü ne ki ben sen için ama gibi çok daha var yok evet hayır ya şey".split())
+    def toks(s): return [w for w in re.sub(r"[^a-zçğıöşü0-9 ]+", " ", (s or "").lower()).split() if len(w) > 1 and w not in TR_STOP]
+    def retrieve(query, k=8):
+        if not PAIRS: return []
+        qt = set(toks(query)); sc = []
+        for p in PAIRS: sc.append((sum(1 for w in toks(p["q"]) if w in qt) + 0.5 * sum(1 for w in toks(p["a"]) if w in qt), p))
+        top = [p for s, p in sorted(sc, key=lambda x: -x[0]) if s > 0][: k - 3]
+        rest = [p for p in PAIRS if p not in top]; random.shuffle(rest)
+        return top + rest[: k - len(top)]
+    def system_prompt(ex):
+        return (f"Sen {NAME}'sın" + (f" ({meta['rel']})" if meta.get("rel") else "") + ". Karşındaki kişiyle WhatsApp'ta SESLİ MESAJLA konuşuyorsun. "
+                f"Gerçek bir insan gibi, tamamen {NAME}'ın ağzından konuş.\n\nKİŞİLİK KARTIN:\n{P['kart']}\n\n" +
+                (("GERÇEK KONUŞMALARINDAN ÖRNEKLER (tarzını buradan al, aynen kopyalama):\n" + "\n\n".join(
+                    "Karşıdaki: " + p["q"].replace("\n", " / ") + f"\n{NAME}: " + p["a"].replace("\n", " / ") for p in ex) + "\n\n") if ex else "") +
+                "KURALLAR:\n- Konuşma dili, doğal; emoji yazma (seslendirilecek). Kişiliğine uygunsa \"yaa\", \"hıı\", \"ay\" gibi doğal sesler kullan.\n"
+                "- Çoğu zaman 1-3 cümle, gerekirse en fazla 5 cümle.\n- Kartındaki kelime ve hitapları kullan, aynı kalıbı her seferinde tekrarlama.\n"
+                f"- Rolünden çıkma, kendini yapay zeka diye tanıtma. Zararlı, yasa dışı ya da müstehcen bir şey istenirse {NAME} gibi geçiştir.\n"
+                "- Sayıları okunduğu gibi yaz (\"saat beş\").\n"
+                'Sadece JSON döndür: {"metin":"söyleyeceğin","duygu":"gunluk|saskin|gergin|simarik|kapanis|mutlu|uzgun|sinirli"}')
+
+    # ---------- sohbet döngüsü ----------
+    status("hazir", msg=f"{NAME} çevrimiçi", ozet=P.get("ozet", ""))
+    last, beat = time.time(), time.time()
+    IN, OUT = f"sessions/{CID}/inbox", f"sessions/{CID}/outbox"
+    while True:
+        now = time.time()
+        if now - T0 > MAX_MIN * 60: log("süre doldu"); break
+        if now - last > IDLE_MIN * 60: log("boşta kaldı"); break
+        items = ls(IN); names = {x["name"]: x for x in items}
+        if "stop.json" in names: rm(names["stop.json"]["path"]); log("durdur"); break
+        jobs = sorted(n for n in names if n.endswith(".json"))
+        for jn in jobs:
+            mid = jn[:-5]; t = time.time(); m = {}
+            try:
+                m = json.loads(get(names[jn]["path"]) or b"{}")
+                status("yaziyor", mid=mid, msg=f"{NAME} ses kaydediyor")
+                heard = m.get("text", "")
+                if m.get("audio") and m["audio"] in names:
+                    raw = get(names[m["audio"]]["path"]); src = f"{W}/in_{m['audio']}"; open(src, "wb").write(raw)
+                    heard = asr.transcribe(src, language="tr", fp16=True)["text"].strip() or "(anlaşılamadı)"
+                try: P["kart"] = json.loads(get(f"chars/{CID}/persona.json") or b"{}").get("kart") or P["kart"]   # düzenlenen kart anında geçerli
+                except Exception: pass
+                hist = [{"role": "user" if h.get("r") == "u" else "assistant", "content": h.get("t", "")} for h in (m.get("history") or [])[-20:] if h.get("t")]
+                out = as_json(chat([{"role": "system", "content": system_prompt(retrieve(heard))}] + hist + [{"role": "user", "content": heard}]))
+                say = (out.get("metin") or "").strip(); mood = out.get("duygu") if out.get("duygu") in MOODS else "gunluk"
+                if not say: say = chat([{"role": "system", "content": system_prompt([])}] + hist + [{"role": "user", "content": heard + "\n(Sadece söyleyeceğin cümleleri yaz.)"}], max_new=120)
+                info = speak(say, mood, f"{W}/{mid}.mp3")
+                put(f"{OUT}/{mid}.mp3", open(f"{W}/{mid}.mp3", "rb").read(), "yanki: cevap sesi")
+                put(f"{OUT}/{mid}.json", json.dumps({"id": mid, "heard": heard, "text": say, "mood": mood, "audio": f"{mid}.mp3", "sec": round(time.time() - t, 1), **info}, ensure_ascii=False), "yanki: cevap")
+                log("cevap", mid, round(time.time() - t, 1), "sn", info, say[:60])
+            except Exception as e:
+                log("mesaj hatası", mid, traceback.format_exc()[-600:])
+                put(f"{OUT}/{mid}.json", json.dumps({"id": mid, "error": repr(e)[:300]}, ensure_ascii=False), "yanki: hata")
+            rm(names[jn]["path"])
+            if m.get("audio") and m["audio"] in names: rm(names[m["audio"]]["path"])
+            last = time.time(); status("hazir", msg=f"{NAME} çevrimiçi", ozet=P.get("ozet", "")); beat = time.time()
+        if time.time() - beat > 90: status("hazir", msg=f"{NAME} çevrimiçi", ozet=P.get("ozet", "")); beat = time.time()
+        time.sleep(J.get("poll", 3))
+    status("kapandi", msg=f"{NAME} çevrimdışı oldu")
+except Exception as e:
+    log("OTURUM HATASI", traceback.format_exc())
+    try: status("hata", msg=repr(e)[:300])
+    except Exception: pass
+    raise
