@@ -312,7 +312,7 @@ try:
             mid = jn[:-5]; t = time.time(); m = {}
             try:
                 m = json.loads(get(names[jn]["path"]) or b"{}")
-                status("yaziyor", mid=mid, msg=f"{NAME} ses kaydediyor")
+                status("yaziyor", mid=mid, msg=f"{NAME} yazıyor")
                 heard = m.get("text", "")
                 if m.get("audio") and m["audio"] in names:
                     raw = get(names[m["audio"]]["path"]); src = f"{W}/in_{m['audio']}"; open(src, "wb").write(raw)
@@ -331,9 +331,13 @@ try:
                     p2, m2 = parse_reply(as_json(chat([{"role": "system", "content": SYS}] + hist + [{"role": "user", "content": heard + "\n\n(Not: tamamen yeni cümlelerle, önceki cevaplarından ve ses kayıtlarındaki cümlelerden farklı bir şekilde cevap ver.)"}], temp=1.0)))
                     if p2: parts, mood = p2, m2
                 if not parts: parts = [{"tur": "ses", "metin": chat([{"role": "system", "content": SYS}] + hist + [{"role": "user", "content": heard + "\n(Sadece söyleyeceğin cümleleri yaz.)"}], max_new=120)}]
+                # ses yalnız istenince: "ses at", "sesli", "sesini duyayım", "konuş" vb.
+                want_voice = bool(re.search(r"\bses\s*(at|gönder|kayd|yolla)|\bsesli\b|\bsesini\b|\bsesinle\b|\bsesle\b|konuşarak", heard.lower()))
+                for k_, x in enumerate(parts): x["tur"] = "ses" if (want_voice and k_ == 0) else "yazi"
                 outp, info = [], {}
                 for i, x in enumerate(parts):
                     if x["tur"] == "ses":
+                        status("yaziyor", mid=mid, msg=f"{NAME} ses kaydediyor")
                         fn = f"{mid}_{i}.mp3"; info = speak(x["metin"], mood, f"{W}/{fn}")
                         put(f"{OUT}/{fn}", open(f"{W}/{fn}", "rb").read(), "yanki: cevap sesi")
                         outp.append({"type": "ses", "text": x["metin"], "audio": fn, "dur": info.get("dur")})
