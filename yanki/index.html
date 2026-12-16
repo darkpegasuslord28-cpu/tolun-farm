@@ -300,6 +300,7 @@ const FARM='darkpegasuslord28-cpu/tolun-farm';
 const DEF={gh:'',repo:'darkpegasuslord28-cpu/yanki-veri',lim:60,txt:true,auto:true};
 let S={...DEF};
 try{Object.assign(S,JSON.parse(localStorage.getItem('yanki_s')||'{}'))}catch(e){}
+{const m=String(S.gh||'').match(/(github_pat_[A-Za-z0-9_]{20,}|gh[pousr]_[A-Za-z0-9]{20,})/);if(m)S.gh=m[1]}
 const saveS=()=>{try{localStorage.setItem('yanki_s',JSON.stringify(S))}catch(e){}};
 
 /* ---------- IndexedDB (bu cihazdaki önbellek) ---------- */
@@ -316,6 +317,7 @@ const msgsOf=cid=>tx('msgs','readonly',s=>s.index('c').getAll(cid)).then(a=>(a||
 const encP=p=>p.split('/').map(encodeURIComponent).join('/');
 async function gh(method,path,body,raw){
   if(!S.gh)throw new Error('Ayarlar\'dan GitHub anahtarını gir.');
+  if(/[^\x21-\x7E]/.test(S.gh)||!/^(github_pat_|gh[pousr]_)/.test(S.gh))throw new Error('Token yanlış yapıştırılmış. Sadece github_pat_ ile başlayan kodu yapıştır');
   const r=await fetch('https://api.github.com'+path,{method,cache:'no-store',headers:{Authorization:'Bearer '+S.gh,Accept:raw?'application/vnd.github.raw+json':'application/vnd.github+json','X-GitHub-Api-Version':'2022-11-28',...(body?{'Content-Type':'application/json'}:{})},body:body?JSON.stringify(body):undefined});
   if(r.status===404)return null;
   if(!r.ok){let m=r.status+'';try{m=(await r.json()).message||m}catch(e){}if(r.status===401)m='anahtar geçersiz';if(r.status===403&&/Resource not accessible/i.test(m))m='anahtarın bu repoya izni yok';throw Object.assign(new Error('GitHub: '+m),{status:r.status})}
@@ -561,7 +563,8 @@ $('d-imp').addEventListener('change',async e=>{const f=e.target.files[0];if(!f)r
 
 /* ---------- ayarlar ---------- */
 function loadSettings(){$('s-gh').value=S.gh;$('s-repo').value=S.repo;$('s-lim').value=S.lim;$('s-txt').checked=S.txt;$('s-auto').checked=S.auto;$('s-testr').textContent=''}
-function readSettings(){S.gh=$('s-gh').value.trim();S.repo=$('s-repo').value.trim().replace(/^https?:\/\/github\.com\//,'').replace(/\/+$/,'')||DEF.repo;S.lim=Math.max(1,+$('s-lim').value||60);S.txt=$('s-txt').checked;S.auto=$('s-auto').checked}
+const cleanTok=v=>{const m=String(v||'').match(/(github_pat_[A-Za-z0-9_]{20,}|gh[pousr]_[A-Za-z0-9]{20,})/);return m?m[1]:String(v||'').replace(/[^\x21-\x7E]/g,'')};
+function readSettings(){S.gh=cleanTok($('s-gh').value);$('s-gh').value=S.gh;S.repo=$('s-repo').value.trim().replace(/^https?:\/\/github\.com\//,'').replace(/\/+$/,'')||DEF.repo;S.lim=Math.max(1,+$('s-lim').value||60);S.txt=$('s-txt').checked;S.auto=$('s-auto').checked}
 $('s-save').addEventListener('click',()=>{readSettings();saveS();toast('Kaydedildi.');go('home')});
 $('s-test').addEventListener('click',async()=>{readSettings();const r=$('s-testr');r.textContent='Kontrol ediliyor…';const out=[];
   try{const a=await gh('GET','/repos/'+S.repo);out.push(a?(a.private?'✓ Veri reposu bulundu (gizli)':'⚠ Veri reposu herkese AÇIK, gizli yap!'):'✗ Veri reposu bulunamadı ('+S.repo+')');
