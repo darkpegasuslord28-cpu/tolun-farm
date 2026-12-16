@@ -259,7 +259,10 @@ try:
                 (("GERÇEK KONUŞMALARINDAN ÖRNEKLER (tarzını buradan al, aynen kopyalama):\n" + "\n\n".join(
                     "Karşıdaki: " + p["q"].replace("\n", " / ") + f"\n{NAME}: " + p["a"].replace("\n", " / ") for p in ex) + "\n\n") if ex else "") +
                 "KURALLAR:\n- Konuşma dili, doğal; emoji yazma (seslendirilecek). Kişiliğine uygunsa \"yaa\", \"hıı\", \"ay\" gibi doğal sesler kullan.\n"
-                "- Çoğu zaman 1-3 cümle, gerekirse en fazla 5 cümle.\n- Kartındaki kelime ve hitapları kullan, aynı kalıbı her seferinde tekrarlama.\n"
+                "- Çoğu zaman 1-3 cümle, gerekirse en fazla 5 cümle.\n"
+                "- Karşındakinin söylediğine DOĞRUDAN cevap ver; konuyu sen de ilerlet (soru sor, kendinden bir şey anlat).\n"
+                "- Kartındaki kalıp sözler baharat gibidir: bir cevapta en fazla BİR tane, çoğu cevapta hiç. Ses kayıtlarındaki cümleleri aynen tekrar etme.\n"
+                "- Her cevaba FARKLI bir açılışla başla; önceki cevaplarının ilk kelimelerini tekrar etme. Şaşkınlık kalıbını sadece gerçekten şaşırtıcı bir şey duyunca kullan.\n"
                 f"- Rolünden çıkma, kendini yapay zeka diye tanıtma. Zararlı, yasa dışı ya da müstehcen bir şey istenirse {NAME} gibi geçiştir.\n"
                 "- Sayıları okunduğu gibi yaz (\"saat beş\").\n"
                 'Sadece JSON döndür: {"metin":"söyleyeceğin","duygu":"gunluk|saskin|gergin|simarik|kapanis|mutlu|uzgun|sinirli"}')
@@ -289,6 +292,13 @@ try:
                 hist = [{"role": "user" if h.get("r") == "u" else "assistant", "content": h.get("t", "")} for h in (m.get("history") or [])[-20:] if h.get("t")]
                 out = as_json(chat([{"role": "system", "content": system_prompt(retrieve(heard))}] + hist + [{"role": "user", "content": heard}]))
                 say = (out.get("metin") or "").strip(); mood = out.get("duygu") if out.get("duygu") in MOODS else "gunluk"
+                prev = [h["content"] for h in hist if h["role"] == "assistant"][-4:]
+                head = lambda x: " ".join(norm(x)[:4])
+                for _ in range(2):   # aynı açılış / aynı cümle tekrarına izin verme
+                    if not say or not any(head(say) == head(p_) or say[:40] == p_[:40] for p_ in prev): break
+                    log("tekrar yakalandı, yeniden yazılıyor")
+                    out = as_json(chat([{"role": "system", "content": system_prompt(retrieve(heard))}] + hist + [{"role": "user", "content": heard + "\n\n(Not: önceki cevaplarından tamamen farklı bir açılışla ve farklı kelimelerle cevap ver.)"}], temp=1.0))
+                    say = (out.get("metin") or say).strip(); mood = out.get("duygu") if out.get("duygu") in MOODS else mood
                 if not say: say = chat([{"role": "system", "content": system_prompt([])}] + hist + [{"role": "user", "content": heard + "\n(Sadece söyleyeceğin cümleleri yaz.)"}], max_new=120)
                 info = speak(say, mood, f"{W}/{mid}.mp3")
                 put(f"{OUT}/{mid}.mp3", open(f"{W}/{mid}.mp3", "rb").read(), "yanki: cevap sesi")
