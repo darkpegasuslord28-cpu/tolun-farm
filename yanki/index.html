@@ -251,6 +251,10 @@ details summary{cursor:pointer;color:var(--gold);margin-top:10px;font-size:14.5p
       <input type="text" id="s-repo" placeholder="darkpegasuslord28-cpu/yanki-veri">
       <button class="btn ghost w" id="s-test" style="margin-top:14px">Bağlantıyı test et</button>
       <p class="hint" id="s-testr"></p>
+      <button class="btn ghost w" id="s-qr" style="margin-top:10px">📱 Telefona aktar (QR)</button>
+      <div id="s-qrbox" style="display:none;text-align:center;margin-top:14px"><div id="s-qrimg" style="display:inline-block;background:#fff;padding:12px;border-radius:14px"></div>
+        <p class="hint">Telefonun kamerasıyla okut, açılan sayfa bağlantıyı kendisi kaydeder. Bu kodu kimseye gösterme, içinde anahtarın var.</p>
+        <button class="btn ghost" id="s-qrcopy" style="min-height:40px;font-size:14px">Linki kopyala</button></div>
     </div>
     <div class="card">
       <h3>Sınırlar</h3>
@@ -583,6 +587,12 @@ $('s-test').addEventListener('click',async()=>{readSettings();const r=$('s-testr
   catch(e){out.push('✗ '+e.message)}
   r.textContent=out.join(' · ')});
 
+{const m=location.hash.match(/^#kur=([A-Za-z0-9_\-]+)(?:\.([A-Za-z0-9_\-]+))?$/);if(m){try{const t=cleanTok(atob(m[1].replace(/-/g,'+').replace(/_/g,'/')));if(/^(github_pat_|gh[pousr]_)/.test(t)){S.gh=t;if(m[2])S.repo=atob(m[2].replace(/-/g,'+').replace(/_/g,'/'));saveS();toast('Bağlantı bu cihaza kaydedildi ✓')}}catch(e){}history.replaceState(null,'',location.pathname)}}
+const kurLink=()=>{const b=s=>btoa(s).replace(/\+/g,'-').replace(/\//g,'_').replace(/=+$/,'');return location.origin+location.pathname+'#kur='+b(S.gh)+'.'+b(S.repo)};
+$('s-qr').addEventListener('click',async()=>{readSettings();if(!S.gh)return toast('Önce token gir.');const box=$('s-qrbox');box.style.display=box.style.display==='none'?'block':'none';if(box.style.display==='none')return;
+  if(!window.QRCode){await new Promise((res,rej)=>{const sc=document.createElement('script');sc.src='https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js';sc.onload=res;sc.onerror=rej;document.head.appendChild(sc)}).catch(()=>toast('QR yüklenemedi, linki kopyala.'))}
+  $('s-qrimg').innerHTML='';if(window.QRCode)new QRCode($('s-qrimg'),{text:kurLink(),width:220,height:220,correctLevel:QRCode.CorrectLevel.L})});
+$('s-qrcopy').addEventListener('click',async()=>{try{await navigator.clipboard.writeText(kurLink());toast('Link kopyalandı. Sadece kendi telefonunda aç.')}catch(e){toast('Kopyalanamadı.')}});
 renderHome();
 if(!S.gh)setTimeout(()=>toast('Hoş geldin. Önce ⚙ Ayarlar\'dan bağlantıyı kur.'),900);
 }
