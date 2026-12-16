@@ -92,13 +92,14 @@ try:
     if CPU:
         def pip(*a):
             r = subprocess.run([sys.executable, "-m", "pip", "install", "-q", *a], capture_output=True, text=True)
-            if r.returncode: log("pip hata", " ".join(a)[:80], (r.stderr or r.stdout)[-500:])
+            log("pip", r.returncode, " ".join(a)[:60], ((r.stderr or "") + (r.stdout or ""))[-300:].replace("\n", " | "))
         pip("torch", "torchaudio", "--index-url", "https://download.pytorch.org/whl/cpu")
         pip("voxcpm", "faster-whisper", "jiwer", "resemblyzer", "huggingface_hub", "soundfile", "--extra-index-url", "https://download.pytorch.org/whl/cpu")
         pip("llama-cpp-python", "--prefer-binary", "--extra-index-url", "https://abetlen.github.io/llama-cpp-python/whl/cpu")
     else:
         subprocess.run([sys.executable, "-m", "pip", "install", "-q", "-U", "voxcpm", "openai-whisper", "jiwer", "bitsandbytes", "accelerate", "transformers", "resemblyzer"], check=False)
     log("paketler", round(time.time() - t), "sn · ortam:", ENV)
+    if CPU: log("python", sys.executable, sys.version.split()[0]); import importlib; importlib.invalidate_caches()
     import torch, numpy as np, soundfile as sf, jiwer
     NG = torch.cuda.device_count(); D0 = "cuda:0" if NG else "cpu"; D1 = ("cuda:1" if NG > 1 else D0)
     if CPU: torch.set_num_threads(os.cpu_count() or 4)

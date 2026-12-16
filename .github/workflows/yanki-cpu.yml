@@ -22,6 +22,8 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with: { fetch-depth: 2 }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.11" }
       - uses: actions/cache@v4
         with:
           path: ~/.cache/huggingface
@@ -38,6 +40,6 @@ jobs:
           echo "$DREPO" | grep -qE '^[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+$' || { echo "geçersiz repo"; exit 1; }
           which ffmpeg >/dev/null || { sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null; }
           mkdir -p y && cp kaggle_i2v/yanki.py y/yanki.py
-          CHAR="$CHAR" DREPO="$DREPO" python3 -c "import json,os,time;json.dump({'token':os.environ['YANKI_TOKEN'],'repo':os.environ['DREPO'],'char':os.environ['CHAR'],'sid':'cpu'+str(int(time.time()))},open('y/job.json','w'))"
-          YANKI_MODE=cpu python3 y/yanki.py || echo "oturum hata ile bitti (ayrıntı gizli repoda debug.log)"
+          CHAR="$CHAR" DREPO="$DREPO" python -c "import json,os,time;json.dump({'token':os.environ['YANKI_TOKEN'],'repo':os.environ['DREPO'],'char':os.environ['CHAR'],'sid':'cpu'+str(int(time.time()))},open('y/job.json','w'))"
+          python -c "import sys;print(sys.executable)"; YANKI_MODE=cpu python y/yanki.py || echo "oturum hata ile bitti (ayrıntı gizli repoda debug.log)"
           rm -f y/job.json
