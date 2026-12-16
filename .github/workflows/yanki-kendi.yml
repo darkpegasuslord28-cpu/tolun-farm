@@ -1,0 +1,32 @@
+name: yanki-kendi
+# YANKI: karakterler ara sıra kendiliğinden yazar (saatte bir zar atılır; gündüz ~%20, gece ~%5). Yazı + bazen açık lisanslı yer fotoğrafı.
+on:
+  schedule: [{ cron: "23 * * * *" }]
+  workflow_dispatch:
+    inputs:
+      char: { description: "zorla bu karaktere yazdır (boş: zar at)", required: false, default: "" }
+  push: { branches: [main], paths: ["requests/yanki-kendi/*.json"] }
+permissions: { contents: read }
+concurrency: { group: yanki-kendi, cancel-in-progress: false }
+jobs:
+  kendi:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 2 }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.11" }
+      - uses: actions/cache@v4
+        with: { path: ~/.cache/huggingface, key: yanki-hf-kendi-v1 }
+      - env:
+          YANKI_TOKEN: "${{ secrets.YANKI_TOKEN }}"
+          FORCE: "${{ inputs.char }}"
+        run: |
+          [ -n "$YANKI_TOKEN" ] || { echo "YANKI_TOKEN yok"; exit 1; }
+          if [ -z "$FORCE" ] && [ "${{ github.event_name }}" = "push" ]; then F=$(git diff --name-only --diff-filter=AM HEAD~1 HEAD -- 'requests/yanki-kendi/*.json' | head -1); [ -n "$F" ] && FORCE=$(python -c "import json;print(json.load(open('$F'))['char'])"); fi
+          echo "${FORCE:-x}" | grep -qE '^(x|[a-z0-9]{4,40})$' || { echo "geçersiz"; exit 1; }
+          mkdir -p y && cp kaggle_i2v/yanki_kendi.py y/run.py
+          FORCE="$FORCE" python -c "import json,os;json.dump({'token':os.environ['YANKI_TOKEN'],'repo':'darkpegasuslord28-cpu/yanki-veri','force':os.environ.get('FORCE','')},open('y/job.json','w'))"
+          python y/run.py || echo "bitti (hata olabilir)"
+          rm -f y/job.json
