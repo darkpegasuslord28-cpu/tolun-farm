@@ -431,7 +431,7 @@ async function connect(cid){
 function paintStatus(){
   if(!cur||!chr)return;const s=SESS[cur];let t='çevrimdışı',L=false,btn=true;
   if(live(s)){btn=false;L=s.state==='yaziyor';t=L?'ses kaydediyor…':'çevrimiçi'}
-  else if(busyS(s)){btn=s.state==='sirada'&&Date.now()-s.ts>4*60e3;L=true;const m=Math.floor((Date.now()-s.ts)/60e3);t=(s.state==='sirada'?'bağlanıyor':(s.msg||'hazırlanıyor').toLocaleLowerCase('tr'))+'…'+(m?' ('+m+' dk)':'')}
+  else if(busyS(s)){btn=s.state==='sirada'&&Date.now()-s.ts>4*60e3;L=true;const m=Math.floor((Date.now()-s.ts)/60e3);t=(s.state==='sirada'?(s.msg?s.msg.replace('Kaggle: ','').toLocaleLowerCase('tr'):'bağlanıyor'):(s.msg||'hazırlanıyor').toLocaleLowerCase('tr'))+'…'+(m?' ('+m+' dk)':'')}
   else if(s&&s.state==='hata'){t='hata: '+(s.msg||'').slice(0,60)}
   setStatus(t,L);$('c-conn').style.display=btn?'':'none';$('c-av').classList.toggle('on',live(s));
   const pend=(chr.pending||[]).length;

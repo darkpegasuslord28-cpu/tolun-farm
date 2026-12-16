@@ -13,7 +13,7 @@ concurrency: { group: "yanki-${{ inputs.char }}", cancel-in-progress: false }
 jobs:
   start:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 40
     steps:
       - uses: actions/checkout@v4
       - env:
@@ -50,5 +50,40 @@ jobs:
           PY
           kaggle kernels push -p k 2>&1 | tee push.log
           rm -f k/run.py
-          grep -qiE "error|limit|maximum|denied|409|403" push.log && { echo "PUSH HATASI (muhtemelen Kaggle eşzamanlı GPU sınırı: aynı anda en fazla 2 iş)"; exit 1; }
-          echo "oturum başlatıldı: $SLUG"
+          if grep -qiE "error|limit|maximum|denied|409|403" push.log; then MSG="Kaggle işi kabul etmedi: $(tail -c 160 push.log | tr '\n"' '  ')"; ST=hata; else U=$(grep -oE 'kaggle.com/code/[^/ ]+' push.log | head -1 | cut -d/ -f3); echo "${U:-$KAGGLE_USERNAME}/$SLUG" > kref.txt; ST=izle; fi
+          echo "oturum: $SLUG ($ST)"
+          ST="$ST" MSG="${MSG:-}" python3 - <<'PY'
+          import os, json, time, subprocess, base64, urllib.request, urllib.error, glob
+          tok, repo, cid = os.environ["YANKI_TOKEN"], os.environ["DREPO"], os.environ["CHAR"]
+          URL = f"https://api.github.com/repos/{repo}/contents/sessions/{cid}/status.json"
+          H = {"Authorization": "Bearer " + tok, "X-GitHub-Api-Version": "2022-11-28", "User-Agent": "yanki"}
+          def cur():
+              try:
+                  r = urllib.request.urlopen(urllib.request.Request(URL + f"?t={time.time()}", headers={**H, "Accept": "application/vnd.github+json"}))
+                  j = json.load(r); return j["sha"], json.loads(base64.b64decode(j["content"]))
+              except Exception: return None, {}
+          def write(d):
+              sha, _ = cur(); body = {"message": "yanki: kaggle durumu", "content": base64.b64encode(json.dumps(d, ensure_ascii=False).encode()).decode(), "branch": "main"}
+              if sha: body["sha"] = sha
+              try: urllib.request.urlopen(urllib.request.Request(URL, data=json.dumps(body).encode(), method="PUT", headers={**H, "Content-Type": "application/json"}))
+              except Exception as e: print("durum yazılamadı", e)
+          now = lambda: int(time.time() * 1000)
+          if os.environ["ST"] == "hata":
+              write({"state": "hata", "ts": now(), "msg": os.environ["MSG"][:240]}); raise SystemExit(1)
+          kref = open("kref.txt").read().strip(); t0 = time.time(); first = None
+          while time.time() - t0 < 34 * 60:
+              time.sleep(30)
+              out = subprocess.run(["kaggle", "kernels", "status", kref], capture_output=True, text=True); st = (out.stdout + out.stderr).strip().splitlines()[-1:] or [""]; st = st[0].lower(); print(round(time.time() - t0), st, flush=True)
+              _, c = cur()
+              if c.get("state") not in (None, "yok", "sirada"): print("oturum devraldı:", c.get("state")); break
+              if "error" in st or "cancel" in st:
+                  subprocess.run(["kaggle", "kernels", "output", kref, "-p", "o"], capture_output=True)
+                  tail = ""
+                  for f in glob.glob("o/*.log"):
+                      try: tail = " ".join(json.loads(l).get("data", "") for l in open(f).read().splitlines()[-1:] if l.strip().startswith("{"))
+                      except Exception: tail = open(f).read()[-300:]
+                  write({"state": "hata", "ts": now(), "msg": ("Kaggle hatası: " + (tail or st))[-240:]}); raise SystemExit(1)
+              if "complete" in st: break
+              first = first or c.get("ts") or now()
+              write({"state": "sirada", "ts": first, "msg": "Kaggle: sırada bekliyor" if "queued" in st else "Kaggle: açılıyor"})
+          PY
