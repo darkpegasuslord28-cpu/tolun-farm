@@ -1,0 +1,13 @@
+{
+ "id": "gece",
+ "title": "Gece sürüşü",
+ "caption": "dreamy synthwave night drive, warm analog pads, gated reverb drums, pulsing arpeggio bass, nostalgic neon city at night, mid tempo, loopable, no vocals",
+ "duration": 150,
+ "bpm": 96,
+ "keyscale": "A minor",
+ "seed": 4204,
+ "steps": 8,
+ "gen_seconds": 608,
+ "model": "ACE-Step 1.5 turbo (MIT)",
+ "credit": "Music generated with ACE-Step 1.5 (MIT License)"
+}
