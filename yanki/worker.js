@@ -79,8 +79,8 @@ async function chatReply(body, env, DATA) {
   const [pj, mj, bj] = await Promise.all([ghRaw(env, DATA, `chars/${cid}/persona.json`), ghRaw(env, DATA, `chars/${cid}/meta.json`), ghRaw(env, DATA, `chars/${cid}/bank.json`)]);
   const P = JSON.parse(pj || "{}"), M = JSON.parse(mj || "{}"), BANK = JSON.parse(bj || "[]"); const NAME = M.name || "Karakter";
   const sents = (P.samples || []).flatMap(s => String(s.text || "").split(/(?<=[.!?…])\s+/)).filter(x => norm(x).length >= 3);
-  const BAN = new Set(); for (const x of sents) { const w = norm(x); for (let i = 0; i + 5 <= w.length; i++) BAN.add(w.slice(i, i + 5).join(" ")); }
-  const copies = t => { const w = norm(t); for (let i = 0; i + 5 <= w.length; i++) if (BAN.has(w.slice(i, i + 5).join(" "))) return true; return false; };
+  const BAN = new Set(); for (const x of sents) { const w = norm(x); for (let i = 0; i + 4 <= w.length; i++) BAN.add(w.slice(i, i + 4).join(" ")); }
+  const copies = t => { const w = norm(t); for (let i = 0; i + 4 <= w.length; i++) if (BAN.has(w.slice(i, i + 4).join(" "))) return true; return false; };
   const kart = String(P.kart || "Samimi, doğal konuşan biri.").split("\n").filter(l => !copies(l)).join("\n").slice(0, 7000);
   const qt = new Set(toks(text));
   const ex = BANK.map(x => ({ x, s: toks(x.q).filter(w => qt.has(w)).length + 0.5 * toks(x.a).filter(w => qt.has(w)).length })).sort((a, b) => b.s - a.s).slice(0, 5).map(o => o.x)
@@ -92,7 +92,7 @@ ${kart}
 ${M.extra ? "\nNOTLAR:\n" + String(M.extra).slice(0, 2500) : ""}
 ${ex.length ? "\nTARZ ÖRNEKLERİ (sadece üslup; aynen kopyalama):\n" + ex.map(e => "Arkadaş: " + e.q + "\n" + NAME + ": " + e.a).join("\n\n") : ""}
 
-YASAK CÜMLELER (ses kayıtlarından; içeriklerini ASLA tekrar etme):
+YASAK CÜMLELER (ses kayıtlarından; içeriklerini, deyimlerini ve kalıplarını ASLA kullanma):
 ${sents.slice(0, 30).map(x => "- " + x).join("\n")}
 
 NASIL YAZARSIN:

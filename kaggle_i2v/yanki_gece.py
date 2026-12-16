@@ -65,8 +65,8 @@ def run_char(cid, deadline):
     meta = json.loads(get(f"chars/{cid}/meta.json") or b"{}"); NAME = meta.get("name", "Karakter")
     if not P.get("kart"): log(cid, "kişilik kartı yok, atlandı"); return
     sents = [x.strip() for s in P.get("samples", []) for x in re.split(r"(?<=[.!?…])\s+", s.get("text", "")) if len(norm(x)) >= 3]
-    BAN = {tuple(w[i:i + 5]) for x in sents for w in [norm(x)] for i in range(max(0, len(w) - 4))}
-    copies = lambda t: (lambda w: any(tuple(w[i:i + 5]) in BAN for i in range(max(0, len(w) - 4))))(norm(t))
+    BAN = {tuple(w[i:i + 4]) for x in sents for w in [norm(x)] for i in range(max(0, len(w) - 3))}
+    copies = lambda t: (lambda w: any(tuple(w[i:i + 4]) in BAN for i in range(max(0, len(w) - 3))))(norm(t))
     kart = "\n".join(l for l in P["kart"].split("\n## Gece stil notları")[0].splitlines() if not copies(l))
     bank = json.loads(get(f"chars/{cid}/bank.json") or b"[]")
     seen = {" ".join(norm(x["a"])[:6]) for x in bank}

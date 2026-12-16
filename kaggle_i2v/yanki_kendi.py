@@ -89,8 +89,8 @@ for cid, items in todo:
         P = json.loads(get(f"chars/{cid}/persona.json") or b"{}"); meta = json.loads(get(f"chars/{cid}/meta.json") or b"{}"); NAME = meta.get("name", "Karakter")
         if not P.get("kart"): log(cid, "kart yok"); continue
         sents = [x for s in P.get("samples", []) for x in re.split(r"(?<=[.!?…])\s+", s.get("text", "")) if len(norm(x)) >= 3]
-        BAN = {tuple(w[i:i + 5]) for x in sents for w in [norm(x)] for i in range(max(0, len(w) - 4))}
-        copies = lambda t: (lambda w: any(tuple(w[i:i + 5]) in BAN for i in range(max(0, len(w) - 4))))(norm(t))
+        BAN = {tuple(w[i:i + 4]) for x in sents for w in [norm(x)] for i in range(max(0, len(w) - 3))}
+        copies = lambda t: (lambda w: any(tuple(w[i:i + 4]) in BAN for i in range(max(0, len(w) - 3))))(norm(t))
         kart = "\n".join(l for l in P["kart"].splitlines() if not copies(l))[:5000] + ("\n\nNotlar: " + meta["extra"][:1500] if meta.get("extra") else "")
         recent = []
         for n in items[-6:]:
@@ -104,7 +104,7 @@ for cid, items in todo:
                 "foto": "gitmek istediğin, çok sevdiğin bir yeri gördün; o yerin fotoğrafını atıp 'gitsek mi' tarzı bir şey yazacaksın"}[kind]
         sysm = (f"Sen {NAME}'sın. Arkadaşına WhatsApp'tan KENDİLİĞİNDEN, durduk yere yazıyorsun (o sana yazmadı). Saat {hour}:00. KİŞİLİK KARTIN:\n{kart}\n\n"
                 "Kurallar: WhatsApp yazısı gibi kısa (1-3 cümle), samimi, küçük harf ve kısaltma serbest, emoji en fazla bir tane; kendini yapay zeka diye tanıtma; "
-                "ses kayıtlarındaki cümleleri tekrar etme; aşağıdaki son mesajlarına benzeme.\nSON KENDİLİĞİNDEN MESAJLARIN:\n" + ("\n".join("- " + r for r in recent if r) or "(yok)"))
+                "aşağıdaki son mesajlarına benzeme.\nYASAK (ses kayıtlarındaki cümleler; içeriklerini, deyimlerini ve kalıplarını ASLA kullanma):\n" + "\n".join("- " + x for x in sents[:30]) + "\nSON KENDİLİĞİNDEN MESAJLARIN:\n" + ("\n".join("- " + r for r in recent if r) or "(yok)"))
         if kind == "foto":
             o = as_json(chat([{"role": "system", "content": sysm}, {"role": "user", "content": "Gitmek istediğin gerçek bir yer seç (Türkiye ya da dünyadan; kafe, sahil, şehir, doğa…). Sadece JSON: "
                 '{"yer":"yerin adı","arama":"Wikimedia Commons için kısa İngilizce arama, ör. Kuzguncuk Istanbul street","mesaj":"fotoğrafla birlikte atacağın kısa yazı"}'}], max_new=160))

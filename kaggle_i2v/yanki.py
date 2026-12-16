@@ -265,8 +265,8 @@ try:
         return top + rest[: k - len(top)]
     # kayıtlardaki cümleler yalnız SES RENGİ için: içerikleri yasak (5'li kelime dizisi bile kopyalanmasın)
     SAMPLE_SENT = [x.strip() for s_ in samples for x in re.split(r"(?<=[.!?…])\s+", s_["text"]) if len(norm(x)) >= 3]
-    BAN = {tuple(w[i:i + 5]) for x in SAMPLE_SENT for w in [norm(x)] for i in range(max(0, len(w) - 4))}
-    def copies(t): w = norm(t); return any(tuple(w[i:i + 5]) in BAN for i in range(max(0, len(w) - 4)))
+    BAN = {tuple(w[i:i + 4]) for x in SAMPLE_SENT for w in [norm(x)] for i in range(max(0, len(w) - 3))}
+    def copies(t): w = norm(t); return any(tuple(w[i:i + 4]) in BAN for i in range(max(0, len(w) - 3)))
     def system_prompt(ex):
         return (f"Sen {NAME}'sın" + (f" ({meta['rel']})" if meta.get("rel") else "") + ". Karşındaki kişiyle WhatsApp'ta mesajlaşıyorsun; çoğu zaman SESLİ mesaj, bazen yazı. "
                 f"Gerçek, canlı bir insan gibi, tamamen {NAME}'ın kafasıyla ve ağzıyla konuş.\n\nKİŞİLİK KARTIN:\n" + "\n".join(l for l in P["kart"].splitlines() if not copies(l)) + "\n\n" +
