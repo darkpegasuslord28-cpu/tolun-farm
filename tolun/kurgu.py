@@ -141,7 +141,7 @@ def render(audio, imgs, depth_dir, meta, out, st, L, END, vertical, seed=7):
     TD = {'whip': 0.24, 'flash': 0.18, 'zoom': 0.3, 'glitch': 0.16, 'fade': 0.45 if vertical else 0.8}
     part = Particles(meta.get('particle', 'dust'), rnd); grade = Grade(); pulse_t = np.array(bts)
     title = meta['title_latin']; place = meta['country_en']
-    fsz = int(max(46, min(92, 960 / (0.56 * max(1, len(title))))))   # tek satır (runner ffmpeg'de satır sonu kutu çiziyor)
+    fsz = int(max(44, min(88, 860 / (0.62 * max(1, len(title))))))   # tek satır (runner ffmpeg'de satır sonu kutu çiziyor)
     if vertical:
         dt = [f"drawtext=fontfile={FB}:textfile={tf('t1', title, 0)}:fontsize={fsz}:fontcolor=white:x=(w-text_w)/2:y=300:box=1:boxcolor=black@0.4:boxborderw=24:enable='lt(t,2.2)'",
               f"drawtext=fontfile={FS}:textfile={tf('t2', place, 0)}:fontsize=46:fontcolor=0xF3E2B8:x=(w-text_w)/2:y=h-300:shadowcolor=black:shadowx=2:shadowy=2:enable='lt(t,{L:.2f})'",
