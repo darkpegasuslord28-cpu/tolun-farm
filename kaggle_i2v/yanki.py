@@ -90,8 +90,12 @@ try:
     def M(rid): d = os.path.join(MODELS, rid.replace("/", "__")); return d if os.path.isdir(d) else rid
     t = time.time()
     if CPU:
-        subprocess.run([sys.executable, "-m", "pip", "install", "-q", "voxcpm", "faster-whisper", "jiwer", "resemblyzer", "huggingface_hub"], check=False)
-        subprocess.run([sys.executable, "-m", "pip", "install", "-q", "llama-cpp-python", "--prefer-binary", "--extra-index-url", "https://abetlen.github.io/llama-cpp-python/whl/cpu"], check=False)
+        def pip(*a):
+            r = subprocess.run([sys.executable, "-m", "pip", "install", "-q", *a], capture_output=True, text=True)
+            if r.returncode: log("pip hata", " ".join(a)[:80], (r.stderr or r.stdout)[-500:])
+        pip("torch", "torchaudio", "--index-url", "https://download.pytorch.org/whl/cpu")
+        pip("voxcpm", "faster-whisper", "jiwer", "resemblyzer", "huggingface_hub", "soundfile", "--extra-index-url", "https://download.pytorch.org/whl/cpu")
+        pip("llama-cpp-python", "--prefer-binary", "--extra-index-url", "https://abetlen.github.io/llama-cpp-python/whl/cpu")
     else:
         subprocess.run([sys.executable, "-m", "pip", "install", "-q", "-U", "voxcpm", "openai-whisper", "jiwer", "bitsandbytes", "accelerate", "transformers", "resemblyzer"], check=False)
     log("paketler", round(time.time() - t), "sn · ortam:", ENV)
