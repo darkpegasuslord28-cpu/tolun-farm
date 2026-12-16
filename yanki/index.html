@@ -80,6 +80,7 @@ a{color:var(--gold)}
     <div class="brand">
       <div class="logo">Yankı<em>.</em></div>
       <div style="display:flex;gap:8px">
+        <button class="ib mz-btn" aria-label="Müzik">♪</button>
         <button class="ib" data-go="data" aria-label="Veri merkezi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v14c0 1.7 3.6 3 8 3s8-1.3 8-3V5M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3"/></svg></button>
         <button class="ib" data-go="settings" aria-label="Ayarlar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></svg></button>
       </div>
@@ -169,6 +170,7 @@ a{color:var(--gold)}
 .m .tx{white-space:pre-wrap;overflow-wrap:anywhere}
 .m .tm{display:block;text-align:right;font-size:11px;opacity:.65;margin-top:2px}
 .m.ph{padding:5px 5px 6px}.m.ph img{display:block;width:100%;max-width:300px;border-radius:15px}.m .src{display:block;font-size:11px;opacity:.6;margin:4px 6px 0}
+.mz-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-top:12px}.mz-it{min-height:48px;border-radius:14px;border:1px solid var(--line);background:var(--glass);cursor:pointer;font-weight:500}.mz-it.on{background:var(--me);border-color:transparent}.mz-btn.on{background:var(--me);border-color:transparent}
 .badge{margin-left:auto;min-width:22px;height:22px;border-radius:11px;background:var(--rose);font-size:12px;font-weight:700;display:grid;place-items:center;padding:0 6px}
 .m .sub{font-size:13.5px;opacity:.75;margin-top:6px;padding-top:6px;border-top:1px solid rgba(255,255,255,.15);white-space:pre-wrap}
 .vn{display:flex;align-items:center;gap:10px;min-width:220px}
@@ -203,6 +205,7 @@ a{color:var(--gold)}
     <button class="ib" data-go="home" aria-label="Geri"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 18l-6-6 6-6"/></svg></button>
     <div class="av on" id="c-av"></div>
     <div class="who"><b id="c-name"></b><small id="c-status">çevrimiçi</small></div>
+    <button class="ib mz-btn" aria-label="Müzik">♪</button>
     <button class="btn" id="c-conn" style="min-height:40px;padding:0 14px;font-size:14px;display:none">Bağlan</button>
     <button class="ib" id="c-info" aria-label="Karakter kartı"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.5"/></svg></button>
   </div>
@@ -287,6 +290,13 @@ details summary{cursor:pointer;color:var(--gold);margin-top:10px;font-size:14.5p
 </div></div>
 
 </div>
+<div class="modal" id="m-muz"><div class="sheet">
+  <h3>Müzik</h3><p class="hint">Sohbet ederken arkada çalsın. İstediğin zaman kapatabilirsin.</p>
+  <div class="mz-list" id="mz-list"></div>
+  <label class="f" for="mz-vol">Ses</label><input type="range" id="mz-vol" min="0" max="1" step="0.05" style="width:100%;accent-color:#ff3d7f">
+  <div class="acts"><button class="btn" id="mz-toggle">Çal</button><button class="btn ghost" id="mz-close">Kapat</button></div>
+  <p class="hint" style="font-size:12px">Müzikler ACE-Step 1.5 (MIT) ile üretildi.</p>
+</div></div>
 <div class="toast" id="toast"></div>
 
 <script>
@@ -674,6 +684,27 @@ $('s-qr').addEventListener('click',async()=>{readSettings();if(!S.gh)return toas
   $('s-qrimg').innerHTML='';if(window.QRCode)new QRCode($('s-qrimg'),{text:kurLink(),width:220,height:220,correctLevel:QRCode.CorrectLevel.L})});
 $('s-qrcopy').addEventListener('click',async()=>{try{await navigator.clipboard.writeText(kurLink());toast('Link kopyalandı. Sadece kendi telefonunda aç.')}catch(e){toast('Kopyalanamadı.')}});
 $('s-eye').addEventListener('click',()=>{const i=$('s-gh');i.type=i.type==='password'?'text':'password'});
+const MUZIK=[{id:'gerilim',ad:'🖤 Gerilim'},{id:'gizem',ad:'🕵️ Gizem'},{id:'lofi',ad:'☕ Lo-fi'},{id:'romantik',ad:'🌙 Romantik'},{id:'gece',ad:'🌃 Gece sürüşü'},{id:'akustik',ad:'🎸 Akustik'}];
+const mz=new Audio();mz.loop=true;mz.preload='none';let mzOn=false;S.mzId=S.mzId||'gerilim';S.mzVol=S.mzVol??0.35;mz.volume=S.mzVol;
+function mzPaint(){$('mz-list').innerHTML=MUZIK.map(m=>'<button class="mz-it'+(m.id===S.mzId?' on':'')+'" data-mz="'+m.id+'">'+m.ad+'</button>').join('');
+  $('mz-list').querySelectorAll('[data-mz]').forEach(b=>b.addEventListener('click',()=>{S.mzId=b.dataset.mz;saveS();mzPaint();mzPlay(true)}));
+  $('mz-toggle').textContent=mzOn?'Durdur':'Çal';document.querySelectorAll('.mz-btn').forEach(b=>b.classList.toggle('on',mzOn))}
+async function mzFade(to,ms=600){const from=mz.volume,t0=performance.now();return new Promise(r=>{const f=()=>{const k=Math.min(1,(performance.now()-t0)/ms);mz.volume=from+(to-from)*k;k<1?requestAnimationFrame(f):r()};f()})}
+async function mzPlay(sw){const src='muzik/'+S.mzId+'.mp3';
+  if(sw&&mzOn&&!mz.paused)await mzFade(0,400);
+  if(!mz.src.endsWith(src)){mz.src=src}
+  mz.volume=0;try{await mz.play();mzOn=true;S.mzOn=true;saveS();await mzFade(S.mzVol)}catch(e){mzOn=false;toast('Bu müzik henüz hazır değil, birazdan tekrar dene.')}mzPaint()}
+async function mzStop(){await mzFade(0,400);mz.pause();mzOn=false;S.mzOn=false;saveS();mzPaint()}
+document.querySelectorAll('.mz-btn').forEach(b=>b.addEventListener('click',()=>{mzPaint();$('mz-vol').value=S.mzVol;$('m-muz').classList.add('on')}));
+$('mz-close').addEventListener('click',()=>$('m-muz').classList.remove('on'));
+$('m-muz').addEventListener('click',e=>{if(e.target.id==='m-muz')$('m-muz').classList.remove('on')});
+$('mz-toggle').addEventListener('click',()=>mzOn?mzStop():mzPlay(false));
+$('mz-vol').addEventListener('input',e=>{S.mzVol=+e.target.value;mz.volume=S.mzVol;saveS()});
+mz.addEventListener('error',()=>{if(mzOn){mzOn=false;mzPaint();toast('Bu müzik henüz hazır değil.')}});
+// daha önce açıksa ilk dokunuşta kaldığı yerden başlat (tarayıcılar otomatik çalmaya izin vermez)
+if(S.mzOn){const go=()=>{document.removeEventListener('pointerdown',go);mzPlay(false)};document.addEventListener('pointerdown',go)}
+// sesli mesaj çalarken müziği kıs
+const _play=play;play=function(blob,btn,wave){if(mzOn)mzFade(S.mzVol*0.25,300);_play(blob,btn,wave);if(audioEl)audioEl.addEventListener('ended',()=>{if(mzOn)mzFade(S.mzVol,600)})};
 renderHome();
 if(!connected())setTimeout(()=>toast(RELAY?'Hoş geldin. Davet linkiyle gir.':'Hoş geldin. Önce ⚙ Ayarlar\'dan bağlantıyı kur.'),900);
 }
