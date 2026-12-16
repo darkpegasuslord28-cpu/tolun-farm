@@ -93,7 +93,7 @@ try:
         def pip(*a):
             r = subprocess.run([sys.executable, "-m", "pip", "install", "-q", *a], capture_output=True, text=True)
             log("pip", r.returncode, " ".join(a)[:60], ((r.stderr or "") + (r.stdout or ""))[-300:].replace("\n", " | "))
-        pip("torch", "torchaudio", "voxcpm", "faster-whisper", "jiwer", "resemblyzer", "huggingface_hub", "soundfile", "--extra-index-url", "https://download.pytorch.org/whl/cpu")
+        pip("torch==2.8.0", "torchaudio==2.8.0", "voxcpm", "faster-whisper", "jiwer", "resemblyzer", "huggingface_hub", "soundfile", "--extra-index-url", "https://download.pytorch.org/whl/cpu")
         r = subprocess.run([sys.executable, "-m", "pip", "list"], capture_output=True, text=True); log("sürümler", " ".join(l.split()[0] + "=" + l.split()[1] for l in r.stdout.splitlines() if l.lower().startswith(("torch", "voxcpm", "transformers", "numpy")) and len(l.split()) > 1))
         pip("llama-cpp-python", "--prefer-binary", "--extra-index-url", "https://abetlen.github.io/llama-cpp-python/whl/cpu")
     else:
