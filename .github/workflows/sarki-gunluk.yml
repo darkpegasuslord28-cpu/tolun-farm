@@ -1,0 +1,102 @@
+name: TOLUN günlük ülke şarkısı (üretim)
+# Her gün: tolun/sarkilar.json'daki günün şarkısı → ACE-Step şarkı + 4 yapay zekâ sahnesi + Wikimedia Commons açık lisanslı fotoğraflar
+# → tolun/kurgu.py (short 9:16 + long 16:9) → Release 'sarki-<gün>'. Yayın: onemapaday tolun-daily.yml (tools/tolun_sarki.py) 19:52 TR.
+on:
+  schedule: [{ cron: "23 2 * * *" }]   # 05:23 TR; ~5 saat üretim + yayın payı
+  workflow_dispatch:
+    inputs: { date: { description: "YYYY-MM-DD (boş = bugün TR)", default: "" } }
+permissions: { contents: write }
+concurrency: { group: sarki-gunluk, cancel-in-progress: false }
+env: { TOLUN_DATE: "${{ inputs.date }}" }
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs: { has: "${{ steps.p.outputs.has }}", day: "${{ steps.p.outputs.day }}" }
+    steps:
+      - uses: actions/checkout@v4
+      - id: p
+        run: python3 tolun/plan.py
+      - if: steps.p.outputs.has == '1'
+        uses: actions/upload-artifact@v4
+        with: { name: plan, path: /tmp/gs }
+  music:
+    needs: plan
+    if: needs.plan.outputs.has == '1'
+    runs-on: ubuntu-latest
+    timeout-minutes: 200
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with: { name: plan, path: /tmp/gs }
+      - run: sudo rm -rf /usr/share/dotnet /usr/local/lib/android /opt/ghc /opt/hostedtoolcache/CodeQL || true
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.11" }
+      - run: git clone -q --depth 1 https://github.com/ace-step/ACE-Step-1.5 /tmp/ace
+      - uses: actions/cache@v4
+        with: { path: /tmp/ace/checkpoints, key: ace15-turbo-v1 }
+      - run: |
+          sudo apt-get -qq update >/dev/null && sudo apt-get -qq install --fix-missing -y ffmpeg >/dev/null
+          pip install -q --index-url https://download.pytorch.org/whl/cpu torch torchaudio torchvision
+          grep -v -i -E "^(torch|torchvision|torchaudio)[=<> ;]|extra-index|^#|^$|gradio|vllm|flash" /tmp/ace/requirements.txt > /tmp/req.txt
+          pip install -q -r /tmp/req.txt || true
+          pip install -q vector-quantize-pytorch torchao && pip install -q -e /tmp/ace --no-deps
+      - env: { MUSIC_REQ: /tmp/gs/music.json, ACE_DIR: /tmp/ace }
+        run: python3 -u acemusic.py
+      - uses: actions/upload-artifact@v4
+        with: { name: song, path: music }
+  art:
+    needs: plan
+    if: needs.plan.outputs.has == '1'
+    runs-on: ubuntu-latest
+    timeout-minutes: 200
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with: { name: plan, path: /tmp/gs }
+      - uses: actions/cache@v4
+        with: { path: ~/.cache/huggingface, key: hf-artgen-v1 }
+      - run: pip install -q --index-url https://download.pytorch.org/whl/cpu torch && pip install -q diffusers transformers accelerate peft safetensors pillow
+      - env: { ARTGEN_REQ: /tmp/gs/art.json }
+        run: python3 -u artgen.py
+      - uses: actions/upload-artifact@v4
+        with: { name: art, path: artgen }
+  edit:
+    needs: [plan, music, art]
+    if: always() && needs.plan.outputs.has == '1' && needs.music.result == 'success'
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with: { name: plan, path: /tmp/gs }
+      - uses: actions/download-artifact@v4
+        with: { name: song, path: /tmp/song }
+      - uses: actions/download-artifact@v4
+        continue-on-error: true
+        with: { name: art, path: /tmp/art }
+      - run: sudo apt-get -qq update >/dev/null && sudo apt-get -qq install -y ffmpeg fonts-dejavu-core >/dev/null && pip install -q opencv-python-headless numpy pillow
+      - name: Görseller (Commons + yapay zekâ)
+        run: |
+          mkdir -p /tmp/img
+          python3 tolun/commons.py /tmp/gs/commons.json /tmp/img || true
+          find /tmp/art -name 'ai_*.png' -exec cp {} /tmp/img/ \; || true
+          ls -la /tmp/img
+          test $(ls /tmp/img/*.jpg /tmp/img/ai_*.png 2>/dev/null | grep -v _depth | wc -l) -ge 4
+      - name: Kurgu
+        run: |
+          S=$(find /tmp/song -name '*.ogg' -o -name '*.mp3' -o -name '*.wav' | head -1); echo "şarkı: $S"
+          python3 -u tolun/kurgu.py "$S" /tmp/img /tmp/gs/meta.json /tmp/out
+          python3 - <<'EOF'
+          import json
+          m=json.load(open('/tmp/gs/meta.json')); c=json.load(open('/tmp/img/credits.json')) if __import__('os').path.exists('/tmp/img/credits.json') else {}
+          lines=[f"• {v['title'].replace('File:','')} — {v['artist'] or 'unknown'} ({v['license']}) {v['source']}" for v in c.values()]
+          m['credits_text']=("PHOTO CREDITS (Wikimedia Commons)\n"+"\n".join(lines)) if lines else ""
+          json.dump(m,open('/tmp/out/meta.json','w'),ensure_ascii=False,indent=1)
+          EOF
+          cp "$S" /tmp/out/song.${S##*.}
+      - name: Release
+        env: { GH_TOKEN: "${{ github.token }}" }
+        run: |
+          T="sarki-${{ needs.plan.outputs.day }}"
+          gh release delete "$T" -y --cleanup-tag 2>/dev/null || true
+          gh release create "$T" /tmp/out/* --title "$T" --notes "TOLUN günlük ülke şarkısı $T" --latest=false
