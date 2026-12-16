@@ -1,0 +1,13 @@
+{
+ "id": "gizem",
+ "title": "Gizem",
+ "caption": "mysterious noir ambient, smoky muted trumpet hints, soft brushed drums, deep upright bass, reverb piano, late night city mystery mood, slow and intriguing, loopable background, no vocals",
+ "duration": 150,
+ "bpm": 70,
+ "keyscale": "E minor",
+ "seed": 4201,
+ "steps": 8,
+ "gen_seconds": 882,
+ "model": "ACE-Step 1.5 turbo (MIT)",
+ "credit": "Music generated with ACE-Step 1.5 (MIT License)"
+}
