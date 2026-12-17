@@ -1,0 +1,353 @@
+{
+ "voices": {
+  "anchor": {
+   "ref": "piper:en_US-ryan-high",
+   "pitch": 0,
+   "exag": 0.45,
+   "cfg": 0.4
+  },
+  "cheer": {
+   "ref": "piper:en_US-joe-medium",
+   "pitch": 2,
+   "exag": 0.8,
+   "cfg": 0.5
+  },
+  "calm": {
+   "ref": "piper:en_GB-alan-medium",
+   "pitch": -1,
+   "exag": 0.3,
+   "cfg": 0.3
+  },
+  "system": {
+   "ref": "piper:en_US-lessac-medium",
+   "pitch": -1,
+   "exag": 0.2,
+   "cfg": 0.3
+  },
+  "deep": {
+   "ref": "piper:en_US-ryan-high",
+   "pitch": -5,
+   "exag": 0.35,
+   "cfg": 0.3
+  },
+  "caller": {
+   "ref": "piper:en_US-lessac-medium",
+   "pitch": -2,
+   "exag": 0.25,
+   "cfg": 0.3
+  },
+  "host": {
+   "ref": "piper:en_US-lessac-medium",
+   "pitch": 2,
+   "exag": 0.75,
+   "cfg": 0.5
+  }
+ },
+ "programs": [
+  {
+   "id": "log-wave",
+   "style": "bulletin",
+   "brand": "CAMERA LOG REVIEW",
+   "segs": [
+    "cam:room3d/cam07_base.mp4",
+    "cam:room3d/cam07_wave.mp4"
+   ],
+   "music": "none",
+   "cards": [
+    "CAM 07  2.58 AM",
+    "SUBJECT  WAVING",
+    "DURATION  9 MIN"
+   ],
+   "hook": "He waved at Camera 7 for nine minutes. Then Camera 7 waved back.",
+   "lines": [
+    [
+     "calm",
+     "Camera log review. Camera seven, two fifty eight A M."
+    ],
+    [
+     "calm",
+     "A figure stands in front of the window and raises one hand toward the camera."
+    ],
+    [
+     "calm",
+     "It waves at the same speed for nine minutes. It does not get tired."
+    ],
+    [
+     "calm",
+     "At three oh seven, the camera tilts down and up again. As if it is waving back."
+    ]
+   ]
+  },
+  {
+   "id": "mpd-13",
+   "style": "missing",
+   "brand": "MISSING PERSONS DESK",
+   "segs": [
+    "photo:portraits/elias_rowe.png",
+    "cam:room3d/back_door_figure.mp4"
+   ],
+   "music": "night",
+   "cards": [
+    "FILE 09-014",
+    "ELIAS ROWE",
+    "BACK DOOR  WAITING"
+   ],
+   "hook": "Elias Rowe is waiting at the back door. Do not tell him what year it is.",
+   "lines": [
+    [
+     "calm",
+     "Update to file zero nine, zero one four. Elias Rowe."
+    ],
+    [
+     "calm",
+     "Since Tuesday, a man matching his description has been standing at the back door after midnight."
+    ],
+    [
+     "calm",
+     "He knocks once and asks if his shift has started yet."
+    ],
+    [
+     "calm",
+     "If you answer, do not tell him what year it is. He will want to come in and check."
+    ]
+   ]
+  },
+  {
+   "id": "hh-09",
+   "style": "ad",
+   "brand": "HOME & HARBOR",
+   "clips": [
+    "archive",
+    "interior"
+   ],
+   "music": "calm",
+   "cards": [
+    "THE HARBOR DINING SET",
+    "SIX CHAIRS",
+    "SEVENTH INCLUDED"
+   ],
+   "hook": "You ordered six chairs. The seventh was already sitting at your table.",
+   "lines": [
+    [
+     "cheer",
+     "Hosting a dinner? Try the Harbor dining set!"
+    ],
+    [
+     "cheer",
+     "Six solid oak chairs, delivered right to your door."
+    ],
+    [
+     "cheer",
+     "And a seventh one, free! It's already at your table. It's been there a while."
+    ],
+    [
+     "cheer",
+     "Harbor dining. There's always room for one more."
+    ]
+   ]
+  },
+  {
+   "id": "voss-04",
+   "style": "talk",
+   "brand": "NIGHT SHIFT HEALTH CHECK",
+   "clips": [
+    "interior",
+    "room"
+   ],
+   "music": "night",
+   "cards": [
+    "DR. A. VOSS",
+    "FILE 09-031",
+    "CHECK 4  WAVE"
+   ],
+   "hook": "Wave at your screen. If something waves first, do not stop.",
+   "lines": [
+    [
+     "calm",
+     "Good evening. Doctor Voss, with your fourth health check."
+    ],
+    [
+     "calm",
+     "Please raise one hand and wave slowly at your screen."
+    ],
+    [
+     "calm",
+     "If something in the room waves before you do, that is not your reflection."
+    ],
+    [
+     "calm",
+     "Keep waving. Do not be the first to stop. It does not like being ignored."
+    ]
+   ]
+  },
+  {
+   "id": "kids-wave",
+   "style": "kids",
+   "brand": "COUNTING CORNER",
+   "segs": [
+    "cam:room3d/cam07_wave.mp4"
+   ],
+   "music": "calm",
+   "cards": [
+    "TODAY  WAVING",
+    "SAY HELLO",
+    "DON'T STOP"
+   ],
+   "hook": "Wave hello to our friend at the window! Don't stop until he does.",
+   "lines": [
+    [
+     "host",
+     "Hi friends! Let's all wave hello to our friend at the window!"
+    ],
+    [
+     "host",
+     "Wave, wave, wave! Look, he's waving back!"
+    ],
+    [
+     "host",
+     "Keep going! It's rude to stop before he does."
+    ],
+    [
+     "host",
+     "He's been waving since last night. Isn't he friendly? Don't stop."
+    ]
+   ]
+  },
+  {
+   "id": "eas-184",
+   "style": "emergency",
+   "brand": "EMERGENCY RELAY",
+   "segs": [
+    "cam:room3d/cam07_base.mp4",
+    "cam:room3d/cam07_empty_turned.mp4"
+   ],
+   "music": "dread",
+   "cards": [
+    "OBSERVER 184",
+    "STATUS  NOT SEATED",
+    "IF HE WAVES  DO NOT WAVE"
+   ],
+   "hook": "Observer 184 has left his chair. If he waves at you, he is counting you.",
+   "lines": [
+    [
+     "system",
+     "This is an emergency relay for Station Nine."
+    ],
+    [
+     "system",
+     "Observer one eight four is no longer in his chair."
+    ],
+    [
+     "system",
+     "If you see him wave, he is not saying hello. He is counting the people in the room."
+    ],
+    [
+     "system",
+     "Do not wave back. The last count was seven."
+    ]
+   ]
+  },
+  {
+   "id": "wx-steam",
+   "style": "weather",
+   "brand": "STATION 09 FORECAST",
+   "clips": [
+    "urban",
+    "interior"
+   ],
+   "music": "calm",
+   "cards": [
+    "BREAK ROOM",
+    "STEAM  7 CUPS",
+    "STAFF  6"
+   ],
+   "hook": "Tonight: steam rising from seven cups. Only six people in the building.",
+   "lines": [
+    [
+     "host",
+     "Here's your overnight forecast!"
+    ],
+    [
+     "host",
+     "Warm and humid in the break room, with steam rising from seven cups."
+    ],
+    [
+     "host",
+     "Only six people are in the building tonight, so one cup is a little unusual."
+    ],
+    [
+     "host",
+     "The seventh cup will stay warm until sunrise. Please don't drink from it!"
+    ]
+   ]
+  },
+  {
+   "id": "news-cam07",
+   "style": "news",
+   "brand": "NIGHTLINE 09",
+   "segs": [
+    "cam:room3d/cam07_base.mp4",
+    "cam:room3d/cam07_wave.mp4"
+   ],
+   "music": "calm",
+   "cards": [
+    "CAMERA 7",
+    "DISCONNECTED  1994",
+    "NEW UPLOAD  TONIGHT"
+   ],
+   "hook": "Camera 7 was disconnected in 1994. Tonight it uploaded a new video.",
+   "lines": [
+    [
+     "anchor",
+     "Good evening. This is Nightline Nine."
+    ],
+    [
+     "anchor",
+     "Camera seven was unplugged and removed from the wall in nineteen ninety four."
+    ],
+    [
+     "anchor",
+     "At two fifty eight tonight, it sent the station a new recording."
+    ],
+    [
+     "anchor",
+     "The recording shows this room. Someone is standing in it, waving. The time stamp says tomorrow."
+    ]
+   ]
+  },
+  {
+   "id": "talk-hale2",
+   "style": "talk",
+   "brand": "THE GOOD NIGHT HOUR",
+   "clips": [
+    "interior",
+    "room"
+   ],
+   "music": "night",
+   "cards": [
+    "LINE 1  CONNECTED",
+    "CALLER  M. HALE",
+    "FILE 09-021"
+   ],
+   "hook": "A missing woman called in. She asked why nobody waves back.",
+   "lines": [
+    [
+     "anchor",
+     "Line one, you're on the air."
+    ],
+    [
+     "caller",
+     "Hi. It's Mara. Mara Hale. I'm outside your window again."
+    ],
+    [
+     "anchor",
+     "Miss Hale, we're on the third floor."
+    ],
+    [
+     "caller",
+     "I know. I've been waving all night. Why doesn't anybody wave back?"
+    ]
+   ]
+  }
+ ]
+}

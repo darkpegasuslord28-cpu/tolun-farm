@@ -1,0 +1,230 @@
+{
+ "name": "s09-prog-b08",
+ "lang": "en",
+ "voices": {
+  "anchor": {
+   "ref": "piper:en_US-ryan-high",
+   "pitch": 0,
+   "exag": 0.45,
+   "cfg": 0.4
+  },
+  "cheer": {
+   "ref": "piper:en_US-joe-medium",
+   "pitch": 2,
+   "exag": 0.8,
+   "cfg": 0.5
+  },
+  "calm": {
+   "ref": "piper:en_GB-alan-medium",
+   "pitch": -1,
+   "exag": 0.3,
+   "cfg": 0.3
+  },
+  "system": {
+   "ref": "piper:en_US-lessac-medium",
+   "pitch": -1,
+   "exag": 0.2,
+   "cfg": 0.3
+  },
+  "deep": {
+   "ref": "piper:en_US-ryan-high",
+   "pitch": -5,
+   "exag": 0.35,
+   "cfg": 0.3
+  },
+  "caller": {
+   "ref": "piper:en_US-lessac-medium",
+   "pitch": -2,
+   "exag": 0.25,
+   "cfg": 0.3
+  },
+  "host": {
+   "ref": "piper:en_US-lessac-medium",
+   "pitch": 2,
+   "exag": 0.75,
+   "cfg": 0.5
+  }
+ },
+ "lines": [
+  {
+   "id": "log-wave_0",
+   "voice": "calm",
+   "text": "Camera log review. Camera seven, two fifty eight A M."
+  },
+  {
+   "id": "log-wave_1",
+   "voice": "calm",
+   "text": "A figure stands in front of the window and raises one hand toward the camera."
+  },
+  {
+   "id": "log-wave_2",
+   "voice": "calm",
+   "text": "It waves at the same speed for nine minutes. It does not get tired."
+  },
+  {
+   "id": "log-wave_3",
+   "voice": "calm",
+   "text": "At three oh seven, the camera tilts down and up again. As if it is waving back."
+  },
+  {
+   "id": "mpd-13_0",
+   "voice": "calm",
+   "text": "Update to file zero nine, zero one four. Elias Rowe."
+  },
+  {
+   "id": "mpd-13_1",
+   "voice": "calm",
+   "text": "Since Tuesday, a man matching his description has been standing at the back door after midnight."
+  },
+  {
+   "id": "mpd-13_2",
+   "voice": "calm",
+   "text": "He knocks once and asks if his shift has started yet."
+  },
+  {
+   "id": "mpd-13_3",
+   "voice": "calm",
+   "text": "If you answer, do not tell him what year it is. He will want to come in and check."
+  },
+  {
+   "id": "hh-09_0",
+   "voice": "cheer",
+   "text": "Hosting a dinner? Try the Harbor dining set!"
+  },
+  {
+   "id": "hh-09_1",
+   "voice": "cheer",
+   "text": "Six solid oak chairs, delivered right to your door."
+  },
+  {
+   "id": "hh-09_2",
+   "voice": "cheer",
+   "text": "And a seventh one, free! It's already at your table. It's been there a while."
+  },
+  {
+   "id": "hh-09_3",
+   "voice": "cheer",
+   "text": "Harbor dining. There's always room for one more."
+  },
+  {
+   "id": "voss-04_0",
+   "voice": "calm",
+   "text": "Good evening. Doctor Voss, with your fourth health check."
+  },
+  {
+   "id": "voss-04_1",
+   "voice": "calm",
+   "text": "Please raise one hand and wave slowly at your screen."
+  },
+  {
+   "id": "voss-04_2",
+   "voice": "calm",
+   "text": "If something in the room waves before you do, that is not your reflection."
+  },
+  {
+   "id": "voss-04_3",
+   "voice": "calm",
+   "text": "Keep waving. Do not be the first to stop. It does not like being ignored."
+  },
+  {
+   "id": "kids-wave_0",
+   "voice": "host",
+   "text": "Hi friends! Let's all wave hello to our friend at the window!"
+  },
+  {
+   "id": "kids-wave_1",
+   "voice": "host",
+   "text": "Wave, wave, wave! Look, he's waving back!"
+  },
+  {
+   "id": "kids-wave_2",
+   "voice": "host",
+   "text": "Keep going! It's rude to stop before he does."
+  },
+  {
+   "id": "kids-wave_3",
+   "voice": "host",
+   "text": "He's been waving since last night. Isn't he friendly? Don't stop."
+  },
+  {
+   "id": "eas-184_0",
+   "voice": "system",
+   "text": "This is an emergency relay for Station Nine."
+  },
+  {
+   "id": "eas-184_1",
+   "voice": "system",
+   "text": "Observer one eight four is no longer in his chair."
+  },
+  {
+   "id": "eas-184_2",
+   "voice": "system",
+   "text": "If you see him wave, he is not saying hello. He is counting the people in the room."
+  },
+  {
+   "id": "eas-184_3",
+   "voice": "system",
+   "text": "Do not wave back. The last count was seven."
+  },
+  {
+   "id": "wx-steam_0",
+   "voice": "host",
+   "text": "Here's your overnight forecast!"
+  },
+  {
+   "id": "wx-steam_1",
+   "voice": "host",
+   "text": "Warm and humid in the break room, with steam rising from seven cups."
+  },
+  {
+   "id": "wx-steam_2",
+   "voice": "host",
+   "text": "Only six people are in the building tonight, so one cup is a little unusual."
+  },
+  {
+   "id": "wx-steam_3",
+   "voice": "host",
+   "text": "The seventh cup will stay warm until sunrise. Please don't drink from it!"
+  },
+  {
+   "id": "news-cam07_0",
+   "voice": "anchor",
+   "text": "Good evening. This is Nightline Nine."
+  },
+  {
+   "id": "news-cam07_1",
+   "voice": "anchor",
+   "text": "Camera seven was unplugged and removed from the wall in nineteen ninety four."
+  },
+  {
+   "id": "news-cam07_2",
+   "voice": "anchor",
+   "text": "At two fifty eight tonight, it sent the station a new recording."
+  },
+  {
+   "id": "news-cam07_3",
+   "voice": "anchor",
+   "text": "The recording shows this room. Someone is standing in it, waving. The time stamp says tomorrow."
+  },
+  {
+   "id": "talk-hale2_0",
+   "voice": "anchor",
+   "text": "Line one, you're on the air."
+  },
+  {
+   "id": "talk-hale2_1",
+   "voice": "caller",
+   "text": "Hi. It's Mara. Mara Hale. I'm outside your window again."
+  },
+  {
+   "id": "talk-hale2_2",
+   "voice": "anchor",
+   "text": "Miss Hale, we're on the third floor."
+  },
+  {
+   "id": "talk-hale2_3",
+   "voice": "caller",
+   "text": "I know. I've been waving all night. Why doesn't anybody wave back?"
+  }
+ ]
+}
