@@ -1,0 +1,7 @@
+{"name":"radyo-sunucu1","model":"wan","size":[544,576],"frames":97,"steps":40,
+"items":[
+{"id":"m_idle","image":"https://raw.githubusercontent.com/darkpegasuslord28-cpu/tolun-farm/main/live/hosts/host_m1.jpg","seed":3,"prompt":"a man sitting in a dark radio studio, listening quietly, subtle breathing, slow natural eye blinks, tiny head tilt, mouth closed, calm, static camera, realistic, cinematic lighting"},
+{"id":"m_talk","image":"https://raw.githubusercontent.com/darkpegasuslord28-cpu/tolun-farm/main/live/hosts/host_m1.jpg","seed":5,"prompt":"a man talking expressively to the camera in a radio studio, natural mouth movement while speaking, smiling, small head nods and hand gesture, static camera, realistic, cinematic lighting"},
+{"id":"f_idle","image":"https://raw.githubusercontent.com/darkpegasuslord28-cpu/tolun-farm/main/live/hosts/host_f1.jpg","seed":3,"prompt":"a masked woman resting her chin on her hand in a radio studio, listening quietly, subtle breathing, slow natural eye blinks, tiny head tilt, mouth closed, static camera, realistic, cinematic red lighting"},
+{"id":"f_talk","image":"https://raw.githubusercontent.com/darkpegasuslord28-cpu/tolun-farm/main/live/hosts/host_f1.jpg","seed":5,"prompt":"a masked woman talking playfully toward the microphone in a radio studio, natural mouth movement while speaking, smiling, small head movements, static camera, realistic, cinematic red lighting"}
+]}
