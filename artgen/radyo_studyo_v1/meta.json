@@ -1,0 +1,19 @@
+{
+ "name": "radyo_studyo_v1",
+ "model": "Lykon/dreamshaper-8",
+ "license": "CreativeML OpenRAIL-M (model); outputs ours",
+ "shots": [
+  {
+   "id": "s1",
+   "prompt": "front view of the desk, two chairs left and right, centered",
+   "seed": 5,
+   "sec": 195.3
+  },
+  {
+   "id": "s2",
+   "prompt": "slightly elevated front view, two chairs facing camera, velvet red curtains at the sides",
+   "seed": 17,
+   "sec": 196.7
+  }
+ ]
+}
