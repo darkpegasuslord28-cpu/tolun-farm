@@ -1,0 +1,26 @@
+name: atmosfer
+on: { workflow_dispatch: {} }
+permissions: { contents: write }
+jobs:
+  topla:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg imagemagick >/dev/null
+      - name: Manzaralar
+        run: python3 tolun/commons.py tolun/atmosfer/istek.json /tmp/atm/img || true
+      - name: Sesler (90 sn döngüye çevir)
+        run: |
+          python3 tolun/atmosfer/ses.py /tmp/atm/ses_ham || true
+          mkdir -p /tmp/atm/ses; cp /tmp/atm/ses_ham/credits.json /tmp/atm/ses/ 2>/dev/null || true
+          for f in /tmp/atm/ses_ham/*.*; do [ "${f##*.}" = json ] && continue; b=$(basename "${f%.*}"); ffmpeg -nostdin -v error -y -i "$f" -t 180 -ac 2 -ar 44100 -af "loudnorm=I=-26:TP=-3,afade=t=in:d=2" -c:a libvorbis -q:a 4 /tmp/atm/ses/$b.ogg || true; done
+      - name: Boyut (yükseklik 1920, kalite 84)
+        run: |
+          cd /tmp/atm/img && for f in *.jpg; do mogrify -resize x1920\> -quality 84 -strip "$f"; done; ls | wc -l; du -sh .
+      - name: Paket ve sürüm
+        env: { GH_TOKEN: "${{ secrets.GITHUB_TOKEN }}" }
+        run: |
+          cd /tmp/atm && zip -qr /tmp/atmosfer.zip img ses && ls -la /tmp/atmosfer.zip
+          gh release delete atmosfer-v1 -y -R ${{ github.repository }} 2>/dev/null || true
+          gh release create atmosfer-v1 /tmp/atmosfer.zip img/credits.json -R ${{ github.repository }} -t "Atmosfer v1" -n "Açık lisanslı manzaralar ve doğa sesleri (Wikimedia Commons). Atıflar credits.json'da."
