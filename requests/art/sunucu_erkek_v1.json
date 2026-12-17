@@ -1,0 +1,10 @@
+{"name": "sunucu_erkek_v1",
+ "style": "cinematic photo, dark gothic radio studio at night, red neon ON AIR sign glowing in background, broadcast microphone on boom arm in foreground, black studio headphones, moody red and purple rim light, shallow depth of field, ultra realistic, 85mm portrait, detailed skin texture, vertical composition, centered, upper body",
+ "negative": "text, letters, watermark, logo, cartoon, anime, 3d render, deformed hands, extra fingers, blurry, nude, lowres",
+ "width": 576, "height": 1024, "steps": 6,
+ "shots": [
+  {"id": "m1", "prompt": "handsome mysterious man in his late twenties, ornate black and silver filigree venetian half mask covering eyes, short dark textured hair, light stubble, black leather jacket over dark red shirt, silver chain necklace, raven tattoo on hand, resting chin on hand, confident slight smirk, sitting at radio desk", "seed": 11},
+  {"id": "m2", "prompt": "charismatic man with gothic metal filigree mask with red gem over eyes, long black hair tied back, beard, black velvet coat with red lining, rings on fingers, leaning toward microphone, half smile", "seed": 23},
+  {"id": "m3", "prompt": "stylish young man wearing black lace and silver thorn mask over eyes, messy dark curly hair, open collar black shirt, choker with moon pendant, tattoo of a raven on forearm, headphones around neck, looking at camera, calm intense gaze", "seed": 37},
+  {"id": "m4", "prompt": "masked male radio host, elegant dark bat-wing shaped metal eye mask with red jewel, slicked back black hair, sharp jawline, burgundy velvet blazer, black turtleneck, holding coffee mug, sitting behind mixing console", "seed": 49}
+ ]}
