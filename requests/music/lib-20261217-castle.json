@@ -1,0 +1,29 @@
+{
+ "name": "lib-20261217-castle",
+ "tracks": [
+  {
+   "id": "castle_20261217_0",
+   "caption": "medieval castle, noble brass fanfare and strings, heroic, warm, instrumental",
+   "duration": 60,
+   "bpm": 92,
+   "keyscale": "G major",
+   "seed": 7399670
+  },
+  {
+   "id": "castle_20261217_1",
+   "caption": "medieval castle, noble brass fanfare and strings, heroic, warm, instrumental",
+   "duration": 60,
+   "bpm": 92,
+   "keyscale": "G major",
+   "seed": 7399671
+  },
+  {
+   "id": "castle_20261217_2",
+   "caption": "medieval castle, noble brass fanfare and strings, heroic, warm, instrumental",
+   "duration": 60,
+   "bpm": 92,
+   "keyscale": "G major",
+   "seed": 7399672
+  }
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "name": "lib-20261217-abyss",
+ "tracks": [
+  {
+   "id": "abyss_20261217_0",
+   "caption": "dark ambient abyss, deep drones, distant choir, ominous, slow, instrumental",
+   "duration": 60,
+   "bpm": 50,
+   "keyscale": "C minor",
+   "seed": 7399670
+  },
+  {
+   "id": "abyss_20261217_1",
+   "caption": "dark ambient abyss, deep drones, distant choir, ominous, slow, instrumental",
+   "duration": 60,
+   "bpm": 50,
+   "keyscale": "C minor",
+   "seed": 7399671
+  },
+  {
+   "id": "abyss_20261217_2",
+   "caption": "dark ambient abyss, deep drones, distant choir, ominous, slow, instrumental",
+   "duration": 60,
+   "bpm": 50,
+   "keyscale": "C minor",
+   "seed": 7399672
+  }
+ ]
+}
