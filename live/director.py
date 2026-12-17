@@ -442,6 +442,11 @@ STORIES = [   # kendi kurguladığımız olay dizileri: aynı oda, aynı kameral
             {"kind": "room", "clip": "room3d/cam07_still.mp4", "note": "MOVEMENT  NONE  41 MIN"},
             {"kind": "grid", "anomaly": True, "alt": "desk_lampoff.png"},
             {"kind": "room", "clip": "room3d/cam07_sitting.mp4", "note": "OBSERVER STATUS  SEATED"}]),
+ ("WAVE", [{"kind": "room", "clip": "room3d/cam07_base.mp4", "note": "OBSERVER STATUS  AWAY FROM DESK"},   # 12-17: kameraya fazla uzun el sallar, el havada donar, öbür kol taklit eder, yok olur
+           {"kind": "grid", "anomaly": False},
+           {"kind": "room", "clip": "room3d/cam07_wave.mp4", "note": "SUBJECT WAVING  DO NOT WAVE BACK"},
+           {"kind": "grid", "anomaly": True, "alt": "desk_dark.png"},
+           {"kind": "room", "clip": "room3d/cam07_sitting.mp4", "note": "OBSERVER STATUS  SEATED  WAVED  NO"}]),
 ]
 
 
