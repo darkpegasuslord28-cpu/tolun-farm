@@ -64,7 +64,7 @@ class Shot:
 
 class Particles:
     def __init__(s, kind, rnd):
-        s.k = kind; n = {'rain': 260, 'ember': 140, 'dust': 160, 'sparkle': 120, 'feather': 40}.get(kind, 0)
+        s.k = kind; n = {'rain': 260, 'ember': 140, 'dust': 160, 'sparkle': 120, 'feather': 40, 'snow': 220}.get(kind, 0)
         s.p = np.array([[rnd.random() * W, rnd.random() * H, rnd.random(), rnd.random()] for _ in range(n)], np.float32)
     def draw(s, img, t, amp):
         if not len(s.p): return img
@@ -81,6 +81,9 @@ class Particles:
             elif s.k == 'sparkle':
                 tw = max(0, np.sin(t * (2 + 3 * a) + b * 6.28)); v = int(255 * tw * (0.5 + amp))
                 if v > 30: cv2.circle(lay, (int(x), int((y - t * 15) % H)), 1 + int(2 * tw), (v, v, v), -1, cv2.LINE_AA)
+            elif s.k == 'snow':
+                yy = (y + t * (35 + 70 * a) * k) % H; xx = (x + 25 * k * np.sin(t * (0.6 + a) + b * 6)) % W; v = int(170 + 85 * a)
+                cv2.circle(lay, (int(xx), int(yy)), 1 + int(a * 3 * k), (v, v, v), -1, cv2.LINE_AA)
             elif s.k == 'feather':
                 yy = (y + t * (40 + 50 * a)) % H; xx = (x + 60 * np.sin(t * 0.8 + b * 6)) % W
                 cv2.ellipse(lay, (int(xx), int(yy)), (9, 3), (t * 60 + b * 360) % 360, 0, 360, (235, 235, 240), -1, cv2.LINE_AA)
