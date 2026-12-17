@@ -1,0 +1,6 @@
+{"name": "radyo_studyo_v1",
+ "style": "cinematic photo, empty dark gothic radio broadcast studio at night, no people, long black desk with two professional broadcast microphones on boom arms and two empty leather chairs, red neon ON AIR sign glowing on back wall, gothic candles, purple and red moody lighting, acoustic foam panels, ravens and skull decor on shelves, ultra realistic, wide angle, symmetrical composition, shallow fog",
+ "negative": "people, person, face, text, letters, watermark, logo, cartoon, anime, blurry, lowres",
+ "width": 1024, "height": 896, "steps": 6,
+ "shots": [{"id": "s1", "prompt": "front view of the desk, two chairs left and right, centered", "seed": 5},
+           {"id": "s2", "prompt": "slightly elevated front view, two chairs facing camera, velvet red curtains at the sides", "seed": 17}]}
