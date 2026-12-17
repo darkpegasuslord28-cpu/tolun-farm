@@ -60,8 +60,8 @@ def pose(t):
     ch = Vector((0, 0, 0.47)) + up
     limb(up + Vector((0, 0, -0.12)), ch, 0.14, 0.15, 8)                                    # gövde (uzun mont)
     limb(ch + Vector((0, -0.19, 0.02)), ch + Vector((0, 0.19, 0.02)), 0.1, 0.1, 7)           # omuz
-    arm(ch + Vector((0, -0.25, 0)), -1, r, w)                                             # sallayan kol
-    arm(ch + Vector((0, 0.25, 0)), 1, r2, -0.7 if r2 > 0 else 0)                          # taklit eden kol
+    arm(ch + Vector((0, 0.25, 0)), 1, r, w)                                               # sallayan kol (görüntüde aydınlık masaların önünde)
+    arm(ch + Vector((0, -0.25, 0)), -1, r2, -0.7 if r2 > 0 else 0)                          # taklit eden kol
     nk = ch + Vector((0.02, 0, 0.1)); hd = nk + Vector((0.0, math.sin(tilt) * 0.2, math.cos(tilt) * 0.2)); limb(nk, hd, 0.08, 0.1, 4); ball(hd, 0.135, (1.0, 0.85, 1.1))
     ob.location = (P_STAND.x, P_STAND.y, 0); ob.rotation_euler = (0, 0, YAW); ob.hide_render = not vis
 
