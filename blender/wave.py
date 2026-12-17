@@ -34,10 +34,11 @@ def seg(t, a, b): return ease(min(1, max(0, (t - a) / (b - a))))
 
 
 P_STAND = Vector((-1.45, 0.45))
-YAW = math.atan2(-0.5, 1.5)                         # kameraya dönük (pencere arkada: siluet)
+CAM = O["cam07_back"].matrix_world.translation
+YAW = math.atan2(CAM.y - P_STAND.y, CAM.x - P_STAND.x)   # tam kameraya dönük (kol sallaması görüntüde yana açılır)
 def arm(sh, sd, r, w):
     """r: kalkış 0..1, w: sallama açısı (rad); sd: taraf"""
-    up = Vector((0, sd * 0.8, 0.6)).normalized(); down = Vector((0, 0.05 * sd, -1)).normalized()
+    up = Vector((0, sd * 0.9, 0.45)).normalized(); down = Vector((0, 0.05 * sd, -1)).normalized()
     du = down.lerp(up, r).normalized(); el = sh + du * 0.32
     fr = Vector((0, sd * math.sin(w), math.cos(w))); df = down.lerp(fr, r).normalized()
     limb(sh, el, 0.075, 0.062, 6); limb(el, el + df * 0.4, 0.06, 0.042, 7)
@@ -45,7 +46,7 @@ def state(t):
     """görünür mü, sallayan kol kalkışı, sallama açısı, öbür kol kalkışı, baş eğimi"""
     if t >= 12.6: return False, 0, 0, 0, 0                                # KESME: yok
     r = seg(t, 1.5, 3.6)                                                    # fazla yavaş kalkış
-    w = 0.45 * math.sin(2 * math.pi * 0.9 * (min(t, 10.5) - 3.6)) if t > 3.6 else 0.0   # metronom; 10.5'te havada donar
+    w = 0.7 * math.sin(2 * math.pi * 0.9 * (min(t, 10.5) - 3.6)) if t > 3.6 else 0.0   # metronom; 10.5'te havada donar
     r2 = seg(t, 11.2, 11.7)                                                 # öbür kol aynı pozisyona (taklit)
     return True, r, w, r2, 0.75 * seg(t, 7.0, 10.0)
 def pose(t):
@@ -60,7 +61,7 @@ def pose(t):
     limb(up + Vector((0, 0, -0.12)), ch, 0.14, 0.15, 8)                                    # gövde (uzun mont)
     limb(ch + Vector((0, -0.19, 0.02)), ch + Vector((0, 0.19, 0.02)), 0.1, 0.1, 7)           # omuz
     arm(ch + Vector((0, -0.25, 0)), -1, r, w)                                             # sallayan kol
-    arm(ch + Vector((0, 0.25, 0)), 1, r2, -0.45 if r2 > 0 else 0)                          # taklit eden kol
+    arm(ch + Vector((0, 0.25, 0)), 1, r2, -0.7 if r2 > 0 else 0)                          # taklit eden kol
     nk = ch + Vector((0.02, 0, 0.1)); hd = nk + Vector((0.0, math.sin(tilt) * 0.2, math.cos(tilt) * 0.2)); limb(nk, hd, 0.08, 0.1, 4); ball(hd, 0.135, (1.0, 0.85, 1.1))
     ob.location = (P_STAND.x, P_STAND.y, 0); ob.rotation_euler = (0, 0, YAW); ob.hide_render = not vis
 
