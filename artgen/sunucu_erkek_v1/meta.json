@@ -1,0 +1,31 @@
+{
+ "name": "sunucu_erkek_v1",
+ "model": "Lykon/dreamshaper-8",
+ "license": "CreativeML OpenRAIL-M (model); outputs ours",
+ "shots": [
+  {
+   "id": "m1",
+   "prompt": "handsome mysterious man in his late twenties, ornate black and silver filigree venetian half mask covering eyes, short dark textured hair, light stubble, black leather jacket over dark red shirt, silver chain necklace, raven tattoo on hand, resting chin on hand, confident slight smirk, sitting at radio desk",
+   "seed": 11,
+   "sec": 154.4
+  },
+  {
+   "id": "m2",
+   "prompt": "charismatic man with gothic metal filigree mask with red gem over eyes, long black hair tied back, beard, black velvet coat with red lining, rings on fingers, leaning toward microphone, half smile",
+   "seed": 23,
+   "sec": 156.5
+  },
+  {
+   "id": "m3",
+   "prompt": "stylish young man wearing black lace and silver thorn mask over eyes, messy dark curly hair, open collar black shirt, choker with moon pendant, tattoo of a raven on forearm, headphones around neck, looking at camera, calm intense gaze",
+   "seed": 37,
+   "sec": 156.4
+  },
+  {
+   "id": "m4",
+   "prompt": "masked male radio host, elegant dark bat-wing shaped metal eye mask with red jewel, slicked back black hair, sharp jawline, burgundy velvet blazer, black turtleneck, holding coffee mug, sitting behind mixing console",
+   "seed": 49,
+   "sec": 156.1
+  }
+ ]
+}
