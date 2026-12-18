@@ -17,7 +17,9 @@ sc.camera = O["cam07_back"]; sc.render.engine = "CYCLES"; sc.cycles.device = "CP
 sc.cycles.max_bounces = 4; sc.render.resolution_x, sc.render.resolution_y = 960, 540; sc.render.use_persistent_data = True
 
 # sandalye ekseni (room.py CH) etrafında dönen boş; oturan figür ve sandalye parçaları ona bağlı
-AX = (O["seat"].location.x, O["seat"].location.y, 0.0)
+from mathutils import Vector
+_s = O["seat"]; _bb = [_s.matrix_world @ Vector(c) for c in _s.bound_box]   # .blend'de konum ağa gömülü olabilir → geometri merkezi
+AX = (sum(v.x for v in _bb) / 8, sum(v.y for v in _bb) / 8, 0.0); print("pivot", AX, flush=True)
 piv = bpy.data.objects.new("spin_pivot", None); sc.collection.objects.link(piv); piv.location = AX
 bpy.context.view_layer.update()
 FIG = O["fig_chair"]; FIG.hide_render = False
