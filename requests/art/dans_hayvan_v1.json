@@ -1,0 +1,14 @@
+{"name": "dans_hayvan_v1",
+ "style": "funny cinematic photo, colorful disco party lights, shallow depth of field, ultra realistic fur detail, vertical composition, centered full body, joyful, high quality",
+ "negative": "text, letters, watermark, logo, deformed, extra legs, extra paws, blurry, lowres, cartoon",
+ "width": 576, "height": 1024, "steps": 6,
+ "shots": [
+  {"id": "kedi_gozluk", "prompt": "orange tabby cat standing on hind legs wearing tiny sunglasses and a gold chain, dancing on a disco floor", "seed": 3},
+  {"id": "kopek_dj", "prompt": "happy corgi dog wearing headphones behind DJ turntables, neon club lights", "seed": 5},
+  {"id": "kedi_mikrofon", "prompt": "fluffy white cat singing into a vintage microphone on a small stage with spotlight", "seed": 9},
+  {"id": "kopek_dans", "prompt": "golden retriever standing on hind legs dancing with paws up, wearing a party hat, confetti in the air", "seed": 13},
+  {"id": "kedi_horon", "prompt": "two cats wearing tiny Black Sea folk vests and caps dancing side by side on a wooden village terrace", "seed": 21},
+  {"id": "kopek_davul", "prompt": "pug dog playing a big Turkish davul drum with sticks, wedding party lights", "seed": 27},
+  {"id": "kedi_ninja", "prompt": "black cat in a tiny leather jacket doing a breakdance move on a city street at night, neon", "seed": 33},
+  {"id": "papagan", "prompt": "colorful parrot dancing and headbanging on a microphone stand, disco ball reflections", "seed": 41}
+ ]}
