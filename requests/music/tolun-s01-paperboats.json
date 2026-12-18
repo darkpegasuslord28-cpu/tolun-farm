@@ -1,0 +1,28 @@
+{
+ "name": "tolun-s01-paperboats",
+ "lang": "en",
+ "tracks": [
+  {
+   "id": "pb_a",
+   "seed": 2601,
+   "duration": 185,
+   "bpm": 82,
+   "keyscale": "D major",
+   "steps": 8,
+   "lang": "en",
+   "caption": "emotional indie folk ballad, intimate warm male vocal, fingerpicked acoustic guitar, soft felt piano, cello swells, gentle build to a big heartfelt final chorus with group harmonies, nostalgic childhood memory, bittersweet, cinematic, clear English diction",
+   "lyrics": "[Intro]\n\n[Verse 1]\nWe folded every promise into paper boats\nAnd let them sail the gutter after rain\nYou said the ocean waits for little things\nThat never learned the meaning of goodbye\n\n[Pre-Chorus]\nAnd I was only seven, you were taller than the sky\n\n[Chorus]\nSo float, float, paper boats\nCarry what I couldn't say\nIf the river finds you somewhere far\nTell him I'm okay\nFloat, float, paper boats\nThrough the years and all the rain\nI still fold one every winter\nJust to say your name\n\n[Verse 2]\nThe street got smaller, and the rain got cold\nYour coat still hangs beside the kitchen door\nI found a boat inside a box of photographs\nWith words in pencil, \"I'll be home before\"\n\n[Pre-Chorus]\nAnd I am thirty now, you're still taller than the sky\n\n[Chorus]\nSo float, float, paper boats\nCarry what I couldn't say\nIf the river finds you somewhere far\nTell him I'm okay\nFloat, float, paper boats\nThrough the years and all the rain\nI still fold one every winter\nJust to say your name\n\n[Bridge]\nOh, the water knows the way\nOh, the water knows the way\n\n[Final Chorus]\nFloat, float, paper boats\nCarry what I couldn't say\nIf the river finds you somewhere far\nTell him I'm okay\n\n[Outro]\nJust to say your name"
+  },
+  {
+   "id": "pb_b",
+   "seed": 2602,
+   "duration": 185,
+   "bpm": 78,
+   "keyscale": "C major",
+   "steps": 8,
+   "lang": "en",
+   "caption": "cinematic piano ballad, breathy emotional female vocal, sparse piano verses, string orchestra and soft drums enter at chorus, rain atmosphere, aching nostalgia, slow build to soaring climax, modern pop production, clear English diction",
+   "lyrics": "[Intro]\n\n[Verse 1]\nWe folded every promise into paper boats\nAnd let them sail the gutter after rain\nYou said the ocean waits for little things\nThat never learned the meaning of goodbye\n\n[Pre-Chorus]\nAnd I was only seven, you were taller than the sky\n\n[Chorus]\nSo float, float, paper boats\nCarry what I couldn't say\nIf the river finds you somewhere far\nTell him I'm okay\nFloat, float, paper boats\nThrough the years and all the rain\nI still fold one every winter\nJust to say your name\n\n[Verse 2]\nThe street got smaller, and the rain got cold\nYour coat still hangs beside the kitchen door\nI found a boat inside a box of photographs\nWith words in pencil, \"I'll be home before\"\n\n[Pre-Chorus]\nAnd I am thirty now, you're still taller than the sky\n\n[Chorus]\nSo float, float, paper boats\nCarry what I couldn't say\nIf the river finds you somewhere far\nTell him I'm okay\nFloat, float, paper boats\nThrough the years and all the rain\nI still fold one every winter\nJust to say your name\n\n[Bridge]\nOh, the water knows the way\nOh, the water knows the way\n\n[Final Chorus]\nFloat, float, paper boats\nCarry what I couldn't say\nIf the river finds you somewhere far\nTell him I'm okay\n\n[Outro]\nJust to say your name"
+  }
+ ]
+}
