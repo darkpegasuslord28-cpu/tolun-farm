@@ -1,0 +1,28 @@
+{
+ "name": "tolun-tr01-bu-sehir",
+ "lang": "tr",
+ "tracks": [
+  {
+   "id": "bs_a",
+   "seed": 3101,
+   "duration": 200,
+   "bpm": 76,
+   "keyscale": "A minor",
+   "steps": 8,
+   "lang": "tr",
+   "lyrics": "[Intro]\n\n[Verse 1]\nBir istasyon bıraktım arkamda\nAnnemin yaşlı gözleri camda\nCebimde iki kuruş, bir de türkü\nŞehir dedikleri soğuk bir duvarda\n\n[Pre-Chorus]\nKimse sormadı halimi\nKimse tutmadı elimi\n\n[Chorus]\nAh bu şehir, ah bu şehir\nNe çok aldı benden, ne az verdi\nBen bir türkü kadar yalnızım\nSesim bile bana küsmüş, söyleyemedim\n\n[Verse 2]\nKaldırımlar ezber ettim gece gece\nBir sigara yaktım, bir de hece\nMektup yazdım, adresi yoktu\nGönderemedim, gönderemedim anneme\n\n[Pre-Chorus]\nKimse sormadı halimi\nKimse tutmadı elimi\n\n[Chorus]\nAh bu şehir, ah bu şehir\nNe çok aldı benden, ne az verdi\nBen bir türkü kadar yalnızım\nSesim bile bana küsmüş, söyleyemedim\n\n[Bridge]\nDöneceğim bir gün, döneceğim\nO istasyona yine ineceğim\nAnnem kapıda, çay demlenmiş\nHiç gitmemişim gibi güleceğim\n\n[Final Chorus]\nAh bu şehir, ah bu şehir\nNe çok aldı benden, ne az verdi\nBen bir türkü kadar yalnızım\nAma bir gün, bir gün döneceğim\n\n[Outro]\nDöneceğim",
+   "caption": "Turkish protest folk ballad, 1990s Turkish özgün müzik style, deep raspy melancholic male vocal full of longing, bağlama saz and acoustic guitar, warm strings, slow heavy emotional build, homesick gurbet lament, raw and heartfelt, clear Turkish diction"
+  },
+  {
+   "id": "bs_b",
+   "seed": 3102,
+   "duration": 200,
+   "bpm": 72,
+   "keyscale": "D minor",
+   "steps": 8,
+   "lang": "tr",
+   "lyrics": "[Intro]\n\n[Verse 1]\nBir istasyon bıraktım arkamda\nAnnemin yaşlı gözleri camda\nCebimde iki kuruş, bir de türkü\nŞehir dedikleri soğuk bir duvarda\n\n[Pre-Chorus]\nKimse sormadı halimi\nKimse tutmadı elimi\n\n[Chorus]\nAh bu şehir, ah bu şehir\nNe çok aldı benden, ne az verdi\nBen bir türkü kadar yalnızım\nSesim bile bana küsmüş, söyleyemedim\n\n[Verse 2]\nKaldırımlar ezber ettim gece gece\nBir sigara yaktım, bir de hece\nMektup yazdım, adresi yoktu\nGönderemedim, gönderemedim anneme\n\n[Pre-Chorus]\nKimse sormadı halimi\nKimse tutmadı elimi\n\n[Chorus]\nAh bu şehir, ah bu şehir\nNe çok aldı benden, ne az verdi\nBen bir türkü kadar yalnızım\nSesim bile bana küsmüş, söyleyemedim\n\n[Bridge]\nDöneceğim bir gün, döneceğim\nO istasyona yine ineceğim\nAnnem kapıda, çay demlenmiş\nHiç gitmemişim gibi güleceğim\n\n[Final Chorus]\nAh bu şehir, ah bu şehir\nNe çok aldı benden, ne az verdi\nBen bir türkü kadar yalnızım\nAma bir gün, bir gün döneceğim\n\n[Outro]\nDöneceğim",
+   "caption": "Turkish arabesk folk lament, deep husky sorrowful male vocal, bağlama, violin section and darbuka, nostalgic 90s Turkish production, dramatic emotional chorus, longing for mother and hometown, clear Turkish diction"
+  }
+ ]
+}
