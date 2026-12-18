@@ -446,7 +446,11 @@ STORIES = [   # kendi kurguladığımız olay dizileri: aynı oda, aynı kameral
            {"kind": "grid", "anomaly": False},
            {"kind": "room", "clip": "room3d/cam07_wave.mp4", "note": "SUBJECT WAVING  DO NOT WAVE BACK"},
            {"kind": "grid", "anomaly": True, "alt": "desk_dark.png"},
-           {"kind": "room", "clip": "room3d/cam07_sitting.mp4", "note": "OBSERVER STATUS  SEATED  WAVED  NO"}]),
+           {"kind": "room", "clip": "room3d/cam07_sitting.mp4", "note": "OBSERVER STATUS  SEATED  WAVED  NO"}]), ("SPIN", [{"kind": "room", "clip": "room3d/cam07_sitting.mp4", "note": "OBSERVER STATUS  SEATED"},   # 12-18: sandalye ayaksız, sabit hızla döner; yüzsüz kapüşon kameraya bakar; boş sandalye dönmeye devam
+           {"kind": "grid", "anomaly": False},
+           {"kind": "room", "clip": "room3d/cam07_spin.mp4", "note": "CHAIR ROTATION  FEET  NOT MOVING"},
+           {"kind": "grid", "anomaly": True, "alt": "desk_lampoff.png"},
+           {"kind": "room", "clip": "room3d/cam07_empty_turned.mp4", "note": "OBSERVER STATUS  FACING YOU"}]),
 ]
 
 

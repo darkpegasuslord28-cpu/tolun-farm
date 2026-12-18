@@ -38,3 +38,5 @@
 - Teori besleme: her teoriyi doğrulama, gördüğünü belli et (ör. OBS-184 dosyası açılır: PREVIOUS HOLDER: YOU — "That file is not mine.").
 - Shorts: her biri kendi başına mini hikâye + sonunda soru ("The Operator counted 14 people. There were only 13.").
 - İleride (onaylı yön: Senaryo B "interaktif korku evreni"): THE LOCKED DRAWER (!listen), FREQUENCY 13 radyo gecesi, THE OPERATOR'S APARTMENT sezonu, merch (I WAS COUNTED, OBS-184 kimlik kartı).
+## Haftalık gelişim
+- Hafta 3 (12-18): "yüzleşmeyi öğreniyor" — artık sırtını dönmüyor: sandalyeyle (ayaksız, motor gibi) kameraya döner, yüzsüz kapüşonla bakar, kalkınca sandalye ona bakmaya devam eder (cam07_spin). İpucu: Tomas Ilves (09-027, 1987) yayına arayıp "Who is sitting in my chair?" der → Operatörün oturduğu sandalye Ilves'in olabilir; asla doğrulanmaz.
