@@ -5191,5 +5191,284 @@
   "license": "http://creativecommons.org/licenses/publicdomain/",
   "query": "highway",
   "ss": 431.7
+ },
+ {
+  "id": "ConeyIsl1940",
+  "file": "ConeyIsl1940_0.mp4",
+  "title": "Coney Island",
+  "year": 1940,
+  "license": "http://creativecommons.org/licenses/publicdomain/",
+  "query": "carnival",
+  "ss": 250.4
+ },
+ {
+  "id": "ConeyIsl1940",
+  "file": "ConeyIsl1940_1.mp4",
+  "title": "Coney Island",
+  "year": 1940,
+  "license": "http://creativecommons.org/licenses/publicdomain/",
+  "query": "carnival",
+  "ss": 203.8
+ },
+ {
+  "id": "ConeyIsl1940",
+  "file": "ConeyIsl1940_2.mp4",
+  "title": "Coney Island",
+  "year": 1940,
+  "license": "http://creativecommons.org/licenses/publicdomain/",
+  "query": "carnival",
+  "ss": 81.9
+ },
+ {
+  "id": "ConeyIsl1940",
+  "file": "ConeyIsl1940_3.mp4",
+  "title": "Coney Island",
+  "year": 1940,
+  "license": "http://creativecommons.org/licenses/publicdomain/",
+  "query": "carnival",
+  "ss": 459.9
+ },
+ {
+  "id": "DrugAbus1969",
+  "file": "DrugAbus1969_0.mp4",
+  "title": "Drug Abuse: The Chemical Tomb",
+  "year": 1969,
+  "license": "http://creativecommons.org/licenses/publicdomain/",
+  "query": "carnival",
+  "ss": 16.9
+ },
+ {
+  "id": "DrugAbus1969",
+  "file": "DrugAbus1969_1.mp4",
+  "title": "Drug Abuse: The Chemical Tomb",
+  "year": 1969,
+  "license": "http://creativecommons.org/licenses/publicdomain/",
+  "query": "carnival",
+  "ss": 547.0
+ },
+ {
+  "id": "DrugAbus1969",
+  "file": "DrugAbus1969_2.mp4",
+  "title": "Drug Abuse: The Chemical Tomb",
+  "year": 1969,
+  "license": "http://creativecommons.org/licenses/publicdomain/",
+  "query": "carnival",
+  "ss": 969.5
+ },
+ {
+  "id": "DrugAbus1969",
+  "file": "DrugAbus1969_3.mp4",
+  "title": "Drug Abuse: The Chemical Tomb",
+  "year": 1969,
+  "license": "http://creativecommons.org/licenses/publicdomain/",
+  "query": "carnival",
+  "ss": 96.3
+ },
+ {
+  "id": "WhatMake1950",
+  "file": "WhatMake1950_0.mp4",
+  "title": "What Makes A Good Party?",
+  "year": 1950,
+  "license": "http://creativecommons.org/licenses/publicdomain/",
+  "query": "carnival",
+  "ss": 338.7
+ },
+ {
+  "id": "WhatMake1950",
+  "file": "WhatMake1950_1.mp4",
+  "title": "What Makes A Good Party?",
+  "year": 1950,
+  "license": "http://creativecommons.org/licenses/publicdomain/",
+  "query": "carnival",
+  "ss": 375.7
+ },
+ {
+  "id": "WhatMake1950",
+  "file": "WhatMake1950_2.mp4",
+  "title": "What Makes A Good Party?",
+  "year": 1950,
+  "license": "http://creativecommons.org/licenses/publicdomain/",
+  "query": "carnival",
+  "ss": 34.3
+ },
+ {
+  "id": "WhatMake1950",
+  "file": "WhatMake1950_3.mp4",
+  "title": "What Makes A Good Party?",
+  "year": 1950,
+  "license": "http://creativecommons.org/licenses/publicdomain/",
+  "query": "carnival",
+  "ss": 234.8
+ },
+ {
+  "id": "American1962_2",
+  "file": "American1962_2_0.mp4",
+  "title": "American Thrift (Part II)",
+  "year": 1962,
+  "license": "http://creativecommons.org/licenses/publicdomain/",
+  "query": "neon signs",
+  "ss": 508.9
+ },
+ {
+  "id": "American1962_2",
+  "file": "American1962_2_1.mp4",
+  "title": "American Thrift (Part II)",
+  "year": 1962,
+  "license": "http://creativecommons.org/licenses/publicdomain/",
+  "query": "neon signs",
+  "ss": 330.6
+ },
+ {
+  "id": "American1962_2",
+  "file": "American1962_2_2.mp4",
+  "title": "American Thrift (Part II)",
+  "year": 1962,
+  "license": "http://creativecommons.org/licenses/publicdomain/",
+  "query": "neon signs",
+  "ss": 524.2
+ },
+ {
+  "id": "American1962_2",
+  "file": "American1962_2_3.mp4",
+  "title": "American Thrift (Part II)",
+  "year": 1962,
+  "license": "http://creativecommons.org/licenses/publicdomain/",
+  "query": "neon signs",
+  "ss": 121.5
+ },
+ {
+  "id": "American1956",
+  "file": "American1956_0.mp4",
+  "title": "American Engineer (Part I)",
+  "year": 1956,
+  "license": "http://creativecommons.org/licenses/publicdomain/",
+  "query": "neon signs",
+  "ss": 133.3
+ },
+ {
+  "id": "American1956",
+  "file": "American1956_1.mp4",
+  "title": "American Engineer (Part I)",
+  "year": 1956,
+  "license": "http://creativecommons.org/licenses/publicdomain/",
+  "query": "neon signs",
+  "ss": 67.5
+ },
+ {
+  "id": "American1956",
+  "file": "American1956_2.mp4",
+  "title": "American Engineer (Part I)",
+  "year": 1956,
+  "license": "http://creativecommons.org/licenses/publicdomain/",
+  "query": "neon signs",
+  "ss": 272.3
+ },
+ {
+  "id": "American1956",
+  "file": "American1956_3.mp4",
+  "title": "American Engineer (Part I)",
+  "year": 1956,
+  "license": "http://creativecommons.org/licenses/publicdomain/",
+  "query": "neon signs",
+  "ss": 488.7
+ },
+ {
+  "id": "American1956_4",
+  "file": "American1956_4_0.mp4",
+  "title": "American Engineer (Part IV)",
+  "year": 1956,
+  "license": "http://creativecommons.org/licenses/publicdomain/",
+  "query": "neon signs",
+  "ss": 98.8
+ },
+ {
+  "id": "American1956_4",
+  "file": "American1956_4_1.mp4",
+  "title": "American Engineer (Part IV)",
+  "year": 1956,
+  "license": "http://creativecommons.org/licenses/publicdomain/",
+  "query": "neon signs",
+  "ss": 126.4
+ },
+ {
+  "id": "CindyGoe1955",
+  "file": "CindyGoe1955_0.mp4",
+  "title": "Cindy Goes to a Party",
+  "year": 1955,
+  "license": "http://creativecommons.org/licenses/publicdomain/",
+  "query": "living room",
+  "ss": 210.0
+ },
+ {
+  "id": "CindyGoe1955",
+  "file": "CindyGoe1955_1.mp4",
+  "title": "Cindy Goes to a Party",
+  "year": 1955,
+  "license": "http://creativecommons.org/licenses/publicdomain/",
+  "query": "living room",
+  "ss": 399.0
+ },
+ {
+  "id": "CindyGoe1955",
+  "file": "CindyGoe1955_2.mp4",
+  "title": "Cindy Goes to a Party",
+  "year": 1955,
+  "license": "http://creativecommons.org/licenses/publicdomain/",
+  "query": "living room",
+  "ss": 63.0
+ },
+ {
+  "id": "CindyGoe1955",
+  "file": "CindyGoe1955_3.mp4",
+  "title": "Cindy Goes to a Party",
+  "year": 1955,
+  "license": "http://creativecommons.org/licenses/publicdomain/",
+  "query": "living room",
+  "ss": 161.8
+ },
+ {
+  "id": "BuildYou1948",
+  "file": "BuildYou1948_0.mp4",
+  "title": "Build Your Vocabulary",
+  "year": 1948,
+  "license": "http://creativecommons.org/licenses/publicdomain/",
+  "query": "living room",
+  "ss": 412.3
+ },
+ {
+  "id": "BuildYou1948",
+  "file": "BuildYou1948_1.mp4",
+  "title": "Build Your Vocabulary",
+  "year": 1948,
+  "license": "http://creativecommons.org/licenses/publicdomain/",
+  "query": "living room",
+  "ss": 443.1
+ },
+ {
+  "id": "BuildYou1948",
+  "file": "BuildYou1948_2.mp4",
+  "title": "Build Your Vocabulary",
+  "year": 1948,
+  "license": "http://creativecommons.org/licenses/publicdomain/",
+  "query": "living room",
+  "ss": 261.7
+ },
+ {
+  "id": "BuildYou1948",
+  "file": "BuildYou1948_3.mp4",
+  "title": "Build Your Vocabulary",
+  "year": 1948,
+  "license": "http://creativecommons.org/licenses/publicdomain/",
+  "query": "living room",
+  "ss": 62.3
+ },
+ {
+  "id": "SoundieF",
+  "file": "SoundieF_0.mp4",
+  "title": "Soundie - Reg Kehoe and his Marimba Queens",
+  "year": 1940,
+  "license": "http://creativecommons.org/licenses/publicdomain/",
+  "query": "living room",
+  "ss": 37.8
  }
 ]
