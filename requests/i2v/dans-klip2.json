@@ -1,0 +1,103 @@
+{
+ "name": "dans-klip2",
+ "model": "wan",
+ "size": [
+  480,
+  832
+ ],
+ "frames": 97,
+ "steps": 40,
+ "items": [
+  {
+   "id": "h2_01",
+   "image": "https://raw.githubusercontent.com/darkpegasuslord28-cpu/tolun-farm/artgen-cache/artgen/dans_hayvan_v2/h2_01.png",
+   "seed": 7,
+   "prompt": "dachshund in tuxedo dancing a tango, swinging hips, funny, energetic, static camera, realistic"
+  },
+  {
+   "id": "h2_03",
+   "image": "https://raw.githubusercontent.com/darkpegasuslord28-cpu/tolun-farm/artgen-cache/artgen/dans_hayvan_v2/h2_03.png",
+   "seed": 7,
+   "prompt": "husky singing and howling into the microphone, head bobbing, funny, energetic, static camera, realistic"
+  },
+  {
+   "id": "h2_04",
+   "image": "https://raw.githubusercontent.com/darkpegasuslord28-cpu/tolun-farm/artgen-cache/artgen/dans_hayvan_v2/h2_04.png",
+   "seed": 7,
+   "prompt": "baby goat jumping up and down happily on a trampoline, funny, energetic, static camera, realistic"
+  },
+  {
+   "id": "h3_01",
+   "image": "https://raw.githubusercontent.com/darkpegasuslord28-cpu/tolun-farm/artgen-cache/artgen/dans_hayvan_v3/h3_01.png",
+   "seed": 7,
+   "prompt": "shiba inu dancing, stepping side to side to the beat, funny, energetic, static camera, realistic"
+  },
+  {
+   "id": "h3_04",
+   "image": "https://raw.githubusercontent.com/darkpegasuslord28-cpu/tolun-farm/artgen-cache/artgen/dans_hayvan_v3/h3_04.png",
+   "seed": 7,
+   "prompt": "two puppies dancing together holding paws, swaying, funny, energetic, static camera, realistic"
+  },
+  {
+   "id": "h3_06",
+   "image": "https://raw.githubusercontent.com/darkpegasuslord28-cpu/tolun-farm/artgen-cache/artgen/dans_hayvan_v3/h3_06.png",
+   "seed": 7,
+   "prompt": "alpaca with sunglasses dancing, bobbing its head to music, funny, energetic, static camera, realistic"
+  },
+  {
+   "id": "h4_02",
+   "image": "https://raw.githubusercontent.com/darkpegasuslord28-cpu/tolun-farm/artgen-cache/artgen/dans_hayvan_v4/h4_02.png",
+   "seed": 7,
+   "prompt": "border collie jumping and spinning with confetti falling, funny, energetic, static camera, realistic"
+  },
+  {
+   "id": "h4_05",
+   "image": "https://raw.githubusercontent.com/darkpegasuslord28-cpu/tolun-farm/artgen-cache/artgen/dans_hayvan_v4/h4_05.png",
+   "seed": 7,
+   "prompt": "beagle singing karaoke, moving its head and paws, funny, energetic, static camera, realistic"
+  },
+  {
+   "id": "kopek_dans",
+   "image": "https://raw.githubusercontent.com/darkpegasuslord28-cpu/tolun-farm/artgen-cache/artgen/dans_hayvan_v1/kopek_dans.png",
+   "seed": 7,
+   "prompt": "golden retriever dancing on hind legs, waving paws in the air, funny, energetic, static camera, realistic"
+  },
+  {
+   "id": "kopek_dj",
+   "image": "https://raw.githubusercontent.com/darkpegasuslord28-cpu/tolun-farm/artgen-cache/artgen/dans_hayvan_v1/kopek_dj.png",
+   "seed": 7,
+   "prompt": "corgi DJ scratching turntables and bobbing head, funny, energetic, static camera, realistic"
+  },
+  {
+   "id": "kedi_mikrofon",
+   "image": "https://raw.githubusercontent.com/darkpegasuslord28-cpu/tolun-farm/artgen-cache/artgen/dans_hayvan_v1/kedi_mikrofon.png",
+   "seed": 7,
+   "prompt": "white cat singing into the microphone, mouth moving, swaying, funny, energetic, static camera, realistic"
+  },
+  {
+   "id": "papagan",
+   "image": "https://raw.githubusercontent.com/darkpegasuslord28-cpu/tolun-farm/artgen-cache/artgen/dans_hayvan_v1/papagan.png",
+   "seed": 7,
+   "prompt": "parrot headbanging and dancing to music, funny, energetic, static camera, realistic"
+  },
+  {
+   "id": "k1_kanepe",
+   "image": "https://raw.githubusercontent.com/darkpegasuslord28-cpu/tolun-farm/artgen-cache/artgen/sarilan_kedi_v1/k1_kanepe.png",
+   "seed": 7,
+   "prompt": "two cats cuddling and sleeping, gentle breathing, slow tail movement, static camera, realistic, cozy"
+  },
+  {
+   "id": "k4_yavru",
+   "image": "https://raw.githubusercontent.com/darkpegasuslord28-cpu/tolun-farm/artgen-cache/artgen/sarilan_kedi_v1/k4_yavru.png",
+   "seed": 7,
+   "prompt": "two kittens hugging and swaying gently, blinking, static camera, realistic, cozy"
+  },
+  {
+   "id": "k5_grup",
+   "image": "https://raw.githubusercontent.com/darkpegasuslord28-cpu/tolun-farm/artgen-cache/artgen/sarilan_kedi_v1/k5_grup.png",
+   "seed": 7,
+   "prompt": "group of kittens snuggling in a basket, one yawns, gentle movement, static camera, realistic, cozy"
+  }
+ ],
+ "machine": "NvidiaTeslaT4"
+}
