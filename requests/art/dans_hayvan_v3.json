@@ -1,0 +1,50 @@
+{
+ "name": "dans_hayvan_v3",
+ "style": "funny cinematic photo, colorful disco party lights, shallow depth of field, ultra realistic fur detail, vertical composition, centered full body, joyful, high quality",
+ "negative": "text, letters, watermark, logo, deformed, extra legs, extra paws, blurry, lowres, cartoon",
+ "width": 576,
+ "height": 1024,
+ "steps": 6,
+ "shots": [
+  {
+   "id": "h3_00",
+   "prompt": "raccoon dancing with a disco ball, glitter everywhere",
+   "seed": 131
+  },
+  {
+   "id": "h3_01",
+   "prompt": "shiba inu doing a moonwalk on a lit-up dance floor",
+   "seed": 138
+  },
+  {
+   "id": "h3_02",
+   "prompt": "penguin in a bow tie sliding and dancing on ice under spotlights",
+   "seed": 145
+  },
+  {
+   "id": "h3_03",
+   "prompt": "owl wearing headphones bobbing its head in a forest at night with fairy lights",
+   "seed": 152
+  },
+  {
+   "id": "h3_04",
+   "prompt": "two puppies dancing halay holding paws in a row, wedding party",
+   "seed": 159
+  },
+  {
+   "id": "h3_05",
+   "prompt": "fat orange cat doing a belly dance with a scarf",
+   "seed": 166
+  },
+  {
+   "id": "h3_06",
+   "prompt": "alpaca with sunglasses dancing at a beach party",
+   "seed": 173
+  },
+  {
+   "id": "h3_07",
+   "prompt": "french bulldog playing a darbuka drum",
+   "seed": 180
+  }
+ ]
+}
