@@ -1,0 +1,50 @@
+{
+ "name": "dans_hayvan_v4",
+ "style": "funny cinematic photo, colorful disco party lights, shallow depth of field, ultra realistic fur detail, vertical composition, centered full body, joyful, high quality",
+ "negative": "text, letters, watermark, logo, deformed, extra legs, extra paws, blurry, lowres, cartoon",
+ "width": 576,
+ "height": 1024,
+ "steps": 6,
+ "shots": [
+  {
+   "id": "h4_00",
+   "prompt": "duck wearing a leather jacket strutting on a runway, camera flashes",
+   "seed": 162
+  },
+  {
+   "id": "h4_01",
+   "prompt": "sloth slowly dancing with glow sticks at a rave",
+   "seed": 169
+  },
+  {
+   "id": "h4_02",
+   "prompt": "border collie doing a backflip with confetti",
+   "seed": 176
+  },
+  {
+   "id": "h4_03",
+   "prompt": "siamese cat conducting an orchestra with a tiny baton",
+   "seed": 183
+  },
+  {
+   "id": "h4_04",
+   "prompt": "chicken in sunglasses dancing on a tractor in a village at sunset",
+   "seed": 190
+  },
+  {
+   "id": "h4_05",
+   "prompt": "beagle singing with a karaoke microphone, lyrics screen glow",
+   "seed": 197
+  },
+  {
+   "id": "h4_06",
+   "prompt": "kittens in a conga line on a kitchen table",
+   "seed": 204
+  },
+  {
+   "id": "h4_07",
+   "prompt": "dog in a tiny chef hat dancing while flipping pancakes",
+   "seed": 211
+  }
+ ]
+}
