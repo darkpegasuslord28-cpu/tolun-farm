@@ -1,0 +1,37 @@
+{
+ "name": "sarilan_kedi_v1",
+ "model": "Lykon/dreamshaper-8",
+ "license": "CreativeML OpenRAIL-M (model); outputs ours",
+ "shots": [
+  {
+   "id": "k1_kanepe",
+   "prompt": "two cats cuddling and sleeping together on a soft sofa, wrapped around each other",
+   "seed": 11,
+   "sec": 124.8
+  },
+  {
+   "id": "k2_kuyruk",
+   "prompt": "two cats sitting side by side on a windowsill, tails curled together into a heart shape, seen from behind, city lights outside",
+   "seed": 17,
+   "sec": 126.1
+  },
+  {
+   "id": "k3_gunbatimi",
+   "prompt": "two cats seen from behind sitting on a rooftop, one resting its head on the other, watching a golden sunset over the sea",
+   "seed": 23,
+   "sec": 124.4
+  },
+  {
+   "id": "k4_yavru",
+   "prompt": "two tiny kittens hugging each other with their paws, rolling playfully on a fluffy blanket",
+   "seed": 29,
+   "sec": 123.0
+  },
+  {
+   "id": "k5_grup",
+   "prompt": "four kittens snuggled together in a big cozy group hug inside a woven basket, fairy lights",
+   "seed": 37,
+   "sec": 121.4
+  }
+ ]
+}
