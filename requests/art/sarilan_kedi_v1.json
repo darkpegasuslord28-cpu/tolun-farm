@@ -1,0 +1,35 @@
+{
+ "name": "sarilan_kedi_v1",
+ "style": "heartwarming cinematic photo, real cats with natural cat bodies, soft warm lighting, cozy, ultra realistic fur detail, shallow depth of field, vertical composition",
+ "negative": "human body, anthropomorphic, humanoid, standing upright, clothes, text, watermark, deformed, extra legs, blurry, lowres, cartoon",
+ "width": 576,
+ "height": 1024,
+ "steps": 6,
+ "shots": [
+  {
+   "id": "k1_kanepe",
+   "prompt": "two cats cuddling and sleeping together on a soft sofa, wrapped around each other",
+   "seed": 11
+  },
+  {
+   "id": "k2_kuyruk",
+   "prompt": "two cats sitting side by side on a windowsill, tails curled together into a heart shape, seen from behind, city lights outside",
+   "seed": 17
+  },
+  {
+   "id": "k3_gunbatimi",
+   "prompt": "two cats seen from behind sitting on a rooftop, one resting its head on the other, watching a golden sunset over the sea",
+   "seed": 23
+  },
+  {
+   "id": "k4_yavru",
+   "prompt": "two tiny kittens hugging each other with their paws, rolling playfully on a fluffy blanket",
+   "seed": 29
+  },
+  {
+   "id": "k5_grup",
+   "prompt": "four kittens snuggled together in a big cozy group hug inside a woven basket, fairy lights",
+   "seed": 37
+  }
+ ]
+}
