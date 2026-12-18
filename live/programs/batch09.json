@@ -1,0 +1,353 @@
+{
+ "voices": {
+  "anchor": {
+   "ref": "piper:en_US-ryan-high",
+   "pitch": 0,
+   "exag": 0.45,
+   "cfg": 0.4
+  },
+  "cheer": {
+   "ref": "piper:en_US-joe-medium",
+   "pitch": 2,
+   "exag": 0.8,
+   "cfg": 0.5
+  },
+  "calm": {
+   "ref": "piper:en_GB-alan-medium",
+   "pitch": -1,
+   "exag": 0.3,
+   "cfg": 0.3
+  },
+  "system": {
+   "ref": "piper:en_US-lessac-medium",
+   "pitch": -1,
+   "exag": 0.2,
+   "cfg": 0.3
+  },
+  "deep": {
+   "ref": "piper:en_US-ryan-high",
+   "pitch": -5,
+   "exag": 0.35,
+   "cfg": 0.3
+  },
+  "caller": {
+   "ref": "piper:en_US-lessac-medium",
+   "pitch": -2,
+   "exag": 0.25,
+   "cfg": 0.3
+  },
+  "host": {
+   "ref": "piper:en_US-lessac-medium",
+   "pitch": 2,
+   "exag": 0.75,
+   "cfg": 0.5
+  }
+ },
+ "programs": [
+  {
+   "id": "log-spin",
+   "style": "bulletin",
+   "brand": "CAMERA LOG REVIEW",
+   "segs": [
+    "cam:room3d/cam07_base.mp4",
+    "cam:room3d/cam07_spin.mp4"
+   ],
+   "music": "none",
+   "cards": [
+    "CAM 07  3.12 AM",
+    "CHAIR  ROTATING",
+    "FEET  NOT MOVING"
+   ],
+   "hook": "He turned his chair around to face Camera 7. His feet never touched the floor.",
+   "lines": [
+    [
+     "calm",
+     "Camera log review. Camera seven, three twelve A M."
+    ],
+    [
+     "calm",
+     "The observer is seated at the desk with his back to the camera."
+    ],
+    [
+     "calm",
+     "The chair begins to turn. Slowly. At exactly the same speed the whole time."
+    ],
+    [
+     "calm",
+     "His feet do not touch the floor. When he is facing us, he stops. After that, the chair keeps turning without him."
+    ]
+   ]
+  },
+  {
+   "id": "mpd-14",
+   "style": "missing",
+   "brand": "MISSING PERSONS DESK",
+   "segs": [
+    "photo:portraits/elias_rowe.png",
+    "cam:room3d/cam07_spin.mp4"
+   ],
+   "music": "night",
+   "cards": [
+    "FILE 09-014",
+    "ELIAS ROWE",
+    "LAST SEEN  SEATED"
+   ],
+   "hook": "Elias Rowe's chair still turns every night at 3:12. He never liked sitting with his back to the door.",
+   "lines": [
+    [
+     "calm",
+     "Update to file zero nine, zero one four. Elias Rowe."
+    ],
+    [
+     "calm",
+     "Colleagues say Elias never sat with his back to the door."
+    ],
+    [
+     "calm",
+     "Since he went missing, his chair turns around to face the door every night at three twelve."
+    ],
+    [
+     "calm",
+     "Staff have tried taping it in place. The tape is found folded neatly on the desk."
+    ]
+   ]
+  },
+  {
+   "id": "hh-10",
+   "style": "ad",
+   "brand": "HOME & HARBOR",
+   "clips": [
+    "archive",
+    "interior"
+   ],
+   "music": "calm",
+   "cards": [
+    "THE HARBOR SWIVEL",
+    "360 DEGREES",
+    "SPINS ON ITS OWN"
+   ],
+   "hook": "Our new office chair turns to face whoever just walked in. Even when nobody did.",
+   "lines": [
+    [
+     "cheer",
+     "Tired of turning around at work? Meet the Harbor Swivel!"
+    ],
+    [
+     "cheer",
+     "It turns to face anyone who walks into the room. Automatically!"
+    ],
+    [
+     "cheer",
+     "Sometimes it turns when nobody has come in. That's normal. It's just being polite."
+    ],
+    [
+     "cheer",
+     "Harbor Swivel. Always facing the right way."
+    ]
+   ]
+  },
+  {
+   "id": "voss-05",
+   "style": "talk",
+   "brand": "NIGHT SHIFT HEALTH CHECK",
+   "clips": [
+    "interior",
+    "room"
+   ],
+   "music": "night",
+   "cards": [
+    "DR. A. VOSS",
+    "FILE 09-031",
+    "CHECK 5  BEHIND"
+   ],
+   "hook": "Do not turn your chair around. Let whatever is behind you turn it for you.",
+   "lines": [
+    [
+     "calm",
+     "Good evening. Doctor Voss, with your fifth health check."
+    ],
+    [
+     "calm",
+     "If you feel someone standing behind your chair, please do not turn around."
+    ],
+    [
+     "calm",
+     "Keep your hands on the desk. Breathe slowly."
+    ],
+    [
+     "calm",
+     "If your chair begins to turn by itself, let it. It is only checking your face. It will put you back."
+    ]
+   ]
+  },
+  {
+   "id": "kids-spin",
+   "style": "kids",
+   "brand": "COUNTING CORNER",
+   "segs": [
+    "cam:room3d/cam07_spin.mp4"
+   ],
+   "music": "calm",
+   "cards": [
+    "TODAY  SPINNING",
+    "SLOWLY",
+    "NOW STOP"
+   ],
+   "hook": "Let's spin in our chairs like our friend! Slowly... slower... now stop and look at the camera.",
+   "lines": [
+    [
+     "host",
+     "Hi friends! Today we're spinning in our chairs, just like our friend!"
+    ],
+    [
+     "host",
+     "Nice and slow. Slower. Don't use your feet!"
+    ],
+    [
+     "host",
+     "Now stop, and look right at the camera. Good!"
+    ],
+    [
+     "host",
+     "Uh oh. Your chair is still spinning. That's okay. Someone else is sitting in it now."
+    ]
+   ]
+  },
+  {
+   "id": "eas-184b",
+   "style": "emergency",
+   "brand": "EMERGENCY RELAY",
+   "segs": [
+    "cam:room3d/cam07_base.mp4",
+    "cam:room3d/cam07_spin.mp4"
+   ],
+   "music": "dread",
+   "cards": [
+    "OBSERVER 184",
+    "STATUS  FACING CAMERA",
+    "DO NOT LOOK AT HOOD"
+   ],
+   "hook": "Observer 184 is now facing the camera. Do not try to find his face.",
+   "lines": [
+    [
+     "system",
+     "This is an emergency relay for Station Nine."
+    ],
+    [
+     "system",
+     "Observer one eight four has turned to face the camera."
+    ],
+    [
+     "system",
+     "Do not look for his face. There is nothing to find, and it knows when you are looking."
+    ],
+    [
+     "system",
+     "Look at the empty chair instead. It is safer. It is still turning."
+    ]
+   ]
+  },
+  {
+   "id": "wx-cups7",
+   "style": "weather",
+   "brand": "STATION 09 FORECAST",
+   "clips": [
+    "urban",
+    "interior"
+   ],
+   "music": "calm",
+   "cards": [
+    "BREAK ROOM",
+    "CUPS  7",
+    "CHAIRS  7"
+   ],
+   "hook": "Tonight's forecast: seven cups, seven chairs, and a light chance of someone sitting in the seventh.",
+   "lines": [
+    [
+     "host",
+     "Here's your overnight forecast!"
+    ],
+    [
+     "host",
+     "Clear skies, seven cups on the break room table, and now seven chairs."
+    ],
+    [
+     "host",
+     "There's a light chance someone will be sitting in the seventh chair by morning."
+    ],
+    [
+     "host",
+     "If they are, say good morning. They've been waiting for someone to notice them!"
+    ]
+   ]
+  },
+  {
+   "id": "news-ilves",
+   "style": "news",
+   "brand": "NIGHTLINE 09",
+   "clips": [
+    "urban",
+    "archive"
+   ],
+   "music": "calm",
+   "cards": [
+    "FILE 09-027",
+    "TOMAS ILVES",
+    "NIGHT SECURITY  1987"
+   ],
+   "hook": "Tomas Ilves clocked in again last night. He went missing in 1987.",
+   "lines": [
+    [
+     "anchor",
+     "Good evening. This is Nightline Nine."
+    ],
+    [
+     "anchor",
+     "The station's time clock registered a new entry at eleven fifty nine last night. Tomas Ilves, night security."
+    ],
+    [
+     "anchor",
+     "Mister Ilves has been listed as missing since nineteen eighty seven."
+    ],
+    [
+     "anchor",
+     "His card was punched in. It has not been punched out. Staff on the third floor are asked to keep their doors locked."
+    ]
+   ]
+  },
+  {
+   "id": "talk-ilves3",
+   "style": "talk",
+   "brand": "THE GOOD NIGHT HOUR",
+   "clips": [
+    "interior",
+    "room"
+   ],
+   "music": "night",
+   "cards": [
+    "LINE 3  CONNECTED",
+    "CALLER  T. ILVES",
+    "FILE 09-027"
+   ],
+   "hook": "A night guard called in from 1987. He asked who is sitting in his chair.",
+   "lines": [
+    [
+     "anchor",
+     "Line three, you're on the air."
+    ],
+    [
+     "caller",
+     "Yes. This is Ilves. Night security. Who is sitting in my chair?"
+    ],
+    [
+     "anchor",
+     "Sir, nobody is in your chair. It's empty."
+    ],
+    [
+     "caller",
+     "Then why does it keep turning to look at me?"
+    ]
+   ]
+  }
+ ]
+}
