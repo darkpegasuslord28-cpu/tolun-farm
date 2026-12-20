@@ -1,0 +1,37 @@
+{
+ "name": "surreal-test2",
+ "model": "wan",
+ "machine": "NvidiaTeslaT4",
+ "size": [
+  480,
+  832
+ ],
+ "frames": 81,
+ "steps": 30,
+ "items": [
+  {
+   "id": "s1_whale",
+   "image": "https://raw.githubusercontent.com/darkpegasuslord28-cpu/tolun-farm/artgen-cache/artgen/surreal_v1/s1_whale.png",
+   "seed": 5,
+   "prompt": "a giant whale glides slowly through the clouds above the town, clouds drifting, gentle camera push in, dreamlike, cinematic"
+  },
+  {
+   "id": "s2_door",
+   "image": "https://raw.githubusercontent.com/darkpegasuslord28-cpu/tolun-farm/artgen-cache/artgen/surreal_v1/s2_door.png",
+   "seed": 5,
+   "prompt": "waves crash and roll onto the beach toward the lone door, storm clouds moving fast, sunlight rays flickering, slow dolly forward, cinematic"
+  },
+  {
+   "id": "s3_stairs",
+   "image": "https://raw.githubusercontent.com/darkpegasuslord28-cpu/tolun-farm/artgen-cache/artgen/surreal_v1/s3_stairs.png",
+   "seed": 5,
+   "prompt": "stars twinkle and the milky way slowly turns above the glowing tower, lights flicker in the windows, mirror lake ripples softly, slow camera rise, cinematic"
+  },
+  {
+   "id": "s4_train",
+   "image": "https://raw.githubusercontent.com/darkpegasuslord28-cpu/tolun-farm/artgen-cache/artgen/surreal_v1/s4_train.png",
+   "seed": 5,
+   "prompt": "glowing jellyfish light falls like rain from the clouds, mist flows through the valley, lanterns flicker on the bridge, slow aerial drift, cinematic"
+  }
+ ]
+}
