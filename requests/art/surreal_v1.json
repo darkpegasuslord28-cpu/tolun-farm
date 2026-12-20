@@ -1,0 +1,14 @@
+{
+ "name": "surreal_v1",
+ "style": "surreal cinematic photograph, dreamlike, epic scale, volumetric light, ultra realistic, 35mm film, award-winning, vertical composition",
+ "negative": "text, watermark, logo, deformed, blurry, lowres, cartoon, nsfw, cleavage, nude, suggestive",
+ "width": 576,
+ "height": 1024,
+ "steps": 6,
+ "shots": [
+  {"id": "s1_whale", "prompt": "a giant blue whale swimming slowly through the clouds above a quiet old european town at golden sunset, tiny people on rooftops looking up", "seed": 21},
+  {"id": "s2_door", "prompt": "a lone wooden door standing in the middle of a vast desert of white sand, the open door shows a stormy ocean on the other side, warm dusk light", "seed": 22},
+  {"id": "s3_stairs", "prompt": "an endless spiral staircase rising out of a calm mirror lake into a starry night sky, a small figure with a lantern climbing, reflections", "seed": 23},
+  {"id": "s4_train", "prompt": "an old steam train crossing a bridge made of light through a field of giant glowing jellyfish floating in the night air, misty mountains", "seed": 24}
+ ]
+}
