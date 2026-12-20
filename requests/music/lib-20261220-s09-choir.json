@@ -1,0 +1,29 @@
+{
+ "name": "lib-20261220-s09-choir",
+ "tracks": [
+  {
+   "id": "s09-choir_20261220_0",
+   "caption": "distant ghostly choir through radio static, analog horror, faint, cold, ominous, instrumental",
+   "duration": 60,
+   "bpm": 50,
+   "keyscale": "E minor",
+   "seed": 7399700
+  },
+  {
+   "id": "s09-choir_20261220_1",
+   "caption": "distant ghostly choir through radio static, analog horror, faint, cold, ominous, instrumental",
+   "duration": 60,
+   "bpm": 50,
+   "keyscale": "E minor",
+   "seed": 7399701
+  },
+  {
+   "id": "s09-choir_20261220_2",
+   "caption": "distant ghostly choir through radio static, analog horror, faint, cold, ominous, instrumental",
+   "duration": 60,
+   "bpm": 50,
+   "keyscale": "E minor",
+   "seed": 7399702
+  }
+ ]
+}
