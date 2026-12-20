@@ -1,0 +1,31 @@
+{
+ "name": "surreal_v1",
+ "model": "Lykon/dreamshaper-8",
+ "license": "CreativeML OpenRAIL-M (model); outputs ours",
+ "shots": [
+  {
+   "id": "s1_whale",
+   "prompt": "a giant blue whale swimming slowly through the clouds above a quiet old european town at golden sunset, tiny people on rooftops looking up",
+   "seed": 21,
+   "sec": 111.2
+  },
+  {
+   "id": "s2_door",
+   "prompt": "a lone wooden door standing in the middle of a vast desert of white sand, the open door shows a stormy ocean on the other side, warm dusk light",
+   "seed": 22,
+   "sec": 112.8
+  },
+  {
+   "id": "s3_stairs",
+   "prompt": "an endless spiral staircase rising out of a calm mirror lake into a starry night sky, a small figure with a lantern climbing, reflections",
+   "seed": 23,
+   "sec": 112.4
+  },
+  {
+   "id": "s4_train",
+   "prompt": "an old steam train crossing a bridge made of light through a field of giant glowing jellyfish floating in the night air, misty mountains",
+   "seed": 24,
+   "sec": 112.6
+  }
+ ]
+}
