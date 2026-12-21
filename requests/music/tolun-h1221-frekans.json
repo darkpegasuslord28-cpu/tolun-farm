@@ -1,0 +1,18 @@
+{
+ "name": "tolun-h1221-frekans",
+ "lang": "tr",
+ "tracks": [
+  {
+   "id": "h1221_frekans",
+   "title": "Ceketim Sende",
+   "bpm": 100,
+   "keyscale": "G major",
+   "caption": "Turkish boy band modern pop R&B love song, polished male vocal ensemble, bright lead tenor contrasting warm baritones, layered harmonies, smooth falsetto, warm electric guitar riff, groovy synth bass, crisp electronic drums, warm and romantic, clear Turkish diction, every word sung clearly and intelligibly, dynamic arrangement: soft intro, gradual build, big emotional chorus, breakdown before the final chorus, signature instrumental hook, short instrumental solo, wide dynamics, cinematic mix, vocals upfront",
+   "lyrics": "[Intro - guitar riff]\n\n[Verse 1]\nÜşüdüm demedin, ben anladım\nceketimi omzuna bıraktım\niki durak konuştuk havadan sudan\nben üçüncüyü bilerek kaçırdım\n\n[Pre-Chorus]\nAcele yok, yavaş yürü\nyol uzasın biraz\n\n[Chorus]\nCeketim sende kalsın\nbahanem olsun yarına\nceketim sende kalsın\nkalbim zaten yanında\n\n[Verse 2]\nCebinde bir sakız, bir de anahtar\neve giremedim, güldüm merdivende\nkomşu sordu, neden dışarıdasın\ndedim ki evim başka bir yerde\n\n[Chorus]\nCeketim sende kalsın\nbahanem olsun yarına\nceketim sende kalsın\nkalbim zaten yanında\n\n[Instrumental Break]\n\n[Bridge]\nKar yağarsa ara beni\nyağmazsa da ara\n\n[Final Chorus]\nCeketim sende kalsın\nbahanem olsun yarına\nceketim sende kalsın\nbir ömür kalsın yanında\n\n[Outro]",
+   "duration": 180,
+   "steps": 32,
+   "lang": "tr",
+   "seed": 2103
+  }
+ ]
+}
