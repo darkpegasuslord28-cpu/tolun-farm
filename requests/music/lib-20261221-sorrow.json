@@ -1,0 +1,29 @@
+{
+ "name": "lib-20261221-sorrow",
+ "tracks": [
+  {
+   "id": "sorrow_20261221_0",
+   "caption": "sad cinematic piano and cello, loss and farewell, slow, emotional, instrumental",
+   "duration": 60,
+   "bpm": 64,
+   "keyscale": "A minor",
+   "seed": 7399710
+  },
+  {
+   "id": "sorrow_20261221_1",
+   "caption": "sad cinematic piano and cello, loss and farewell, slow, emotional, instrumental",
+   "duration": 60,
+   "bpm": 64,
+   "keyscale": "A minor",
+   "seed": 7399711
+  },
+  {
+   "id": "sorrow_20261221_2",
+   "caption": "sad cinematic piano and cello, loss and farewell, slow, emotional, instrumental",
+   "duration": 60,
+   "bpm": 64,
+   "keyscale": "A minor",
+   "seed": 7399712
+  }
+ ]
+}

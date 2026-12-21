@@ -1,0 +1,29 @@
+{
+ "name": "lib-20261221-moonlit",
+ "tracks": [
+  {
+   "id": "moonlit_20261221_0",
+   "caption": "moonlit elven forest, soft celesta and harp, warm strings, gentle hopeful fantasy, cinematic, instrumental",
+   "duration": 60,
+   "bpm": 72,
+   "keyscale": "E minor",
+   "seed": 7399710
+  },
+  {
+   "id": "moonlit_20261221_1",
+   "caption": "moonlit elven forest, soft celesta and harp, warm strings, gentle hopeful fantasy, cinematic, instrumental",
+   "duration": 60,
+   "bpm": 72,
+   "keyscale": "E minor",
+   "seed": 7399711
+  },
+  {
+   "id": "moonlit_20261221_2",
+   "caption": "moonlit elven forest, soft celesta and harp, warm strings, gentle hopeful fantasy, cinematic, instrumental",
+   "duration": 60,
+   "bpm": 72,
+   "keyscale": "E minor",
+   "seed": 7399712
+  }
+ ]
+}
