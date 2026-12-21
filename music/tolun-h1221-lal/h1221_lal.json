@@ -1,0 +1,15 @@
+{
+ "id": "h1221_lal",
+ "title": "Üçü On Geçe",
+ "bpm": 82,
+ "keyscale": "A minor",
+ "caption": "Turkish indie lo-fi pop late-night song, smoky female contralto, close-miked airy intimacy, understated melodic phrasing, soft conversational diction, electric piano, lo-fi guitar, warm analog synth, soft bass, light drums, melancholic nostalgic night mood, clear Turkish diction, every word sung clearly and intelligibly, dynamic arrangement: soft intro, gradual build, big emotional chorus, breakdown before the final chorus, signature instrumental hook, short instrumental solo, wide dynamics, cinematic mix, vocals upfront",
+ "lyrics": "[Intro - electric piano]\n\n[Verse 1]\nÜçü on geçe, buzdolabı uğulduyor\nkarşı apartmanda tek bir ışık yanıyor\no da mı uyuyamadı diye düşünüyorum\ntanımadığım birine iyi geceler diyorum\n\n[Pre-Chorus]\nŞehir sustu\nbir ben kaldım, bir o ışık\n\n[Chorus]\nÜçü on geçe, herkes rüyada\nben hâlâ dünden kalma bir lafta\nüçü on geçe, sen neredesin\naynı aya mı bakıyoruz şu anda\n\n[Verse 2]\nBir mesaj yazdım, taslakta duruyor\naltında yirmi tane daha uyuyor\nkedi pencerede, kar hafif hafif\ngece bazen insana arkadaş oluyor\n\n[Chorus]\nÜçü on geçe, herkes rüyada\nben hâlâ dünden kalma bir lafta\nüçü on geçe, sen neredesin\naynı aya mı bakıyoruz şu anda\n\n[Instrumental Solo - electric piano]\n\n[Bridge]\nIşık söndü karşıda\niyi geceler, her kimsen\n\n[Final Chorus]\nÜçü on geçe, herkes rüyada\nben de bıraktım o lafı orada\nüçü on geçe, geçer bu da\nsabah olur birazdan nasılsa\n\n[Outro]",
+ "duration": 180,
+ "steps": 32,
+ "lang": "tr",
+ "seed": 2104,
+ "gen_seconds": 598,
+ "model": "ACE-Step 1.5 turbo (MIT)",
+ "credit": "Music generated with ACE-Step 1.5 (MIT License)"
+}
