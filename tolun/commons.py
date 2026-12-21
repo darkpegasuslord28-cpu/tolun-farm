@@ -3,9 +3,16 @@ istek.json: {"anahtar": "arama sorgusu", ...} → <çıktı>/<anahtar>.jpg + cre
 import sys, json, os, urllib.request, urllib.parse, re
 req = json.load(open(sys.argv[1])); out = sys.argv[2]; os.makedirs(out, exist_ok=True)
 UA = {"User-Agent": "onemapaday-research/1.0 (github.com/darkpegasuslord28-cpu)"}
-def get(u): return json.loads(urllib.request.urlopen(urllib.request.Request(u, headers=UA), timeout=60).read())
+import time, urllib.error
+BAS = time.time(); SURE = 60 * 60   # toplam 60 dk'dan sonra beklemeyi bırak (iş zaman aşımına düşmesin)
+def cek(u, timeout=60):   # 429/503'te Retry-After kadar (yoksa 30, 60, 120 sn) bekleyip yeniden dener
+    for i in range(4):
+        try: return urllib.request.urlopen(urllib.request.Request(u, headers=UA), timeout=timeout).read()
+        except urllib.error.HTTPError as e:
+            if e.code not in (429, 503) or i == 3 or time.time() - BAS > SURE: raise
+            ra = e.headers.get("Retry-After", ""); w = min(300, max(int(ra) if ra.isdigit() else 0, 30 * 2 ** i)); print("bekle", w, "sn", flush=True); time.sleep(w)
+def get(u): return json.loads(cek(u))
 OK = re.compile(r"^(CC BY(-SA)? [0-9.]+|CC0|Public domain|PD|CC BY-SA [0-9.]+ .*|CC BY [0-9.]+ .*)", re.I)
-import time
 WIDTH = int(req.pop("_width", 1600)); MINW = int(req.pop("_min_w", 1400)); VERT = bool(req.pop("_dikey_ok", False))
 cred = json.load(open(f"{out}/credits.json")) if os.path.exists(f"{out}/credits.json") else {}
 for key, q in req.items():
@@ -21,7 +28,7 @@ for key, q in req.items():
         lic = m.get("LicenseShortName", {}).get("value", ""); w = ii.get("width", 0); h = ii.get("height", 0)
         if ii.get("mime") != "image/jpeg" or w < MINW or (w < h and not VERT) or not OK.match(lic): continue
         try:
-            urllib.request.urlretrieve(ii["thumburl"], f"{out}/{key}.jpg") if False else open(f"{out}/{key}.jpg", "wb").write(urllib.request.urlopen(urllib.request.Request(ii["thumburl"], headers=UA), timeout=90).read())
+            urllib.request.urlretrieve(ii["thumburl"], f"{out}/{key}.jpg") if False else [open(f"{out}/{key}.jpg", "wb").write(b) for b in [cek(ii["thumburl"], 90)]]
         except Exception as e: print("indirme", key, e); continue
         art = re.sub("<[^>]+>", "", m.get("Artist", {}).get("value", "")).strip()[:80]
         cred[key] = {"title": pg["title"], "artist": art, "license": lic, "source": ii.get("descriptionurl")}; print("ok", key, pg["title"], lic); break
