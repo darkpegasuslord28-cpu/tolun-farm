@@ -11,7 +11,14 @@ def cek(u, timeout=60):   # 429/503'te Retry-After kadar (yoksa 30, 60, 120 sn) 
         except urllib.error.HTTPError as e:
             if e.code not in (429, 503) or i == 3 or time.time() - BAS > SURE: raise
             ra = e.headers.get("Retry-After", ""); w = min(300, max(int(ra) if ra.isdigit() else 0, 30 * 2 ** i)); print("bekle", w, "sn", flush=True); time.sleep(w)
-def get(u): return json.loads(cek(u))
+def get(u):   # Commons bazen 200 ile {"error": ...} döner (arama kısıtı): sessizce boş sayma, bekle ve yeniden dene
+    for i in range(3):
+        d = json.loads(cek(u))
+        if "error" not in d: return d
+        print("api", str(d["error"].get("code")), str(d["error"].get("info"))[:120], flush=True)
+        if time.time() - BAS > SURE: break
+        time.sleep(30 * 2 ** i)
+    return d
 OK = re.compile(r"^(CC BY(-SA)? [0-9.]+|CC0|Public domain|PD|CC BY-SA [0-9.]+ .*|CC BY [0-9.]+ .*)", re.I)
 WIDTH = int(req.pop("_width", 1600)); MINW = int(req.pop("_min_w", 1400)); VERT = bool(req.pop("_dikey_ok", False))
 cred = json.load(open(f"{out}/credits.json")) if os.path.exists(f"{out}/credits.json") else {}
@@ -22,6 +29,7 @@ for key, q in req.items():
          "prop": "imageinfo", "iiprop": "url|extmetadata|size|mime", "iiurlwidth": WIDTH}
     try: d = get("https://commons.wikimedia.org/w/api.php?" + urllib.parse.urlencode(p))
     except Exception as e: print("hata", key, e); continue
+    if not d.get("query"): print("boş", key, str(d)[:200], flush=True)
     pages = sorted(d.get("query", {}).get("pages", {}).values(), key=lambda x: x.get("index", 99))
     for pg in pages:
         ii = (pg.get("imageinfo") or [{}])[0]; m = ii.get("extmetadata", {})

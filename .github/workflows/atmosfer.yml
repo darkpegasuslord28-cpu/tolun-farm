@@ -8,6 +8,10 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg imagemagick >/dev/null
+      - name: Önceki paketi al (birikimli; yalnız eksikler indirilir)
+        env: { GH_TOKEN: "${{ secrets.GITHUB_TOKEN }}" }
+        run: |
+          mkdir -p /tmp/atm && cd /tmp/atm && gh release download atmosfer-v1 -p atmosfer.zip -D /tmp/eski -R ${{ github.repository }} && unzip -qo /tmp/eski/atmosfer.zip 'img/*' || true
       - name: Manzaralar
         run: python3 tolun/commons.py tolun/atmosfer/istek.json /tmp/atm/img || true
       - name: Sesler (90 sn döngüye çevir)

@@ -13,6 +13,7 @@ OK = re.compile(r"^(CC BY(-SA)? [0-9.]+|CC0|Public domain|PD)", re.I); cred = {}
 for k, q in Q.items():
     time.sleep(3); p = {"action": "query", "format": "json", "generator": "search", "gsrnamespace": 6, "gsrsearch": q + " filetype:audio", "gsrlimit": 30, "prop": "imageinfo", "iiprop": "url|extmetadata|size|mime|mediatype"}
     d = json.loads(cek("https://commons.wikimedia.org/w/api.php?" + urllib.parse.urlencode(p)))
+    print("ham", k, len(d.get("query", {}).get("pages", {})), str(d)[:160] if "query" not in d else [(x["title"][:40], (x.get("imageinfo") or [{}])[0].get("extmetadata", {}).get("LicenseShortName", {}).get("value")) for x in list(d["query"]["pages"].values())[:4]])
     best = None
     for pg in d.get("query", {}).get("pages", {}).values():
         ii = (pg.get("imageinfo") or [{}])[0]; m = ii.get("extmetadata", {}); lic = m.get("LicenseShortName", {}).get("value", "")
