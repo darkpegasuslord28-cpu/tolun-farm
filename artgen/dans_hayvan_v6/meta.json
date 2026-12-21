@@ -1,0 +1,55 @@
+{
+ "name": "dans_hayvan_v6",
+ "model": "Lykon/dreamshaper-8",
+ "license": "CreativeML OpenRAIL-M (model); outputs ours",
+ "shots": [
+  {
+   "id": "h6_00",
+   "prompt": "raccoon wearing big headphones bobbing in a laundromat with neon lights",
+   "seed": 274,
+   "sec": 117.0
+  },
+  {
+   "id": "h6_01",
+   "prompt": "capybara with an orange on its head relaxing and swaying in a hot spring under a disco ball",
+   "seed": 281,
+   "sec": 116.0
+  },
+  {
+   "id": "h6_02",
+   "prompt": "two sea otters spinning in sparkling water holding paws, colorful light reflections",
+   "seed": 288,
+   "sec": 115.3
+  },
+  {
+   "id": "h6_03",
+   "prompt": "cockatoo with raised yellow crest headbanging next to a vinyl turntable",
+   "seed": 295,
+   "sec": 114.8
+  },
+  {
+   "id": "h6_04",
+   "prompt": "tiny hamster running on a spinning vinyl record, club lights",
+   "seed": 302,
+   "sec": 116.2
+  },
+  {
+   "id": "h6_05",
+   "prompt": "cow with a big bell shaking its head on a green meadow at dusk under disco lights",
+   "seed": 309,
+   "sec": 116.7
+  },
+  {
+   "id": "h6_06",
+   "prompt": "baby elephant splashing and dancing in a rain puddle, golden backlight",
+   "seed": 316,
+   "sec": 117.0
+  },
+  {
+   "id": "h6_07",
+   "prompt": "baby lamb leaping high in the air on a grassy hill, confetti falling",
+   "seed": 323,
+   "sec": 116.3
+  }
+ ]
+}
