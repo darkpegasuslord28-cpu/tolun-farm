@@ -1,0 +1,15 @@
+{
+ "id": "h1221_bozkir",
+ "title": "Kaşık Düğünü",
+ "bpm": 126,
+ "keyscale": "D major",
+ "caption": "Central Anatolian oyun havası dance folk, joyful expressive male baritone, fast bağlama riffs, wooden spoons percussion, darbuka, davul, zurna hook, hand claps, wedding party energy, cheerful call-and-response group shouts, clear Turkish diction, every word sung clearly and intelligibly, dynamic arrangement: soft intro, gradual build, big emotional chorus, breakdown before the final chorus, signature instrumental hook, short instrumental solo, wide dynamics, cinematic mix, vocals upfront",
+ "lyrics": "[Intro - wooden spoons and bağlama]\n\n[Verse 1]\nDavul vurdu, köy uyandı\ndedem bile ayaklandı\nhalam pilavı yaktı ama\nkimse farkına varmadı\n\n[Pre-Chorus]\nHey hey, kaşıkları ver\nhey hey, meydan bizi bekler\n\n[Chorus]\nŞak şak, vur kaşığı kaşığa\ndert dediğin sığmaz bu akşama\nşak şak, dön bir sağa bir sola\nbu düğün bitmez sabaha kadar da\n\n[Verse 2]\nDamat terler, gelin güler\nkayınpeder cebini gizler\nen arkada küçük bir çocuk\nhepimizden güzel döner\n\n[Chorus]\nŞak şak, vur kaşığı kaşığa\ndert dediğin sığmaz bu akşama\nşak şak, dön bir sağa bir sola\nbu düğün bitmez sabaha kadar da\n\n[Instrumental Solo - zurna and spoons]\n\n[Bridge]\nKüsler barışsın, yer açın\nuzaktan gelen, sen de katıl\n\n[Final Chorus]\nŞak şak, vur kaşığı kaşığa\ndert dediğin sığmaz bu akşama\nşak şak, dön bir sağa bir sola\ngurbet bitti, döndüm ben bu halaya\n\n[Outro - claps]",
+ "duration": 180,
+ "steps": 32,
+ "lang": "tr",
+ "seed": 2102,
+ "gen_seconds": 1109,
+ "model": "ACE-Step 1.5 turbo (MIT)",
+ "credit": "Music generated with ACE-Step 1.5 (MIT License)"
+}
