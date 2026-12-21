@@ -1,0 +1,55 @@
+{
+ "name": "dans_hayvan_v5",
+ "model": "Lykon/dreamshaper-8",
+ "license": "CreativeML OpenRAIL-M (model); outputs ours",
+ "shots": [
+  {
+   "id": "h5_00",
+   "prompt": "kangal shepherd dog with a blue evil eye bead collar bouncing on its front paws at a village wedding, string lights",
+   "seed": 218,
+   "sec": 183.8
+  },
+  {
+   "id": "h5_01",
+   "prompt": "white Van cat with one blue eye and one amber eye tapping a darbuka drum with its paw",
+   "seed": 225,
+   "sec": 186.9
+  },
+  {
+   "id": "h5_02",
+   "prompt": "proud rooster dancing on a stone village wall beside a big davul drum at sunset, wings spread",
+   "seed": 232,
+   "sec": 186.6
+  },
+  {
+   "id": "h5_03",
+   "prompt": "three goats prancing side by side in a line on a village square, small red scarves around their necks, halay party lights",
+   "seed": 239,
+   "sec": 185.8
+  },
+  {
+   "id": "h5_04",
+   "prompt": "group of penguins hopping in a line on snow like a horon folk dance, blue stage lights",
+   "seed": 246,
+   "sec": 184.8
+  },
+  {
+   "id": "h5_05",
+   "prompt": "donkey with a colorful woven Anatolian saddle blanket tossing its head happily next to a saz instrument, lantern lights",
+   "seed": 253,
+   "sec": 185.9
+  },
+  {
+   "id": "h5_06",
+   "prompt": "hedgehog spinning next to a tulip shaped glass of Turkish tea on a wooden table, sparkling lights",
+   "seed": 260,
+   "sec": 185.2
+  },
+  {
+   "id": "h5_07",
+   "prompt": "seagulls flapping and hopping on an Istanbul ferry railing at sunset, one holding a simit sesame bread ring in its beak",
+   "seed": 267,
+   "sec": 185.2
+  }
+ ]
+}
