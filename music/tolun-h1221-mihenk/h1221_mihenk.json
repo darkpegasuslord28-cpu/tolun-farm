@@ -1,0 +1,15 @@
+{
+ "id": "h1221_mihenk",
+ "title": "Çay Soğudu",
+ "bpm": 74,
+ "keyscale": "B minor",
+ "caption": "modern Turkish arabesk ballad, deep burning male voice with long emotional melismas, bağlama saz, sorrowful string section, darbuka with modern beat, slow and heavy, heartbreaking, clear Turkish diction, every word sung clearly and intelligibly, dynamic arrangement: soft intro, gradual build, big emotional chorus, breakdown before the final chorus, signature instrumental hook, short instrumental solo, wide dynamics, cinematic mix, vocals upfront",
+ "lyrics": "[Intro - bağlama]\n\n[Verse 1]\nİki bardak koydum yine masaya\nbiri benim, biri senin yerine\nkomşu sordu, misafir mi var diye\ndedim yolda, gelir birazdan yine\n\n[Pre-Chorus]\nSaat geçti, sokak sustu\nkapı bana küstü\n\n[Chorus]\nÇay soğudu, sen gelmedin\nben bu gece de demlendim\nşeker attım, tatlanmadı\nsenden sonra hiçbir demim\n\n[Verse 2]\nCeketin hâlâ kapının arkasında\ncebinde eski bir vapur bileti\niki kişilikmiş, biri kesilmemiş\nben o iskelede bıraktım kendimi\n\n[Chorus]\nÇay soğudu, sen gelmedin\nben bu gece de demlendim\nşeker attım, tatlanmadı\nsenden sonra hiçbir demim\n\n[Instrumental Solo - bağlama and strings]\n\n[Bridge]\nAman aman, yaktın beni\nocak söndü, ben sönmedim\n\n[Final Chorus]\nÇay soğudu, sen gelmedin\nbardağını kaldırmadım\nbir gün olur dönersen\nyerin sıcak, ben buradayım\n\n[Outro]",
+ "duration": 180,
+ "steps": 32,
+ "lang": "tr",
+ "seed": 2101,
+ "gen_seconds": 597,
+ "model": "ACE-Step 1.5 turbo (MIT)",
+ "credit": "Music generated with ACE-Step 1.5 (MIT License)"
+}
