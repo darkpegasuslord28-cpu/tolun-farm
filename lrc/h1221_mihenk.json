@@ -1,0 +1,545 @@
+{
+ "words": [
+  [
+   "iki",
+   19.4,
+   20.8
+  ],
+  [
+   "bardak",
+   20.8,
+   21.52
+  ],
+  [
+   "koydum",
+   21.52,
+   22.42
+  ],
+  [
+   "yine",
+   22.42,
+   22.72
+  ],
+  [
+   "masaya",
+   22.72,
+   23.76
+  ],
+  [
+   "biri",
+   25.74,
+   27.14
+  ],
+  [
+   "benim",
+   27.14,
+   27.58
+  ],
+  [
+   "biri",
+   28.52,
+   28.72
+  ],
+  [
+   "senin",
+   28.72,
+   29.14
+  ],
+  [
+   "yerine",
+   29.14,
+   30.78
+  ],
+  [
+   "komşu",
+   30.78,
+   33.34
+  ],
+  [
+   "sordu",
+   33.34,
+   34.02
+  ],
+  [
+   "misafir",
+   35.26,
+   36.66
+  ],
+  [
+   "mi",
+   36.66,
+   36.86
+  ],
+  [
+   "var",
+   36.86,
+   37.14
+  ],
+  [
+   "diye",
+   37.14,
+   37.6
+  ],
+  [
+   "dedim",
+   37.6,
+   39.78
+  ],
+  [
+   "yolda",
+   39.78,
+   41.08
+  ],
+  [
+   "gelir",
+   41.1,
+   42.0
+  ],
+  [
+   "birazdan",
+   42.0,
+   43.04
+  ],
+  [
+   "yine",
+   43.04,
+   43.7
+  ],
+  [
+   "saat",
+   45.14,
+   46.54
+  ],
+  [
+   "geçti",
+   46.54,
+   47.34
+  ],
+  [
+   "sokak",
+   48.08,
+   49.4
+  ],
+  [
+   "sustu",
+   49.4,
+   50.9
+  ],
+  [
+   "kapı",
+   50.9,
+   52.74
+  ],
+  [
+   "bana",
+   52.74,
+   53.48
+  ],
+  [
+   "küstü",
+   53.48,
+   56.7
+  ],
+  [
+   "çay",
+   57.7,
+   58.74
+  ],
+  [
+   "soğudu",
+   58.74,
+   59.74
+  ],
+  [
+   "sen",
+   60.24,
+   61.04
+  ],
+  [
+   "gelmedi",
+   61.04,
+   62.26
+  ],
+  [
+   "ben",
+   62.26,
+   64.94
+  ],
+  [
+   "bu",
+   64.94,
+   65.3
+  ],
+  [
+   "gecede",
+   65.3,
+   65.84
+  ],
+  [
+   "demlendim",
+   65.84,
+   69.06
+  ],
+  [
+   "şeker",
+   70.68,
+   71.38
+  ],
+  [
+   "attım",
+   71.38,
+   72.42
+  ],
+  [
+   "tatlanmadı",
+   73.44,
+   75.12
+  ],
+  [
+   "senden",
+   75.12,
+   77.76
+  ],
+  [
+   "sonra",
+   77.76,
+   78.48
+  ],
+  [
+   "çay",
+   109.7,
+   111.1
+  ],
+  [
+   "soğudu",
+   111.1,
+   112.5
+  ],
+  [
+   "sen",
+   112.78,
+   114.34
+  ],
+  [
+   "gelmedi",
+   114.34,
+   115.34
+  ],
+  [
+   "ben",
+   115.34,
+   116.32
+  ],
+  [
+   "bu",
+   116.32,
+   116.4
+  ],
+  [
+   "gecede",
+   116.4,
+   116.6
+  ],
+  [
+   "demlendim",
+   116.6,
+   116.6
+  ],
+  [
+   "çay",
+   143.78,
+   145.18
+  ],
+  [
+   "soğudu",
+   145.18,
+   146.58
+  ],
+  [
+   "sen",
+   146.58,
+   146.58
+  ],
+  [
+   "gelmedi",
+   146.58,
+   146.58
+  ],
+  [
+   "ben",
+   146.58,
+   146.58
+  ],
+  [
+   "bu",
+   146.58,
+   146.58
+  ],
+  [
+   "gecede",
+   146.58,
+   146.58
+  ],
+  [
+   "demlendim",
+   146.58,
+   146.58
+  ],
+  [
+   "çay",
+   146.6,
+   146.92
+  ],
+  [
+   "soğudu",
+   146.92,
+   148.96
+  ],
+  [
+   "sen",
+   149.34,
+   149.54
+  ],
+  [
+   "gelmedin",
+   149.54,
+   151.1
+  ],
+  [
+   "bardağı",
+   151.1,
+   153.72
+  ],
+  [
+   "kaldırmadım",
+   153.72,
+   157.7
+  ],
+  [
+   "bir",
+   158.18,
+   158.88
+  ],
+  [
+   "gün",
+   158.88,
+   159.24
+  ],
+  [
+   "olur",
+   159.24,
+   159.84
+  ],
+  [
+   "dönersen",
+   159.84,
+   163.38
+  ],
+  [
+   "yerin",
+   163.38,
+   165.22
+  ],
+  [
+   "sıcak",
+   165.22,
+   166.0
+  ],
+  [
+   "ben",
+   166.0,
+   167.56
+  ],
+  [
+   "buradayım",
+   167.56,
+   169.0
+  ],
+  [
+   "çay",
+   176.84,
+   177.56
+  ],
+  [
+   "soğudu",
+   177.56,
+   178.28
+  ],
+  [
+   "sen",
+   179.18,
+   179.4
+  ],
+  [
+   "gelmedi",
+   179.4,
+   179.9
+  ],
+  [
+   "ben",
+   179.9,
+   179.92
+  ],
+  [
+   "bu",
+   179.92,
+   179.92
+  ],
+  [
+   "gecede",
+   179.92,
+   179.92
+  ],
+  [
+   "demlendim",
+   179.92,
+   179.98
+  ]
+ ],
+ "lines": [
+  {
+   "line": "İki bardak koydum yine masaya",
+   "start": 19.4,
+   "end": 23.76,
+   "score": 1.0
+  },
+  {
+   "line": "biri benim, biri senin yerine",
+   "start": 25.74,
+   "end": 30.78,
+   "score": 1.0
+  },
+  {
+   "line": "komşu sordu, misafir mi var diye",
+   "start": 30.78,
+   "end": 37.6,
+   "score": 1.0
+  },
+  {
+   "line": "dedim yolda, gelir birazdan yine",
+   "start": 37.6,
+   "end": 43.7,
+   "score": 1.0
+  },
+  {
+   "line": "Saat geçti, sokak sustu",
+   "start": 45.14,
+   "end": 50.9,
+   "score": 1.0
+  },
+  {
+   "line": "kapı bana küstü",
+   "start": 50.9,
+   "end": 56.7,
+   "score": 1.0
+  },
+  {
+   "line": "Çay soğudu, sen gelmedin",
+   "start": 146.6,
+   "end": 151.1,
+   "score": 1.0
+  },
+  {
+   "line": "ben bu gece de demlendim",
+   "start": 179.9,
+   "end": 179.98,
+   "score": 0.98
+  },
+  {
+   "line": "şeker attım, tatlanmadı",
+   "start": null,
+   "end": null,
+   "score": 0
+  },
+  {
+   "line": "senden sonra hiçbir demim",
+   "start": null,
+   "end": null,
+   "score": 0
+  },
+  {
+   "line": "Ceketin hâlâ kapının arkasında",
+   "start": null,
+   "end": null,
+   "score": 0
+  },
+  {
+   "line": "cebinde eski bir vapur bileti",
+   "start": null,
+   "end": null,
+   "score": 0
+  },
+  {
+   "line": "iki kişilikmiş, biri kesilmemiş",
+   "start": null,
+   "end": null,
+   "score": 0
+  },
+  {
+   "line": "ben o iskelede bıraktım kendimi",
+   "start": null,
+   "end": null,
+   "score": 0
+  },
+  {
+   "line": "Çay soğudu, sen gelmedin",
+   "start": null,
+   "end": null,
+   "score": 0
+  },
+  {
+   "line": "ben bu gece de demlendim",
+   "start": null,
+   "end": null,
+   "score": 0
+  },
+  {
+   "line": "şeker attım, tatlanmadı",
+   "start": null,
+   "end": null,
+   "score": 0
+  },
+  {
+   "line": "senden sonra hiçbir demim",
+   "start": null,
+   "end": null,
+   "score": 0
+  },
+  {
+   "line": "Aman aman, yaktın beni",
+   "start": null,
+   "end": null,
+   "score": 0
+  },
+  {
+   "line": "ocak söndü, ben sönmedim",
+   "start": null,
+   "end": null,
+   "score": 0
+  },
+  {
+   "line": "Çay soğudu, sen gelmedin",
+   "start": null,
+   "end": null,
+   "score": 0
+  },
+  {
+   "line": "bardağını kaldırmadım",
+   "start": null,
+   "end": null,
+   "score": 0
+  },
+  {
+   "line": "bir gün olur dönersen",
+   "start": null,
+   "end": null,
+   "score": 0
+  },
+  {
+   "line": "yerin sıcak, ben buradayım",
+   "start": null,
+   "end": null,
+   "score": 0
+  }
+ ]
+}
