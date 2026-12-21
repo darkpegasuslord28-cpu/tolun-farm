@@ -1,0 +1,102 @@
+{
+ "name": "dans-klip3",
+ "model": "wan",
+ "size": [
+  480,
+  832
+ ],
+ "frames": 81,
+ "steps": 40,
+ "items": [
+  {
+   "id": "h5_00",
+   "image": "https://raw.githubusercontent.com/darkpegasuslord28-cpu/tolun-farm/artgen-cache/artgen/dans_hayvan_v5/h5_00.png",
+   "seed": 7,
+   "prompt": "kangal dog bouncing on its front paws and wagging its tail, bead collar swinging, natural animal body, funny, energetic, static camera, realistic"
+  },
+  {
+   "id": "h5_02",
+   "image": "https://raw.githubusercontent.com/darkpegasuslord28-cpu/tolun-farm/artgen-cache/artgen/dans_hayvan_v5/h5_02.png",
+   "seed": 7,
+   "prompt": "rooster flapping its wings and stepping to the beat on the stone, natural animal body, funny, energetic, static camera, realistic"
+  },
+  {
+   "id": "h5_03",
+   "image": "https://raw.githubusercontent.com/darkpegasuslord28-cpu/tolun-farm/artgen-cache/artgen/dans_hayvan_v5/h5_03.png",
+   "seed": 7,
+   "prompt": "three goats bobbing their heads and stepping in place together in rhythm, natural animal body, funny, energetic, static camera, realistic"
+  },
+  {
+   "id": "h5_04",
+   "image": "https://raw.githubusercontent.com/darkpegasuslord28-cpu/tolun-farm/artgen-cache/artgen/dans_hayvan_v5/h5_04.png",
+   "seed": 7,
+   "prompt": "three penguins swaying side to side together, waddling to the beat, natural animal body, funny, energetic, static camera, realistic"
+  },
+  {
+   "id": "h6_01",
+   "image": "https://raw.githubusercontent.com/darkpegasuslord28-cpu/tolun-farm/artgen-cache/artgen/dans_hayvan_v6/h6_01.png",
+   "seed": 7,
+   "prompt": "capybara slowly swaying its head left and right to music, relaxed, natural animal body, funny, energetic, static camera, realistic"
+  },
+  {
+   "id": "h6_02",
+   "image": "https://raw.githubusercontent.com/darkpegasuslord28-cpu/tolun-farm/artgen-cache/artgen/dans_hayvan_v6/h6_02.png",
+   "seed": 7,
+   "prompt": "two sea otters spinning slowly and wiggling in the water, natural animal body, funny, energetic, static camera, realistic"
+  },
+  {
+   "id": "h6_03",
+   "image": "https://raw.githubusercontent.com/darkpegasuslord28-cpu/tolun-farm/artgen-cache/artgen/dans_hayvan_v6/h6_03.png",
+   "seed": 7,
+   "prompt": "cockatoo headbanging, yellow crest rising and falling, on the turntable, natural animal body, funny, energetic, static camera, realistic"
+  },
+  {
+   "id": "h6_04",
+   "image": "https://raw.githubusercontent.com/darkpegasuslord28-cpu/tolun-farm/artgen-cache/artgen/dans_hayvan_v6/h6_04.png",
+   "seed": 7,
+   "prompt": "hamster bobbing on a spinning vinyl record, natural animal body, funny, energetic, static camera, realistic"
+  },
+  {
+   "id": "h6_07",
+   "image": "https://raw.githubusercontent.com/darkpegasuslord28-cpu/tolun-farm/artgen-cache/artgen/dans_hayvan_v6/h6_07.png",
+   "seed": 7,
+   "prompt": "baby lamb hopping up and down on the grass, confetti falling, natural animal body, funny, energetic, static camera, realistic"
+  },
+  {
+   "id": "h2_00",
+   "image": "https://raw.githubusercontent.com/darkpegasuslord28-cpu/tolun-farm/artgen-cache/artgen/dans_hayvan_v2/h2_00.png",
+   "seed": 7,
+   "prompt": "persian cat nodding its head to the beat and tapping one paw, natural animal body, funny, energetic, static camera, realistic"
+  },
+  {
+   "id": "h2_07",
+   "image": "https://raw.githubusercontent.com/darkpegasuslord28-cpu/tolun-farm/artgen-cache/artgen/dans_hayvan_v2/h2_07.png",
+   "seed": 7,
+   "prompt": "cat strumming a guitar with its paw, head bobbing, natural animal body, funny, energetic, static camera, realistic"
+  },
+  {
+   "id": "h3_03",
+   "image": "https://raw.githubusercontent.com/darkpegasuslord28-cpu/tolun-farm/artgen-cache/artgen/dans_hayvan_v3/h3_03.png",
+   "seed": 7,
+   "prompt": "owl bobbing and tilting its head to the rhythm, feathers ruffling, natural animal body, funny, energetic, static camera, realistic"
+  },
+  {
+   "id": "h3_07",
+   "image": "https://raw.githubusercontent.com/darkpegasuslord28-cpu/tolun-farm/artgen-cache/artgen/dans_hayvan_v3/h3_07.png",
+   "seed": 7,
+   "prompt": "french bulldog bobbing its head and tapping a drum with its paws, natural animal body, funny, energetic, static camera, realistic"
+  },
+  {
+   "id": "h4_01",
+   "image": "https://raw.githubusercontent.com/darkpegasuslord28-cpu/tolun-farm/artgen-cache/artgen/dans_hayvan_v4/h4_01.png",
+   "seed": 7,
+   "prompt": "sloth slowly waving glow sticks left and right, natural animal body, funny, energetic, static camera, realistic"
+  },
+  {
+   "id": "h4_07",
+   "image": "https://raw.githubusercontent.com/darkpegasuslord28-cpu/tolun-farm/artgen-cache/artgen/dans_hayvan_v4/h4_07.png",
+   "seed": 7,
+   "prompt": "happy puppy in a chef hat hopping and moving its front paws, natural animal body, funny, energetic, static camera, realistic"
+  }
+ ]
+}
