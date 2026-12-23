@@ -1,0 +1,43 @@
+{
+ "name": "alucard-lore-4",
+ "model": "Lykon/dreamshaper-8",
+ "license": "CreativeML OpenRAIL-M (model); outputs ours",
+ "shots": [
+  {
+   "id": "a19_monastery_exterior",
+   "prompt": "a grand monastery of white stone on a mountain cliff, bell towers, golden morning light, clouds below, epic high fantasy concept art, medieval stone fortress kingdom, banners, golden light, warm amber and steel palette, cinematic matte painting, painterly, highly detailed, no people",
+   "seed": 118,
+   "sec": 125.7
+  },
+  {
+   "id": "a20_monastery_courtyard",
+   "prompt": "an empty monastery training courtyard at dawn, stone floor, wooden training dummies, bells in towers, mist, epic high fantasy concept art, medieval stone fortress kingdom, banners, golden light, warm amber and steel palette, cinematic matte painting, painterly, highly detailed, no people",
+   "seed": 119,
+   "sec": 124.8
+  },
+  {
+   "id": "a21_training_sword_rack",
+   "prompt": "a rack of worn wooden training swords and steel blades in a stone armory, morning light through a narrow window, dust, fantasy concept art, intimate candlelit interior, warm firelight, deep shadows, cinematic still life, painterly, highly detailed, no people",
+   "seed": 120,
+   "sec": 126.6
+  },
+  {
+   "id": "a22_great_hall_shield",
+   "prompt": "a huge ornate tower shield standing in a great stone hall, banners, light beams, heroic and solemn, epic high fantasy concept art, medieval stone fortress kingdom, banners, golden light, warm amber and steel palette, cinematic matte painting, painterly, highly detailed, no people",
+   "seed": 121,
+   "sec": 124.0
+  },
+  {
+   "id": "a23_training_yard_dusk",
+   "prompt": "a monastery training yard at golden dusk, long shadows, two practice swords crossed on the ground, epic high fantasy concept art, medieval stone fortress kingdom, banners, golden light, warm amber and steel palette, cinematic matte painting, painterly, highly detailed, no people",
+   "seed": 122,
+   "sec": 122.6
+  },
+  {
+   "id": "a24_fireplace_night",
+   "prompt": "a large stone fireplace burning in a dark knight's hall at night, two empty chairs, armor on the wall, fantasy concept art, intimate candlelit interior, warm firelight, deep shadows, cinematic still life, painterly, highly detailed, no people",
+   "seed": 123,
+   "sec": 123.3
+  }
+ ]
+}
