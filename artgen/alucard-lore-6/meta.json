@@ -1,0 +1,43 @@
+{
+ "name": "alucard-lore-6",
+ "model": "Lykon/dreamshaper-8",
+ "license": "CreativeML OpenRAIL-M (model); outputs ours",
+ "shots": [
+  {
+   "id": "a31_ash_wasteland",
+   "prompt": "a grey ash desert with jagged black rocks, ash falling like snow, a dim red sun, dark gothic concept art, cursed barren wasteland, crimson and black palette, embers, ash, smoke, ominous, cinematic matte painting, painterly, highly detailed, no people",
+   "seed": 130,
+   "sec": 220.6
+  },
+  {
+   "id": "a32_dark_blade_glow",
+   "prompt": "a floating blade made of black and purple magical energy glowing in the dark, smoke trailing, dark gothic concept art, cursed barren wasteland, crimson and black palette, embers, ash, smoke, ominous, cinematic matte painting, painterly, highly detailed, no people",
+   "seed": 131,
+   "sec": 221.3
+  },
+  {
+   "id": "a33_dark_veins_smoke",
+   "prompt": "black veins of dark energy spreading across cracked stone like roots, purple glow, smoke, dark gothic concept art, cursed barren wasteland, crimson and black palette, embers, ash, smoke, ominous, cinematic matte painting, painterly, highly detailed, no people",
+   "seed": 132,
+   "sec": 221.0
+  },
+  {
+   "id": "a34_dark_tendrils",
+   "prompt": "writhing tendrils of black smoke and violet light in darkness, ominous, dark gothic concept art, cursed barren wasteland, crimson and black palette, embers, ash, smoke, ominous, cinematic matte painting, painterly, highly detailed, no people",
+   "seed": 133,
+   "sec": 221.7
+  },
+  {
+   "id": "a35_forge_exterior_night",
+   "prompt": "a lonely stone blacksmith forge with a glowing chimney in a remote foggy valley at night, dark fantasy concept art, cinematic matte painting, moonlit, cold blue and ash palette, volumetric mist, painterly, highly detailed, atmospheric, no people",
+   "seed": 134,
+   "sec": 221.6
+  },
+  {
+   "id": "a36_forge_fire",
+   "prompt": "inside a blacksmith forge, roaring orange fire, glowing hot iron on an anvil, sparks flying, tools on walls, fantasy concept art, intimate candlelit interior, warm firelight, deep shadows, cinematic still life, painterly, highly detailed, no people",
+   "seed": 135,
+   "sec": 220.2
+  }
+ ]
+}
