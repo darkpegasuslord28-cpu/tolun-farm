@@ -1,0 +1,41 @@
+{
+ "name": "alucard-lore-7",
+ "style": "",
+ "negative": "people, person, face, portrait, character, text, watermark, logo, signature, modern buildings, cars, guns, blurry, lowres, deformed, nsfw",
+ "width": 1024,
+ "height": 576,
+ "steps": 6,
+ "cfg": 1.5,
+ "shots": [
+  {
+   "id": "a37_gauntlet_anvil",
+   "prompt": "a heavy dark steel armored gauntlet glowing hot on an anvil, sparks, hammer beside it, fantasy concept art, intimate candlelit interior, warm firelight, deep shadows, cinematic still life, painterly, highly detailed, no people",
+   "seed": 136
+  },
+  {
+   "id": "a38_cooling_steel_steam",
+   "prompt": "a glowing steel gauntlet plunged into a barrel of water, thick steam rising, firelight, fantasy concept art, intimate candlelit interior, warm firelight, deep shadows, cinematic still life, painterly, highly detailed, no people",
+   "seed": 137
+  },
+  {
+   "id": "a39_old_tools_dim",
+   "prompt": "old blacksmith tools and a dusty dented knight's helmet hanging on a forge wall, dim firelight, fantasy concept art, intimate candlelit interior, warm firelight, deep shadows, cinematic still life, painterly, highly detailed, no people",
+   "seed": 138
+  },
+  {
+   "id": "a40_nobles_hall_dark",
+   "prompt": "a lavish dark hall with gold ornaments and long banquet table, wine goblets, cold candlelight, arrogant atmosphere, epic high fantasy concept art, medieval stone fortress kingdom, banners, golden light, warm amber and steel palette, cinematic matte painting, painterly, highly detailed, no people",
+   "seed": 139
+  },
+  {
+   "id": "a41_ambush_valley_far",
+   "prompt": "a deep narrow canyon at dusk, tiny knights marching in, hidden dark shapes waiting on the cliffs above, seen from far, dark fantasy war concept art, epic scale, tiny distant human silhouettes seen from far away, firelight and smoke, cinematic wide shot, painterly, highly detailed, atmospheric, emotional",
+   "seed": 140
+  },
+  {
+   "id": "a42_lone_figure_far_storm",
+   "prompt": "a single tiny knight silhouette standing his ground on a hill against a dark storm and a huge swarm of shadows, seen from very far, dark fantasy war concept art, epic scale, tiny distant human silhouettes seen from far away, firelight and smoke, cinematic wide shot, painterly, highly detailed, atmospheric, emotional",
+   "seed": 141
+  }
+ ]
+}
