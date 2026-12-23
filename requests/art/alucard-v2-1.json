@@ -1,0 +1,41 @@
+{
+ "name": "alucard-v2-1",
+ "style": "dark fantasy oil painting, emotional, cinematic lighting, painterly, highly detailed, dramatic, atmospheric",
+ "negative": "text, watermark, logo, signature, modern clothing, guns, cars, blurry, lowres, deformed hands, extra limbs, extra fingers, nsfw, cartoon, anime",
+ "width": 1024,
+ "height": 576,
+ "steps": 6,
+ "cfg": 1.5,
+ "shots": [
+  {
+   "id": "h1_barren_demons_v0",
+   "prompt": "a barren ash plain at night, dozens of dark demon silhouettes with glowing red eyes emerging from the fog in the distance, cold moonlight",
+   "seed": 1000
+  },
+  {
+   "id": "h1_barren_demons_v1",
+   "prompt": "a barren ash plain at night, dozens of dark demon silhouettes with glowing red eyes emerging from the fog in the distance, cold moonlight",
+   "seed": 1007
+  },
+  {
+   "id": "h1_barren_demons_v2",
+   "prompt": "a barren ash plain at night, dozens of dark demon silhouettes with glowing red eyes emerging from the fog in the distance, cold moonlight",
+   "seed": 1014
+  },
+  {
+   "id": "c1_father_kneel_v0",
+   "prompt": "an armored knight kneeling at a cottage doorway to speak with a small boy, his gauntleted hand on the boy's shoulder, rain, warm lantern light, tender farewell",
+   "seed": 1031
+  },
+  {
+   "id": "c1_father_kneel_v1",
+   "prompt": "an armored knight kneeling at a cottage doorway to speak with a small boy, his gauntleted hand on the boy's shoulder, rain, warm lantern light, tender farewell",
+   "seed": 1038
+  },
+  {
+   "id": "c1_father_kneel_v2",
+   "prompt": "an armored knight kneeling at a cottage doorway to speak with a small boy, his gauntleted hand on the boy's shoulder, rain, warm lantern light, tender farewell",
+   "seed": 1045
+  }
+ ]
+}
