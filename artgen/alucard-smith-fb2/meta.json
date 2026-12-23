@@ -1,0 +1,43 @@
+{
+ "name": "alucard-smith-fb2",
+ "model": "Lykon/dreamshaper-8",
+ "license": "CreativeML OpenRAIL-M (model); outputs ours",
+ "shots": [
+  {
+   "id": "g1_smith_bowed",
+   "prompt": "an old blacksmith with a long grey beard and leather apron sitting on a stool by a glowing forge, head bowed, eyes closed in grief, tears, firelight on his wrinkled face",
+   "seed": 401,
+   "sec": 104.4
+  },
+  {
+   "id": "g2_smith_offers",
+   "prompt": "an old grey-bearded blacksmith holding out a heavy dark steel armored gauntlet with both hands toward the viewer, solemn expression, forge glow behind him",
+   "seed": 402,
+   "sec": 105.1
+  },
+  {
+   "id": "g3_smith_hammer",
+   "prompt": "an old grey-bearded blacksmith raising a hammer over a glowing piece of steel on an anvil, sparks flying, focused and sad face, dark workshop",
+   "seed": 403,
+   "sec": 104.9
+  },
+  {
+   "id": "g4_dark_arm_pov",
+   "prompt": "first person view looking down at my own forearm and hand covered in black glowing veins of dark purple magic, dark forest at night, ominous",
+   "seed": 404,
+   "sec": 104.3
+  },
+  {
+   "id": "g5_forge_window_night",
+   "prompt": "a small stone forge cottage in a dark misty forest at night, warm orange light glowing from the window and chimney sparks, a dirt path leading to the door",
+   "seed": 405,
+   "sec": 104.4
+  },
+  {
+   "id": "g6_smith_looks_up",
+   "prompt": "an old grey-bearded blacksmith looking up from his anvil with recognition and sorrow in his eyes, hammer lowered, firelight, close portrait",
+   "seed": 406,
+   "sec": 104.4
+  }
+ ]
+}
