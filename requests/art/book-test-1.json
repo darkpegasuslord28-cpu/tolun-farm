@@ -1,0 +1,41 @@
+{
+ "name": "book-test-1",
+ "style": "",
+ "negative": "text, letters, watermark, logo, signature, photo, 3d render, cgi, blurry, lowres, deformed hands, extra limbs, nsfw, anime",
+ "width": 1024,
+ "height": 704,
+ "steps": 6,
+ "cfg": 1.5,
+ "shots": [
+  {
+   "id": "sb_father_farewell_v0",
+   "prompt": "an armored knight kneeling at a cottage doorway at dawn, his hand on the shoulder of a small boy, lantern, tender farewell, plain simple background, storybook illustration, ink and watercolor, muted earthy palette with deep blues and warm ochre, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, detailed",
+   "seed": 2000
+  },
+  {
+   "id": "sb_father_farewell_v1",
+   "prompt": "an armored knight kneeling at a cottage doorway at dawn, his hand on the shoulder of a small boy, lantern, tender farewell, plain simple background, storybook illustration, ink and watercolor, muted earthy palette with deep blues and warm ochre, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, detailed",
+   "seed": 2011
+  },
+  {
+   "id": "sb_father_farewell_v2",
+   "prompt": "an armored knight kneeling at a cottage doorway at dawn, his hand on the shoulder of a small boy, lantern, tender farewell, plain simple background, storybook illustration, ink and watercolor, muted earthy palette with deep blues and warm ochre, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, detailed",
+   "seed": 2022
+  },
+  {
+   "id": "sb_battle_v0",
+   "prompt": "a small regiment of knights charging alone into a dark valley full of shadow demons with red eyes, fire and smoke, epic, storybook illustration, ink and watercolor, muted earthy palette with deep blues and warm ochre, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, detailed",
+   "seed": 2033
+  },
+  {
+   "id": "sb_battle_v1",
+   "prompt": "a small regiment of knights charging alone into a dark valley full of shadow demons with red eyes, fire and smoke, epic, storybook illustration, ink and watercolor, muted earthy palette with deep blues and warm ochre, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, detailed",
+   "seed": 2044
+  },
+  {
+   "id": "sb_battle_v2",
+   "prompt": "a small regiment of knights charging alone into a dark valley full of shadow demons with red eyes, fire and smoke, epic, storybook illustration, ink and watercolor, muted earthy palette with deep blues and warm ochre, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, detailed",
+   "seed": 2055
+  }
+ ]
+}
