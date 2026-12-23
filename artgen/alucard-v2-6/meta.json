@@ -1,0 +1,25 @@
+{
+ "name": "alucard-v2-6",
+ "model": "Lykon/dreamshaper-8",
+ "license": "CreativeML OpenRAIL-M (model); outputs ours",
+ "shots": [
+  {
+   "id": "b1_dark_blade_v0",
+   "prompt": "a jagged curved blade made of black smoke and glowing purple magic slashing through the air toward the viewer, motion streaks, sparks, dark ash wasteland background",
+   "seed": 1500,
+   "sec": 232.2
+  },
+  {
+   "id": "b1_dark_blade_v1",
+   "prompt": "a jagged curved blade made of black smoke and glowing purple magic slashing through the air toward the viewer, motion streaks, sparks, dark ash wasteland background",
+   "seed": 1513,
+   "sec": 232.6
+  },
+  {
+   "id": "b1_dark_blade_v2",
+   "prompt": "a jagged curved blade made of black smoke and glowing purple magic slashing through the air toward the viewer, motion streaks, sparks, dark ash wasteland background",
+   "seed": 1526,
+   "sec": 233.7
+  }
+ ]
+}
