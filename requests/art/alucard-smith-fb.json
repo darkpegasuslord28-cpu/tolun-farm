@@ -1,0 +1,12 @@
+{"name": "alucard-smith-fb",
+ "style": "dark fantasy oil painting, emotional, cinematic lighting, desaturated memory colors, rain and smoke, painterly, highly detailed, dramatic",
+ "negative": "text, watermark, logo, signature, modern clothing, guns, cars, blurry, lowres, deformed hands, extra limbs, nsfw, cartoon, anime",
+ "width": 1024, "height": 576, "steps": 6, "cfg": 1.5,
+ "shots": [
+  {"id": "f1_father_holds_line", "prompt": "a lone armored knight seen from behind standing his ground with a raised longsword on a muddy hill in a storm, a horde of dark shadow creatures with glowing red eyes charging toward him, fallen banners", "seed": 301},
+  {"id": "f2_knight_flees", "prompt": "a young knight on a horse galloping away through rain and smoke, looking back over his shoulder with grief, a distant burning battlefield behind him", "seed": 302},
+  {"id": "f3_soldier_rescued", "prompt": "an armored knight dragging a wounded young soldier out of the mud by his arm, rain, firelight, smoke, desperate and heroic", "seed": 303},
+  {"id": "f4_trap_canyon", "prompt": "a column of knights in a narrow rocky canyon realizing an ambush, dark figures appearing on the cliffs above with torches, panic, dusk", "seed": 304},
+  {"id": "f5_greedy_knights", "prompt": "three richly dressed high-ranking knights in gold-trimmed armor laughing around a war table with maps and wine, candlelight, arrogant, faces in shadow", "seed": 305},
+  {"id": "f6_father_sword_gauntlet", "prompt": "close-up of an old blacksmith's workbench with a silver longsword and a heavy dark steel armored gauntlet lying side by side, warm forge light", "seed": 306}
+ ]}
