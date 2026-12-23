@@ -1,0 +1,18 @@
+{
+ "name": "tolun-yagmur-c42",
+ "lang": "tr",
+ "tracks": [
+  {
+   "id": "yagmur_c42",
+   "title": "Yağmur (Düet)",
+   "caption": "Turkish alternative rock ballad duet, breathy raspy male vocal and airy female vocal, clean electric guitar arpeggios, piano, cello, explosive heartfelt anthemic chorus, driving drums, nostalgic, clear vocals",
+   "bpm": 80,
+   "keyscale": "A minor",
+   "lyrics": "[Intro - soft piano, rain]\n\n[verse - male vocal, intimate]\nGece üçtü, şehir susmuş, bir ekranın ışığında\nbeş yabancı, tek harita, kaybolmuştum ormanında\nherkes kaçtı kuleden, bir tek sen geri döndün\nadın düştü ekrana: Yağmur... ben o gece düştüm\n\n[verse - female vocal, tender]\nKalkan oldum sana, yüzünü bile bilmeden\niyi misin yazdın bana, sabah oldu fark etmeden\noyun çoktan bitmişti, ikimiz de çıkmadık\niki ayrı pencereden aynı geceye baktık\n\n[Chorus - harmonies, powerful, soaring]\nYAĞ ÜSTÜME YAĞMUR, şemsiyem yok benim\nkaç canım kaldıysa hepsi senin\nYAĞ ÜSTÜME YAĞMUR, dinmesin sesin\nben oyunu değil, seni kazandım\n\n[Bridge - quiet, male vocal]\nBir an bağlantı koptu, dünya karardı\nipler çözüldü, sözüm yarım kaldı\n\n[Bridge - female vocal, whisper building]\nKorkma, ben buradayım, bu bir ekran değil\nuzat elini, bu kez gerçek yağmur\n\n[Final Chorus - harmonies, epic strings, drums]\nYAĞ ÜSTÜME YAĞMUR, şemsiyem yok benim\nkaç canım kaldıysa hepsi senin\nYAĞ ÜSTÜME YAĞMUR, dinmesin sesin\nben oyunu değil, seni kazandım\n\n[Outro - female vocal, soft, piano]\nOğulcan... bir el daha\nbir ömür daha\n\n[Fade Out]",
+   "duration": 140,
+   "steps": 12,
+   "lang": "tr",
+   "seed": 42
+  }
+ ]
+}

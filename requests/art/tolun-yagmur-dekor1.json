@@ -1,0 +1,31 @@
+{
+ "name": "tolun-yagmur-dekor1",
+ "style": "painted theatre backdrop, oil painting on canvas, rich brush strokes, deep teal night and warm amber light, cinematic, atmospheric, highly detailed, no people, no text",
+ "negative": "people, person, face, text, letters, watermark, logo, signature, frame, border, blurry, lowres, childish",
+ "width": 640,
+ "height": 896,
+ "steps": 7,
+ "cfg": 1.6,
+ "shots": [
+  {
+   "id": "sehir",
+   "prompt": "rainy old istanbul rooftops at night, warm lit windows, distant minarets and domes, huge soft clouds",
+   "seed": 5
+  },
+  {
+   "id": "arena",
+   "prompt": "enchanted forest battlefield at night, ancient stone path, glowing blue crystal tower in the distance, mist, giant trees",
+   "seed": 6
+  },
+  {
+   "id": "bulut",
+   "prompt": "sea of moonlit clouds seen from above, dramatic towering clouds, stars, silver and gold light",
+   "seed": 7
+  },
+  {
+   "id": "sokak",
+   "prompt": "narrow cobblestone street at night in the rain, warm street lamps, wet reflections, old houses with balconies",
+   "seed": 8
+  }
+ ]
+}
