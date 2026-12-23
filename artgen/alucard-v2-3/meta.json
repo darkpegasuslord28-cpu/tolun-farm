@@ -1,0 +1,43 @@
+{
+ "name": "alucard-v2-3",
+ "model": "Lykon/dreamshaper-8",
+ "license": "CreativeML OpenRAIL-M (model); outputs ours",
+ "shots": [
+  {
+   "id": "c5_villagers_whisper_v0",
+   "prompt": "villagers in a medieval street staring and whispering at a small boy walking alone in the rain, cold faces, gloomy",
+   "seed": 1124,
+   "sec": 181.6
+  },
+  {
+   "id": "c5_villagers_whisper_v1",
+   "prompt": "villagers in a medieval street staring and whispering at a small boy walking alone in the rain, cold faces, gloomy",
+   "seed": 1131,
+   "sec": 182.2
+  },
+  {
+   "id": "c5_villagers_whisper_v2",
+   "prompt": "villagers in a medieval street staring and whispering at a small boy walking alone in the rain, cold faces, gloomy",
+   "seed": 1138,
+   "sec": 183.6
+  },
+  {
+   "id": "m1_tigreal_back_v0",
+   "prompt": "a huge broad-shouldered armored knight commander seen from behind standing in a monastery training yard at dusk, watching a boy practicing with a wooden sword",
+   "seed": 1155,
+   "sec": 183.2
+  },
+  {
+   "id": "m1_tigreal_back_v1",
+   "prompt": "a huge broad-shouldered armored knight commander seen from behind standing in a monastery training yard at dusk, watching a boy practicing with a wooden sword",
+   "seed": 1162,
+   "sec": 182.1
+  },
+  {
+   "id": "m1_tigreal_back_v2",
+   "prompt": "a huge broad-shouldered armored knight commander seen from behind standing in a monastery training yard at dusk, watching a boy practicing with a wooden sword",
+   "seed": 1169,
+   "sec": 182.1
+  }
+ ]
+}
