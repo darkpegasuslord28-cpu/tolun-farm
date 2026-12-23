@@ -1,0 +1,41 @@
+{
+ "name": "alucard-v2-4",
+ "style": "dark fantasy oil painting, emotional, cinematic lighting, painterly, highly detailed, dramatic, atmospheric",
+ "negative": "text, watermark, logo, signature, modern clothing, guns, cars, blurry, lowres, deformed hands, extra limbs, extra fingers, nsfw, cartoon, anime",
+ "width": 1024,
+ "height": 576,
+ "steps": 6,
+ "cfg": 1.5,
+ "shots": [
+  {
+   "id": "m2_fire_stories_v0",
+   "prompt": "a huge armored knight and a teenage boy sitting side by side by a campfire at night, seen from behind, sparks rising into the dark",
+   "seed": 1186
+  },
+  {
+   "id": "m2_fire_stories_v1",
+   "prompt": "a huge armored knight and a teenage boy sitting side by side by a campfire at night, seen from behind, sparks rising into the dark",
+   "seed": 1193
+  },
+  {
+   "id": "m2_fire_stories_v2",
+   "prompt": "a huge armored knight and a teenage boy sitting side by side by a campfire at night, seen from behind, sparks rising into the dark",
+   "seed": 1200
+  },
+  {
+   "id": "x1_tigreal_window_v0",
+   "prompt": "a huge armored knight standing alone by a tall gothic window in a dark stone hall, seen from behind, rain on the glass, head lowered in shame",
+   "seed": 1217
+  },
+  {
+   "id": "x1_tigreal_window_v1",
+   "prompt": "a huge armored knight standing alone by a tall gothic window in a dark stone hall, seen from behind, rain on the glass, head lowered in shame",
+   "seed": 1224
+  },
+  {
+   "id": "x1_tigreal_window_v2",
+   "prompt": "a huge armored knight standing alone by a tall gothic window in a dark stone hall, seen from behind, rain on the glass, head lowered in shame",
+   "seed": 1231
+  }
+ ]
+}
