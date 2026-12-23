@@ -1,0 +1,41 @@
+{
+ "name": "alucard-lore-8",
+ "style": "",
+ "negative": "people, person, face, portrait, character, text, watermark, logo, signature, modern buildings, cars, guns, blurry, lowres, deformed, nsfw",
+ "width": 1024,
+ "height": 576,
+ "steps": 6,
+ "cfg": 1.5,
+ "shots": [
+  {
+   "id": "a43_smith_hands_firelight",
+   "prompt": "old scarred hands resting on a blacksmith hammer in firelight, close-up of hands only, fantasy concept art, intimate candlelit interior, warm firelight, deep shadows, cinematic still life, painterly, highly detailed, no people",
+   "seed": 142
+  },
+  {
+   "id": "a44_road_to_city_rain",
+   "prompt": "a muddy road leading to a great fortress city in heavy rain, dusk, lightning far away, epic high fantasy concept art, medieval stone fortress kingdom, banners, golden light, warm amber and steel palette, cinematic matte painting, painterly, highly detailed, no people",
+   "seed": 143
+  },
+  {
+   "id": "a45_throne_hall_columns",
+   "prompt": "an enormous throne hall with towering stone columns, cold blue light, long red carpet, empty, epic high fantasy concept art, medieval stone fortress kingdom, banners, golden light, warm amber and steel palette, cinematic matte painting, painterly, highly detailed, no people",
+   "seed": 144
+  },
+  {
+   "id": "a46_hall_light_shaft",
+   "prompt": "a single shaft of light falling onto a stone floor in a dark great hall, dust in the air, epic high fantasy concept art, medieval stone fortress kingdom, banners, golden light, warm amber and steel palette, cinematic matte painting, painterly, highly detailed, no people",
+   "seed": 145
+  },
+  {
+   "id": "a47_rain_window_hall",
+   "prompt": "rain running down tall gothic windows of a dark hall, city lights blurred outside, dark fantasy concept art, cinematic matte painting, moonlit, cold blue and ash palette, volumetric mist, painterly, highly detailed, atmospheric, no people",
+   "seed": 146
+  },
+  {
+   "id": "a48_palace_gates",
+   "prompt": "massive golden palace gates of a royal fortress, guards' halberds crossed, cold daylight, epic high fantasy concept art, medieval stone fortress kingdom, banners, golden light, warm amber and steel palette, cinematic matte painting, painterly, highly detailed, no people",
+   "seed": 147
+  }
+ ]
+}
