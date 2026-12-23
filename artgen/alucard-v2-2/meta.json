@@ -1,0 +1,43 @@
+{
+ "name": "alucard-v2-2",
+ "model": "Lykon/dreamshaper-8",
+ "license": "CreativeML OpenRAIL-M (model); outputs ours",
+ "shots": [
+  {
+   "id": "c2_father_rides_v0",
+   "prompt": "a column of armored knights on horses riding out of a medieval town gate at dawn, banners, a small boy standing alone on the road watching them leave",
+   "seed": 1062,
+   "sec": 122.8
+  },
+  {
+   "id": "c2_father_rides_v1",
+   "prompt": "a column of armored knights on horses riding out of a medieval town gate at dawn, banners, a small boy standing alone on the road watching them leave",
+   "seed": 1069,
+   "sec": 120.3
+  },
+  {
+   "id": "c2_father_rides_v2",
+   "prompt": "a column of armored knights on horses riding out of a medieval town gate at dawn, banners, a small boy standing alone on the road watching them leave",
+   "seed": 1076,
+   "sec": 119.9
+  },
+  {
+   "id": "c4_messenger_v0",
+   "prompt": "a grim knight messenger in a wet cloak handing a sealed scroll to a small boy at a cottage door, grey rain, sorrow",
+   "seed": 1093,
+   "sec": 119.8
+  },
+  {
+   "id": "c4_messenger_v1",
+   "prompt": "a grim knight messenger in a wet cloak handing a sealed scroll to a small boy at a cottage door, grey rain, sorrow",
+   "seed": 1100,
+   "sec": 118.9
+  },
+  {
+   "id": "c4_messenger_v2",
+   "prompt": "a grim knight messenger in a wet cloak handing a sealed scroll to a small boy at a cottage door, grey rain, sorrow",
+   "seed": 1107,
+   "sec": 119.2
+  }
+ ]
+}
