@@ -1,0 +1,26 @@
+{
+ "name": "alucard-v2-6",
+ "style": "dark fantasy oil painting, cinematic lighting, painterly, highly detailed, dramatic, motion",
+ "negative": "text, watermark, logo, people, face, blurry, lowres, nsfw, cartoon",
+ "width": 1024,
+ "height": 576,
+ "steps": 6,
+ "cfg": 1.5,
+ "shots": [
+  {
+   "id": "b1_dark_blade_v0",
+   "prompt": "a jagged curved blade made of black smoke and glowing purple magic slashing through the air toward the viewer, motion streaks, sparks, dark ash wasteland background",
+   "seed": 1500
+  },
+  {
+   "id": "b1_dark_blade_v1",
+   "prompt": "a jagged curved blade made of black smoke and glowing purple magic slashing through the air toward the viewer, motion streaks, sparks, dark ash wasteland background",
+   "seed": 1513
+  },
+  {
+   "id": "b1_dark_blade_v2",
+   "prompt": "a jagged curved blade made of black smoke and glowing purple magic slashing through the air toward the viewer, motion streaks, sparks, dark ash wasteland background",
+   "seed": 1526
+  }
+ ]
+}
