@@ -1,0 +1,61 @@
+{
+ "name": "alucard-smith-fb3",
+ "model": "Lykon/dreamshaper-8",
+ "license": "CreativeML OpenRAIL-M (model); outputs ours",
+ "shots": [
+  {
+   "id": "g1_v0",
+   "prompt": "a single old blacksmith with a long grey beard sitting alone on a wooden stool beside a glowing forge, head bowed low, one hand covering his eyes, grieving, firelight, one person only",
+   "seed": 511,
+   "sec": 121.7
+  },
+  {
+   "id": "g1_v1",
+   "prompt": "a single old blacksmith with a long grey beard sitting alone on a wooden stool beside a glowing forge, head bowed low, one hand covering his eyes, grieving, firelight, one person only",
+   "seed": 623,
+   "sec": 119.6
+  },
+  {
+   "id": "g1_v2",
+   "prompt": "a single old blacksmith with a long grey beard sitting alone on a wooden stool beside a glowing forge, head bowed low, one hand covering his eyes, grieving, firelight, one person only",
+   "seed": 735,
+   "sec": 117.9
+  },
+  {
+   "id": "g2_v0",
+   "prompt": "close-up of old wrinkled hands holding a heavy dark iron armored gauntlet glove, warm forge firelight, dark background, no face",
+   "seed": 514,
+   "sec": 117.6
+  },
+  {
+   "id": "g2_v1",
+   "prompt": "close-up of old wrinkled hands holding a heavy dark iron armored gauntlet glove, warm forge firelight, dark background, no face",
+   "seed": 626,
+   "sec": 116.3
+  },
+  {
+   "id": "g2_v2",
+   "prompt": "close-up of old wrinkled hands holding a heavy dark iron armored gauntlet glove, warm forge firelight, dark background, no face",
+   "seed": 738,
+   "sec": 116.2
+  },
+  {
+   "id": "g4_v0",
+   "prompt": "close-up of a human forearm and clenched hand, the skin cracked with black veins and glowing purple light seeping through, dark smoky background, ominous",
+   "seed": 517,
+   "sec": 119.9
+  },
+  {
+   "id": "g4_v1",
+   "prompt": "close-up of a human forearm and clenched hand, the skin cracked with black veins and glowing purple light seeping through, dark smoky background, ominous",
+   "seed": 629,
+   "sec": 123.9
+  },
+  {
+   "id": "g4_v2",
+   "prompt": "close-up of a human forearm and clenched hand, the skin cracked with black veins and glowing purple light seeping through, dark smoky background, ominous",
+   "seed": 741,
+   "sec": 124.6
+  }
+ ]
+}
