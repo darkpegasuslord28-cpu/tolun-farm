@@ -1,0 +1,26 @@
+{
+ "name": "alucard-v2-7",
+ "style": "dark fantasy oil painting, cinematic lighting, painterly, highly detailed, melancholic, atmospheric",
+ "negative": "text, watermark, logo, letters, names, people, blurry, lowres, nsfw, cartoon, modern",
+ "width": 1024,
+ "height": 576,
+ "steps": 6,
+ "cfg": 1.5,
+ "shots": [
+  {
+   "id": "n1_graves_v0",
+   "prompt": "rows of simple wooden grave markers and crosses without names on an old battlefield hill at dusk, broken swords and helmets in the grass, mist, crows",
+   "seed": 1600
+  },
+  {
+   "id": "n1_graves_v1",
+   "prompt": "rows of simple wooden grave markers and crosses without names on an old battlefield hill at dusk, broken swords and helmets in the grass, mist, crows",
+   "seed": 1617
+  },
+  {
+   "id": "n1_graves_v2",
+   "prompt": "rows of simple wooden grave markers and crosses without names on an old battlefield hill at dusk, broken swords and helmets in the grass, mist, crows",
+   "seed": 1634
+  }
+ ]
+}
