@@ -1,0 +1,41 @@
+{
+ "name": "book-test-props",
+ "style": "",
+ "negative": "text, letters, writing, watermark, logo, people, blurry, lowres",
+ "width": 1024,
+ "height": 704,
+ "steps": 6,
+ "cfg": 1.5,
+ "shots": [
+  {
+   "id": "tb_table",
+   "prompt": "top-down view of an old dark wooden desk in a dim study at night, a lit candle in the corner, scattered quills, ink bottle, wax drips, empty center space, cinematic warm candlelight, dark fantasy painting",
+   "seed": 2101
+  },
+  {
+   "id": "tb_table_v1",
+   "prompt": "an old dark oak table seen from above in candlelight, empty center, a candle and an hourglass at the edge, dust, deep shadows, painterly, cinematic",
+   "seed": 2102
+  },
+  {
+   "id": "tb_leather",
+   "prompt": "texture of an ancient dark blue leather book cover with ornate gold filigree border and corner pieces, worn edges, flat front view, highly detailed",
+   "seed": 2103
+  },
+  {
+   "id": "tb_leather_v1",
+   "prompt": "texture of an ancient deep crimson leather book cover with embossed gold ornamental frame, flat front view, worn, highly detailed",
+   "seed": 2104
+  },
+  {
+   "id": "tb_parchment",
+   "prompt": "texture of old blank parchment paper, aged yellowed, subtle stains and fibers, flat even lighting, empty, highly detailed",
+   "seed": 2105
+  },
+  {
+   "id": "tb_parchment_v1",
+   "prompt": "blank aged paper page texture, cream colored, faint foxing spots, soft vignette edges, flat, empty",
+   "seed": 2106
+  }
+ ]
+}
