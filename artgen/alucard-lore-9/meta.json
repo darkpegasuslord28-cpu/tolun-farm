@@ -1,0 +1,49 @@
+{
+ "name": "alucard-lore-9",
+ "model": "Lykon/dreamshaper-8",
+ "license": "CreativeML OpenRAIL-M (model); outputs ours",
+ "shots": [
+  {
+   "id": "a49_gates_closing",
+   "prompt": "huge city gates slowly closing at dusk, seen from outside on the road, long shadows, epic high fantasy concept art, medieval stone fortress kingdom, banners, golden light, warm amber and steel palette, cinematic matte painting, painterly, highly detailed, no people",
+   "seed": 148,
+   "sec": 181.7
+  },
+  {
+   "id": "a50_monastery_doors_shut",
+   "prompt": "tall carved monastery doors shut and barred with iron, candles extinguished, smoke, epic high fantasy concept art, medieval stone fortress kingdom, banners, golden light, warm amber and steel palette, cinematic matte painting, painterly, highly detailed, no people",
+   "seed": 149,
+   "sec": 184.4
+  },
+  {
+   "id": "a51_lone_road_dawn",
+   "prompt": "a lonely dirt road winding through misty hills at dawn, a single set of footprints, dark fantasy concept art, cinematic matte painting, moonlit, cold blue and ash palette, volumetric mist, painterly, highly detailed, atmospheric, no people",
+   "seed": 150,
+   "sec": 183.3
+  },
+  {
+   "id": "a52_cliff_moonrise",
+   "prompt": "a rocky cliff edge above a vast night valley with a rising moon and rivers of mist, dark fantasy concept art, cinematic matte painting, moonlit, cold blue and ash palette, volumetric mist, painterly, highly detailed, atmospheric, no people",
+   "seed": 151,
+   "sec": 184.7
+  },
+  {
+   "id": "a53_arena_far",
+   "prompt": "a fantasy battle arena with three stone lanes, ancient towers and a river, seen from high above at night, glowing runes, mist, dark fantasy concept art, cinematic matte painting, moonlit, cold blue and ash palette, volumetric mist, painterly, highly detailed, atmospheric, no people",
+   "seed": 152,
+   "sec": 186.0
+  },
+  {
+   "id": "a54_nameless_graves",
+   "prompt": "rows of simple wooden grave markers without names on a hill at dusk, wind, scattered helmets, dark fantasy war concept art, epic scale, tiny distant human silhouettes seen from far away, firelight and smoke, cinematic wide shot, painterly, highly detailed, atmospheric, emotional",
+   "seed": 153,
+   "sec": 184.2
+  },
+  {
+   "id": "a55_dawn_horizon",
+   "prompt": "a golden dawn breaking over endless mountains and valleys, rays of light, hope, epic wide view, epic high fantasy concept art, medieval stone fortress kingdom, banners, golden light, warm amber and steel palette, cinematic matte painting, painterly, highly detailed, no people",
+   "seed": 154,
+   "sec": 183.5
+  }
+ ]
+}
