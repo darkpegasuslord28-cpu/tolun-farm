@@ -1,0 +1,25 @@
+{
+ "name": "alucard-v2-7",
+ "model": "Lykon/dreamshaper-8",
+ "license": "CreativeML OpenRAIL-M (model); outputs ours",
+ "shots": [
+  {
+   "id": "n1_graves_v0",
+   "prompt": "rows of simple wooden grave markers and crosses without names on an old battlefield hill at dusk, broken swords and helmets in the grass, mist, crows",
+   "seed": 1600,
+   "sec": 230.7
+  },
+  {
+   "id": "n1_graves_v1",
+   "prompt": "rows of simple wooden grave markers and crosses without names on an old battlefield hill at dusk, broken swords and helmets in the grass, mist, crows",
+   "seed": 1617,
+   "sec": 233.5
+  },
+  {
+   "id": "n1_graves_v2",
+   "prompt": "rows of simple wooden grave markers and crosses without names on an old battlefield hill at dusk, broken swords and helmets in the grass, mist, crows",
+   "seed": 1634,
+   "sec": 233.8
+  }
+ ]
+}
