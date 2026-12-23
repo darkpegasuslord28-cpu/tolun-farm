@@ -1,0 +1,41 @@
+{
+ "name": "alucard-lore-1",
+ "style": "",
+ "negative": "people, person, face, portrait, character, text, watermark, logo, signature, modern buildings, cars, guns, blurry, lowres, deformed, nsfw",
+ "width": 1024,
+ "height": 576,
+ "steps": 6,
+ "cfg": 1.5,
+ "shots": [
+  {
+   "id": "a01_barren_night",
+   "prompt": "a cracked barren plain at night under a huge pale moon, dead trees, thin fog, a faint red glow on the horizon, dark fantasy concept art, cinematic matte painting, moonlit, cold blue and ash palette, volumetric mist, painterly, highly detailed, atmospheric, no people",
+   "seed": 100
+  },
+  {
+   "id": "a02_city_far_night",
+   "prompt": "a great walled medieval city with tall towers seen from a far hill at night, thousands of warm windows glowing, starry sky, epic high fantasy concept art, medieval stone fortress kingdom, banners, golden light, warm amber and steel palette, cinematic matte painting, painterly, highly detailed, no people",
+   "seed": 101
+  },
+  {
+   "id": "a03_broken_banner",
+   "prompt": "a torn knight's banner on a broken spear planted in muddy ground after a battle, smoke, grey dawn light, distant fallen shields, dark fantasy war concept art, epic scale, tiny distant human silhouettes seen from far away, firelight and smoke, cinematic wide shot, painterly, highly detailed, atmospheric, emotional",
+   "seed": 102
+  },
+  {
+   "id": "a04_fortress_window_light",
+   "prompt": "a single lit window high in a dark stone fortress tower at night, rain, a silhouette shape behind the curtain, fantasy concept art, intimate candlelit interior, warm firelight, deep shadows, cinematic still life, painterly, highly detailed, no people",
+   "seed": 103
+  },
+  {
+   "id": "a05_moniyan_dawn",
+   "prompt": "sunrise over a vast medieval kingdom of white stone castles and golden fields, banners waving, epic wide view, epic high fantasy concept art, medieval stone fortress kingdom, banners, golden light, warm amber and steel palette, cinematic matte painting, painterly, highly detailed, no people",
+   "seed": 104
+  },
+  {
+   "id": "a06_army_march_far",
+   "prompt": "a long column of armored knights marching across a misty valley toward dark mountains, seen from very far away, banners, dark fantasy war concept art, epic scale, tiny distant human silhouettes seen from far away, firelight and smoke, cinematic wide shot, painterly, highly detailed, atmospheric, emotional",
+   "seed": 105
+  }
+ ]
+}
