@@ -1,0 +1,41 @@
+{
+ "name": "alucard-v2-5",
+ "style": "dark fantasy oil painting, emotional, cinematic lighting, painterly, highly detailed, dramatic, atmospheric",
+ "negative": "text, watermark, logo, signature, modern clothing, guns, cars, blurry, lowres, deformed hands, extra limbs, extra fingers, nsfw, cartoon, anime",
+ "width": 1024,
+ "height": 576,
+ "steps": 6,
+ "cfg": 1.5,
+ "shots": [
+  {
+   "id": "x2_sword_pov_v0",
+   "prompt": "first person view holding a longsword pointed at the back of a huge armored knight in a dark candlelit hall, tension",
+   "seed": 1248
+  },
+  {
+   "id": "x2_sword_pov_v1",
+   "prompt": "first person view holding a longsword pointed at the back of a huge armored knight in a dark candlelit hall, tension",
+   "seed": 1255
+  },
+  {
+   "id": "x2_sword_pov_v2",
+   "prompt": "first person view holding a longsword pointed at the back of a huge armored knight in a dark candlelit hall, tension",
+   "seed": 1262
+  },
+  {
+   "id": "x3_monks_point_v0",
+   "prompt": "a crowd of hooded monks in a candlelit monastery hall pointing accusingly toward the viewer, stern faces in shadow",
+   "seed": 1279
+  },
+  {
+   "id": "x3_monks_point_v1",
+   "prompt": "a crowd of hooded monks in a candlelit monastery hall pointing accusingly toward the viewer, stern faces in shadow",
+   "seed": 1286
+  },
+  {
+   "id": "x3_monks_point_v2",
+   "prompt": "a crowd of hooded monks in a candlelit monastery hall pointing accusingly toward the viewer, stern faces in shadow",
+   "seed": 1293
+  }
+ ]
+}
