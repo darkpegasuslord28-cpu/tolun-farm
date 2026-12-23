@@ -1,0 +1,43 @@
+{
+ "name": "alucard-lore-3",
+ "model": "Lykon/dreamshaper-8",
+ "license": "CreativeML OpenRAIL-M (model); outputs ours",
+ "shots": [
+  {
+   "id": "a13_order_hall",
+   "prompt": "a vast cathedral hall of an order of holy knights, tall stained glass windows, beams of light, empty pews, stone pillars, epic high fantasy concept art, medieval stone fortress kingdom, banners, golden light, warm amber and steel palette, cinematic matte painting, painterly, highly detailed, no people",
+   "seed": 112,
+   "sec": 220.2
+  },
+  {
+   "id": "a14_scroll_seal",
+   "prompt": "an old parchment decree with a red wax seal on a stone table, candle, quill, dark background, fantasy concept art, intimate candlelit interior, warm firelight, deep shadows, cinematic still life, painterly, highly detailed, no people",
+   "seed": 113,
+   "sec": 221.3
+  },
+  {
+   "id": "a15_child_window_rain",
+   "prompt": "view from inside a small dark room through a rainy window toward a medieval town street at night, toy wooden sword on the sill, dark fantasy concept art, cinematic matte painting, moonlit, cold blue and ash palette, volumetric mist, painterly, highly detailed, atmospheric, no people",
+   "seed": 114,
+   "sec": 219.9
+  },
+  {
+   "id": "a16_village_street_rain",
+   "prompt": "a narrow cobblestone medieval street in the rain at dusk, lanterns, closed doors, puddles reflecting light, epic high fantasy concept art, medieval stone fortress kingdom, banners, golden light, warm amber and steel palette, cinematic matte painting, painterly, highly detailed, no people",
+   "seed": 115,
+   "sec": 221.9
+  },
+  {
+   "id": "a17_candle_promise",
+   "prompt": "a single candle burning beside a small wooden sword and a folded letter on a windowsill at night, fantasy concept art, intimate candlelit interior, warm firelight, deep shadows, cinematic still life, painterly, highly detailed, no people",
+   "seed": 116,
+   "sec": 223.4
+  },
+  {
+   "id": "a18_demon_eyes_dark",
+   "prompt": "dozens of glowing red eyes in a pitch black cave, smoke, embers, menacing, dark gothic concept art, cursed barren wasteland, crimson and black palette, embers, ash, smoke, ominous, cinematic matte painting, painterly, highly detailed, no people",
+   "seed": 117,
+   "sec": 222.8
+  }
+ ]
+}
