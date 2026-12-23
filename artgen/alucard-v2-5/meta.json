@@ -1,0 +1,43 @@
+{
+ "name": "alucard-v2-5",
+ "model": "Lykon/dreamshaper-8",
+ "license": "CreativeML OpenRAIL-M (model); outputs ours",
+ "shots": [
+  {
+   "id": "x2_sword_pov_v0",
+   "prompt": "first person view holding a longsword pointed at the back of a huge armored knight in a dark candlelit hall, tension",
+   "seed": 1248,
+   "sec": 118.4
+  },
+  {
+   "id": "x2_sword_pov_v1",
+   "prompt": "first person view holding a longsword pointed at the back of a huge armored knight in a dark candlelit hall, tension",
+   "seed": 1255,
+   "sec": 118.2
+  },
+  {
+   "id": "x2_sword_pov_v2",
+   "prompt": "first person view holding a longsword pointed at the back of a huge armored knight in a dark candlelit hall, tension",
+   "seed": 1262,
+   "sec": 118.1
+  },
+  {
+   "id": "x3_monks_point_v0",
+   "prompt": "a crowd of hooded monks in a candlelit monastery hall pointing accusingly toward the viewer, stern faces in shadow",
+   "seed": 1279,
+   "sec": 118.3
+  },
+  {
+   "id": "x3_monks_point_v1",
+   "prompt": "a crowd of hooded monks in a candlelit monastery hall pointing accusingly toward the viewer, stern faces in shadow",
+   "seed": 1286,
+   "sec": 118.6
+  },
+  {
+   "id": "x3_monks_point_v2",
+   "prompt": "a crowd of hooded monks in a candlelit monastery hall pointing accusingly toward the viewer, stern faces in shadow",
+   "seed": 1293,
+   "sec": 120.3
+  }
+ ]
+}
