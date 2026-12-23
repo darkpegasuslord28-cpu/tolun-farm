@@ -1,0 +1,41 @@
+{
+ "name": "alucard-v2-2",
+ "style": "dark fantasy oil painting, emotional, cinematic lighting, painterly, highly detailed, dramatic, atmospheric",
+ "negative": "text, watermark, logo, signature, modern clothing, guns, cars, blurry, lowres, deformed hands, extra limbs, extra fingers, nsfw, cartoon, anime",
+ "width": 1024,
+ "height": 576,
+ "steps": 6,
+ "cfg": 1.5,
+ "shots": [
+  {
+   "id": "c2_father_rides_v0",
+   "prompt": "a column of armored knights on horses riding out of a medieval town gate at dawn, banners, a small boy standing alone on the road watching them leave",
+   "seed": 1062
+  },
+  {
+   "id": "c2_father_rides_v1",
+   "prompt": "a column of armored knights on horses riding out of a medieval town gate at dawn, banners, a small boy standing alone on the road watching them leave",
+   "seed": 1069
+  },
+  {
+   "id": "c2_father_rides_v2",
+   "prompt": "a column of armored knights on horses riding out of a medieval town gate at dawn, banners, a small boy standing alone on the road watching them leave",
+   "seed": 1076
+  },
+  {
+   "id": "c4_messenger_v0",
+   "prompt": "a grim knight messenger in a wet cloak handing a sealed scroll to a small boy at a cottage door, grey rain, sorrow",
+   "seed": 1093
+  },
+  {
+   "id": "c4_messenger_v1",
+   "prompt": "a grim knight messenger in a wet cloak handing a sealed scroll to a small boy at a cottage door, grey rain, sorrow",
+   "seed": 1100
+  },
+  {
+   "id": "c4_messenger_v2",
+   "prompt": "a grim knight messenger in a wet cloak handing a sealed scroll to a small boy at a cottage door, grey rain, sorrow",
+   "seed": 1107
+  }
+ ]
+}
