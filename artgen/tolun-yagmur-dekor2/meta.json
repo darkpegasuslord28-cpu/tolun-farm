@@ -1,0 +1,31 @@
+{
+ "name": "tolun-yagmur-dekor2",
+ "model": "Lykon/dreamshaper-8",
+ "license": "CreativeML OpenRAIL-M (model); outputs ours",
+ "shots": [
+  {
+   "id": "sehir",
+   "prompt": "rainy old istanbul rooftops at night, warm lit windows, distant minarets and domes, huge soft clouds",
+   "seed": 77,
+   "sec": 119.0
+  },
+  {
+   "id": "arena",
+   "prompt": "enchanted forest battlefield at night, ancient stone path, glowing blue crystal tower in the distance, mist, giant trees",
+   "seed": 78,
+   "sec": 118.4
+  },
+  {
+   "id": "bulut",
+   "prompt": "sea of moonlit clouds seen from above, dramatic towering clouds, stars, silver and gold light",
+   "seed": 79,
+   "sec": 118.6
+  },
+  {
+   "id": "sokak",
+   "prompt": "narrow cobblestone street at night in the rain, warm street lamps, wet reflections, old houses with balconies",
+   "seed": 80,
+   "sec": 119.4
+  }
+ ]
+}
