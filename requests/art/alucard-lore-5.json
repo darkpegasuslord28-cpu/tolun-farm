@@ -1,0 +1,41 @@
+{
+ "name": "alucard-lore-5",
+ "style": "",
+ "negative": "people, person, face, portrait, character, text, watermark, logo, signature, modern buildings, cars, guns, blurry, lowres, deformed, nsfw",
+ "width": 1024,
+ "height": 576,
+ "steps": 6,
+ "cfg": 1.5,
+ "shots": [
+  {
+   "id": "a25_empty_chair_fire",
+   "prompt": "one empty wooden chair facing a dying fire in a dark room, embers glowing, a cloak draped on it, fantasy concept art, intimate candlelit interior, warm firelight, deep shadows, cinematic still life, painterly, highly detailed, no people",
+   "seed": 124
+  },
+  {
+   "id": "a26_ceremony_light_beams",
+   "prompt": "a holy ceremony hall with an altar bathed in a pillar of golden light from above, candles, stained glass, epic high fantasy concept art, medieval stone fortress kingdom, banners, golden light, warm amber and steel palette, cinematic matte painting, painterly, highly detailed, no people",
+   "seed": 125
+  },
+  {
+   "id": "a27_sword_altar",
+   "prompt": "an old silver longsword lying on a stone altar in a beam of golden light, dust particles, epic high fantasy concept art, medieval stone fortress kingdom, banners, golden light, warm amber and steel palette, cinematic matte painting, painterly, highly detailed, no people",
+   "seed": 126
+  },
+  {
+   "id": "a28_sword_closeup_light",
+   "prompt": "close-up of a worn ornate longsword blade catching firelight, engraved runes, dark background, fantasy concept art, intimate candlelit interior, warm firelight, deep shadows, cinematic still life, painterly, highly detailed, no people",
+   "seed": 127
+  },
+  {
+   "id": "a29_moon_monastery_tower",
+   "prompt": "a monastery tower silhouetted against a giant full moon, clouds, a lone light in the top window, dark fantasy concept art, cinematic matte painting, moonlit, cold blue and ash palette, volumetric mist, painterly, highly detailed, atmospheric, no people",
+   "seed": 128
+  },
+  {
+   "id": "a30_barren_lands_border",
+   "prompt": "the border between green land and a dead black wasteland, a line where the grass turns to ash, dark storm clouds, dark gothic concept art, cursed barren wasteland, crimson and black palette, embers, ash, smoke, ominous, cinematic matte painting, painterly, highly detailed, no people",
+   "seed": 129
+  }
+ ]
+}
