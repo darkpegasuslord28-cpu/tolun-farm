@@ -1,0 +1,43 @@
+{
+ "name": "alucard-v2-1",
+ "model": "Lykon/dreamshaper-8",
+ "license": "CreativeML OpenRAIL-M (model); outputs ours",
+ "shots": [
+  {
+   "id": "h1_barren_demons_v0",
+   "prompt": "a barren ash plain at night, dozens of dark demon silhouettes with glowing red eyes emerging from the fog in the distance, cold moonlight",
+   "seed": 1000,
+   "sec": 123.1
+  },
+  {
+   "id": "h1_barren_demons_v1",
+   "prompt": "a barren ash plain at night, dozens of dark demon silhouettes with glowing red eyes emerging from the fog in the distance, cold moonlight",
+   "seed": 1007,
+   "sec": 118.4
+  },
+  {
+   "id": "h1_barren_demons_v2",
+   "prompt": "a barren ash plain at night, dozens of dark demon silhouettes with glowing red eyes emerging from the fog in the distance, cold moonlight",
+   "seed": 1014,
+   "sec": 116.3
+  },
+  {
+   "id": "c1_father_kneel_v0",
+   "prompt": "an armored knight kneeling at a cottage doorway to speak with a small boy, his gauntleted hand on the boy's shoulder, rain, warm lantern light, tender farewell",
+   "seed": 1031,
+   "sec": 115.7
+  },
+  {
+   "id": "c1_father_kneel_v1",
+   "prompt": "an armored knight kneeling at a cottage doorway to speak with a small boy, his gauntleted hand on the boy's shoulder, rain, warm lantern light, tender farewell",
+   "seed": 1038,
+   "sec": 115.4
+  },
+  {
+   "id": "c1_father_kneel_v2",
+   "prompt": "an armored knight kneeling at a cottage doorway to speak with a small boy, his gauntleted hand on the boy's shoulder, rain, warm lantern light, tender farewell",
+   "seed": 1045,
+   "sec": 114.4
+  }
+ ]
+}
