@@ -1,0 +1,41 @@
+{
+ "name": "alucard-lore-2",
+ "style": "",
+ "negative": "people, person, face, portrait, character, text, watermark, logo, signature, modern buildings, cars, guns, blurry, lowres, deformed, nsfw",
+ "width": 1024,
+ "height": 576,
+ "steps": 6,
+ "cfg": 1.5,
+ "shots": [
+  {
+   "id": "a07_regiment_camp",
+   "prompt": "a military camp of canvas tents and campfires at dusk in a valley, tiny soldiers by the fires, seen from a hill, dark fantasy war concept art, epic scale, tiny distant human silhouettes seen from far away, firelight and smoke, cinematic wide shot, painterly, highly detailed, atmospheric, emotional",
+   "seed": 106
+  },
+  {
+   "id": "a08_two_tents_fire",
+   "prompt": "two knight's helmets resting side by side on a log beside a small campfire at night, swords leaning nearby, sparks, fantasy concept art, intimate candlelit interior, warm firelight, deep shadows, cinematic still life, painterly, highly detailed, no people",
+   "seed": 107
+  },
+  {
+   "id": "a09_storm_battlefield",
+   "prompt": "a huge battlefield under a black storm sky with lightning, two armies clashing far below, tiny figures, fire and smoke, dark fantasy war concept art, epic scale, tiny distant human silhouettes seen from far away, firelight and smoke, cinematic wide shot, painterly, highly detailed, atmospheric, emotional",
+   "seed": 108
+  },
+  {
+   "id": "a10_war_far_red",
+   "prompt": "a narrow valley glowing red with fire, a small group of tiny knights surrounded by a dark swarm of shadow creatures, seen from far above, dark gothic concept art, cursed barren wasteland, crimson and black palette, embers, ash, smoke, ominous, cinematic matte painting, painterly, highly detailed, no people",
+   "seed": 109
+  },
+  {
+   "id": "a11_fallen_shields",
+   "prompt": "many dented shields and broken swords scattered on a muddy battlefield in the rain, no bodies, grey light, crows in the distance, dark fantasy war concept art, epic scale, tiny distant human silhouettes seen from far away, firelight and smoke, cinematic wide shot, painterly, highly detailed, atmospheric, emotional",
+   "seed": 110
+  },
+  {
+   "id": "a12_empty_battlefield_dawn",
+   "prompt": "an empty silent battlefield at dawn, mist, a single riderless horse in the distance, pale gold light, dark fantasy war concept art, epic scale, tiny distant human silhouettes seen from far away, firelight and smoke, cinematic wide shot, painterly, highly detailed, atmospheric, emotional",
+   "seed": 111
+  }
+ ]
+}
