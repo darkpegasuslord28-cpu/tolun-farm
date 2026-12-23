@@ -1,0 +1,67 @@
+{
+ "name": "alucard-smith-fb4",
+ "model": "Lykon/dreamshaper-8",
+ "license": "CreativeML OpenRAIL-M (model); outputs ours",
+ "shots": [
+  {
+   "id": "f3_v0",
+   "prompt": "a knight in battered armor dragging a wounded young soldier by the arm out of thick mud, rain, burning battlefield behind them, heroic, two people",
+   "seed": 811,
+   "sec": 103.8
+  },
+  {
+   "id": "f3_v1",
+   "prompt": "a knight in battered armor dragging a wounded young soldier by the arm out of thick mud, rain, burning battlefield behind them, heroic, two people",
+   "seed": 848,
+   "sec": 103.1
+  },
+  {
+   "id": "f3_v2",
+   "prompt": "a knight in battered armor dragging a wounded young soldier by the arm out of thick mud, rain, burning battlefield behind them, heroic, two people",
+   "seed": 885,
+   "sec": 103.5
+  },
+  {
+   "id": "f5_v0",
+   "prompt": "three arrogant noble commanders in ornate gold armor with short beards around a war table covered in maps, one pointing at the map, wine goblets, candlelight, smug",
+   "seed": 922,
+   "sec": 103.5
+  },
+  {
+   "id": "f5_v1",
+   "prompt": "three arrogant noble commanders in ornate gold armor with short beards around a war table covered in maps, one pointing at the map, wine goblets, candlelight, smug",
+   "seed": 959,
+   "sec": 103.7
+  },
+  {
+   "id": "f6_v0",
+   "prompt": "an ornate silver longsword with a glowing blue gem in the hilt lying across an old wooden table, an iron gauntlet beside it, warm forge glow behind, close-up still life",
+   "seed": 996,
+   "sec": 103.6
+  },
+  {
+   "id": "f6_v1",
+   "prompt": "an ornate silver longsword with a glowing blue gem in the hilt lying across an old wooden table, an iron gauntlet beside it, warm forge glow behind, close-up still life",
+   "seed": 1033,
+   "sec": 103.3
+  },
+  {
+   "id": "f6_v2",
+   "prompt": "an ornate silver longsword with a glowing blue gem in the hilt lying across an old wooden table, an iron gauntlet beside it, warm forge glow behind, close-up still life",
+   "seed": 1070,
+   "sec": 102.6
+  },
+  {
+   "id": "f2_v0",
+   "prompt": "a single young knight on horseback riding away into rain and smoke, turning his head back toward the burning battlefield, grief, alone",
+   "seed": 1107,
+   "sec": 103.1
+  },
+  {
+   "id": "f2_v1",
+   "prompt": "a single young knight on horseback riding away into rain and smoke, turning his head back toward the burning battlefield, grief, alone",
+   "seed": 1144,
+   "sec": 103.3
+  }
+ ]
+}
