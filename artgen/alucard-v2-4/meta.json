@@ -1,0 +1,43 @@
+{
+ "name": "alucard-v2-4",
+ "model": "Lykon/dreamshaper-8",
+ "license": "CreativeML OpenRAIL-M (model); outputs ours",
+ "shots": [
+  {
+   "id": "m2_fire_stories_v0",
+   "prompt": "a huge armored knight and a teenage boy sitting side by side by a campfire at night, seen from behind, sparks rising into the dark",
+   "seed": 1186,
+   "sec": 126.3
+  },
+  {
+   "id": "m2_fire_stories_v1",
+   "prompt": "a huge armored knight and a teenage boy sitting side by side by a campfire at night, seen from behind, sparks rising into the dark",
+   "seed": 1193,
+   "sec": 123.3
+  },
+  {
+   "id": "m2_fire_stories_v2",
+   "prompt": "a huge armored knight and a teenage boy sitting side by side by a campfire at night, seen from behind, sparks rising into the dark",
+   "seed": 1200,
+   "sec": 124.9
+  },
+  {
+   "id": "x1_tigreal_window_v0",
+   "prompt": "a huge armored knight standing alone by a tall gothic window in a dark stone hall, seen from behind, rain on the glass, head lowered in shame",
+   "seed": 1217,
+   "sec": 124.1
+  },
+  {
+   "id": "x1_tigreal_window_v1",
+   "prompt": "a huge armored knight standing alone by a tall gothic window in a dark stone hall, seen from behind, rain on the glass, head lowered in shame",
+   "seed": 1224,
+   "sec": 124.7
+  },
+  {
+   "id": "x1_tigreal_window_v2",
+   "prompt": "a huge armored knight standing alone by a tall gothic window in a dark stone hall, seen from behind, rain on the glass, head lowered in shame",
+   "seed": 1231,
+   "sec": 124.3
+  }
+ ]
+}
