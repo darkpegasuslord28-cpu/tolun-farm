@@ -1,0 +1,41 @@
+{
+ "name": "alucard-v2-3",
+ "style": "dark fantasy oil painting, emotional, cinematic lighting, painterly, highly detailed, dramatic, atmospheric",
+ "negative": "text, watermark, logo, signature, modern clothing, guns, cars, blurry, lowres, deformed hands, extra limbs, extra fingers, nsfw, cartoon, anime",
+ "width": 1024,
+ "height": 576,
+ "steps": 6,
+ "cfg": 1.5,
+ "shots": [
+  {
+   "id": "c5_villagers_whisper_v0",
+   "prompt": "villagers in a medieval street staring and whispering at a small boy walking alone in the rain, cold faces, gloomy",
+   "seed": 1124
+  },
+  {
+   "id": "c5_villagers_whisper_v1",
+   "prompt": "villagers in a medieval street staring and whispering at a small boy walking alone in the rain, cold faces, gloomy",
+   "seed": 1131
+  },
+  {
+   "id": "c5_villagers_whisper_v2",
+   "prompt": "villagers in a medieval street staring and whispering at a small boy walking alone in the rain, cold faces, gloomy",
+   "seed": 1138
+  },
+  {
+   "id": "m1_tigreal_back_v0",
+   "prompt": "a huge broad-shouldered armored knight commander seen from behind standing in a monastery training yard at dusk, watching a boy practicing with a wooden sword",
+   "seed": 1155
+  },
+  {
+   "id": "m1_tigreal_back_v1",
+   "prompt": "a huge broad-shouldered armored knight commander seen from behind standing in a monastery training yard at dusk, watching a boy practicing with a wooden sword",
+   "seed": 1162
+  },
+  {
+   "id": "m1_tigreal_back_v2",
+   "prompt": "a huge broad-shouldered armored knight commander seen from behind standing in a monastery training yard at dusk, watching a boy practicing with a wooden sword",
+   "seed": 1169
+  }
+ ]
+}
