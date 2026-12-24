@@ -1,0 +1,20 @@
+{
+ "name": "tolun-turku-gesi-brutal-c85s42",
+ "lang": "tr",
+ "tracks": [
+  {
+   "id": "gesi_brutal_c85s42",
+   "title": "Gesi Bağları brutal",
+   "caption": "A crushing slow groove metal and melodic death metal duet with heavily distorted down-tuned guitars, pounding double bass drums and a dark sensual atmosphere. A sultry low female lead vocal sings the first verse, then an aggressive male vocalist answers with harsh guttural false-cord death growls, deep, raspy and distorted. In the chorus the woman belts high while the man screams. Dramatic, powerful, modern metal production with a Turkish folk melody.",
+   "bpm": 80,
+   "keyscale": "A minor",
+   "lyrics": "[Intro - Heavy Guitar Riff]\n\n[Verse 1 - Sultry Female Vocal]\nGesi bağlarında dolanıyorum\nYitirdim yârimi aman aranıyorum\n\n[Verse 2 - Male Death Growl]\nBir çift selamına güveniyorum\nGel otur yanıma hallerimi söyleyim\n\n[Chorus - Female Belting, Male Screaming]\nHalimden bilmiyor ben o yâri neyleyim\n\n[Outro - Heavy Guitar Riff]",
+   "duration": 42.1,
+   "steps": 14,
+   "lang": "tr",
+   "seed": 42,
+   "src": "requests/guides/gesi-metal2.ogg",
+   "cover": 0.85
+  }
+ ]
+}
