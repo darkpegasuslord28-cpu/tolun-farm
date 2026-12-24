@@ -1,0 +1,31 @@
+{
+ "name": "alucard-book-14",
+ "model": "Lykon/dreamshaper-8",
+ "license": "CreativeML OpenRAIL-M (model); outputs ours",
+ "shots": [
+  {
+   "id": "promise_v2",
+   "prompt": "a small boy in a hooded brown cloak kneeling by a candle at a window at night, holding a wooden sword to his chest, making a vow, face hidden, storybook illustration, ink and watercolor, muted earthy palette with deep blues and warm ochre, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, detailed",
+   "seed": 4045,
+   "sec": 162.3
+  },
+  {
+   "id": "hunt_v0",
+   "prompt": "a young swordsman in a hooded dark-blue cloak fighting shadow demons under a full moon, his sword flashing with light, face hidden, dynamic, storybook illustration, ink and watercolor, muted earthy palette with deep blues and warm ochre, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, detailed",
+   "seed": 4062,
+   "sec": 164.6
+  },
+  {
+   "id": "hunt_v1",
+   "prompt": "a young swordsman in a hooded dark-blue cloak fighting shadow demons under a full moon, his sword flashing with light, face hidden, dynamic, storybook illustration, ink and watercolor, muted earthy palette with deep blues and warm ochre, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, detailed",
+   "seed": 4069,
+   "sec": 165.4
+  },
+  {
+   "id": "hunt_v2",
+   "prompt": "a young swordsman in a hooded dark-blue cloak fighting shadow demons under a full moon, his sword flashing with light, face hidden, dynamic, storybook illustration, ink and watercolor, muted earthy palette with deep blues and warm ochre, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, detailed",
+   "seed": 4076,
+   "sec": 157.5
+  }
+ ]
+}
