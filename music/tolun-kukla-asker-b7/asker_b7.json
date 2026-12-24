@@ -1,0 +1,15 @@
+{
+ "id": "asker_b7",
+ "title": "Asker Mektubu",
+ "caption": "cinematic Turkish ballad, female vocal trio in close harmony answered by warm male baritone, piano, oud, cello, soft choir pads, bittersweet, nostalgic, clear diction",
+ "bpm": 84,
+ "keyscale": "A minor",
+ "lyrics": "[Chorus - female trio, close three-part harmony, bright, sung immediately]\nYastığımın altında katlanmış bir mektup\nkokusu sıla, satırları buğu buğu\n\n[Chorus - male vocal, warm baritone, solo]\nAğlama anam, dönerim bahar bitmeden\ntezkere cebimde, gönlüm yolunda\n\n[Outro - all voices together, harmonies]",
+ "duration": 52,
+ "steps": 14,
+ "lang": "tr",
+ "seed": 7,
+ "gen_seconds": 182,
+ "model": "ACE-Step 1.5 turbo (MIT)",
+ "credit": "Music generated with ACE-Step 1.5 (MIT License)"
+}
