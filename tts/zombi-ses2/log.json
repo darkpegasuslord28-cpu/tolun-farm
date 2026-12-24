@@ -1,0 +1,240 @@
+[
+ {
+  "id": "marti_sel1",
+  "voice": "marti",
+  "ok": true,
+  "sec": 28.4,
+  "dur": 3.4
+ },
+ {
+  "id": "marti_sel2",
+  "voice": "marti",
+  "ok": true,
+  "sec": 18.6,
+  "dur": 3.04
+ },
+ {
+  "id": "marti_c_kibir",
+  "voice": "marti",
+  "ok": true,
+  "sec": 19.2,
+  "dur": 3.36
+ },
+ {
+  "id": "marti_c_mizah",
+  "voice": "marti",
+  "ok": true,
+  "sec": 18.0,
+  "dur": 2.88
+ },
+ {
+  "id": "marti_c_tehdit",
+  "voice": "marti",
+  "ok": true,
+  "sec": 23.5,
+  "dur": 4.56
+ },
+ {
+  "id": "marti_c_baris",
+  "voice": "marti",
+  "ok": true,
+  "sec": 19.2,
+  "dur": 3.2
+ },
+ {
+  "id": "marti_vur",
+  "voice": "marti",
+  "ok": true,
+  "sec": 19.2,
+  "dur": 3.28
+ },
+ {
+  "id": "marti_ol",
+  "voice": "marti",
+  "ok": true,
+  "sec": 14.8,
+  "dur": 1.96
+ },
+ {
+  "id": "marti_kaz",
+  "voice": "marti",
+  "ok": true,
+  "sec": 18.4,
+  "dur": 3.28
+ },
+ {
+  "id": "marti_dost",
+  "voice": "marti",
+  "ok": true,
+  "sec": 18.7,
+  "dur": 3.36
+ },
+ {
+  "id": "marti_isgal",
+  "voice": "marti",
+  "ok": true,
+  "sec": 17.5,
+  "dur": 2.92
+ },
+ {
+  "id": "marti_baskin",
+  "voice": "marti",
+  "ok": true,
+  "sec": 22.9,
+  "dur": 4.4
+ },
+ {
+  "id": "yumruk_sel1",
+  "voice": "yumruk",
+  "ok": true,
+  "sec": 17.1,
+  "dur": 2.84
+ },
+ {
+  "id": "yumruk_sel2",
+  "voice": "yumruk",
+  "ok": true,
+  "sec": 23.1,
+  "dur": 4.56
+ },
+ {
+  "id": "yumruk_c_kibir",
+  "voice": "yumruk",
+  "ok": true,
+  "sec": 24.7,
+  "dur": 5.0
+ },
+ {
+  "id": "yumruk_c_mizah",
+  "voice": "yumruk",
+  "ok": true,
+  "sec": 22.7,
+  "dur": 4.36
+ },
+ {
+  "id": "yumruk_c_tehdit",
+  "voice": "yumruk",
+  "ok": true,
+  "sec": 20.3,
+  "dur": 3.72
+ },
+ {
+  "id": "yumruk_c_baris",
+  "voice": "yumruk",
+  "ok": true,
+  "sec": 21.3,
+  "dur": 4.04
+ },
+ {
+  "id": "yumruk_vur",
+  "voice": "yumruk",
+  "ok": true,
+  "sec": 15.5,
+  "dur": 2.32
+ },
+ {
+  "id": "yumruk_ol",
+  "voice": "yumruk",
+  "ok": true,
+  "sec": 16.9,
+  "dur": 2.68
+ },
+ {
+  "id": "yumruk_kaz",
+  "voice": "yumruk",
+  "ok": true,
+  "sec": 15.1,
+  "dur": 2.2
+ },
+ {
+  "id": "yumruk_dost",
+  "voice": "yumruk",
+  "ok": true,
+  "sec": 23.7,
+  "dur": 4.56
+ },
+ {
+  "id": "yumruk_isgal",
+  "voice": "yumruk",
+  "ok": true,
+  "sec": 22.3,
+  "dur": 4.28
+ },
+ {
+  "id": "yumruk_baskin",
+  "voice": "yumruk",
+  "ok": true,
+  "sec": 13.8,
+  "dur": 1.88
+ },
+ {
+  "id": "selma_selam",
+  "voice": "selma",
+  "ok": true,
+  "sec": 16.3,
+  "dur": 2.56
+ },
+ {
+  "id": "arif_selam",
+  "voice": "arif",
+  "ok": true,
+  "sec": 18.9,
+  "dur": 3.36
+ },
+ {
+  "id": "arif_iyi",
+  "voice": "arif",
+  "ok": true,
+  "sec": 29.5,
+  "dur": 6.4
+ },
+ {
+  "id": "arif_kotu",
+  "voice": "arif",
+  "ok": true,
+  "sec": 20.4,
+  "dur": 3.64
+ },
+ {
+  "id": "ben_kibir",
+  "voice": "ben",
+  "ok": true,
+  "sec": 21.2,
+  "dur": 3.84
+ },
+ {
+  "id": "ben_mizah",
+  "voice": "ben",
+  "ok": true,
+  "sec": 19.1,
+  "dur": 3.2
+ },
+ {
+  "id": "ben_tehdit",
+  "voice": "ben",
+  "ok": true,
+  "sec": 16.4,
+  "dur": 2.48
+ },
+ {
+  "id": "ben_baris",
+  "voice": "ben",
+  "ok": true,
+  "sec": 18.9,
+  "dur": 3.2
+ },
+ {
+  "id": "ben_yardim",
+  "voice": "ben",
+  "ok": true,
+  "sec": 15.1,
+  "dur": 2.16
+ },
+ {
+  "id": "ben_gel",
+  "voice": "ben",
+  "ok": true,
+  "sec": 13.3,
+  "dur": 1.64
+ }
+]
