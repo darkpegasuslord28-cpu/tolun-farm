@@ -1,0 +1,18 @@
+{
+ "name": "tolun-kukla-soba-d42",
+ "lang": "tr",
+ "tracks": [
+  {
+   "id": "soba_d42",
+   "title": "Sobanın Başında",
+   "caption": "nostalgic Turkish ballad with contrasting voices, low smoky contralto female, bright children choir and gentle male falsetto, music box, clarinet, warm strings, magical, clear diction",
+   "bpm": 80,
+   "keyscale": "A minor",
+   "lyrics": "[Chorus - female vocal, low smoky contralto, sung immediately]\nSobanın başında kaldı çocukluğum\nmandalina kokan o küçük odam\n\n[Chorus - children choir, bright high voices, then male falsetto]\nElektrik kesilse yine o gece\nannem masal anlatsa, büyümesem ben\n\n[Outro - choir humming, soft]",
+   "duration": 52,
+   "steps": 14,
+   "lang": "tr",
+   "seed": 42
+  }
+ ]
+}
