@@ -1,0 +1,192 @@
+{
+ "name": "korku1",
+ "lang": "tr",
+ "voices": {
+  "ner": {
+   "ref": "piper:en_GB-jenny_dioco-medium",
+   "pitch": -3.5,
+   "exag": 0.42,
+   "cfg": 0.28
+  },
+  "ann": {
+   "ref": "piper:en_US-amy-medium",
+   "pitch": -2.5,
+   "exag": 0.4,
+   "cfg": 0.3
+  },
+  "kir": {
+   "ref": "piper:en_GB-alan-medium",
+   "pitch": -4.5,
+   "exag": 0.3,
+   "cfg": 0.25
+  },
+  "coc": {
+   "ref": "piper:en_GB-jenny_dioco-medium",
+   "pitch": 4.5,
+   "exag": 0.5,
+   "cfg": 0.35
+  }
+ },
+ "lines": [
+  {
+   "id": "ann_ac",
+   "voice": "ann",
+   "text": "Çocuklar... Sandığı aldıysanız hemen çıkın oradan. Merdivenin ışığına güvenmeyin. Işık sönerse birbirinizin elini tutun. Ne duyarsanız duyun... bırakmayın."
+  },
+  {
+   "id": "ann_k5",
+   "voice": "ann",
+   "text": "Yıl bin dokuz yüz seksen yedi, kış. Ben on yaşındaydım, Nermin yedi. Elektrikler her gece kesilirdi."
+  },
+  {
+   "id": "ann_k4",
+   "voice": "ann",
+   "text": "O gece merdivende ışık söndü. Nermin'in eli elimdeydi. Arkamızdan biri iniyordu. Ayak sesi vardı... nefesi yoktu."
+  },
+  {
+   "id": "ann_k3",
+   "voice": "ann",
+   "text": "Bu apartmanda on iki daire var. On üçüncü kapıyı görürseniz çalmayın. Orada Kiracı oturur. Kirasını parayla ödemez."
+  },
+  {
+   "id": "ann_k2",
+   "voice": "ann",
+   "text": "Korktum. Elini bıraktım. Ben koştum... Nermin kaldı. Yıllarca kimseye söylemedim."
+  },
+  {
+   "id": "ann_k1",
+   "voice": "ann",
+   "text": "Diafondan konuşan artık Nermin değil. Ama içinde bir yerde hâlâ o var. Benim yapamadığımı siz yapın. Bırakmayın."
+  },
+  {
+   "id": "ner_1",
+   "voice": "ner",
+   "text": "Alo? Kim var orada? Siz Müzeyyen'in torunları mısınız? Ben iki numaradan Nermin teyzeniz."
+  },
+  {
+   "id": "ner_2",
+   "voice": "ner",
+   "text": "Merdiven bu gece inmiyor yavrum. Katta yanlış bir şey var. Biriniz görür, biriniz görmez. Görmeyen dokunsun."
+  },
+  {
+   "id": "ner_3",
+   "voice": "ner",
+   "text": "Işık sönerse kıpırdamayın. O, adım sesini duyar."
+  },
+  {
+   "id": "ner_k4",
+   "voice": "ner",
+   "text": "Dördüncü kat... Buradakiler hâlâ kapıya bakar. Kapı çalarsa açmayın yavrum."
+  },
+  {
+   "id": "ner_k3",
+   "voice": "ner",
+   "text": "Üçüncü katta bir kapı açık kalmış. Kapatmayı unutmuşlar. Yıllardır."
+  },
+  {
+   "id": "ner_k2",
+   "voice": "ner",
+   "text": "Siz kaç kişi iniyorsunuz? Ben üç kişi sayıyorum."
+  },
+  {
+   "id": "ner_k1",
+   "voice": "ner",
+   "text": "Birinizin gözünü aldım. Merak etmeyin, geri veririm. Belki."
+  },
+  {
+   "id": "ner_k0",
+   "voice": "ner",
+   "text": "Kapıyı açarım. Ama bu apartman karşılıksız bir şey vermez. Biriniz kalsın."
+  },
+  {
+   "id": "ner_y1",
+   "voice": "ner",
+   "text": "Yok yavrum. O hep oradaydı."
+  },
+  {
+   "id": "ner_y2",
+   "voice": "ner",
+   "text": "Ona dokunma. Uyandırdın işte."
+  },
+  {
+   "id": "ner_y3",
+   "voice": "ner",
+   "text": "Kardeşin sana doğruyu söylüyor mu?"
+  },
+  {
+   "id": "ner_d1",
+   "voice": "ner",
+   "text": "Aferin. Bir kat daha."
+  },
+  {
+   "id": "ner_d2",
+   "voice": "ner",
+   "text": "Elin soğudu, değil mi?"
+  },
+  {
+   "id": "ner_d3",
+   "voice": "ner",
+   "text": "Ben sizin yaşınızdayken... Neyse. İnin."
+  },
+  {
+   "id": "kir_1",
+   "voice": "kir",
+   "text": "Elini bırak."
+  },
+  {
+   "id": "kir_2",
+   "voice": "kir",
+   "text": "Arkandaki kardeşin değil."
+  },
+  {
+   "id": "kir_3",
+   "voice": "kir",
+   "text": "Geldim."
+  },
+  {
+   "id": "kir_4",
+   "voice": "kir",
+   "text": "Kardeşin seni bıraktı."
+  },
+  {
+   "id": "kir_5",
+   "voice": "kir",
+   "text": "Kirayı almaya geldim."
+  },
+  {
+   "id": "kir_6",
+   "voice": "kir",
+   "text": "Kapıyı aç. Benim, kardeşin."
+  },
+  {
+   "id": "coc_1",
+   "voice": "coc",
+   "text": "Abla, ışık söndü."
+  },
+  {
+   "id": "coc_2",
+   "voice": "coc",
+   "text": "Elimi bırakma."
+  },
+  {
+   "id": "coc_3",
+   "voice": "coc",
+   "text": "Saklambaç oynayalım mı?"
+  },
+  {
+   "id": "coc_4",
+   "voice": "coc",
+   "text": "Önüm, arkam, sağım, solum... sobe."
+  },
+  {
+   "id": "coc_5",
+   "voice": "coc",
+   "text": "Abla... sen misin?"
+  },
+  {
+   "id": "coc_6",
+   "voice": "coc",
+   "text": "Elin sıcakmış."
+  }
+ ]
+}
