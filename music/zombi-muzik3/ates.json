@@ -1,0 +1,13 @@
+{
+ "id": "ates",
+ "title": "ates",
+ "caption": "quiet campfire refuge at night, gentle baglama and warm soft cello, hope after horror, melancholic, calm, instrumental, no vocals, loopable",
+ "duration": 90,
+ "bpm": 64,
+ "keyscale": "E minor",
+ "seed": 906,
+ "steps": 8,
+ "gen_seconds": 359,
+ "model": "ACE-Step 1.5 turbo (MIT)",
+ "credit": "Music generated with ACE-Step 1.5 (MIT License)"
+}

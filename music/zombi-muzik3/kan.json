@@ -1,0 +1,13 @@
+{
+ "id": "kan",
+ "title": "kan",
+ "caption": "blood moon horde attack, massive taiko and davul drums, screeching strings, ominous choir, industrial metal hits, panic, epic horror, instrumental, no vocals, loopable",
+ "duration": 80,
+ "bpm": 120,
+ "keyscale": "C minor",
+ "seed": 905,
+ "steps": 8,
+ "gen_seconds": 322,
+ "model": "ACE-Step 1.5 turbo (MIT)",
+ "credit": "Music generated with ACE-Step 1.5 (MIT License)"
+}
