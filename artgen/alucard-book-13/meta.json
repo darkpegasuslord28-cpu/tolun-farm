@@ -1,0 +1,37 @@
+{
+ "name": "alucard-book-13",
+ "model": "Lykon/dreamshaper-8",
+ "license": "CreativeML OpenRAIL-M (model); outputs ours",
+ "shots": [
+  {
+   "id": "prologue_v0",
+   "prompt": "a vast fantasy land at dawn: a kingdom of white castles and golden fields on the left, and on the right a dark chasm of the abyss glowing with demon fires, epic panorama, storybook illustration, ink and watercolor, muted earthy palette with deep blues and warm ochre, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, detailed",
+   "seed": 4000,
+   "sec": 150.9
+  },
+  {
+   "id": "prologue_v1",
+   "prompt": "a vast fantasy land at dawn: a kingdom of white castles and golden fields on the left, and on the right a dark chasm of the abyss glowing with demon fires, epic panorama, storybook illustration, ink and watercolor, muted earthy palette with deep blues and warm ochre, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, detailed",
+   "seed": 4007,
+   "sec": 149.1
+  },
+  {
+   "id": "prologue_v2",
+   "prompt": "a vast fantasy land at dawn: a kingdom of white castles and golden fields on the left, and on the right a dark chasm of the abyss glowing with demon fires, epic panorama, storybook illustration, ink and watercolor, muted earthy palette with deep blues and warm ochre, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, detailed",
+   "seed": 4014,
+   "sec": 151.1
+  },
+  {
+   "id": "promise_v0",
+   "prompt": "a small boy in a hooded brown cloak kneeling by a candle at a window at night, holding a wooden sword to his chest, making a vow, face hidden, storybook illustration, ink and watercolor, muted earthy palette with deep blues and warm ochre, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, detailed",
+   "seed": 4031,
+   "sec": 151.8
+  },
+  {
+   "id": "promise_v1",
+   "prompt": "a small boy in a hooded brown cloak kneeling by a candle at a window at night, holding a wooden sword to his chest, making a vow, face hidden, storybook illustration, ink and watercolor, muted earthy palette with deep blues and warm ochre, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, detailed",
+   "seed": 4038,
+   "sec": 152.1
+  }
+ ]
+}
