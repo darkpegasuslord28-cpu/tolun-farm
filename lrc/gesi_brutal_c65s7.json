@@ -1,141 +1,146 @@
 {
  "words": [
   [
-   "ah",
-   4.56,
-   5.96
+   "gesi",
+   4.64,
+   6.04
+  ],
+  [
+   "bağlarında",
+   6.04,
+   6.04
   ],
   [
    "dolanıyorum",
-   5.96,
-   7.36
+   6.04,
+   7.1
   ],
   [
    "yitirdim",
-   7.36,
+   7.1,
    9.12
   ],
   [
    "yrimi",
    9.12,
-   10.52
+   10.62
   ],
   [
    "aman",
-   10.52,
-   11.64
+   10.62,
+   11.62
   ],
   [
    "aranıyorum",
-   11.64,
-   14.72
+   11.62,
+   14.26
   ],
   [
    "bir",
-   15.72,
-   16.7
+   15.26,
+   16.74
   ],
   [
    "çift",
-   16.7,
-   16.9
+   16.74,
+   16.92
   ],
   [
    "selamına",
-   16.9,
-   19.64
+   16.92,
+   19.58
   ],
   [
    "güveniyorum",
-   19.64,
-   20.74
+   19.58,
+   20.56
   ],
   [
    "gel",
-   20.74,
+   20.56,
    21.84
   ],
   [
    "otur",
    21.84,
-   22.38
+   22.36
   ],
   [
    "yanıma",
-   22.38,
-   24.0
+   22.36,
+   23.72
   ],
   [
    "hallerimi",
-   24.0,
-   25.42
+   23.72,
+   25.46
   ],
   [
    "söyleyim",
-   25.42,
-   27.62
+   25.46,
+   27.52
   ],
   [
    "halimden",
-   30.74,
-   32.14
+   30.2,
+   31.6
   ],
   [
    "bilmiyor",
-   32.14,
-   33.06
+   31.6,
+   33.0
   ],
   [
    "ben",
-   33.06,
-   33.92
+   33.0,
+   33.88
   ],
   [
    "o",
-   33.92,
-   34.12
+   33.88,
+   34.14
   ],
   [
    "yri",
-   34.12,
-   35.44
+   34.14,
+   35.42
   ],
   [
    "neyleyim",
-   35.44,
-   36.96
+   35.42,
+   36.6
   ]
  ],
  "lines": [
   {
    "line": "Gesi bağlarında dolanıyorum",
-   "start": 9.12,
-   "end": 14.72,
-   "score": 0.54
+   "start": 4.64,
+   "end": 7.1,
+   "score": 1.0
   },
   {
    "line": "Yitirdim yârimi aman aranıyorum",
-   "start": 15.72,
-   "end": 20.74,
-   "score": 0.44
+   "start": 7.1,
+   "end": 14.26,
+   "score": 1.0
   },
   {
    "line": "Bir çift selamına güveniyorum",
-   "start": 24.0,
-   "end": 33.06,
-   "score": 0.4
+   "start": 15.26,
+   "end": 20.56,
+   "score": 1.0
   },
   {
    "line": "Gel otur yanıma hallerimi söyleyim",
-   "start": 33.06,
-   "end": 36.96,
-   "score": 0.54
+   "start": 20.56,
+   "end": 27.52,
+   "score": 1.0
   },
   {
    "line": "Halimden bilmiyor ben o yâri neyleyim",
-   "start": null,
-   "end": null,
-   "score": 0
+   "start": 30.2,
+   "end": 36.6,
+   "score": 1.0
   }
  ]
 }
