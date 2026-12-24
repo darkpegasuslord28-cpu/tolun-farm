@@ -1,0 +1,42 @@
+<!doctype html><html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover"><title>Elini Bırakma</title>
+<meta name="theme-color" content="#000"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta property="og:title" content="Elini Bırakma"><meta property="og:description" content="İki telefon, bir apartman. Işık sönünce birbirinizin elini tutun."><link rel="manifest" href="manifest.json"><link rel="icon" href="simge.png"><link rel="apple-touch-icon" href="simge.png"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="apple-mobile-web-app-title" content="Elini Bırakma"><meta property="og:image" content="https://darkpegasuslord28-cpu.github.io/tolun-farm/elini-birakma/kapak.jpg">
+<style>
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
+html,body{margin:0;height:100%;background:#000;overflow:hidden;position:fixed;inset:0;touch-action:none;font-family:"Avenir Next","Segoe UI",Roboto,sans-serif;color:#d9d2c3}
+#kok{position:absolute;left:0;top:0;transform-origin:0 0;overflow:hidden;background:#000}canvas#c{position:absolute;inset:0;display:block}
+.ek{position:absolute;inset:0;display:none;padding:calc(12px + env(safe-area-inset-top)) max(34px,env(safe-area-inset-left)) 18px max(34px,env(safe-area-inset-right))}.ek.ac{display:flex}
+#menu{align-items:stretch;gap:28px;background:linear-gradient(90deg,rgba(0,0,0,.88) 0,rgba(0,0,0,.55) 46%,rgba(0,0,0,.05) 100%)}
+#menu .sol{width:min(430px,56%);display:flex;flex-direction:column;justify-content:safe center;gap:9px;overflow:auto}.sol>*{flex-shrink:0}
+h1{font-family:Georgia,"Times New Roman",serif;font-weight:400;font-size:clamp(30px,10vmin,58px);line-height:.98;margin:0;color:#efe6d2;text-shadow:0 0 34px rgba(255,120,40,.35)}
+p{margin:0;font-size:15px;line-height:1.42;color:#b9b09c}
+input{width:100%;height:44px;padding:0 14px;font:inherit;font-size:17px;color:#f2ead8;background:rgba(20,17,13,.85);border:1px solid #574a38;border-radius:4px;outline:none;-webkit-user-select:text;user-select:text}input:focus{border-color:#d98a3d}
+.sr{display:flex;gap:9px}.sr>*{flex:1;min-width:0}
+button{font:inherit;font-size:16px;color:#efe6d2;background:rgba(38,31,23,.9);border:1px solid #6a573e;border-radius:4px;min-height:44px;padding:0 14px}button.ana{background:#b4561c;border-color:#e08a4a;color:#fff}button:active{filter:brightness(1.35)}
+#kod{letter-spacing:.3em;text-transform:uppercase;text-align:center}
+#lobi,#ayar,#bitis,#hata{flex-direction:column;align-items:center;justify-content:center;gap:12px;text-align:center;background:rgba(0,0,0,.82)}
+#lobi .k{font-family:Georgia,serif;font-size:clamp(46px,17vmin,96px);letter-spacing:.16em;color:#ffb36b;line-height:1;margin-right:-.16em}
+#lobi .d,#ayar .d{display:flex;gap:10px;flex-wrap:wrap;justify-content:center}
+.kural{max-width:560px;text-align:left;display:grid;gap:7px;font-size:15px;line-height:1.35;color:#d2c8b3}.kural b{color:#ffb36b;font-weight:600}
+#kars{display:flex;gap:8px}#kars button{flex:1;padding:4px;min-height:40px;font-size:14px}#kars button.se{border-color:#ffb36b;background:#4a3420}
+#hud{position:absolute;inset:0;display:none}#hud.ac{display:block}
+#gorev{position:absolute;left:max(20px,env(safe-area-inset-left));top:14px;max-width:44%;font-size:14px;line-height:1.35;color:#cfc6b2;text-shadow:0 1px 4px #000,0 0 10px #000}
+#gorev b{display:block;font-family:Georgia,serif;font-weight:400;font-size:19px;color:#efe6d2}
+#alt{position:absolute;left:16%;right:max(250px,34%);bottom:20px;text-align:center;font-size:17px;line-height:1.35;color:#f3ecdc;text-shadow:0 1px 3px #000,0 0 14px #000,0 0 3px #000;opacity:0;transition:opacity .35s}
+#alt i{font-style:normal;color:#ffb36b}#orta{position:absolute;left:14%;right:22%;top:26%;text-align:center;font-family:Georgia,serif;font-size:clamp(20px,6.4vmin,34px);color:#efe6d2;text-shadow:0 0 18px #000,0 0 4px #000;opacity:0;transition:opacity .5s}
+#nis{position:absolute;left:50%;top:50%;width:5px;height:5px;margin:-2.5px;border-radius:50%;background:rgba(255,240,215,.55)}
+.bt{position:absolute;border-radius:50%;min-height:0;padding:0;background:rgba(12,10,8,.42);border:1.5px solid rgba(240,225,195,.38);color:#efe6d2;font-size:13px;font-weight:600;display:flex;align-items:center;justify-content:center;text-align:center;line-height:1.1;text-shadow:0 1px 3px #000}
+#bD{width:92px;height:92px;right:calc(22px + env(safe-area-inset-right));bottom:26px;font-size:15px}#bE{width:78px;height:78px;right:calc(128px + env(safe-area-inset-right));bottom:20px}#bF{width:56px;height:56px;right:calc(36px + env(safe-area-inset-right));bottom:134px}#bS{width:56px;height:56px;right:calc(108px + env(safe-area-inset-right));bottom:112px}#bA{width:42px;height:42px;right:calc(16px + env(safe-area-inset-right));top:12px;font-size:20px}
+.bt.on{background:rgba(196,96,30,.62);border-color:#ffb36b}#bD.oz{border-color:#ffb36b;background:rgba(120,58,18,.6)}#bE.ca{animation:ca 1s infinite}@keyframes ca{50%{border-color:#ff8a3a;background:rgba(210,96,24,.65)}}
+#jy{position:absolute;width:116px;height:116px;border-radius:50%;border:1.5px solid rgba(240,225,195,.22);display:none}#jt{position:absolute;width:48px;height:48px;left:33px;top:33px;border-radius:50%;background:rgba(240,225,195,.25)}
+#el{position:absolute;left:50%;bottom:74px;width:200px;height:5px;margin-left:-100px;background:rgba(0,0,0,.6);display:none}#el i{display:block;height:100%;width:0;background:#ffb36b}
+#perde{position:absolute;inset:0;background:#000;opacity:1;transition:opacity 1.2s;pointer-events:none}
+#yz{position:absolute;inset:0;display:none;align-items:center;justify-content:center;flex-direction:column;gap:14px;text-align:center;padding:0 14%;background:#000}#yz p{font-family:Georgia,serif;font-size:clamp(18px,5.4vmin,27px);line-height:1.5;color:#e9dfca}
+small{font-size:13px;color:#91876f;line-height:1.35}
+</style></head><body><div id="kok"><canvas id="c"></canvas>
+<div id="hud"><div id="gorev"></div><div id="nis"></div><div id="orta"></div><div id="alt"></div><div id="el"><i></i></div><div id="jy"><div id="jt"></div></div><button class="bt" id="bA" aria-label="Ayarlar">≡</button><button class="bt" id="bS">EL<br>SALLA</button><button class="bt" id="bF">FENER</button><button class="bt" id="bE">ELİNİ<br>TUT</button><button class="bt" id="bD">DOKUN</button></div>
+<div id="perde"></div>
+<div class="ek" id="menu"><div class="sol"><h1>Elini Bırakma</h1><p>İki kardeş, iki telefon, bir gece. Anneannenizin apartmanından inmeniz gerekiyor.</p><input id="ad" maxlength="12" placeholder="Adın" autocomplete="off"><div id="kars"></div><button class="ana" id="kur">Oda kur</button><div class="sr"><input id="kod" maxlength="4" placeholder="KOD" autocomplete="off" autocapitalize="characters"><button id="kat">Katıl</button></div><small id="dur">Kulaklık tak, ışıkları kapat.</small></div></div>
+<div class="ek" id="lobi"></div>
+<div class="ek" id="ayar"><h1 style="font-size:32px">Ayarlar</h1><div class="d"><button id="aSes">Ses: açık</button><button id="aKal">Görüntü: yüksek</button><button id="aHas">Bakış hızı: orta</button><button id="aTam">Tam ekran</button><button id="aMik">Mikrofon</button></div><button class="ana" id="aDon">Devam et</button></div>
+<div id="yz"></div><div class="ek" id="bitis"></div><div class="ek" id="hata"><p></p></div>
+</div><script src="three.min.js"></script><script src="peerjs.min.js"></script><script src="motor.js"></script><script src="sesler.js"></script><script src="oyun.js"></script></body></html>
