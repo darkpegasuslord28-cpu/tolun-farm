@@ -1,0 +1,66 @@
+{
+ "words": [
+  [
+   "kisip",
+   8.1,
+   9.5
+  ],
+  [
+   "ay",
+   9.5,
+   10.04
+  ],
+  [
+   "kisip",
+   23.66,
+   25.06
+  ],
+  [
+   "ay",
+   25.06,
+   25.78
+  ],
+  [
+   "kisip",
+   45.26,
+   46.66
+  ],
+  [
+   "ay",
+   46.66,
+   46.66
+  ]
+ ],
+ "lines": [
+  {
+   "line": "Gesi bağlarında dolanıyorum",
+   "start": null,
+   "end": null,
+   "score": 0.29
+  },
+  {
+   "line": "Yitirdim yârimi aman aranıyorum",
+   "start": null,
+   "end": null,
+   "score": 0.34
+  },
+  {
+   "line": "Bir çift selamına güveniyorum",
+   "start": null,
+   "end": null,
+   "score": 0.22
+  },
+  {
+   "line": "Gel otur yanıma hallerimi söyleyim",
+   "start": null,
+   "end": null,
+   "score": 0.14
+  },
+  {
+   "line": "Halimden bilmiyor ben o yâri neyleyim",
+   "start": null,
+   "end": null,
+   "score": 0.23
+  }
+ ]
+}
