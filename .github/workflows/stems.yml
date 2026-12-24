@@ -1,0 +1,19 @@
+name: stems
+# music-cache'teki bir şarkıyı vokal + altyapı olarak ayırır (demucs, MIT) → music-cache/stems/<ad>_{vocals,no_vocals}.ogg
+on:
+  workflow_dispatch: { inputs: { audio: { description: "music/<ad>/<track>.ogg (boşlukla çoklu)", required: true } } }
+permissions: { contents: write }
+jobs:
+  sep:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - env: { AUDIO: "${{ inputs.audio }}", R: "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" }
+        run: |
+          sudo apt-get -qq update >/dev/null; sudo apt-get -qq install -y ffmpeg >/dev/null
+          pip install -q --index-url https://download.pytorch.org/whl/cpu "torch==2.5.1" "torchaudio==2.5.1"; pip install -q demucs soundfile "numpy<2.3"
+          mkdir -p /tmp/g /tmp/out && cd /tmp/g && git init -q && git fetch -q --depth 1 "$R" music-cache
+          for a in $AUDIO; do b=$(basename "$a" .ogg); git show "FETCH_HEAD:$a" > /tmp/$b.ogg; ffmpeg -v error -y -i /tmp/$b.ogg -ar 44100 -ac 2 /tmp/$b.wav; python3 -m demucs --two-stems vocals -n htdemucs -o /tmp/sep /tmp/$b.wav
+            for s in vocals no_vocals; do ffmpeg -v error -y -i /tmp/sep/htdemucs/$b/$s.wav -c:a libvorbis -q:a 7 /tmp/out/${b}_$s.ogg; done; done
+          for i in $(seq 1 25); do rm -rf /tmp/c && mkdir /tmp/c && cd /tmp/c && git init -q && git config user.name tolun-farm-bot && git config user.email actions@users.noreply.github.com
+            git fetch -q --depth 1 "$R" music-cache && git checkout -q -b music-cache FETCH_HEAD; mkdir -p stems && cp /tmp/out/* stems/ && git add -A && git commit -qm "stems"; git push -q "$R" music-cache && exit 0; sleep $((RANDOM % 25 + 3)); done; exit 1
