@@ -1,0 +1,147 @@
+{
+ "words": [
+  [
+   "erzurum",
+   11.4,
+   12.8
+  ],
+  [
+   "çarşı",
+   12.8,
+   14.2
+  ],
+  [
+   "pazar",
+   14.2,
+   14.2
+  ],
+  [
+   "neynim",
+   14.2,
+   15.0
+  ],
+  [
+   "aman",
+   15.0,
+   15.56
+  ],
+  [
+   "aman",
+   15.56,
+   16.8
+  ],
+  [
+   "neynim",
+   17.64,
+   18.56
+  ],
+  [
+   "aman",
+   18.56,
+   18.96
+  ],
+  [
+   "aman",
+   18.96,
+   20.58
+  ],
+  [
+   "sarı",
+   25.44,
+   26.84
+  ],
+  [
+   "gelin",
+   26.84,
+   27.66
+  ],
+  [
+   "de",
+   27.66,
+   28.16
+  ],
+  [
+   "bir",
+   28.16,
+   29.06
+  ],
+  [
+   "kız",
+   29.06,
+   29.4
+  ],
+  [
+   "gezer",
+   29.4,
+   31.04
+  ],
+  [
+   "hop",
+   31.04,
+   34.52
+  ],
+  [
+   "ninen",
+   34.52,
+   35.26
+  ],
+  [
+   "ölsün",
+   35.26,
+   36.56
+  ],
+  [
+   "sarı",
+   36.8,
+   37.94
+  ],
+  [
+   "gelin",
+   37.94,
+   38.98
+  ],
+  [
+   "aman",
+   38.98,
+   39.58
+  ]
+ ],
+ "lines": [
+  {
+   "line": "Erzurum çarşı pazar",
+   "start": 11.4,
+   "end": 14.2,
+   "score": 1.0
+  },
+  {
+   "line": "Neynim aman aman, neynim aman aman",
+   "start": 14.2,
+   "end": 20.58,
+   "score": 1.0
+  },
+  {
+   "line": "Neynim aman aman, sarı gelin",
+   "start": 31.04,
+   "end": 38.98,
+   "score": 0.6
+  },
+  {
+   "line": "İçinde bir kız gezer",
+   "start": null,
+   "end": null,
+   "score": 0.08
+  },
+  {
+   "line": "Hop ninen ölsün, sarı gelin aman",
+   "start": null,
+   "end": null,
+   "score": 0.23
+  },
+  {
+   "line": "Sarı gelin aman, sarı gelin aman, suna yârim",
+   "start": null,
+   "end": null,
+   "score": 0.18
+  }
+ ]
+}
