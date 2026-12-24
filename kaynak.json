@@ -1,0 +1,478 @@
+{
+ "tex": {},
+ "model": {},
+ "ses": {
+  "kapi_gicir_0": [
+   "3211",
+   "creaking-door-8"
+  ],
+  "kapi_gicir_1": [
+   "1703",
+   "apartment-door-opening-2"
+  ],
+  "kapi_gicir_2": [
+   "3205",
+   "creaking-door-2"
+  ],
+  "kapi_kapan_0": [
+   "1501",
+   "door-slamming-4"
+  ],
+  "kapi_kapan_1": [
+   "0103",
+   "door-slamming"
+  ],
+  "kapi_kapan_2": [
+   "1524",
+   "car-door-3"
+  ],
+  "kapi_vur_0": [
+   "0320",
+   "knock-on-the-glass-door-2"
+  ],
+  "kapi_vur_1": [
+   "0015",
+   "door"
+  ],
+  "kapi_vur_2": [
+   "0095",
+   "door-knock"
+  ],
+  "kapi_ac_0": [
+   "1703",
+   "apartment-door-opening-2"
+  ],
+  "kapi_ac_1": [
+   "3205",
+   "creaking-door-2"
+  ],
+  "kapi_ac_2": [
+   "1526",
+   "car-door-4"
+  ],
+  "adim_merdiven_0": [
+   "0606",
+   "step-shoe-on-stone-staircase"
+  ],
+  "adim_merdiven_1": [
+   "3212",
+   "step-wooden-staircase-1"
+  ],
+  "adim_merdiven_2": [
+   "0181",
+   "footsteps-barefoot-on-wooden-stairs"
+  ],
+  "adim_0": [
+   "1318",
+   "fast-steps-on-concrete"
+  ],
+  "adim_1": [
+   "0514",
+   "footsteps-shoe-on-concrete"
+  ],
+  "adim_2": [
+   "0165",
+   "man-footsteps-on-the-wooden-floor"
+  ],
+  "topuk_0": [
+   "0166",
+   "heels"
+  ],
+  "topuk_1": [
+   "2627",
+   "heels-2"
+  ],
+  "topuk_2": [
+   "2630",
+   "heels-5"
+  ],
+  "nefes_0": [
+   "1103",
+   "breathless-man"
+  ],
+  "nefes_1": [
+   "2195",
+   "man-breathing"
+  ],
+  "nefes_2": [
+   "1405",
+   "sigh-by-the-mouth"
+  ],
+  "fisilti_0": [
+   "3255",
+   "whisper-1"
+  ],
+  "fisilti_1": [
+   "3256",
+   "whisper-2"
+  ],
+  "asansor_0": [
+   "1711",
+   "elevator-3-floors"
+  ],
+  "asansor_1": [
+   "1712",
+   "elevator-6-floors"
+  ],
+  "zil_0": [
+   "2365",
+   "doorbell-6"
+  ],
+  "zil_1": [
+   "1269",
+   "industrial-doorbell"
+  ],
+  "zil_2": [
+   "3588",
+   "shop-doorbell-chime"
+  ],
+  "diafon_0": [
+   "2375",
+   "intercom-ringtone-3"
+  ],
+  "diafon_1": [
+   "2374",
+   "intercom-ringtone-2"
+  ],
+  "diafon_2": [
+   "2373",
+   "intercom-ringtone-1"
+  ],
+  "telefon_0": [
+   "0001",
+   "dial-phone"
+  ],
+  "telefon_1": [
+   "3301",
+   "socotel-average-ringtones-1"
+  ],
+  "telefon_2": [
+   "3302",
+   "socotel-loud-ringtones-1"
+  ],
+  "saat_0": [
+   "0007",
+   "clock"
+  ],
+  "saat_1": [
+   "2816",
+   "tic-tac-mechanical-alarm-clock-5"
+  ],
+  "saat_2": [
+   "2656",
+   "tic-tac-mechanical-alarm-clock-3"
+  ],
+  "kalp_0": [
+   "0218",
+   "heart-beat"
+  ],
+  "kalp_1": [
+   "1929",
+   "heart-beat-4"
+  ],
+  "kalp_2": [
+   "1930",
+   "heart-beat-5"
+  ],
+  "su_0": [
+   "1384",
+   "drops-of-water-1"
+  ],
+  "su_1": [
+   "1386",
+   "drops-of-water-3"
+  ],
+  "su_2": [
+   "1385",
+   "drops-of-water-2"
+  ],
+  "boru_0": [
+   "1556",
+   "party-horn-4"
+  ],
+  "boru_1": [
+   "1302",
+   "watering-1"
+  ],
+  "boru_2": [
+   "0930",
+   "blowtorch"
+  ],
+  "bebek_0": [
+   "0233",
+   "crying-baby"
+  ],
+  "bebek_1": [
+   "0873",
+   "one-day-baby-crying"
+  ],
+  "bebek_2": [
+   "0962",
+   "20-day-old-baby-crying"
+  ],
+  "cocuk_0": [
+   "1660",
+   "laughter-of-children"
+  ],
+  "cocuk_1": [
+   "0980",
+   "laughing-boy-of-16-months"
+  ],
+  "cocuk_2": [
+   "1420",
+   "boy-2-3-years-old-tickling-3"
+  ],
+  "kahkaha_0": [
+   "0480",
+   "atmosphere-bar-2"
+  ],
+  "kahkaha_1": [
+   "2561",
+   "coffee-shop-at-the-capucins"
+  ],
+  "kahkaha_2": [
+   "0481",
+   "atmosphere-bar-2"
+  ],
+  "ciglik_0": [
+   "0477",
+   "wilhelm-scream"
+  ],
+  "ciglik_1": [
+   "0237",
+   "shouts-and-applauses-of-teens-2"
+  ],
+  "ciglik_2": [
+   "1662",
+   "howling-of-a-girl-1"
+  ],
+  "cizirti_0": [
+   "0313",
+   "crackling-radio-2"
+  ],
+  "elektrik_0": [
+   "3545",
+   "drone-1"
+  ],
+  "elektrik_1": [
+   "3552",
+   "drone-8"
+  ],
+  "elektrik_2": [
+   "3546",
+   "drone-2"
+  ],
+  "dugme_0": [
+   "3061",
+   "industrial-switch-1"
+  ],
+  "timer_0": [
+   "2816",
+   "tic-tac-mechanical-alarm-clock-5"
+  ],
+  "timer_1": [
+   "2814",
+   "mechanical-alarm-clock-ringtone-11"
+  ],
+  "timer_2": [
+   "2656",
+   "tic-tac-mechanical-alarm-clock-3"
+  ],
+  "ampul_0": [
+   "2118",
+   "neon-or-transformer-1"
+  ],
+  "ampul_1": [
+   "0064",
+   "electric-transformer-1"
+  ],
+  "ampul_2": [
+   "2146",
+   "flashing-light-bulb-4"
+  ],
+  "cam_0": [
+   "0148",
+   "glass-burst"
+  ],
+  "cam_1": [
+   "0771",
+   "broken-glass"
+  ],
+  "cam_2": [
+   "0387",
+   "mirror-explodes"
+  ],
+  "muzikkutu_0": [
+   "0465",
+   "white-christmas-music-box"
+  ],
+  "muzikkutu_1": [
+   "1674",
+   "winder-1"
+  ],
+  "muzikkutu_2": [
+   "1867",
+   "music-box-c-1"
+  ],
+  "anahtar_0": [
+   "0229",
+   "computer-keyboard"
+  ],
+  "anahtar_1": [
+   "2842",
+   "typewriter-key"
+  ],
+  "anahtar_2": [
+   "2841",
+   "typewriter-8"
+  ],
+  "tirmala_0": [
+   "2547",
+   "vinyl-disc"
+  ],
+  "tirmala_1": [
+   "2868",
+   "vinyl-scratch-11"
+  ],
+  "tirmala_2": [
+   "0629",
+   "velcro-tape"
+  ],
+  "metal_0": [
+   "3607",
+   "lord-of-the-rings-pinball-flipper-without-glass-6-hits"
+  ],
+  "metal_1": [
+   "3614",
+   "theater-of-magic-pinball-without-glass-gameplay-sounds-1"
+  ],
+  "metal_2": [
+   "3615",
+   "theater-of-magic-pinball-without-glass-gameplay-sounds-2"
+  ],
+  "ahsap_0": [
+   "1299",
+   "broken-twigs-1"
+  ],
+  "ahsap_1": [
+   "0518",
+   "floating-floor-squeaks"
+  ],
+  "ahsap_2": [
+   "1301",
+   "steps-on-the-twigs"
+  ],
+  "kedi_0": [
+   "1890",
+   "meow-cat-2"
+  ],
+  "kedi_1": [
+   "0436",
+   "cat-purr"
+  ],
+  "kedi_2": [
+   "0494",
+   "little-meow-of-a-cat"
+  ],
+  "ezan_0": [
+   "0680",
+   "paris-by-night"
+  ],
+  "gok_0": [
+   "0740",
+   "rain-and-storm-2"
+  ],
+  "gok_1": [
+   "3115",
+   "thunder-4"
+  ],
+  "gok_2": [
+   "3113",
+   "thunder-2"
+  ],
+  "yagmur_0": [
+   "1295",
+   "rain-on-car-windshield"
+  ],
+  "yagmur_1": [
+   "1297",
+   "rain-on-car-windshield-2"
+  ],
+  "yagmur_2": [
+   "1296",
+   "storm-and-rain-on-car-windshield"
+  ],
+  "tv_0": [
+   "0432",
+   "pink-noise"
+  ],
+  "kilit_0": [
+   "1320",
+   "open-a-entrance-door-with-a-key"
+  ],
+  "kilit_1": [
+   "0378",
+   "lock-and-big-key"
+  ],
+  "kilit_2": [
+   "1540",
+   "barn-lock-locking"
+  ],
+  "motor_0": [
+   "1157",
+   "fridge"
+  ],
+  "motor_1": [
+   "1158",
+   "fridge-door"
+  ],
+  "motor_2": [
+   "0034",
+   "refrigerator"
+  ],
+  "inilti_0": [
+   "2362",
+   "women-fight"
+  ],
+  "inilti_1": [
+   "2449",
+   "man-woman-violence"
+  ],
+  "cekmece_0": [
+   "1499",
+   "wooden-drawer-opening"
+  ],
+  "cekmece_1": [
+   "1500",
+   "wooden-drawer-closing"
+  ],
+  "cekmece_2": [
+   "1267",
+   "wooden-drawer-1"
+  ],
+  "kagit_0": [
+   "0785",
+   "paper"
+  ],
+  "kagit_1": [
+   "0164",
+   "turned-page"
+  ],
+  "kagit_2": [
+   "0221",
+   "pencil"
+  ],
+  "tel_0": [
+   "0001",
+   "dial-phone"
+  ],
+  "tel_1": [
+   "3355",
+   "phone-hung-up-3"
+  ],
+  "tel_2": [
+   "3353",
+   "phone-hung-up-1"
+  ]
+ }
+}
