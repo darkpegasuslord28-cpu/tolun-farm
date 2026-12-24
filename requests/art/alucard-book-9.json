@@ -1,0 +1,41 @@
+{
+ "name": "alucard-book-9",
+ "style": "",
+ "negative": "text, letters, words, watermark, logo, signature, photo, 3d render, cgi, blurry, lowres, deformed hands, extra limbs, extra fingers, nsfw, anime, cleavage",
+ "width": 1024,
+ "height": 704,
+ "steps": 6,
+ "cfg": 1.5,
+ "shots": [
+  {
+   "id": "rescue_v0",
+   "prompt": "a tall knight with a short brown beard in dented blue-steel armor and a crimson sash dragging a wounded young soldier by the arm out of the mud on a burning battlefield, rain, storybook illustration, ink and watercolor, muted earthy palette with deep blues and warm ochre, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, detailed",
+   "seed": 3464
+  },
+  {
+   "id": "rescue_v1",
+   "prompt": "a tall knight with a short brown beard in dented blue-steel armor and a crimson sash dragging a wounded young soldier by the arm out of the mud on a burning battlefield, rain, storybook illustration, ink and watercolor, muted earthy palette with deep blues and warm ochre, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, detailed",
+   "seed": 3471
+  },
+  {
+   "id": "rescue_v2",
+   "prompt": "a tall knight with a short brown beard in dented blue-steel armor and a crimson sash dragging a wounded young soldier by the arm out of the mud on a burning battlefield, rain, storybook illustration, ink and watercolor, muted earthy palette with deep blues and warm ochre, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, detailed",
+   "seed": 3478
+  },
+  {
+   "id": "window_v0",
+   "prompt": "a huge broad-shouldered knight in heavy dark iron plate armor seen from behind, face not visible standing alone by a tall gothic window in a dark stone hall, rain on the glass, head lowered in shame, storybook illustration, ink and watercolor, muted earthy palette with deep blues and warm ochre, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, detailed",
+   "seed": 3493
+  },
+  {
+   "id": "window_v1",
+   "prompt": "a huge broad-shouldered knight in heavy dark iron plate armor seen from behind, face not visible standing alone by a tall gothic window in a dark stone hall, rain on the glass, head lowered in shame, storybook illustration, ink and watercolor, muted earthy palette with deep blues and warm ochre, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, detailed",
+   "seed": 3500
+  },
+  {
+   "id": "window_v2",
+   "prompt": "a huge broad-shouldered knight in heavy dark iron plate armor seen from behind, face not visible standing alone by a tall gothic window in a dark stone hall, rain on the glass, head lowered in shame, storybook illustration, ink and watercolor, muted earthy palette with deep blues and warm ochre, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, detailed",
+   "seed": 3507
+  }
+ ]
+}
