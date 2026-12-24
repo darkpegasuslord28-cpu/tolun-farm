@@ -1,0 +1,18 @@
+{
+ "name": "tolun-kukla-asker-a7",
+ "lang": "tr",
+ "tracks": [
+  {
+   "id": "asker_a7",
+   "title": "Asker Mektubu",
+   "caption": "intimate Turkish folk duet, raspy weathered male voice answered by breathy whispering female voice, baglama, kaval flute, soft frame drum, warm strings, nostalgic, tender, clear diction",
+   "bpm": 72,
+   "keyscale": "E minor",
+   "lyrics": "[Chorus - male vocal, raspy weathered folk voice, sung immediately]\nYastığımın altında katlanmış bir mektup\nkokusu sıla, satırları buğu buğu\n\n[Chorus - female vocal, breathy whisper, intimate, high]\nAğlama anam, dönerim bahar bitmeden\ntezkere cebimde, gönlüm yolunda\n\n[Outro - both voices together, soft]",
+   "duration": 52,
+   "steps": 14,
+   "lang": "tr",
+   "seed": 7
+  }
+ ]
+}
