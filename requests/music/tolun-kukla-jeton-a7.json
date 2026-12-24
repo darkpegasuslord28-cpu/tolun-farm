@@ -1,0 +1,18 @@
+{
+ "name": "tolun-kukla-jeton-a7",
+ "lang": "tr",
+ "tracks": [
+  {
+   "id": "jeton_a7",
+   "title": "Son Jeton",
+   "caption": "dreamy orchestral Turkish ballad, pure emotional female vocal from the first second, harp, celesta, violins, soft timpani, magical film score chorus, bittersweet, nostalgic, clear diction",
+   "bpm": 80,
+   "keyscale": "G minor",
+   "lyrics": "[Chorus - emotional, soaring, sung immediately]\nSon jeton düştü, sesin yarım kaldı\ngurbet akşamında içim sana daldı\nKapatma anne, bir nefes daha dur\nbu ahize soğuk, senin sesin yurdum\n\n[Outro - soft]",
+   "duration": 52,
+   "steps": 14,
+   "lang": "tr",
+   "seed": 7
+  }
+ ]
+}
