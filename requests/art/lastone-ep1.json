@@ -1,0 +1,14 @@
+{
+ "name": "lastone-ep1",
+ "style": "hand painted theatre backdrop, gouache painting, layered misty silhouettes, muted teal and deep green, soft light in the centre, atmospheric depth, miniature stage scenery",
+ "negative": "people, person, animal, bird, text, letters, watermark, logo, signature, frame, border, building, blurry, lowres, cartoon, photo",
+ "width": 576, "height": 1024, "steps": 7, "cfg": 1.6,
+ "shots": [
+  {"id": "day1", "prompt": "misty hawaiian cloud forest with ferns and twisted ohia trees, golden morning light through fog, distant green ridges", "seed": 101},
+  {"id": "day2", "prompt": "misty hawaiian cloud forest with ferns and twisted ohia trees, golden morning light through fog, distant green ridges", "seed": 202},
+  {"id": "storm1", "prompt": "violent hurricane night over a mountain forest ridge, dark swirling storm clouds, bent trees, slanted rain, dark indigo", "seed": 303},
+  {"id": "storm2", "prompt": "violent hurricane night sky, enormous dark swirling clouds over mountain ridge, dark indigo and slate", "seed": 404},
+  {"id": "after1", "prompt": "empty foggy valley at blue dusk after a storm, bare broken dead trees, pale grey blue fog, lonely, quiet", "seed": 505},
+  {"id": "after2", "prompt": "empty foggy valley at blue dusk, few bare dead tree trunks, pale fog, lonely, vast emptiness", "seed": 606}
+ ]
+}
