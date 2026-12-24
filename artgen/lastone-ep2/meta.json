@@ -1,0 +1,43 @@
+{
+ "name": "lastone-ep2",
+ "model": "Lykon/dreamshaper-8",
+ "license": "CreativeML OpenRAIL-M (model); outputs ours",
+ "shots": [
+  {
+   "id": "sky1",
+   "prompt": "wide open autumn sky over rolling american beech forest hills, golden amber morning light, pale cream sky filling most of the picture, russet trees low on the horizon",
+   "seed": 1101,
+   "sec": 206.6
+  },
+  {
+   "id": "sky2",
+   "prompt": "wide open autumn sky over rolling american beech forest hills, golden amber morning light, pale cream sky filling most of the picture, russet trees low on the horizon",
+   "seed": 1202,
+   "sec": 207.5
+  },
+  {
+   "id": "zoo1",
+   "prompt": "old 1910s zoological garden, small wooden aviary pavilion with pagoda roof seen from garden, bare elm trees, sage grey and dusty rose evening light, quiet, empty path",
+   "seed": 1303,
+   "sec": 207.7
+  },
+  {
+   "id": "zoo2",
+   "prompt": "old 1910s zoological garden, small wooden aviary pavilion with pagoda roof seen from garden, bare elm trees, sage grey and dusty rose evening light, quiet, empty path",
+   "seed": 1404,
+   "sec": 207.1
+  },
+  {
+   "id": "empty1",
+   "prompt": "empty immense pale evening sky over a low cleared field with a few tree stumps, dusty rose and grey, lonely, vast emptiness",
+   "seed": 1505,
+   "sec": 207.9
+  },
+  {
+   "id": "empty2",
+   "prompt": "empty immense pale evening sky over a low cleared field with a few tree stumps, dusty rose and grey, lonely, vast emptiness",
+   "seed": 1606,
+   "sec": 207.6
+  }
+ ]
+}
