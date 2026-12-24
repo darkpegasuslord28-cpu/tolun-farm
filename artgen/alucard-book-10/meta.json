@@ -1,0 +1,43 @@
+{
+ "name": "alucard-book-10",
+ "model": "Lykon/dreamshaper-8",
+ "license": "CreativeML OpenRAIL-M (model); outputs ours",
+ "shots": [
+  {
+   "id": "swordpoint_v0",
+   "prompt": "a young swordsman in a hooded dark-blue cloak, face hidden in shadow pointing a longsword at the back of a huge broad-shouldered knight in heavy dark iron plate armor seen from behind, face not visible in a dark candlelit hall, tension, storybook illustration, ink and watercolor, muted earthy palette with deep blues and warm ochre, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, detailed",
+   "seed": 3522,
+   "sec": 163.7
+  },
+  {
+   "id": "swordpoint_v1",
+   "prompt": "a young swordsman in a hooded dark-blue cloak, face hidden in shadow pointing a longsword at the back of a huge broad-shouldered knight in heavy dark iron plate armor seen from behind, face not visible in a dark candlelit hall, tension, storybook illustration, ink and watercolor, muted earthy palette with deep blues and warm ochre, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, detailed",
+   "seed": 3529,
+   "sec": 163.3
+  },
+  {
+   "id": "swordpoint_v2",
+   "prompt": "a young swordsman in a hooded dark-blue cloak, face hidden in shadow pointing a longsword at the back of a huge broad-shouldered knight in heavy dark iron plate armor seen from behind, face not visible in a dark candlelit hall, tension, storybook illustration, ink and watercolor, muted earthy palette with deep blues and warm ochre, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, detailed",
+   "seed": 3536,
+   "sec": 162.9
+  },
+  {
+   "id": "monks_v0",
+   "prompt": "a crowd of hooded monks in grey robes in a candlelit hall pointing accusingly, stern, shadows, storybook illustration, ink and watercolor, muted earthy palette with deep blues and warm ochre, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, detailed",
+   "seed": 3551,
+   "sec": 162.3
+  },
+  {
+   "id": "monks_v1",
+   "prompt": "a crowd of hooded monks in grey robes in a candlelit hall pointing accusingly, stern, shadows, storybook illustration, ink and watercolor, muted earthy palette with deep blues and warm ochre, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, detailed",
+   "seed": 3558,
+   "sec": 164.5
+  },
+  {
+   "id": "monks_v2",
+   "prompt": "a crowd of hooded monks in grey robes in a candlelit hall pointing accusingly, stern, shadows, storybook illustration, ink and watercolor, muted earthy palette with deep blues and warm ochre, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, detailed",
+   "seed": 3565,
+   "sec": 165.1
+  }
+ ]
+}
