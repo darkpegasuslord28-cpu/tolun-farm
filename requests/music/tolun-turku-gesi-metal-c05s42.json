@@ -1,0 +1,20 @@
+{
+ "name": "tolun-turku-gesi-metal-c05s42",
+ "lang": "tr",
+ "tracks": [
+  {
+   "id": "gesi_metal_c05s42",
+   "title": "Gesi Bağları metal",
+   "caption": "Turkish folk song as slow heavy metal, sensual and dark, low sultry breathy female vocal answered by very deep gravelly male vocal, powerful high female rock belting in chorus, down-tuned distorted guitars, crushing halftime drums, fat bass groove, electric baglama riff, cinematic, clear Turkish diction, studio quality",
+   "bpm": 80,
+   "keyscale": "A minor",
+   "lyrics": "[Intro - heavy guitar riff]\n\n[Verse 1 - female vocal, low sultry breathy voice]\nGesi bağlarında dolanıyorum\nYitirdim yârimi aman aranıyorum\n\n[Verse 2 - male vocal, very deep gravelly growl]\nBir çift selamına güveniyorum\nGel otur yanıma hallerimi söyleyim\n\n[Chorus - female powerful high rock vocal and deep male vocal together]\nHalimden bilmiyor ben o yâri neyleyim\n\n[Outro - heavy guitar riff]",
+   "duration": 45.1,
+   "steps": 14,
+   "lang": "tr",
+   "seed": 42,
+   "src": "requests/guides/gesi-metal.ogg",
+   "cover": 0.5
+  }
+ ]
+}
