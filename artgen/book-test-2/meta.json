@@ -1,0 +1,43 @@
+{
+ "name": "book-test-2",
+ "model": "Lykon/dreamshaper-8",
+ "license": "CreativeML OpenRAIL-M (model); outputs ours",
+ "shots": [
+  {
+   "id": "sb_demons_plain_v0",
+   "prompt": "a barren ash plain at night under a pale moon, dark demon silhouettes with red eyes in the fog, storybook illustration, ink and watercolor, muted earthy palette with deep blues and warm ochre, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, detailed",
+   "seed": 2066,
+   "sec": 159.9
+  },
+  {
+   "id": "sb_demons_plain_v1",
+   "prompt": "a barren ash plain at night under a pale moon, dark demon silhouettes with red eyes in the fog, storybook illustration, ink and watercolor, muted earthy palette with deep blues and warm ochre, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, detailed",
+   "seed": 2077,
+   "sec": 160.5
+  },
+  {
+   "id": "sb_demons_plain_v2",
+   "prompt": "a barren ash plain at night under a pale moon, dark demon silhouettes with red eyes in the fog, storybook illustration, ink and watercolor, muted earthy palette with deep blues and warm ochre, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, detailed",
+   "seed": 2088,
+   "sec": 161.0
+  },
+  {
+   "id": "sb_regiment_rides_v0",
+   "prompt": "a column of knights on horses riding out of a medieval town gate, banners, a small boy watching from the road, storybook illustration, ink and watercolor, muted earthy palette with deep blues and warm ochre, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, detailed",
+   "seed": 2099,
+   "sec": 161.4
+  },
+  {
+   "id": "sb_regiment_rides_v1",
+   "prompt": "a column of knights on horses riding out of a medieval town gate, banners, a small boy watching from the road, storybook illustration, ink and watercolor, muted earthy palette with deep blues and warm ochre, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, detailed",
+   "seed": 2110,
+   "sec": 161.1
+  },
+  {
+   "id": "sb_regiment_rides_v2",
+   "prompt": "a column of knights on horses riding out of a medieval town gate, banners, a small boy watching from the road, storybook illustration, ink and watercolor, muted earthy palette with deep blues and warm ochre, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, detailed",
+   "seed": 2121,
+   "sec": 159.4
+  }
+ ]
+}
