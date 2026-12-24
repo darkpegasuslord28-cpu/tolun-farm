@@ -1,0 +1,146 @@
+{
+ "words": [
+  [
+   "aaa",
+   4.54,
+   5.26
+  ],
+  [
+   "aa",
+   5.26,
+   5.98
+  ],
+  [
+   "a",
+   5.98,
+   6.14
+  ],
+  [
+   "aa",
+   6.14,
+   6.98
+  ],
+  [
+   "aa",
+   6.98,
+   7.66
+  ],
+  [
+   "aa",
+   7.66,
+   7.7
+  ],
+  [
+   "aa",
+   7.7,
+   7.78
+  ],
+  [
+   "ay",
+   7.78,
+   8.0
+  ],
+  [
+   "vah",
+   8.0,
+   11.04
+  ],
+  [
+   "vah",
+   11.04,
+   11.74
+  ],
+  [
+   "vah",
+   11.74,
+   12.1
+  ],
+  [
+   "vah",
+   12.1,
+   12.48
+  ],
+  [
+   "vah",
+   12.48,
+   12.58
+  ],
+  [
+   "vah",
+   12.58,
+   12.6
+  ],
+  [
+   "vah",
+   12.6,
+   12.66
+  ],
+  [
+   "vah",
+   12.66,
+   12.96
+  ],
+  [
+   "vah",
+   12.96,
+   13.32
+  ],
+  [
+   "vah",
+   13.32,
+   14.14
+  ],
+  [
+   "vah",
+   14.14,
+   18.18
+  ],
+  [
+   "altyazı",
+   27.36,
+   28.76
+  ],
+  [
+   "m",
+   28.76,
+   28.76
+  ],
+  [
+   "k",
+   28.76,
+   28.76
+  ]
+ ],
+ "lines": [
+  {
+   "line": "Gesi bağlarında dolanıyorum",
+   "start": null,
+   "end": null,
+   "score": 0.29
+  },
+  {
+   "line": "Yitirdim yârimi aman aranıyorum",
+   "start": null,
+   "end": null,
+   "score": 0.34
+  },
+  {
+   "line": "Bir çift selamına güveniyorum",
+   "start": null,
+   "end": null,
+   "score": 0.2
+  },
+  {
+   "line": "Gel otur yanıma hallerimi söyleyim",
+   "start": null,
+   "end": null,
+   "score": 0.25
+  },
+  {
+   "line": "Halimden bilmiyor ben o yâri neyleyim",
+   "start": null,
+   "end": null,
+   "score": 0.27
+  }
+ ]
+}
