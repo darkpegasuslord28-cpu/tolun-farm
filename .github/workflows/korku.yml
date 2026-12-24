@@ -1,0 +1,17 @@
+name: korku-malzeme
+on:
+  push: { branches: [main], paths: ["requests/korku/*.json"] }
+permissions: { contents: write }
+jobs:
+  gen:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 2 }
+      - run: pip install -q pillow
+      - run: |
+          mkdir -p out; F=$(git diff --name-only HEAD~1 HEAD -- 'requests/korku/*.json' | head -1); echo "$F"
+          python3 -u tools/korku_al.py "$F" 2>&1 | tee out/log.txt
+          B=korku-cache-$(basename "$F" .json)
+          cd out && git init -q && git config user.name tolun-farm-bot && git config user.email actions@users.noreply.github.com && git checkout -q -b $B && git add -A && git commit -qm "korku malzeme" && git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" $B
