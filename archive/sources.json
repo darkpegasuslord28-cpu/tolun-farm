@@ -6928,5 +6928,140 @@
   "license": "http://creativecommons.org/licenses/publicdomain/",
   "query": "weather",
   "ss": 173.0
+ },
+ {
+  "id": "SeeingGr1937",
+  "file": "SeeingGr1937_0.mp4",
+  "title": "Seeing Green",
+  "year": 1937,
+  "license": "http://creativecommons.org/licenses/publicdomain/",
+  "query": "lighthouse",
+  "ss": 243.4
+ },
+ {
+  "id": "SeeingGr1937",
+  "file": "SeeingGr1937_1.mp4",
+  "title": "Seeing Green",
+  "year": 1937,
+  "license": "http://creativecommons.org/licenses/publicdomain/",
+  "query": "lighthouse",
+  "ss": 198.2
+ },
+ {
+  "id": "SeeingGr1937",
+  "file": "SeeingGr1937_2.mp4",
+  "title": "Seeing Green",
+  "year": 1937,
+  "license": "http://creativecommons.org/licenses/publicdomain/",
+  "query": "lighthouse",
+  "ss": 79.8
+ },
+ {
+  "id": "SeeingGr1937",
+  "file": "SeeingGr1937_3.mp4",
+  "title": "Seeing Green",
+  "year": 1937,
+  "license": "http://creativecommons.org/licenses/publicdomain/",
+  "query": "lighthouse",
+  "ss": 446.9
+ },
+ {
+  "id": "WorldatW1942_2",
+  "file": "WorldatW1942_2_0.mp4",
+  "title": "World at War (Part II)",
+  "year": 1942,
+  "license": "http://creativecommons.org/licenses/publicdomain/",
+  "query": "harbor",
+  "ss": 16.3
+ },
+ {
+  "id": "WorldatW1942_2",
+  "file": "WorldatW1942_2_1.mp4",
+  "title": "World at War (Part II)",
+  "year": 1942,
+  "license": "http://creativecommons.org/licenses/publicdomain/",
+  "query": "harbor",
+  "ss": 499.3
+ },
+ {
+  "id": "WorldatW1942_2",
+  "file": "WorldatW1942_2_2.mp4",
+  "title": "World at War (Part II)",
+  "year": 1942,
+  "license": "http://creativecommons.org/licenses/publicdomain/",
+  "query": "harbor",
+  "ss": 884.2
+ },
+ {
+  "id": "WorldatW1942_2",
+  "file": "WorldatW1942_2_3.mp4",
+  "title": "World at War (Part II)",
+  "year": 1942,
+  "license": "http://creativecommons.org/licenses/publicdomain/",
+  "query": "harbor",
+  "ss": 88.6
+ },
+ {
+  "id": "Pa2096Tacoma",
+  "file": "Pa2096Tacoma_0.mp4",
+  "title": "Stillman Fires Collection: Tacoma Fire Dept",
+  "year": null,
+  "license": "http://creativecommons.org/licenses/publicdomain/",
+  "query": "harbor",
+  "ss": 117.4
+ },
+ {
+  "id": "Pa2096Tacoma",
+  "file": "Pa2096Tacoma_1.mp4",
+  "title": "Stillman Fires Collection: Tacoma Fire Dept",
+  "year": null,
+  "license": "http://creativecommons.org/licenses/publicdomain/",
+  "query": "harbor",
+  "ss": 129.5
+ },
+ {
+  "id": "PearlHarbor",
+  "file": "PearlHarbor_0.mp4",
+  "title": "Pearl Harbor",
+  "year": null,
+  "license": "http://creativecommons.org/licenses/publicdomain/",
+  "query": "harbor",
+  "ss": 13.8
+ },
+ {
+  "id": "WorkPays1937_2",
+  "file": "WorkPays1937_2_0.mp4",
+  "title": "Work Pays America (Part II)",
+  "year": 1937,
+  "license": "http://creativecommons.org/licenses/publicdomain/",
+  "query": "fishing village",
+  "ss": 352.8
+ },
+ {
+  "id": "WorkPays1937_2",
+  "file": "WorkPays1937_2_1.mp4",
+  "title": "Work Pays America (Part II)",
+  "year": 1937,
+  "license": "http://creativecommons.org/licenses/publicdomain/",
+  "query": "fishing village",
+  "ss": 646.3
+ },
+ {
+  "id": "WorkPays1937_2",
+  "file": "WorkPays1937_2_2.mp4",
+  "title": "Work Pays America (Part II)",
+  "year": 1937,
+  "license": "http://creativecommons.org/licenses/publicdomain/",
+  "query": "fishing village",
+  "ss": 418.8
+ },
+ {
+  "id": "WorkPays1937_2",
+  "file": "WorkPays1937_2_3.mp4",
+  "title": "Work Pays America (Part II)",
+  "year": 1937,
+  "license": "http://creativecommons.org/licenses/publicdomain/",
+  "query": "fishing village",
+  "ss": 665.8
  }
 ]
