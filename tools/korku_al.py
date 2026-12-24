@@ -33,11 +33,11 @@ for n,q in R.get('ses',{}).items():
     try:
         h=get('https://bigsoundbank.com/search?q='+urllib.parse.quote_plus(q)).decode('utf8','ignore')
         ids=[];
-        for m in re.finditer(r'href="[^"]*?([a-z0-9\-]+)-s(\d{4})\.html"',h):
+        for m in re.finditer(r'([a-zA-Z0-9\-]+)-s(\d{3,5})\.html',h):
             if m[2] not in[i[1] for i in ids]: ids.append((m[1],m[2]))
-        if not ids: print('ses yok',n,q,len(h),re.findall(r'href="([^"]+)"',h)[20:40])
+        if not ids: print('ses yok',n,q,len(h),[x for x in re.findall(r'(?:href|src|data-[a-z]+)=["\']?([^"\' >]+)',h) if 'account' not in x and 'libertivi' not in x][25:60])
         for j,(ad,i) in enumerate(ids[:R.get('ses_n',3)]):
-            for u in(f'https://bigsoundbank.com/UPLOAD/mp3/{i}.mp3',f'https://lasonotheque.org/UPLOAD/mp3/{i}.mp3'):
+            for u in(f'https://bigsoundbank.com/UPLOAD/mp3/{int(i):04d}.mp3',f'https://lasonotheque.org/UPLOAD/mp3/{int(i):04d}.mp3'):
                 try: b=get(u);break
                 except Exception as e: b=None;er=repr(e)
             if b and len(b)<9e6: open(f'out/ses/{n}_{j}.mp3','wb').write(b);used['ses'][f'{n}_{j}']=[i,ad];print('ses',n,j,i,ad,len(b),flush=True)
