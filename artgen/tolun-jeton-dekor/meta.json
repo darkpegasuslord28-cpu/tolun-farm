@@ -1,0 +1,31 @@
+{
+ "name": "tolun-jeton-dekor",
+ "model": "Lykon/dreamshaper-8",
+ "license": "CreativeML OpenRAIL-M (model); outputs ours",
+ "shots": [
+  {
+   "id": "gurbet",
+   "prompt": "lonely european city street at night in winter, falling snow, wet cobblestones reflecting cold street lamps, old brick apartment buildings, distant tram lines, steel blue and teal, melancholic",
+   "seed": 11,
+   "sec": 125.1
+  },
+  {
+   "id": "gurbet2",
+   "prompt": "snowy foreign train station square at night, old clock tower, cold blue lamps, wet pavement reflections, melancholic, steel blue",
+   "seed": 23,
+   "sec": 125.1
+  },
+  {
+   "id": "safak",
+   "prompt": "anatolian village at dawn, rose and lilac sky, tall poplar trees, flat roofed stone houses, smoke from chimneys, wheat fields, soft pink morning light, peaceful",
+   "seed": 7,
+   "sec": 124.0
+  },
+  {
+   "id": "safak2",
+   "prompt": "anatolian village courtyard at sunrise, grapevine arbor, stone oven, rose pink and lavender sky, poplars, warm hopeful light",
+   "seed": 19,
+   "sec": 124.8
+  }
+ ]
+}
