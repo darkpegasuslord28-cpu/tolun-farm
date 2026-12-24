@@ -1,0 +1,26 @@
+{
+ "name": "alucard-book-12",
+ "style": "",
+ "negative": "text, letters, words, watermark, logo, signature, photo, 3d render, cgi, blurry, lowres, deformed hands, extra limbs, extra fingers, nsfw, anime, cleavage",
+ "width": 1024,
+ "height": 704,
+ "steps": 6,
+ "cfg": 1.5,
+ "shots": [
+  {
+   "id": "dawn_v0",
+   "prompt": "a golden dawn breaking over endless mountains and a distant castle, rays of light, hope, storybook illustration, ink and watercolor, muted earthy palette with deep blues and warm ochre, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, detailed",
+   "seed": 3638
+  },
+  {
+   "id": "dawn_v1",
+   "prompt": "a golden dawn breaking over endless mountains and a distant castle, rays of light, hope, storybook illustration, ink and watercolor, muted earthy palette with deep blues and warm ochre, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, detailed",
+   "seed": 3645
+  },
+  {
+   "id": "dawn_v2",
+   "prompt": "a golden dawn breaking over endless mountains and a distant castle, rays of light, hope, storybook illustration, ink and watercolor, muted earthy palette with deep blues and warm ochre, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, detailed",
+   "seed": 3652
+  }
+ ]
+}
