@@ -1,0 +1,43 @@
+{
+ "name": "lastone-ep1",
+ "model": "Lykon/dreamshaper-8",
+ "license": "CreativeML OpenRAIL-M (model); outputs ours",
+ "shots": [
+  {
+   "id": "day1",
+   "prompt": "misty hawaiian cloud forest with ferns and twisted ohia trees, golden morning light through fog, distant green ridges",
+   "seed": 101,
+   "sec": 142.1
+  },
+  {
+   "id": "day2",
+   "prompt": "misty hawaiian cloud forest with ferns and twisted ohia trees, golden morning light through fog, distant green ridges",
+   "seed": 202,
+   "sec": 139.2
+  },
+  {
+   "id": "storm1",
+   "prompt": "violent hurricane night over a mountain forest ridge, dark swirling storm clouds, bent trees, slanted rain, dark indigo",
+   "seed": 303,
+   "sec": 138.4
+  },
+  {
+   "id": "storm2",
+   "prompt": "violent hurricane night sky, enormous dark swirling clouds over mountain ridge, dark indigo and slate",
+   "seed": 404,
+   "sec": 137.7
+  },
+  {
+   "id": "after1",
+   "prompt": "empty foggy valley at blue dusk after a storm, bare broken dead trees, pale grey blue fog, lonely, quiet",
+   "seed": 505,
+   "sec": 139.0
+  },
+  {
+   "id": "after2",
+   "prompt": "empty foggy valley at blue dusk, few bare dead tree trunks, pale fog, lonely, vast emptiness",
+   "seed": 606,
+   "sec": 139.8
+  }
+ ]
+}
