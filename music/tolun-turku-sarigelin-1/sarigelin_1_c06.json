@@ -1,0 +1,17 @@
+{
+ "id": "sarigelin_1_c06",
+ "title": "sarigelin-1",
+ "caption": "Turkish folk song, melancholic ballad duet, low smoky contralto female voice and high tender male falsetto, duduk, piano, cello, wide reverb, cinematic, expressive singing, clear Turkish diction, studio quality",
+ "bpm": 91,
+ "keyscale": "A minor",
+ "lyrics": "[Verse 1 - female vocal, low smoky contralto]\nErzurum çarşı pazar\nNeynim aman aman, neynim aman aman\nNeynim aman aman, sarı gelin\n\n[Verse 2 - male vocal, high tender falsetto]\nİçinde bir kız gezer\nHop ninen ölsün, sarı gelin aman\n\n[Chorus - both voices together]\nSarı gelin aman, sarı gelin aman, suna yârim",
+ "duration": 47.1,
+ "steps": 12,
+ "lang": "tr",
+ "seed": 7,
+ "src": "requests/guides/sarigelin-1.ogg",
+ "cover": 0.6,
+ "gen_seconds": 280,
+ "model": "ACE-Step 1.5 turbo (MIT)",
+ "credit": "Music generated with ACE-Step 1.5 (MIT License)"
+}
