@@ -1,0 +1,43 @@
+{
+ "name": "alucard-book-1",
+ "model": "Lykon/dreamshaper-8",
+ "license": "CreativeML OpenRAIL-M (model); outputs ours",
+ "shots": [
+  {
+   "id": "farewell_v0",
+   "prompt": "a tall knight with a short brown beard in dented blue-steel armor and a crimson sash kneeling at a cottage doorway at dawn, his gauntlet on the shoulder of a small boy in a hooded brown cloak, face hidden, lantern light, tender farewell, storybook illustration, ink and watercolor, muted earthy palette with deep blues and warm ochre, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, detailed",
+   "seed": 3000,
+   "sec": 140.2
+  },
+  {
+   "id": "farewell_v1",
+   "prompt": "a tall knight with a short brown beard in dented blue-steel armor and a crimson sash kneeling at a cottage doorway at dawn, his gauntlet on the shoulder of a small boy in a hooded brown cloak, face hidden, lantern light, tender farewell, storybook illustration, ink and watercolor, muted earthy palette with deep blues and warm ochre, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, detailed",
+   "seed": 3007,
+   "sec": 140.1
+  },
+  {
+   "id": "farewell_v2",
+   "prompt": "a tall knight with a short brown beard in dented blue-steel armor and a crimson sash kneeling at a cottage doorway at dawn, his gauntlet on the shoulder of a small boy in a hooded brown cloak, face hidden, lantern light, tender farewell, storybook illustration, ink and watercolor, muted earthy palette with deep blues and warm ochre, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, detailed",
+   "seed": 3014,
+   "sec": 140.7
+  },
+  {
+   "id": "messenger_v0",
+   "prompt": "a grim messenger in a wet black cloak handing a sealed scroll to a small boy in a hooded brown cloak, face hidden at a cottage door, grey rain, sorrow, storybook illustration, ink and watercolor, muted earthy palette with deep blues and warm ochre, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, detailed",
+   "seed": 3029,
+   "sec": 140.2
+  },
+  {
+   "id": "messenger_v1",
+   "prompt": "a grim messenger in a wet black cloak handing a sealed scroll to a small boy in a hooded brown cloak, face hidden at a cottage door, grey rain, sorrow, storybook illustration, ink and watercolor, muted earthy palette with deep blues and warm ochre, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, detailed",
+   "seed": 3036,
+   "sec": 139.2
+  },
+  {
+   "id": "messenger_v2",
+   "prompt": "a grim messenger in a wet black cloak handing a sealed scroll to a small boy in a hooded brown cloak, face hidden at a cottage door, grey rain, sorrow, storybook illustration, ink and watercolor, muted earthy palette with deep blues and warm ochre, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, detailed",
+   "seed": 3043,
+   "sec": 138.7
+  }
+ ]
+}
