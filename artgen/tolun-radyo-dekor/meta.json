@@ -1,0 +1,37 @@
+{
+ "name": "tolun-radyo-dekor",
+ "model": "Lykon/dreamshaper-8",
+ "license": "CreativeML OpenRAIL-M (model); outputs ours",
+ "shots": [
+  {
+   "id": "koy",
+   "prompt": "small anatolian village at night under an enormous starry sky, stone houses with warm windows, snowy mountains, deep blue",
+   "seed": 5,
+   "sec": 141.6
+  },
+  {
+   "id": "koy2",
+   "prompt": "snowy anatolian village at night, warm lit windows, milky way, moonlight, deep blue",
+   "seed": 31,
+   "sec": 139.5
+  },
+  {
+   "id": "altin",
+   "prompt": "swirling golden galaxy of light in a deep teal night sky, glowing dust, magical clouds",
+   "seed": 8,
+   "sec": 137.8
+  },
+  {
+   "id": "altin2",
+   "prompt": "sea of clouds glowing golden from within at night, floating lights, stars, dreamlike, teal and gold",
+   "seed": 44,
+   "sec": 139.1
+  },
+  {
+   "id": "oda",
+   "prompt": "old wooden attic wall at night with moonlight, faded floral wallpaper, dusty shelves, dark blue shadows",
+   "seed": 12,
+   "sec": 139.0
+  }
+ ]
+}
