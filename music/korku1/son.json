@@ -1,0 +1,13 @@
+{
+ "id": "son",
+ "title": "son",
+ "caption": "tender emotional ending, warm solo piano and soft strings, sunrise after a long night, two siblings, bittersweet, gentle, cinematic, instrumental, no vocals",
+ "duration": 80,
+ "bpm": 62,
+ "keyscale": "C major",
+ "seed": 1302,
+ "steps": 8,
+ "gen_seconds": 414,
+ "model": "ACE-Step 1.5 turbo (MIT)",
+ "credit": "Music generated with ACE-Step 1.5 (MIT License)"
+}

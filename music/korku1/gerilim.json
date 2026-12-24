@@ -1,0 +1,13 @@
+{
+ "id": "gerilim",
+ "title": "gerilim",
+ "caption": "extreme horror suspense ambient, deep sub drone, bowed metal scrapes, slow dissonant string cluster rising, no melody, no drums, sparse, terrifying, instrumental, no vocals, loopable",
+ "duration": 100,
+ "bpm": 50,
+ "keyscale": "C minor",
+ "seed": 1303,
+ "steps": 8,
+ "gen_seconds": 516,
+ "model": "ACE-Step 1.5 turbo (MIT)",
+ "credit": "Music generated with ACE-Step 1.5 (MIT License)"
+}
