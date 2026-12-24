@@ -1,0 +1,15 @@
+{
+ "id": "jeton_d7",
+ "title": "Son Jeton",
+ "caption": "dramatic Turkish duet with extreme voice contrast, very deep resonant bass male voice then crystal high soprano female voice, cello, piano, wide cinematic strings, emotional, nostalgic, clear diction",
+ "bpm": 76,
+ "keyscale": "D minor",
+ "lyrics": "[Chorus - male vocal, very deep bass, sung immediately]\nSon jeton düştü, sesin yarım kaldı\ngurbet akşamında içim sana daldı\n\n[Chorus - female vocal, high soprano, soaring]\nKapatma anne, bir nefes daha dur\nbu ahize soğuk, senin sesin yurdum\n\n[Outro - both voices, harmonies, soft]",
+ "duration": 52,
+ "steps": 14,
+ "lang": "tr",
+ "seed": 7,
+ "gen_seconds": 183,
+ "model": "ACE-Step 1.5 turbo (MIT)",
+ "credit": "Music generated with ACE-Step 1.5 (MIT License)"
+}
