@@ -1,0 +1,17 @@
+{
+ "id": "sarigelin_2_c10",
+ "title": "sarigelin-2",
+ "caption": "Turkish folk song, moving folk ballad, old deep weathered male bard voice answered by bright high children choir, baglama, frame drum, warm strings, expressive singing, clear Turkish diction, studio quality",
+ "bpm": 91,
+ "keyscale": "A minor",
+ "lyrics": "[Verse 1 - old male vocal, deep weathered bard]\nErzurum çarşı pazar\nNeynim aman aman, neynim aman aman\nNeynim aman aman, sarı gelin\n\n[Verse 2 - children choir, bright high voices]\nİçinde bir kız gezer\nHop ninen ölsün, sarı gelin aman\n\n[Chorus - both voices together]\nSarı gelin aman, sarı gelin aman, suna yârim",
+ "duration": 47.1,
+ "steps": 12,
+ "lang": "tr",
+ "seed": 7,
+ "src": "requests/guides/sarigelin-2.ogg",
+ "cover": 1.0,
+ "gen_seconds": 412,
+ "model": "ACE-Step 1.5 turbo (MIT)",
+ "credit": "Music generated with ACE-Step 1.5 (MIT License)"
+}
