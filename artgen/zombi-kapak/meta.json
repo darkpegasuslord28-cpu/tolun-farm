@@ -1,0 +1,25 @@
+{
+ "name": "zombi-kapak",
+ "model": "SG161222/RealVisXL_V4.0",
+ "license": "CreativeML OpenRAIL-M (model); outputs ours",
+ "shots": [
+  {
+   "id": "menu1",
+   "prompt": "abandoned Istanbul street at dusk seen from eye level, fog, silhouettes of zombies shuffling far away, distant mosque minarets and stone tower on a hill, wrecked cars, blood red sky, two survivors with backpacks seen from behind in foreground",
+   "seed": 11,
+   "sec": 247.7
+  },
+  {
+   "id": "menu2",
+   "prompt": "first person view of a dark ruined Istanbul backstreet at night, a flashlight beam cutting through fog, shadowy zombie silhouettes in the light, wet cobblestones, old apartment buildings, laundry lines",
+   "seed": 12,
+   "sec": 233.3
+  },
+  {
+   "id": "menu3",
+   "prompt": "empty ferry pier in Istanbul at blood red sunset, abandoned ferry, crowd of zombie silhouettes standing on the pier, seagulls, fog on the water",
+   "seed": 13,
+   "sec": 236.3
+  }
+ ]
+}
