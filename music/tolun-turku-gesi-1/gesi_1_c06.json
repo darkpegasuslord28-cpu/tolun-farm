@@ -1,0 +1,17 @@
+{
+ "id": "gesi_1_c06",
+ "title": "gesi-1",
+ "caption": "Turkish folk song, nostalgic slow ballad duet, low smoky contralto female voice and very deep bass male voice, ney, piano, cello, soft strings, intimate, expressive singing, clear Turkish diction, studio quality",
+ "bpm": 69,
+ "keyscale": "A minor",
+ "lyrics": "[Verse 1 - female vocal, low smoky contralto]\nGesi bağlarında dolanıyorum\nYitirdim yârimi aman aranıyorum\n\n[Verse 2 - male vocal, very deep bass]\nBir çift selamına güveniyorum\nGel otur yanıma hallerimi söyleyim\n\n[Chorus - both voices together]\nHalimden bilmiyor ben o yâri neyleyim",
+ "duration": 46.7,
+ "steps": 12,
+ "lang": "tr",
+ "seed": 7,
+ "src": "requests/guides/gesi-1.ogg",
+ "cover": 0.6,
+ "gen_seconds": 349,
+ "model": "ACE-Step 1.5 turbo (MIT)",
+ "credit": "Music generated with ACE-Step 1.5 (MIT License)"
+}
