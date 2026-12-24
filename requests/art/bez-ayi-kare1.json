@@ -1,0 +1,8 @@
+{"name":"bez-ayi-kare1","model":"SG161222/RealVisXL_V5.0","width":768,"height":1344,"steps":8,"cfg":1.8,
+"style":"warm dusty sunset light through lace curtains, floating dust, cinematic photo, 35mm, shallow depth of field, film grain",
+"negative":"text, letters, watermark, logo, person, face, cartoon, painting, cgi, plastic, blurry, lowres, extra limbs, deformed",
+"shots":[
+{"id":"a","seed":11,"prompt":"old worn handmade cloth teddy bear, faded brown fabric, mismatched button eyes, stitched patch, standing on a turkish carpet beside an old velvet sofa in an abandoned grandmother's living room, looking up at camera"},
+{"id":"b","seed":42,"prompt":"old worn handmade cloth teddy bear, faded brown fabric, mismatched button eyes, stitched patch, peeking out from behind an old velvet sofa in an empty grandmother's living room, turkish carpet, looking at camera"},
+{"id":"c","seed":77,"prompt":"first person view looking down at a small old handmade cloth teddy bear with mismatched button eyes and stitched patch, standing on red turkish carpet, looking up sadly, old velvet sofa, wood stove, empty old living room"},
+{"id":"d","seed":123,"prompt":"close portrait of an old handmade cloth teddy bear, faded brown fabric, mismatched button eyes, sad gentle expression, sitting on a vintage armchair with crochet lace doily, old turkish living room"}]}
