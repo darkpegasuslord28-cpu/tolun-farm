@@ -1,0 +1,15 @@
+{
+ "id": "jeton_b42",
+ "title": "Son Jeton",
+ "caption": "nostalgic Turkish Anatolian ballad, warm husky male vocal from the first second, bağlama and piano, cello, swelling strings, heartfelt chorus, cinematic, clear diction",
+ "bpm": 76,
+ "keyscale": "A minor",
+ "lyrics": "[Chorus - emotional, soaring, sung immediately]\nSon jeton düştü, sesin yarım kaldı\ngurbet akşamında içim sana daldı\nKapatma anne, bir nefes daha dur\nbu ahize soğuk, senin sesin yurdum\n\n[Outro - soft]",
+ "duration": 52,
+ "steps": 14,
+ "lang": "tr",
+ "seed": 42,
+ "gen_seconds": 303,
+ "model": "ACE-Step 1.5 turbo (MIT)",
+ "credit": "Music generated with ACE-Step 1.5 (MIT License)"
+}
