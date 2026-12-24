@@ -1,0 +1,13 @@
+{
+ "id": "gece",
+ "title": "gece",
+ "caption": "terrifying dark ambient horror, sub bass drones, scraping metal, dissonant high strings, breathing textures, distant rumbles, suspense, very sparse, instrumental, no vocals, loopable",
+ "duration": 110,
+ "bpm": 50,
+ "keyscale": "C minor",
+ "seed": 902,
+ "steps": 8,
+ "gen_seconds": 362,
+ "model": "ACE-Step 1.5 turbo (MIT)",
+ "credit": "Music generated with ACE-Step 1.5 (MIT License)"
+}

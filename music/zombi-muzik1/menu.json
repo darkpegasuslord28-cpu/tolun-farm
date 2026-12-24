@@ -1,0 +1,13 @@
+{
+ "id": "menu",
+ "title": "menu",
+ "caption": "dark cinematic horror theme of a dead Istanbul, lonely ney flute over deep drones, distant slow frame drum, sorrowful strings, fog over the Bosphorus, haunting, instrumental, no vocals, loopable",
+ "duration": 100,
+ "bpm": 60,
+ "keyscale": "D minor",
+ "seed": 901,
+ "steps": 8,
+ "gen_seconds": 332,
+ "model": "ACE-Step 1.5 turbo (MIT)",
+ "credit": "Music generated with ACE-Step 1.5 (MIT License)"
+}
