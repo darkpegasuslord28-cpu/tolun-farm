@@ -1,0 +1,15 @@
+{
+ "id": "soba_a7",
+ "title": "Sobanın Başında",
+ "caption": "dreamy orchestral Turkish ballad, pure emotional female vocal from the first second, harp, celesta, violins, soft timpani, magical film score chorus, bittersweet, nostalgic, clear diction",
+ "bpm": 80,
+ "keyscale": "G minor",
+ "lyrics": "[Chorus - emotional, warm, sung immediately]\nSobanın başında kaldı çocukluğum\nmandalina kokan o küçük odam\nElektrik kesilse yine o gece\nannem masal anlatsa, büyümesem ben\n\n[Outro - soft]",
+ "duration": 52,
+ "steps": 14,
+ "lang": "tr",
+ "seed": 7,
+ "gen_seconds": 186,
+ "model": "ACE-Step 1.5 turbo (MIT)",
+ "credit": "Music generated with ACE-Step 1.5 (MIT License)"
+}
