@@ -1,0 +1,608 @@
+{
+ "words": [
+  [
+   "gece",
+   11.44,
+   12.8
+  ],
+  [
+   "üçtü",
+   12.8,
+   13.46
+  ],
+  [
+   "şehir",
+   13.66,
+   14.0
+  ],
+  [
+   "susmuş",
+   14.0,
+   14.68
+  ],
+  [
+   "bir",
+   15.08,
+   15.26
+  ],
+  [
+   "ekranın",
+   15.26,
+   16.12
+  ],
+  [
+   "ışığında",
+   16.12,
+   17.02
+  ],
+  [
+   "beş",
+   17.02,
+   18.32
+  ],
+  [
+   "yabancı",
+   18.32,
+   19.44
+  ],
+  [
+   "tek",
+   19.58,
+   19.8
+  ],
+  [
+   "harita",
+   19.8,
+   20.5
+  ],
+  [
+   "kaybolmuştum",
+   20.96,
+   22.32
+  ],
+  [
+   "ormanında",
+   22.32,
+   23.42
+  ],
+  [
+   "herkes",
+   23.42,
+   24.36
+  ],
+  [
+   "kaçtı",
+   24.36,
+   25.32
+  ],
+  [
+   "kuleden",
+   25.32,
+   26.44
+  ],
+  [
+   "bir",
+   26.74,
+   27.3
+  ],
+  [
+   "tek",
+   27.3,
+   27.56
+  ],
+  [
+   "sen",
+   27.56,
+   28.0
+  ],
+  [
+   "geri",
+   28.0,
+   28.68
+  ],
+  [
+   "döndün",
+   28.68,
+   29.68
+  ],
+  [
+   "adın",
+   31.22,
+   32.62
+  ],
+  [
+   "düştü",
+   32.62,
+   33.36
+  ],
+  [
+   "ekrana",
+   33.36,
+   34.52
+  ],
+  [
+   "kalkan",
+   35.48,
+   37.22
+  ],
+  [
+   "oldu",
+   37.22,
+   37.76
+  ],
+  [
+   "bilmeden",
+   37.76,
+   39.62
+  ],
+  [
+   "iyi",
+   39.62,
+   41.54
+  ],
+  [
+   "misin",
+   41.54,
+   42.02
+  ],
+  [
+   "yazdın",
+   42.02,
+   43.42
+  ],
+  [
+   "bana",
+   43.42,
+   43.88
+  ],
+  [
+   "sabah",
+   44.48,
+   44.96
+  ],
+  [
+   "oldu",
+   44.96,
+   45.46
+  ],
+  [
+   "fark",
+   45.46,
+   46.22
+  ],
+  [
+   "etmeden",
+   46.22,
+   47.28
+  ],
+  [
+   "iyi",
+   48.28,
+   49.32
+  ],
+  [
+   "misin",
+   49.32,
+   49.86
+  ],
+  [
+   "yazdın",
+   49.86,
+   51.26
+  ],
+  [
+   "bana",
+   51.26,
+   52.12
+  ],
+  [
+   "sabah",
+   53.2,
+   54.3
+  ],
+  [
+   "oldu",
+   54.3,
+   54.8
+  ],
+  [
+   "fark",
+   54.8,
+   55.88
+  ],
+  [
+   "etmeden",
+   55.88,
+   57.04
+  ],
+  [
+   "oyun",
+   57.9,
+   58.6
+  ],
+  [
+   "çoktan",
+   58.6,
+   59.44
+  ],
+  [
+   "bitmişti",
+   59.44,
+   60.64
+  ],
+  [
+   "ikimiz",
+   61.02,
+   61.66
+  ],
+  [
+   "de",
+   61.66,
+   62.14
+  ],
+  [
+   "çıkmadık",
+   62.14,
+   63.66
+  ],
+  [
+   "iki",
+   63.66,
+   64.14
+  ],
+  [
+   "ayrı",
+   64.14,
+   64.98
+  ],
+  [
+   "pencereden",
+   64.98,
+   66.16
+  ],
+  [
+   "ayını",
+   66.16,
+   66.96
+  ],
+  [
+   "geceye",
+   66.96,
+   67.72
+  ],
+  [
+   "baktık",
+   67.72,
+   69.54
+  ],
+  [
+   "ya",
+   70.54,
+   71.7
+  ],
+  [
+   "üstüme",
+   71.7,
+   73.02
+  ],
+  [
+   "yağmur",
+   73.02,
+   74.14
+  ],
+  [
+   "şemsiyem",
+   74.22,
+   75.46
+  ],
+  [
+   "yok",
+   75.46,
+   75.78
+  ],
+  [
+   "benim",
+   75.78,
+   76.4
+  ],
+  [
+   "kaç",
+   77.1,
+   77.72
+  ],
+  [
+   "canım",
+   77.72,
+   78.22
+  ],
+  [
+   "kaldıysa",
+   78.22,
+   79.74
+  ],
+  [
+   "hepsi",
+   79.74,
+   80.56
+  ],
+  [
+   "senin",
+   80.56,
+   81.14
+  ],
+  [
+   "ya",
+   82.54,
+   83.32
+  ],
+  [
+   "üstüme",
+   83.32,
+   84.64
+  ],
+  [
+   "yağmur",
+   84.64,
+   85.78
+  ],
+  [
+   "dinmesin",
+   86.18,
+   87.34
+  ],
+  [
+   "sesin",
+   87.34,
+   88.46
+  ],
+  [
+   "ben",
+   88.98,
+   89.58
+  ],
+  [
+   "oyunu",
+   89.58,
+   90.12
+  ],
+  [
+   "değil",
+   90.12,
+   91.12
+  ],
+  [
+   "seni",
+   91.12,
+   92.56
+  ],
+  [
+   "kazandı",
+   92.56,
+   94.88
+  ],
+  [
+   "bir",
+   100.3,
+   100.92
+  ],
+  [
+   "el",
+   100.92,
+   101.2
+  ],
+  [
+   "daha",
+   101.2,
+   101.74
+  ],
+  [
+   "bir",
+   103.52,
+   103.82
+  ],
+  [
+   "ömür",
+   103.82,
+   104.48
+  ],
+  [
+   "daha",
+   104.48,
+   104.92
+  ],
+  [
+   "bir",
+   113.4,
+   114.02
+  ],
+  [
+   "el",
+   114.02,
+   114.36
+  ],
+  [
+   "daha",
+   114.36,
+   114.9
+  ],
+  [
+   "bir",
+   115.62,
+   116.76
+  ],
+  [
+   "ömür",
+   116.76,
+   117.48
+  ],
+  [
+   "daha",
+   117.48,
+   118.06
+  ],
+  [
+   "bir",
+   125.48,
+   126.72
+  ],
+  [
+   "el",
+   126.72,
+   126.92
+  ],
+  [
+   "daha",
+   126.92,
+   127.38
+  ],
+  [
+   "bir",
+   128.46,
+   129.78
+  ],
+  [
+   "ömür",
+   129.78,
+   130.4
+  ],
+  [
+   "daha",
+   130.4,
+   131.0
+  ]
+ ],
+ "lines": [
+  {
+   "line": "Gece üçtü, şehir susmuş, bir ekranın ışığında",
+   "start": 11.44,
+   "end": 17.02,
+   "score": 1.0
+  },
+  {
+   "line": "beş yabancı, tek harita, kaybolmuştum ormanında",
+   "start": 17.02,
+   "end": 23.42,
+   "score": 1.0
+  },
+  {
+   "line": "herkes kaçtı kuleden, bir tek sen geri döndün",
+   "start": 23.42,
+   "end": 29.68,
+   "score": 1.0
+  },
+  {
+   "line": "adın düştü ekrana: Yağmur... ben o gece düştüm",
+   "start": 31.22,
+   "end": 42.02,
+   "score": 0.53
+  },
+  {
+   "line": "Kalkan oldum sana, yüzünü bile bilmeden",
+   "start": 42.02,
+   "end": 47.28,
+   "score": 0.47
+  },
+  {
+   "line": "iyi misin yazdın bana, sabah oldu fark etmeden",
+   "start": 48.28,
+   "end": 57.04,
+   "score": 1.0
+  },
+  {
+   "line": "oyun çoktan bitmişti, ikimiz de çıkmadık",
+   "start": 57.9,
+   "end": 63.66,
+   "score": 1.0
+  },
+  {
+   "line": "iki ayrı pencereden aynı geceye baktık",
+   "start": 63.66,
+   "end": 69.54,
+   "score": 0.99
+  },
+  {
+   "line": "YAĞ ÜSTÜME YAĞMUR, şemsiyem yok benim",
+   "start": 70.54,
+   "end": 76.4,
+   "score": 0.99
+  },
+  {
+   "line": "kaç canım kaldıysa hepsi senin",
+   "start": 77.1,
+   "end": 81.14,
+   "score": 1.0
+  },
+  {
+   "line": "YAĞ ÜSTÜME YAĞMUR, dinmesin sesin",
+   "start": 82.54,
+   "end": 88.46,
+   "score": 0.98
+  },
+  {
+   "line": "ben oyunu değil, seni kazandım",
+   "start": 88.98,
+   "end": 94.88,
+   "score": 0.98
+  },
+  {
+   "line": "Bir an bağlantı koptu, dünya karardı",
+   "start": 100.3,
+   "end": 104.92,
+   "score": 0.4
+  },
+  {
+   "line": "ipler çözüldü, sözüm yarım kaldı",
+   "start": 128.46,
+   "end": 131.0,
+   "score": 0.36
+  },
+  {
+   "line": "Korkma, ben buradayım, bu bir ekran değil",
+   "start": null,
+   "end": null,
+   "score": 0
+  },
+  {
+   "line": "uzat elini, bu kez gerçek yağmur",
+   "start": null,
+   "end": null,
+   "score": 0
+  },
+  {
+   "line": "YAĞ ÜSTÜME YAĞMUR, şemsiyem yok benim",
+   "start": null,
+   "end": null,
+   "score": 0
+  },
+  {
+   "line": "kaç canım kaldıysa hepsi senin",
+   "start": null,
+   "end": null,
+   "score": 0
+  },
+  {
+   "line": "YAĞ ÜSTÜME YAĞMUR, dinmesin sesin",
+   "start": null,
+   "end": null,
+   "score": 0
+  },
+  {
+   "line": "ben oyunu değil, seni kazandım",
+   "start": null,
+   "end": null,
+   "score": 0
+  },
+  {
+   "line": "Oğulcan... bir el daha",
+   "start": null,
+   "end": null,
+   "score": 0
+  },
+  {
+   "line": "bir ömür daha",
+   "start": null,
+   "end": null,
+   "score": 0
+  }
+ ]
+}
