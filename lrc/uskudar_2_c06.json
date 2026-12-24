@@ -1,0 +1,156 @@
+{
+ "words": [
+  [
+   "üsküdar",
+   11.78,
+   12.84
+  ],
+  [
+   "a",
+   12.84,
+   13.14
+  ],
+  [
+   "gider",
+   13.14,
+   13.46
+  ],
+  [
+   "iken",
+   13.46,
+   14.54
+  ],
+  [
+   "aldı",
+   14.54,
+   15.34
+  ],
+  [
+   "da",
+   15.34,
+   15.66
+  ],
+  [
+   "bir",
+   15.66,
+   15.94
+  ],
+  [
+   "yağmur",
+   15.94,
+   19.44
+  ],
+  [
+   "üsküdar",
+   20.0,
+   21.34
+  ],
+  [
+   "a",
+   21.34,
+   21.74
+  ],
+  [
+   "gider",
+   21.74,
+   22.04
+  ],
+  [
+   "iken",
+   22.04,
+   23.06
+  ],
+  [
+   "aldı",
+   23.06,
+   23.72
+  ],
+  [
+   "da",
+   23.72,
+   23.94
+  ],
+  [
+   "bir",
+   23.94,
+   24.16
+  ],
+  [
+   "yağmur",
+   24.16,
+   25.48
+  ],
+  [
+   "üsküdar",
+   31.12,
+   32.52
+  ],
+  [
+   "a",
+   32.52,
+   32.58
+  ],
+  [
+   "gider",
+   32.58,
+   32.58
+  ],
+  [
+   "iken",
+   32.58,
+   32.58
+  ],
+  [
+   "aldı",
+   32.58,
+   32.58
+  ],
+  [
+   "da",
+   32.58,
+   32.58
+  ],
+  [
+   "bir",
+   32.58,
+   32.58
+  ],
+  [
+   "yağmur",
+   32.58,
+   32.58
+  ]
+ ],
+ "lines": [
+  {
+   "line": "Üsküdar'a gider iken aldı da bir yağmur",
+   "start": 12.84,
+   "end": 19.44,
+   "score": 0.9
+  },
+  {
+   "line": "Üsküdar'a gider iken aldı da bir yağmur",
+   "start": 21.34,
+   "end": 25.48,
+   "score": 0.9
+  },
+  {
+   "line": "Kâtibimin setresi uzun eteği çamur",
+   "start": 32.58,
+   "end": 32.58,
+   "score": 0.37
+  },
+  {
+   "line": "Kâtip benim ben kâtibin el ne karışır",
+   "start": null,
+   "end": null,
+   "score": 0
+  },
+  {
+   "line": "Kâtibime kolalı da gömlek ne güzel yaraşır",
+   "start": null,
+   "end": null,
+   "score": 0
+  }
+ ]
+}
