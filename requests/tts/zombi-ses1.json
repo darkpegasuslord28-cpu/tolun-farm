@@ -1,0 +1,545 @@
+{
+ "name": "zombi-ses1",
+ "lang": "tr",
+ "voices": {
+  "marti": {
+   "ref": "piper:tr_TR-fettah-medium",
+   "pitch": -1.5,
+   "exag": 0.65,
+   "cfg": 0.4
+  },
+  "yumruk": {
+   "ref": "piper:tr_TR-fahrettin-medium",
+   "pitch": -4.5,
+   "exag": 0.8,
+   "cfg": 0.35
+  },
+  "sessiz": {
+   "ref": "piper:en_GB-alan-medium",
+   "pitch": -2.5,
+   "exag": 0.35,
+   "cfg": 0.3
+  },
+  "vapur": {
+   "ref": "piper:en_US-norman-medium",
+   "pitch": -2,
+   "exag": 0.5,
+   "cfg": 0.35
+  },
+  "gece": {
+   "ref": "piper:tr_TR-dfki-medium",
+   "pitch": 2,
+   "exag": 0.75,
+   "cfg": 0.4
+  },
+  "yabanci": {
+   "ref": "piper:en_US-ryan-medium",
+   "pitch": -2,
+   "exag": 0.4,
+   "cfg": 0.35
+  },
+  "selma": {
+   "ref": "piper:en_GB-jenny_dioco-medium",
+   "pitch": -1,
+   "exag": 0.5,
+   "cfg": 0.4
+  },
+  "hasan": {
+   "ref": "piper:en_US-joe-medium",
+   "pitch": -1.5,
+   "exag": 0.55,
+   "cfg": 0.4
+  },
+  "yavuz": {
+   "ref": "piper:tr_TR-dfki-medium",
+   "pitch": -2.5,
+   "exag": 0.5,
+   "cfg": 0.4
+  },
+  "elif": {
+   "ref": "piper:en_US-amy-medium",
+   "pitch": 1,
+   "exag": 0.6,
+   "cfg": 0.4
+  },
+  "arif": {
+   "ref": "piper:tr_TR-fahrettin-medium",
+   "pitch": -1,
+   "exag": 0.4,
+   "cfg": 0.3
+  },
+  "kemal": {
+   "ref": "piper:en_US-john-medium",
+   "pitch": -3,
+   "exag": 0.4,
+   "cfg": 0.3
+  },
+  "ben": {
+   "ref": "piper:tr_TR-fettah-medium",
+   "pitch": 1,
+   "exag": 0.55,
+   "cfg": 0.4
+  }
+ },
+ "lines": [
+  {
+   "id": "marti_sel1",
+   "voice": "marti",
+   "text": "Bak sen, vapuru kaçırmış iki yolcu."
+  },
+  {
+   "id": "marti_sel2",
+   "voice": "marti",
+   "text": "Boğaz bizim, sokak bizim. Sen kiminsin?"
+  },
+  {
+   "id": "marti_c_kibir",
+   "voice": "marti",
+   "text": "Güldürme beni. Martı bile senden cesur."
+  },
+  {
+   "id": "marti_c_mizah",
+   "voice": "marti",
+   "text": "Komiksin be. Seni en son vururum."
+  },
+  {
+   "id": "marti_c_tehdit",
+   "voice": "marti",
+   "text": "Sesin titriyor evlat, elin de titrer mi?"
+  },
+  {
+   "id": "marti_c_baris",
+   "voice": "marti",
+   "text": "Barış mı? Karşılığında ne var?"
+  },
+  {
+   "id": "marti_vur",
+   "voice": "marti",
+   "text": "Ah! Bunu pahalıya ödersin!"
+  },
+  {
+   "id": "marti_ol",
+   "voice": "marti",
+   "text": "Denize... beni denize atın..."
+  },
+  {
+   "id": "marti_kaz",
+   "voice": "marti",
+   "text": "Bir balık daha ağa düştü."
+  },
+  {
+   "id": "marti_dost",
+   "voice": "marti",
+   "text": "Hoş geldin kaptan. Mal temiz, fiyat dostça."
+  },
+  {
+   "id": "marti_isgal",
+   "voice": "marti",
+   "text": "Bayrağımızı indirdiler! Bu burada bitmez!",
+   "exag": 0.95
+  },
+  {
+   "id": "marti_baskin",
+   "voice": "marti",
+   "text": "Işıkları söndürün, bu gece misafiriz."
+  },
+  {
+   "id": "yumruk_sel1",
+   "voice": "yumruk",
+   "text": "Burası sanayi, burada demir konuşur!",
+   "exag": 0.95
+  },
+  {
+   "id": "yumruk_sel2",
+   "voice": "yumruk",
+   "text": "Yanlış sokağa saptın aslanım."
+  },
+  {
+   "id": "yumruk_c_kibir",
+   "voice": "yumruk",
+   "text": "Seni şu preste ikiye katlarım!",
+   "exag": 0.95
+  },
+  {
+   "id": "yumruk_c_mizah",
+   "voice": "yumruk",
+   "text": "Ha ha! Sevdim seni, ama yine de ezeceğim."
+  },
+  {
+   "id": "yumruk_c_tehdit",
+   "voice": "yumruk",
+   "text": "Gel hele gel! Bir yumrukluk canın var!",
+   "exag": 0.95
+  },
+  {
+   "id": "yumruk_c_baris",
+   "voice": "yumruk",
+   "text": "Hurdan varsa konuşuruz, yoksa yürü."
+  },
+  {
+   "id": "yumruk_vur",
+   "voice": "yumruk",
+   "text": "Bu mu yani? Sivrisinek ısırdı!"
+  },
+  {
+   "id": "yumruk_ol",
+   "voice": "yumruk",
+   "text": "Demir... demir de paslanırmış..."
+  },
+  {
+   "id": "yumruk_kaz",
+   "voice": "yumruk",
+   "text": "Paspas ettik, sıradaki gelsin!"
+  },
+  {
+   "id": "yumruk_dost",
+   "voice": "yumruk",
+   "text": "Gel usta, bir çay koyalım sana."
+  },
+  {
+   "id": "yumruk_isgal",
+   "voice": "yumruk",
+   "text": "Atölyeyi aldılar! Toplanın lan!",
+   "exag": 0.95
+  },
+  {
+   "id": "yumruk_baskin",
+   "voice": "yumruk",
+   "text": "Kırın kapıyı, içeri girin!",
+   "exag": 0.95
+  },
+  {
+   "id": "sessiz_sel1",
+   "voice": "sessiz",
+   "text": "Şşş... onlar uyanıyor."
+  },
+  {
+   "id": "sessiz_sel2",
+   "voice": "sessiz",
+   "text": "Kalabalık seni çağırıyor... duymuyor musun?"
+  },
+  {
+   "id": "sessiz_c_kibir",
+   "voice": "sessiz",
+   "text": "Gurur... çürüyen ilk şeydir."
+  },
+  {
+   "id": "sessiz_c_mizah",
+   "voice": "sessiz",
+   "text": "Gül... son gülüşün güzel olsun."
+  },
+  {
+   "id": "sessiz_c_tehdit",
+   "voice": "sessiz",
+   "text": "Ölüm bize komşu... sana misafir."
+  },
+  {
+   "id": "sessiz_c_baris",
+   "voice": "sessiz",
+   "text": "Diz çök... ve sessiz ol."
+  },
+  {
+   "id": "sessiz_vur",
+   "voice": "sessiz",
+   "text": "Acı... sonunda..."
+  },
+  {
+   "id": "sessiz_ol",
+   "voice": "sessiz",
+   "text": "Geri... döneceğim..."
+  },
+  {
+   "id": "sessiz_kaz",
+   "voice": "sessiz",
+   "text": "Artık sen de bizdensin."
+  },
+  {
+   "id": "sessiz_dost",
+   "voice": "sessiz",
+   "text": "Sen duyuyorsun... değil mi?"
+  },
+  {
+   "id": "sessiz_isgal",
+   "voice": "sessiz",
+   "text": "Mabedi kirlettiler... uyandırın hepsini!",
+   "exag": 0.95
+  },
+  {
+   "id": "sessiz_baskin",
+   "voice": "sessiz",
+   "text": "Kapını çalmayacağız... zaten içerideyiz."
+  },
+  {
+   "id": "vapur_sel1",
+   "voice": "vapur",
+   "text": "Dur bakalım evladım, bu iskele özel mülk."
+  },
+  {
+   "id": "vapur_sel2",
+   "voice": "vapur",
+   "text": "Kırk yıl deniz gördüm, senin gibisini görmedim."
+  },
+  {
+   "id": "vapur_c_kibir",
+   "voice": "vapur",
+   "text": "Dalga büyük konuşanı önce yutar evlat."
+  },
+  {
+   "id": "vapur_c_mizah",
+   "voice": "vapur",
+   "text": "Hah! Rahmetli çımacıya benziyorsun."
+  },
+  {
+   "id": "vapur_c_tehdit",
+   "voice": "vapur",
+   "text": "Çapayı boynuna takarım, haberin olsun!"
+  },
+  {
+   "id": "vapur_c_baris",
+   "voice": "vapur",
+   "text": "Hah şöyle. Gel, otur, anlaşalım."
+  },
+  {
+   "id": "vapur_vur",
+   "voice": "vapur",
+   "text": "Ah belim! Terbiyesiz!"
+  },
+  {
+   "id": "vapur_ol",
+   "voice": "vapur",
+   "text": "Son vapur... kalkıyor..."
+  },
+  {
+   "id": "vapur_kaz",
+   "voice": "vapur",
+   "text": "Yazık oldu, sıcakkanlı çocuktu."
+  },
+  {
+   "id": "vapur_dost",
+   "voice": "vapur",
+   "text": "Hoş geldin evladım, çay demli."
+  },
+  {
+   "id": "vapur_isgal",
+   "voice": "vapur",
+   "text": "Gemiyi terk etmek yok! Geri alın!",
+   "exag": 0.95
+  },
+  {
+   "id": "vapur_baskin",
+   "voice": "vapur",
+   "text": "Yanaşıyoruz, halatları atın!",
+   "exag": 0.95
+  },
+  {
+   "id": "gece_sel1",
+   "voice": "gece",
+   "text": "Vay vay vay, gece avı başlasın!"
+  },
+  {
+   "id": "gece_sel2",
+   "voice": "gece",
+   "text": "Kaç bakalım, on saniye avansın var!"
+  },
+  {
+   "id": "gece_c_kibir",
+   "voice": "gece",
+   "text": "Sen mi? Beni mi? Rüyanda görürsün!"
+  },
+  {
+   "id": "gece_c_mizah",
+   "voice": "gece",
+   "text": "Oha, iyiydi bu! Neyse, öl artık."
+  },
+  {
+   "id": "gece_c_tehdit",
+   "voice": "gece",
+   "text": "Motor sesini duyduğunda çok geç olacak!"
+  },
+  {
+   "id": "gece_c_baris",
+   "voice": "gece",
+   "text": "Tamam be, sıkıldım zaten. Yolun açık olsun."
+  },
+  {
+   "id": "gece_vur",
+   "voice": "gece",
+   "text": "Hop! Montum yeniydi!"
+  },
+  {
+   "id": "gece_ol",
+   "voice": "gece",
+   "text": "Hız... biraz fazla geldi..."
+  },
+  {
+   "id": "gece_kaz",
+   "voice": "gece",
+   "text": "Skor tabelasına yazın, bir sıfır!"
+  },
+  {
+   "id": "gece_dost",
+   "voice": "gece",
+   "text": "Kanka gel, sana tam gaz mal var!"
+  },
+  {
+   "id": "gece_isgal",
+   "voice": "gece",
+   "text": "Garaj gitti garaj! Bastırın!",
+   "exag": 0.95
+  },
+  {
+   "id": "gece_baskin",
+   "voice": "gece",
+   "text": "Gazı köklüyoruz, tutunun!",
+   "exag": 0.95
+  },
+  {
+   "id": "yabanci_selam",
+   "voice": "yabanci",
+   "text": "Dur, ateş etme. Yalnızca konuşmak istiyorum."
+  },
+  {
+   "id": "yabanci_tuccar",
+   "voice": "yabanci",
+   "text": "Adımı sorma, malıma bak."
+  },
+  {
+   "id": "yabanci_yarali",
+   "voice": "yabanci",
+   "text": "Lütfen... çok kan kaybettim..."
+  },
+  {
+   "id": "yabanci_pusu",
+   "voice": "yabanci",
+   "text": "Özür dilerim. Onlar beni zorladı."
+  },
+  {
+   "id": "yabanci_harita",
+   "voice": "yabanci",
+   "text": "Bu haritayı al. Ben artık kazamam."
+  },
+  {
+   "id": "yabanci_sagol",
+   "voice": "yabanci",
+   "text": "Bunu unutmayacağım."
+  },
+  {
+   "id": "yabanci_katil",
+   "voice": "yabanci",
+   "text": "Yalnız ölmektense, seninle yürürüm."
+  },
+  {
+   "id": "selma_selam",
+   "voice": "selma",
+   "text": "Hayattasınız! Şükürler olsun."
+  },
+  {
+   "id": "selma_iyi",
+   "voice": "selma",
+   "text": "Tamam, sardım. Bugünlük bu kadar."
+  },
+  {
+   "id": "selma_gece",
+   "voice": "selma",
+   "text": "Gece dışarıda kalmayın, ne olur."
+  },
+  {
+   "id": "hasan_selam",
+   "voice": "hasan",
+   "text": "Kırk yıldır motor tamir ederim, böylesini görmedim."
+  },
+  {
+   "id": "hasan_iyi",
+   "voice": "hasan",
+   "text": "Eline sağlık, tam aradığım parça!"
+  },
+  {
+   "id": "yavuz_selam",
+   "voice": "yavuz",
+   "text": "Dur! Isırıldın mı?"
+  },
+  {
+   "id": "yavuz_iyi",
+   "voice": "yavuz",
+   "text": "Senin gibiler azaldı."
+  },
+  {
+   "id": "elif_selam",
+   "voice": "elif",
+   "text": "Dünya yıkılsa da ders sürer."
+  },
+  {
+   "id": "elif_iyi",
+   "voice": "elif",
+   "text": "Aferin! İşte bu!"
+  },
+  {
+   "id": "elif_kotu",
+   "voice": "elif",
+   "text": "Hiç olmadı. Yarın yine dene."
+  },
+  {
+   "id": "arif_selam",
+   "voice": "arif",
+   "text": "Gel evlat, otur şöyle."
+  },
+  {
+   "id": "arif_iyi",
+   "voice": "arif",
+   "text": "Aferin evlat, bu da senin hakkın."
+  },
+  {
+   "id": "arif_kotu",
+   "voice": "arif",
+   "text": "Olmadı evlat, düşün de gel."
+  },
+  {
+   "id": "kemal_selam",
+   "voice": "kemal",
+   "text": "Tepeye hoş geldiniz. Telsiz susalı çok oldu."
+  },
+  {
+   "id": "kemal_basla",
+   "voice": "kemal",
+   "text": "Yayındayız! Bütün şehir bizi duyuyor!"
+  },
+  {
+   "id": "kemal_son",
+   "voice": "kemal",
+   "text": "Helikopter geliyor! Dayanın, geliyor!",
+   "exag": 0.95
+  },
+  {
+   "id": "ben_kibir",
+   "voice": "ben",
+   "text": "Bu şehir bana dar gelir, çekil önümden."
+  },
+  {
+   "id": "ben_mizah",
+   "voice": "ben",
+   "text": "Tipine bak, zombiler senden kaçar."
+  },
+  {
+   "id": "ben_tehdit",
+   "voice": "ben",
+   "text": "Bir adım daha at, son adımın olur."
+  },
+  {
+   "id": "ben_baris",
+   "voice": "ben",
+   "text": "Kimsenin ölmesi gerekmiyor. İndir silahını."
+  },
+  {
+   "id": "ben_yardim",
+   "voice": "ben",
+   "text": "Yaralandım, bana yardım et!",
+   "exag": 0.95
+  },
+  {
+   "id": "ben_gel",
+   "voice": "ben",
+   "text": "Yanıma gel, çabuk!",
+   "exag": 0.95
+  }
+ ]
+}
