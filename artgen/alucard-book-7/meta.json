@@ -1,0 +1,43 @@
+{
+ "name": "alucard-book-7",
+ "model": "Lykon/dreamshaper-8",
+ "license": "CreativeML OpenRAIL-M (model); outputs ours",
+ "shots": [
+  {
+   "id": "smithforge_v0",
+   "prompt": "an old bald blacksmith with a long white beard and a leather apron hammering a glowing armored gauntlet on an anvil, sparks flying, dark workshop, forge fire, storybook illustration, ink and watercolor, muted earthy palette with deep blues and warm ochre, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, detailed",
+   "seed": 3348,
+   "sec": 138.6
+  },
+  {
+   "id": "smithforge_v1",
+   "prompt": "an old bald blacksmith with a long white beard and a leather apron hammering a glowing armored gauntlet on an anvil, sparks flying, dark workshop, forge fire, storybook illustration, ink and watercolor, muted earthy palette with deep blues and warm ochre, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, detailed",
+   "seed": 3355,
+   "sec": 138.8
+  },
+  {
+   "id": "smithforge_v2",
+   "prompt": "an old bald blacksmith with a long white beard and a leather apron hammering a glowing armored gauntlet on an anvil, sparks flying, dark workshop, forge fire, storybook illustration, ink and watercolor, muted earthy palette with deep blues and warm ochre, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, detailed",
+   "seed": 3362,
+   "sec": 138.6
+  },
+  {
+   "id": "smithlook_v0",
+   "prompt": "an old bald blacksmith with a long white beard and a leather apron looking up from his anvil in shock and sorrow, hammer lowered, firelight on his face, storybook illustration, ink and watercolor, muted earthy palette with deep blues and warm ochre, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, detailed",
+   "seed": 3377,
+   "sec": 138.7
+  },
+  {
+   "id": "smithlook_v1",
+   "prompt": "an old bald blacksmith with a long white beard and a leather apron looking up from his anvil in shock and sorrow, hammer lowered, firelight on his face, storybook illustration, ink and watercolor, muted earthy palette with deep blues and warm ochre, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, detailed",
+   "seed": 3384,
+   "sec": 139.1
+  },
+  {
+   "id": "smithlook_v2",
+   "prompt": "an old bald blacksmith with a long white beard and a leather apron looking up from his anvil in shock and sorrow, hammer lowered, firelight on his face, storybook illustration, ink and watercolor, muted earthy palette with deep blues and warm ochre, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, detailed",
+   "seed": 3391,
+   "sec": 138.4
+  }
+ ]
+}
