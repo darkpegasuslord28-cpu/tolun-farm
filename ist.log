@@ -1,0 +1,5 @@
+/home/runner/work/tolun-farm/tolun-farm/tools/zombi_ist.py:15: DeprecationWarning: The 'shapely.ops.transform()' function is deprecated. Use 'shapely.transform()' or 'shapely.transform_coordseq()' instead. See https://shapely.readthedocs.io/en/latest/manual.html#shapely.ops.transform for more details.
+  return transform(lambda x,y,z=None:P(x,y),g)
+ham 200142 55212 180 236 7234 36127 336 156
+poligon 8 deniz km2 68.00158893098191
+dosya 285 MB 17.757432 [('?', 161014), ('apartman', 21497), ('ev', 2276), ('market', 2020), ('lokanta', 2010), ('okul', 1468), ('ofis', 1315), ('kahve', 1251), ('ibadet', 1215), ('otel', 1106), ('giyim', 1029), ('eczane', 925), ('insaat', 537), ('hastane', 491), ('sanayi', 406), ('banka', 385), ('elektronik', 288), ('firin', 208), ('istasyon', 176), ('benzin', 122), ('muze', 103), ('tamir', 68), ('kitapci', 63), ('nalbur', 62), ('karakol', 61), ('garaj', 27), ('itfaiye', 19)] mahalle 320 durak 156
