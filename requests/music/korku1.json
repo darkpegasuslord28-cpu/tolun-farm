@@ -1,0 +1,4 @@
+{"name":"korku1","tracks":[
+{"id":"giris","title":"giris","caption":"haunting horror lullaby, detuned old music box melody, sparse felt piano, distant cello drone, creaky vinyl texture, sad and frightening, lonely apartment at night, very slow, instrumental, no vocals","duration":80,"bpm":56,"keyscale":"A minor","seed":1301,"steps":8},
+{"id":"son","title":"son","caption":"tender emotional ending, warm solo piano and soft strings, sunrise after a long night, two siblings, bittersweet, gentle, cinematic, instrumental, no vocals","duration":80,"bpm":62,"keyscale":"C major","seed":1302,"steps":8},
+{"id":"gerilim","title":"gerilim","caption":"extreme horror suspense ambient, deep sub drone, bowed metal scrapes, slow dissonant string cluster rising, no melody, no drums, sparse, terrifying, instrumental, no vocals, loopable","duration":100,"bpm":50,"keyscale":"C minor","seed":1303,"steps":8}]}
