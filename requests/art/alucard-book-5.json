@@ -1,0 +1,41 @@
+{
+ "name": "alucard-book-5",
+ "style": "",
+ "negative": "text, letters, words, watermark, logo, signature, photo, 3d render, cgi, blurry, lowres, deformed hands, extra limbs, extra fingers, nsfw, anime, cleavage",
+ "width": 1024,
+ "height": 704,
+ "steps": 6,
+ "cfg": 1.5,
+ "shots": [
+  {
+   "id": "barren_v0",
+   "prompt": "a cursed barren ash plain at night, a shadow demon with burning red eyes and horns of smoke rising from the fog, storybook illustration, ink and watercolor, muted earthy palette with deep blues and warm ochre, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, detailed",
+   "seed": 3232
+  },
+  {
+   "id": "barren_v1",
+   "prompt": "a cursed barren ash plain at night, a shadow demon with burning red eyes and horns of smoke rising from the fog, storybook illustration, ink and watercolor, muted earthy palette with deep blues and warm ochre, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, detailed",
+   "seed": 3239
+  },
+  {
+   "id": "barren_v2",
+   "prompt": "a cursed barren ash plain at night, a shadow demon with burning red eyes and horns of smoke rising from the fog, storybook illustration, ink and watercolor, muted earthy palette with deep blues and warm ochre, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, detailed",
+   "seed": 3246
+  },
+  {
+   "id": "blade_v0",
+   "prompt": "a shadow demon slashing a curved blade of black smoke and purple fire through the air, sparks, ash wasteland, dynamic, storybook illustration, ink and watercolor, muted earthy palette with deep blues and warm ochre, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, detailed",
+   "seed": 3261
+  },
+  {
+   "id": "blade_v1",
+   "prompt": "a shadow demon slashing a curved blade of black smoke and purple fire through the air, sparks, ash wasteland, dynamic, storybook illustration, ink and watercolor, muted earthy palette with deep blues and warm ochre, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, detailed",
+   "seed": 3268
+  },
+  {
+   "id": "blade_v2",
+   "prompt": "a shadow demon slashing a curved blade of black smoke and purple fire through the air, sparks, ash wasteland, dynamic, storybook illustration, ink and watercolor, muted earthy palette with deep blues and warm ochre, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, detailed",
+   "seed": 3275
+  }
+ ]
+}
