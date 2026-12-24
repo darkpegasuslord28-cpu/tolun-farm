@@ -1,0 +1,106 @@
+{
+ "words": [
+  [
+   "bir",
+   0.0,
+   0.1
+  ],
+  [
+   "çift",
+   0.1,
+   0.6
+  ],
+  [
+   "selamına",
+   0.6,
+   0.62
+  ],
+  [
+   "güveniyorum",
+   0.62,
+   0.62
+  ],
+  [
+   "gel",
+   7.24,
+   8.64
+  ],
+  [
+   "otur",
+   8.64,
+   8.84
+  ],
+  [
+   "yanıma",
+   8.84,
+   26.38
+  ],
+  [
+   "hallerimi",
+   26.38,
+   28.06
+  ],
+  [
+   "söyleyim",
+   28.06,
+   29.98
+  ],
+  [
+   "gel",
+   33.36,
+   34.76
+  ],
+  [
+   "otur",
+   34.76,
+   35.28
+  ],
+  [
+   "yanıma",
+   35.28,
+   37.22
+  ],
+  [
+   "hallerimi",
+   37.22,
+   38.52
+  ],
+  [
+   "söyleyim",
+   38.52,
+   40.72
+  ]
+ ],
+ "lines": [
+  {
+   "line": "Gesi bağlarında dolanıyorum",
+   "start": 0.1,
+   "end": 0.62,
+   "score": 0.54
+  },
+  {
+   "line": "Yitirdim yârimi aman aranıyorum",
+   "start": 28.06,
+   "end": 37.22,
+   "score": 0.37
+  },
+  {
+   "line": "Bir çift selamına güveniyorum",
+   "start": null,
+   "end": null,
+   "score": 0.26
+  },
+  {
+   "line": "Gel otur yanıma hallerimi söyleyim",
+   "start": 37.22,
+   "end": 40.72,
+   "score": 0.69
+  },
+  {
+   "line": "Halimden bilmiyor ben o yâri neyleyim",
+   "start": null,
+   "end": null,
+   "score": 0
+  }
+ ]
+}
