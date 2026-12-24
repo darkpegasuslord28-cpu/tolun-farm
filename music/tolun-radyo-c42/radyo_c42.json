@@ -1,0 +1,15 @@
+{
+ "id": "radyo_c42",
+ "title": "Çal Radyo",
+ "caption": "dreamy orchestral Turkish pop, pure emotional female vocal from the first second, harp, celesta, violins, soft timpani, magical film score chorus, bittersweet, clear vocals",
+ "bpm": 80,
+ "keyscale": "G minor",
+ "lyrics": "[verse - female vocal, soft, intimate]\nTozlu radyo yandı gece kendi kendine\ndedemin sesi doldu eski evin içine\n\n[Chorus - soaring, emotional, strings]\nÇAL RADYO ÇAL, dedem gelsin yine\nbir şarkılık izin ver, sarılayım elinden\nÇAL RADYO ÇAL, sabah olmasın\no gitti, ama sesi bende kalsın\n\n[Outro - soft, music box]",
+ "duration": 52,
+ "steps": 14,
+ "lang": "tr",
+ "seed": 42,
+ "gen_seconds": 186,
+ "model": "ACE-Step 1.5 turbo (MIT)",
+ "credit": "Music generated with ACE-Step 1.5 (MIT License)"
+}
