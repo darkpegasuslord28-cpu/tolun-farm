@@ -1,0 +1,17 @@
+{
+ "id": "uskudar_2_c06",
+ "title": "uskudar-2",
+ "caption": "Turkish folk song, dark romantic duet, raspy gravelly rock male voice and soft breathy whispering female voice, electric guitar, warm bass, brushed drums, strings, expressive singing, clear Turkish diction, studio quality",
+ "bpm": 84,
+ "keyscale": "G minor",
+ "lyrics": "[Verse 1 - male vocal, raspy rock voice]\nÜsküdar'a gider iken aldı da bir yağmur\n\n[Verse 2 - female vocal, soft breathy whisper]\nÜsküdar'a gider iken aldı da bir yağmur\n\n[Verse 3 - male vocal, raspy rock voice]\nKâtibimin setresi uzun eteği çamur\n\n[Chorus - female vocal, soft breathy whisper]\nKâtip benim ben kâtibin el ne karışır\n\n[Chorus - both voices together]\nKâtibime kolalı da gömlek ne güzel yaraşır",
+ "duration": 32.6,
+ "steps": 12,
+ "lang": "tr",
+ "seed": 7,
+ "src": "requests/guides/uskudar-2.ogg",
+ "cover": 0.6,
+ "gen_seconds": 295,
+ "model": "ACE-Step 1.5 turbo (MIT)",
+ "credit": "Music generated with ACE-Step 1.5 (MIT License)"
+}
