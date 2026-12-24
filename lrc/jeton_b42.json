@@ -1,0 +1,90 @@
+{
+ "words": [
+  [
+   "saldırma",
+   5.84,
+   7.24
+  ],
+  [
+   "saldırma",
+   7.24,
+   9.66
+  ],
+  [
+   "saldırma",
+   15.5,
+   16.9
+  ],
+  [
+   "bu",
+   50.58,
+   51.98
+  ],
+  [
+   "dizinin",
+   51.98,
+   51.98
+  ],
+  [
+   "betimlemesi",
+   51.98,
+   51.98
+  ],
+  [
+   "trt",
+   51.98,
+   51.98
+  ],
+  [
+   "tarafından",
+   51.98,
+   51.98
+  ],
+  [
+   "sesli",
+   51.98,
+   51.98
+  ],
+  [
+   "betimleme",
+   51.98,
+   51.98
+  ],
+  [
+   "derneğine",
+   51.98,
+   51.98
+  ],
+  [
+   "yaptırılmıştır",
+   51.98,
+   51.98
+  ]
+ ],
+ "lines": [
+  {
+   "line": "Son jeton düştü, sesin yarım kaldı",
+   "start": 51.98,
+   "end": 51.98,
+   "score": 0.42
+  },
+  {
+   "line": "gurbet akşamında içim sana daldı",
+   "start": null,
+   "end": null,
+   "score": 0
+  },
+  {
+   "line": "Kapatma anne, bir nefes daha dur",
+   "start": null,
+   "end": null,
+   "score": 0
+  },
+  {
+   "line": "bu ahize soğuk, senin sesin yurdum",
+   "start": null,
+   "end": null,
+   "score": 0
+  }
+ ]
+}
