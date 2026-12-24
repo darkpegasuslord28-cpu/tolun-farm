@@ -1,0 +1,17 @@
+{
+ "id": "gesi_girtlak_en_c90s7",
+ "title": "Gesi Bağları gırtlak",
+ "caption": "Anatolian folk metal, male vocal only, guttural throat singing, very deep raspy growling bass voice from the throat, steppe overtone drone, dark sensual slow groove, down-tuned distorted guitars, crushing halftime drums, electric baglama riff, male war choir, cinematic, clear diction, studio quality",
+ "bpm": 80,
+ "keyscale": "A minor",
+ "lyrics": "[Verse 1 - male vocal, guttural throat singing, very deep growl]\nIn the vineyards of Gesi I wander alone\nI have lost my beloved, aman, I search on\n\n[Verse 2 - male vocal, guttural throat singing, very deep growl]\nOne single word from you is all that I hold\nCome sit down beside me, hear the pain in my soul\n\n[Chorus - male vocal, guttural throat singing, very deep growl, male war choir behind]\nShe knows not my sorrow, oh what can I do\n\n[Outro - throat singing drone, heavy riff]",
+ "duration": 42.1,
+ "steps": 14,
+ "lang": "en",
+ "seed": 7,
+ "src": "requests/guides/gesi-girtlak.ogg",
+ "cover": 0.9,
+ "gen_seconds": 246,
+ "model": "ACE-Step 1.5 turbo (MIT)",
+ "credit": "Music generated with ACE-Step 1.5 (MIT License)"
+}
