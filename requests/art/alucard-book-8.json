@@ -1,0 +1,41 @@
+{
+ "name": "alucard-book-8",
+ "style": "",
+ "negative": "text, letters, words, watermark, logo, signature, photo, 3d render, cgi, blurry, lowres, deformed hands, extra limbs, extra fingers, nsfw, anime, cleavage",
+ "width": 1024,
+ "height": 704,
+ "steps": 6,
+ "cfg": 1.5,
+ "shots": [
+  {
+   "id": "greedy_v0",
+   "prompt": "three arrogant noble knights in gold-trimmed armor laughing around a war table with maps and wine goblets, candlelight, smug, storybook illustration, ink and watercolor, muted earthy palette with deep blues and warm ochre, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, detailed",
+   "seed": 3406
+  },
+  {
+   "id": "greedy_v1",
+   "prompt": "three arrogant noble knights in gold-trimmed armor laughing around a war table with maps and wine goblets, candlelight, smug, storybook illustration, ink and watercolor, muted earthy palette with deep blues and warm ochre, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, detailed",
+   "seed": 3413
+  },
+  {
+   "id": "greedy_v2",
+   "prompt": "three arrogant noble knights in gold-trimmed armor laughing around a war table with maps and wine goblets, candlelight, smug, storybook illustration, ink and watercolor, muted earthy palette with deep blues and warm ochre, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, detailed",
+   "seed": 3420
+  },
+  {
+   "id": "holdline_v0",
+   "prompt": "a tall knight with a short brown beard in dented blue-steel armor and a crimson sash standing alone on a hill with his sword raised against a huge horde of shadow demons with red eyes, storm, heroic, storybook illustration, ink and watercolor, muted earthy palette with deep blues and warm ochre, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, detailed",
+   "seed": 3435
+  },
+  {
+   "id": "holdline_v1",
+   "prompt": "a tall knight with a short brown beard in dented blue-steel armor and a crimson sash standing alone on a hill with his sword raised against a huge horde of shadow demons with red eyes, storm, heroic, storybook illustration, ink and watercolor, muted earthy palette with deep blues and warm ochre, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, detailed",
+   "seed": 3442
+  },
+  {
+   "id": "holdline_v2",
+   "prompt": "a tall knight with a short brown beard in dented blue-steel armor and a crimson sash standing alone on a hill with his sword raised against a huge horde of shadow demons with red eyes, storm, heroic, storybook illustration, ink and watercolor, muted earthy palette with deep blues and warm ochre, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, detailed",
+   "seed": 3449
+  }
+ ]
+}
