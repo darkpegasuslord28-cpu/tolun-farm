@@ -1,0 +1,15 @@
+{
+ "id": "soba_b7",
+ "title": "Sobanın Başında",
+ "caption": "nostalgic Turkish Anatolian ballad, warm husky male vocal from the first second, bağlama and piano, cello, swelling strings, heartfelt chorus, cinematic, clear diction",
+ "bpm": 76,
+ "keyscale": "A minor",
+ "lyrics": "[Chorus - emotional, warm, sung immediately]\nSobanın başında kaldı çocukluğum\nmandalina kokan o küçük odam\nElektrik kesilse yine o gece\nannem masal anlatsa, büyümesem ben\n\n[Outro - soft]",
+ "duration": 52,
+ "steps": 14,
+ "lang": "tr",
+ "seed": 7,
+ "gen_seconds": 234,
+ "model": "ACE-Step 1.5 turbo (MIT)",
+ "credit": "Music generated with ACE-Step 1.5 (MIT License)"
+}
