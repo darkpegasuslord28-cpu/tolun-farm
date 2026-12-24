@@ -1,0 +1,25 @@
+{
+ "name": "alucard-book-12",
+ "model": "Lykon/dreamshaper-8",
+ "license": "CreativeML OpenRAIL-M (model); outputs ours",
+ "shots": [
+  {
+   "id": "dawn_v0",
+   "prompt": "a golden dawn breaking over endless mountains and a distant castle, rays of light, hope, storybook illustration, ink and watercolor, muted earthy palette with deep blues and warm ochre, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, detailed",
+   "seed": 3638,
+   "sec": 135.3
+  },
+  {
+   "id": "dawn_v1",
+   "prompt": "a golden dawn breaking over endless mountains and a distant castle, rays of light, hope, storybook illustration, ink and watercolor, muted earthy palette with deep blues and warm ochre, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, detailed",
+   "seed": 3645,
+   "sec": 134.3
+  },
+  {
+   "id": "dawn_v2",
+   "prompt": "a golden dawn breaking over endless mountains and a distant castle, rays of light, hope, storybook illustration, ink and watercolor, muted earthy palette with deep blues and warm ochre, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, detailed",
+   "seed": 3652,
+   "sec": 135.4
+  }
+ ]
+}
