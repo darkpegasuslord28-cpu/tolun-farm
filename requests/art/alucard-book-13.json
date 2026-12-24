@@ -1,0 +1,36 @@
+{
+ "name": "alucard-book-13",
+ "style": "",
+ "negative": "text, letters, words, watermark, logo, signature, photo, 3d render, cgi, blurry, lowres, deformed hands, extra limbs, extra fingers, nsfw, anime",
+ "width": 1024,
+ "height": 704,
+ "steps": 6,
+ "cfg": 1.5,
+ "shots": [
+  {
+   "id": "prologue_v0",
+   "prompt": "a vast fantasy land at dawn: a kingdom of white castles and golden fields on the left, and on the right a dark chasm of the abyss glowing with demon fires, epic panorama, storybook illustration, ink and watercolor, muted earthy palette with deep blues and warm ochre, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, detailed",
+   "seed": 4000
+  },
+  {
+   "id": "prologue_v1",
+   "prompt": "a vast fantasy land at dawn: a kingdom of white castles and golden fields on the left, and on the right a dark chasm of the abyss glowing with demon fires, epic panorama, storybook illustration, ink and watercolor, muted earthy palette with deep blues and warm ochre, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, detailed",
+   "seed": 4007
+  },
+  {
+   "id": "prologue_v2",
+   "prompt": "a vast fantasy land at dawn: a kingdom of white castles and golden fields on the left, and on the right a dark chasm of the abyss glowing with demon fires, epic panorama, storybook illustration, ink and watercolor, muted earthy palette with deep blues and warm ochre, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, detailed",
+   "seed": 4014
+  },
+  {
+   "id": "promise_v0",
+   "prompt": "a small boy in a hooded brown cloak kneeling by a candle at a window at night, holding a wooden sword to his chest, making a vow, face hidden, storybook illustration, ink and watercolor, muted earthy palette with deep blues and warm ochre, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, detailed",
+   "seed": 4031
+  },
+  {
+   "id": "promise_v1",
+   "prompt": "a small boy in a hooded brown cloak kneeling by a candle at a window at night, holding a wooden sword to his chest, making a vow, face hidden, storybook illustration, ink and watercolor, muted earthy palette with deep blues and warm ochre, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, detailed",
+   "seed": 4038
+  }
+ ]
+}
