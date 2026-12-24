@@ -1,0 +1,36 @@
+{
+ "name": "tolun-radyo-dekor",
+ "style": "painted theatre backdrop, oil painting on canvas, rich brush strokes, cinematic, magical atmosphere, highly detailed, no people, no text",
+ "negative": "people, person, face, text, letters, watermark, logo, signature, frame, border, blurry, lowres, childish",
+ "width": 640,
+ "height": 896,
+ "steps": 7,
+ "cfg": 1.6,
+ "shots": [
+  {
+   "id": "koy",
+   "prompt": "small anatolian village at night under an enormous starry sky, stone houses with warm windows, snowy mountains, deep blue",
+   "seed": 5
+  },
+  {
+   "id": "koy2",
+   "prompt": "snowy anatolian village at night, warm lit windows, milky way, moonlight, deep blue",
+   "seed": 31
+  },
+  {
+   "id": "altin",
+   "prompt": "swirling golden galaxy of light in a deep teal night sky, glowing dust, magical clouds",
+   "seed": 8
+  },
+  {
+   "id": "altin2",
+   "prompt": "sea of clouds glowing golden from within at night, floating lights, stars, dreamlike, teal and gold",
+   "seed": 44
+  },
+  {
+   "id": "oda",
+   "prompt": "old wooden attic wall at night with moonlight, faded floral wallpaper, dusty shelves, dark blue shadows",
+   "seed": 12
+  }
+ ]
+}

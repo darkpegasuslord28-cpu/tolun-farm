@@ -1,0 +1,18 @@
+{
+ "name": "tolun-radyo-a7",
+ "lang": "tr",
+ "tracks": [
+  {
+   "id": "radyo_a7",
+   "title": "Çal Radyo",
+   "caption": "magical cinematic Turkish waltz ballad, tender clear young female voice, vocals start immediately, music box and felt piano, warm clarinet, swelling orchestral strings in the chorus, nostalgic, enchanting, tearful, clear diction, studio quality",
+   "bpm": 88,
+   "keyscale": "D minor",
+   "lyrics": "[verse - female vocal, soft, intimate]\nTozlu radyo yandı gece kendi kendine\ndedemin sesi doldu eski evin içine\n\n[Chorus - soaring, emotional, strings]\nÇAL RADYO ÇAL, dedem gelsin yine\nbir şarkılık izin ver, sarılayım elinden\nÇAL RADYO ÇAL, sabah olmasın\no gitti, ama sesi bende kalsın\n\n[Outro - soft, music box]",
+   "duration": 52,
+   "steps": 14,
+   "lang": "tr",
+   "seed": 7
+  }
+ ]
+}
