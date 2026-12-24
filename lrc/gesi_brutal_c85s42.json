@@ -1,0 +1,81 @@
+{
+ "words": [
+  [
+   "yitirdim",
+   9.46,
+   10.86
+  ],
+  [
+   "yrimi",
+   10.86,
+   12.26
+  ],
+  [
+   "aranıyorum",
+   12.26,
+   13.82
+  ],
+  [
+   "yitirdim",
+   22.08,
+   23.48
+  ],
+  [
+   "yrimi",
+   23.48,
+   24.88
+  ],
+  [
+   "aranıyorum",
+   24.88,
+   26.88
+  ],
+  [
+   "yitirdim",
+   31.12,
+   32.52
+  ],
+  [
+   "yrimi",
+   32.52,
+   33.92
+  ],
+  [
+   "aranıyorum",
+   33.92,
+   36.48
+  ]
+ ],
+ "lines": [
+  {
+   "line": "Gesi bağlarında dolanıyorum",
+   "start": 32.52,
+   "end": 36.48,
+   "score": 0.56
+  },
+  {
+   "line": "Yitirdim yârimi aman aranıyorum",
+   "start": null,
+   "end": null,
+   "score": 0
+  },
+  {
+   "line": "Bir çift selamına güveniyorum",
+   "start": null,
+   "end": null,
+   "score": 0
+  },
+  {
+   "line": "Gel otur yanıma hallerimi söyleyim",
+   "start": null,
+   "end": null,
+   "score": 0
+  },
+  {
+   "line": "Halimden bilmiyor ben o yâri neyleyim",
+   "start": null,
+   "end": null,
+   "score": 0
+  }
+ ]
+}
