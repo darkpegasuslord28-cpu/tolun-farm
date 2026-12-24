@@ -1,0 +1,98 @@
+model kaset cassette_player 4830
+model walkman portable_cassette_player 13307
+model copposet trashbag 4482
+model supurge plastic_broom 18736
+model merdivenm wooden_ladder 8492
+model koli cardboard_box_01 16952
+model tavanlamba modern_ceiling_lamp_01 5602
+model duy pull_chain_light_socket 10902
+model duvarlamba industrial_wall_lamp 4446
+model tv2 television_02 2310
+model cerceve4 standing_picture_frame_01 1634
+model cerceve5 hanging_picture_frame_02 3678
+model cerceve6 hanging_picture_frame_03 24348
+model kedi concrete_cat_statue 11950
+model radyo2 vintage_radio_transceiver 42350
+model calar alarm_clock_01 13006
+model yemekmasa dining_table 1048
+model gozluk round_spectacles 11810
+model ketil vintage_electric_kettle 14838
+model dolap2 painted_wooden_cabinet 2227
+model alarm fire_alarm 2705
+model borular modular_pipes 47428
+model ampul lightbulb_01 4372
+ses kol 0 0224 light-door 363214
+ses kol 1 1159 door-squeaks-and-rubs-1 264228
+ses kol 2 1160 door-squeaks-and-rubs-2 273828
+ses firtina 0 0595 wind 3579968
+ses firtina 1 0908 wind-in-tall-grass 3407168
+ses firtina 2 0904 forest-wind-in-the-trees 8740928
+ses kopek 0 2954 barking-dog-2 446733
+ses kopek 1 0916 barking-dog 7313408
+ses kopek 2 0112 barking-dog-inside 192823
+ses gicir2 0 3211 creaking-door-8 101133
+ses gicir2 1 1703 apartment-door-opening-2 166308
+ses gicir2 2 3205 creaking-door-2 128973
+ses demirkapi 0 0616 creaking-metallic-door 3292928
+ses demirkapi 1 0303 grinding-metal-gate-1 53321
+ses demirkapi 2 0304 grinding-metal-gate-2 49142
+ses yok demirkapi2 iron gate 37977 ['/shop/', '/games/', '/museumofsounds/', '/articles/', '/categories.html', '/search', '/search', '/categories.html', '/advanced-search.html', '/generator/', '/licenses.html', '/shop/', '/games/', '/museumofsounds/', '/bd/', '/atmosphere/', '/articles/', '/blog/', '/donation.html', '/about.html', '/links.html', '/contact.html', 'https://www.facebook.com/BigSoundBank', '/images/reseauxSociaux/facebook-80x80.webp?v=710', 'https://www.instagram.com/bigsoundbank/', '/images/reseauxSociaux/instagram-80x80.webp?v=710', 'https://www.youtube.com/channel/UCPyvLhPQqCckNNkwxt8k0fg', '/images/reseauxSociaux/youtube-80x80.webp?v=710', '/search', '/categories.html', '/advanced-search.html', '/generator/', '/licenses.html', '/shop/', '/games/']
+ses yok cello cello 37540 ['/shop/', '/games/', '/museumofsounds/', '/articles/', '/categories.html', '/search', '/search', '/categories.html', '/advanced-search.html', '/generator/', '/licenses.html', '/shop/', '/games/', '/museumofsounds/', '/bd/', '/atmosphere/', '/articles/', '/blog/', '/donation.html', '/about.html', '/links.html', '/contact.html', 'https://www.facebook.com/BigSoundBank', '/images/reseauxSociaux/facebook-80x80.webp?v=710', 'https://www.instagram.com/bigsoundbank/', '/images/reseauxSociaux/instagram-80x80.webp?v=710', 'https://www.youtube.com/channel/UCPyvLhPQqCckNNkwxt8k0fg', '/images/reseauxSociaux/youtube-80x80.webp?v=710', '/search', '/categories.html', '/advanced-search.html', '/generator/', '/licenses.html', '/shop/', '/games/']
+ses keman 0 1560 violin-4-string-beginner-2 757668
+ses keman 1 1559 violin-4-string-beginner-1 664548
+ses keman 2 1562 violin-exercise-beginner-2 2554788
+ses piyano 0 2696 tuning-a-piano 3308768
+ses piyano 1 0470 sanza-instrument 4437248
+ses gong 0 1482 gong-sweet 512868
+ses gong 1 1485 gong-very-strong 557028
+ses gong 2 1483 gong-strong-1 592548
+ses darbe 0 1084 shot-shovel 977508
+ses darbe 1 0964 impact-wrench-1 379328
+ses darbe 2 3607 lord-of-the-rings-pinball-flipper-without-glass-6-hits 231693
+ses yumruk 0 2460 punch-5 21536
+ses yumruk 1 1084 shot-shovel 977508
+ses yumruk 2 2461 punch-6 22688
+ses kiyma 0 0596 bones-cracking 1554368
+ses kiyma 1 1408 bones-cracking-2 37668
+ses kiyma 2 1409 bones-cracking-3 40548
+ses ninni 0 0465 white-christmas-music-box 793920
+ses ninni 1 0416 plush-music-box-2 640649
+ses ninni 2 0398 musical-plush 603033
+ses mirilti 0 1000 bumblebee-1 441728
+ses mirilti 1 0759 fly-and-glass 1537088
+ses mirilti 2 0822 many-flies 2887808
+ses oksuruk 0 0488 man-cough 279488
+ses oksuruk 1 2183 man-cough-5 78996
+ses oksuruk 2 0654 woman-cough 233408
+ses yutkun 0 1015 swallows-1 1533248
+ses yutkun 1 3574 barn-swallows-in-the-city-3 6543693
+ses yutkun 2 3572 barn-swallows-in-the-city-1 3089229
+ses kosan 0 1318 fast-steps-on-concrete 2464548
+ses kosan 1 0514 footsteps-shoe-on-concrete 403328
+ses kosan 2 1843 running-in-the-tall-grass 797988
+ses yok merdiven2 climbing stairs 38076 ['/shop/', '/games/', '/museumofsounds/', '/articles/', '/categories.html', '/search', '/search', '/categories.html', '/advanced-search.html', '/generator/', '/licenses.html', '/shop/', '/games/', '/museumofsounds/', '/bd/', '/atmosphere/', '/articles/', '/blog/', '/donation.html', '/about.html', '/links.html', '/contact.html', 'https://www.facebook.com/BigSoundBank', '/images/reseauxSociaux/facebook-80x80.webp?v=710', 'https://www.instagram.com/bigsoundbank/', '/images/reseauxSociaux/instagram-80x80.webp?v=710', 'https://www.youtube.com/channel/UCPyvLhPQqCckNNkwxt8k0fg', '/images/reseauxSociaux/youtube-80x80.webp?v=710', '/search', '/categories.html', '/advanced-search.html', '/generator/', '/licenses.html', '/shop/', '/games/']
+ses yok tahta plank 37542 ['/shop/', '/games/', '/museumofsounds/', '/articles/', '/categories.html', '/search', '/search', '/categories.html', '/advanced-search.html', '/generator/', '/licenses.html', '/shop/', '/games/', '/museumofsounds/', '/bd/', '/atmosphere/', '/articles/', '/blog/', '/donation.html', '/about.html', '/links.html', '/contact.html', 'https://www.facebook.com/BigSoundBank', '/images/reseauxSociaux/facebook-80x80.webp?v=710', 'https://www.instagram.com/bigsoundbank/', '/images/reseauxSociaux/instagram-80x80.webp?v=710', 'https://www.youtube.com/channel/UCPyvLhPQqCckNNkwxt8k0fg', '/images/reseauxSociaux/youtube-80x80.webp?v=710', '/search', '/categories.html', '/advanced-search.html', '/generator/', '/licenses.html', '/shop/', '/games/']
+ses zincir 0 0359 heavy-chain 170445
+ses zincir 1 0619 medium-chain 1747328
+ses zincir 2 1133 manual-chain-hoist-mounted 996708
+ses kemik 0 0137 feet-in-leaves 1337302
+ses kemik 1 0785 paper 1198302
+ses kemik 2 2889 feet-in-leaves-2 1572128
+ses yok rezonans resonance 37596 ['/shop/', '/games/', '/museumofsounds/', '/articles/', '/categories.html', '/search', '/search', '/categories.html', '/advanced-search.html', '/generator/', '/licenses.html', '/shop/', '/games/', '/museumofsounds/', '/bd/', '/atmosphere/', '/articles/', '/blog/', '/donation.html', '/about.html', '/links.html', '/contact.html', 'https://www.facebook.com/BigSoundBank', '/images/reseauxSociaux/facebook-80x80.webp?v=710', 'https://www.instagram.com/bigsoundbank/', '/images/reseauxSociaux/instagram-80x80.webp?v=710', 'https://www.youtube.com/channel/UCPyvLhPQqCckNNkwxt8k0fg', '/images/reseauxSociaux/youtube-80x80.webp?v=710', '/search', '/categories.html', '/advanced-search.html', '/generator/', '/licenses.html', '/shop/', '/games/']
+ses yok buyukkapi big door 38293 ['/shop/', '/games/', '/museumofsounds/', '/articles/', '/categories.html', '/search', '/search', '/categories.html', '/advanced-search.html', '/generator/', '/licenses.html', '/shop/', '/games/', '/museumofsounds/', '/bd/', '/atmosphere/', '/articles/', '/blog/', '/donation.html', '/about.html', '/links.html', '/contact.html', 'https://www.facebook.com/BigSoundBank', '/images/reseauxSociaux/facebook-80x80.webp?v=710', 'https://www.instagram.com/bigsoundbank/', '/images/reseauxSociaux/instagram-80x80.webp?v=710', 'https://www.youtube.com/channel/UCPyvLhPQqCckNNkwxt8k0fg', '/images/reseauxSociaux/youtube-80x80.webp?v=710', '/search', '/categories.html', '/advanced-search.html', '/generator/', '/licenses.html', '/shop/', '/games/']
+ses kasa 0 2174 audio-cassette-back-music-8 48224
+ses kasa 1 2690 vcr-cassette-insertion 71648
+ses kasa 2 0565 cassette-player-play 1059968
+ses nefes2 0 1405 sigh-by-the-mouth 220068
+ses trafo 0 0035 electronic-alarm-buzzer-1 265719
+ses trafo 1 0173 electronic-alarm-buzzer-3 114859
+ses trafo 2 1035 mobile-vibrator-in-a-hand 782628
+ses sinek 0 1000 bumblebee-1 441728
+ses sinek 1 0759 fly-and-glass 1537088
+ses sinek 2 0822 many-flies 2887808
+ses damla 0 0740 rain-and-storm-2 6320768
+ses damla 1 1019 summer-rain-on-terrace 6271908
+ses damla 2 1384 drops-of-water-1 810468
+ses gurultu 0 3113 thunder-2 203788
+ses gurultu 1 3114 thunder-3 450508
+ses gurultu 2 3177 stomach-gurgling-4 188493

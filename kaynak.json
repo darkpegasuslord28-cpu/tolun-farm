@@ -1,0 +1,306 @@
+{
+ "tex": {},
+ "model": {
+  "kaset": "cassette_player",
+  "walkman": "portable_cassette_player",
+  "copposet": "trashbag",
+  "supurge": "plastic_broom",
+  "merdivenm": "wooden_ladder",
+  "koli": "cardboard_box_01",
+  "tavanlamba": "modern_ceiling_lamp_01",
+  "duy": "pull_chain_light_socket",
+  "duvarlamba": "industrial_wall_lamp",
+  "tv2": "television_02",
+  "cerceve4": "standing_picture_frame_01",
+  "cerceve5": "hanging_picture_frame_02",
+  "cerceve6": "hanging_picture_frame_03",
+  "kedi": "concrete_cat_statue",
+  "radyo2": "vintage_radio_transceiver",
+  "calar": "alarm_clock_01",
+  "yemekmasa": "dining_table",
+  "gozluk": "round_spectacles",
+  "ketil": "vintage_electric_kettle",
+  "dolap2": "painted_wooden_cabinet",
+  "alarm": "fire_alarm",
+  "borular": "modular_pipes",
+  "ampul": "lightbulb_01"
+ },
+ "ses": {
+  "kol_0": [
+   "0224",
+   "light-door"
+  ],
+  "kol_1": [
+   "1159",
+   "door-squeaks-and-rubs-1"
+  ],
+  "kol_2": [
+   "1160",
+   "door-squeaks-and-rubs-2"
+  ],
+  "firtina_0": [
+   "0595",
+   "wind"
+  ],
+  "firtina_1": [
+   "0908",
+   "wind-in-tall-grass"
+  ],
+  "firtina_2": [
+   "0904",
+   "forest-wind-in-the-trees"
+  ],
+  "kopek_0": [
+   "2954",
+   "barking-dog-2"
+  ],
+  "kopek_1": [
+   "0916",
+   "barking-dog"
+  ],
+  "kopek_2": [
+   "0112",
+   "barking-dog-inside"
+  ],
+  "gicir2_0": [
+   "3211",
+   "creaking-door-8"
+  ],
+  "gicir2_1": [
+   "1703",
+   "apartment-door-opening-2"
+  ],
+  "gicir2_2": [
+   "3205",
+   "creaking-door-2"
+  ],
+  "demirkapi_0": [
+   "0616",
+   "creaking-metallic-door"
+  ],
+  "demirkapi_1": [
+   "0303",
+   "grinding-metal-gate-1"
+  ],
+  "demirkapi_2": [
+   "0304",
+   "grinding-metal-gate-2"
+  ],
+  "keman_0": [
+   "1560",
+   "violin-4-string-beginner-2"
+  ],
+  "keman_1": [
+   "1559",
+   "violin-4-string-beginner-1"
+  ],
+  "keman_2": [
+   "1562",
+   "violin-exercise-beginner-2"
+  ],
+  "piyano_0": [
+   "2696",
+   "tuning-a-piano"
+  ],
+  "piyano_1": [
+   "0470",
+   "sanza-instrument"
+  ],
+  "gong_0": [
+   "1482",
+   "gong-sweet"
+  ],
+  "gong_1": [
+   "1485",
+   "gong-very-strong"
+  ],
+  "gong_2": [
+   "1483",
+   "gong-strong-1"
+  ],
+  "darbe_0": [
+   "1084",
+   "shot-shovel"
+  ],
+  "darbe_1": [
+   "0964",
+   "impact-wrench-1"
+  ],
+  "darbe_2": [
+   "3607",
+   "lord-of-the-rings-pinball-flipper-without-glass-6-hits"
+  ],
+  "yumruk_0": [
+   "2460",
+   "punch-5"
+  ],
+  "yumruk_1": [
+   "1084",
+   "shot-shovel"
+  ],
+  "yumruk_2": [
+   "2461",
+   "punch-6"
+  ],
+  "kiyma_0": [
+   "0596",
+   "bones-cracking"
+  ],
+  "kiyma_1": [
+   "1408",
+   "bones-cracking-2"
+  ],
+  "kiyma_2": [
+   "1409",
+   "bones-cracking-3"
+  ],
+  "ninni_0": [
+   "0465",
+   "white-christmas-music-box"
+  ],
+  "ninni_1": [
+   "0416",
+   "plush-music-box-2"
+  ],
+  "ninni_2": [
+   "0398",
+   "musical-plush"
+  ],
+  "mirilti_0": [
+   "1000",
+   "bumblebee-1"
+  ],
+  "mirilti_1": [
+   "0759",
+   "fly-and-glass"
+  ],
+  "mirilti_2": [
+   "0822",
+   "many-flies"
+  ],
+  "oksuruk_0": [
+   "0488",
+   "man-cough"
+  ],
+  "oksuruk_1": [
+   "2183",
+   "man-cough-5"
+  ],
+  "oksuruk_2": [
+   "0654",
+   "woman-cough"
+  ],
+  "yutkun_0": [
+   "1015",
+   "swallows-1"
+  ],
+  "yutkun_1": [
+   "3574",
+   "barn-swallows-in-the-city-3"
+  ],
+  "yutkun_2": [
+   "3572",
+   "barn-swallows-in-the-city-1"
+  ],
+  "kosan_0": [
+   "1318",
+   "fast-steps-on-concrete"
+  ],
+  "kosan_1": [
+   "0514",
+   "footsteps-shoe-on-concrete"
+  ],
+  "kosan_2": [
+   "1843",
+   "running-in-the-tall-grass"
+  ],
+  "zincir_0": [
+   "0359",
+   "heavy-chain"
+  ],
+  "zincir_1": [
+   "0619",
+   "medium-chain"
+  ],
+  "zincir_2": [
+   "1133",
+   "manual-chain-hoist-mounted"
+  ],
+  "kemik_0": [
+   "0137",
+   "feet-in-leaves"
+  ],
+  "kemik_1": [
+   "0785",
+   "paper"
+  ],
+  "kemik_2": [
+   "2889",
+   "feet-in-leaves-2"
+  ],
+  "kasa_0": [
+   "2174",
+   "audio-cassette-back-music-8"
+  ],
+  "kasa_1": [
+   "2690",
+   "vcr-cassette-insertion"
+  ],
+  "kasa_2": [
+   "0565",
+   "cassette-player-play"
+  ],
+  "nefes2_0": [
+   "1405",
+   "sigh-by-the-mouth"
+  ],
+  "trafo_0": [
+   "0035",
+   "electronic-alarm-buzzer-1"
+  ],
+  "trafo_1": [
+   "0173",
+   "electronic-alarm-buzzer-3"
+  ],
+  "trafo_2": [
+   "1035",
+   "mobile-vibrator-in-a-hand"
+  ],
+  "sinek_0": [
+   "1000",
+   "bumblebee-1"
+  ],
+  "sinek_1": [
+   "0759",
+   "fly-and-glass"
+  ],
+  "sinek_2": [
+   "0822",
+   "many-flies"
+  ],
+  "damla_0": [
+   "0740",
+   "rain-and-storm-2"
+  ],
+  "damla_1": [
+   "1019",
+   "summer-rain-on-terrace"
+  ],
+  "damla_2": [
+   "1384",
+   "drops-of-water-1"
+  ],
+  "gurultu_0": [
+   "3113",
+   "thunder-2"
+  ],
+  "gurultu_1": [
+   "3114",
+   "thunder-3"
+  ],
+  "gurultu_2": [
+   "3177",
+   "stomach-gurgling-4"
+  ]
+ }
+}
