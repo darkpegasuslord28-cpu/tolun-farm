@@ -21,7 +21,8 @@ for tr in R["tracks"]:
     t1 = time.time()
     p = GenerationParams(caption=tr["caption"], lyrics=tr.get("lyrics", "[Instrumental]"), instrumental=not tr.get("lyrics"), duration=float(tr.get("duration", 60)), bpm=tr.get("bpm"),
                          keyscale=tr.get("keyscale", ""), inference_steps=int(tr.get("steps", 8)), seed=int(tr.get("seed", 42)), thinking=False,
-                         vocal_language=tr.get("lang", R.get("lang", "unknown")), reference_audio=_ref(tr.get("ref")))
+                         vocal_language=tr.get("lang", R.get("lang", "unknown")), reference_audio=_ref(tr.get("ref")),
+                         **({"task_type": "cover", "src_audio": _ref(tr["src"]), "audio_cover_strength": float(tr.get("cover", 1.0)), "cover_noise_strength": float(tr.get("cover_noise", 0.0))} if tr.get("src") else {}))   # src = ezgi kılavuzu (kendi sentezimiz) → aynı ezgi, yeni ses
     res = generate_music(dit, llm, p, GenerationConfig(batch_size=1, audio_format="wav"), save_dir=out)
     if not res.success: print("HATA", tr["id"], res.error); continue
     src = res.audios[0]["path"]; dst = os.path.join(out, tr["id"] + ".ogg")
