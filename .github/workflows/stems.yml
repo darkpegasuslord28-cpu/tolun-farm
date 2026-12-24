@@ -8,6 +8,8 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 60
     steps:
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.11" }
       - env: { AUDIO: "${{ inputs.audio }}", R: "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" }
         run: |
           sudo apt-get -qq update >/dev/null; sudo apt-get -qq install -y ffmpeg >/dev/null
