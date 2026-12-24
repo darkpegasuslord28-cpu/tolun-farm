@@ -1,0 +1,17 @@
+{
+ "id": "gesi_2_c10",
+ "title": "gesi-2",
+ "caption": "Turkish folk song, nostalgic ballad, old weathered male bard voice answered by high female trio in close harmony, baglama, clarinet, warm strings, expressive singing, clear Turkish diction, studio quality",
+ "bpm": 69,
+ "keyscale": "A minor",
+ "lyrics": "[Verse 1 - old male vocal, weathered bard]\nGesi bağlarında dolanıyorum\nYitirdim yârimi aman aranıyorum\n\n[Verse 2 - three female voices, high close harmony]\nBir çift selamına güveniyorum\nGel otur yanıma hallerimi söyleyim\n\n[Chorus - both voices together]\nHalimden bilmiyor ben o yâri neyleyim",
+ "duration": 46.7,
+ "steps": 12,
+ "lang": "tr",
+ "seed": 7,
+ "src": "requests/guides/gesi-2.ogg",
+ "cover": 1.0,
+ "gen_seconds": 334,
+ "model": "ACE-Step 1.5 turbo (MIT)",
+ "credit": "Music generated with ACE-Step 1.5 (MIT License)"
+}
