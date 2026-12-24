@@ -1,0 +1,19 @@
+name: zombi-harita
+# requests/zombi/*.json push'lanınca: İstanbul haritası (OpenStreetMap) + CC0 dokular → zombi-cache dalı
+on:
+  push: { branches: [main], paths: ["requests/zombi/*.json"] }
+  workflow_dispatch: {}
+permissions: { contents: write }
+concurrency: { group: zombi, cancel-in-progress: true }
+jobs:
+  gen:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install -q osmium shapely pillow numpy
+      - run: mkdir -p out && (python3 tools/zombi_tex.py requests/zombi/ist.json 2>&1 | tee out/tex.log) || true
+      - run: curl -fsSL -A "son-siginak-game" -o Istanbul.osm.pbf https://download.bbbike.org/osm/bbbike/Istanbul/Istanbul.osm.pbf && ls -la Istanbul.osm.pbf && (python3 -u tools/zombi_ist.py 2>&1 | tee out/ist.log)
+      - if: always()
+        run: |
+          cd out && git init -q && git config user.name "tolun-farm-bot" && git config user.email "actions@users.noreply.github.com" && git checkout -q -b zombi-cache && git add -A && git commit -qm "zombi harita" && git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" zombi-cache

@@ -1,0 +1,8 @@
+{"tex":{
+"cim":["leafy_grass","aerial_grass","grass"],"toprak":["brown_mud_leaves_01","brown_mud","dirt"],"asfalt":["asphalt_02","asphalt"],"kaldirim":["concrete_pavement","pavement","concrete_floor_02"],
+"parketas":["cobblestone_floor_04","cobblestone"],"beton":["concrete_wall_004","concrete_wall","concrete"],"tugla":["red_brick_03","red_brick","brick_wall"],"tugla2":["brick_wall_001","castle_brick","brick_4","brick"],
+"siva":["white_plaster_02","white_plaster","painted_plaster_wall"],"siva2":["beige_wall_001","beige_wall"],"siva3":["painted_plaster_wall","plaster_grey","plaster"],"eskiduvar":["cracked_concrete","peeling_painted_wall","damaged_plaster","worn_plaster"],
+"parke":["laminate_floor_02","laminate_floor","wood_floor"],"parke2":["wood_floor_worn","herringbone_parquet","wood_floor"],"karo":["interior_tiles","tiled_floor","floor_tiles"],"karo2":["marble_01","marble"],
+"cati":["clay_roof_tiles_02","clay_roof_tiles","roof_tiles"],"ahsap":["wood_table_001","brown_planks_03","wood_planks"],"kalas":["weathered_brown_planks","weathered_planks","worn_planks","old_planks"],"koyuahsap":["dark_wooden_planks","dark_wood","wood_cabinet"],
+"metal":["metal_plate","metal_grate","metal"],"pas":["rusty_metal_02","rusty_metal","rust"],"sac":["corrugated_iron","corrugated"],"tas":["rock_wall_08","rock_wall","rock"],"kum":["coast_sand_01","sand"],
+"kabuk":["bark_brown_02","bark_brown","bark"],"kumas":["fabric_pattern_05","fabric_pattern","fabric"],"kot":["denim_fabric","denim"],"deri":["fabric_leather_02","leather_red_02","leather"],"yaprakyer":["forrest_ground_01","forest_leaves","forest"],"kitap":["book_pattern","book"],"boyali":["blue_metal_plate","painted_metal","painted"]}}
