@@ -8,7 +8,7 @@ lines = [l.strip() for l in tr["lyrics"].splitlines() if l.strip() and not l.str
 norm = lambda s: re.sub(r"[^a-zçğıöşü ]", "", s.replace("İ", "i").replace("I", "ı").lower())
 m = WhisperModel("small", device="cpu", compute_type="int8")
 pcm = np.frombuffer(subprocess.run(["ffmpeg", "-v", "error", "-i", au, "-ac", "1", "-ar", "16000", "-f", "f32le", "-"], capture_output=True).stdout, np.float32)
-segs, _ = m.transcribe(pcm, language="tr", word_timestamps=True, initial_prompt=" ".join(lines[:6]))
+segs, _ = m.transcribe(pcm, language=(json.load(open(sys.argv[2])).get("lang") or "tr"), word_timestamps=True, initial_prompt=" ".join(lines[:6]))
 W = [(norm(w.word).strip(), w.start, w.end) for s in segs for w in (s.words or []) if norm(w.word).strip()]
 res, p = [], 0
 for ln in lines:
