@@ -1,0 +1,15 @@
+{
+ "id": "asker_a42",
+ "title": "Asker Mektubu",
+ "caption": "intimate Turkish folk duet, raspy weathered male voice answered by breathy whispering female voice, baglama, kaval flute, soft frame drum, warm strings, nostalgic, tender, clear diction",
+ "bpm": 72,
+ "keyscale": "E minor",
+ "lyrics": "[Chorus - male vocal, raspy weathered folk voice, sung immediately]\nYastığımın altında katlanmış bir mektup\nkokusu sıla, satırları buğu buğu\n\n[Chorus - female vocal, breathy whisper, intimate, high]\nAğlama anam, dönerim bahar bitmeden\ntezkere cebimde, gönlüm yolunda\n\n[Outro - both voices together, soft]",
+ "duration": 52,
+ "steps": 14,
+ "lang": "tr",
+ "seed": 42,
+ "gen_seconds": 284,
+ "model": "ACE-Step 1.5 turbo (MIT)",
+ "credit": "Music generated with ACE-Step 1.5 (MIT License)"
+}
