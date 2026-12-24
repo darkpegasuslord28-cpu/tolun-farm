@@ -1,0 +1,157 @@
+{
+ "words": [
+  [
+   "çal",
+   18.36,
+   19.76
+  ],
+  [
+   "radyo",
+   19.76,
+   20.66
+  ],
+  [
+   "çal",
+   20.66,
+   21.32
+  ],
+  [
+   "dedem",
+   22.12,
+   22.7
+  ],
+  [
+   "gelsin",
+   22.7,
+   24.04
+  ],
+  [
+   "yine",
+   24.04,
+   24.64
+  ],
+  [
+   "bir",
+   24.64,
+   28.48
+  ],
+  [
+   "şarkılık",
+   28.48,
+   29.7
+  ],
+  [
+   "izin",
+   29.7,
+   29.98
+  ],
+  [
+   "ver",
+   29.98,
+   29.98
+  ],
+  [
+   "sarılayım",
+   29.98,
+   32.46
+  ],
+  [
+   "elinden",
+   32.46,
+   33.66
+  ],
+  [
+   "çal",
+   33.66,
+   34.7
+  ],
+  [
+   "radyo",
+   34.7,
+   35.64
+  ],
+  [
+   "çal",
+   35.64,
+   36.3
+  ],
+  [
+   "sabah",
+   36.68,
+   37.3
+  ],
+  [
+   "olmasın",
+   37.3,
+   39.96
+  ],
+  [
+   "o",
+   39.96,
+   40.28
+  ],
+  [
+   "gitti",
+   40.28,
+   40.7
+  ],
+  [
+   "ama",
+   40.7,
+   41.4
+  ],
+  [
+   "sesi",
+   41.4,
+   42.0
+  ],
+  [
+   "bende",
+   42.0,
+   43.02
+  ],
+  [
+   "kalsın",
+   43.02,
+   44.22
+  ]
+ ],
+ "lines": [
+  {
+   "line": "Tozlu radyo yandı gece kendi kendine",
+   "start": 18.36,
+   "end": 24.64,
+   "score": 0.54
+  },
+  {
+   "line": "dedemin sesi doldu eski evin içine",
+   "start": 40.7,
+   "end": 44.22,
+   "score": 0.36
+  },
+  {
+   "line": "ÇAL RADYO ÇAL, dedem gelsin yine",
+   "start": null,
+   "end": null,
+   "score": 0
+  },
+  {
+   "line": "bir şarkılık izin ver, sarılayım elinden",
+   "start": null,
+   "end": null,
+   "score": 0
+  },
+  {
+   "line": "ÇAL RADYO ÇAL, sabah olmasın",
+   "start": null,
+   "end": null,
+   "score": 0
+  },
+  {
+   "line": "o gitti, ama sesi bende kalsın",
+   "start": null,
+   "end": null,
+   "score": 0
+  }
+ ]
+}
