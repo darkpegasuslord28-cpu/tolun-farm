@@ -1,0 +1,43 @@
+{
+ "name": "alucard-book-3",
+ "model": "Lykon/dreamshaper-8",
+ "license": "CreativeML OpenRAIL-M (model); outputs ours",
+ "shots": [
+  {
+   "id": "monastery_v0",
+   "prompt": "a grand white monastery on a mountain cliff above the clouds at golden morning, bell towers, storybook illustration, ink and watercolor, muted earthy palette with deep blues and warm ochre, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, detailed",
+   "seed": 3116,
+   "sec": 284.9
+  },
+  {
+   "id": "monastery_v1",
+   "prompt": "a grand white monastery on a mountain cliff above the clouds at golden morning, bell towers, storybook illustration, ink and watercolor, muted earthy palette with deep blues and warm ochre, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, detailed",
+   "seed": 3123,
+   "sec": 286.3
+  },
+  {
+   "id": "monastery_v2",
+   "prompt": "a grand white monastery on a mountain cliff above the clouds at golden morning, bell towers, storybook illustration, ink and watercolor, muted earthy palette with deep blues and warm ochre, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, detailed",
+   "seed": 3130,
+   "sec": 285.9
+  },
+  {
+   "id": "training_v0",
+   "prompt": "a huge broad-shouldered knight in heavy dark iron plate armor seen from behind, face not visible watching a young swordsman in a hooded dark-blue cloak, face hidden in shadow practicing with a wooden sword in a monastery courtyard at dusk, storybook illustration, ink and watercolor, muted earthy palette with deep blues and warm ochre, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, detailed",
+   "seed": 3145,
+   "sec": 288.4
+  },
+  {
+   "id": "training_v1",
+   "prompt": "a huge broad-shouldered knight in heavy dark iron plate armor seen from behind, face not visible watching a young swordsman in a hooded dark-blue cloak, face hidden in shadow practicing with a wooden sword in a monastery courtyard at dusk, storybook illustration, ink and watercolor, muted earthy palette with deep blues and warm ochre, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, detailed",
+   "seed": 3152,
+   "sec": 288.8
+  },
+  {
+   "id": "training_v2",
+   "prompt": "a huge broad-shouldered knight in heavy dark iron plate armor seen from behind, face not visible watching a young swordsman in a hooded dark-blue cloak, face hidden in shadow practicing with a wooden sword in a monastery courtyard at dusk, storybook illustration, ink and watercolor, muted earthy palette with deep blues and warm ochre, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, detailed",
+   "seed": 3159,
+   "sec": 286.6
+  }
+ ]
+}
