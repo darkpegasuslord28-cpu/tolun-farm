@@ -13,7 +13,11 @@ jobs:
       - uses: actions/checkout@v4
       - run: pip install -q osmium shapely pillow numpy
       - run: mkdir -p out && (python3 tools/zombi_tex.py requests/zombi/ist.json 2>&1 | tee out/tex.log) || true
-      - run: curl -fsSL -A "son-siginak-game" -o Istanbul.osm.pbf https://download.bbbike.org/osm/bbbike/Istanbul/Istanbul.osm.pbf && ls -la Istanbul.osm.pbf && (python3 -u tools/zombi_ist.py 2>&1 | tee out/ist.log)
+      - run: |
+          sudo apt-get -qq update >/dev/null; sudo apt-get -qq install -y osmium-tool >/dev/null
+          (curl -fsSL -A "Mozilla/5.0" -o Istanbul.osm.pbf https://download.bbbike.org/osm/bbbike/Istanbul/Istanbul.osm.pbf || (curl -fSL --retry 3 -o tr.pbf https://download.geofabrik.de/europe/turkey-latest.osm.pbf && osmium extract -b 28.88,40.92,29.20,41.13 -s smart -o Istanbul.osm.pbf tr.pbf)) 2>&1 | tail -3 | tee out/indir.log
+          ls -la *.pbf | tee -a out/indir.log
+          python3 -u tools/zombi_ist.py 2>&1 | tee out/ist.log
       - if: always()
         run: |
           cd out && git init -q && git config user.name "tolun-farm-bot" && git config user.email "actions@users.noreply.github.com" && git checkout -q -b zombi-cache && git add -A && git commit -qm "zombi harita" && git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" zombi-cache

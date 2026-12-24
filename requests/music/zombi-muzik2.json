@@ -1,0 +1,25 @@
+{
+ "name": "zombi-muzik2",
+ "tracks": [
+  {
+   "id": "gunduz",
+   "title": "gunduz",
+   "caption": "post apocalyptic empty city ambience, uneasy sparse piano, cold wind pads, soft detuned strings, lonely, quiet dread, instrumental, no vocals, loopable",
+   "duration": 110,
+   "bpm": 56,
+   "keyscale": "A minor",
+   "seed": 903,
+   "steps": 8
+  },
+  {
+   "id": "savas",
+   "title": "savas",
+   "caption": "intense survival horror combat music, pounding war drums and darbuka, distorted low brass, staccato strings, urgent, relentless, instrumental, no vocals, loopable",
+   "duration": 80,
+   "bpm": 132,
+   "keyscale": "D minor",
+   "seed": 904,
+   "steps": 8
+  }
+ ]
+}

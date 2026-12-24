@@ -1,0 +1,27 @@
+{
+ "name": "zombi-kapak",
+ "model": "SG161222/RealVisXL_V4.0",
+ "style": "cinematic photo, survival horror, photorealistic, dramatic volumetric light, desaturated, film still, highly detailed",
+ "negative": "text, letters, watermark, logo, cartoon, anime, painting, blurry, lowres, frame, gore",
+ "width": 1024,
+ "height": 576,
+ "steps": 7,
+ "cfg": 1.6,
+ "shots": [
+  {
+   "id": "menu1",
+   "prompt": "abandoned Istanbul street at dusk seen from eye level, fog, silhouettes of zombies shuffling far away, distant mosque minarets and stone tower on a hill, wrecked cars, blood red sky, two survivors with backpacks seen from behind in foreground",
+   "seed": 11
+  },
+  {
+   "id": "menu2",
+   "prompt": "first person view of a dark ruined Istanbul backstreet at night, a flashlight beam cutting through fog, shadowy zombie silhouettes in the light, wet cobblestones, old apartment buildings, laundry lines",
+   "seed": 12
+  },
+  {
+   "id": "menu3",
+   "prompt": "empty ferry pier in Istanbul at blood red sunset, abandoned ferry, crowd of zombie silhouettes standing on the pier, seagulls, fog on the water",
+   "seed": 13
+  }
+ ]
+}

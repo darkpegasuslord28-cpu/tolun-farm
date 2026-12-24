@@ -1,0 +1,25 @@
+{
+ "name": "zombi-muzik1",
+ "tracks": [
+  {
+   "id": "menu",
+   "title": "menu",
+   "caption": "dark cinematic horror theme of a dead Istanbul, lonely ney flute over deep drones, distant slow frame drum, sorrowful strings, fog over the Bosphorus, haunting, instrumental, no vocals, loopable",
+   "duration": 100,
+   "bpm": 60,
+   "keyscale": "D minor",
+   "seed": 901,
+   "steps": 8
+  },
+  {
+   "id": "gece",
+   "title": "gece",
+   "caption": "terrifying dark ambient horror, sub bass drones, scraping metal, dissonant high strings, breathing textures, distant rumbles, suspense, very sparse, instrumental, no vocals, loopable",
+   "duration": 110,
+   "bpm": 50,
+   "keyscale": "C minor",
+   "seed": 902,
+   "steps": 8
+  }
+ ]
+}

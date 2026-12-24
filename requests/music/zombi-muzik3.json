@@ -1,0 +1,25 @@
+{
+ "name": "zombi-muzik3",
+ "tracks": [
+  {
+   "id": "kan",
+   "title": "kan",
+   "caption": "blood moon horde attack, massive taiko and davul drums, screeching strings, ominous choir, industrial metal hits, panic, epic horror, instrumental, no vocals, loopable",
+   "duration": 80,
+   "bpm": 120,
+   "keyscale": "C minor",
+   "seed": 905,
+   "steps": 8
+  },
+  {
+   "id": "ates",
+   "title": "ates",
+   "caption": "quiet campfire refuge at night, gentle baglama and warm soft cello, hope after horror, melancholic, calm, instrumental, no vocals, loopable",
+   "duration": 90,
+   "bpm": 64,
+   "keyscale": "E minor",
+   "seed": 906,
+   "steps": 8
+  }
+ ]
+}
