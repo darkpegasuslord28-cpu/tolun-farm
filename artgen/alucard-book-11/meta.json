@@ -1,0 +1,43 @@
+{
+ "name": "alucard-book-11",
+ "model": "Lykon/dreamshaper-8",
+ "license": "CreativeML OpenRAIL-M (model); outputs ours",
+ "shots": [
+  {
+   "id": "road_v0",
+   "prompt": "a young swordsman in a hooded dark-blue cloak, face hidden in shadow walking away alone down a winding road through misty hills at dawn, seen from behind, storybook illustration, ink and watercolor, muted earthy palette with deep blues and warm ochre, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, detailed",
+   "seed": 3580,
+   "sec": 138.7
+  },
+  {
+   "id": "road_v1",
+   "prompt": "a young swordsman in a hooded dark-blue cloak, face hidden in shadow walking away alone down a winding road through misty hills at dawn, seen from behind, storybook illustration, ink and watercolor, muted earthy palette with deep blues and warm ochre, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, detailed",
+   "seed": 3587,
+   "sec": 138.6
+  },
+  {
+   "id": "road_v2",
+   "prompt": "a young swordsman in a hooded dark-blue cloak, face hidden in shadow walking away alone down a winding road through misty hills at dawn, seen from behind, storybook illustration, ink and watercolor, muted earthy palette with deep blues and warm ochre, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, detailed",
+   "seed": 3594,
+   "sec": 138.1
+  },
+  {
+   "id": "graves_v0",
+   "prompt": "rows of simple wooden grave markers without names on a battlefield hill at dusk, broken swords and helmets, crows, storybook illustration, ink and watercolor, muted earthy palette with deep blues and warm ochre, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, detailed",
+   "seed": 3609,
+   "sec": 137.3
+  },
+  {
+   "id": "graves_v1",
+   "prompt": "rows of simple wooden grave markers without names on a battlefield hill at dusk, broken swords and helmets, crows, storybook illustration, ink and watercolor, muted earthy palette with deep blues and warm ochre, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, detailed",
+   "seed": 3616,
+   "sec": 137.7
+  },
+  {
+   "id": "graves_v2",
+   "prompt": "rows of simple wooden grave markers without names on a battlefield hill at dusk, broken swords and helmets, crows, storybook illustration, ink and watercolor, muted earthy palette with deep blues and warm ochre, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, detailed",
+   "seed": 3623,
+   "sec": 138.5
+  }
+ ]
+}
