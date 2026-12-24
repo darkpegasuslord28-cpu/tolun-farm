@@ -1,0 +1,13 @@
+{
+ "id": "savas",
+ "title": "savas",
+ "caption": "intense survival horror combat music, pounding war drums and darbuka, distorted low brass, staccato strings, urgent, relentless, instrumental, no vocals, loopable",
+ "duration": 80,
+ "bpm": 132,
+ "keyscale": "D minor",
+ "seed": 904,
+ "steps": 8,
+ "gen_seconds": 323,
+ "model": "ACE-Step 1.5 turbo (MIT)",
+ "credit": "Music generated with ACE-Step 1.5 (MIT License)"
+}
