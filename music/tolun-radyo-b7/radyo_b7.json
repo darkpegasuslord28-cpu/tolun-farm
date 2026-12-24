@@ -1,0 +1,15 @@
+{
+ "id": "radyo_b7",
+ "title": "Çal Radyo",
+ "caption": "emotional Turkish ballad, warm breathy female voice starting right away, old vinyl radio feeling, acoustic guitar and cello, lush strings, big soaring chorus, nostalgic, heartfelt, clean mix, clear vocals",
+ "bpm": 76,
+ "keyscale": "A minor",
+ "lyrics": "[verse - female vocal, soft, intimate]\nTozlu radyo yandı gece kendi kendine\ndedemin sesi doldu eski evin içine\n\n[Chorus - soaring, emotional, strings]\nÇAL RADYO ÇAL, dedem gelsin yine\nbir şarkılık izin ver, sarılayım elinden\nÇAL RADYO ÇAL, sabah olmasın\no gitti, ama sesi bende kalsın\n\n[Outro - soft, music box]",
+ "duration": 52,
+ "steps": 14,
+ "lang": "tr",
+ "seed": 7,
+ "gen_seconds": 228,
+ "model": "ACE-Step 1.5 turbo (MIT)",
+ "credit": "Music generated with ACE-Step 1.5 (MIT License)"
+}
