@@ -1,0 +1,43 @@
+{
+ "name": "alucard-book-4",
+ "model": "Lykon/dreamshaper-8",
+ "license": "CreativeML OpenRAIL-M (model); outputs ours",
+ "shots": [
+  {
+   "id": "fire_v0",
+   "prompt": "a huge broad-shouldered knight in heavy dark iron plate armor seen from behind, face not visible and a young swordsman in a hooded dark-blue cloak, face hidden in shadow sitting side by side by a campfire at night, seen from behind, sparks rising, storybook illustration, ink and watercolor, muted earthy palette with deep blues and warm ochre, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, detailed",
+   "seed": 3174,
+   "sec": 153.0
+  },
+  {
+   "id": "fire_v1",
+   "prompt": "a huge broad-shouldered knight in heavy dark iron plate armor seen from behind, face not visible and a young swordsman in a hooded dark-blue cloak, face hidden in shadow sitting side by side by a campfire at night, seen from behind, sparks rising, storybook illustration, ink and watercolor, muted earthy palette with deep blues and warm ochre, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, detailed",
+   "seed": 3181,
+   "sec": 152.6
+  },
+  {
+   "id": "fire_v2",
+   "prompt": "a huge broad-shouldered knight in heavy dark iron plate armor seen from behind, face not visible and a young swordsman in a hooded dark-blue cloak, face hidden in shadow sitting side by side by a campfire at night, seen from behind, sparks rising, storybook illustration, ink and watercolor, muted earthy palette with deep blues and warm ochre, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, detailed",
+   "seed": 3188,
+   "sec": 155.5
+  },
+  {
+   "id": "ceremony_v0",
+   "prompt": "a young swordsman in a hooded dark-blue cloak, face hidden in shadow kneeling before an altar in a cathedral as a beam of golden light falls on him, monks watching, storybook illustration, ink and watercolor, muted earthy palette with deep blues and warm ochre, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, detailed",
+   "seed": 3203,
+   "sec": 157.9
+  },
+  {
+   "id": "ceremony_v1",
+   "prompt": "a young swordsman in a hooded dark-blue cloak, face hidden in shadow kneeling before an altar in a cathedral as a beam of golden light falls on him, monks watching, storybook illustration, ink and watercolor, muted earthy palette with deep blues and warm ochre, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, detailed",
+   "seed": 3210,
+   "sec": 156.4
+  },
+  {
+   "id": "ceremony_v2",
+   "prompt": "a young swordsman in a hooded dark-blue cloak, face hidden in shadow kneeling before an altar in a cathedral as a beam of golden light falls on him, monks watching, storybook illustration, ink and watercolor, muted earthy palette with deep blues and warm ochre, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, detailed",
+   "seed": 3217,
+   "sec": 155.0
+  }
+ ]
+}
