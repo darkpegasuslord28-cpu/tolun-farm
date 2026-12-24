@@ -1,0 +1,70 @@
+{
+ "words": [
+  [
+   "müzik",
+   6.22,
+   7.62
+  ],
+  [
+   "müzik",
+   32.38,
+   33.78
+  ],
+  [
+   "içim",
+   33.78,
+   35.22
+  ],
+  [
+   "sana",
+   35.22,
+   36.08
+  ],
+  [
+   "daldı",
+   36.08,
+   39.2
+  ],
+  [
+   "senin",
+   39.96,
+   41.48
+  ],
+  [
+   "sesin",
+   41.48,
+   42.94
+  ],
+  [
+   "yurdum",
+   42.94,
+   44.94
+  ]
+ ],
+ "lines": [
+  {
+   "line": "Son jeton düştü, sesin yarım kaldı",
+   "start": 39.96,
+   "end": 44.94,
+   "score": 0.51
+  },
+  {
+   "line": "gurbet akşamında içim sana daldı",
+   "start": null,
+   "end": null,
+   "score": 0
+  },
+  {
+   "line": "Kapatma anne, bir nefes daha dur",
+   "start": null,
+   "end": null,
+   "score": 0
+  },
+  {
+   "line": "bu ahize soğuk, senin sesin yurdum",
+   "start": null,
+   "end": null,
+   "score": 0
+  }
+ ]
+}
