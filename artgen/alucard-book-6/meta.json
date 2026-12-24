@@ -1,0 +1,43 @@
+{
+ "name": "alucard-book-6",
+ "model": "Lykon/dreamshaper-8",
+ "license": "CreativeML OpenRAIL-M (model); outputs ours",
+ "shots": [
+  {
+   "id": "arm_v0",
+   "prompt": "close-up of a human forearm and clenched fist with black veins and glowing purple cracks spreading in the skin, dark background, storybook illustration, ink and watercolor, muted earthy palette with deep blues and warm ochre, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, detailed",
+   "seed": 3290,
+   "sec": 154.6
+  },
+  {
+   "id": "arm_v1",
+   "prompt": "close-up of a human forearm and clenched fist with black veins and glowing purple cracks spreading in the skin, dark background, storybook illustration, ink and watercolor, muted earthy palette with deep blues and warm ochre, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, detailed",
+   "seed": 3297,
+   "sec": 152.9
+  },
+  {
+   "id": "arm_v2",
+   "prompt": "close-up of a human forearm and clenched fist with black veins and glowing purple cracks spreading in the skin, dark background, storybook illustration, ink and watercolor, muted earthy palette with deep blues and warm ochre, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, detailed",
+   "seed": 3304,
+   "sec": 155.7
+  },
+  {
+   "id": "cottage_v0",
+   "prompt": "a small stone forge cottage in a dark misty forest at night, warm orange light in the window, chimney sparks, a path to the door, storybook illustration, ink and watercolor, muted earthy palette with deep blues and warm ochre, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, detailed",
+   "seed": 3319,
+   "sec": 151.3
+  },
+  {
+   "id": "cottage_v1",
+   "prompt": "a small stone forge cottage in a dark misty forest at night, warm orange light in the window, chimney sparks, a path to the door, storybook illustration, ink and watercolor, muted earthy palette with deep blues and warm ochre, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, detailed",
+   "seed": 3326,
+   "sec": 150.0
+  },
+  {
+   "id": "cottage_v2",
+   "prompt": "a small stone forge cottage in a dark misty forest at night, warm orange light in the window, chimney sparks, a path to the door, storybook illustration, ink and watercolor, muted earthy palette with deep blues and warm ochre, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, detailed",
+   "seed": 3333,
+   "sec": 148.8
+  }
+ ]
+}
