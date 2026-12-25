@@ -1,0 +1,125 @@
+{
+ "words": [
+  [
+   "yastığımın",
+   0.0,
+   2.22
+  ],
+  [
+   "altında",
+   2.22,
+   3.08
+  ],
+  [
+   "katlanmış",
+   3.08,
+   5.2
+  ],
+  [
+   "bir",
+   5.2,
+   5.48
+  ],
+  [
+   "mektup",
+   5.48,
+   6.5
+  ],
+  [
+   "kokusu",
+   6.5,
+   8.26
+  ],
+  [
+   "sıla",
+   8.26,
+   9.62
+  ],
+  [
+   "satırları",
+   9.76,
+   11.34
+  ],
+  [
+   "buğu",
+   11.34,
+   12.84
+  ],
+  [
+   "buğu",
+   12.84,
+   24.32
+  ],
+  [
+   "ağlama",
+   24.32,
+   27.04
+  ],
+  [
+   "anam",
+   27.04,
+   27.58
+  ],
+  [
+   "dönerim",
+   27.58,
+   27.58
+  ],
+  [
+   "bahar",
+   27.58,
+   27.88
+  ],
+  [
+   "bitmeden",
+   27.88,
+   28.7
+  ],
+  [
+   "tezkere",
+   28.7,
+   30.92
+  ],
+  [
+   "cebimde",
+   30.92,
+   32.28
+  ],
+  [
+   "gönlüm",
+   32.78,
+   33.54
+  ],
+  [
+   "yolunda",
+   33.54,
+   34.7
+  ]
+ ],
+ "lines": [
+  {
+   "line": "Yastığımın altında katlanmış bir mektup",
+   "start": 0.0,
+   "end": 6.5,
+   "score": 1.0
+  },
+  {
+   "line": "kokusu sıla, satırları buğu buğu",
+   "start": 6.5,
+   "end": 24.32,
+   "score": 1.0
+  },
+  {
+   "line": "Ağlama anam, dönerim bahar bitmeden",
+   "start": 24.32,
+   "end": 28.7,
+   "score": 1.0
+  },
+  {
+   "line": "tezkere cebimde, gönlüm yolunda",
+   "start": 28.7,
+   "end": 34.7,
+   "score": 1.0
+  }
+ ]
+}
