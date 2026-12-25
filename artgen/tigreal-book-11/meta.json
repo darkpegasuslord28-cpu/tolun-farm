@@ -1,0 +1,43 @@
+{
+ "name": "tigreal-book-11",
+ "model": "Lykon/dreamshaper-8",
+ "license": "CreativeML OpenRAIL-M (model); outputs ours",
+ "shots": [
+  {
+   "id": "carry_v0",
+   "prompt": "northern tribesmen in furs carrying a wounded companion together on a stretcher through a snowstorm, holding torches, a big knight in dark iron armor seen from behind helping carry him, storybook illustration, ink and watercolor, muted earthy palette with deep blues and warm ochre, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, atmospheric depth, soft volumetric light, detailed",
+   "seed": 5420,
+   "sec": 287.5
+  },
+  {
+   "id": "carry_v1",
+   "prompt": "northern tribesmen in furs carrying a wounded companion together on a stretcher through a snowstorm, holding torches, a big knight in dark iron armor seen from behind helping carry him, storybook illustration, ink and watercolor, muted earthy palette with deep blues and warm ochre, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, atmospheric depth, soft volumetric light, detailed",
+   "seed": 5427,
+   "sec": 287.1
+  },
+  {
+   "id": "carry_v2",
+   "prompt": "northern tribesmen in furs carrying a wounded companion together on a stretcher through a snowstorm, holding torches, a big knight in dark iron armor seen from behind helping carry him, storybook illustration, ink and watercolor, muted earthy palette with deep blues and warm ochre, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, atmospheric depth, soft volumetric light, detailed",
+   "seed": 5434,
+   "sec": 290.4
+  },
+  {
+   "id": "ridge_v0",
+   "prompt": "a big knight in dark iron armor seen from behind standing on a snowy mountain ridge at sunrise, golden dawn light breaking over a sea of clouds, cloak blowing, a distant white city far to the south, storybook illustration, ink and watercolor, muted earthy palette with deep blues and warm ochre, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, atmospheric depth, soft volumetric light, detailed",
+   "seed": 5441,
+   "sec": 288.7
+  },
+  {
+   "id": "ridge_v1",
+   "prompt": "a big knight in dark iron armor seen from behind standing on a snowy mountain ridge at sunrise, golden dawn light breaking over a sea of clouds, cloak blowing, a distant white city far to the south, storybook illustration, ink and watercolor, muted earthy palette with deep blues and warm ochre, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, atmospheric depth, soft volumetric light, detailed",
+   "seed": 5448,
+   "sec": 288.5
+  },
+  {
+   "id": "ridge_v2",
+   "prompt": "a big knight in dark iron armor seen from behind standing on a snowy mountain ridge at sunrise, golden dawn light breaking over a sea of clouds, cloak blowing, a distant white city far to the south, storybook illustration, ink and watercolor, muted earthy palette with deep blues and warm ochre, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, atmospheric depth, soft volumetric light, detailed",
+   "seed": 5455,
+   "sec": 288.3
+  }
+ ]
+}
