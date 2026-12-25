@@ -1,0 +1,15 @@
+{
+ "id": "durta",
+ "title": "Dürt Dürt",
+ "bpm": 118,
+ "keyscale": "E minor",
+ "caption": "nineties Turkish pop, bouncy synth, claps, cheerful female voice with funny male backing vocals, super catchy, summer hit, natural human vocal performance, clear Turkish pronunciation",
+ "lyrics": "[Intro]\nDürt dürt, dürt dürt\n\n[Verse 1]\nMasada oturmuş düşünüyor\nsıra ona gelmiş bilmiyor\nOğulcan kahvesi soğuyor\narkadan bir el uzanıyor\n\n[Chorus]\nDürt dürt, omzuna dürt\nuyansın artık, bir daha dürt\ndürt dürt, kaçmasın dürt\nkim yaptı deme, ben yaptım dürt\n\n[Verse 2]\nBirisi yatağa saklanmış\nbirisi dolapta uyumuş\nev sahibi kapıda durmuş\nhepsini tek tek dürtüyormuş\n\n[Chorus]\nDürt dürt, omzuna dürt\nuyansın artık, bir daha dürt\ndürt dürt, kaçmasın dürt\nkim yaptı deme, ben yaptım dürt\n\n[Outro]\nDürt dürt, dürt dürt",
+ "duration": 78,
+ "steps": 24,
+ "lang": "tr",
+ "seed": 5220,
+ "gen_seconds": 316,
+ "model": "ACE-Step 1.5 turbo (MIT)",
+ "credit": "Music generated with ACE-Step 1.5 (MIT License)"
+}
