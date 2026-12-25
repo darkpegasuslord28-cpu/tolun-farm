@@ -4,3 +4,57 @@
 - Karakterler ve hareketler: Microsoft Rocketbox, MIT, Copyright (c) 2020 Microsoft
 - three.js ve PeerJS: MIT
 - Müzik: ACE-Step 1.5 (MIT), konuşmalar: Chatterbox Multilingual (MIT); Tolun Farm'da üretildi
+- Bahçe, sahil ve ada modelleri: Poly Haven, CC0; palmiye, gemi, toplar ve silahlar kendi çizimimiz
+- Sinemadaki şarkı klipleri: TOLUN (Tolun Farm)
+
+## Sinemadaki manzara fotoğrafları (kırpılıp küçültüldü)
+- Sunrise Matterhorn full Moon, Nicojonesgodel, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Sunrise_Matterhorn_full_Moon.jpg
+- Lake Kawaguchiko Sakura Mount Fuji 4, Midori, CC BY 3.0, https://commons.wikimedia.org/wiki/File:Lake_Kawaguchiko_Sakura_Mount_Fuji_4.JPG
+- Cuernos del Paine in Torres del Paine National Park, Pedro Szekely from Los Angeles, USA, CC BY-SA 2.0, https://commons.wikimedia.org/wiki/File:Cuernos_del_Paine_in_Torres_del_Paine_National_Park.jpg
+- Mount Fitz Roy at Sunset, Masa Sakano, CC BY-SA 2.0, https://commons.wikimedia.org/wiki/File:Mount_Fitz_Roy_at_Sunset.jpg
+- Lake Moraine-Banff National Park, Florian Fuchs, CC BY 3.0, https://commons.wikimedia.org/wiki/File:Lake_Moraine-Banff_National_Park.jpg
+- Himalayas, Ama Dablam, Nepal, Vyacheslav Argenberg, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Himalayas,_Ama_Dablam,_Nepal.jpg
+- Hot air balloon at sunrise over Cappadocia, Turkey, MusikAnimal, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Hot_air_balloon_at_sunrise_over_Cappadocia,_Turkey.JPG
+- Grand Canyon South Rim at Sunset, Mgimelfarb, CC0, https://commons.wikimedia.org/wiki/File:Grand_Canyon_South_Rim_at_Sunset.jpg
+- Fiordo de Geiranger desde Flydalsjuvet, Noruega, 2019-09-07,, Diego Delso, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Fiordo_de_Geiranger_desde_Flydalsjuvet,_Noruega,_2019-09-07,_DD_59.jpg
+- Navagio, Zante 02, Wilnel José Verdú Guerrero, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Navagio,_Zante_02.jpg
+- Kaputas Beach, Wusel007, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Kaputas_Beach.JPG
+- Kelingking Beach (T-Rex Bay) of Nusa Penida, Bali (2025) - i, Chainwit., CC BY 4.0, https://commons.wikimedia.org/wiki/File:Kelingking_Beach_(T-Rex_Bay)_of_Nusa_Penida,_Bali_(2025)_-_img_08.jpg
+- Manarola NW Cinque Terre Sep23 A7C 07233, This Photo was taken by Timothy A. Gonsa, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Manarola_NW_Cinque_Terre_Sep23_A7C_07233.jpg
+- Haukland Beach view, Michele Agostini, CC BY-SA 2.0, https://commons.wikimedia.org/wiki/File:Haukland_Beach_view.jpg
+- Cala Macarella, Paul Stephenson, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Cala_Macarella.jpg
+- El Nido Bay, Desert tropical island, Coastline, Palawan Isla, Vyacheslav Argenberg, CC BY 4.0, https://commons.wikimedia.org/wiki/File:El_Nido_Bay,_Desert_tropical_island,_Coastline,_Palawan_Island,_Philippines.jpg
+- Çıralı Plajı, Josh.artofwayfaring, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:%C3%87%C4%B1ral%C4%B1_Plaj%C4%B1.jpg
+- Fethiye-Ölüdeniz - Flickr - faktor1komma5, faktor1komma5 /by Claus P. Heibel from D, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Fethiye-%C3%96l%C3%BCdeniz_-_Flickr_-_faktor1komma5.jpg
+- Milky Way viewed from Cerro Armazones, Chile (2019), ESO/P. Horálek, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Milky_Way_viewed_from_Cerro_Armazones,_Chile_(2019).jpg
+- Aurora borealis above Storfjorden and the Lyngen Alps in moo, Ximonic (Simo Räsänen), CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Aurora_borealis_above_Storfjorden_and_the_Lyngen_Alps_in_moonlight,_2012_March.jpg
+- 039 Northern lights over Mývatn (Iceland) Photo by Giles Lau, Giles Laurent, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:039_Northern_lights_over_M%C3%BDvatn_(Iceland)_Photo_by_Giles_Laurent.jpg
+- Gentle but wide green aurora display over Tuikku, Kittilä, L, Ximonic (Simo Räsänen), CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Gentle_but_wide_green_aurora_display_over_Tuikku,_Kittil%C3%A4,_Lapland,_Finland,_2023_September.jpg
+- 2012-03-14 21-42-55-file-etoiles-14f-2min-3d, Thomas Bresson, CC BY 3.0, https://commons.wikimedia.org/wiki/File:2012-03-14_21-42-55-file-etoiles-14f-2min-3d.jpg
+- Tre Cime di Lavaredo Milky way, Paolo Zavoli, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Tre_Cime_di_Lavaredo_Milky_way.jpg
+- Pigeon Point Lighthouse and the Milky Way (47040095884), bgwashburn, CC BY-SA 2.0, https://commons.wikimedia.org/wiki/File:Pigeon_Point_Lighthouse_and_the_Milky_Way_(47040095884).jpg
+- Hallstatt and its lake beneath mist-covered mountains in win, Ludovic Delot, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Hallstatt_and_its_lake_beneath_mist-covered_mountains_in_winter_(December_2026).jpg
+- Wintry forest on north side of Lommoltunturi in Pallas-Ylläs, Ximonic (Simo Räsänen), CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Wintry_forest_on_north_side_of_Lommoltunturi_in_Pallas-Yll%C3%A4stunturi_National_Park,_Lapland,_Finland,_2019_January.jpg
+- Peyto Lake in winter, Jakub Fryš, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Peyto_Lake_in_winter.jpg
+- IceBlockNearJoekullsarlon, Andreas Tille, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:IceBlockNearJoekullsarlon.jpg
+- CargoNet Di 12 Euro 4000 Lønsdal - Bolna, Kabelleger / David Gubler (http://www.ba, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:CargoNet_Di_12_Euro_4000_L%C3%B8nsdal_-_Bolna.jpg
+- Tk3 1147 in Rovaniemi 20120210 01, flightlog, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Tk3_1147_in_Rovaniemi_20120210_01.jpg
+- Château Frontenac after a freezing rain day in Quebec city, Wilfredo Rodríguez (Wilfredor), CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Ch%C3%A2teau_Frontenac_after_a_freezing_rain_day_in_Quebec_city.jpg
+- Lake Abant in winter, Mesutus, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Lake_Abant_in_winter.jpg
+- Rainy night, rue de Turenne, Paris March 2020, Francisco Anzola from United States, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Rainy_night,_rue_de_Turenne,_Paris_March_2020.jpg
+- Istanbul Galata Tower IMG 7475 1800, Alexxx1979, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Istanbul_Galata_Tower_IMG_7475_1800.jpg
+- Amsterdam Canal at Night, MarcusObal, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Amsterdam_Canal_at_Night.JPG
+- Piazzetta San Marco Venice BLS, Benh LIEU SONG, Public domain, https://commons.wikimedia.org/wiki/File:Piazzetta_San_Marco_Venice_BLS.jpg
+- Hong Kong Night Skyline, Base64, retouched by CarolSpears, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Hong_Kong_Night_Skyline.jpg
+- A tram on the streets of Lisbon, Portugal by night, Fredericknoronha, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:A_tram_on_the_streets_of_Lisbon,_Portugal_by_night.jpg
+- Bryggen waterfront reflections at night Bergen Norway, Smtunli, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Bryggen_waterfront_reflections_at_night_Bergen_Norway.jpg
+- Maiden's Tower Istanbul 01, Dickelbers, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Maiden%27s_Tower_Istanbul_01.JPG
+- Big panorama of Tromsø in winter from fjellheisen, Smitra0, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Big_panorama_of_Troms%C3%B8_in_winter_from_fjellheisen.jpg
+- Artvin Şavşat Karagöl ve ilkbahar, Fatih Ağyar, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Artvin_%C5%9Eav%C5%9Fat_Karag%C3%B6l_ve_ilkbahar.jpg
+- Plitvice Lakes1, Tesla Delacroix, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Plitvice_Lakes1.jpg
+- Bamboo Forest, Arashiyama, Kyoto, Japan, Basile Morin, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Bamboo_Forest,_Arashiyama,_Kyoto,_Japan.jpg
+- Hallerbos Bluebells, Usignola, Public domain, https://commons.wikimedia.org/wiki/File:Hallerbos_Bluebells.jpg
+- Fanal (Madeira, Portugal), Lorbeerwald -- 2025 -- 1532, Dietmar Rabich, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Fanal_(Madeira,_Portugal),_Lorbeerwald_--_2025_--_1532.jpg
+- Settlements on the moutains, Alina Hedz, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Settlements_on_the_moutains.jpg
+- Fog and the Sumela Forest - panoramio, Melih Rustu CALIKOGL…, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Fog_and_the_Sumela_Forest_-_panoramio.jpg
+- Nowe czarnowo-krzywy las, Artur Strzelczyk, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Nowe_czarnowo-krzywy_las.jpeg

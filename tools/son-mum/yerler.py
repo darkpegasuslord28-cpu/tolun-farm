@@ -2,8 +2,8 @@
 import sys,re,random
 AD=sys.argv[1];SP=sys.argv[2] if len(sys.argv)>2 else '8';sys.argv=['x',SP]
 SRC=open('/home/claude/kk/konak.py').read();bol=lambda a,b:SRC[SRC.index(a):SRC.index(b)]
-MATL=dict(hastane=['hzemin','fayans','hboya','tavan','metal','ahsap','tozlu'],orman=['yaprak','toprak','kabuk','ltas','ahsap'],mahzen=['lzemin','ltas','ltavan','ahsap','metal'],salon=['parke','kadife','lambri','tavan','ahsap','iran','metal','tugla'])[AD]
-h=SRC[:SRC.index('# ---------- KONAK')];h=re.sub(r"^MAT=\[.*?\]$",'MAT='+repr(MATL),h,flags=re.M).replace("UVS=dict(","UVS=dict(kadife=1.6,hzemin=1.4,hduvar=1.1,hboya=1.7,yaprak=2.4,toprak=2.2,kabuk=1.,ltas=2.0,lzemin=2.0,ltavan=2.4,");exec(h)
+MATL=dict(hastane=['hzemin','fayans','hboya','tavan','metal','ahsap','tozlu'],orman=['yaprak','toprak','kabuk','ltas','ahsap'],mahzen=['lzemin','ltas','ltavan','ahsap','metal'],salon=['parke','kadife','lambri','tavan','ahsap','iran','metal','tugla'],bahce=['cim','tasyol','havuz','tugla','ahsap','ltas','iskele','tavan'],sahil=['kum','iskele','ltas','ahsap','kabuk'],ada=['kum','cim','iskele','ahsap','ltas','metal','kabuk'])[AD]
+h=SRC[:SRC.index('# ---------- KONAK')];h=re.sub(r"^MAT=\[.*?\]$",'MAT='+repr(MATL),h,flags=re.M).replace("UVS=dict(","UVS=dict(cim=1.7,kum=2.6,iskele=1.5,tasyol=1.9,havuz=1.3,kadife=1.6,hzemin=1.4,hduvar=1.1,hboya=1.7,yaprak=2.4,toprak=2.2,kabuk=1.,ltas=2.0,lzemin=2.0,ltavan=2.4,");exec(h)
 OUT='/home/claude/kk/oyun/yer/';os.makedirs(OUT,exist_ok=True);R_=random.Random(7)
 _s0=seri
 def seri(stil):
@@ -172,6 +172,159 @@ if AD=='salon':
     for x,z,r in((5.93,-3.0,0),(5.93,-1.6,0),(5.93,-.2,0),(-5.93,.6,0),(-5.93,1.9,0),(-3.4,-4.93,90),(-1.9,-4.93,90)): TUP.append([x,2.68,z,r,1])
     NOK=dict(sak=[],gez=[[-3,0],[3,1],[0,2.8],[3.6,-1],[-1.8,-2.6],[-2.6,3]],bas=[[-1.9,1.9],[1.9,1.9],[1.9,-1.9],[-1.9,-1.9]],ekr=[[5.33,1.27,z,-90] for z in(-3.4,-2.4,-1.4,-.4)])
     SINIR=[-6,-5,6,5]
+
+AYI=[[1,1,0,24,0,22,0,0,0,0,22,.018,0]]
+def orman_serp(n,kos,sk=(.85,1.3)):
+    AG=[];t=0
+    while len(AG)<n and t<6000:
+        t+=1;x=R_.uniform(SX0,SX1);z=R_.uniform(SZ0,SZ1)
+        if kos(x,z) and all(math.hypot(x-a,z-b)>1.7 for a,b in AG): AG.append((x,z))
+    for k,(x,z) in enumerate(AG): s=R_.uniform(*sk);D('agac%dU'%(k%3),x,0,z,R_.random()*360,s,c=.22*s);D('tacU',x,0,z,R_.random()*360,s)
+def korku(x0,z0,x1,z1,y0=0,h=1.0,mt='ahsap',t=(.55,.36,.24)):
+    L=math.hypot(x1-x0,z1-z0);n=max(1,round(L/1.3));ax=abs(x1-x0)>abs(z1-z0)
+    for i in range(n+1): x=x0+(x1-x0)*i/n;z=z0+(z1-z0)*i/n;box(x-.05,y0,z-.05,x+.05,y0+h,z+.05,mt,t,'-y')
+    for y in(h*.5,h): box(min(x0,x1)-(0 if ax else .045),y0+y-.04,min(z0,z1)-(.045 if ax else 0),max(x0,x1)+(0 if ax else .045),y0+y+.02,max(z0,z1)+(.045 if ax else 0),mt,t,'')
+if AD=='bahce':
+    HX0,HX1,HZ0,HZ1=6,10,-4,4;DP=1.35
+    for i in range(12):
+        for j in range(11):
+            x=-12+i*2;z=-9+j*2-1
+            if HX0<=x<HX1 and HZ0<=z<HZ1: continue
+            tas_=(-4<=x<4 and -4<=z<4) or (-2<=x<2 and z<-3) or (4<=x<6 and -2<=z<2)
+            rect(x,z,x+2,z+2,0,'tasyol' if tas_ else 'cim',(.86,.82,.76) if tas_ else (.72,.86,.60))
+    h=(.80,.95,1.0)
+    for x in(6,8):
+        for z in(-4,-2,0,2): rect(x,z,x+2,z+2,-DP,'havuz',h)
+    Q([(6,-DP,4),(6,-DP,-4),(6,0,-4),(6,0,4)],'havuz',h);Q([(10,-DP,-4),(10,-DP,4),(10,0,4),(10,0,-4)],'havuz',h);Q([(6,-DP,-4),(10,-DP,-4),(10,0,-4),(6,0,-4)],'havuz',h);Q([(10,-DP,4),(6,-DP,4),(6,0,4),(10,0,4)],'havuz',h)
+    for a in((5.65,-4.35,10.35,-4),(5.65,4,10.35,4.35),(5.65,-4,6,4),(10,-4,10.35,4)): box(a[0],-.1,a[1],a[2],.05,a[3],'ltas',(.95,.92,.84),'-y')
+    # konağın arka cephesi (z=-10)
+    PW=[(-9.6,-8.2,1.0,2.7),(-6.2,-4.8,1.0,2.7),(4.8,6.2,1.0,2.7),(8.2,9.6,1.0,2.7),(-9.6,-8.2,4.2,5.7),(-6.2,-4.8,4.2,5.7),(-.8,.8,4.2,5.7),(4.8,6.2,4.2,5.7),(8.2,9.6,4.2,5.7)]
+    def cephe(a,b,c,d): box(a,c,-10.4,b,d,-10,'tugla',(.62,.50,.44),'-y -z')
+    for y0,y1 in((0,3.4),(3.4,6.8)):
+        L=sorted([p for p in PW if y0<=p[2]<y1]+([(-.9,.9,0,2.5)] if y0==0 else []));x=-12
+        for a,b,c,d in L: cephe(x,a,y0,y1);(cephe(a,b,y0,c) if c>y0 else 0);cephe(a,b,d,y1);x=b
+        cephe(x,12,y0,y1)
+    for p in PW: pencere('x',-10,-1,p)
+    for x in(-12,-3,3,11.6): box(x,0,-10,x+.4,6.8,-9.86,'ltas',(.8,.76,.7),'-y -z')
+    box(-12,3.3,-10,12,3.5,-9.8,'ltas',(.8,.76,.7),'-z');box(-12.3,6.8,-10.6,12.3,7.1,-9.5,'ltas',(.7,.66,.6),'')
+    box(-1.05,0,-10.05,-.9,2.65,-9.9,'ahsap',(.45,.28,.18),'-y');box(.9,0,-10.05,1.05,2.65,-9.9,'ahsap',(.45,.28,.18),'-y');box(-1.05,2.5,-10.05,1.05,2.68,-9.9,'ahsap',(.45,.28,.18),'');box(-.9,0,-10.2,.9,2.5,-10.12,'ahsap',(.40,.22,.14),'-y -z');COL['ev'].append([-12,-10.5,12,-9.98])
+    # duvarlar
+    for a in((-12.35,-10,-12,12),(12,-10,12.35,12),(-12.35,12,12.35,12.35)): box(a[0],0,a[1],a[2],2.1,a[3],'ltas',(.62,.68,.62),'-y');box(a[0]-.06,2.1,a[1]-.06,a[2]+.06,2.2,a[3]+.06,'ltas',(.5,.56,.52),'-y');COL['ev'].append(list(a))
+    SX0,SX1,SZ0,SZ1=-11.6,11.6,-8.6,11.6;orman_serp(26,lambda x,z:(abs(x)>10.9 or z>11) and not(-8.6<x<1.5 and z>9))
+    # açık hava sineması
+    for x in(-7.3,.3): box(x-.08,0,10.62,x+.08,4.6,10.78,'ahsap',(.42,.28,.18),'-y');COL['ev'].append([x-.1,10.5,x+.1,10.9])
+    box(-7.3,.72,10.66,.3,.86,10.76,'ahsap',(.42,.28,.18),'');box(-7.3,4.5,10.66,.3,4.62,10.76,'ahsap',(.42,.28,.18),'')
+    for x,z,r in((-6.4,6.0,0),(-5.4,5.8,0),(-4.4,5.8,0),(-3.4,5.8,0),(-2.4,5.8,0),(-1.4,6.0,0)): D('plsandalye',x,0,z,r,1,c=.24)
+    D('masatakim',-9.3,0,3.0,40,1.1,c=.7);D('bank',-9.8,0,-3.0,90,1,c=-1);D('bank',4.9,0,6.2,150,1,c=-1);D('bahcecuce',-4.9,0,-5.6,30,1.2,c=.2);D('bahcecuce',4.9,0,-5.4,-30,1.2,c=.2);D('bahcecuce',2.2,0,9.4,190,1.2,c=.2)
+    D('atheykel',-8.4,0,-6.2,120,8.5,c=.5);D('aslan',-1.9,0,-9.2,0,1,c=.35) if 0 else None
+    for x,z,n in((-2.4,-9.4,'saksi1'),(2.4,-9.4,'saksi1'),(-4.4,-4.4,'saksi2'),(4.4,4.5,'saksi2'),(-4.4,4.4,'saksi3'),(4.5,-4.5,'saksi1'),(11.2,-5.0,'saksi1'),(11.2,5.0,'saksi2')): D(n,x,0,z,R_.random()*360,1.15,c=.3)
+    for x,z in((-5.6,-7.6),(-7.2,-8.6),(6.2,-7.8),(8.6,-8.4),(-10.8,1.0),(-10.6,6.6),(5.6,9.8),(8.4,10.4),(3.4,7.8)): D('cicek',x,0,z,R_.random()*360,1.2)
+    for k in range(46):
+        x=R_.uniform(-11.4,11.4);z=R_.uniform(-8.6,11)
+        if not(-4.3<x<4.3 and z<4.3) and not(5<x<11 and -5<z<5) and not(-7.5<x<.6 and 5<z<7): D('cimen',x,0,z,R_.random()*360,R_.uniform(1.2,2.0))
+    D('hortum',3.2,0,-8.8,30,1);D('sulama',3.9,0,-8.6,70,1);D('kedi',-4.9,0,.4,70,1.2);D('ordek',9.2,-.17,2.6,40,2.4);D('kopekbaligi',7.2,-.42,3.3,80,1.9);D('fenerT',5.8,.05,4.2,0,1);D('fenerT',5.8,.05,-4.2,0,1);D('sokaklamba',-10.6,0,-7.6,60,1,c=.15);D('ukulele',-4.3,0,-3.2,60,1);D('radyo',-8.9,.72,3.2,200,1) if 0 else None
+    dp=[]
+    for x,z in((-3.8,-3.8),(3.8,-3.8),(3.8,3.8),(-3.8,3.8)): box(x-.045,0,z-.045,x+.045,3.0,z+.045,'ahsap',(.40,.27,.18),'-y');COL['ev'].append([x-.05,z-.05,x+.05,z+.05]);dp.append((x,z))
+    AMP=[]
+    for i in range(4):
+        (a,b),(c,d)=dp[i],dp[(i+1)%4]
+        for k in range(1,8): t=k/8;AMP.append([round(a+(c-a)*t,2),round(2.95-.42*(1-(2*t-1)**2),2),round(b+(d-b)*t,2)])
+        LAMBA.append(((a+c)/2,2.35,(b+d)/2,1.25))
+    LAMBA+=[(-10.2,3.35,-7.35,1.7),(8,-.75,-3.4,1.5),(8,-.75,3.4,1.5),(5.8,.45,4.2,.35),(5.8,.45,-4.2,.35),(0,2.3,-9.5,.9),(-3.5,2.6,9.2,1.6)]
+    ek=AYI+[[1,1,18,26,20,1.6,0,0,0,1.1,1.1,60,0]]
+    NOK=dict(sak=[],gez=[[-6,0],[0,6],[-9,7],[4.9,0],[-3,-7],[3,-7],[-8,-1],[2.6,8]],bas=[[-1.9,1.9],[1.9,1.9],[1.9,-1.9],[-1.9,-1.9]],hav=[[7.1,-1.6],[8.9,-1.6],[8.9,1.6],[7.1,1.6]],havuz=[6,-4,10,4],derin=DP,su=-.13,ampul=AMP,perde=[-3.5,2.68,10.6,7.2,3.55,180],cal=[-4.3,-2.6])
+    SINIR=[-12,-9.9,12,12]
+if AD=='sahil':
+    egim=lambda z:0 if z<=5 else -(z-5)*.215
+    for i in range(-14,14,2):
+        for j in range(-12,16,2):
+            if j<4: rect(i,j,i+2,j+2,0,'kum',(.92,.84,.70))
+            else:
+                for a,b in((j,j+1),(j+1,j+2)): Q([(i,egim(b),b),(i+2,egim(b),b),(i+2,egim(a),a),(i,egim(a),a)],'kum',(.92,.84,.70) if a<7 else (.62,.60,.52))
+    for a in((-40,-40,-14,5),(14,-40,40,5),(-14,-40,14,-12)): rect(*a,-.02,'kum',(.80,.74,.62),den=.25)
+    for a in((-40,5,-14,16),(14,5,40,16)): Q([(a[0],egim(a[3]),a[3]),(a[2],egim(a[3]),a[3]),(a[2],0,a[1]),(a[0],0,a[1])],'kum',(.75,.70,.58),den=.25)
+    rect(-2.6,-2.6,2.6,2.6,.012,'iskele',(.95,.85,.72))
+    # iskele
+    for z in range(4,14,2): rect(6,z,8.4,z+2,0,'iskele',(.92,.82,.70));rect(6,z,8.4,z+2,-.10,'iskele',(.4,.36,.3),0)
+    for x in(5.94,8.4): box(x,-.16,4,x+.06,.02,14,'ahsap',(.45,.33,.24),'')
+    box(5.94,-.16,14,8.46,.02,14.06,'ahsap',(.45,.33,.24),'')
+    for z in(5,8,11,13.8):
+        for x in(6.0,8.36): box(x-.08,-3,z-.08,x+.08,.75 if z>10 else .02,z+.08,'ahsap',(.42,.30,.22),'')
+    SX0=0
+    for x,z,n,s in((-9,-6,'palmiye',1.15),(-11.5,-1.5,'palmiye2',1.2),(9.8,-5.5,'palmiye',1.25),(4.4,-9,'palmiye2',1.2),(-4.6,-9.5,'palmiye',1.0),(12,-1,'palmiye',1.05),(-12.4,-10,'palmiye',1.3),(12.6,-10.6,'palmiye2',1.4),(-7,-11,'palmiye2',1.1),(0,-11.4,'palmiye',1.2)): D(n,x,-.02,z,R_.random()*360,s,c=.22)
+    for x,z,n,s,r in((-13,7,'kiyi3',1.1,20),(13.4,8,'kiyi3',1.1,170),(-13.5,1.5,'kiyi2',1.2,0),(13.4,3,'kiyi2',1.0,90),(-11,12.6,'kiyi2',1.0,40),(-8,-12.6,'kiyi2',1.5,200),(8,-12.8,'kiyi2',1.6,120),(0,-13.6,'kiyi2',1.7,60)): D(n,x,-.15-(.9 if z>10 else 0),z,r,s,c=-1)
+    D('atesyeri',-6,0,-1.4,0,.8,c=.6);ALEV+=[[-6,.22,-1.4,.75],[-5.86,.2,-1.3,.5],[-6.14,.2,-1.5,.55]];LAMBA.append((-6,.55,-1.4,2.3))
+    D('kutuk1',-6.2,0,-3.2,0,.8,c=.42);D('kutuk2',-7.9,0,-1.2,80,.8,c=.42);D('kutuk1',-4.4,0,.2,130,.7,c=.4);D('plsandalye',-6.6,0,.6,190,1,c=.24)
+    for x,z,r in((4.6,1.6,185),(5.6,2.0,170),(9.6,1.6,190)): D('plsandalye',x,0,z,r+180,1,c=.24)
+    D('kabuk2',-2.8,0,4.6,40,1);D('kabuk2',3.6,0,5.2,140,1);D('cizme',9.6,0,3.6,70,1);D('kova1',8.0,0,12.6,30,1,c=.16);D('kova1',6.4,0,9.6,70,1,c=.16);D('ordek',6.5,0,13.5,20,1);D('fenerT',8.1,0,13.7,0,1.2);D('fenerT',6.3,0,7.2,0,1.2);D('fenerT',8.1,0,4.6,0,1.2);D('fici',9.4,0,-2.0,0,1,c=.42);D('variller',10.6,0,-2.6,40,1,c=.4);D('samandira',1.6,-1.25,19,20,1.0);D('sandikk',-9.6,0,2.8,40,1,c=.4);D('ukulele',-5.2,0,-3.0,40,1);D('kopekbaligi',-3.4,-1.5,13.6,160,3.0);D('valiz',3.4,0,-2.8,30,1,c=.3);D('gemiU',-15,-1.55,46,62,1.0)
+    LAMBA+=[(8.1,.55,13.6,.6),(6.4,.55,7.2,.6),(8.05,.55,4.7,.6)]
+    ek=AYI+[[1,1,-14,24,34,1.7,0,0,0,1.0,1.4,90,0]]
+    NOK=dict(sak=[],gez=[[-4,3],[4,3.4],[7.2,6],[7.2,11],[-9,1],[3,-6],[-3,-6],[-6.4,.0]],bas=[[-1.9,1.9],[1.9,1.9],[1.9,-1.9],[-1.9,-1.9]],bal=[[6.6,13.2,3.14],[7.8,13.2,3.14],[6.5,11.0,1.57],[7.9,11.0,-1.57]],isk=[5.95,4,8.45,14.05],egim=[5,.215],su=-.36,perde=[0,2.5,-8.6,5.6,2.8,0])
+    box(-2.95,0,-8.8,-2.85,4.0,-8.66,'ahsap',(.45,.32,.22),'-y');box(2.85,0,-8.8,2.95,4.0,-8.66,'ahsap',(.45,.32,.22),'-y');box(-2.95,3.92,-8.8,2.95,4.02,-8.68,'ahsap',(.45,.32,.22),'');COL['ev'].append([-3,-8.85,3,-8.6])
+    SINIR=[-13.6,-11.6,13.6,14.6]
+if AD=='ada':
+    # gemi: güverte y=0, pruva +z (z -9..9), ada z>13
+    Gt=(.80,.62,.46);Kt=(.46,.29,.19)
+    gen=lambda z:3.5 if z<4 else 3.5*math.sqrt(max(0,1-((z-4)/6.2)**2))
+    zs=[-9,-7,-5,-3,-1,1,3,5,6,7,8,9]
+    for a,b in zip(zs,zs[1:]):
+        w0,w1=gen(a),gen(b);Q([(-w1,0,b),(w1,0,b),(w0,0,a),(-w0,0,a)],'iskele',Gt)
+        for s in(-1,1):
+            gg=s>0 and a==1   # borda çıkışı (iskele tahtası)
+            for (y0,k0),(y1,k1) in(((-1.7,.62),(-.7,.92)),((-.7,.92),(0,1.0)))+(() if gg else (((0,1.0),(.95,1.03)),)):
+                p=[(s*w0*k0,y0,a),(s*w1*k0,y0,b),(s*w1*k1,y1,b),(s*w0*k1,y1,a)];p=p if s<0 else [p[1],p[0],p[3],p[2]]
+                Q(p,'ahsap',Kt)
+                if y0>=0: q=[p[1],p[0],p[3],p[2]];Q(q,'ahsap',(.55,.36,.25))
+            if not gg:
+                L=8
+                x0,x1=sorted((s*w0,s*w1));COL['ev'].append([x0-.12 if s<0 else x0-.12,a,x1+.12,b])
+    box(-3.5,0,-9.12,3.5,.95,-9,'ahsap',Kt,'');box(-3.3,-1.7,-9.1,3.3,0,-9,'ahsap',Kt,'');COL['ev'].append([-3.6,-9.2,3.6,-8.95])
+    box(-3.4,0,-9,3.4,1.0,-6.2,'iskele',Gt,'-y') if 0 else None
+    for z,h,w in((4.6,9,2.6),(-4.6,10,2.9)):
+        D('direkU',0,0,z,0,1,c=.3);D('yelkenU',0,0,z,0,w/2.6);D('yelkenU',0,3.2,z,0,w/2.6*.78)
+    D('dumenU',0,0,-7.4,0,1,c=.4);D('topU',-2.75,0,-2.6,-90,1,c=.45);D('topU',2.75,0,-2.6,90,1,c=.45);D('topU',-2.75,0,2.2,-90,1,c=.45)
+    D('fici',-2.8,0,-6.4,0,1,c=.42);D('fici',-2.6,0,-5.5,60,1,c=.42);D('variller',2.7,0,-6.6,20,.62,c=.4);D('sandikk',2.6,0,5.2,-110,1,c=.4);D('askerisandik',-2.5,0,5.4,70,1,c=.4);D('fenerT',-.55,0,-7.6,0,1.2);D('kova1',2.9,0,-4.9,0,1);D('kedi',-2.9,0,.3,60,1.2)
+    LAMBA+=[(0,2.4,-3.2,1.6),(0,2.4,3.6,1.4),(-.55,.5,-7.5,.5)];FENA=[[0,2.4,-3.2],[0,2.4,3.6]]
+    # borda tahtası: gemiden adaya (x 3.5..9.5, z 1..3), ada x>9
+    rect(3.5,1,9.6,3,0,'iskele',(.85,.72,.58));rect(3.5,1,9.6,3,-.1,'iskele',(.4,.34,.28),0)
+    for z in(.96,3.0): box(3.5,-.14,z,9.6,.03,z+.04,'ahsap',Kt,'')
+    COL['ev']+=[[3.4,.7,9.4,.98],[3.4,3.02,9.4,3.3]]
+    AX0,AX1,AZ0,AZ1=9,49,-18,22
+    def ic(x,z):
+        u=(x-29)/20;v=(z-2)/20;return u**4+v**4
+    for i in range(20):
+        for j in range(20):
+            x=AX0+i*2;z=AZ0+j*2;e=ic(x+1,z+1)
+            if e>1.05: continue
+            g=e<.32 and not(27<=x+1<=31 and False);rect(x,z,x+2,z+2,0,'cim' if g else 'kum',(.70,.82,.56) if g else (.94,.86,.72))
+            for a,b,c,d in((x,z,x+2,z),(x+2,z,x+2,z+2),(x+2,z+2,x,z+2),(x,z+2,x,z)):   # kıyı eteği
+                mx,mz=(a+c)/2,(b+d)/2;ox,oz=mx-(x+1),mz-(z+1)
+                if ic(x+1+2*ox,z+1+2*oz)>1.05:
+                    p=[(a+ox*3,-1.5,b+oz*3),(a,0,b),(c,0,d),(c+ox*3,-1.5,d+oz*3)];Q([p[0],p[1],p[2],p[3]],'kum',(.80,.74,.62),den=.5)
+    # yıkık kale (merkez 31,2)
+    def dvr(x0,z0,x1,z1,h): box(x0,0,z0,x1,h,z1,'ltas',(.62,.62,.56),'-y');COL['ev'].append([x0,z0,x1,z1])
+    kx,kz=33,2
+    for a in((-5,-5,-1.2,-4.5,2.4),(1.2,-5,5,-4.5,1.7),(-5,4.5,-1.4,5,1.5),(1.0,4.5,5,5,2.6),(-5,-5,-4.5,-1.2,2.0),(-5,1.4,-4.5,5,1.3),(4.5,-5,5,-.8,2.7),(4.5,1.6,5,5,2.1)): dvr(kx+a[0],kz+a[1],kx+a[2],kz+a[3],a[4])
+    for a,b in((-5,-5),(4.2,-5),(-5,4.2),(4.2,4.2)): dvr(kx+a-.2,kz+b-.2,kx+a+1.0,kz+b+1.0,3.1)
+    # kulübe
+    hx,hz=22,-10;box(hx-1.6,0,hz-1.4,hx+1.6,2.3,hz-1.25,'ahsap',Kt,'-y');box(hx-1.6,0,hz-1.4,hx-1.45,2.3,hz+1.4,'ahsap',Kt,'-y');box(hx+1.45,0,hz-1.4,hx+1.6,2.3,hz+1.4,'ahsap',Kt,'-y');box(hx-1.9,2.3,hz-1.7,hx+1.9,2.42,hz+1.8,'iskele',(.5,.4,.3),'');COL['ev']+=[[hx-1.6,hz-1.4,hx+1.6,hz-1.25],[hx-1.6,hz-1.4,hx-1.45,hz+1.4],[hx+1.45,hz-1.4,hx+1.6,hz+1.4]]
+    YS=[(33,2,3.2),(22,-9.6,3),(21,12,3),(41,-9,3),(42,12,3),(10,2,4),(15,3,2.5)];SN=[]
+    def bos(r,e=.8):
+        for _ in range(3000):
+            x=R_.uniform(10,48);z=R_.uniform(-17,21)
+            if ic(x,z)<e and not(27<x<39 and -4<z<8) and all(math.hypot(x-a,z-b)>c for a,b,c in YS) and all(math.hypot(x-a,z-b)>r for a,b in SN) and not(9<x<28 and 1<z<4): SN.append((x,z));return x,z
+        return 0,0
+    for k in range(17): x,z=bos(2.6);D(('palmiye','palmiye2')[k%3==2],x,-.02,z,R_.random()*360,R_.uniform(.95,1.4),c=.22)
+    for k in range(9): x,z=bos(2.2);n=('kiyi2','kaya','kaya2')[k%3];D(n,x,-.1,z,R_.random()*360,R_.uniform(.7,1.1),c=.7)
+    for n,s in(('olugovde2',1),('kutuk1',.8),('kutuk2',.8),('fici',1),('variller',.7),('fici',1),('kemikU',1),('kemikU',1),('mezarU',1),('mezarU',1),('hacU',1),('hacU',1)): x,z=bos(1.5);D(n,x,0,z,R_.random()*360,s,c=.4)
+    for k in range(44): x,z=bos(.5,.4);D('cimen' if k%3 else 'egrelti',x,0,z,R_.random()*360,R_.uniform(1.1,1.8))
+    D('atesyeri',22,0,-7.0,0,.8,c=.6);D('atesyeri',33,0,2,0,.9,c=.6);D('atesyeri',21,0,10.2,0,.8,c=.6);D('atesyeri',42.5,0,10.4,0,.8,c=.6);D('atesyeri',40.6,0,-7.4,0,.8,c=.6)
+    for x,z in((22,-7),(33,2),(21,10.2),(42.5,10.4),(40.6,-7.4)): ALEV.append([x,.22,z,.75]);LAMBA.append((x,.6,z,2.6))
+    D('topU',29.2,0,-1.8,-90,1,c=.45);D('topU',36.4,0,6.0,60,1,c=.45);D('samandira',7.6,-1.15,9.5,0,1)
+    LAMBA+=[(9.5,1.2,3.2,.7)]
+    ek=AYI+[[1,1,60,30,-26,2.0,0,0,0,1.0,1.3,130,0]]
+    NOK=dict(sak=[],gez=[[14,2],[17,-3],[25,2.4],[20,7],[30,-8],[38,14],[44,1],[26,14]],bas=[[-1.9,1.9],[1.9,1.9],[1.9,-1.9],[-1.9,-1.9]],bay=[[22,-9.0],[21,12.2],[42.4,12.4]],boss=[33,2],san=[[24.2,-9.4],[19.2,12.8],[44.2,13.4],[40.9,-9.6],[35.6,-.4],[46,2.4],[31,17.5],[30.4,-14.6],[14.4,-9]],dus=[[24,-6],[20,9],[25,8],[40,10],[45,9],[39,-6],[43,-10],[30,-7],[30,12],[37,3],[29,6],[19,-6]],fen=FENA,su=-.62,kapi=[3.4,1,3])
+    SINIR=[-3.6,-17.6,48.6,21.6]
 Y=[y for y in Y if y];COL['ev'].append([-.70,-.70,.70,.70])
 exec(bol('# ---------- MODELLER','# ---------- ÜÇGENLER').replace("OUT+'kar/","'/home/claude/kk/oyun/kar/").replace("OUT+f'kar/","f'/home/claude/kk/oyun/kar/"))
 # ---------- bu yerlerin kendi modelleri
@@ -209,7 +362,7 @@ if AD=='hastane':
 if AD=='salon':
     kutumodel('slotU',[(-.33,0,-.28,.33,.78,.27,0,''),(-.31,.78,-.28,.31,1.62,.10,0,''),(-.26,1.02,.10,.26,1.50,.16,1,''),(-.33,.78,.0,.33,.90,.36,1,''),(-.35,1.62,-.28,.35,1.92,.16,1,''),(-.28,1.67,.16,.28,1.87,.19,2,''),(.33,1.0,-.04,.38,1.06,.02,1,''),(.36,1.0,-.03,.385,1.42,.01,1,''),(.335,1.40,-.06,.41,1.47,.04,2,''),(-.2,.14,.27,.2,.42,.29,1,'')],['#kirm','#pirinc','#beyaz'],[.12,.35,.5])
     torna('ruletU',[(0,.80,0),(.10,.90,0),(.14,.84,0),(.46,.80,1),(.60,.90,1),(.70,.92,0),(.74,.88,0),(.70,.82,0),(.16,.74,0),(.12,.40,0),(.16,.10,0),(.36,.05,0),(.38,0,0)],['#ahsap','#cuha'],[.12,.1],36)
-if AD=='mahzen':
+if AD in('mahzen','ada'):
     torna('kaideU',[(0,.78,0),(.19,.78,0),(.20,.74,0),(.13,.68,0),(.10,.40,0),(.13,.12,0),(.21,.08,0),(.22,0,0)],['#mezar'],[.2],14)
     kutumodel('mesaleU',[(-.03,-.10,0,.03,.10,.03,0,''),(-.012,-.02,.03,.012,.02,.17,0,''),(-.05,.10,.12,.05,.13,.22,0,''),(-.022,-.16,.148,.022,.28,.192,1,'')],['#demir','#ahsap'],[.1,.1])
     kutumodel('lahitU',[(-.95,0,-.40,.95,.12,.40,0,'y-'),(-.88,.12,-.34,.88,.62,.34,0,''),(-.95,.62,-.36,.95,.76,.46,0,''),(-.80,.76,-.22,.80,.80,.32,0,'')],['#mezar'],[.2])
@@ -222,7 +375,52 @@ if AD=='mahzen':
     ku=[(yk,R_.uniform(-.35,.35),R_.uniform(0,.05),R_.uniform(-.2,.2),R_.uniform(0,360),R_.uniform(.8,1.15)) for _ in range(9)]
     for x,z,r in((-.18,.05,20),(.16,.12,-35),(.02,-.15,5)): ku+=[(MOD['_f'],x,.06,z,r,(.9,1,1.1)),(MOD['_g'],x,.06,z,r,(.95,1,1.12))]
     birles2('kemikU',ku)
-if AD=='orman':
+if AD in('sahil','ada'):
+    torna('direkU',[(0,9.6,0),(.07,9.6,0),(.13,3,0),(.16,.02,0),(.24,0,0)],['#ahsap'],[.12],12)
+    def bez(ad,w,h,y0):
+        P=[];N=[];U=[];a=10;b=7;f=lambda i,j:np.array([(i/a-.5)*2*w*(1-.12*j/b),y0+h*j/b,.62*math.sin(math.pi*i/a)*math.sin(math.pi*(.15+.8*j/b))])
+        for s in(1,-1):
+            for i in range(a):
+                for j in range(b):
+                    q=[f(i,j),f(i+1,j),f(i+1,j+1),f(i,j+1)];n=np.cross(q[1]-q[0],q[3]-q[0]);n=n/np.linalg.norm(n)*s
+                    for k in((0,1,2,0,2,3) if s>0 else(0,2,1,0,3,2)): P.append(q[k]);N.append(n);U.append((q[k][0]*.5,q[k][1]*.5))
+        MOD[ad]=dict(P=np.array(P,'f4'),N=np.array(N,'f4'),U=np.array(U,'f4'),mats=[['#yelken',len(P)//3,0]],alb=[.5])
+    from PIL import ImageDraw
+    W_=512;im=Image.new('RGBA',(W_,W_),(40,58,24,0));dr=ImageDraw.Draw(im);rr=random.Random(9);dr.line((0,256,505,256),fill=(96,92,44,255),width=9)
+    for i in range(58):
+        x=6+i*8.6;L=245*math.sin(math.pi*min(1,(.16+.84*(x/512))))**.6*(1.02-(x/540)**4)
+        for q in(-1,1):
+            g=rr.randint(0,26);ex=x+L*.42;ey=256+q*L*rr.uniform(.9,1);px,py=(ey-256)/max(L,1)*4.5,-(ex-x)/max(L,1)*4.5;dr.polygon([(x-3,256),(x+6,256),((x+ex)/2+5,(256+ey)/2),(ex,ey),((x+ex)/2-5,(256+ey)/2)],fill=(52+g,78+g,30+g//2,255))
+    im.save('/home/claude/kk/oyun/m/palmdal.webp',quality=80);Image.new('RGB',(8,8),(128,128,190)).save('/home/claude/kk/oyun/m/palmdaln.webp')
+    for t,(hb,eg) in enumerate(((5.2,1.1),(3.9,.7))):
+        rr=random.Random(t+4);P=[];N=[];U=[];n=8;kz=[np.array([eg*(y/hb)**2,y,.12*math.sin(y)]) for y in np.linspace(0,hb,9)]
+        for a in range(8):
+            for i in range(n):
+                q=[]
+                for k,j in((a,i),(a+1,i),(a+1,i+1),(a,i+1)): an=2*math.pi*j/n;r=(.19-.011*k)*(1.5 if k==0 else 1);q.append((kz[k]+(r*math.cos(an),0,r*math.sin(an)),(math.cos(an),0,math.sin(an)),(j/n*1.4,k*hb/8*1.1)))
+                for w in(0,1,2,0,2,3): P.append(q[w][0]);N.append(q[w][1]);U.append(q[w][2])
+        P,N,U=np.array(P,'f4'),np.array(N,'f4'),np.array(U,'f4');c=np.cross(P[1::3]-P[::3],P[2::3]-P[::3]);bad=(c*N[::3]).sum(1)<0
+        for a in(P,N,U): q=a.reshape(-1,3,a.shape[1]);q[bad]=q[bad][:,::-1]
+        MOD['_pg']=dict(P=P,N=N,U=U,mats=[['m/_kabuk',len(P)//3,0]],alb=[.1]);P=[];N=[];U=[];T0_=kz[-1]
+        for b in range(15):
+            an=b*2.4+rr.uniform(-.2,.2);up=rr.uniform(-.15,.95);L=rr.uniform(1.9,2.6);d=np.array([math.cos(an),0,math.sin(an)]);sd=np.array([-math.sin(an),0,math.cos(an)]);p=T0_.copy();H=[];se=5
+            for k in range(se+1): H.append(p.copy());p=p+(d*math.cos(up)+np.array([0,math.sin(up),0]))*L/se;up-=.38
+            for k in range(se):
+                w=.46;q=[H[k]-sd*w,H[k+1]-sd*w,H[k+1]+sd*w,H[k]+sd*w];uv=[(k/se,0),((k+1)/se,0),((k+1)/se,1),(k/se,1)];nn=np.cross(q[3]-q[0],q[1]-q[0]);nn/=np.linalg.norm(nn)
+                for w_ in(0,3,2,0,2,1): P.append(q[w_]);N.append(nn);U.append(uv[w_])
+        MOD['_pt']=dict(P=np.array(P,'f4'),N=np.array(N,'f4'),U=np.array(U,'f4'),mats=[['m/palmdal',len(P)//3,1]],alb=[.08]);birles2('palmiye'+('' if t==0 else '2'),[(MOD['_pg'],0,0,0,0,1),(MOD['_pt'],0,0,0,0,1)])
+    bez('_yb',2.6,2.7,3.0);kutumodel('_ys',[(-2.9,5.68,-.06,2.9,5.80,.06,0,''),(-2.7,2.94,-.05,2.7,3.03,.05,0,'')],['#ahsap'],[.12]);birles2('yelkenU',[(MOD['_yb'],0,0,.05,0,1),(MOD['_ys'],0,0,0,0,1)])
+    L=[(-.09,0,-.09,.09,1.0,.09,0,''),(-.05,.95,.0,.05,1.12,.22,0,'')]
+    kutumodel('_d0',L,['#ahsap'],[.12]);torna('_d1',[(.36,-.02,0),(.36,.03,0),(.43,.03,0),(.43,-.02,0),(.36,-.02,0)],['#ahsap'],[.12],22);m=MOD['_d1'];m['P']=np.stack([m['P'][:,0],m['P'][:,2]+1.12,-m['P'][:,1]+.24],1);m['N']=np.stack([m['N'][:,0],m['N'][:,2],-m['N'][:,1]],1)
+    sp=[(MOD['_d0'],0,0,0,0,1),(m,0,0,0,0,1)];kutumodel('_d2',[(-.52,1.10,.215,.52,1.14,.255,0,''),(-.02,.60,.215,.02,1.64,.255,0,'')],['#ahsap'],[.12]);birles2('dumenU',sp+[(MOD['_d2'],0,0,0,0,1)])
+    torna('_t0',[(0,1.25,0),(.085,1.25,0),(.095,1.16,0),(.075,1.10,0),(.10,.35,0),(.13,.05,0),(.10,-.02,0),(0,-.08,0)],['#demir'],[.1],14);m=MOD['_t0'];m['P']=np.stack([m['P'][:,0],m['P'][:,2]+.52,m['P'][:,1]-.35],1);m['N']=np.stack([m['N'][:,0],m['N'][:,2],m['N'][:,1]],1)
+    c=np.cross(m['P'][1::3]-m['P'][::3],m['P'][2::3]-m['P'][::3])
+    if (c*m['N'][::3]).sum()<0:
+        for a in 'PNU': m[a]=m[a].reshape(-1,3,m[a].shape[1])[:,::-1].reshape(-1,m[a].shape[1]).copy()
+    kutumodel('_t1',[(-.24,.14,-.45,-.13,.48,.38,0,''),(.13,.14,-.45,.24,.48,.38,0,''),(-.2,.16,-.4,.2,.26,.3,0,'')]+[(s*.30-.05,0,z-.13,s*.30+.05,.26,z+.13,0,'') for s in(-1,1) for z in(-.28,.24)],['#ahsap'],[.12]);birles2('topU',[(m,0,0,0,0,1),(MOD['_t1'],0,0,0,0,1)])
+if AD=='sahil':
+    kutumodel('_g0',[(-3.4,-1.6,-9,3.4,.9,5,0,''),(-2.6,-1.5,5,2.6,1.0,8,0,''),(-1.2,-1.0,8,1.2,1.2,10,0,''),(-3.5,.9,-9.2,3.5,2.6,-5,0,''),(-.12,1,8,.12,1.3,14,0,'')]+[(s*3.42-.02,.0,z-.35,s*3.42+.02,.55,z+.35,1,'') for s in(-1,1) for z in(-6,-3,0,3)],['#ahsap','#lamba'],[.12,.5]);birles2('gemiU',[(MOD['_g0'],0,0,0,0,1)]+[(MOD[n],0,y,z,0,s) for z in(4.6,-4.6) for n,y,s in(('direkU',0,1.2),('yelkenU',0,1.15),('yelkenU',3.6,.9))])
+if AD in('orman','bahce','ada'):
     for t in range(3):
         rr=random.Random(t);pr=[(.0,11.5,0),(.05,11,0),(.10,8.5,0),(.14,6,0),(.17,3.5,0),(.19,1.6,0),(.215,.7,0),(.26,.25,0),(.36,.0,0)];torna('_a',pr,['m/_kabuk'],[.08],9);a=MOD['_a']
         # torna adımları çok sık: boyuna seyrelt
