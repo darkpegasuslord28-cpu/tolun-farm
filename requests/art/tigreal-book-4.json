@@ -1,0 +1,41 @@
+{
+ "name": "tigreal-book-4",
+ "style": "",
+ "negative": "text, letters, words, watermark, logo, signature, photo, 3d render, cgi, blurry, lowres, deformed hands, extra limbs, extra fingers, nsfw, anime, cleavage",
+ "width": 1024,
+ "height": 704,
+ "steps": 6,
+ "cfg": 1.5,
+ "shots": [
+  {
+   "id": "roland_v0",
+   "prompt": "an old knight with a long white braided beard and a weathered face in dented grey steel armor and a tattered green cloak laughing beside a campfire at night, a broad-shouldered young knight in plain dark iron plate armor seen from behind, face hidden sitting across the fire, army tents, sparks rising, storybook illustration, ink and watercolor, muted earthy palette with deep blues and warm ochre, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, atmospheric depth, soft volumetric light, detailed",
+   "seed": 5126
+  },
+  {
+   "id": "roland_v1",
+   "prompt": "an old knight with a long white braided beard and a weathered face in dented grey steel armor and a tattered green cloak laughing beside a campfire at night, a broad-shouldered young knight in plain dark iron plate armor seen from behind, face hidden sitting across the fire, army tents, sparks rising, storybook illustration, ink and watercolor, muted earthy palette with deep blues and warm ochre, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, atmospheric depth, soft volumetric light, detailed",
+   "seed": 5133
+  },
+  {
+   "id": "roland_v2",
+   "prompt": "an old knight with a long white braided beard and a weathered face in dented grey steel armor and a tattered green cloak laughing beside a campfire at night, a broad-shouldered young knight in plain dark iron plate armor seen from behind, face hidden sitting across the fire, army tents, sparks rising, storybook illustration, ink and watercolor, muted earthy palette with deep blues and warm ochre, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, atmospheric depth, soft volumetric light, detailed",
+   "seed": 5140
+  },
+  {
+   "id": "father_v0",
+   "prompt": "a tall knight with a short brown beard in dented blue-steel armor and a crimson sash smiling and showing a small carved wooden horse toy to soldiers around a campfire at night, tents, warm firelight, storybook illustration, ink and watercolor, muted earthy palette with deep blues and warm ochre, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, atmospheric depth, soft volumetric light, detailed",
+   "seed": 5147
+  },
+  {
+   "id": "father_v1",
+   "prompt": "a tall knight with a short brown beard in dented blue-steel armor and a crimson sash smiling and showing a small carved wooden horse toy to soldiers around a campfire at night, tents, warm firelight, storybook illustration, ink and watercolor, muted earthy palette with deep blues and warm ochre, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, atmospheric depth, soft volumetric light, detailed",
+   "seed": 5154
+  },
+  {
+   "id": "father_v2",
+   "prompt": "a tall knight with a short brown beard in dented blue-steel armor and a crimson sash smiling and showing a small carved wooden horse toy to soldiers around a campfire at night, tents, warm firelight, storybook illustration, ink and watercolor, muted earthy palette with deep blues and warm ochre, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, atmospheric depth, soft volumetric light, detailed",
+   "seed": 5161
+  }
+ ]
+}
