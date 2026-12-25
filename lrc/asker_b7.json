@@ -1,0 +1,70 @@
+{
+ "words": [
+  [
+   "analysis",
+   27.26,
+   28.66
+  ],
+  [
+   "kim",
+   28.66,
+   28.92
+  ],
+  [
+   "bu",
+   28.92,
+   29.3
+  ],
+  [
+   "abitmeden",
+   29.3,
+   30.7
+  ],
+  [
+   "teskele",
+   36.34,
+   37.22
+  ],
+  [
+   "çepindi",
+   37.22,
+   38.38
+  ],
+  [
+   "gönlüm",
+   39.54,
+   40.32
+  ],
+  [
+   "yolunda",
+   40.32,
+   41.76
+  ]
+ ],
+ "lines": [
+  {
+   "line": "Yastığımın altında katlanmış bir mektup",
+   "start": null,
+   "end": null,
+   "score": 0.25
+  },
+  {
+   "line": "kokusu sıla, satırları buğu buğu",
+   "start": null,
+   "end": null,
+   "score": 0.25
+  },
+  {
+   "line": "Ağlama anam, dönerim bahar bitmeden",
+   "start": 27.26,
+   "end": 37.22,
+   "score": 0.51
+  },
+  {
+   "line": "tezkere cebimde, gönlüm yolunda",
+   "start": 37.22,
+   "end": 41.76,
+   "score": 0.69
+  }
+ ]
+}
