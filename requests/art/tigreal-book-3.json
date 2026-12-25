@@ -1,0 +1,41 @@
+{
+ "name": "tigreal-book-3",
+ "style": "",
+ "negative": "text, letters, words, watermark, logo, signature, photo, 3d render, cgi, blurry, lowres, deformed hands, extra limbs, extra fingers, nsfw, anime, cleavage",
+ "width": 1024,
+ "height": 704,
+ "steps": 6,
+ "cfg": 1.5,
+ "shots": [
+  {
+   "id": "enlist_v0",
+   "prompt": "a long column of young soldiers in plain steel armor marching along a muddy road past hill forts and villages, banners in the wind, one broad-shouldered young soldier with short dark hair seen from behind at the front, storybook illustration, ink and watercolor, muted earthy palette with deep blues and warm ochre, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, atmospheric depth, soft volumetric light, detailed",
+   "seed": 5084
+  },
+  {
+   "id": "enlist_v1",
+   "prompt": "a long column of young soldiers in plain steel armor marching along a muddy road past hill forts and villages, banners in the wind, one broad-shouldered young soldier with short dark hair seen from behind at the front, storybook illustration, ink and watercolor, muted earthy palette with deep blues and warm ochre, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, atmospheric depth, soft volumetric light, detailed",
+   "seed": 5091
+  },
+  {
+   "id": "enlist_v2",
+   "prompt": "a long column of young soldiers in plain steel armor marching along a muddy road past hill forts and villages, banners in the wind, one broad-shouldered young soldier with short dark hair seen from behind at the front, storybook illustration, ink and watercolor, muted earthy palette with deep blues and warm ochre, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, atmospheric depth, soft volumetric light, detailed",
+   "seed": 5098
+  },
+  {
+   "id": "knighted_v0",
+   "prompt": "a broad-shouldered young knight in plain dark iron plate armor seen from behind, face hidden kneeling in a vast cathedral, golden light pouring through tall windows, a sword resting on his shoulder, rows of knights watching, storybook illustration, ink and watercolor, muted earthy palette with deep blues and warm ochre, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, atmospheric depth, soft volumetric light, detailed",
+   "seed": 5105
+  },
+  {
+   "id": "knighted_v1",
+   "prompt": "a broad-shouldered young knight in plain dark iron plate armor seen from behind, face hidden kneeling in a vast cathedral, golden light pouring through tall windows, a sword resting on his shoulder, rows of knights watching, storybook illustration, ink and watercolor, muted earthy palette with deep blues and warm ochre, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, atmospheric depth, soft volumetric light, detailed",
+   "seed": 5112
+  },
+  {
+   "id": "knighted_v2",
+   "prompt": "a broad-shouldered young knight in plain dark iron plate armor seen from behind, face hidden kneeling in a vast cathedral, golden light pouring through tall windows, a sword resting on his shoulder, rows of knights watching, storybook illustration, ink and watercolor, muted earthy palette with deep blues and warm ochre, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, atmospheric depth, soft volumetric light, detailed",
+   "seed": 5119
+  }
+ ]
+}
