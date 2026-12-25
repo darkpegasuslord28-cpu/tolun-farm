@@ -1,0 +1,41 @@
+{
+ "name": "tigreal-book-10",
+ "style": "",
+ "negative": "text, letters, words, watermark, logo, signature, photo, 3d render, cgi, blurry, lowres, deformed hands, extra limbs, extra fingers, nsfw, anime, cleavage",
+ "width": 1024,
+ "height": 704,
+ "steps": 6,
+ "cfg": 1.5,
+ "shots": [
+  {
+   "id": "leaving_v0",
+   "prompt": "a lone broad-shouldered traveler in dark iron armor and a heavy fur cloak seen from behind walking away from a white-stone city gate toward snowy northern mountains, early morning, first snow falling, storybook illustration, ink and watercolor, muted earthy palette with deep blues and warm ochre, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, atmospheric depth, soft volumetric light, detailed",
+   "seed": 5378
+  },
+  {
+   "id": "leaving_v1",
+   "prompt": "a lone broad-shouldered traveler in dark iron armor and a heavy fur cloak seen from behind walking away from a white-stone city gate toward snowy northern mountains, early morning, first snow falling, storybook illustration, ink and watercolor, muted earthy palette with deep blues and warm ochre, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, atmospheric depth, soft volumetric light, detailed",
+   "seed": 5385
+  },
+  {
+   "id": "leaving_v2",
+   "prompt": "a lone broad-shouldered traveler in dark iron armor and a heavy fur cloak seen from behind walking away from a white-stone city gate toward snowy northern mountains, early morning, first snow falling, storybook illustration, ink and watercolor, muted earthy palette with deep blues and warm ochre, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, atmospheric depth, soft volumetric light, detailed",
+   "seed": 5392
+  },
+  {
+   "id": "vale_v0",
+   "prompt": "a camp of northern tribes in a snowy mountain valley, fur tents, a great bonfire, an old tribal elder woman with white braids, furs and bone beads offering a steaming bowl to a big knight in dark iron armor seen from behind, aurora in the night sky, storybook illustration, ink and watercolor, muted earthy palette with deep blues and warm ochre, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, atmospheric depth, soft volumetric light, detailed",
+   "seed": 5399
+  },
+  {
+   "id": "vale_v1",
+   "prompt": "a camp of northern tribes in a snowy mountain valley, fur tents, a great bonfire, an old tribal elder woman with white braids, furs and bone beads offering a steaming bowl to a big knight in dark iron armor seen from behind, aurora in the night sky, storybook illustration, ink and watercolor, muted earthy palette with deep blues and warm ochre, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, atmospheric depth, soft volumetric light, detailed",
+   "seed": 5406
+  },
+  {
+   "id": "vale_v2",
+   "prompt": "a camp of northern tribes in a snowy mountain valley, fur tents, a great bonfire, an old tribal elder woman with white braids, furs and bone beads offering a steaming bowl to a big knight in dark iron armor seen from behind, aurora in the night sky, storybook illustration, ink and watercolor, muted earthy palette with deep blues and warm ochre, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, atmospheric depth, soft volumetric light, detailed",
+   "seed": 5413
+  }
+ ]
+}
