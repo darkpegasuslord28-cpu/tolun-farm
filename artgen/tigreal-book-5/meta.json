@@ -1,0 +1,43 @@
+{
+ "name": "tigreal-book-5",
+ "model": "Lykon/dreamshaper-8",
+ "license": "CreativeML OpenRAIL-M (model); outputs ours",
+ "shots": [
+  {
+   "id": "march_v0",
+   "prompt": "a regiment of armored knights on horseback marching through ash-grey barren lands, dead trees, dark red sky, ash falling like snow, long shadows, storybook illustration, ink and watercolor, muted earthy palette with deep blues and warm ochre, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, atmospheric depth, soft volumetric light, detailed",
+   "seed": 5168,
+   "sec": 194.8
+  },
+  {
+   "id": "march_v1",
+   "prompt": "a regiment of armored knights on horseback marching through ash-grey barren lands, dead trees, dark red sky, ash falling like snow, long shadows, storybook illustration, ink and watercolor, muted earthy palette with deep blues and warm ochre, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, atmospheric depth, soft volumetric light, detailed",
+   "seed": 5175,
+   "sec": 196.5
+  },
+  {
+   "id": "march_v2",
+   "prompt": "a regiment of armored knights on horseback marching through ash-grey barren lands, dead trees, dark red sky, ash falling like snow, long shadows, storybook illustration, ink and watercolor, muted earthy palette with deep blues and warm ochre, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, atmospheric depth, soft volumetric light, detailed",
+   "seed": 5182,
+   "sec": 195.8
+  },
+  {
+   "id": "orders_v0",
+   "prompt": "a command tent with a war map on a table, a sneering officer with slicked black hair and a thin mustache in gilded white-and-gold armor and a red velvet cape pointing at the map with a dagger, candlelight, deep shadows, storybook illustration, ink and watercolor, muted earthy palette with deep blues and warm ochre, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, atmospheric depth, soft volumetric light, detailed",
+   "seed": 5189,
+   "sec": 199.6
+  },
+  {
+   "id": "orders_v1",
+   "prompt": "a command tent with a war map on a table, a sneering officer with slicked black hair and a thin mustache in gilded white-and-gold armor and a red velvet cape pointing at the map with a dagger, candlelight, deep shadows, storybook illustration, ink and watercolor, muted earthy palette with deep blues and warm ochre, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, atmospheric depth, soft volumetric light, detailed",
+   "seed": 5196,
+   "sec": 198.6
+  },
+  {
+   "id": "orders_v2",
+   "prompt": "a command tent with a war map on a table, a sneering officer with slicked black hair and a thin mustache in gilded white-and-gold armor and a red velvet cape pointing at the map with a dagger, candlelight, deep shadows, storybook illustration, ink and watercolor, muted earthy palette with deep blues and warm ochre, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, atmospheric depth, soft volumetric light, detailed",
+   "seed": 5203,
+   "sec": 199.5
+  }
+ ]
+}
