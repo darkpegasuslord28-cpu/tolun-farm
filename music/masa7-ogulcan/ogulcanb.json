@@ -1,0 +1,15 @@
+{
+ "id": "ogulcanb",
+ "title": "Oğulcan Kaptan",
+ "bpm": 120,
+ "keyscale": "D minor",
+ "caption": "epic heroic Turkish march turning into silly dance pop, brass, big drums, dramatic male choir and funny lead singer, comedic, natural human vocal performance, clear Turkish pronunciation",
+ "lyrics": "[Intro]\nOğulcan, Oğulcan\n\n[Verse 1]\nOturdu masaya bir kral gibi\nUyandı sonra bir masal gibi\nLambayı görünce güneş sandı\nCesaret dedi, dolaba saklandı\nAklında zafer, elinde çizme\nNasıl kaybettin, hiç üzülme\n\n[Chorus]\nOğulcan kaptan, gemi yan yattı\nHaritayı ters tuttu, adayı kaçırdı\nOğulcan kaptan, dümen nerede\nDümen elinde, gemi derede\n\n[Verse 2]\nBir kahve yaptı, hayalet içti\nİki yüz yıllık uykusu kaçtı\nOyunu o istedi, o kaybetti\nEn çok da kendi şarkısına güldü\n\n[Chorus]\nOğulcan kaptan, gemi yan yattı\nHaritayı ters tuttu, adayı kaçırdı\nOğulcan kaptan, dümen nerede\nDümen elinde, gemi derede\n\n[Outro]\nOğulcan, Oğulcan",
+ "duration": 78,
+ "steps": 24,
+ "lang": "tr",
+ "seed": 5311,
+ "gen_seconds": 263,
+ "model": "ACE-Step 1.5 turbo (MIT)",
+ "credit": "Music generated with ACE-Step 1.5 (MIT License)"
+}
