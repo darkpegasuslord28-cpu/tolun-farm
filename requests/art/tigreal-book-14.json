@@ -1,0 +1,26 @@
+{
+ "name": "tigreal-book-14",
+ "style": "",
+ "negative": "text, letters, words, watermark, logo, signature, photo, 3d render, cgi, blurry, lowres, deformed hands, extra limbs, extra fingers, nsfw, anime, cleavage",
+ "width": 1024,
+ "height": 704,
+ "steps": 6,
+ "cfg": 1.5,
+ "shots": [
+  {
+   "id": "shield_v0",
+   "prompt": "a big knight in dark iron armor seen from behind holding a huge tower shield in front of frightened villagers, shielding them from a wave of shadowy horned demons with glowing red eyes, golden light radiating from the shield, dawn, storybook illustration, ink and watercolor, muted earthy palette with deep blues and warm ochre, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, atmospheric depth, soft volumetric light, detailed",
+   "seed": 5546
+  },
+  {
+   "id": "shield_v1",
+   "prompt": "a big knight in dark iron armor seen from behind holding a huge tower shield in front of frightened villagers, shielding them from a wave of shadowy horned demons with glowing red eyes, golden light radiating from the shield, dawn, storybook illustration, ink and watercolor, muted earthy palette with deep blues and warm ochre, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, atmospheric depth, soft volumetric light, detailed",
+   "seed": 5553
+  },
+  {
+   "id": "shield_v2",
+   "prompt": "a big knight in dark iron armor seen from behind holding a huge tower shield in front of frightened villagers, shielding them from a wave of shadowy horned demons with glowing red eyes, golden light radiating from the shield, dawn, storybook illustration, ink and watercolor, muted earthy palette with deep blues and warm ochre, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, atmospheric depth, soft volumetric light, detailed",
+   "seed": 5560
+  }
+ ]
+}
