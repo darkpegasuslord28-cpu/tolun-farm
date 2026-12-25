@@ -1,0 +1,41 @@
+{
+ "name": "tigreal-book-2",
+ "style": "",
+ "negative": "text, letters, words, watermark, logo, signature, photo, 3d render, cgi, blurry, lowres, deformed hands, extra limbs, extra fingers, nsfw, anime, cleavage",
+ "width": 1024,
+ "height": 704,
+ "steps": 6,
+ "cfg": 1.5,
+ "shots": [
+  {
+   "id": "lumina_v0",
+   "prompt": "a sunlit stone courtyard in a white marble city, a sturdy young boy in a plain blue tunic seen from behind, face hidden swinging a wooden sword at a straw training dummy, a saddled horse by the stables, doves, warm morning light, storybook illustration, ink and watercolor, muted earthy palette with deep blues and warm ochre, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, atmospheric depth, soft volumetric light, detailed",
+   "seed": 5042
+  },
+  {
+   "id": "lumina_v1",
+   "prompt": "a sunlit stone courtyard in a white marble city, a sturdy young boy in a plain blue tunic seen from behind, face hidden swinging a wooden sword at a straw training dummy, a saddled horse by the stables, doves, warm morning light, storybook illustration, ink and watercolor, muted earthy palette with deep blues and warm ochre, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, atmospheric depth, soft volumetric light, detailed",
+   "seed": 5049
+  },
+  {
+   "id": "lumina_v2",
+   "prompt": "a sunlit stone courtyard in a white marble city, a sturdy young boy in a plain blue tunic seen from behind, face hidden swinging a wooden sword at a straw training dummy, a saddled horse by the stables, doves, warm morning light, storybook illustration, ink and watercolor, muted earthy palette with deep blues and warm ochre, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, atmospheric depth, soft volumetric light, detailed",
+   "seed": 5056
+  },
+  {
+   "id": "eckert_v0",
+   "prompt": "a frontier watchtower on a southern border at dusk, a weathered broad man with a black beard and a scar in a fur-lined cloak and chainmail pointing toward a red glowing wasteland on the horizon, a sturdy teenage boy in a blue tunic beside him seen from behind, storybook illustration, ink and watercolor, muted earthy palette with deep blues and warm ochre, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, atmospheric depth, soft volumetric light, detailed",
+   "seed": 5063
+  },
+  {
+   "id": "eckert_v1",
+   "prompt": "a frontier watchtower on a southern border at dusk, a weathered broad man with a black beard and a scar in a fur-lined cloak and chainmail pointing toward a red glowing wasteland on the horizon, a sturdy teenage boy in a blue tunic beside him seen from behind, storybook illustration, ink and watercolor, muted earthy palette with deep blues and warm ochre, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, atmospheric depth, soft volumetric light, detailed",
+   "seed": 5070
+  },
+  {
+   "id": "eckert_v2",
+   "prompt": "a frontier watchtower on a southern border at dusk, a weathered broad man with a black beard and a scar in a fur-lined cloak and chainmail pointing toward a red glowing wasteland on the horizon, a sturdy teenage boy in a blue tunic beside him seen from behind, storybook illustration, ink and watercolor, muted earthy palette with deep blues and warm ochre, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, atmospheric depth, soft volumetric light, detailed",
+   "seed": 5077
+  }
+ ]
+}
