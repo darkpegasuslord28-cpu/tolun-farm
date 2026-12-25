@@ -1,0 +1,25 @@
+{
+ "name": "tigreal-book-16",
+ "model": "Lykon/dreamshaper-8",
+ "license": "CreativeML OpenRAIL-M (model); outputs ours",
+ "shots": [
+  {
+   "id": "confess_v0",
+   "prompt": "a big knight in dark iron plate armor with short dark hair kneeling with his head bowed in a stone hall, a hooded young man in a brown cloak standing over him holding a silver sword point at his throat, rain-lit windows, lightning, tension, storybook illustration, ink and watercolor, muted earthy palette with deep blues and warm ochre, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, atmospheric depth, soft volumetric light, detailed",
+   "seed": 10455,
+   "sec": 285.9
+  },
+  {
+   "id": "confess_v1",
+   "prompt": "a big knight in dark iron plate armor with short dark hair kneeling with his head bowed in a stone hall, a hooded young man in a brown cloak standing over him holding a silver sword point at his throat, rain-lit windows, lightning, tension, storybook illustration, ink and watercolor, muted earthy palette with deep blues and warm ochre, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, atmospheric depth, soft volumetric light, detailed",
+   "seed": 10466,
+   "sec": 286.5
+  },
+  {
+   "id": "confess_v2",
+   "prompt": "a big knight in dark iron plate armor with short dark hair kneeling with his head bowed in a stone hall, a hooded young man in a brown cloak standing over him holding a silver sword point at his throat, rain-lit windows, lightning, tension, storybook illustration, ink and watercolor, muted earthy palette with deep blues and warm ochre, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, atmospheric depth, soft volumetric light, detailed",
+   "seed": 10477,
+   "sec": 289.0
+  }
+ ]
+}
