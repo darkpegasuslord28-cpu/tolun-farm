@@ -1,0 +1,55 @@
+{
+ "name": "masa3",
+ "tracks": [
+  {
+   "id": "gerim1",
+   "title": "gerim1",
+   "caption": "psychological thriller underscore, quiet and sparse, slow low cello pulse, ticking clock rhythm, dissonant high violin harmonics, deep sub drone, growing dread, poker game tension, instrumental, no vocals, no drums, seamless loop",
+   "duration": 110,
+   "bpm": 60,
+   "keyscale": "C minor",
+   "seed": 3101,
+   "steps": 8
+  },
+  {
+   "id": "gerim2",
+   "title": "gerim2",
+   "caption": "dark suspense ambient, very quiet, reversed piano notes, bowed double bass, distant metallic resonance, uneasy breathing strings, horror film before the jump scare, instrumental, no vocals, no drums, seamless loop",
+   "duration": 110,
+   "bpm": 54,
+   "keyscale": "D minor",
+   "seed": 3102,
+   "steps": 8
+  },
+  {
+   "id": "orman",
+   "title": "orman",
+   "caption": "night forest horror ambient, very quiet, low wind drone, distant wooden creaks, sparse eerie flute, dark folk tension, instrumental, no vocals, no drums, seamless loop",
+   "duration": 110,
+   "bpm": 50,
+   "keyscale": "E minor",
+   "seed": 3103,
+   "steps": 8
+  },
+  {
+   "id": "hastane",
+   "title": "hastane",
+   "caption": "abandoned hospital horror ambient, very quiet, electrical hum, cold synth pads, slow detuned music box fragments far away, instrumental, no vocals, no drums, seamless loop",
+   "duration": 110,
+   "bpm": 52,
+   "keyscale": "A minor",
+   "seed": 3104,
+   "steps": 8
+  },
+  {
+   "id": "mahzen",
+   "title": "mahzen",
+   "caption": "catacomb horror ambient, very quiet, low male choir drone without words, stone cave resonance, slow deep bell, ritual dread, instrumental, no vocals, no drums, seamless loop",
+   "duration": 110,
+   "bpm": 48,
+   "keyscale": "C minor",
+   "seed": 3105,
+   "steps": 8
+  }
+ ]
+}

@@ -1,0 +1,200 @@
+{
+ "name": "masa3",
+ "lang": "tr",
+ "voices": {
+  "ev": {
+   "ref": "piper:en_US-norman-medium",
+   "pitch": -3.5,
+   "exag": 0.5,
+   "cfg": 0.45
+  },
+  "coc": {
+   "ref": "piper:en_GB-jenny_dioco-medium",
+   "pitch": 4.5,
+   "exag": 0.5,
+   "cfg": 0.4
+  }
+ },
+ "lines": [
+  {
+   "id": "ev_g_pak_v0",
+   "voice": "ev",
+   "text": "Saatli Paket. Elinde patlayan kaybeder.",
+   "seed": 21
+  },
+  {
+   "id": "ev_g_pak_v1",
+   "voice": "ev",
+   "text": "Saatli Paket. Elinde patlayan kaybeder.",
+   "seed": 62
+  },
+  {
+   "id": "ev_g_kad_v0",
+   "voice": "ev",
+   "text": "Mürekkepli Kadeh. Birini karartın, sonra sırayla için.",
+   "seed": 21
+  },
+  {
+   "id": "ev_g_kad_v1",
+   "voice": "ev",
+   "text": "Mürekkepli Kadeh. Birini karartın, sonra sırayla için.",
+   "seed": 62
+  },
+  {
+   "id": "ev_g_sak_v0",
+   "voice": "ev",
+   "text": "Saklambaç. Biriniz arayacak, diğerleri saklansın.",
+   "seed": 21
+  },
+  {
+   "id": "ev_g_sak_v1",
+   "voice": "ev",
+   "text": "Saklambaç. Biriniz arayacak, diğerleri saklansın.",
+   "seed": 62
+  },
+  {
+   "id": "ev_g_hey_v0",
+   "voice": "ev",
+   "text": "Kıpırdama. Ben arkamı dönünce yürüyün. Bakarsam donun.",
+   "seed": 21
+  },
+  {
+   "id": "ev_g_hey_v1",
+   "voice": "ev",
+   "text": "Kıpırdama. Ben arkamı dönünce yürüyün. Bakarsam donun.",
+   "seed": 62
+  },
+  {
+   "id": "ev_g_lab_v0",
+   "voice": "ev",
+   "text": "Mühür Avı. Mühürler az. Eli boş kalan kaybeder.",
+   "seed": 21
+  },
+  {
+   "id": "ev_g_lab_v1",
+   "voice": "ev",
+   "text": "Mühür Avı. Mühürler az. Eli boş kalan kaybeder.",
+   "seed": 62
+  },
+  {
+   "id": "ev_isinla1_v0",
+   "voice": "ev",
+   "text": "Bu oda beni sıktı.",
+   "seed": 21
+  },
+  {
+   "id": "ev_isinla1_v1",
+   "voice": "ev",
+   "text": "Bu oda beni sıktı.",
+   "seed": 62
+  },
+  {
+   "id": "ev_isinla2_v0",
+   "voice": "ev",
+   "text": "Gözünüzü açınca başka yerdesiniz.",
+   "seed": 21
+  },
+  {
+   "id": "ev_isinla2_v1",
+   "voice": "ev",
+   "text": "Gözünüzü açınca başka yerdesiniz.",
+   "seed": 62
+  },
+  {
+   "id": "ev_hastane_v0",
+   "voice": "ev",
+   "text": "Hastaneye hoş geldiniz.",
+   "seed": 21
+  },
+  {
+   "id": "ev_hastane_v1",
+   "voice": "ev",
+   "text": "Hastaneye hoş geldiniz.",
+   "seed": 62
+  },
+  {
+   "id": "ev_orman_v0",
+   "voice": "ev",
+   "text": "Orman sizi bekliyordu.",
+   "seed": 21
+  },
+  {
+   "id": "ev_orman_v1",
+   "voice": "ev",
+   "text": "Orman sizi bekliyordu.",
+   "seed": 62
+  },
+  {
+   "id": "ev_mahzen_v0",
+   "voice": "ev",
+   "text": "Yerin altında kimse sizi duymaz.",
+   "seed": 21
+  },
+  {
+   "id": "ev_mahzen_v1",
+   "voice": "ev",
+   "text": "Yerin altında kimse sizi duymaz.",
+   "seed": 62
+  },
+  {
+   "id": "ev_mor_v0",
+   "voice": "ev",
+   "text": "Eve döndük.",
+   "seed": 21
+  },
+  {
+   "id": "ev_mor_v1",
+   "voice": "ev",
+   "text": "Eve döndük.",
+   "seed": 62
+  },
+  {
+   "id": "ev_don2_v0",
+   "voice": "ev",
+   "text": "Donun!",
+   "seed": 21
+  },
+  {
+   "id": "ev_don2_v1",
+   "voice": "ev",
+   "text": "Donun!",
+   "seed": 62
+  },
+  {
+   "id": "ev_gordum_v0",
+   "voice": "ev",
+   "text": "Kıpırdadın. Gördüm.",
+   "seed": 21
+  },
+  {
+   "id": "ev_gordum_v1",
+   "voice": "ev",
+   "text": "Kıpırdadın. Gördüm.",
+   "seed": 62
+  },
+  {
+   "id": "ev_rahat_v0",
+   "voice": "ev",
+   "text": "Acele etmeyin. Vaktimiz bol.",
+   "seed": 21
+  },
+  {
+   "id": "ev_rahat_v1",
+   "voice": "ev",
+   "text": "Acele etmeyin. Vaktimiz bol.",
+   "seed": 62
+  },
+  {
+   "id": "coc_say_v0",
+   "voice": "coc",
+   "text": "Önüm, arkam, sağım, solum. Saklanmayan ebe. Geliyorum!",
+   "seed": 5
+  },
+  {
+   "id": "coc_say_v1",
+   "voice": "coc",
+   "text": "Önüm, arkam, sağım, solum. Saklanmayan ebe. Geliyorum!",
+   "seed": 14
+  }
+ ]
+}
