@@ -1,0 +1,230 @@
+{
+ "name": "masa5",
+ "lang": "tr",
+ "voices": {
+  "ev": {
+   "ref": "piper:en_US-norman-medium",
+   "pitch": -3.5,
+   "exag": 0.55,
+   "cfg": 0.45
+  }
+ },
+ "lines": [
+  {
+   "id": "ev_g_ask_v0",
+   "voice": "ev",
+   "text": "Kalp Kalbe. Bakalım kim kimi istiyor.",
+   "seed": 17
+  },
+  {
+   "id": "ev_g_ask_v1",
+   "voice": "ev",
+   "text": "Kalp Kalbe. Bakalım kim kimi istiyor.",
+   "seed": 70
+  },
+  {
+   "id": "ev_g_bal_v0",
+   "voice": "ev",
+   "text": "Balık Tutma. En az balığı tutan aç kalır.",
+   "seed": 17
+  },
+  {
+   "id": "ev_g_bal_v1",
+   "voice": "ev",
+   "text": "Balık Tutma. En az balığı tutan aç kalır.",
+   "seed": 70
+  },
+  {
+   "id": "ev_g_hav_v0",
+   "voice": "ev",
+   "text": "Nefesini Tut. Ben bakınca suyun altında olun.",
+   "seed": 17
+  },
+  {
+   "id": "ev_g_hav_v1",
+   "voice": "ev",
+   "text": "Nefesini Tut. Ben bakınca suyun altında olun.",
+   "seed": 70
+  },
+  {
+   "id": "ev_g_eli_v0",
+   "voice": "ev",
+   "text": "Elim Sende. Süre bitince ebe olan yanar.",
+   "seed": 17
+  },
+  {
+   "id": "ev_g_eli_v1",
+   "voice": "ev",
+   "text": "Elim Sende. Süre bitince ebe olan yanar.",
+   "seed": 70
+  },
+  {
+   "id": "ev_bahce_v0",
+   "voice": "ev",
+   "text": "Bahçeye çıktık. Çimlere basmayın.",
+   "seed": 17
+  },
+  {
+   "id": "ev_bahce_v1",
+   "voice": "ev",
+   "text": "Bahçeye çıktık. Çimlere basmayın.",
+   "seed": 70
+  },
+  {
+   "id": "ev_sahil_v0",
+   "voice": "ev",
+   "text": "Deniz havası iyi gelir. Boğulmazsanız.",
+   "seed": 17
+  },
+  {
+   "id": "ev_sahil_v1",
+   "voice": "ev",
+   "text": "Deniz havası iyi gelir. Boğulmazsanız.",
+   "seed": 70
+  },
+  {
+   "id": "ev_salon_v0",
+   "voice": "ev",
+   "text": "Kumarhaneye hoş geldiniz. Ruhunuzu kapıda bırakın.",
+   "seed": 17
+  },
+  {
+   "id": "ev_salon_v1",
+   "voice": "ev",
+   "text": "Kumarhaneye hoş geldiniz. Ruhunuzu kapıda bırakın.",
+   "seed": 70
+  },
+  {
+   "id": "ev_bak_v0",
+   "voice": "ev",
+   "text": "Bakıyorum!",
+   "seed": 17
+  },
+  {
+   "id": "ev_bak_v1",
+   "voice": "ev",
+   "text": "Bakıyorum!",
+   "seed": 70
+  },
+  {
+   "id": "ev_kafa_v0",
+   "voice": "ev",
+   "text": "Kafan görünüyor.",
+   "seed": 17
+  },
+  {
+   "id": "ev_kafa_v1",
+   "voice": "ev",
+   "text": "Kafan görünüyor.",
+   "seed": 70
+  },
+  {
+   "id": "ev_nefes_v0",
+   "voice": "ev",
+   "text": "Ne o, nefesin mi bitti?",
+   "seed": 17
+  },
+  {
+   "id": "ev_nefes_v1",
+   "voice": "ev",
+   "text": "Ne o, nefesin mi bitti?",
+   "seed": 70
+  },
+  {
+   "id": "ev_balik1_v0",
+   "voice": "ev",
+   "text": "Bu balık değil, çizme.",
+   "seed": 17
+  },
+  {
+   "id": "ev_balik1_v1",
+   "voice": "ev",
+   "text": "Bu balık değil, çizme.",
+   "seed": 70
+  },
+  {
+   "id": "ev_balik2_v0",
+   "voice": "ev",
+   "text": "Balık seni tuttu.",
+   "seed": 17
+  },
+  {
+   "id": "ev_balik2_v1",
+   "voice": "ev",
+   "text": "Balık seni tuttu.",
+   "seed": 70
+  },
+  {
+   "id": "ev_buyuk_v0",
+   "voice": "ev",
+   "text": "Vay canına. Bunu sen mi tuttun?",
+   "seed": 17
+  },
+  {
+   "id": "ev_buyuk_v1",
+   "voice": "ev",
+   "text": "Vay canına. Bunu sen mi tuttun?",
+   "seed": 70
+  },
+  {
+   "id": "ev_ebe_v0",
+   "voice": "ev",
+   "text": "Ebe sensin. Koş.",
+   "seed": 17
+  },
+  {
+   "id": "ev_ebe_v1",
+   "voice": "ev",
+   "text": "Ebe sensin. Koş.",
+   "seed": 70
+  },
+  {
+   "id": "ev_cal_v0",
+   "voice": "ev",
+   "text": "Hırsız var!",
+   "seed": 17
+  },
+  {
+   "id": "ev_cal_v1",
+   "voice": "ev",
+   "text": "Hırsız var!",
+   "seed": 70
+  },
+  {
+   "id": "ev_it_v0",
+   "voice": "ev",
+   "text": "Dostunu ittin. Gurur duydum.",
+   "seed": 17
+  },
+  {
+   "id": "ev_it_v1",
+   "voice": "ev",
+   "text": "Dostunu ittin. Gurur duydum.",
+   "seed": 70
+  },
+  {
+   "id": "ev_islak_v0",
+   "voice": "ev",
+   "text": "Islak ayakla eve girmeyin.",
+   "seed": 17
+  },
+  {
+   "id": "ev_islak_v1",
+   "voice": "ev",
+   "text": "Islak ayakla eve girmeyin.",
+   "seed": 70
+  },
+  {
+   "id": "ev_gezi_v0",
+   "voice": "ev",
+   "text": "Biraz hava alalım.",
+   "seed": 17
+  },
+  {
+   "id": "ev_gezi_v1",
+   "voice": "ev",
+   "text": "Biraz hava alalım.",
+   "seed": 70
+  }
+ ]
+}
