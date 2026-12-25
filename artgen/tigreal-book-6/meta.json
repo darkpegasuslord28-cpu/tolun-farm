@@ -1,0 +1,43 @@
+{
+ "name": "tigreal-book-6",
+ "model": "Lykon/dreamshaper-8",
+ "license": "CreativeML OpenRAIL-M (model); outputs ours",
+ "shots": [
+  {
+   "id": "surrounded_v0",
+   "prompt": "a small regiment of knights in a tight circle surrounded on all sides by a horde of shadowy horned demons with glowing red eyes in a burning ash wasteland, overwhelming numbers, smoke and embers, storybook illustration, ink and watercolor, muted earthy palette with deep blues and warm ochre, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, atmospheric depth, soft volumetric light, detailed",
+   "seed": 5210,
+   "sec": 305.1
+  },
+  {
+   "id": "surrounded_v1",
+   "prompt": "a small regiment of knights in a tight circle surrounded on all sides by a horde of shadowy horned demons with glowing red eyes in a burning ash wasteland, overwhelming numbers, smoke and embers, storybook illustration, ink and watercolor, muted earthy palette with deep blues and warm ochre, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, atmospheric depth, soft volumetric light, detailed",
+   "seed": 5217,
+   "sec": 302.9
+  },
+  {
+   "id": "surrounded_v2",
+   "prompt": "a small regiment of knights in a tight circle surrounded on all sides by a horde of shadowy horned demons with glowing red eyes in a burning ash wasteland, overwhelming numbers, smoke and embers, storybook illustration, ink and watercolor, muted earthy palette with deep blues and warm ochre, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, atmospheric depth, soft volumetric light, detailed",
+   "seed": 5224,
+   "sec": 301.9
+  },
+  {
+   "id": "holdline_v0",
+   "prompt": "an old knight with a long white braided beard and a weathered face in dented grey steel armor and a tattered green cloak raising his sword with a handful of knights including a tall knight with a short brown beard in dented blue-steel armor and a crimson sash, holding a narrow rocky pass against a wave of shadowy horned demons with glowing red eyes, fire and smoke, heroic last stand, storybook illustration, ink and watercolor, muted earthy palette with deep blues and warm ochre, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, atmospheric depth, soft volumetric light, detailed",
+   "seed": 5231,
+   "sec": 302.6
+  },
+  {
+   "id": "holdline_v1",
+   "prompt": "an old knight with a long white braided beard and a weathered face in dented grey steel armor and a tattered green cloak raising his sword with a handful of knights including a tall knight with a short brown beard in dented blue-steel armor and a crimson sash, holding a narrow rocky pass against a wave of shadowy horned demons with glowing red eyes, fire and smoke, heroic last stand, storybook illustration, ink and watercolor, muted earthy palette with deep blues and warm ochre, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, atmospheric depth, soft volumetric light, detailed",
+   "seed": 5238,
+   "sec": 306.5
+  },
+  {
+   "id": "holdline_v2",
+   "prompt": "an old knight with a long white braided beard and a weathered face in dented grey steel armor and a tattered green cloak raising his sword with a handful of knights including a tall knight with a short brown beard in dented blue-steel armor and a crimson sash, holding a narrow rocky pass against a wave of shadowy horned demons with glowing red eyes, fire and smoke, heroic last stand, storybook illustration, ink and watercolor, muted earthy palette with deep blues and warm ochre, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, atmospheric depth, soft volumetric light, detailed",
+   "seed": 5245,
+   "sec": 304.8
+  }
+ ]
+}
