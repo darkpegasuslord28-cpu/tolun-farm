@@ -1,0 +1,266 @@
+{
+ "name": "masa8a",
+ "lang": "tr",
+ "voices": {
+  "ev": {
+   "ref": "piper:en_US-norman-medium",
+   "pitch": -3.5,
+   "exag": 0.68,
+   "cfg": 0.42
+  }
+ },
+ "lines": [
+  {
+   "id": "ev_g_tah_v0",
+   "voice": "ev",
+   "text": "Kaç Tane. En uzağa atan rezil olur.",
+   "seed": 41
+  },
+  {
+   "id": "ev_g_tah_v1",
+   "voice": "ev",
+   "text": "Kaç Tane. En uzağa atan rezil olur.",
+   "seed": 73
+  },
+  {
+   "id": "ev_g_haf_v0",
+   "voice": "ev",
+   "text": "Işık Sırası. Hafızanız balık gibiyse yandınız.",
+   "seed": 41
+  },
+  {
+   "id": "ev_g_haf_v1",
+   "voice": "ev",
+   "text": "Işık Sırası. Hafızanız balık gibiyse yandınız.",
+   "seed": 73
+  },
+  {
+   "id": "s_dukkan_v0",
+   "voice": "ev",
+   "text": "Paran var, zevkin yok. Dükkâna bekleriz.",
+   "seed": 41
+  },
+  {
+   "id": "s_dukkan_v1",
+   "voice": "ev",
+   "text": "Paran var, zevkin yok. Dükkâna bekleriz.",
+   "seed": 73
+  },
+  {
+   "id": "s_sapka_v0",
+   "voice": "ev",
+   "text": "O şapka sana yakıştı. Şapkaya yazık oldu.",
+   "seed": 41
+  },
+  {
+   "id": "s_sapka_v1",
+   "voice": "ev",
+   "text": "O şapka sana yakıştı. Şapkaya yazık oldu.",
+   "seed": 73
+  },
+  {
+   "id": "s_l2_v0",
+   "voice": "ev",
+   "text": "Sizi hiç özlemedim. Bir dakika önce gitmiştim zaten.",
+   "seed": 41
+  },
+  {
+   "id": "s_l2_v1",
+   "voice": "ev",
+   "text": "Sizi hiç özlemedim. Bir dakika önce gitmiştim zaten.",
+   "seed": 73
+  },
+  {
+   "id": "s_l4_v0",
+   "voice": "ev",
+   "text": "Aranızdan biri hile yapıyor. Yapsın, yardıma ihtiyacı var.",
+   "seed": 41
+  },
+  {
+   "id": "s_l4_v1",
+   "voice": "ev",
+   "text": "Aranızdan biri hile yapıyor. Yapsın, yardıma ihtiyacı var.",
+   "seed": 73
+  },
+  {
+   "id": "s_l6_v0",
+   "voice": "ev",
+   "text": "Bir kere de mantıklı oynayın, şaşırayım.",
+   "seed": 41
+  },
+  {
+   "id": "s_l6_v1",
+   "voice": "ev",
+   "text": "Bir kere de mantıklı oynayın, şaşırayım.",
+   "seed": 73
+  },
+  {
+   "id": "s_l8_v0",
+   "voice": "ev",
+   "text": "Terliğimi gören var mı? Biri dolapta giyiyor sanırım.",
+   "seed": 41
+  },
+  {
+   "id": "s_l8_v1",
+   "voice": "ev",
+   "text": "Terliğimi gören var mı? Biri dolapta giyiyor sanırım.",
+   "seed": 73
+  },
+  {
+   "id": "s_l10_v0",
+   "voice": "ev",
+   "text": "Az önce biri osurdu. İsim vermiyorum. Kendini biliyor.",
+   "seed": 41
+  },
+  {
+   "id": "s_l10_v1",
+   "voice": "ev",
+   "text": "Az önce biri osurdu. İsim vermiyorum. Kendini biliyor.",
+   "seed": 73
+  },
+  {
+   "id": "s_l12_v0",
+   "voice": "ev",
+   "text": "Hayalet olmanın iyi tarafı, kira yok. Kötü tarafı, siz varsınız.",
+   "seed": 41
+  },
+  {
+   "id": "s_l12_v1",
+   "voice": "ev",
+   "text": "Hayalet olmanın iyi tarafı, kira yok. Kötü tarafı, siz varsınız.",
+   "seed": 73
+  },
+  {
+   "id": "s_l14_v0",
+   "voice": "ev",
+   "text": "Oyunu bırakanı eve bırakmıyorum.",
+   "seed": 41
+  },
+  {
+   "id": "s_l14_v1",
+   "voice": "ev",
+   "text": "Oyunu bırakanı eve bırakmıyorum.",
+   "seed": 73
+  },
+  {
+   "id": "s_l16_v0",
+   "voice": "ev",
+   "text": "Bana bakma öyle, sıra sende.",
+   "seed": 41
+  },
+  {
+   "id": "s_l16_v1",
+   "voice": "ev",
+   "text": "Bana bakma öyle, sıra sende.",
+   "seed": 73
+  },
+  {
+   "id": "s_l18_v0",
+   "voice": "ev",
+   "text": "Birazdan çok korkacaksınız. Şimdi değil. Birazdan.",
+   "seed": 41
+  },
+  {
+   "id": "s_l18_v1",
+   "voice": "ev",
+   "text": "Birazdan çok korkacaksınız. Şimdi değil. Birazdan.",
+   "seed": 73
+  },
+  {
+   "id": "s_b2_v0",
+   "voice": "ev",
+   "text": "Arkandaki kim? Ha, duvar.",
+   "seed": 41
+  },
+  {
+   "id": "s_b2_v1",
+   "voice": "ev",
+   "text": "Arkandaki kim? Ha, duvar.",
+   "seed": 73
+  },
+  {
+   "id": "s_b4_v0",
+   "voice": "ev",
+   "text": "Işıklar sönünce sayın. Bir eksik çıkarsanız, bana söylemeyin.",
+   "seed": 41
+  },
+  {
+   "id": "s_b4_v1",
+   "voice": "ev",
+   "text": "Işıklar sönünce sayın. Bir eksik çıkarsanız, bana söylemeyin.",
+   "seed": 73
+  },
+  {
+   "id": "s_k2_v0",
+   "voice": "ev",
+   "text": "Mumun söndü ama bahanen yanıyor.",
+   "seed": 41
+  },
+  {
+   "id": "s_k2_v1",
+   "voice": "ev",
+   "text": "Mumun söndü ama bahanen yanıyor.",
+   "seed": 73
+  },
+  {
+   "id": "s_k4_v0",
+   "voice": "ev",
+   "text": "Annene söylemem, merak etme. Videoyu yollarım.",
+   "seed": 41
+  },
+  {
+   "id": "s_k4_v1",
+   "voice": "ev",
+   "text": "Annene söylemem, merak etme. Videoyu yollarım.",
+   "seed": 73
+  },
+  {
+   "id": "s_g1_v0",
+   "voice": "ev",
+   "text": "Şaka gibi, kurtuldun.",
+   "seed": 41
+  },
+  {
+   "id": "s_g1_v1",
+   "voice": "ev",
+   "text": "Şaka gibi, kurtuldun.",
+   "seed": 73
+  },
+  {
+   "id": "s_dy1_v0",
+   "voice": "ev",
+   "text": "Bir, iki, üç, kalça!",
+   "seed": 41
+  },
+  {
+   "id": "s_dy1_v1",
+   "voice": "ev",
+   "text": "Bir, iki, üç, kalça!",
+   "seed": 73
+  },
+  {
+   "id": "s_dy3_v0",
+   "voice": "ev",
+   "text": "En kötü dans eden sensin. Bayıldım.",
+   "seed": 41
+  },
+  {
+   "id": "s_dy3_v1",
+   "voice": "ev",
+   "text": "En kötü dans eden sensin. Bayıldım.",
+   "seed": 73
+  },
+  {
+   "id": "s_son1_v0",
+   "voice": "ev",
+   "text": "Kazandın. Ödülün altın, cezan benimle yaşamak.",
+   "seed": 41
+  },
+  {
+   "id": "s_son1_v1",
+   "voice": "ev",
+   "text": "Kazandın. Ödülün altın, cezan benimle yaşamak.",
+   "seed": 73
+  }
+ ]
+}

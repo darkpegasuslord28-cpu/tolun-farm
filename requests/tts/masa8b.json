@@ -1,0 +1,266 @@
+{
+ "name": "masa8b",
+ "lang": "tr",
+ "voices": {
+  "ev": {
+   "ref": "piper:en_US-norman-medium",
+   "pitch": -3.5,
+   "exag": 0.68,
+   "cfg": 0.42
+  }
+ },
+ "lines": [
+  {
+   "id": "ev_g_dyn_v0",
+   "voice": "ev",
+   "text": "Doğru mu, Yalan mı? Burun kontrolü bende.",
+   "seed": 41
+  },
+  {
+   "id": "ev_g_dyn_v1",
+   "voice": "ev",
+   "text": "Doğru mu, Yalan mı? Burun kontrolü bende.",
+   "seed": 73
+  },
+  {
+   "id": "ev_g_kod_v0",
+   "voice": "ev",
+   "text": "Kasa Hırsızı. Şifreyi en son çözen içeride kalır.",
+   "seed": 41
+  },
+  {
+   "id": "ev_g_kod_v1",
+   "voice": "ev",
+   "text": "Kasa Hırsızı. Şifreyi en son çözen içeride kalır.",
+   "seed": 73
+  },
+  {
+   "id": "s_zengin_v0",
+   "voice": "ev",
+   "text": "Zengin oldun. Bana borç ver.",
+   "seed": 41
+  },
+  {
+   "id": "s_zengin_v1",
+   "voice": "ev",
+   "text": "Zengin oldun. Bana borç ver.",
+   "seed": 73
+  },
+  {
+   "id": "s_l1_v0",
+   "voice": "ev",
+   "text": "Kahve falına baktım. Fincan bile üzüldü.",
+   "seed": 41
+  },
+  {
+   "id": "s_l1_v1",
+   "voice": "ev",
+   "text": "Kahve falına baktım. Fincan bile üzüldü.",
+   "seed": 73
+  },
+  {
+   "id": "s_l3_v0",
+   "voice": "ev",
+   "text": "Ben gençken bu masada krallar oturdu. Şimdi siz varsınız.",
+   "seed": 41
+  },
+  {
+   "id": "s_l3_v1",
+   "voice": "ev",
+   "text": "Ben gençken bu masada krallar oturdu. Şimdi siz varsınız.",
+   "seed": 73
+  },
+  {
+   "id": "s_l5_v0",
+   "voice": "ev",
+   "text": "Dün gece rüyamda sizi gördüm. Kâbustu.",
+   "seed": 41
+  },
+  {
+   "id": "s_l5_v1",
+   "voice": "ev",
+   "text": "Dün gece rüyamda sizi gördüm. Kâbustu.",
+   "seed": 73
+  },
+  {
+   "id": "s_l7_v0",
+   "voice": "ev",
+   "text": "Bu masada tek akıllı benim. Ben de ölüyüm.",
+   "seed": 41
+  },
+  {
+   "id": "s_l7_v1",
+   "voice": "ev",
+   "text": "Bu masada tek akıllı benim. Ben de ölüyüm.",
+   "seed": 73
+  },
+  {
+   "id": "s_l9_v0",
+   "voice": "ev",
+   "text": "Yan komşu şikâyete geldi. Onu da masaya oturttum. Altında.",
+   "seed": 41
+  },
+  {
+   "id": "s_l9_v1",
+   "voice": "ev",
+   "text": "Yan komşu şikâyete geldi. Onu da masaya oturttum. Altında.",
+   "seed": 73
+  },
+  {
+   "id": "s_l11_v0",
+   "voice": "ev",
+   "text": "Ruh çağırmayın, telefonum şarjda.",
+   "seed": 41
+  },
+  {
+   "id": "s_l11_v1",
+   "voice": "ev",
+   "text": "Ruh çağırmayın, telefonum şarjda.",
+   "seed": 73
+  },
+  {
+   "id": "s_l13_v0",
+   "voice": "ev",
+   "text": "Kaybedince masaya vurmayın, masa benim dayım.",
+   "seed": 41
+  },
+  {
+   "id": "s_l13_v1",
+   "voice": "ev",
+   "text": "Kaybedince masaya vurmayın, masa benim dayım.",
+   "seed": 73
+  },
+  {
+   "id": "s_l15_v0",
+   "voice": "ev",
+   "text": "Bugün diyetteyim. Sadece korku yiyorum.",
+   "seed": 41
+  },
+  {
+   "id": "s_l15_v1",
+   "voice": "ev",
+   "text": "Bugün diyetteyim. Sadece korku yiyorum.",
+   "seed": 73
+  },
+  {
+   "id": "s_l17_v0",
+   "voice": "ev",
+   "text": "Kuklalar kendi aralarında sizi çekiştiriyor.",
+   "seed": 41
+  },
+  {
+   "id": "s_l17_v1",
+   "voice": "ev",
+   "text": "Kuklalar kendi aralarında sizi çekiştiriyor.",
+   "seed": 73
+  },
+  {
+   "id": "s_b1_v0",
+   "voice": "ev",
+   "text": "Böö! Tamam, bunu daha iyi yapabilirim.",
+   "seed": 41
+  },
+  {
+   "id": "s_b1_v1",
+   "voice": "ev",
+   "text": "Böö! Tamam, bunu daha iyi yapabilirim.",
+   "seed": 73
+  },
+  {
+   "id": "s_b3_v0",
+   "voice": "ev",
+   "text": "Saat üç oldu. Bu saatte uyanık olan ya oyuncudur, ya hayalet.",
+   "seed": 41
+  },
+  {
+   "id": "s_b3_v1",
+   "voice": "ev",
+   "text": "Saat üç oldu. Bu saatte uyanık olan ya oyuncudur, ya hayalet.",
+   "seed": 73
+  },
+  {
+   "id": "s_k1_v0",
+   "voice": "ev",
+   "text": "Yine mi sen? Fitil seni tanıyor artık.",
+   "seed": 41
+  },
+  {
+   "id": "s_k1_v1",
+   "voice": "ev",
+   "text": "Yine mi sen? Fitil seni tanıyor artık.",
+   "seed": 73
+  },
+  {
+   "id": "s_k3_v0",
+   "voice": "ev",
+   "text": "Bu kadar güzel kaybeden zor bulunur.",
+   "seed": 41
+  },
+  {
+   "id": "s_k3_v1",
+   "voice": "ev",
+   "text": "Bu kadar güzel kaybeden zor bulunur.",
+   "seed": 73
+  },
+  {
+   "id": "s_k5_v0",
+   "voice": "ev",
+   "text": "Topa ismini yazdırdım, her seferinde seni buluyor.",
+   "seed": 41
+  },
+  {
+   "id": "s_k5_v1",
+   "voice": "ev",
+   "text": "Topa ismini yazdırdım, her seferinde seni buluyor.",
+   "seed": 73
+  },
+  {
+   "id": "s_g2_v0",
+   "voice": "ev",
+   "text": "Top bile sana acıdı.",
+   "seed": 41
+  },
+  {
+   "id": "s_g2_v1",
+   "voice": "ev",
+   "text": "Top bile sana acıdı.",
+   "seed": 73
+  },
+  {
+   "id": "s_dy2_v0",
+   "voice": "ev",
+   "text": "Sağ kol yukarı, haysiyet aşağı!",
+   "seed": 41
+  },
+  {
+   "id": "s_dy2_v1",
+   "voice": "ev",
+   "text": "Sağ kol yukarı, haysiyet aşağı!",
+   "seed": 73
+  },
+  {
+   "id": "s_dy4_v0",
+   "voice": "ev",
+   "text": "Kazanan belli: Kimse. Ama çok güldüm.",
+   "seed": 41
+  },
+  {
+   "id": "s_dy4_v1",
+   "voice": "ev",
+   "text": "Kazanan belli: Kimse. Ama çok güldüm.",
+   "seed": 73
+  },
+  {
+   "id": "s_son2_v0",
+   "voice": "ev",
+   "text": "Tebrikler. Paranı dükkânda harca, bana da çorap al.",
+   "seed": 41
+  },
+  {
+   "id": "s_son2_v1",
+   "voice": "ev",
+   "text": "Tebrikler. Paranı dükkânda harca, bana da çorap al.",
+   "seed": 73
+  }
+ ]
+}
