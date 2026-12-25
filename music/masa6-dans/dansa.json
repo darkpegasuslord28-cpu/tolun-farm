@@ -1,0 +1,15 @@
+{
+ "id": "dansa",
+ "title": "Mezardan Kalktım",
+ "bpm": 132,
+ "keyscale": "A minor",
+ "caption": "high energy Turkish wedding dance party, davul and zurna mixed with funny electro beat, playful theatrical male voice, comedic, crowd shouting hey, very catchy, fun, natural human vocal performance, clear Turkish pronunciation",
+ "lyrics": "[Intro]\nHey! Hey! Hey!\n\n[Verse 1]\nİki yüz yıl yattım sıkıldım\nbir davul duydum fırladım\nkemiğim gıcırdar aldırmam\nbu gece kimseyi bırakmam\n\n[Chorus]\nMezardan kalktım geldim\noynayın dedim geldim\nsağ kolum koptu düştü\ntakmadım yine döndüm\n\n[Verse 2]\nMasayı itin kenara\nmumları dizin duvara\noturan varsa kalksın hemen\nyoksa oturur kucağına\n\n[Chorus]\nMezardan kalktım geldim\noynayın dedim geldim\nsağ kolum koptu düştü\ntakmadım yine döndüm\n\n[Outro]\nHey! Hey! Hey!",
+ "duration": 78,
+ "steps": 24,
+ "lang": "tr",
+ "seed": 5200,
+ "gen_seconds": 360,
+ "model": "ACE-Step 1.5 turbo (MIT)",
+ "credit": "Music generated with ACE-Step 1.5 (MIT License)"
+}
