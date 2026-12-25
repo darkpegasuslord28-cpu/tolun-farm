@@ -1,0 +1,15 @@
+{
+ "id": "evsahibia",
+ "title": "Ev Sahibi",
+ "bpm": 100,
+ "keyscale": "C minor",
+ "caption": "swaggering funk rap, deep comedic male voice, groovy bass, wah guitar, brass stabs, spooky organ, Turkish rap, humorous, natural human vocal performance, clear Turkish pronunciation",
+ "lyrics": "[Intro]\nMüzik benden\n\n[Verse 1]\nTapu bende, anahtar bende\ngömlek yüz yıllık ama tertemiz üstümde\nkira istemem, mumunu ver\nyanlış cevapta sandalyeni ver\ntelevizyonum var, kanalı bir\no kanalda da ben varım, izle bir bir\n\n[Chorus]\nEv sahibi geldi, ayağa kalkın\nayağım yere değmez, ama siz basın\nev sahibi geldi, ışığı kısın\nen son kalan kimse, bulaşığı yıkasın\n\n[Verse 2]\nZekâ aradım, bulamadım masada\nstrateji dedin, takıldın kapıda\ndansım kötü ama özgüvenim tam\nkemiklerim çalıyor, orkestra tamam\n\n[Chorus]\nEv sahibi geldi, ayağa kalkın\nayağım yere değmez, ama siz basın\nev sahibi geldi, ışığı kısın\nen son kalan kimse, bulaşığı yıkasın\n\n[Outro]\nMüzik benden",
+ "duration": 78,
+ "steps": 24,
+ "lang": "tr",
+ "seed": 5250,
+ "gen_seconds": 526,
+ "model": "ACE-Step 1.5 turbo (MIT)",
+ "credit": "Music generated with ACE-Step 1.5 (MIT License)"
+}
