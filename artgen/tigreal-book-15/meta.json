@@ -1,0 +1,43 @@
+{
+ "name": "tigreal-book-15",
+ "model": "Lykon/dreamshaper-8",
+ "license": "CreativeML OpenRAIL-M (model); outputs ours",
+ "shots": [
+  {
+   "id": "shield_v0",
+   "prompt": "a giant knight in dark iron plate armor seen from behind, raising a huge rectangular tower shield, a crowd of frightened villagers and children huddled behind him, dark shadow creatures far away on a burning horizon, golden dawn light glowing around the shield, storybook illustration, ink and watercolor, muted earthy palette with deep blues and warm ochre, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, atmospheric depth, soft volumetric light, detailed",
+   "seed": 10455,
+   "sec": 141.7
+  },
+  {
+   "id": "shield_v1",
+   "prompt": "a giant knight in dark iron plate armor seen from behind, raising a huge rectangular tower shield, a crowd of frightened villagers and children huddled behind him, dark shadow creatures far away on a burning horizon, golden dawn light glowing around the shield, storybook illustration, ink and watercolor, muted earthy palette with deep blues and warm ochre, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, atmospheric depth, soft volumetric light, detailed",
+   "seed": 10466,
+   "sec": 142.5
+  },
+  {
+   "id": "shield_v2",
+   "prompt": "a giant knight in dark iron plate armor seen from behind, raising a huge rectangular tower shield, a crowd of frightened villagers and children huddled behind him, dark shadow creatures far away on a burning horizon, golden dawn light glowing around the shield, storybook illustration, ink and watercolor, muted earthy palette with deep blues and warm ochre, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, atmospheric depth, soft volumetric light, detailed",
+   "seed": 10477,
+   "sec": 143.9
+  },
+  {
+   "id": "sword_v0",
+   "prompt": "close view of an iron gauntlet handing a long ornate silver sword with a blue gem hilt into the open hands of a young man in a brown hooded cloak, candlelit stone hall, warm light, solemn, storybook illustration, ink and watercolor, muted earthy palette with deep blues and warm ochre, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, atmospheric depth, soft volumetric light, detailed",
+   "seed": 10488,
+   "sec": 141.4
+  },
+  {
+   "id": "sword_v1",
+   "prompt": "close view of an iron gauntlet handing a long ornate silver sword with a blue gem hilt into the open hands of a young man in a brown hooded cloak, candlelit stone hall, warm light, solemn, storybook illustration, ink and watercolor, muted earthy palette with deep blues and warm ochre, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, atmospheric depth, soft volumetric light, detailed",
+   "seed": 10499,
+   "sec": 141.3
+  },
+  {
+   "id": "sword_v2",
+   "prompt": "close view of an iron gauntlet handing a long ornate silver sword with a blue gem hilt into the open hands of a young man in a brown hooded cloak, candlelit stone hall, warm light, solemn, storybook illustration, ink and watercolor, muted earthy palette with deep blues and warm ochre, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, atmospheric depth, soft volumetric light, detailed",
+   "seed": 10510,
+   "sec": 141.9
+  }
+ ]
+}
