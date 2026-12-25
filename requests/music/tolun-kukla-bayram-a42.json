@@ -1,0 +1,18 @@
+{
+ "name": "tolun-kukla-bayram-a42",
+ "lang": "tr",
+ "tracks": [
+  {
+   "id": "bayram_a42",
+   "title": "Bayram Sabahı",
+   "caption": "festive nostalgic Turkish folk song, contrasting voices, old weathered male bard voice answered by bright crystal young girl voice, kanun, darbuka, accordion, warm strings, joyful yet bittersweet, clear diction",
+   "bpm": 78,
+   "keyscale": "D major",
+   "lyrics": "[Chorus - male vocal, old weathered folk bard voice, deep and slow, sung immediately]\nBaş ucumda yeni ayakkabı, kalbim pır pır\nkolonya kokar kapılar, şeker tabağı dolu\n\n[Chorus - young girl solo, bright crystal high voice]\nÖperim nenemin elini, alnıma koyarım\nbir bayram sabahı daha, çocuk olsam yine\n\n[Outro - both voices together, soft]",
+   "duration": 52,
+   "steps": 14,
+   "lang": "tr",
+   "seed": 42
+  }
+ ]
+}
