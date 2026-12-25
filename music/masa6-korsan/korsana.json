@@ -1,0 +1,15 @@
+{
+ "id": "korsana",
+ "title": "Çizme Tuttum",
+ "bpm": 124,
+ "keyscale": "D minor",
+ "caption": "rowdy pirate sea shanty with accordion, stomps, claps, group of men singing together, drunk and cheerful, Turkish, natural human vocal performance, clear Turkish pronunciation",
+ "lyrics": "[Intro]\nHey ho, hey ho\n\n[Verse 1]\nOltayı attım gece yarısı\nçizme çıktı, bir de yarısı\nkaptan dedi bu kimin ayağı\nbaktık ki yok, hepsi yaya\n\n[Chorus]\nÇek çek, asıl asıl\nbalık değilmiş, bir bavul\nçek çek, asıl asıl\nada göründü, sağa vur\n\n[Verse 2]\nSandığı açtık, içi boş\nbekçi uyandı, haydi koş\nkılıcı unuttum masada\nkafama geldi bir sopa\n\n[Chorus]\nÇek çek, asıl asıl\nbalık değilmiş, bir bavul\nçek çek, asıl asıl\nada göründü, sağa vur\n\n[Outro]\nHey ho, hey ho",
+ "duration": 78,
+ "steps": 24,
+ "lang": "tr",
+ "seed": 5230,
+ "gen_seconds": 409,
+ "model": "ACE-Step 1.5 turbo (MIT)",
+ "credit": "Music generated with ACE-Step 1.5 (MIT License)"
+}
