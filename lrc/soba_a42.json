@@ -1,0 +1,125 @@
+{
+ "words": [
+  [
+   "sobanın",
+   17.82,
+   19.22
+  ],
+  [
+   "başında",
+   19.22,
+   20.44
+  ],
+  [
+   "kaldı",
+   20.44,
+   21.66
+  ],
+  [
+   "çocukluğum",
+   21.66,
+   23.94
+  ],
+  [
+   "mandalina",
+   23.94,
+   25.46
+  ],
+  [
+   "kokan",
+   25.46,
+   27.32
+  ],
+  [
+   "o",
+   27.32,
+   28.18
+  ],
+  [
+   "küçük",
+   28.18,
+   28.6
+  ],
+  [
+   "odam",
+   28.6,
+   29.98
+  ],
+  [
+   "elektrik",
+   29.98,
+   32.46
+  ],
+  [
+   "kesilse",
+   32.46,
+   34.14
+  ],
+  [
+   "yine",
+   34.14,
+   34.96
+  ],
+  [
+   "o",
+   34.96,
+   35.5
+  ],
+  [
+   "gece",
+   35.5,
+   36.14
+  ],
+  [
+   "annem",
+   36.14,
+   38.98
+  ],
+  [
+   "masal",
+   38.98,
+   40.12
+  ],
+  [
+   "anlatsa",
+   40.12,
+   40.5
+  ],
+  [
+   "büyümesem",
+   40.68,
+   42.06
+  ],
+  [
+   "ben",
+   42.06,
+   42.84
+  ]
+ ],
+ "lines": [
+  {
+   "line": "Sobanın başında kaldı çocukluğum",
+   "start": 17.82,
+   "end": 23.94,
+   "score": 1.0
+  },
+  {
+   "line": "mandalina kokan o küçük odam",
+   "start": 23.94,
+   "end": 29.98,
+   "score": 1.0
+  },
+  {
+   "line": "Elektrik kesilse yine o gece",
+   "start": 29.98,
+   "end": 36.14,
+   "score": 1.0
+  },
+  {
+   "line": "annem masal anlatsa, büyümesem ben",
+   "start": 36.14,
+   "end": 42.84,
+   "score": 1.0
+  }
+ ]
+}
