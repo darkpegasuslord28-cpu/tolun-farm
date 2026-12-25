@@ -2,7 +2,7 @@
 import sys,re,random
 AD=sys.argv[1];SP=sys.argv[2] if len(sys.argv)>2 else '8';sys.argv=['x',SP]
 SRC=open('/home/claude/kk/konak.py').read();bol=lambda a,b:SRC[SRC.index(a):SRC.index(b)]
-MATL=dict(hastane=['hzemin','fayans','hboya','tavan','metal','ahsap','tozlu'],orman=['yaprak','toprak','kabuk','ltas','ahsap'],mahzen=['lzemin','ltas','ltavan','ahsap','metal'],salon=['parke','kadife','lambri','tavan','ahsap','iran','metal','tugla'],bahce=['cim','tasyol','havuz','tugla','ahsap','ltas','iskele','tavan'],sahil=['kum','iskele','ltas','ahsap','kabuk'],ada=['kum','cim','iskele','ahsap','ltas','metal','kabuk'])[AD]
+MATL=dict(hastane=['hzemin','fayans','hboya','tavan','metal','ahsap','tozlu'],orman=['yaprak','toprak','kabuk','ltas','ahsap'],mahzen=['lzemin','ltas','ltavan','ahsap','metal'],salon=['parke','kadife','lambri','tavan','ahsap','iran','metal','tugla'],bahce=['cim','tasyol','havuz','tugla','ahsap','ltas','iskele','tavan'],sahil=['kum','iskele','ltas','ahsap','kabuk'],saha=['cim','ltas','ahsap','tavan','metal','iskele'],ada=['kum','cim','iskele','ahsap','ltas','metal','kabuk'])[AD]
 h=SRC[:SRC.index('# ---------- KONAK')];h=re.sub(r"^MAT=\[.*?\]$",'MAT='+repr(MATL),h,flags=re.M).replace("UVS=dict(","UVS=dict(cim=1.7,kum=2.6,iskele=1.5,tasyol=1.9,havuz=1.3,kadife=1.6,hzemin=1.4,hduvar=1.1,hboya=1.7,yaprak=2.4,toprak=2.2,kabuk=1.,ltas=2.0,lzemin=2.0,ltavan=2.4,");exec(h)
 OUT='/home/claude/kk/oyun/yer/';os.makedirs(OUT,exist_ok=True);R_=random.Random(7)
 _s0=seri
@@ -325,7 +325,43 @@ if AD=='ada':
     ek=AYI+[[1,1,60,30,-26,2.0,0,0,0,1.0,1.3,130,0]]
     NOK=dict(sak=[],gez=[[14,2],[17,-3],[25,2.4],[20,7],[30,-8],[38,14],[44,1],[26,14]],bas=[[-1.9,1.9],[1.9,1.9],[1.9,-1.9],[-1.9,-1.9]],bay=[[22,-9.0],[21,12.2],[42.4,12.4]],boss=[33,2],san=[[24.2,-9.4],[19.2,12.8],[44.2,13.4],[40.9,-9.6],[35.6,-.4],[46,2.4],[31,17.5],[30.4,-14.6],[14.4,-9]],dus=[[24,-6],[20,9],[25,8],[40,10],[45,9],[39,-6],[43,-10],[30,-7],[30,12],[37,3],[29,6],[19,-6]],fen=FENA,su=-.62,kapi=[3.4,1,3])
     SINIR=[-3.6,-17.6,48.6,21.6]
-Y=[y for y in Y if y];COL['ev'].append([-.70,-.70,.70,.70])
+if AD=='saha':
+    for i in range(-14,14,2):
+        for j in range(-9,9,2):
+            k=(i//2)%2;rect(i,j,i+2,j+2,0,'cim',(.74,.96,.56) if k else (.60,.82,.46))
+    W=(1.1,1.1,1.05);y=.008
+    for a in((-12.05,-7.05,12.05,-6.95),(-12.05,6.95,12.05,7.05),(-12.05,-7,-11.95,7),(11.95,-7,12.05,7),(-.05,-7,.05,7)): rect(*a,y,'tavan',W,den=.5)
+    for s in(-1,1):
+        x0,x1=sorted((s*9,s*9.1));rect(x0,-3,x1,3,y,'tavan',W,den=.5)
+        for z in(-3,2.9): x0,x1=sorted((s*9,s*12));rect(x0,z,x1,z+.1,y,'tavan',W,den=.5)
+        for z in(-1.9,1.82): box(min(s*12,s*12.09),0,z,max(s*12,s*12.09),2.1,z+.08,'metal',(1.2,1.2,1.2),'-y')
+        box(min(s*12,s*12.09),2.1,-1.9,max(s*12,s*12.09),2.18,1.9,'metal',(1.2,1.2,1.2),'')
+        for z in(-1.9,1.82): box(min(s*12.09,s*13.2),0,z+.02,max(s*12.09,s*13.2),.06,z+.06,'metal',(1,1,1),'-y')
+    for k in range(24): a,b=2*math.pi*k/24,2*math.pi*(k+1)/24;Q([(1.75*math.cos(a),y,1.75*math.sin(a)),(1.75*math.cos(b),y,1.75*math.sin(b)),(1.85*math.cos(b),y,1.85*math.sin(b)),(1.85*math.cos(a),y,1.85*math.sin(a))][::-1],'tavan',W,den=.5)
+    RP=[(.75,.12,.10),(.12,.25,.62),(.80,.62,.12),(.14,.50,.24)]
+    for i in range(-14,14,2):
+        for s in(-1,1): box(i,0,min(s*8,s*8.12),i+2,1.0,max(s*8,s*8.12),'ahsap',tuple(v*1.5 for v in RP[(i//2)%4]),'-y')
+    for s in(-1,1):
+        for z0,z1 in((-8,-2),(2,8)): box(min(s*13.6,s*13.72),0,z0,max(s*13.6,s*13.72),1.0,z1,'ahsap',tuple(v*1.5 for v in RP[(z0>0)+1]),'-y')
+        box(min(s*13.6,s*13.72),0,-2,max(s*13.6,s*13.72),2.6,2,'metal',(.5,.5,.52),'-y')
+        # tribün
+        for k in range(4): box(-13,0,min(s*(9.2+k*.9),s*(10.1+k*.9)),13,.45+k*.45,max(s*(9.2+k*.9),s*(10.1+k*.9)),'ltas',(.75,.78,.80),'-y')
+        rect(-20,min(s*9,s*20),20,max(s*9,s*20),-.02,'cim',(.4,.5,.36),den=.3);x0,x1=sorted((s*14,s*20));rect(x0,-9,x1,9,-.02,'cim',(.4,.5,.36),den=.3)
+    R_.seed(4);n=0
+    for s in(-1,1):
+        for k in range(4):
+            for x in range(-5,6,2):
+                if R_.random()<.22 and n<9: D('adamM' if R_.random()<.5 else 'kadinM',x*2.1+R_.uniform(-.5,.5),.45+k*.45,s*(9.65+k*.9),180 if s>0 else 0,1,k='manken',id='mk%d'%n);n+=1
+    for x,z in((-13,-8.8),(13,-8.8),(-13,8.8),(13,8.8)):
+        box(x-.09,0,z-.09,x+.09,7.2,z+.09,'metal',(.7,.7,.72),'-y');box(x-.8,7.1,z-.12,x+.8,7.9,z+.12,'metal',(.8,.8,.82),'')
+        q=(x*.90,6.9,z*.88);LAMBA.append((q[0],q[1],q[2],26.));TUP.append([x*.985,7.5,z*.97,90 if 0 else 0,1])
+    for x in(-6,6): LAMBA.append((x,6.8,0,14.))
+    D('fici',-13,0,7.4,0,1);D('kova1',12.9,0,7.3,0,1);D('bank',-4,0,-7.6,0,1,c=-1);D('bank',4,0,7.6,180,1,c=-1)
+    ek=AYI+[[1,1,-30,30,-14,1.8,0,0,0,1.0,.8,70,0]]
+    NOK=dict(sak=[],gez=[[-6,0],[6,0],[0,4],[0,-4],[-8,4],[8,-4],[-8,-4],[8,4]],bas=[[-4,-2],[-4,2],[4,2],[4,-2]])
+    SINIR=[-13.5,-7.9,13.5,7.9]
+Y=[y for y in Y if y]
+if AD!='saha': COL['ev'].append([-.70,-.70,.70,.70])
 exec(bol('# ---------- MODELLER','# ---------- ÜÇGENLER').replace("OUT+'kar/","'/home/claude/kk/oyun/kar/").replace("OUT+f'kar/","f'/home/claude/kk/oyun/kar/"))
 # ---------- bu yerlerin kendi modelleri
 def birles2(ad,parts):   # farklı modelleri tek modelde topla
@@ -465,7 +501,7 @@ P_=P_.replace("print('ölçek',SC)","SC[0]=SCK;print('ölçek',SC)")
 if SP=='0': P_=P_.replace("subprocess.run(['/home/claude/kk/iz3'","(lambda *a,**k:0)(['x'")   # yalnız yeniden kodla
 # masa ve avize ışığı kesmesi için katı olarak eklenir, çıktıya yazılmaz
 P_=P_.replace("np.percentile(O[:,g][O[:,g]>1e-4],99.3)","(np.percentile(O[:,g][O[:,g]>1e-4],99.3) if (O[:,g]>1e-4).any() else 1.)")
-P_=P_.replace("TR=np.concatenate(TR)","\nfor _n,_y in(('masaU',0),('avizeU',1.92)): _m=MOD[_n];tri(_m['P']+np.array([0,_y,0]),.1,0)\nTR=np.concatenate(TR)")
+P_=P_.replace("TR=np.concatenate(TR)","\nfor _n,_y in((('masaU',0),('avizeU',1.92)) if AD!='saha' else ()): _m=MOD[_n];tri(_m['P']+np.array([0,_y,0]),.1,0)\nTR=np.concatenate(TR)")
 exec(P_)
 C_=bol('# ---------- ÇIKTI',"subprocess.run(['python3'").replace("OUT+'bina.bin'","OUT+AD+'.bin'").replace("OUT+'bina.json'","OUT+AD+'.json'").replace("OUT+f'm/_","'/home/claude/kk/oyun/'+f'm/_").replace("if m in('kece','iran'): continue","if m in('kece','iran') or os.path.exists(f'/home/claude/kk/oyun/m/_{m}.webp'): continue").replace("'lamba':LAMBA}","'lamba':LAMBA,'alev':ALEV,'tup':TUP,'nok':NOK,'sinir':SINIR,'c':C}")
 exec(C_);print(AD,'üçgen',len(TR),'yer',len(Y))
