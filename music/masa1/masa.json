@@ -1,0 +1,13 @@
+{
+ "id": "masa",
+ "title": "masa",
+ "caption": "dark noir parlor game music, slow smoky upright bass, brushed drums, muted trumpet far away, creepy detuned piano, candlelit old mansion, suspicious and playful, instrumental, no vocals, loopable",
+ "duration": 110,
+ "bpm": 78,
+ "keyscale": "D minor",
+ "seed": 2201,
+ "steps": 8,
+ "gen_seconds": 389,
+ "model": "ACE-Step 1.5 turbo (MIT)",
+ "credit": "Music generated with ACE-Step 1.5 (MIT License)"
+}

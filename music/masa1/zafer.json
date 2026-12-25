@@ -1,0 +1,13 @@
+{
+ "id": "zafer",
+ "title": "zafer",
+ "caption": "triumphant yet eerie ending, warm strings and piano, morning light in an old mansion, relief, small orchestra, instrumental, no vocals",
+ "duration": 60,
+ "bpm": 72,
+ "keyscale": "C major",
+ "seed": 2203,
+ "steps": 8,
+ "gen_seconds": 200,
+ "model": "ACE-Step 1.5 turbo (MIT)",
+ "credit": "Music generated with ACE-Step 1.5 (MIT License)"
+}

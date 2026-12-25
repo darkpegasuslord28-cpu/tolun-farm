@@ -1,0 +1,14 @@
+{
+ "id": "vals",
+ "title": "vals",
+ "caption": "creepy circus waltz, old gramophone, music box and accordion, playful but menacing, 3/4 time, getting slightly faster, haunted ballroom, instrumental, no vocals",
+ "duration": 80,
+ "bpm": 120,
+ "keyscale": "G minor",
+ "timesignature": "3",
+ "seed": 2202,
+ "steps": 8,
+ "gen_seconds": 270,
+ "model": "ACE-Step 1.5 turbo (MIT)",
+ "credit": "Music generated with ACE-Step 1.5 (MIT License)"
+}
