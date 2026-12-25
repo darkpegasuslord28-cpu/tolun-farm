@@ -1,0 +1,170 @@
+[
+ {
+  "id": "ev_g_des_v0",
+  "voice": "ev",
+  "ok": true,
+  "sec": 66.3,
+  "dur": 5.2
+ },
+ {
+  "id": "ev_g_des_v1",
+  "voice": "ev",
+  "ok": true,
+  "sec": 57.9,
+  "dur": 5.8
+ },
+ {
+  "id": "s_elim_v0",
+  "voice": "ev",
+  "ok": true,
+  "sec": 36.0,
+  "dur": 2.6
+ },
+ {
+  "id": "s_elim_v1",
+  "voice": "ev",
+  "ok": true,
+  "sec": 33.3,
+  "dur": 2.4
+ },
+ {
+  "id": "s_kafa2_v0",
+  "voice": "ev",
+  "ok": true,
+  "sec": 34.6,
+  "dur": 2.6
+ },
+ {
+  "id": "s_kafa2_v1",
+  "voice": "ev",
+  "ok": true,
+  "sec": 44.2,
+  "dur": 3.92
+ },
+ {
+  "id": "s_tavuk_v0",
+  "voice": "ev",
+  "ok": true,
+  "sec": 55.5,
+  "dur": 5.24
+ },
+ {
+  "id": "s_tavuk_v1",
+  "voice": "ev",
+  "ok": true,
+  "sec": 60.0,
+  "dur": 5.88
+ },
+ {
+  "id": "s_minik_v0",
+  "voice": "ev",
+  "ok": true,
+  "sec": 52.0,
+  "dur": 4.84
+ },
+ {
+  "id": "s_minik_v1",
+  "voice": "ev",
+  "ok": true,
+  "sec": 52.0,
+  "dur": 4.92
+ },
+ {
+  "id": "s_kavga_v0",
+  "voice": "ev",
+  "ok": true,
+  "sec": 49.0,
+  "dur": 4.48
+ },
+ {
+  "id": "s_kavga_v1",
+  "voice": "ev",
+  "ok": true,
+  "sec": 63.4,
+  "dur": 6.4
+ },
+ {
+  "id": "s_sinir_v0",
+  "voice": "ev",
+  "ok": true,
+  "sec": 50.4,
+  "dur": 4.64
+ },
+ {
+  "id": "s_sinir_v1",
+  "voice": "ev",
+  "ok": true,
+  "sec": 50.9,
+  "dur": 4.92
+ },
+ {
+  "id": "s_uzay_v0",
+  "voice": "ev",
+  "ok": true,
+  "sec": 31.9,
+  "dur": 2.28
+ },
+ {
+  "id": "s_uzay_v1",
+  "voice": "ev",
+  "ok": true,
+  "sec": 54.0,
+  "dur": 5.36
+ },
+ {
+  "id": "s_kpmin_v0",
+  "voice": "ev",
+  "ok": true,
+  "sec": 56.1,
+  "dur": 5.56
+ },
+ {
+  "id": "s_kpmin_v1",
+  "voice": "ev",
+  "ok": true,
+  "sec": 52.1,
+  "dur": 4.88
+ },
+ {
+  "id": "s_kaskati_v0",
+  "voice": "ev",
+  "ok": true,
+  "sec": 60.9,
+  "dur": 5.96
+ },
+ {
+  "id": "s_kaskati_v1",
+  "voice": "ev",
+  "ok": true,
+  "sec": 47.2,
+  "dur": 4.24
+ },
+ {
+  "id": "s_x4_v0",
+  "voice": "ev",
+  "ok": true,
+  "sec": 37.9,
+  "dur": 2.96
+ },
+ {
+  "id": "s_x4_v1",
+  "voice": "ev",
+  "ok": true,
+  "sec": 37.4,
+  "dur": 2.96
+ },
+ {
+  "id": "s_x8_v0",
+  "voice": "ev",
+  "ok": true,
+  "sec": 45.8,
+  "dur": 4.0
+ },
+ {
+  "id": "s_x8_v1",
+  "voice": "ev",
+  "ok": true,
+  "sec": 42.8,
+  "dur": 3.64
+ }
+]
