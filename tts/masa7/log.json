@@ -1,0 +1,310 @@
+[
+ {
+  "id": "s_can1_v0",
+  "voice": "ev",
+  "ok": true,
+  "sec": 31.8,
+  "dur": 3.88
+ },
+ {
+  "id": "s_can1_v1",
+  "voice": "ev",
+  "ok": true,
+  "sec": 21.5,
+  "dur": 4.0
+ },
+ {
+  "id": "s_ogul1_v0",
+  "voice": "ev",
+  "ok": true,
+  "sec": 28.0,
+  "dur": 5.88
+ },
+ {
+  "id": "s_ogul1_v1",
+  "voice": "ev",
+  "ok": true,
+  "sec": 28.2,
+  "dur": 5.8
+ },
+ {
+  "id": "s_yaren1_v0",
+  "voice": "ev",
+  "ok": true,
+  "sec": 22.0,
+  "dur": 4.16
+ },
+ {
+  "id": "s_yaren1_v1",
+  "voice": "ev",
+  "ok": true,
+  "sec": 28.7,
+  "dur": 6.04
+ },
+ {
+  "id": "s_can2_v0",
+  "voice": "ev",
+  "ok": true,
+  "sec": 20.2,
+  "dur": 3.64
+ },
+ {
+  "id": "s_can2_v1",
+  "voice": "ev",
+  "ok": true,
+  "sec": 21.8,
+  "dur": 4.12
+ },
+ {
+  "id": "s_can3_v0",
+  "voice": "ev",
+  "ok": true,
+  "sec": 23.0,
+  "dur": 4.24
+ },
+ {
+  "id": "s_can3_v1",
+  "voice": "ev",
+  "ok": true,
+  "sec": 25.2,
+  "dur": 5.0
+ },
+ {
+  "id": "s_can4_v0",
+  "voice": "ev",
+  "ok": true,
+  "sec": 22.6,
+  "dur": 4.32
+ },
+ {
+  "id": "s_can4_v1",
+  "voice": "ev",
+  "ok": true,
+  "sec": 20.6,
+  "dur": 3.68
+ },
+ {
+  "id": "s_ogul2_v0",
+  "voice": "ev",
+  "ok": true,
+  "sec": 25.6,
+  "dur": 5.08
+ },
+ {
+  "id": "s_ogul2_v1",
+  "voice": "ev",
+  "ok": true,
+  "sec": 26.3,
+  "dur": 5.16
+ },
+ {
+  "id": "s_ogul3_v0",
+  "voice": "ev",
+  "ok": true,
+  "sec": 24.9,
+  "dur": 4.88
+ },
+ {
+  "id": "s_ogul3_v1",
+  "voice": "ev",
+  "ok": true,
+  "sec": 25.8,
+  "dur": 5.12
+ },
+ {
+  "id": "s_ogul4_v0",
+  "voice": "ev",
+  "ok": true,
+  "sec": 21.5,
+  "dur": 4.08
+ },
+ {
+  "id": "s_ogul4_v1",
+  "voice": "ev",
+  "ok": true,
+  "sec": 23.9,
+  "dur": 4.56
+ },
+ {
+  "id": "s_yaren2_v0",
+  "voice": "ev",
+  "ok": true,
+  "sec": 26.2,
+  "dur": 5.4
+ },
+ {
+  "id": "s_yaren2_v1",
+  "voice": "ev",
+  "ok": true,
+  "sec": 17.7,
+  "dur": 2.88
+ },
+ {
+  "id": "s_yaren3_v0",
+  "voice": "ev",
+  "ok": true,
+  "sec": 22.5,
+  "dur": 4.32
+ },
+ {
+  "id": "s_yaren3_v1",
+  "voice": "ev",
+  "ok": true,
+  "sec": 24.7,
+  "dur": 4.84
+ },
+ {
+  "id": "s_yaren4_v0",
+  "voice": "ev",
+  "ok": true,
+  "sec": 26.9,
+  "dur": 5.6
+ },
+ {
+  "id": "s_yaren4_v1",
+  "voice": "ev",
+  "ok": true,
+  "sec": 20.6,
+  "dur": 3.64
+ },
+ {
+  "id": "s_akr_v0",
+  "voice": "ev",
+  "ok": true,
+  "sec": 24.2,
+  "dur": 4.76
+ },
+ {
+  "id": "s_akr_v1",
+  "voice": "ev",
+  "ok": true,
+  "sec": 27.1,
+  "dur": 5.36
+ },
+ {
+  "id": "s_akr_can_v0",
+  "voice": "ev",
+  "ok": true,
+  "sec": 30.9,
+  "dur": 6.72
+ },
+ {
+  "id": "s_akr_can_v1",
+  "voice": "ev",
+  "ok": true,
+  "sec": 36.7,
+  "dur": 8.24
+ },
+ {
+  "id": "s_akr_yaren_v0",
+  "voice": "ev",
+  "ok": true,
+  "sec": 37.2,
+  "dur": 8.28
+ },
+ {
+  "id": "s_akr_yaren_v1",
+  "voice": "ev",
+  "ok": true,
+  "sec": 32.8,
+  "dur": 6.92
+ },
+ {
+  "id": "s_akr_ogul_v0",
+  "voice": "ev",
+  "ok": true,
+  "sec": 48.6,
+  "dur": 10.88
+ },
+ {
+  "id": "s_akr_ogul_v1",
+  "voice": "ev",
+  "ok": true,
+  "sec": 46.5,
+  "dur": 9.64
+ },
+ {
+  "id": "s_sarki1_v0",
+  "voice": "ev",
+  "ok": true,
+  "sec": 20.6,
+  "dur": 3.88
+ },
+ {
+  "id": "s_sarki1_v1",
+  "voice": "ev",
+  "ok": true,
+  "sec": 19.1,
+  "dur": 3.32
+ },
+ {
+  "id": "s_uclu_v0",
+  "voice": "ev",
+  "ok": true,
+  "sec": 25.1,
+  "dur": 4.96
+ },
+ {
+  "id": "s_uclu_v1",
+  "voice": "ev",
+  "ok": true,
+  "sec": 20.7,
+  "dur": 3.76
+ },
+ {
+  "id": "s_korkma_v0",
+  "voice": "ev",
+  "ok": true,
+  "sec": 28.8,
+  "dur": 6.16
+ },
+ {
+  "id": "s_korkma_v1",
+  "voice": "ev",
+  "ok": true,
+  "sec": 24.2,
+  "dur": 4.6
+ },
+ {
+  "id": "s_kim4_v0",
+  "voice": "ev",
+  "ok": true,
+  "sec": 23.2,
+  "dur": 4.56
+ },
+ {
+  "id": "s_kim4_v1",
+  "voice": "ev",
+  "ok": true,
+  "sec": 18.1,
+  "dur": 3.0
+ },
+ {
+  "id": "ev_bahce_v0",
+  "voice": "ev",
+  "ok": true,
+  "sec": 31.0,
+  "dur": 6.64
+ },
+ {
+  "id": "ev_bahce_v1",
+  "voice": "ev",
+  "ok": true,
+  "sec": 28.2,
+  "dur": 5.84
+ },
+ {
+  "id": "ev_cal_v0",
+  "voice": "ev",
+  "ok": true,
+  "sec": 15.2,
+  "dur": 2.12
+ },
+ {
+  "id": "ev_cal_v1",
+  "voice": "ev",
+  "ok": true,
+  "sec": 21.2,
+  "dur": 4.08
+ }
+]
