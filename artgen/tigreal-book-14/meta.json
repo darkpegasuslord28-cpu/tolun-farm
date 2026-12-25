@@ -1,0 +1,25 @@
+{
+ "name": "tigreal-book-14",
+ "model": "Lykon/dreamshaper-8",
+ "license": "CreativeML OpenRAIL-M (model); outputs ours",
+ "shots": [
+  {
+   "id": "shield_v0",
+   "prompt": "a big knight in dark iron armor seen from behind holding a huge tower shield in front of frightened villagers, shielding them from a wave of shadowy horned demons with glowing red eyes, golden light radiating from the shield, dawn, storybook illustration, ink and watercolor, muted earthy palette with deep blues and warm ochre, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, atmospheric depth, soft volumetric light, detailed",
+   "seed": 5546,
+   "sec": 164.0
+  },
+  {
+   "id": "shield_v1",
+   "prompt": "a big knight in dark iron armor seen from behind holding a huge tower shield in front of frightened villagers, shielding them from a wave of shadowy horned demons with glowing red eyes, golden light radiating from the shield, dawn, storybook illustration, ink and watercolor, muted earthy palette with deep blues and warm ochre, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, atmospheric depth, soft volumetric light, detailed",
+   "seed": 5553,
+   "sec": 162.9
+  },
+  {
+   "id": "shield_v2",
+   "prompt": "a big knight in dark iron armor seen from behind holding a huge tower shield in front of frightened villagers, shielding them from a wave of shadowy horned demons with glowing red eyes, golden light radiating from the shield, dawn, storybook illustration, ink and watercolor, muted earthy palette with deep blues and warm ochre, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, atmospheric depth, soft volumetric light, detailed",
+   "seed": 5560,
+   "sec": 161.4
+  }
+ ]
+}
