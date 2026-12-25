@@ -1,0 +1,542 @@
+{
+ "name": "masa4",
+ "lang": "tr",
+ "voices": {
+  "ev": {
+   "ref": "piper:en_US-norman-medium",
+   "pitch": -3.5,
+   "exag": 0.6,
+   "cfg": 0.45
+  }
+ },
+ "lines": [
+  {
+   "id": "ev_g_guv_v0",
+   "voice": "ev",
+   "text": "Güven. Paylaşan mı, çalan mı? Göreceğiz.",
+   "seed": 31
+  },
+  {
+   "id": "ev_g_guv_v1",
+   "voice": "ev",
+   "text": "Güven. Paylaşan mı, çalan mı? Göreceğiz.",
+   "seed": 78
+  },
+  {
+   "id": "ev_g_kim_v0",
+   "voice": "ev",
+   "text": "Kim Daha. Birbirinizi ele verin.",
+   "seed": 31
+  },
+  {
+   "id": "ev_g_kim_v1",
+   "voice": "ev",
+   "text": "Kim Daha. Birbirinizi ele verin.",
+   "seed": 78
+  },
+  {
+   "id": "ev_g_gul_v0",
+   "voice": "ev",
+   "text": "Gülme. İlk gülen kaybeder. Ciddiyim.",
+   "seed": 31
+  },
+  {
+   "id": "ev_g_gul_v1",
+   "voice": "ev",
+   "text": "Gülme. İlk gülen kaybeder. Ciddiyim.",
+   "seed": 78
+  },
+  {
+   "id": "ev_g_yat_v0",
+   "voice": "ev",
+   "text": "Tek Yatak. Kaç kişi dersem, o kadar kişi aynı yatağa.",
+   "seed": 31
+  },
+  {
+   "id": "ev_g_yat_v1",
+   "voice": "ev",
+   "text": "Tek Yatak. Kaç kişi dersem, o kadar kişi aynı yatağa.",
+   "seed": 78
+  },
+  {
+   "id": "ev_g_der_v0",
+   "voice": "ev",
+   "text": "Ev Sahibi Diyor Ki. Ben demezsem, sakın yapma.",
+   "seed": 31
+  },
+  {
+   "id": "ev_g_der_v1",
+   "voice": "ev",
+   "text": "Ev Sahibi Diyor Ki. Ben demezsem, sakın yapma.",
+   "seed": 78
+  },
+  {
+   "id": "ev_yat1_v0",
+   "voice": "ev",
+   "text": "Herkes tek yatsın!",
+   "seed": 31
+  },
+  {
+   "id": "ev_yat1_v1",
+   "voice": "ev",
+   "text": "Herkes tek yatsın!",
+   "seed": 78
+  },
+  {
+   "id": "ev_yat2_v0",
+   "voice": "ev",
+   "text": "Bir yatağa iki kişi!",
+   "seed": 31
+  },
+  {
+   "id": "ev_yat2_v1",
+   "voice": "ev",
+   "text": "Bir yatağa iki kişi!",
+   "seed": 78
+  },
+  {
+   "id": "ev_yat3_v0",
+   "voice": "ev",
+   "text": "Bir yatağa üç kişi!",
+   "seed": 31
+  },
+  {
+   "id": "ev_yat3_v1",
+   "voice": "ev",
+   "text": "Bir yatağa üç kişi!",
+   "seed": 78
+  },
+  {
+   "id": "ev_yat4_v0",
+   "voice": "ev",
+   "text": "Hepiniz aynı yatağa!",
+   "seed": 31
+  },
+  {
+   "id": "ev_yat4_v1",
+   "voice": "ev",
+   "text": "Hepiniz aynı yatağa!",
+   "seed": 78
+  },
+  {
+   "id": "ev_der_v0",
+   "voice": "ev",
+   "text": "Ev Sahibi diyor ki.",
+   "seed": 31
+  },
+  {
+   "id": "ev_der_v1",
+   "voice": "ev",
+   "text": "Ev Sahibi diyor ki.",
+   "seed": 78
+  },
+  {
+   "id": "ev_der_salla_v0",
+   "voice": "ev",
+   "text": "El salla!",
+   "seed": 31
+  },
+  {
+   "id": "ev_der_salla_v1",
+   "voice": "ev",
+   "text": "El salla!",
+   "seed": 78
+  },
+  {
+   "id": "ev_der_alkis_v0",
+   "voice": "ev",
+   "text": "Alkışla!",
+   "seed": 31
+  },
+  {
+   "id": "ev_der_alkis_v1",
+   "voice": "ev",
+   "text": "Alkışla!",
+   "seed": 78
+  },
+  {
+   "id": "ev_der_gul_v0",
+   "voice": "ev",
+   "text": "Kahkaha at!",
+   "seed": 31
+  },
+  {
+   "id": "ev_der_gul_v1",
+   "voice": "ev",
+   "text": "Kahkaha at!",
+   "seed": 78
+  },
+  {
+   "id": "ev_der_op_v0",
+   "voice": "ev",
+   "text": "Öpücük gönder!",
+   "seed": 31
+  },
+  {
+   "id": "ev_der_op_v1",
+   "voice": "ev",
+   "text": "Öpücük gönder!",
+   "seed": 78
+  },
+  {
+   "id": "ev_der_dans_v0",
+   "voice": "ev",
+   "text": "Dans et!",
+   "seed": 31
+  },
+  {
+   "id": "ev_der_dans_v1",
+   "voice": "ev",
+   "text": "Dans et!",
+   "seed": 78
+  },
+  {
+   "id": "ev_der_orta_v0",
+   "voice": "ev",
+   "text": "Orta parmağını göster!",
+   "seed": 31
+  },
+  {
+   "id": "ev_der_orta_v1",
+   "voice": "ev",
+   "text": "Orta parmağını göster!",
+   "seed": 78
+  },
+  {
+   "id": "ev_t1_v0",
+   "voice": "ev",
+   "text": "Beyin bedava, kullanan yok.",
+   "seed": 31
+  },
+  {
+   "id": "ev_t1_v1",
+   "voice": "ev",
+   "text": "Beyin bedava, kullanan yok.",
+   "seed": 78
+  },
+  {
+   "id": "ev_t2_v0",
+   "voice": "ev",
+   "text": "Bunu gerçekten bilerek mi yaptın?",
+   "seed": 31
+  },
+  {
+   "id": "ev_t2_v1",
+   "voice": "ev",
+   "text": "Bunu gerçekten bilerek mi yaptın?",
+   "seed": 78
+  },
+  {
+   "id": "ev_t3_v0",
+   "voice": "ev",
+   "text": "Sizi izlerken öldüğüme pişman oldum.",
+   "seed": 31
+  },
+  {
+   "id": "ev_t3_v1",
+   "voice": "ev",
+   "text": "Sizi izlerken öldüğüme pişman oldum.",
+   "seed": 78
+  },
+  {
+   "id": "ev_t4_v0",
+   "voice": "ev",
+   "text": "Acele etme. Zaten yanlış yapacaksın.",
+   "seed": 31
+  },
+  {
+   "id": "ev_t4_v1",
+   "voice": "ev",
+   "text": "Acele etme. Zaten yanlış yapacaksın.",
+   "seed": 78
+  },
+  {
+   "id": "ev_t5_v0",
+   "voice": "ev",
+   "text": "Düşünüyor musun, uyuyor musun?",
+   "seed": 31
+  },
+  {
+   "id": "ev_t5_v1",
+   "voice": "ev",
+   "text": "Düşünüyor musun, uyuyor musun?",
+   "seed": 78
+  },
+  {
+   "id": "ev_t6_v0",
+   "voice": "ev",
+   "text": "Bu masanın en zekisi lamba.",
+   "seed": 31
+  },
+  {
+   "id": "ev_t6_v1",
+   "voice": "ev",
+   "text": "Bu masanın en zekisi lamba.",
+   "seed": 78
+  },
+  {
+   "id": "ev_t7_v0",
+   "voice": "ev",
+   "text": "İki yüz yıllık ölüyüm, yine de senden hızlıyım.",
+   "seed": 31
+  },
+  {
+   "id": "ev_t7_v1",
+   "voice": "ev",
+   "text": "İki yüz yıllık ölüyüm, yine de senden hızlıyım.",
+   "seed": 78
+  },
+  {
+   "id": "ev_t8_v0",
+   "voice": "ev",
+   "text": "Anneni arayayım da gelip seni alsın.",
+   "seed": 31
+  },
+  {
+   "id": "ev_t8_v1",
+   "voice": "ev",
+   "text": "Anneni arayayım da gelip seni alsın.",
+   "seed": 78
+  },
+  {
+   "id": "ev_t9_v0",
+   "voice": "ev",
+   "text": "Bu kadar kötü oynayanı ilk defa görüyorum. Tebrik ederim.",
+   "seed": 31
+  },
+  {
+   "id": "ev_t9_v1",
+   "voice": "ev",
+   "text": "Bu kadar kötü oynayanı ilk defa görüyorum. Tebrik ederim.",
+   "seed": 78
+  },
+  {
+   "id": "ev_t10_v0",
+   "voice": "ev",
+   "text": "Kaybetmek sana çok yakışıyor.",
+   "seed": 31
+  },
+  {
+   "id": "ev_t10_v1",
+   "voice": "ev",
+   "text": "Kaybetmek sana çok yakışıyor.",
+   "seed": 78
+  },
+  {
+   "id": "ev_t11_v0",
+   "voice": "ev",
+   "text": "Arkadaşların sana acıyor. Ben acımıyorum.",
+   "seed": 31
+  },
+  {
+   "id": "ev_t11_v1",
+   "voice": "ev",
+   "text": "Arkadaşların sana acıyor. Ben acımıyorum.",
+   "seed": 78
+  },
+  {
+   "id": "ev_t12_v0",
+   "voice": "ev",
+   "text": "Kukla bile senden iyi oynuyor.",
+   "seed": 31
+  },
+  {
+   "id": "ev_t12_v1",
+   "voice": "ev",
+   "text": "Kukla bile senden iyi oynuyor.",
+   "seed": 78
+  },
+  {
+   "id": "ev_t13_v0",
+   "voice": "ev",
+   "text": "Bu gece rüyama girme, yeter.",
+   "seed": 31
+  },
+  {
+   "id": "ev_t13_v1",
+   "voice": "ev",
+   "text": "Bu gece rüyama girme, yeter.",
+   "seed": 78
+  },
+  {
+   "id": "ev_orta1_v0",
+   "voice": "ev",
+   "text": "Terbiyesiz. Bir daha yap.",
+   "seed": 31
+  },
+  {
+   "id": "ev_orta1_v1",
+   "voice": "ev",
+   "text": "Terbiyesiz. Bir daha yap.",
+   "seed": 78
+  },
+  {
+   "id": "ev_orta2_v0",
+   "voice": "ev",
+   "text": "Yapma onu evladım, ayıp.",
+   "seed": 31
+  },
+  {
+   "id": "ev_orta2_v1",
+   "voice": "ev",
+   "text": "Yapma onu evladım, ayıp.",
+   "seed": 78
+  },
+  {
+   "id": "ev_osur_v0",
+   "voice": "ev",
+   "text": "Kim yaptı onu? Pencereyi açın.",
+   "seed": 31
+  },
+  {
+   "id": "ev_osur_v1",
+   "voice": "ev",
+   "text": "Kim yaptı onu? Pencereyi açın.",
+   "seed": 78
+  },
+  {
+   "id": "ev_saka_v0",
+   "voice": "ev",
+   "text": "Şaka yaptım.",
+   "seed": 31
+  },
+  {
+   "id": "ev_saka_v1",
+   "voice": "ev",
+   "text": "Şaka yaptım.",
+   "seed": 78
+  },
+  {
+   "id": "ev_dost_v0",
+   "voice": "ev",
+   "text": "Dostluk buraya kadarmış.",
+   "seed": 31
+  },
+  {
+   "id": "ev_dost_v1",
+   "voice": "ev",
+   "text": "Dostluk buraya kadarmış.",
+   "seed": 78
+  },
+  {
+   "id": "ev_durust_v0",
+   "voice": "ev",
+   "text": "Hepiniz dürüstsünüz. Çok sıkıcı.",
+   "seed": 31
+  },
+  {
+   "id": "ev_durust_v1",
+   "voice": "ev",
+   "text": "Hepiniz dürüstsünüz. Çok sıkıcı.",
+   "seed": 78
+  },
+  {
+   "id": "ev_hirsiz_v0",
+   "voice": "ev",
+   "text": "Hepiniz hırsızsınız. Kendimi evimde hissettim.",
+   "seed": 31
+  },
+  {
+   "id": "ev_hirsiz_v1",
+   "voice": "ev",
+   "text": "Hepiniz hırsızsınız. Kendimi evimde hissettim.",
+   "seed": 78
+  },
+  {
+   "id": "ev_guldun_v0",
+   "voice": "ev",
+   "text": "Güldün. Gördüm.",
+   "seed": 31
+  },
+  {
+   "id": "ev_guldun_v1",
+   "voice": "ev",
+   "text": "Güldün. Gördüm.",
+   "seed": 78
+  },
+  {
+   "id": "ev_hile_v0",
+   "voice": "ev",
+   "text": "Hile yapma. Dön.",
+   "seed": 31
+  },
+  {
+   "id": "ev_hile_v1",
+   "voice": "ev",
+   "text": "Hile yapma. Dön.",
+   "seed": 78
+  },
+  {
+   "id": "ev_ters_v0",
+   "voice": "ev",
+   "text": "Ters yöne!",
+   "seed": 31
+  },
+  {
+   "id": "ev_ters_v1",
+   "voice": "ev",
+   "text": "Ters yöne!",
+   "seed": 78
+  },
+  {
+   "id": "ev_sahte_v0",
+   "voice": "ev",
+   "text": "Kandırdım. Müzik bitmedi.",
+   "seed": 31
+  },
+  {
+   "id": "ev_sahte_v1",
+   "voice": "ev",
+   "text": "Kandırdım. Müzik bitmedi.",
+   "seed": 78
+  },
+  {
+   "id": "ev_ceza1_v0",
+   "voice": "ev",
+   "text": "Doğruluk mu, cesaret mi?",
+   "seed": 31
+  },
+  {
+   "id": "ev_ceza1_v1",
+   "voice": "ev",
+   "text": "Doğruluk mu, cesaret mi?",
+   "seed": 78
+  },
+  {
+   "id": "ev_ceza2_v0",
+   "voice": "ev",
+   "text": "Utanma. Hepimiz duymak istiyoruz.",
+   "seed": 31
+  },
+  {
+   "id": "ev_ceza2_v1",
+   "voice": "ev",
+   "text": "Utanma. Hepimiz duymak istiyoruz.",
+   "seed": 78
+  },
+  {
+   "id": "ev_ceza3_v0",
+   "voice": "ev",
+   "text": "Kaçtı. Damgalayın.",
+   "seed": 31
+  },
+  {
+   "id": "ev_ceza3_v1",
+   "voice": "ev",
+   "text": "Kaçtı. Damgalayın.",
+   "seed": 78
+  },
+  {
+   "id": "ev_ceza4_v0",
+   "voice": "ev",
+   "text": "Aferin. Rezil oldun ama yaptın.",
+   "seed": 31
+  },
+  {
+   "id": "ev_ceza4_v1",
+   "voice": "ev",
+   "text": "Aferin. Rezil oldun ama yaptın.",
+   "seed": 78
+  }
+ ]
+}
