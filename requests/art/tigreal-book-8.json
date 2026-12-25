@@ -1,0 +1,41 @@
+{
+ "name": "tigreal-book-8",
+ "style": "",
+ "negative": "text, letters, words, watermark, logo, signature, photo, 3d render, cgi, blurry, lowres, deformed hands, extra limbs, extra fingers, nsfw, anime, cleavage",
+ "width": 1024,
+ "height": 704,
+ "steps": 6,
+ "cfg": 1.5,
+ "shots": [
+  {
+   "id": "council_v0",
+   "prompt": "a grand marble council chamber, officers in gilded white-and-gold armor behind a long raised table, a sneering officer with slicked black hair and a thin mustache in gilded white-and-gold armor and a red velvet cape reading from a scroll, a lone knight in dark iron armor standing before them seen from behind, storybook illustration, ink and watercolor, muted earthy palette with deep blues and warm ochre, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, atmospheric depth, soft volumetric light, detailed",
+   "seed": 5294
+  },
+  {
+   "id": "council_v1",
+   "prompt": "a grand marble council chamber, officers in gilded white-and-gold armor behind a long raised table, a sneering officer with slicked black hair and a thin mustache in gilded white-and-gold armor and a red velvet cape reading from a scroll, a lone knight in dark iron armor standing before them seen from behind, storybook illustration, ink and watercolor, muted earthy palette with deep blues and warm ochre, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, atmospheric depth, soft volumetric light, detailed",
+   "seed": 5301
+  },
+  {
+   "id": "council_v2",
+   "prompt": "a grand marble council chamber, officers in gilded white-and-gold armor behind a long raised table, a sneering officer with slicked black hair and a thin mustache in gilded white-and-gold armor and a red velvet cape reading from a scroll, a lone knight in dark iron armor standing before them seen from behind, storybook illustration, ink and watercolor, muted earthy palette with deep blues and warm ochre, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, atmospheric depth, soft volumetric light, detailed",
+   "seed": 5308
+  },
+  {
+   "id": "medal_v0",
+   "prompt": "close view of an iron gauntlet holding a shining gold medal on a red ribbon, dark background, a single candle glinting on the gold, storybook illustration, ink and watercolor, muted earthy palette with deep blues and warm ochre, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, atmospheric depth, soft volumetric light, detailed",
+   "seed": 5315
+  },
+  {
+   "id": "medal_v1",
+   "prompt": "close view of an iron gauntlet holding a shining gold medal on a red ribbon, dark background, a single candle glinting on the gold, storybook illustration, ink and watercolor, muted earthy palette with deep blues and warm ochre, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, atmospheric depth, soft volumetric light, detailed",
+   "seed": 5322
+  },
+  {
+   "id": "medal_v2",
+   "prompt": "close view of an iron gauntlet holding a shining gold medal on a red ribbon, dark background, a single candle glinting on the gold, storybook illustration, ink and watercolor, muted earthy palette with deep blues and warm ochre, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, atmospheric depth, soft volumetric light, detailed",
+   "seed": 5329
+  }
+ ]
+}
