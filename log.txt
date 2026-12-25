@@ -1,0 +1,93 @@
+doku toprak forest_ground_04
+doku yaprak leaves_forest_ground
+doku kabuk pine_bark
+doku hzemin worn_tile_floor
+doku hduvar square_tiled_wall
+doku hboya painted_worn_brick
+doku ltas castle_brick_broken_06
+doku lzemin cobblestone_floor_04
+doku ltavan rock_wall_08
+model kutuk1 tree_stump_01 41046
+model kutuk2 tree_stump_02 62345
+model olugovde dead_tree_trunk 101802
+model olugovde2 dead_tree_trunk_02 155864
+model kokler pine_roots 162693
+model kaya boulder_01 123976
+model kaya2 namaqualand_boulder_02 183681
+model kaya3 namaqualand_boulder_05 117622
+model kayaset rock_moss_set_01 63127
+model egrelti fern_02 6232
+model cali shrub_01 282224
+model cimen grass_medium_01 1606633
+model sokaklamba street_lamp_01 30610
+model demirkapi large_iron_gate 38140
+model atesyeri stone_fire_pit 3887
+model dal dead_quiver_branch_01 14834
+model ecza medical_box 3718
+model karyola old_bed_frame 49990
+model ofismasa metal_office_desk 6898
+model tabure metal_stool_01 8334
+model metalraf worn_metal_rack 6372
+model aletdolap metal_tool_chest 14576
+model yangin fire_alarm 2705
+model borular2 modular_industrial_pipes_01 12340
+model askerisandik old_military_crate 10476
+model aplik industrial_wall_sconce 9826
+model variller wooden_barrels_01 33142
+model bidon metal_jerrycan 20022
+model jenerator portable_generator 26419
+model bank painted_wooden_bench 630
+ses baykus 0 1764 tawny-owl-2 319908
+ses baykus 1 1763 tawny-owl-1 342948
+ses baykus 2 0936 long-eared-owl-1 1771328
+ses gece 0 0425 song-of-nocturnal-insect-2 568448
+ses gece 1 0426 nocturnal-insect-3 905408
+ses orman 0 0904 forest-wind-in-the-trees 8740928
+ses hata orman 0905 forest-on-the-edge büyük
+ses hata orman 1349 froux-peat-bogs büyük
+ses karga 0 0956 crows-2 174848
+ses karga 1 3464 carrion-crow-4 292200
+ses karga 2 3463 carrion-crow-3 111720
+ses yok dalkir branch breaking 38092 ['/shop/', '/games/', '/museumofsounds/', '/articles/', '/categories.html', '/search', '/search', '/categories.html', '/advanced-search.html', '/generator/', '/licenses.html', '/shop/', '/games/', '/museumofsounds/', '/bd/', '/atmosphere/', '/articles/', '/blog/', '/donation.html', '/about.html', '/links.html', '/contact.html', 'https://www.facebook.com/BigSoundBank', '/images/reseauxSociaux/facebook-80x80.webp?v=710', 'https://www.instagram.com/bigsoundbank/', '/images/reseauxSociaux/instagram-80x80.webp?v=710', 'https://www.youtube.com/channel/UCPyvLhPQqCckNNkwxt8k0fg', '/images/reseauxSociaux/youtube-80x80.webp?v=710', '/search', '/categories.html', '/advanced-search.html', '/generator/', '/licenses.html', '/shop/', '/games/']
+ses yaprakadim 0 0137 feet-in-leaves 1337302
+ses yaprakadim 1 2889 feet-in-leaves-2 1572128
+ses cakiladim 0 3216 footsteps-on-gravels-4 946893
+ses cakiladim 1 0510 steps-on-gravels 401408
+ses cakiladim 2 1117 footsteps-on-gravels-2 3674148
+ses monitor 0 0457 electrocardiogram-60-Hz 217856
+ses monitor 1 1309 cardiac-arrest-electrocardiogram-1 958308
+ses monitor 2 0456 67-hz-electrocardiogram 217856
+ses yok floresan fluorescent 37638 ['/shop/', '/games/', '/museumofsounds/', '/articles/', '/categories.html', '/search', '/search', '/categories.html', '/advanced-search.html', '/generator/', '/licenses.html', '/shop/', '/games/', '/museumofsounds/', '/bd/', '/atmosphere/', '/articles/', '/blog/', '/donation.html', '/about.html', '/links.html', '/contact.html', 'https://www.facebook.com/BigSoundBank', '/images/reseauxSociaux/facebook-80x80.webp?v=710', 'https://www.instagram.com/bigsoundbank/', '/images/reseauxSociaux/instagram-80x80.webp?v=710', 'https://www.youtube.com/channel/UCPyvLhPQqCckNNkwxt8k0fg', '/images/reseauxSociaux/youtube-80x80.webp?v=710', '/search', '/categories.html', '/advanced-search.html', '/generator/', '/licenses.html', '/shop/', '/games/']
+ses dolapkapi 0 1007 pool-changing-rooms-1 4745408
+ses dolapkapi 1 1008 pool-changing-rooms-2 3478208
+ses magara 0 2136 cave-2 2855268
+ses magara 1 2135 cave-1 2855268
+ses yok mesale torch fire 38006 ['/shop/', '/games/', '/museumofsounds/', '/articles/', '/categories.html', '/search', '/search', '/categories.html', '/advanced-search.html', '/generator/', '/licenses.html', '/shop/', '/games/', '/museumofsounds/', '/bd/', '/atmosphere/', '/articles/', '/blog/', '/donation.html', '/about.html', '/links.html', '/contact.html', 'https://www.facebook.com/BigSoundBank', '/images/reseauxSociaux/facebook-80x80.webp?v=710', 'https://www.instagram.com/bigsoundbank/', '/images/reseauxSociaux/instagram-80x80.webp?v=710', 'https://www.youtube.com/channel/UCPyvLhPQqCckNNkwxt8k0fg', '/images/reseauxSociaux/youtube-80x80.webp?v=710', '/search', '/categories.html', '/advanced-search.html', '/generator/', '/licenses.html', '/shop/', '/games/']
+ses yok tastas stone sliding 38057 ['/shop/', '/games/', '/museumofsounds/', '/articles/', '/categories.html', '/search', '/search', '/categories.html', '/advanced-search.html', '/generator/', '/licenses.html', '/shop/', '/games/', '/museumofsounds/', '/bd/', '/atmosphere/', '/articles/', '/blog/', '/donation.html', '/about.html', '/links.html', '/contact.html', 'https://www.facebook.com/BigSoundBank', '/images/reseauxSociaux/facebook-80x80.webp?v=710', 'https://www.instagram.com/bigsoundbank/', '/images/reseauxSociaux/instagram-80x80.webp?v=710', 'https://www.youtube.com/channel/UCPyvLhPQqCckNNkwxt8k0fg', '/images/reseauxSociaux/youtube-80x80.webp?v=710', '/search', '/categories.html', '/advanced-search.html', '/generator/', '/licenses.html', '/shop/', '/games/']
+ses bomba 0 0082 timer-2 83307
+ses bomba 1 2137 stopwatch-1 442788
+ses bomba 2 2138 stopwatch-2 442788
+ses tiktak 0 0007 clock 110865
+ses tiktak 1 2816 tic-tac-mechanical-alarm-clock-5 687392
+ses tiktak 2 2656 tic-tac-mechanical-alarm-clock-3 490976
+ses hiclik 0 1796 whoosh-4 44388
+ses hiclik 1 1795 whoosh-3 39588
+ses hiclik 2 1801 whoosh-8 35748
+ses cinlama 0 1388 tinnitus 1123428
+ses cinlama 1 3143 megaphone-larsen-5 128973
+ses cinlama 2 3586 3-feedback-peaks-between-2-3-and-7-khz 75597
+ses kurt 0 2953 pack-of-dogs 1027917
+ses siren 0 0451 iphone-ringtone-alarm 163328
+ses hata siren 3259 national-alert-signal büyük
+ses siren 2 3257 national-alert-signal-remalard-61 3710733
+ses radyoses 0 0312 crackling-radio-1 179749
+ses radyoses 1 0313 crackling-radio-2 156761
+ses radyoses 2 0310 radio-interference-1 324990
+ses yok sivi pouring liquid 38074 ['/shop/', '/games/', '/museumofsounds/', '/articles/', '/categories.html', '/search', '/search', '/categories.html', '/advanced-search.html', '/generator/', '/licenses.html', '/shop/', '/games/', '/museumofsounds/', '/bd/', '/atmosphere/', '/articles/', '/blog/', '/donation.html', '/about.html', '/links.html', '/contact.html', 'https://www.facebook.com/BigSoundBank', '/images/reseauxSociaux/facebook-80x80.webp?v=710', 'https://www.instagram.com/bigsoundbank/', '/images/reseauxSociaux/instagram-80x80.webp?v=710', 'https://www.youtube.com/channel/UCPyvLhPQqCckNNkwxt8k0fg', '/images/reseauxSociaux/youtube-80x80.webp?v=710', '/search', '/categories.html', '/advanced-search.html', '/generator/', '/licenses.html', '/shop/', '/games/']
+ses yudum 0 1335 cheers-champagne-flute-1 35748
+ses yudum 1 3312 hot-water-in-mug-2 193293
+ses yudum 2 3247 drink-from-the-gourd-1 454413
+ses kadehtik 0 1335 cheers-champagne-flute-1 35748
+ses kadehtik 1 2888 clink-of-glass-toast-3 81440
+ses kadehtik 2 1333 cheers-big-red-wine-glass-2 39588
+ses yok kapi3 heavy door 38337 ['/shop/', '/games/', '/museumofsounds/', '/articles/', '/categories.html', '/search', '/search', '/categories.html', '/advanced-search.html', '/generator/', '/licenses.html', '/shop/', '/games/', '/museumofsounds/', '/bd/', '/atmosphere/', '/articles/', '/blog/', '/donation.html', '/about.html', '/links.html', '/contact.html', 'https://www.facebook.com/BigSoundBank', '/images/reseauxSociaux/facebook-80x80.webp?v=710', 'https://www.instagram.com/bigsoundbank/', '/images/reseauxSociaux/instagram-80x80.webp?v=710', 'https://www.youtube.com/channel/UCPyvLhPQqCckNNkwxt8k0fg', '/images/reseauxSociaux/youtube-80x80.webp?v=710', '/search', '/categories.html', '/advanced-search.html', '/generator/', '/licenses.html', '/shop/', '/games/']

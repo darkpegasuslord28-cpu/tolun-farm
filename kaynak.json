@@ -1,0 +1,227 @@
+{
+ "tex": {
+  "toprak": "forest_ground_04",
+  "yaprak": "leaves_forest_ground",
+  "kabuk": "pine_bark",
+  "hzemin": "worn_tile_floor",
+  "hduvar": "square_tiled_wall",
+  "hboya": "painted_worn_brick",
+  "ltas": "castle_brick_broken_06",
+  "lzemin": "cobblestone_floor_04",
+  "ltavan": "rock_wall_08"
+ },
+ "model": {
+  "kutuk1": "tree_stump_01",
+  "kutuk2": "tree_stump_02",
+  "olugovde": "dead_tree_trunk",
+  "olugovde2": "dead_tree_trunk_02",
+  "kokler": "pine_roots",
+  "kaya": "boulder_01",
+  "kaya2": "namaqualand_boulder_02",
+  "kaya3": "namaqualand_boulder_05",
+  "kayaset": "rock_moss_set_01",
+  "egrelti": "fern_02",
+  "cali": "shrub_01",
+  "cimen": "grass_medium_01",
+  "sokaklamba": "street_lamp_01",
+  "demirkapi": "large_iron_gate",
+  "atesyeri": "stone_fire_pit",
+  "dal": "dead_quiver_branch_01",
+  "ecza": "medical_box",
+  "karyola": "old_bed_frame",
+  "ofismasa": "metal_office_desk",
+  "tabure": "metal_stool_01",
+  "metalraf": "worn_metal_rack",
+  "aletdolap": "metal_tool_chest",
+  "yangin": "fire_alarm",
+  "borular2": "modular_industrial_pipes_01",
+  "askerisandik": "old_military_crate",
+  "aplik": "industrial_wall_sconce",
+  "variller": "wooden_barrels_01",
+  "bidon": "metal_jerrycan",
+  "jenerator": "portable_generator",
+  "bank": "painted_wooden_bench"
+ },
+ "ses": {
+  "baykus_0": [
+   "1764",
+   "tawny-owl-2"
+  ],
+  "baykus_1": [
+   "1763",
+   "tawny-owl-1"
+  ],
+  "baykus_2": [
+   "0936",
+   "long-eared-owl-1"
+  ],
+  "gece_0": [
+   "0425",
+   "song-of-nocturnal-insect-2"
+  ],
+  "gece_1": [
+   "0426",
+   "nocturnal-insect-3"
+  ],
+  "orman_0": [
+   "0904",
+   "forest-wind-in-the-trees"
+  ],
+  "karga_0": [
+   "0956",
+   "crows-2"
+  ],
+  "karga_1": [
+   "3464",
+   "carrion-crow-4"
+  ],
+  "karga_2": [
+   "3463",
+   "carrion-crow-3"
+  ],
+  "yaprakadim_0": [
+   "0137",
+   "feet-in-leaves"
+  ],
+  "yaprakadim_1": [
+   "2889",
+   "feet-in-leaves-2"
+  ],
+  "cakiladim_0": [
+   "3216",
+   "footsteps-on-gravels-4"
+  ],
+  "cakiladim_1": [
+   "0510",
+   "steps-on-gravels"
+  ],
+  "cakiladim_2": [
+   "1117",
+   "footsteps-on-gravels-2"
+  ],
+  "monitor_0": [
+   "0457",
+   "electrocardiogram-60-Hz"
+  ],
+  "monitor_1": [
+   "1309",
+   "cardiac-arrest-electrocardiogram-1"
+  ],
+  "monitor_2": [
+   "0456",
+   "67-hz-electrocardiogram"
+  ],
+  "dolapkapi_0": [
+   "1007",
+   "pool-changing-rooms-1"
+  ],
+  "dolapkapi_1": [
+   "1008",
+   "pool-changing-rooms-2"
+  ],
+  "magara_0": [
+   "2136",
+   "cave-2"
+  ],
+  "magara_1": [
+   "2135",
+   "cave-1"
+  ],
+  "bomba_0": [
+   "0082",
+   "timer-2"
+  ],
+  "bomba_1": [
+   "2137",
+   "stopwatch-1"
+  ],
+  "bomba_2": [
+   "2138",
+   "stopwatch-2"
+  ],
+  "tiktak_0": [
+   "0007",
+   "clock"
+  ],
+  "tiktak_1": [
+   "2816",
+   "tic-tac-mechanical-alarm-clock-5"
+  ],
+  "tiktak_2": [
+   "2656",
+   "tic-tac-mechanical-alarm-clock-3"
+  ],
+  "hiclik_0": [
+   "1796",
+   "whoosh-4"
+  ],
+  "hiclik_1": [
+   "1795",
+   "whoosh-3"
+  ],
+  "hiclik_2": [
+   "1801",
+   "whoosh-8"
+  ],
+  "cinlama_0": [
+   "1388",
+   "tinnitus"
+  ],
+  "cinlama_1": [
+   "3143",
+   "megaphone-larsen-5"
+  ],
+  "cinlama_2": [
+   "3586",
+   "3-feedback-peaks-between-2-3-and-7-khz"
+  ],
+  "kurt_0": [
+   "2953",
+   "pack-of-dogs"
+  ],
+  "siren_0": [
+   "0451",
+   "iphone-ringtone-alarm"
+  ],
+  "siren_2": [
+   "3257",
+   "national-alert-signal-remalard-61"
+  ],
+  "radyoses_0": [
+   "0312",
+   "crackling-radio-1"
+  ],
+  "radyoses_1": [
+   "0313",
+   "crackling-radio-2"
+  ],
+  "radyoses_2": [
+   "0310",
+   "radio-interference-1"
+  ],
+  "yudum_0": [
+   "1335",
+   "cheers-champagne-flute-1"
+  ],
+  "yudum_1": [
+   "3312",
+   "hot-water-in-mug-2"
+  ],
+  "yudum_2": [
+   "3247",
+   "drink-from-the-gourd-1"
+  ],
+  "kadehtik_0": [
+   "1335",
+   "cheers-champagne-flute-1"
+  ],
+  "kadehtik_1": [
+   "2888",
+   "clink-of-glass-toast-3"
+  ],
+  "kadehtik_2": [
+   "1333",
+   "cheers-big-red-wine-glass-2"
+  ]
+ }
+}
