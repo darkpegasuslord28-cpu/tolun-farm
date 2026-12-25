@@ -1,0 +1,41 @@
+{
+ "name": "lastone-ep3",
+ "style": "hand painted theatre backdrop, gouache painting, layered silhouettes, soft light in the centre, atmospheric depth, miniature stage scenery",
+ "negative": "people, person, animal, frog, bird, text, letters, watermark, logo, signature, frame, border, blurry, lowres, cartoon, photo",
+ "width": 576,
+ "height": 1024,
+ "steps": 7,
+ "cfg": 1.6,
+ "shots": [
+  {
+   "id": "jungle1",
+   "prompt": "cloud forest canopy at night in panama, huge mossy tree trunk with a round dark water filled tree hole, bromeliads, turquoise moonlit mist, soft magenta orchids",
+   "seed": 2101
+  },
+  {
+   "id": "jungle2",
+   "prompt": "cloud forest canopy at night in panama, huge mossy tree trunk with a round dark water filled tree hole, bromeliads, turquoise moonlit mist, soft magenta orchids",
+   "seed": 2202
+  },
+  {
+   "id": "quiet1",
+   "prompt": "silent empty cloud forest after rain, pale sickly violet grey mist, bare vines, dead still dark stream, lonely",
+   "seed": 2303
+  },
+  {
+   "id": "quiet2",
+   "prompt": "silent empty cloud forest after rain, pale sickly violet grey mist, bare vines, dead still dark stream, lonely",
+   "seed": 2404
+  },
+  {
+   "id": "room1",
+   "prompt": "inside a small humid greenhouse at night, glass panes with condensation, tropical plants in pots, warm pink and teal lamp light, empty",
+   "seed": 2505
+  },
+  {
+   "id": "room2",
+   "prompt": "inside a small humid greenhouse at night, glass panes with condensation, tropical plants in pots, warm pink and teal lamp light, empty",
+   "seed": 2606
+  }
+ ]
+}
