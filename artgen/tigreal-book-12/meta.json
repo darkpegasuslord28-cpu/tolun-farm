@@ -1,0 +1,43 @@
+{
+ "name": "tigreal-book-12",
+ "model": "Lykon/dreamshaper-8",
+ "license": "CreativeML OpenRAIL-M (model); outputs ours",
+ "shots": [
+  {
+   "id": "return_v0",
+   "prompt": "the great white-stone gates of a marble city opening, knights in white and gold lining the road, a big knight in dark iron armor seen from behind walking in, golden banners with a sun emblem, storybook illustration, ink and watercolor, muted earthy palette with deep blues and warm ochre, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, atmospheric depth, soft volumetric light, detailed",
+   "seed": 5462,
+   "sec": 285.4
+  },
+  {
+   "id": "return_v1",
+   "prompt": "the great white-stone gates of a marble city opening, knights in white and gold lining the road, a big knight in dark iron armor seen from behind walking in, golden banners with a sun emblem, storybook illustration, ink and watercolor, muted earthy palette with deep blues and warm ochre, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, atmospheric depth, soft volumetric light, detailed",
+   "seed": 5469,
+   "sec": 285.2
+  },
+  {
+   "id": "return_v2",
+   "prompt": "the great white-stone gates of a marble city opening, knights in white and gold lining the road, a big knight in dark iron armor seen from behind walking in, golden banners with a sun emblem, storybook illustration, ink and watercolor, muted earthy palette with deep blues and warm ochre, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, atmospheric depth, soft volumetric light, detailed",
+   "seed": 5476,
+   "sec": 285.2
+  },
+  {
+   "id": "train_v0",
+   "prompt": "an old monastery courtyard at dusk, a big knight in dark iron armor seen from behind correcting the stance of a teenage boy in a hooded brown cloak holding a training sword, face hidden, storybook illustration, ink and watercolor, muted earthy palette with deep blues and warm ochre, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, atmospheric depth, soft volumetric light, detailed",
+   "seed": 5483,
+   "sec": 284.3
+  },
+  {
+   "id": "train_v1",
+   "prompt": "an old monastery courtyard at dusk, a big knight in dark iron armor seen from behind correcting the stance of a teenage boy in a hooded brown cloak holding a training sword, face hidden, storybook illustration, ink and watercolor, muted earthy palette with deep blues and warm ochre, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, atmospheric depth, soft volumetric light, detailed",
+   "seed": 5490,
+   "sec": 284.5
+  },
+  {
+   "id": "train_v2",
+   "prompt": "an old monastery courtyard at dusk, a big knight in dark iron armor seen from behind correcting the stance of a teenage boy in a hooded brown cloak holding a training sword, face hidden, storybook illustration, ink and watercolor, muted earthy palette with deep blues and warm ochre, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, atmospheric depth, soft volumetric light, detailed",
+   "seed": 5497,
+   "sec": 284.6
+  }
+ ]
+}
