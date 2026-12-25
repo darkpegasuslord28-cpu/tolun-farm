@@ -1,0 +1,43 @@
+{
+ "name": "tigreal-book-13",
+ "model": "Lykon/dreamshaper-8",
+ "license": "CreativeML OpenRAIL-M (model); outputs ours",
+ "shots": [
+  {
+   "id": "sword_v0",
+   "prompt": "a big knight in dark iron armor seen from behind handing a long ornate silver sword to a young man in a hooded brown cloak, face hidden in shadow in a candlelit monastery hall, storybook illustration, ink and watercolor, muted earthy palette with deep blues and warm ochre, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, atmospheric depth, soft volumetric light, detailed",
+   "seed": 5504,
+   "sec": 145.7
+  },
+  {
+   "id": "sword_v1",
+   "prompt": "a big knight in dark iron armor seen from behind handing a long ornate silver sword to a young man in a hooded brown cloak, face hidden in shadow in a candlelit monastery hall, storybook illustration, ink and watercolor, muted earthy palette with deep blues and warm ochre, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, atmospheric depth, soft volumetric light, detailed",
+   "seed": 5511,
+   "sec": 146.2
+  },
+  {
+   "id": "sword_v2",
+   "prompt": "a big knight in dark iron armor seen from behind handing a long ornate silver sword to a young man in a hooded brown cloak, face hidden in shadow in a candlelit monastery hall, storybook illustration, ink and watercolor, muted earthy palette with deep blues and warm ochre, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, atmospheric depth, soft volumetric light, detailed",
+   "seed": 5518,
+   "sec": 146.3
+  },
+  {
+   "id": "confess_v0",
+   "prompt": "a young man in a hooded brown cloak, face hidden in shadow pointing a silver sword at a big knight in dark iron armor seen from behind who stands with his arms lowered, a rainy stone hall at night, lightning in the windows, storybook illustration, ink and watercolor, muted earthy palette with deep blues and warm ochre, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, atmospheric depth, soft volumetric light, detailed",
+   "seed": 5525,
+   "sec": 146.3
+  },
+  {
+   "id": "confess_v1",
+   "prompt": "a young man in a hooded brown cloak, face hidden in shadow pointing a silver sword at a big knight in dark iron armor seen from behind who stands with his arms lowered, a rainy stone hall at night, lightning in the windows, storybook illustration, ink and watercolor, muted earthy palette with deep blues and warm ochre, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, atmospheric depth, soft volumetric light, detailed",
+   "seed": 5532,
+   "sec": 146.2
+  },
+  {
+   "id": "confess_v2",
+   "prompt": "a young man in a hooded brown cloak, face hidden in shadow pointing a silver sword at a big knight in dark iron armor seen from behind who stands with his arms lowered, a rainy stone hall at night, lightning in the windows, storybook illustration, ink and watercolor, muted earthy palette with deep blues and warm ochre, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, atmospheric depth, soft volumetric light, detailed",
+   "seed": 5539,
+   "sec": 146.6
+  }
+ ]
+}
