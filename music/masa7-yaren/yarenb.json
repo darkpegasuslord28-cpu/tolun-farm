@@ -1,0 +1,15 @@
+{
+ "id": "yarenb",
+ "title": "Yaren’in Türküsü",
+ "bpm": 108,
+ "keyscale": "G minor",
+ "caption": "playful Turkish folk pop, bağlama, claps, warm funny female voice, storytelling, sweet and comedic, catchy chorus, natural human vocal performance, clear Turkish pronunciation",
+ "lyrics": "[Intro]\nYaren, Yaren, ah Yaren\n\n[Verse 1]\nYavaşça geldi, masaya oturdu\nAnsızın hepimizi bir bir susturdu\nRakipler dedi ki kolay lokma\nElinde beş zar, sakın korkma\nNe dediyse inandık, hepsi yalandı\n\n[Chorus]\nYaren Yaren, gülme öyle\nBu masada kim masum, söyle\nYaren Yaren, mumun yanar\nHayalet bile senden kaçar\n\n[Verse 2]\nHavuza girdi, su kenara çekildi\nEv sahibi bakınca o da eğildi\nPaketi verdi, patladı elimde\nBir özür bekledim, göz kırptı yine\n\n[Chorus]\nYaren Yaren, gülme öyle\nBu masada kim masum, söyle\nYaren Yaren, mumun yanar\nHayalet bile senden kaçar\n\n[Outro]\nYaren, Yaren, ah Yaren",
+ "duration": 78,
+ "steps": 24,
+ "lang": "tr",
+ "seed": 5321,
+ "gen_seconds": 419,
+ "model": "ACE-Step 1.5 turbo (MIT)",
+ "credit": "Music generated with ACE-Step 1.5 (MIT License)"
+}
