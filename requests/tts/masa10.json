@@ -1,0 +1,230 @@
+{
+ "name": "masa10",
+ "lang": "tr",
+ "voices": {
+  "ev": {
+   "ref": "piper:en_US-norman-medium",
+   "pitch": -3.5,
+   "exag": 0.72,
+   "cfg": 0.42
+  }
+ },
+ "lines": [
+  {
+   "id": "ev_g_fut_v0",
+   "voice": "ev",
+   "text": "Futbol. Hakem benim, o yüzden itiraz yok.",
+   "seed": 29
+  },
+  {
+   "id": "ev_g_fut_v1",
+   "voice": "ev",
+   "text": "Futbol. Hakem benim, o yüzden itiraz yok.",
+   "seed": 83
+  },
+  {
+   "id": "ev_g_vol_v0",
+   "voice": "ev",
+   "text": "Voleybol. Topa vurun, birbirinize değil.",
+   "seed": 29
+  },
+  {
+   "id": "ev_g_vol_v1",
+   "voice": "ev",
+   "text": "Voleybol. Topa vurun, birbirinize değil.",
+   "seed": 83
+  },
+  {
+   "id": "ev_g_sum_v0",
+   "voice": "ev",
+   "text": "Sumo. Çemberden çıkan ağlar.",
+   "seed": 29
+  },
+  {
+   "id": "ev_g_sum_v1",
+   "voice": "ev",
+   "text": "Sumo. Çemberden çıkan ağlar.",
+   "seed": 83
+  },
+  {
+   "id": "ev_g_yak_v0",
+   "voice": "ev",
+   "text": "Yakar Top. Kafaya gelirse iki kat komik.",
+   "seed": 29
+  },
+  {
+   "id": "ev_g_yak_v1",
+   "voice": "ev",
+   "text": "Yakar Top. Kafaya gelirse iki kat komik.",
+   "seed": 83
+  },
+  {
+   "id": "ev_g_cin_v0",
+   "voice": "ev",
+   "text": "Cin cüceler geldi! Kaçın! Ben kaçmıyorum, onlar kiracım.",
+   "seed": 29
+  },
+  {
+   "id": "ev_g_cin_v1",
+   "voice": "ev",
+   "text": "Cin cüceler geldi! Kaçın! Ben kaçmıyorum, onlar kiracım.",
+   "seed": 83
+  },
+  {
+   "id": "ev_g_ren_v0",
+   "voice": "ev",
+   "text": "Renk Tuzağı. Gözün başka, beynin başka söyleyecek.",
+   "seed": 29
+  },
+  {
+   "id": "ev_g_ren_v1",
+   "voice": "ev",
+   "text": "Renk Tuzağı. Gözün başka, beynin başka söyleyecek.",
+   "seed": 83
+  },
+  {
+   "id": "ev_g_say_v0",
+   "voice": "ev",
+   "text": "Sayı Avı. Birden on ikiye kadar saymayı biliyorsunuzdur umarım.",
+   "seed": 29
+  },
+  {
+   "id": "ev_g_say_v1",
+   "voice": "ev",
+   "text": "Sayı Avı. Birden on ikiye kadar saymayı biliyorsunuzdur umarım.",
+   "seed": 83
+  },
+  {
+   "id": "ev_g_esl_v0",
+   "voice": "ev",
+   "text": "Eşini Bul. Kartlardan bahsediyorum, umutlanmayın.",
+   "seed": 29
+  },
+  {
+   "id": "ev_g_esl_v1",
+   "voice": "ev",
+   "text": "Eşini Bul. Kartlardan bahsediyorum, umutlanmayın.",
+   "seed": 83
+  },
+  {
+   "id": "s_cinbas_v0",
+   "voice": "ev",
+   "text": "Eyvah! Cin cüceler masayı bastı!",
+   "seed": 29
+  },
+  {
+   "id": "s_cinbas_v1",
+   "voice": "ev",
+   "text": "Eyvah! Cin cüceler masayı bastı!",
+   "seed": 83
+  },
+  {
+   "id": "s_cin2_v0",
+   "voice": "ev",
+   "text": "Ayak bileğinize dikkat, ısırırlar.",
+   "seed": 29
+  },
+  {
+   "id": "s_cin2_v1",
+   "voice": "ev",
+   "text": "Ayak bileğinize dikkat, ısırırlar.",
+   "seed": 83
+  },
+  {
+   "id": "s_cin3_v0",
+   "voice": "ev",
+   "text": "Gittiler. Terliğimi de almışlar.",
+   "seed": 29
+  },
+  {
+   "id": "s_cin3_v1",
+   "voice": "ev",
+   "text": "Gittiler. Terliğimi de almışlar.",
+   "seed": 83
+  },
+  {
+   "id": "s_gol1_v0",
+   "voice": "ev",
+   "text": "Gol! Kaleci hâlâ uyuyor.",
+   "seed": 29
+  },
+  {
+   "id": "s_gol1_v1",
+   "voice": "ev",
+   "text": "Gol! Kaleci hâlâ uyuyor.",
+   "seed": 83
+  },
+  {
+   "id": "s_gol2_v0",
+   "voice": "ev",
+   "text": "Gol! Ben bile atardım. Atamazdım.",
+   "seed": 29
+  },
+  {
+   "id": "s_gol2_v1",
+   "voice": "ev",
+   "text": "Gol! Ben bile atardım. Atamazdım.",
+   "seed": 83
+  },
+  {
+   "id": "s_kacti_v0",
+   "voice": "ev",
+   "text": "Topu değil, onurunu kaçırdın.",
+   "seed": 29
+  },
+  {
+   "id": "s_kacti_v1",
+   "voice": "ev",
+   "text": "Topu değil, onurunu kaçırdın.",
+   "seed": 83
+  },
+  {
+   "id": "s_out_v0",
+   "voice": "ev",
+   "text": "Çemberden uçtun. Pasaportun var mıydı?",
+   "seed": 29
+  },
+  {
+   "id": "s_out_v1",
+   "voice": "ev",
+   "text": "Çemberden uçtun. Pasaportun var mıydı?",
+   "seed": 83
+  },
+  {
+   "id": "s_yandin_v0",
+   "voice": "ev",
+   "text": "Yandın! Mangal gibi kokuyorsun.",
+   "seed": 29
+  },
+  {
+   "id": "s_yandin_v1",
+   "voice": "ev",
+   "text": "Yandın! Mangal gibi kokuyorsun.",
+   "seed": 83
+  },
+  {
+   "id": "s_saha_v0",
+   "voice": "ev",
+   "text": "Sahaya hoş geldiniz. Seyirciler ölü ama coşkulu.",
+   "seed": 29
+  },
+  {
+   "id": "s_saha_v1",
+   "voice": "ev",
+   "text": "Sahaya hoş geldiniz. Seyirciler ölü ama coşkulu.",
+   "seed": 83
+  },
+  {
+   "id": "s_mac_v0",
+   "voice": "ev",
+   "text": "Maç bitti. Kaybedenler duşa, soğuk su var.",
+   "seed": 29
+  },
+  {
+   "id": "s_mac_v1",
+   "voice": "ev",
+   "text": "Maç bitti. Kaybedenler duşa, soğuk su var.",
+   "seed": 83
+  }
+ ]
+}
