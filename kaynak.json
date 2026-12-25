@@ -1,0 +1,373 @@
+{
+ "tex": {
+  "lambri": "wood_cabinet_worn_long",
+  "tas": "stone_brick_wall_001",
+  "tugla": "red_brick_03",
+  "kadife": "velour_velvet",
+  "tozlu": "weathered_brown_planks",
+  "mutfakz": "checkered_pavement_tiles"
+ },
+ "model": {
+  "top": "cannon_01",
+  "ymasa": "round_wooden_table_01",
+  "ymasa2": "round_wooden_table_02",
+  "yesilk": "GreenChair_01",
+  "satranc": "chess_set",
+  "kadeh": "brass_goblets",
+  "sise": "wine_bottles_01",
+  "gazlamba": "vintage_oil_lamp",
+  "fenerav": "lantern_chandelier_01",
+  "boga": "bull_head",
+  "at": "horse_statue_01",
+  "gotik": "gothic_statue",
+  "fil": "carved_wooden_elephant",
+  "koseat": "pocket_watch",
+  "cay": "tea_set_01",
+  "cikrik": "spinning_wheel_01",
+  "kitaplik": "wooden_bookshelf_worn",
+  "mercek": "magnifying_glass_01",
+  "kamera": "Camera_01",
+  "pusula": "seadogs_compass",
+  "vazo": "brass_vase_01",
+  "vazo2": "antique_ceramic_vase_01",
+  "samdan": "wooden_candlestick",
+  "gemi": "dutch_ship_medium",
+  "tahta": "standing_chalkboard_01",
+  "fici": "wine_barrel_01",
+  "sandikk": "wooden_crate_01",
+  "dart": "dartboard",
+  "puf": "Ottoman_01",
+  "paravan": "chinese_screen_panels",
+  "divan": "vintage_day_bed",
+  "soba": "barrel_stove",
+  "dolap3": "painted_wooden_cabinet_02",
+  "nar": "food_pomegranate_01",
+  "kandil": "brass_diya_lantern",
+  "aslan": "lion_head",
+  "testi": "jug_01",
+  "ukulele": "Ukulele_01",
+  "beyztop": "baseball_01",
+  "durbun": "vintage_binocular",
+  "dolapc": "vintage_cabinet_01",
+  "cekmece": "vintage_wooden_drawer_01",
+  "kase": "wooden_bowl_01",
+  "elma": "food_apple_01",
+  "iskemle": "wooden_stool_01",
+  "raf2": "wooden_display_shelves_01",
+  "daktilo": "filmstrip_projector_8mm",
+  "mikroskop": "vintage_microscope",
+  "fare": "street_rat",
+  "telefon2": "vintage_telephone_wall_clock",
+  "fener2": "wooden_lantern_01"
+ },
+ "ses": {
+  "zar_0": [
+   "0581",
+   "two-dice-on-wooden-table"
+  ],
+  "zar_1": [
+   "0582",
+   "four-dice-on-wooden-table"
+  ],
+  "zar_2": [
+   "0583",
+   "four-dice-in-hand"
+  ],
+  "sandalye_0": [
+   "0666",
+   "chair"
+  ],
+  "sandalye_1": [
+   "0516",
+   "wooden-chair-falling-on-carpet"
+  ],
+  "sandalye_2": [
+   "1462",
+   "attraction-flying-chairs"
+  ],
+  "top_0": [
+   "1023",
+   "explosion-far-away"
+  ],
+  "top_1": [
+   "1808",
+   "explosion-2"
+  ],
+  "top_2": [
+   "1807",
+   "explosion-1"
+  ],
+  "patlama_0": [
+   "1023",
+   "explosion-far-away"
+  ],
+  "patlama_1": [
+   "1808",
+   "explosion-2"
+  ],
+  "patlama_2": [
+   "2672",
+   "fireworks-2"
+  ],
+  "fitil_0": [
+   "1143",
+   "countdown-talkie-in-french"
+  ],
+  "fitil_1": [
+   "2380",
+   "aerospace-beep-1"
+  ],
+  "fitil_2": [
+   "1144",
+   "countdown-talkie-in-english"
+  ],
+  "kibrit_0": [
+   "1271",
+   "match-2"
+  ],
+  "kibrit_1": [
+   "0004",
+   "match"
+  ],
+  "kibrit_2": [
+   "1927",
+   "boxing-bell-2"
+  ],
+  "ates_0": [
+   "0987",
+   "big-branching-fire-1"
+  ],
+  "ates_1": [
+   "2857",
+   "fireplace-5"
+  ],
+  "ates_2": [
+   "2855",
+   "fireplace-3"
+  ],
+  "mumsondur_0": [
+   "0595",
+   "wind"
+  ],
+  "mumsondur_1": [
+   "0908",
+   "wind-in-tall-grass"
+  ],
+  "mumsondur_2": [
+   "0904",
+   "forest-wind-in-the-trees"
+  ],
+  "can_0": [
+   "1124",
+   "bells-of-santa-claus-2"
+  ],
+  "can_1": [
+   "0292",
+   "small-bell-1"
+  ],
+  "can_2": [
+   "0135",
+   "church-bell"
+  ],
+  "kutu_0": [
+   "0465",
+   "white-christmas-music-box"
+  ],
+  "kutu_1": [
+   "3061",
+   "industrial-switch-1"
+  ],
+  "kutu_2": [
+   "0053",
+   "metal-box-lid"
+  ],
+  "kapak_0": [
+   "0053",
+   "metal-box-lid"
+  ],
+  "kapak_1": [
+   "0379",
+   "couvercle-en-aluminium-20cm-sample"
+  ],
+  "bozuk_0": [
+   "0193",
+   "coins-1"
+  ],
+  "bozuk_1": [
+   "0339",
+   "coin-in-cup-1"
+  ],
+  "bozuk_2": [
+   "0194",
+   "coins-2"
+  ],
+  "makine_0": [
+   "3404",
+   "heidelberg-printing-press-1"
+  ],
+  "makine_1": [
+   "3409",
+   "heidelberg-printing-press-6"
+  ],
+  "makine_2": [
+   "3408",
+   "heidelberg-printing-press-5"
+  ],
+  "yay_0": [
+   "1347",
+   "village-city-center-2"
+  ],
+  "yay_2": [
+   "0206",
+   "large-spring"
+  ],
+  "tahtagicir_0": [
+   "0518",
+   "floating-floor-squeaks"
+  ],
+  "tahtagicir_1": [
+   "3053",
+   "squeaking-parquet-3"
+  ],
+  "tahtagicir_2": [
+   "3060",
+   "squeaking-parquet-10"
+  ],
+  "gramofon_0": [
+   "2547",
+   "vinyl-disc"
+  ],
+  "gramofon_1": [
+   "2868",
+   "vinyl-scratch-11"
+  ],
+  "gramofon_2": [
+   "0587",
+   "vinyl-disc-start"
+  ],
+  "alkis_0": [
+   "2363",
+   "applause-1"
+  ],
+  "alkis_1": [
+   "0237",
+   "shouts-and-applauses-of-teens-2"
+  ],
+  "alkis_2": [
+   "0236",
+   "shouts-and-applauses-of-teens-1"
+  ],
+  "davul_0": [
+   "2402",
+   "drum-roll-1-l"
+  ],
+  "davul_1": [
+   "0433",
+   "battery-joke"
+  ],
+  "davul_2": [
+   "1970",
+   "drumsticks-4"
+  ],
+  "solukkes_0": [
+   "1103",
+   "breathless-man"
+  ],
+  "solukkes_1": [
+   "2195",
+   "man-breathing"
+  ],
+  "solukkes_2": [
+   "1345",
+   "breathless-woman"
+  ],
+  "buyukcan_0": [
+   "0135",
+   "church-bell"
+  ],
+  "buyukcan_1": [
+   "3446",
+   "bell-1-o-clock"
+  ],
+  "buyukcan_2": [
+   "0830",
+   "1-church-bell"
+  ],
+  "carp_0": [
+   "0466",
+   "block-meinl-in-wood"
+  ],
+  "cam2_0": [
+   "1335",
+   "cheers-champagne-flute-1"
+  ],
+  "cam2_1": [
+   "1333",
+   "cheers-big-red-wine-glass-2"
+  ],
+  "cam2_2": [
+   "1325",
+   "cheers-small-wineglass-1"
+  ],
+  "mekanik_0": [
+   "3404",
+   "heidelberg-printing-press-1"
+  ],
+  "mekanik_1": [
+   "3607",
+   "lord-of-the-rings-pinball-flipper-without-glass-6-hits"
+  ],
+  "mekanik_2": [
+   "3409",
+   "heidelberg-printing-press-6"
+  ],
+  "islik_0": [
+   "0595",
+   "wind"
+  ],
+  "islik_1": [
+   "0155",
+   "whistling-of-the-wind-2"
+  ],
+  "islik_2": [
+   "0147",
+   "whistling-of-the-wind-1"
+  ],
+  "yukselt_0": [
+   "1133",
+   "manual-chain-hoist-mounted"
+  ],
+  "yukselt_1": [
+   "0901",
+   "manual-winch-1"
+  ],
+  "yukselt_2": [
+   "0708",
+   "little-electric-winch"
+  ],
+  "fisek_0": [
+   "0831",
+   "fireworks"
+  ],
+  "fisek_1": [
+   "1278",
+   "sparkling-candle-1"
+  ],
+  "fisek_2": [
+   "1137",
+   "firecracker-with-wick-1"
+  ],
+  "tokat_0": [
+   "1501",
+   "door-slamming-4"
+  ],
+  "tokat_1": [
+   "0103",
+   "door-slamming"
+  ],
+  "tokat_2": [
+   "2359",
+   "grinding-metal-barrier-closure-2"
+  ]
+ }
+}
