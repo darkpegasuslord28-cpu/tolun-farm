@@ -1,0 +1,158 @@
+{
+ "name": "masa9b",
+ "lang": "tr",
+ "voices": {
+  "ev": {
+   "ref": "piper:en_US-norman-medium",
+   "pitch": -3.5,
+   "exag": 0.72,
+   "cfg": 0.42
+  }
+ },
+ "lines": [
+  {
+   "id": "ev_g_fis_v0",
+   "voice": "ev",
+   "text": "Fısıltı. Kulağını aç, sırayı unutma.",
+   "seed": 29
+  },
+  {
+   "id": "ev_g_fis_v1",
+   "voice": "ev",
+   "text": "Fısıltı. Kulağını aç, sırayı unutma.",
+   "seed": 83
+  },
+  {
+   "id": "s_kiyamet_v0",
+   "voice": "ev",
+   "text": "Karanlık saat geldi. Artık her kayıp iki mum.",
+   "seed": 29
+  },
+  {
+   "id": "s_kiyamet_v1",
+   "voice": "ev",
+   "text": "Karanlık saat geldi. Artık her kayıp iki mum.",
+   "seed": 83
+  },
+  {
+   "id": "s_kafa_v0",
+   "voice": "ev",
+   "text": "Kafam nerede? Az önce omzumdaydı!",
+   "seed": 29
+  },
+  {
+   "id": "s_kafa_v1",
+   "voice": "ev",
+   "text": "Kafam nerede? Az önce omzumdaydı!",
+   "seed": 83
+  },
+  {
+   "id": "s_robot_v0",
+   "voice": "ev",
+   "text": "Bip bop. Güncelleme yüklendi. Zekâ bulunamadı.",
+   "seed": 29
+  },
+  {
+   "id": "s_robot_v1",
+   "voice": "ev",
+   "text": "Bip bop. Güncelleme yüklendi. Zekâ bulunamadı.",
+   "seed": 83
+  },
+  {
+   "id": "s_dev_v0",
+   "voice": "ev",
+   "text": "Büyüdüm! Şimdi kim korkuyor?",
+   "seed": 29
+  },
+  {
+   "id": "s_dev_v1",
+   "voice": "ev",
+   "text": "Büyüdüm! Şimdi kim korkuyor?",
+   "seed": 83
+  },
+  {
+   "id": "s_ask_v0",
+   "voice": "ev",
+   "text": "Sana baktım, kalbim attı. Şaka, kalbim yok.",
+   "seed": 29
+  },
+  {
+   "id": "s_ask_v1",
+   "voice": "ev",
+   "text": "Sana baktım, kalbim attı. Şaka, kalbim yok.",
+   "seed": 83
+  },
+  {
+   "id": "s_aglama_v0",
+   "voice": "ev",
+   "text": "Kimse beni sevmiyor! Haklısınız gerçi.",
+   "seed": 29
+  },
+  {
+   "id": "s_aglama_v1",
+   "voice": "ev",
+   "text": "Kimse beni sevmiyor! Haklısınız gerçi.",
+   "seed": 83
+  },
+  {
+   "id": "s_sihir_v0",
+   "voice": "ev",
+   "text": "Bir sihir yapacağım. Aklınızı yok ettim. Fark etmediniz bile.",
+   "seed": 29
+  },
+  {
+   "id": "s_sihir_v1",
+   "voice": "ev",
+   "text": "Bir sihir yapacağım. Aklınızı yok ettim. Fark etmediniz bile.",
+   "seed": 83
+  },
+  {
+   "id": "s_kpdev_v0",
+   "voice": "ev",
+   "text": "Seni büyüttüm, beynin aynı kaldı.",
+   "seed": 29
+  },
+  {
+   "id": "s_kpdev_v1",
+   "voice": "ev",
+   "text": "Seni büyüttüm, beynin aynı kaldı.",
+   "seed": 83
+  },
+  {
+   "id": "s_tavukh_v0",
+   "voice": "ev",
+   "text": "Hepiniz tavuk oldunuz. Buyurun, tavuk dansı!",
+   "seed": 29
+  },
+  {
+   "id": "s_tavukh_v1",
+   "voice": "ev",
+   "text": "Hepiniz tavuk oldunuz. Buyurun, tavuk dansı!",
+   "seed": 83
+  },
+  {
+   "id": "s_x3_v0",
+   "voice": "ev",
+   "text": "Gözüm üstünde. Diğer gözümü bulamadım.",
+   "seed": 29
+  },
+  {
+   "id": "s_x3_v1",
+   "voice": "ev",
+   "text": "Gözüm üstünde. Diğer gözümü bulamadım.",
+   "seed": 83
+  },
+  {
+   "id": "s_x7_v0",
+   "voice": "ev",
+   "text": "Kendimi korkuttum az önce, aynaya baktım.",
+   "seed": 29
+  },
+  {
+   "id": "s_x7_v1",
+   "voice": "ev",
+   "text": "Kendimi korkuttum az önce, aynaya baktım.",
+   "seed": 83
+  }
+ ]
+}

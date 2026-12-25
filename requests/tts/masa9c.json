@@ -1,0 +1,158 @@
+{
+ "name": "masa9c",
+ "lang": "tr",
+ "voices": {
+  "ev": {
+   "ref": "piper:en_US-norman-medium",
+   "pitch": -3.5,
+   "exag": 0.72,
+   "cfg": 0.42
+  }
+ },
+ "lines": [
+  {
+   "id": "ev_g_des_v0",
+   "voice": "ev",
+   "text": "Lanetli Deste. İçinde bir kuru kafa var. Akrabam olur.",
+   "seed": 29
+  },
+  {
+   "id": "ev_g_des_v1",
+   "voice": "ev",
+   "text": "Lanetli Deste. İçinde bir kuru kafa var. Akrabam olur.",
+   "seed": 83
+  },
+  {
+   "id": "s_elim_v0",
+   "voice": "ev",
+   "text": "Elimi tuttun. Evleniyor muyuz?",
+   "seed": 29
+  },
+  {
+   "id": "s_elim_v1",
+   "voice": "ev",
+   "text": "Elimi tuttun. Evleniyor muyuz?",
+   "seed": 83
+  },
+  {
+   "id": "s_kafa2_v0",
+   "voice": "ev",
+   "text": "Hah, buldum. Ters takmışım.",
+   "seed": 29
+  },
+  {
+   "id": "s_kafa2_v1",
+   "voice": "ev",
+   "text": "Hah, buldum. Ters takmışım.",
+   "seed": 83
+  },
+  {
+   "id": "s_tavuk_v0",
+   "voice": "ev",
+   "text": "Gıt gıt gıdak! Bir şey yumurtladım, bakmayın.",
+   "seed": 29
+  },
+  {
+   "id": "s_tavuk_v1",
+   "voice": "ev",
+   "text": "Gıt gıt gıdak! Bir şey yumurtladım, bakmayın.",
+   "seed": 83
+  },
+  {
+   "id": "s_minik_v0",
+   "voice": "ev",
+   "text": "Küçüldüm. Lütfen üstüme basmayın.",
+   "seed": 29
+  },
+  {
+   "id": "s_minik_v1",
+   "voice": "ev",
+   "text": "Küçüldüm. Lütfen üstüme basmayın.",
+   "seed": 83
+  },
+  {
+   "id": "s_kavga_v0",
+   "voice": "ev",
+   "text": "Dövüşelim mi? Dur, önce gözlüğümü çıkarayım. Gözlüğüm de yok.",
+   "seed": 29
+  },
+  {
+   "id": "s_kavga_v1",
+   "voice": "ev",
+   "text": "Dövüşelim mi? Dur, önce gözlüğümü çıkarayım. Gözlüğüm de yok.",
+   "seed": 83
+  },
+  {
+   "id": "s_sinir_v0",
+   "voice": "ev",
+   "text": "Sinirlendim! Neye bilmiyorum ama çok sinirlendim!",
+   "seed": 29
+  },
+  {
+   "id": "s_sinir_v1",
+   "voice": "ev",
+   "text": "Sinirlendim! Neye bilmiyorum ama çok sinirlendim!",
+   "seed": 83
+  },
+  {
+   "id": "s_uzay_v0",
+   "voice": "ev",
+   "text": "Yer çekimini kapattım. Tutunun.",
+   "seed": 29
+  },
+  {
+   "id": "s_uzay_v1",
+   "voice": "ev",
+   "text": "Yer çekimini kapattım. Tutunun.",
+   "seed": 83
+  },
+  {
+   "id": "s_kpmin_v0",
+   "voice": "ev",
+   "text": "Seni küçülttüm. Kimse farkı görmedi.",
+   "seed": 29
+  },
+  {
+   "id": "s_kpmin_v1",
+   "voice": "ev",
+   "text": "Seni küçülttüm. Kimse farkı görmedi.",
+   "seed": 83
+  },
+  {
+   "id": "s_kaskati_v0",
+   "voice": "ev",
+   "text": "Dondun! Kıpırdama, heykel gibi daha faydalısın.",
+   "seed": 29
+  },
+  {
+   "id": "s_kaskati_v1",
+   "voice": "ev",
+   "text": "Dondun! Kıpırdama, heykel gibi daha faydalısın.",
+   "seed": 83
+  },
+  {
+   "id": "s_x4_v0",
+   "voice": "ev",
+   "text": "Şu an çok ciddi bir şey söyleyecektim. Unuttum.",
+   "seed": 29
+  },
+  {
+   "id": "s_x4_v1",
+   "voice": "ev",
+   "text": "Şu an çok ciddi bir şey söyleyecektim. Unuttum.",
+   "seed": 83
+  },
+  {
+   "id": "s_x8_v0",
+   "voice": "ev",
+   "text": "Bir daha kaybedersen seni evlatlık alırım.",
+   "seed": 29
+  },
+  {
+   "id": "s_x8_v1",
+   "voice": "ev",
+   "text": "Bir daha kaybedersen seni evlatlık alırım.",
+   "seed": 83
+  }
+ ]
+}

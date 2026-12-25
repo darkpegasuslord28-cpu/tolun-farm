@@ -1,0 +1,158 @@
+{
+ "name": "masa9a",
+ "lang": "tr",
+ "voices": {
+  "ev": {
+   "ref": "piper:en_US-norman-medium",
+   "pitch": -3.5,
+   "exag": 0.72,
+   "cfg": 0.42
+  }
+ },
+ "lines": [
+  {
+   "id": "ev_g_lam_v0",
+   "voice": "ev",
+   "text": "Gaz Lambası. Karanlıkta biri size yaklaşıyor. O biri benim.",
+   "seed": 29
+  },
+  {
+   "id": "ev_g_lam_v1",
+   "voice": "ev",
+   "text": "Gaz Lambası. Karanlıkta biri size yaklaşıyor. O biri benim.",
+   "seed": 83
+  },
+  {
+   "id": "ev_g_mez_v0",
+   "voice": "ev",
+   "text": "Mezar Kazıcı. Kazın bakalım. Beni bulursanız geri gömün.",
+   "seed": 29
+  },
+  {
+   "id": "ev_g_mez_v1",
+   "voice": "ev",
+   "text": "Mezar Kazıcı. Kazın bakalım. Beni bulursanız geri gömün.",
+   "seed": 83
+  },
+  {
+   "id": "s_balon2_v0",
+   "voice": "ev",
+   "text": "İndim. Kimseye anlatmayın.",
+   "seed": 29
+  },
+  {
+   "id": "s_balon2_v1",
+   "voice": "ev",
+   "text": "İndim. Kimseye anlatmayın.",
+   "seed": 83
+  },
+  {
+   "id": "s_sinav_v0",
+   "voice": "ev",
+   "text": "Bir, iki, üç. Üç yüz! Yoruldum.",
+   "seed": 29
+  },
+  {
+   "id": "s_sinav_v1",
+   "voice": "ev",
+   "text": "Bir, iki, üç. Üç yüz! Yoruldum.",
+   "seed": 83
+  },
+  {
+   "id": "s_moon_v0",
+   "voice": "ev",
+   "text": "Geri geri yürüyorum, çünkü ileride siz varsınız.",
+   "seed": 29
+  },
+  {
+   "id": "s_moon_v1",
+   "voice": "ev",
+   "text": "Geri geri yürüyorum, çünkü ileride siz varsınız.",
+   "seed": 83
+  },
+  {
+   "id": "s_kucak_v0",
+   "voice": "ev",
+   "text": "Kucağın boş muydu? Artık değil.",
+   "seed": 29
+  },
+  {
+   "id": "s_kucak_v1",
+   "voice": "ev",
+   "text": "Kucağın boş muydu? Artık değil.",
+   "seed": 83
+  },
+  {
+   "id": "s_tren_v0",
+   "voice": "ev",
+   "text": "Çuf çuf! Son durak, mezarlık.",
+   "seed": 29
+  },
+  {
+   "id": "s_tren_v1",
+   "voice": "ev",
+   "text": "Çuf çuf! Son durak, mezarlık.",
+   "seed": 83
+  },
+  {
+   "id": "s_mode_v0",
+   "voice": "ev",
+   "text": "Podyuma çıkıyorum. Bu sezon kefen moda.",
+   "seed": 29
+  },
+  {
+   "id": "s_mode_v1",
+   "voice": "ev",
+   "text": "Podyuma çıkıyorum. Bu sezon kefen moda.",
+   "seed": 83
+  },
+  {
+   "id": "s_firil_v0",
+   "voice": "ev",
+   "text": "Şarkı bitene kadar dön bakalım.",
+   "seed": 29
+  },
+  {
+   "id": "s_firil_v1",
+   "voice": "ev",
+   "text": "Şarkı bitene kadar dön bakalım.",
+   "seed": 83
+  },
+  {
+   "id": "s_kabak_v0",
+   "voice": "ev",
+   "text": "Kafanı balkabağıyla değiştirdim. Daha zeki duruyor.",
+   "seed": 29
+  },
+  {
+   "id": "s_kabak_v1",
+   "voice": "ev",
+   "text": "Kafanı balkabağıyla değiştirdim. Daha zeki duruyor.",
+   "seed": 83
+  },
+  {
+   "id": "s_x2_v0",
+   "voice": "ev",
+   "text": "Bu masada kaybolan akıllar için bodruma bakın.",
+   "seed": 29
+  },
+  {
+   "id": "s_x2_v1",
+   "voice": "ev",
+   "text": "Bu masada kaybolan akıllar için bodruma bakın.",
+   "seed": 83
+  },
+  {
+   "id": "s_x6_v0",
+   "voice": "ev",
+   "text": "İçinizden biri lanetli. Şaka. Hepiniz lanetlisiniz.",
+   "seed": 29
+  },
+  {
+   "id": "s_x6_v1",
+   "voice": "ev",
+   "text": "İçinizden biri lanetli. Şaka. Hepiniz lanetlisiniz.",
+   "seed": 83
+  }
+ ]
+}

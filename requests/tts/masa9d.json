@@ -1,0 +1,146 @@
+{
+ "name": "masa9d",
+ "lang": "tr",
+ "voices": {
+  "ev": {
+   "ref": "piper:en_US-norman-medium",
+   "pitch": -3.5,
+   "exag": 0.72,
+   "cfg": 0.42
+  }
+ },
+ "lines": [
+  {
+   "id": "ev_g_ruh_v0",
+   "voice": "ev",
+   "text": "Ruhunu Kurtar. En cimri olan yanar.",
+   "seed": 29
+  },
+  {
+   "id": "ev_g_ruh_v1",
+   "voice": "ev",
+   "text": "Ruhunu Kurtar. En cimri olan yanar.",
+   "seed": 83
+  },
+  {
+   "id": "s_balon_v0",
+   "voice": "ev",
+   "text": "Fazla gaz kaçırdım. Uçuyorum!",
+   "seed": 29
+  },
+  {
+   "id": "s_balon_v1",
+   "voice": "ev",
+   "text": "Fazla gaz kaçırdım. Uçuyorum!",
+   "seed": 83
+  },
+  {
+   "id": "s_tavan_v0",
+   "voice": "ev",
+   "text": "Aşağıdan çok çirkinsiniz. Yukarıdan da.",
+   "seed": 29
+  },
+  {
+   "id": "s_tavan_v1",
+   "voice": "ev",
+   "text": "Aşağıdan çok çirkinsiniz. Yukarıdan da.",
+   "seed": 83
+  },
+  {
+   "id": "s_zeybek_v0",
+   "voice": "ev",
+   "text": "Yavaş yavaş, ağır ağır. Diz çatladı.",
+   "seed": 29
+  },
+  {
+   "id": "s_zeybek_v1",
+   "voice": "ev",
+   "text": "Yavaş yavaş, ağır ağır. Diz çatladı.",
+   "seed": 83
+  },
+  {
+   "id": "s_hapsu_v0",
+   "voice": "ev",
+   "text": "Ha, ha, hapşu! Mumlar mı söndü? Pardon.",
+   "seed": 29
+  },
+  {
+   "id": "s_hapsu_v1",
+   "voice": "ev",
+   "text": "Ha, ha, hapşu! Mumlar mı söndü? Pardon.",
+   "seed": 83
+  },
+  {
+   "id": "s_amud_v0",
+   "voice": "ev",
+   "text": "Dünya böyle daha mantıklı duruyor.",
+   "seed": 29
+  },
+  {
+   "id": "s_amud_v1",
+   "voice": "ev",
+   "text": "Dünya böyle daha mantıklı duruyor.",
+   "seed": 83
+  },
+  {
+   "id": "s_sinir2_v0",
+   "voice": "ev",
+   "text": "Geçti. Çay içer misiniz?",
+   "seed": 29
+  },
+  {
+   "id": "s_sinir2_v1",
+   "voice": "ev",
+   "text": "Geçti. Çay içer misiniz?",
+   "seed": 83
+  },
+  {
+   "id": "s_asansor_v0",
+   "voice": "ev",
+   "text": "Sayın yolcumuz, sandalyeniz kalkışa hazır.",
+   "seed": 29
+  },
+  {
+   "id": "s_asansor_v1",
+   "voice": "ev",
+   "text": "Sayın yolcumuz, sandalyeniz kalkışa hazır.",
+   "seed": 83
+  },
+  {
+   "id": "s_ordek_v0",
+   "voice": "ev",
+   "text": "Herkese birer ördek. Nedenini sormayın.",
+   "seed": 29
+  },
+  {
+   "id": "s_ordek_v1",
+   "voice": "ev",
+   "text": "Herkese birer ördek. Nedenini sormayın.",
+   "seed": 83
+  },
+  {
+   "id": "s_x1_v0",
+   "voice": "ev",
+   "text": "Az önce ölümle konuştum, seni almak istememiş.",
+   "seed": 29
+  },
+  {
+   "id": "s_x1_v1",
+   "voice": "ev",
+   "text": "Az önce ölümle konuştum, seni almak istememiş.",
+   "seed": 83
+  },
+  {
+   "id": "s_x5_v0",
+   "voice": "ev",
+   "text": "Doktorum gülmemi yasakladı. Sizinle sorun olmaz demişti, yanıldı.",
+   "seed": 29
+  },
+  {
+   "id": "s_x5_v1",
+   "voice": "ev",
+   "text": "Doktorum gülmemi yasakladı. Sizinle sorun olmaz demişti, yanıldı.",
+   "seed": 83
+  }
+ ]
+}
