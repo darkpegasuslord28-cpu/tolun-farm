@@ -1,0 +1,31 @@
+{
+ "name": "tolun-soba-dekor",
+ "model": "Lykon/dreamshaper-8",
+ "license": "CreativeML OpenRAIL-M (model); outputs ours",
+ "shots": [
+  {
+   "id": "kis",
+   "prompt": "small old anatolian town on a snowy winter night, wooden houses with warm amber lit windows, chimney smoke curling, snow covered roofs, deep burgundy and amber tones, cozy nostalgic",
+   "seed": 31,
+   "sec": 239.0
+  },
+  {
+   "id": "kis2",
+   "prompt": "snowy hillside neighborhood at night, old houses with glowing orange windows, smoke from stove chimneys, falling snow, burgundy sky, nostalgic warm",
+   "seed": 37,
+   "sec": 239.3
+  },
+  {
+   "id": "masal",
+   "prompt": "enchanted fairy tale night, giant golden full moon over misty mountains, a tiny castle on a hill, glowing fireflies, deep teal and gold, dreamy storybook",
+   "seed": 41,
+   "sec": 239.9
+  },
+  {
+   "id": "masal2",
+   "prompt": "storybook forest clearing at night under huge glowing moon, golden fireflies, silver birch trees, deep teal and warm gold, magical dreamy",
+   "seed": 43,
+   "sec": 240.1
+  }
+ ]
+}
