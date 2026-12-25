@@ -1,0 +1,43 @@
+{
+ "name": "tigreal-book-9",
+ "model": "Lykon/dreamshaper-8",
+ "license": "CreativeML OpenRAIL-M (model); outputs ours",
+ "shots": [
+  {
+   "id": "gareth_v0",
+   "prompt": "a stern grey-haired nobleman with a trimmed grey beard in a dark blue velvet coat with a silver chain of office standing at a tall window at night, half turned away, a knight in dark iron armor standing behind him seen from behind, cold moonlight, tension, storybook illustration, ink and watercolor, muted earthy palette with deep blues and warm ochre, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, atmospheric depth, soft volumetric light, detailed",
+   "seed": 5336,
+   "sec": 283.3
+  },
+  {
+   "id": "gareth_v1",
+   "prompt": "a stern grey-haired nobleman with a trimmed grey beard in a dark blue velvet coat with a silver chain of office standing at a tall window at night, half turned away, a knight in dark iron armor standing behind him seen from behind, cold moonlight, tension, storybook illustration, ink and watercolor, muted earthy palette with deep blues and warm ochre, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, atmospheric depth, soft volumetric light, detailed",
+   "seed": 5343,
+   "sec": 283.7
+  },
+  {
+   "id": "gareth_v2",
+   "prompt": "a stern grey-haired nobleman with a trimmed grey beard in a dark blue velvet coat with a silver chain of office standing at a tall window at night, half turned away, a knight in dark iron armor standing behind him seen from behind, cold moonlight, tension, storybook illustration, ink and watercolor, muted earthy palette with deep blues and warm ochre, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, atmospheric depth, soft volumetric light, detailed",
+   "seed": 5350,
+   "sec": 283.0
+  },
+  {
+   "id": "sleepless_v0",
+   "prompt": "a knight in dark iron armor seen from behind sitting alone on the edge of a bed in a dark stone room, a gold medal on the table beside a single candle, rain on the window, storybook illustration, ink and watercolor, muted earthy palette with deep blues and warm ochre, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, atmospheric depth, soft volumetric light, detailed",
+   "seed": 5357,
+   "sec": 283.6
+  },
+  {
+   "id": "sleepless_v1",
+   "prompt": "a knight in dark iron armor seen from behind sitting alone on the edge of a bed in a dark stone room, a gold medal on the table beside a single candle, rain on the window, storybook illustration, ink and watercolor, muted earthy palette with deep blues and warm ochre, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, atmospheric depth, soft volumetric light, detailed",
+   "seed": 5364,
+   "sec": 283.3
+  },
+  {
+   "id": "sleepless_v2",
+   "prompt": "a knight in dark iron armor seen from behind sitting alone on the edge of a bed in a dark stone room, a gold medal on the table beside a single candle, rain on the window, storybook illustration, ink and watercolor, muted earthy palette with deep blues and warm ochre, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, atmospheric depth, soft volumetric light, detailed",
+   "seed": 5371,
+   "sec": 282.9
+  }
+ ]
+}
