@@ -1,0 +1,15 @@
+{
+ "id": "mumb",
+ "title": "Mumum Söndü",
+ "bpm": 84,
+ "keyscale": "D minor",
+ "caption": "over the top dramatic arabesque ballad parody, crying emotional male voice, strings, darbuka, qanun, exaggerated heartbreak, comedic, Turkish, natural human vocal performance, clear Turkish pronunciation",
+ "lyrics": "[Intro]\nOf of, of of\n\n[Verse 1]\nBir fitil seçtim üçüncüyü\niçime doğmuştu düğümü\nmasa topu bana döndü\nbir güldü bir de öldürdü\n\n[Chorus]\nMumum söndü, ah mumum söndü\ndostlarım bana arkasını döndü\nçipim bitti, cebim delindi\nbir tek hayalet yanımda kaldı\n\n[Verse 2]\nTüfeğim yoktu, şansım da yok\nsoruyu bildim, puanım yok\nkukla bile benden iyi\nanneme söylemeyin beni\n\n[Chorus]\nMumum söndü, ah mumum söndü\ndostlarım bana arkasını döndü\nçipim bitti, cebim delindi\nbir tek hayalet yanımda kaldı\n\n[Outro]\nOf of",
+ "duration": 78,
+ "steps": 24,
+ "lang": "tr",
+ "seed": 5211,
+ "gen_seconds": 490,
+ "model": "ACE-Step 1.5 turbo (MIT)",
+ "credit": "Music generated with ACE-Step 1.5 (MIT License)"
+}
