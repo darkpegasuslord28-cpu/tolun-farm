@@ -1,0 +1,41 @@
+{
+ "name": "tigreal-book-5",
+ "style": "",
+ "negative": "text, letters, words, watermark, logo, signature, photo, 3d render, cgi, blurry, lowres, deformed hands, extra limbs, extra fingers, nsfw, anime, cleavage",
+ "width": 1024,
+ "height": 704,
+ "steps": 6,
+ "cfg": 1.5,
+ "shots": [
+  {
+   "id": "march_v0",
+   "prompt": "a regiment of armored knights on horseback marching through ash-grey barren lands, dead trees, dark red sky, ash falling like snow, long shadows, storybook illustration, ink and watercolor, muted earthy palette with deep blues and warm ochre, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, atmospheric depth, soft volumetric light, detailed",
+   "seed": 5168
+  },
+  {
+   "id": "march_v1",
+   "prompt": "a regiment of armored knights on horseback marching through ash-grey barren lands, dead trees, dark red sky, ash falling like snow, long shadows, storybook illustration, ink and watercolor, muted earthy palette with deep blues and warm ochre, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, atmospheric depth, soft volumetric light, detailed",
+   "seed": 5175
+  },
+  {
+   "id": "march_v2",
+   "prompt": "a regiment of armored knights on horseback marching through ash-grey barren lands, dead trees, dark red sky, ash falling like snow, long shadows, storybook illustration, ink and watercolor, muted earthy palette with deep blues and warm ochre, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, atmospheric depth, soft volumetric light, detailed",
+   "seed": 5182
+  },
+  {
+   "id": "orders_v0",
+   "prompt": "a command tent with a war map on a table, a sneering officer with slicked black hair and a thin mustache in gilded white-and-gold armor and a red velvet cape pointing at the map with a dagger, candlelight, deep shadows, storybook illustration, ink and watercolor, muted earthy palette with deep blues and warm ochre, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, atmospheric depth, soft volumetric light, detailed",
+   "seed": 5189
+  },
+  {
+   "id": "orders_v1",
+   "prompt": "a command tent with a war map on a table, a sneering officer with slicked black hair and a thin mustache in gilded white-and-gold armor and a red velvet cape pointing at the map with a dagger, candlelight, deep shadows, storybook illustration, ink and watercolor, muted earthy palette with deep blues and warm ochre, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, atmospheric depth, soft volumetric light, detailed",
+   "seed": 5196
+  },
+  {
+   "id": "orders_v2",
+   "prompt": "a command tent with a war map on a table, a sneering officer with slicked black hair and a thin mustache in gilded white-and-gold armor and a red velvet cape pointing at the map with a dagger, candlelight, deep shadows, storybook illustration, ink and watercolor, muted earthy palette with deep blues and warm ochre, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, atmospheric depth, soft volumetric light, detailed",
+   "seed": 5203
+  }
+ ]
+}
