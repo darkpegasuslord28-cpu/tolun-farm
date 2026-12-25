@@ -1,0 +1,41 @@
+{
+ "name": "tigreal-book-7",
+ "style": "",
+ "negative": "text, letters, words, watermark, logo, signature, photo, 3d render, cgi, blurry, lowres, deformed hands, extra limbs, extra fingers, nsfw, anime, cleavage",
+ "width": 1024,
+ "height": 704,
+ "steps": 6,
+ "cfg": 1.5,
+ "shots": [
+  {
+   "id": "retreat_v0",
+   "prompt": "a broad-shouldered young knight in plain dark iron plate armor seen from behind, face hidden on horseback looking back over his shoulder at a distant mountain pass burning with fire and smoke, wounded soldiers riding away ahead of him, dusk, storybook illustration, ink and watercolor, muted earthy palette with deep blues and warm ochre, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, atmospheric depth, soft volumetric light, detailed",
+   "seed": 5252
+  },
+  {
+   "id": "retreat_v1",
+   "prompt": "a broad-shouldered young knight in plain dark iron plate armor seen from behind, face hidden on horseback looking back over his shoulder at a distant mountain pass burning with fire and smoke, wounded soldiers riding away ahead of him, dusk, storybook illustration, ink and watercolor, muted earthy palette with deep blues and warm ochre, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, atmospheric depth, soft volumetric light, detailed",
+   "seed": 5259
+  },
+  {
+   "id": "retreat_v2",
+   "prompt": "a broad-shouldered young knight in plain dark iron plate armor seen from behind, face hidden on horseback looking back over his shoulder at a distant mountain pass burning with fire and smoke, wounded soldiers riding away ahead of him, dusk, storybook illustration, ink and watercolor, muted earthy palette with deep blues and warm ochre, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, atmospheric depth, soft volumetric light, detailed",
+   "seed": 5266
+  },
+  {
+   "id": "aftermath_v0",
+   "prompt": "a silent battlefield at grey dawn, broken swords and torn banners planted in ash, a broad-shouldered young knight in plain dark iron plate armor seen from behind, face hidden kneeling before a torn green cloak on the ground, crows, storybook illustration, ink and watercolor, muted earthy palette with deep blues and warm ochre, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, atmospheric depth, soft volumetric light, detailed",
+   "seed": 5273
+  },
+  {
+   "id": "aftermath_v1",
+   "prompt": "a silent battlefield at grey dawn, broken swords and torn banners planted in ash, a broad-shouldered young knight in plain dark iron plate armor seen from behind, face hidden kneeling before a torn green cloak on the ground, crows, storybook illustration, ink and watercolor, muted earthy palette with deep blues and warm ochre, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, atmospheric depth, soft volumetric light, detailed",
+   "seed": 5280
+  },
+  {
+   "id": "aftermath_v2",
+   "prompt": "a silent battlefield at grey dawn, broken swords and torn banners planted in ash, a broad-shouldered young knight in plain dark iron plate armor seen from behind, face hidden kneeling before a torn green cloak on the ground, crows, storybook illustration, ink and watercolor, muted earthy palette with deep blues and warm ochre, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, atmospheric depth, soft volumetric light, detailed",
+   "seed": 5287
+  }
+ ]
+}
