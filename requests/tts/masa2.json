@@ -1,0 +1,140 @@
+{
+ "name": "masa2",
+ "lang": "tr",
+ "voices": {
+  "ev": {
+   "ref": "piper:en_US-norman-medium",
+   "pitch": -3.5,
+   "exag": 0.55,
+   "cfg": 0.45
+  }
+ },
+ "lines": [
+  {
+   "id": "ev_kay2_v0",
+   "voice": "ev",
+   "text": "Şimdi bir fitil seç.",
+   "seed": 11
+  },
+  {
+   "id": "ev_kay2_v1",
+   "voice": "ev",
+   "text": "Şimdi bir fitil seç.",
+   "seed": 48
+  },
+  {
+   "id": "ev_kay2_v2",
+   "voice": "ev",
+   "text": "Şimdi bir fitil seç.",
+   "seed": 85
+  },
+  {
+   "id": "ev_kay3_v0",
+   "voice": "ev",
+   "text": "Elin titriyor, görüyorum.",
+   "seed": 11
+  },
+  {
+   "id": "ev_kay3_v1",
+   "voice": "ev",
+   "text": "Elin titriyor, görüyorum.",
+   "seed": 48
+  },
+  {
+   "id": "ev_kay3_v2",
+   "voice": "ev",
+   "text": "Elin titriyor, görüyorum.",
+   "seed": 85
+  },
+  {
+   "id": "ev_arka_v0",
+   "voice": "ev",
+   "text": "Sakın arkana bakma.",
+   "seed": 11
+  },
+  {
+   "id": "ev_arka_v1",
+   "voice": "ev",
+   "text": "Sakın arkana bakma.",
+   "seed": 48
+  },
+  {
+   "id": "ev_arka_v2",
+   "voice": "ev",
+   "text": "Sakın arkana bakma.",
+   "seed": 85
+  },
+  {
+   "id": "ev_yakin_v0",
+   "voice": "ev",
+   "text": "Seni duyuyorum, yaklaşıyorum.",
+   "seed": 11
+  },
+  {
+   "id": "ev_yakin_v1",
+   "voice": "ev",
+   "text": "Seni duyuyorum, yaklaşıyorum.",
+   "seed": 48
+  },
+  {
+   "id": "ev_yakin_v2",
+   "voice": "ev",
+   "text": "Seni duyuyorum, yaklaşıyorum.",
+   "seed": 85
+  },
+  {
+   "id": "ev_vur1_v0",
+   "voice": "ev",
+   "text": "Bir mum daha söndü.",
+   "seed": 11
+  },
+  {
+   "id": "ev_vur1_v1",
+   "voice": "ev",
+   "text": "Bir mum daha söndü.",
+   "seed": 48
+  },
+  {
+   "id": "ev_vur1_v2",
+   "voice": "ev",
+   "text": "Bir mum daha söndü.",
+   "seed": 85
+  },
+  {
+   "id": "ev_ara2_v0",
+   "voice": "ev",
+   "text": "Ben de arıyorum sizi.",
+   "seed": 11
+  },
+  {
+   "id": "ev_ara2_v1",
+   "voice": "ev",
+   "text": "Ben de arıyorum sizi.",
+   "seed": 48
+  },
+  {
+   "id": "ev_ara2_v2",
+   "voice": "ev",
+   "text": "Ben de arıyorum sizi.",
+   "seed": 85
+  },
+  {
+   "id": "ev_dogru_v0",
+   "voice": "ev",
+   "text": "Doğru söylüyordu, inanmadın.",
+   "seed": 11
+  },
+  {
+   "id": "ev_dogru_v1",
+   "voice": "ev",
+   "text": "Doğru söylüyordu, inanmadın.",
+   "seed": 48
+  },
+  {
+   "id": "ev_dogru_v2",
+   "voice": "ev",
+   "text": "Doğru söylüyordu, inanmadın.",
+   "seed": 85
+  }
+ ]
+}
