@@ -1,0 +1,26 @@
+{
+ "name": "tigreal-book-17",
+ "style": "",
+ "negative": "text, letters, words, watermark, logo, signature, photo, 3d render, cgi, blurry, lowres, deformed hands, extra limbs, extra fingers, nsfw, anime, cleavage, horns, horned helmet",
+ "width": 1024,
+ "height": 704,
+ "steps": 6,
+ "cfg": 1.5,
+ "shots": [
+  {
+   "id": "medal_v0",
+   "prompt": "a shining round gold medal with a sun emblem hanging from a red silk ribbon, lying on a dark wooden table beside a single burning candle, close-up still life, dramatic shadows, storybook illustration, ink and watercolor, muted earthy palette with deep blues and warm ochre, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, atmospheric depth, soft volumetric light, detailed",
+   "seed": 10455
+  },
+  {
+   "id": "medal_v1",
+   "prompt": "a shining round gold medal with a sun emblem hanging from a red silk ribbon, lying on a dark wooden table beside a single burning candle, close-up still life, dramatic shadows, storybook illustration, ink and watercolor, muted earthy palette with deep blues and warm ochre, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, atmospheric depth, soft volumetric light, detailed",
+   "seed": 10466
+  },
+  {
+   "id": "medal_v2",
+   "prompt": "a shining round gold medal with a sun emblem hanging from a red silk ribbon, lying on a dark wooden table beside a single burning candle, close-up still life, dramatic shadows, storybook illustration, ink and watercolor, muted earthy palette with deep blues and warm ochre, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, atmospheric depth, soft volumetric light, detailed",
+   "seed": 10477
+  }
+ ]
+}
