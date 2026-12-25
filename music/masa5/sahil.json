@@ -1,0 +1,13 @@
+{
+ "id": "sahil",
+ "title": "sahil",
+ "caption": "calm but uneasy night beach ambient, very quiet, soft nylon guitar notes far apart, warm low pad, distant melancholic harmonica, moonlit sea mystery, instrumental, no vocals, no drums, seamless loop",
+ "duration": 100,
+ "bpm": 60,
+ "keyscale": "A minor",
+ "seed": 4101,
+ "steps": 8,
+ "gen_seconds": 390,
+ "model": "ACE-Step 1.5 turbo (MIT)",
+ "credit": "Music generated with ACE-Step 1.5 (MIT License)"
+}

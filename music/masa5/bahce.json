@@ -1,0 +1,13 @@
+{
+ "id": "bahce",
+ "title": "bahce",
+ "caption": "quiet summer night garden, slightly creepy and playful, soft music box and pizzicato strings, gentle upright bass, whimsical haunted mansion party, instrumental, no vocals, no drums, seamless loop",
+ "duration": 100,
+ "bpm": 76,
+ "keyscale": "E minor",
+ "seed": 4102,
+ "steps": 8,
+ "gen_seconds": 372,
+ "model": "ACE-Step 1.5 turbo (MIT)",
+ "credit": "Music generated with ACE-Step 1.5 (MIT License)"
+}
