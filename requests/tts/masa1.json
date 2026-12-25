@@ -1,0 +1,159 @@
+{
+ "name": "masa1",
+ "lang": "tr",
+ "voices": {
+  "ev": {
+   "ref": "piper:en_US-norman-medium",
+   "pitch": -3.5,
+   "exag": 0.55,
+   "cfg": 0.32
+  }
+ },
+ "lines": [
+  {
+   "id": "ev_hos",
+   "voice": "ev",
+   "text": "Hoş geldiniz. Oturun. Mumunuz yandığı sürece misafirimsiniz."
+  },
+  {
+   "id": "ev_kural",
+   "voice": "ev",
+   "text": "Her oyunda biri kaybeder. Kaybeden, masanın ortasındakiyle tanışır."
+  },
+  {
+   "id": "ev_sec",
+   "voice": "ev",
+   "text": "Sıradaki oyunu kaybeden seçsin."
+  },
+  {
+   "id": "ev_g_zar",
+   "voice": "ev",
+   "text": "Yalancı Zarı. Yalan söyleyin. Ama güzel söyleyin."
+  },
+  {
+   "id": "ev_g_kutu",
+   "voice": "ev",
+   "text": "Kara Kutu. İlk çeken de kaybeder, son kalan da."
+  },
+  {
+   "id": "ev_g_akil",
+   "voice": "ev",
+   "text": "Akıl Sınavı. Düşünün. Ama saat sizi beklemez."
+  },
+  {
+   "id": "ev_g_goz",
+   "voice": "ev",
+   "text": "Göz Kararı. Masaya iyi bakın. Işık gelince bir şey eksik olacak."
+  },
+  {
+   "id": "ev_g_yab",
+   "voice": "ev",
+   "text": "Yabancı. İçinizden biri aynı kelimeyi bilmiyor."
+  },
+  {
+   "id": "ev_g_tek",
+   "voice": "ev",
+   "text": "Tek Kalan. Başkasıyla aynı sayıyı seçen yanar."
+  },
+  {
+   "id": "ev_g_san",
+   "voice": "ev",
+   "text": "Sandalye Kapmaca. Müzik susunca bir sandalye eksik olacak."
+  },
+  {
+   "id": "ev_g_ara",
+   "voice": "ev",
+   "text": "Kalkın. Mumlarınızı evin içine sakladım. Benden önce bulun."
+  },
+  {
+   "id": "ev_ara2",
+   "voice": "ev",
+   "text": "Ben de arıyorum."
+  },
+  {
+   "id": "ev_kay1",
+   "voice": "ev",
+   "text": "Kaybeden belli oldu."
+  },
+  {
+   "id": "ev_kay2",
+   "voice": "ev",
+   "text": "Bir fitil seç."
+  },
+  {
+   "id": "ev_kay3",
+   "voice": "ev",
+   "text": "Elin titriyor."
+  },
+  {
+   "id": "ev_bos1",
+   "voice": "ev",
+   "text": "Boş çıktı. Bu sefer."
+  },
+  {
+   "id": "ev_bos2",
+   "voice": "ev",
+   "text": "Şans seni sevdi. Ben sevmedim."
+  },
+  {
+   "id": "ev_vur1",
+   "voice": "ev",
+   "text": "Bir mum söndü."
+  },
+  {
+   "id": "ev_vur2",
+   "voice": "ev",
+   "text": "Karanlık sana yakıştı."
+  },
+  {
+   "id": "ev_ol",
+   "voice": "ev",
+   "text": "Sandalyesi boşaldı. Ama kendisi hâlâ odada."
+  },
+  {
+   "id": "ev_mola",
+   "voice": "ev",
+   "text": "Mola. Evi gezebilirsiniz. Çekmeceler kilitli değil."
+  },
+  {
+   "id": "ev_don",
+   "voice": "ev",
+   "text": "Masaya dönün."
+  },
+  {
+   "id": "ev_son",
+   "voice": "ev",
+   "text": "Son mum sende. Ev artık senin."
+  },
+  {
+   "id": "ev_yalan",
+   "voice": "ev",
+   "text": "Yalan yakalandı."
+  },
+  {
+   "id": "ev_dogru",
+   "voice": "ev",
+   "text": "Doğru söylüyordu."
+  },
+  {
+   "id": "ev_acele",
+   "voice": "ev",
+   "text": "Vakit doluyor."
+  },
+  {
+   "id": "ev_arka",
+   "voice": "ev",
+   "text": "Arkana bakma."
+  },
+  {
+   "id": "ev_yakin",
+   "voice": "ev",
+   "text": "Seni duyuyorum."
+  },
+  {
+   "id": "ev_geri",
+   "voice": "ev",
+   "text": "Bir gölge geri döndü."
+  }
+ ]
+}
