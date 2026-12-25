@@ -1,0 +1,205 @@
+[
+ {
+  "id": "ev_hos",
+  "voice": "ev",
+  "ok": true,
+  "sec": 42.7,
+  "dur": 5.64
+ },
+ {
+  "id": "ev_kural",
+  "voice": "ev",
+  "ok": true,
+  "sec": 29.5,
+  "dur": 5.0
+ },
+ {
+  "id": "ev_sec",
+  "voice": "ev",
+  "ok": true,
+  "sec": 21.8,
+  "dur": 3.28
+ },
+ {
+  "id": "ev_g_zar",
+  "voice": "ev",
+  "ok": true,
+  "sec": 31.7,
+  "dur": 5.8
+ },
+ {
+  "id": "ev_g_kutu",
+  "voice": "ev",
+  "ok": true,
+  "sec": 38.0,
+  "dur": 7.4
+ },
+ {
+  "id": "ev_g_akil",
+  "voice": "ev",
+  "ok": true,
+  "sec": 23.0,
+  "dur": 3.6
+ },
+ {
+  "id": "ev_g_goz",
+  "voice": "ev",
+  "ok": true,
+  "sec": 27.9,
+  "dur": 4.8
+ },
+ {
+  "id": "ev_g_yab",
+  "voice": "ev",
+  "ok": true,
+  "sec": 21.1,
+  "dur": 3.04
+ },
+ {
+  "id": "ev_g_tek",
+  "voice": "ev",
+  "ok": true,
+  "sec": 30.0,
+  "dur": 5.32
+ },
+ {
+  "id": "ev_g_san",
+  "voice": "ev",
+  "ok": true,
+  "sec": 29.2,
+  "dur": 5.12
+ },
+ {
+  "id": "ev_g_ara",
+  "voice": "ev",
+  "ok": true,
+  "sec": 38.3,
+  "dur": 7.36
+ },
+ {
+  "id": "ev_ara2",
+  "voice": "ev",
+  "ok": true,
+  "sec": 28.1,
+  "dur": 4.84
+ },
+ {
+  "id": "ev_kay1",
+  "voice": "ev",
+  "ok": true,
+  "sec": 21.3,
+  "dur": 3.28
+ },
+ {
+  "id": "ev_kay2",
+  "voice": "ev",
+  "ok": true,
+  "sec": 32.1,
+  "dur": 6.0
+ },
+ {
+  "id": "ev_kay3",
+  "voice": "ev",
+  "ok": true,
+  "sec": 24.7,
+  "dur": 4.08
+ },
+ {
+  "id": "ev_bos1",
+  "voice": "ev",
+  "ok": true,
+  "sec": 21.0,
+  "dur": 3.12
+ },
+ {
+  "id": "ev_bos2",
+  "voice": "ev",
+  "ok": true,
+  "sec": 21.1,
+  "dur": 3.12
+ },
+ {
+  "id": "ev_vur1",
+  "voice": "ev",
+  "ok": true,
+  "sec": 23.3,
+  "dur": 3.68
+ },
+ {
+  "id": "ev_vur2",
+  "voice": "ev",
+  "ok": true,
+  "sec": 24.9,
+  "dur": 3.96
+ },
+ {
+  "id": "ev_ol",
+  "voice": "ev",
+  "ok": true,
+  "sec": 37.7,
+  "dur": 7.32
+ },
+ {
+  "id": "ev_mola",
+  "voice": "ev",
+  "ok": true,
+  "sec": 31.7,
+  "dur": 5.8
+ },
+ {
+  "id": "ev_don",
+  "voice": "ev",
+  "ok": true,
+  "sec": 15.4,
+  "dur": 1.64
+ },
+ {
+  "id": "ev_son",
+  "voice": "ev",
+  "ok": true,
+  "sec": 21.7,
+  "dur": 3.32
+ },
+ {
+  "id": "ev_yalan",
+  "voice": "ev",
+  "ok": true,
+  "sec": 18.4,
+  "dur": 2.52
+ },
+ {
+  "id": "ev_dogru",
+  "voice": "ev",
+  "ok": true,
+  "sec": 24.7,
+  "dur": 4.16
+ },
+ {
+  "id": "ev_acele",
+  "voice": "ev",
+  "ok": true,
+  "sec": 20.9,
+  "dur": 3.2
+ },
+ {
+  "id": "ev_arka",
+  "voice": "ev",
+  "ok": true,
+  "sec": 25.2,
+  "dur": 4.2
+ },
+ {
+  "id": "ev_yakin",
+  "voice": "ev",
+  "ok": true,
+  "sec": 26.2,
+  "dur": 4.56
+ },
+ {
+  "id": "ev_geri",
+  "voice": "ev",
+  "ok": true,
+  "sec": 23.7,
+  "dur": 3.72
+ }
+]
