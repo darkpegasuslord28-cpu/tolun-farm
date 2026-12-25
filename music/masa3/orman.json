@@ -1,0 +1,13 @@
+{
+ "id": "orman",
+ "title": "orman",
+ "caption": "night forest horror ambient, very quiet, low wind drone, distant wooden creaks, sparse eerie flute, dark folk tension, instrumental, no vocals, no drums, seamless loop",
+ "duration": 110,
+ "bpm": 50,
+ "keyscale": "E minor",
+ "seed": 3103,
+ "steps": 8,
+ "gen_seconds": 449,
+ "model": "ACE-Step 1.5 turbo (MIT)",
+ "credit": "Music generated with ACE-Step 1.5 (MIT License)"
+}

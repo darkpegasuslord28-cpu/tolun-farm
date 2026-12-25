@@ -1,0 +1,13 @@
+{
+ "id": "hastane",
+ "title": "hastane",
+ "caption": "abandoned hospital horror ambient, very quiet, electrical hum, cold synth pads, slow detuned music box fragments far away, instrumental, no vocals, no drums, seamless loop",
+ "duration": 110,
+ "bpm": 52,
+ "keyscale": "A minor",
+ "seed": 3104,
+ "steps": 8,
+ "gen_seconds": 448,
+ "model": "ACE-Step 1.5 turbo (MIT)",
+ "credit": "Music generated with ACE-Step 1.5 (MIT License)"
+}

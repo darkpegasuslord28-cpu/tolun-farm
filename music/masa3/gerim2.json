@@ -1,0 +1,13 @@
+{
+ "id": "gerim2",
+ "title": "gerim2",
+ "caption": "dark suspense ambient, very quiet, reversed piano notes, bowed double bass, distant metallic resonance, uneasy breathing strings, horror film before the jump scare, instrumental, no vocals, no drums, seamless loop",
+ "duration": 110,
+ "bpm": 54,
+ "keyscale": "D minor",
+ "seed": 3102,
+ "steps": 8,
+ "gen_seconds": 446,
+ "model": "ACE-Step 1.5 turbo (MIT)",
+ "credit": "Music generated with ACE-Step 1.5 (MIT License)"
+}

@@ -1,0 +1,13 @@
+{
+ "id": "mahzen",
+ "title": "mahzen",
+ "caption": "catacomb horror ambient, very quiet, low male choir drone without words, stone cave resonance, slow deep bell, ritual dread, instrumental, no vocals, no drums, seamless loop",
+ "duration": 110,
+ "bpm": 48,
+ "keyscale": "C minor",
+ "seed": 3105,
+ "steps": 8,
+ "gen_seconds": 448,
+ "model": "ACE-Step 1.5 turbo (MIT)",
+ "credit": "Music generated with ACE-Step 1.5 (MIT License)"
+}

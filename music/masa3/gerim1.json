@@ -1,0 +1,13 @@
+{
+ "id": "gerim1",
+ "title": "gerim1",
+ "caption": "psychological thriller underscore, quiet and sparse, slow low cello pulse, ticking clock rhythm, dissonant high violin harmonics, deep sub drone, growing dread, poker game tension, instrumental, no vocals, no drums, seamless loop",
+ "duration": 110,
+ "bpm": 60,
+ "keyscale": "C minor",
+ "seed": 3101,
+ "steps": 8,
+ "gen_seconds": 444,
+ "model": "ACE-Step 1.5 turbo (MIT)",
+ "credit": "Music generated with ACE-Step 1.5 (MIT License)"
+}
