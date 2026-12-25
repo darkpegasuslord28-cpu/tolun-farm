@@ -1,0 +1,156 @@
+[
+ {
+  "id": "ev_g_ruh_v0",
+  "voice": "ev",
+  "ok": true,
+  "sec": 42.5,
+  "dur": 4.28
+ },
+ {
+  "id": "ev_g_ruh_v1",
+  "voice": "ev",
+  "ok": true,
+  "sec": 25.6,
+  "dur": 2.6
+ },
+ {
+  "id": "s_balon_v0",
+  "voice": "ev",
+  "ok": true,
+  "sec": 29.8,
+  "dur": 3.36
+ },
+ {
+  "id": "s_balon_v1",
+  "voice": "ev",
+  "ok": true,
+  "sec": 28.9,
+  "dur": 3.28
+ },
+ {
+  "id": "s_tavan_v0",
+  "voice": "ev",
+  "ok": true,
+  "sec": 26.6,
+  "dur": 2.88
+ },
+ {
+  "id": "s_tavan_v1",
+  "voice": "ev",
+  "ok": true,
+  "sec": 33.9,
+  "dur": 3.92
+ },
+ {
+  "id": "s_zeybek_v0",
+  "voice": "ev",
+  "ok": true,
+  "sec": 41.9,
+  "dur": 5.24
+ },
+ {
+  "id": "s_zeybek_v1",
+  "voice": "ev",
+  "ok": true,
+  "sec": 42.6,
+  "dur": 5.32
+ },
+ {
+  "id": "s_hapsu_v0",
+  "voice": "ev",
+  "ok": true,
+  "sec": 33.8,
+  "dur": 3.88
+ },
+ {
+  "id": "s_hapsu_v1",
+  "voice": "ev",
+  "ok": true,
+  "sec": 33.2,
+  "dur": 3.88
+ },
+ {
+  "id": "s_amud_v0",
+  "voice": "ev",
+  "ok": true,
+  "sec": 33.1,
+  "dur": 3.56
+ },
+ {
+  "id": "s_amud_v1",
+  "voice": "ev",
+  "ok": true,
+  "sec": 30.8,
+  "dur": 3.4
+ },
+ {
+  "id": "s_sinir2_v0",
+  "voice": "ev",
+  "ok": true,
+  "sec": 43.8,
+  "dur": 5.72
+ },
+ {
+  "id": "s_sinir2_v1",
+  "voice": "ev",
+  "ok": true,
+  "sec": 32.4,
+  "dur": 3.76
+ },
+ {
+  "id": "s_asansor_v0",
+  "voice": "ev",
+  "ok": true,
+  "sec": 36.9,
+  "dur": 4.6
+ },
+ {
+  "id": "s_asansor_v1",
+  "voice": "ev",
+  "ok": true,
+  "sec": 29.7,
+  "dur": 3.24
+ },
+ {
+  "id": "s_ordek_v0",
+  "voice": "ev",
+  "ok": true,
+  "sec": 38.3,
+  "dur": 4.8
+ },
+ {
+  "id": "s_ordek_v1",
+  "voice": "ev",
+  "ok": true,
+  "sec": 47.1,
+  "dur": 6.16
+ },
+ {
+  "id": "s_x1_v0",
+  "voice": "ev",
+  "ok": true,
+  "sec": 29.0,
+  "dur": 3.08
+ },
+ {
+  "id": "s_x1_v1",
+  "voice": "ev",
+  "ok": true,
+  "sec": 37.2,
+  "dur": 4.8
+ },
+ {
+  "id": "s_x5_v0",
+  "voice": "ev",
+  "ok": true,
+  "sec": 37.3,
+  "dur": 4.76
+ },
+ {
+  "id": "s_x5_v1",
+  "voice": "ev",
+  "ok": true,
+  "sec": 48.7,
+  "dur": 6.8
+ }
+]
