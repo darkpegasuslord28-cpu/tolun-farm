@@ -1,0 +1,15 @@
+{
+ "id": "bayram_b42",
+ "title": "Bayram Sabahı",
+ "caption": "warm cinematic Turkish ballad, contrasting voices, gentle male tenor answered by crystal high soprano and three-part female harmony, piano, oud, celesta, swelling strings, morning light, nostalgic, clear diction",
+ "bpm": 76,
+ "keyscale": "G major",
+ "lyrics": "[Chorus - male vocal, warm gentle tenor, sung immediately]\nBaş ucumda yeni ayakkabı, kalbim pır pır\nkolonya kokar kapılar, şeker tabağı dolu\n\n[Chorus - female vocal, crystal high soprano, then three women harmony]\nÖperim nenemin elini, alnıma koyarım\nbir bayram sabahı daha, çocuk olsam yine\n\n[Outro - women harmony humming]",
+ "duration": 52,
+ "steps": 14,
+ "lang": "tr",
+ "seed": 42,
+ "gen_seconds": 197,
+ "model": "ACE-Step 1.5 turbo (MIT)",
+ "credit": "Music generated with ACE-Step 1.5 (MIT License)"
+}
