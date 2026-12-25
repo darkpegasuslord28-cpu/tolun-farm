@@ -1,0 +1,30 @@
+{
+ "name": "masa6-halay",
+ "lang": "tr",
+ "tracks": [
+  {
+   "id": "halaya",
+   "title": "Hayalet Halayı",
+   "bpm": 140,
+   "keyscale": "G minor",
+   "caption": "fast Turkish halay, davul zurna, stomping rhythm, group chant, energetic male lead singer, festive and silly, natural human vocal performance, clear Turkish pronunciation",
+   "lyrics": "[Intro]\nLele lele\n\n[Verse 1]\nMendil bende, baş bende\nayak yok ki bacak nerde\nhayaletler dizildi yan yana\ngirin araya, tutun elime\n\n[Chorus]\nHalay halay hayalet halay\nbir adım ileri iki yana kay\nhalay halay hayalet halay\ndüşen kalkmasın, üstünden say\n\n[Verse 2]\nTavan sallandı, lamba düştü\nkomşu geldi o da düştü\nkediyi aldık halay başına\nbizden iyi oynadı üstelik\n\n[Chorus]\nHalay halay hayalet halay\nbir adım ileri iki yana kay\nhalay halay hayalet halay\ndüşen kalkmasın, üstünden say\n\n[Outro]\nLele lele",
+   "duration": 78,
+   "steps": 24,
+   "lang": "tr",
+   "seed": 5240
+  },
+  {
+   "id": "halayb",
+   "title": "Hayalet Halayı",
+   "bpm": 140,
+   "keyscale": "G minor",
+   "caption": "fast Turkish halay, davul zurna, stomping rhythm, group chant, energetic male lead singer, festive and silly, natural human vocal performance, clear Turkish pronunciation",
+   "lyrics": "[Intro]\nLele lele\n\n[Verse 1]\nMendil bende, baş bende\nayak yok ki bacak nerde\nhayaletler dizildi yan yana\ngirin araya, tutun elime\n\n[Chorus]\nHalay halay hayalet halay\nbir adım ileri iki yana kay\nhalay halay hayalet halay\ndüşen kalkmasın, üstünden say\n\n[Verse 2]\nTavan sallandı, lamba düştü\nkomşu geldi o da düştü\nkediyi aldık halay başına\nbizden iyi oynadı üstelik\n\n[Chorus]\nHalay halay hayalet halay\nbir adım ileri iki yana kay\nhalay halay hayalet halay\ndüşen kalkmasın, üstünden say\n\n[Outro]\nLele lele",
+   "duration": 78,
+   "steps": 24,
+   "lang": "tr",
+   "seed": 5241
+  }
+ ]
+}

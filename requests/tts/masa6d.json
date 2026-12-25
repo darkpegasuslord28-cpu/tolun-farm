@@ -1,0 +1,254 @@
+{
+ "name": "masa6d",
+ "lang": "tr",
+ "voices": {
+  "ev": {
+   "ref": "piper:en_US-norman-medium",
+   "pitch": -3.5,
+   "exag": 0.68,
+   "cfg": 0.42
+  }
+ },
+ "lines": [
+  {
+   "id": "s_durt4_v0",
+   "voice": "ev",
+   "text": "Ben değildim. Hayalet dürttü. Ha, o da benim.",
+   "seed": 31
+  },
+  {
+   "id": "s_durt4_v1",
+   "voice": "ev",
+   "text": "Ben değildim. Hayalet dürttü. Ha, o da benim.",
+   "seed": 88
+  },
+  {
+   "id": "s_otur3_v0",
+   "voice": "ev",
+   "text": "Rahat bir masaymış. Boşuna mı ayakta duruyorum yıllardır?",
+   "seed": 31
+  },
+  {
+   "id": "s_otur3_v1",
+   "voice": "ev",
+   "text": "Rahat bir masaymış. Boşuna mı ayakta duruyorum yıllardır?",
+   "seed": 88
+  },
+  {
+   "id": "s_dans1_v0",
+   "voice": "ev",
+   "text": "Durun! Oyunu durduruyorum. Dans zamanı!",
+   "seed": 31
+  },
+  {
+   "id": "s_dans1_v1",
+   "voice": "ev",
+   "text": "Durun! Oyunu durduruyorum. Dans zamanı!",
+   "seed": 88
+  },
+  {
+   "id": "s_dans5_v0",
+   "voice": "ev",
+   "text": "Yeter bu kadar. Rezil olduk ama güzel olduk.",
+   "seed": 31
+  },
+  {
+   "id": "s_dans5_v1",
+   "voice": "ev",
+   "text": "Yeter bu kadar. Rezil olduk ama güzel olduk.",
+   "seed": 88
+  },
+  {
+   "id": "s_muzik4_v0",
+   "voice": "ev",
+   "text": "Şarkının sözlerini ben yazdım. Belli oluyor zaten.",
+   "seed": 31
+  },
+  {
+   "id": "s_muzik4_v1",
+   "voice": "ev",
+   "text": "Şarkının sözlerini ben yazdım. Belli oluyor zaten.",
+   "seed": 88
+  },
+  {
+   "id": "s_tv4_v0",
+   "voice": "ev",
+   "text": "Hava durumu: Masanın üstü bulutlu, kafanızın içi güneşli ve boş.",
+   "seed": 31
+  },
+  {
+   "id": "s_tv4_v1",
+   "voice": "ev",
+   "text": "Hava durumu: Masanın üstü bulutlu, kafanızın içi güneşli ve boş.",
+   "seed": 88
+  },
+  {
+   "id": "s_tv8_v0",
+   "voice": "ev",
+   "text": "Kayıp ilanı: Bir adet strateji aranıyor. En son bu masada görülmedi.",
+   "seed": 31
+  },
+  {
+   "id": "s_tv8_v1",
+   "voice": "ev",
+   "text": "Kayıp ilanı: Bir adet strateji aranıyor. En son bu masada görülmedi.",
+   "seed": 88
+  },
+  {
+   "id": "s_yavas2_v0",
+   "voice": "ev",
+   "text": "Beklerken bir kez daha öldüm.",
+   "seed": 31
+  },
+  {
+   "id": "s_yavas2_v1",
+   "voice": "ev",
+   "text": "Beklerken bir kez daha öldüm.",
+   "seed": 88
+  },
+  {
+   "id": "s_kotu2_v0",
+   "voice": "ev",
+   "text": "Bravo! Tarihe geçtin. Yanlış tarafından.",
+   "seed": 31
+  },
+  {
+   "id": "s_kotu2_v1",
+   "voice": "ev",
+   "text": "Bravo! Tarihe geçtin. Yanlış tarafından.",
+   "seed": 88
+  },
+  {
+   "id": "s_kotu6_v0",
+   "voice": "ev",
+   "text": "Ben ölüyüm, senin bahanen ne?",
+   "seed": 31
+  },
+  {
+   "id": "s_kotu6_v1",
+   "voice": "ev",
+   "text": "Ben ölüyüm, senin bahanen ne?",
+   "seed": 88
+  },
+  {
+   "id": "s_seri1_v0",
+   "voice": "ev",
+   "text": "Üst üste kaybediyorsun. Sana bir kupa alalım, teselli kupası.",
+   "seed": 31
+  },
+  {
+   "id": "s_seri1_v1",
+   "voice": "ev",
+   "text": "Üst üste kaybediyorsun. Sana bir kupa alalım, teselli kupası.",
+   "seed": 88
+  },
+  {
+   "id": "s_bagir_v0",
+   "voice": "ev",
+   "text": "Bağırmayın! Üst katta ölüler uyuyor.",
+   "seed": 31
+  },
+  {
+   "id": "s_bagir_v1",
+   "voice": "ev",
+   "text": "Bağırmayın! Üst katta ölüler uyuyor.",
+   "seed": 88
+  },
+  {
+   "id": "s_laf4_v0",
+   "voice": "ev",
+   "text": "Dedem de buradaydı. Şu lamba işte.",
+   "seed": 31
+  },
+  {
+   "id": "s_laf4_v1",
+   "voice": "ev",
+   "text": "Dedem de buradaydı. Şu lamba işte.",
+   "seed": 88
+  },
+  {
+   "id": "s_laf8_v0",
+   "voice": "ev",
+   "text": "Kim bastı o düğmeye? Hiçbir şey olmadı ama kim bastı?",
+   "seed": 31
+  },
+  {
+   "id": "s_laf8_v1",
+   "voice": "ev",
+   "text": "Kim bastı o düğmeye? Hiçbir şey olmadı ama kim bastı?",
+   "seed": 88
+  },
+  {
+   "id": "s_laf12_v0",
+   "voice": "ev",
+   "text": "Tavuk mu yumurtadan çıkar? Benden sor, ikisi de öldü.",
+   "seed": 31
+  },
+  {
+   "id": "s_laf12_v1",
+   "voice": "ev",
+   "text": "Tavuk mu yumurtadan çıkar? Benden sor, ikisi de öldü.",
+   "seed": 88
+  },
+  {
+   "id": "s_foto2_v0",
+   "voice": "ev",
+   "text": "Fotoğrafa baktım. Sildim.",
+   "seed": 31
+  },
+  {
+   "id": "s_foto2_v1",
+   "voice": "ev",
+   "text": "Fotoğrafa baktım. Sildim.",
+   "seed": 88
+  },
+  {
+   "id": "s_kuc_v0",
+   "voice": "ev",
+   "text": "Hepinizi küçülttüm. Çok tatlısınız, cebime koyacağım.",
+   "seed": 31
+  },
+  {
+   "id": "s_kuc_v1",
+   "voice": "ev",
+   "text": "Hepinizi küçülttüm. Çok tatlısınız, cebime koyacağım.",
+   "seed": 88
+  },
+  {
+   "id": "s_kaz_v0",
+   "voice": "ev",
+   "text": "Bir sayı tuttum. Bilemediniz. Zaten sormadım.",
+   "seed": 31
+  },
+  {
+   "id": "s_kaz_v1",
+   "voice": "ev",
+   "text": "Bir sayı tuttum. Bilemediniz. Zaten sormadım.",
+   "seed": 88
+  },
+  {
+   "id": "s_gemi_v0",
+   "voice": "ev",
+   "text": "Kaptan benim. Rota yok, fren de yok.",
+   "seed": 31
+  },
+  {
+   "id": "s_gemi_v1",
+   "voice": "ev",
+   "text": "Kaptan benim. Rota yok, fren de yok.",
+   "seed": 88
+  },
+  {
+   "id": "s_opucuk_v0",
+   "voice": "ev",
+   "text": "Hepinize birer öpücük. Buz gibi.",
+   "seed": 31
+  },
+  {
+   "id": "s_opucuk_v1",
+   "voice": "ev",
+   "text": "Hepinize birer öpücük. Buz gibi.",
+   "seed": 88
+  }
+ ]
+}

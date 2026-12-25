@@ -1,0 +1,254 @@
+{
+ "name": "masa6c",
+ "lang": "tr",
+ "voices": {
+  "ev": {
+   "ref": "piper:en_US-norman-medium",
+   "pitch": -3.5,
+   "exag": 0.68,
+   "cfg": 0.42
+  }
+ },
+ "lines": [
+  {
+   "id": "s_durt3_v0",
+   "voice": "ev",
+   "text": "Öyle dalmışsın ki dayanamadım.",
+   "seed": 31
+  },
+  {
+   "id": "s_durt3_v1",
+   "voice": "ev",
+   "text": "Öyle dalmışsın ki dayanamadım.",
+   "seed": 88
+  },
+  {
+   "id": "s_otur2_v0",
+   "voice": "ev",
+   "text": "Masaya çıktım. Artık manzara benim.",
+   "seed": 31
+  },
+  {
+   "id": "s_otur2_v1",
+   "voice": "ev",
+   "text": "Masaya çıktım. Artık manzara benim.",
+   "seed": 88
+  },
+  {
+   "id": "s_dogum_v0",
+   "voice": "ev",
+   "text": "Bugün benim ölüm günüm. Alkış yok mu?",
+   "seed": 31
+  },
+  {
+   "id": "s_dogum_v1",
+   "voice": "ev",
+   "text": "Bugün benim ölüm günüm. Alkış yok mu?",
+   "seed": 88
+  },
+  {
+   "id": "s_dans4_v0",
+   "voice": "ev",
+   "text": "Kemiklerim çatırdıyor ama ritim tutuyor.",
+   "seed": 31
+  },
+  {
+   "id": "s_dans4_v1",
+   "voice": "ev",
+   "text": "Kemiklerim çatırdıyor ama ritim tutuyor.",
+   "seed": 88
+  },
+  {
+   "id": "s_muzik3_v0",
+   "voice": "ev",
+   "text": "Sesi açmıyorum, komşular ölü.",
+   "seed": 31
+  },
+  {
+   "id": "s_muzik3_v1",
+   "voice": "ev",
+   "text": "Sesi açmıyorum, komşular ölü.",
+   "seed": 88
+  },
+  {
+   "id": "s_tv3_v0",
+   "voice": "ev",
+   "text": "Son dakika! Bu masada zekâ bulunamadı.",
+   "seed": 31
+  },
+  {
+   "id": "s_tv3_v1",
+   "voice": "ev",
+   "text": "Son dakika! Bu masada zekâ bulunamadı.",
+   "seed": 88
+  },
+  {
+   "id": "s_tv7_v0",
+   "voice": "ev",
+   "text": "Spor haberleri: Bu maçı kimse kazanmadı. Tebrikler.",
+   "seed": 31
+  },
+  {
+   "id": "s_tv7_v1",
+   "voice": "ev",
+   "text": "Spor haberleri: Bu maçı kimse kazanmadı. Tebrikler.",
+   "seed": 88
+  },
+  {
+   "id": "s_yavas1_v0",
+   "voice": "ev",
+   "text": "Bu kadar düşündün, sonuç yine kötü olacak.",
+   "seed": 31
+  },
+  {
+   "id": "s_yavas1_v1",
+   "voice": "ev",
+   "text": "Bu kadar düşündün, sonuç yine kötü olacak.",
+   "seed": 88
+  },
+  {
+   "id": "s_kotu1_v0",
+   "voice": "ev",
+   "text": "Bunu görmemiş gibi yapacağım. Hayır, yapmayacağım.",
+   "seed": 31
+  },
+  {
+   "id": "s_kotu1_v1",
+   "voice": "ev",
+   "text": "Bunu görmemiş gibi yapacağım. Hayır, yapmayacağım.",
+   "seed": 88
+  },
+  {
+   "id": "s_kotu5_v0",
+   "voice": "ev",
+   "text": "Anlat bakalım, bunu yaparken ne düşünüyordun? Hiçbir şey, değil mi?",
+   "seed": 31
+  },
+  {
+   "id": "s_kotu5_v1",
+   "voice": "ev",
+   "text": "Anlat bakalım, bunu yaparken ne düşünüyordun? Hiçbir şey, değil mi?",
+   "seed": 88
+  },
+  {
+   "id": "s_iyi3_v0",
+   "voice": "ev",
+   "text": "Aferin. Şimdi tesadüfen bir daha yap.",
+   "seed": 31
+  },
+  {
+   "id": "s_iyi3_v1",
+   "voice": "ev",
+   "text": "Aferin. Şimdi tesadüfen bir daha yap.",
+   "seed": 88
+  },
+  {
+   "id": "s_sus2_v0",
+   "voice": "ev",
+   "text": "Bu sessizlik beni korkutuyor. Hayaleti korkutmayın.",
+   "seed": 31
+  },
+  {
+   "id": "s_sus2_v1",
+   "voice": "ev",
+   "text": "Bu sessizlik beni korkutuyor. Hayaleti korkutmayın.",
+   "seed": 88
+  },
+  {
+   "id": "s_laf3_v0",
+   "voice": "ev",
+   "text": "Bu evin kirası çok ucuzdu. Sebebi benim.",
+   "seed": 31
+  },
+  {
+   "id": "s_laf3_v1",
+   "voice": "ev",
+   "text": "Bu evin kirası çok ucuzdu. Sebebi benim.",
+   "seed": 88
+  },
+  {
+   "id": "s_laf7_v0",
+   "voice": "ev",
+   "text": "Bir fıkra anlatacağım. Hayatınız. Bitti.",
+   "seed": 31
+  },
+  {
+   "id": "s_laf7_v1",
+   "voice": "ev",
+   "text": "Bir fıkra anlatacağım. Hayatınız. Bitti.",
+   "seed": 88
+  },
+  {
+   "id": "s_laf11_v0",
+   "voice": "ev",
+   "text": "Kapıyı kilitledim. Şaka. Kapı yok.",
+   "seed": 31
+  },
+  {
+   "id": "s_laf11_v1",
+   "voice": "ev",
+   "text": "Kapıyı kilitledim. Şaka. Kapı yok.",
+   "seed": 88
+  },
+  {
+   "id": "s_foto_v0",
+   "voice": "ev",
+   "text": "Gülümseyin, fotoğraf çekiyorum!",
+   "seed": 31
+  },
+  {
+   "id": "s_foto_v1",
+   "voice": "ev",
+   "text": "Gülümseyin, fotoğraf çekiyorum!",
+   "seed": 88
+  },
+  {
+   "id": "s_ters_v0",
+   "voice": "ev",
+   "text": "Dünyayı ters çevirdim. Fatura size gelecek.",
+   "seed": 31
+  },
+  {
+   "id": "s_ters_v1",
+   "voice": "ev",
+   "text": "Dünyayı ters çevirdim. Fatura size gelecek.",
+   "seed": 88
+  },
+  {
+   "id": "s_yer_v0",
+   "voice": "ev",
+   "text": "Yer değiştirin! Hayır, vazgeçtim, oturun.",
+   "seed": 31
+  },
+  {
+   "id": "s_yer_v1",
+   "voice": "ev",
+   "text": "Yer değiştirin! Hayır, vazgeçtim, oturun.",
+   "seed": 88
+  },
+  {
+   "id": "s_arama_v0",
+   "voice": "ev",
+   "text": "Pizza söyledim. Adres olarak burayı verdim, adam geldi, gördü, kaçtı.",
+   "seed": 31
+  },
+  {
+   "id": "s_arama_v1",
+   "voice": "ev",
+   "text": "Pizza söyledim. Adres olarak burayı verdim, adam geldi, gördü, kaçtı.",
+   "seed": 88
+  },
+  {
+   "id": "s_gel_v0",
+   "voice": "ev",
+   "text": "Merak etmeyin, buradayım. Hep buradayım. Kaçamazsınız.",
+   "seed": 31
+  },
+  {
+   "id": "s_gel_v1",
+   "voice": "ev",
+   "text": "Merak etmeyin, buradayım. Hep buradayım. Kaçamazsınız.",
+   "seed": 88
+  }
+ ]
+}

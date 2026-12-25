@@ -1,0 +1,266 @@
+{
+ "name": "masa6a",
+ "lang": "tr",
+ "voices": {
+  "ev": {
+   "ref": "piper:en_US-norman-medium",
+   "pitch": -3.5,
+   "exag": 0.68,
+   "cfg": 0.42
+  }
+ },
+ "lines": [
+  {
+   "id": "s_durt1_v0",
+   "voice": "ev",
+   "text": "Dürt!",
+   "seed": 31
+  },
+  {
+   "id": "s_durt1_v1",
+   "voice": "ev",
+   "text": "Dürt!",
+   "seed": 88
+  },
+  {
+   "id": "s_durt5_v0",
+   "voice": "ev",
+   "text": "Uyuma, vergini oyunla ödüyorsun.",
+   "seed": 31
+  },
+  {
+   "id": "s_durt5_v1",
+   "voice": "ev",
+   "text": "Uyuma, vergini oyunla ödüyorsun.",
+   "seed": 88
+  },
+  {
+   "id": "s_kalk_v0",
+   "voice": "ev",
+   "text": "Tamam, kalktım. Poponun izi kaldı ama.",
+   "seed": 31
+  },
+  {
+   "id": "s_kalk_v1",
+   "voice": "ev",
+   "text": "Tamam, kalktım. Poponun izi kaldı ama.",
+   "seed": 88
+  },
+  {
+   "id": "s_dans2_v0",
+   "voice": "ev",
+   "text": "Kalkın bakalım. Oturanın mumunu yerim.",
+   "seed": 31
+  },
+  {
+   "id": "s_dans2_v1",
+   "voice": "ev",
+   "text": "Kalkın bakalım. Oturanın mumunu yerim.",
+   "seed": 88
+  },
+  {
+   "id": "s_muzik1_v0",
+   "voice": "ev",
+   "text": "Müzik benden!",
+   "seed": 31
+  },
+  {
+   "id": "s_muzik1_v1",
+   "voice": "ev",
+   "text": "Müzik benden!",
+   "seed": 88
+  },
+  {
+   "id": "s_tv1_v0",
+   "voice": "ev",
+   "text": "Durun! Televizyonda size saçma bir şey izleteceğim.",
+   "seed": 31
+  },
+  {
+   "id": "s_tv1_v1",
+   "voice": "ev",
+   "text": "Durun! Televizyonda size saçma bir şey izleteceğim.",
+   "seed": 88
+  },
+  {
+   "id": "s_tv5_v0",
+   "voice": "ev",
+   "text": "Yemek programı: Bugün yumurta kıramıyoruz, çünkü elimiz geçiyor içinden.",
+   "seed": 31
+  },
+  {
+   "id": "s_tv5_v1",
+   "voice": "ev",
+   "text": "Yemek programı: Bugün yumurta kıramıyoruz, çünkü elimiz geçiyor içinden.",
+   "seed": 88
+  },
+  {
+   "id": "s_tv9_v0",
+   "voice": "ev",
+   "text": "Televizyon alışverişi! Az kullanılmış tabut, ilk sahibinden, içi temiz.",
+   "seed": 31
+  },
+  {
+   "id": "s_tv9_v1",
+   "voice": "ev",
+   "text": "Televizyon alışverişi! Az kullanılmış tabut, ilk sahibinden, içi temiz.",
+   "seed": 88
+  },
+  {
+   "id": "s_yavas3_v0",
+   "voice": "ev",
+   "text": "Seni beklerken sakalım uzadı. Benim sakalım yok.",
+   "seed": 31
+  },
+  {
+   "id": "s_yavas3_v1",
+   "voice": "ev",
+   "text": "Seni beklerken sakalım uzadı. Benim sakalım yok.",
+   "seed": 88
+  },
+  {
+   "id": "s_kotu3_v0",
+   "voice": "ev",
+   "text": "Bu hamleyi çerçeveletip tuvalete asacağım.",
+   "seed": 31
+  },
+  {
+   "id": "s_kotu3_v1",
+   "voice": "ev",
+   "text": "Bu hamleyi çerçeveletip tuvalete asacağım.",
+   "seed": 88
+  },
+  {
+   "id": "s_iyi1_v0",
+   "voice": "ev",
+   "text": "Dur bir dakika. İyi oynadın. Midem bulandı.",
+   "seed": 31
+  },
+  {
+   "id": "s_iyi1_v1",
+   "voice": "ev",
+   "text": "Dur bir dakika. İyi oynadın. Midem bulandı.",
+   "seed": 88
+  },
+  {
+   "id": "s_seri2_v0",
+   "voice": "ev",
+   "text": "Artık seni kaybederken görmeyi özledim, gözümü kapatıp açtım, yine kaybettin.",
+   "seed": 31
+  },
+  {
+   "id": "s_seri2_v1",
+   "voice": "ev",
+   "text": "Artık seni kaybederken görmeyi özledim, gözümü kapatıp açtım, yine kaybettin.",
+   "seed": 88
+  },
+  {
+   "id": "s_laf1_v0",
+   "voice": "ev",
+   "text": "Çay koyayım mı? Koyamam. Çay yok.",
+   "seed": 31
+  },
+  {
+   "id": "s_laf1_v1",
+   "voice": "ev",
+   "text": "Çay koyayım mı? Koyamam. Çay yok.",
+   "seed": 88
+  },
+  {
+   "id": "s_laf5_v0",
+   "voice": "ev",
+   "text": "Beni evden atamazlar, tapu bende, mezar da bende.",
+   "seed": 31
+  },
+  {
+   "id": "s_laf5_v1",
+   "voice": "ev",
+   "text": "Beni evden atamazlar, tapu bende, mezar da bende.",
+   "seed": 88
+  },
+  {
+   "id": "s_laf9_v0",
+   "voice": "ev",
+   "text": "Oyunun kurallarını ben de bilmiyorum, belli etmeyin.",
+   "seed": 31
+  },
+  {
+   "id": "s_laf9_v1",
+   "voice": "ev",
+   "text": "Oyunun kurallarını ben de bilmiyorum, belli etmeyin.",
+   "seed": 88
+  },
+  {
+   "id": "s_grev_v0",
+   "voice": "ev",
+   "text": "Greve gidiyorum. Oyunu siz yönetin. Tamam, vazgeçtim, çok kötüydünüz.",
+   "seed": 31
+  },
+  {
+   "id": "s_grev_v1",
+   "voice": "ev",
+   "text": "Greve gidiyorum. Oyunu siz yönetin. Tamam, vazgeçtim, çok kötüydünüz.",
+   "seed": 88
+  },
+  {
+   "id": "s_uyku_v0",
+   "voice": "ev",
+   "text": "Biraz kestireyim. Beş yüz yıl sonra uyandırın.",
+   "seed": 31
+  },
+  {
+   "id": "s_uyku_v1",
+   "voice": "ev",
+   "text": "Biraz kestireyim. Beş yüz yıl sonra uyandırın.",
+   "seed": 88
+  },
+  {
+   "id": "s_para_v0",
+   "voice": "ev",
+   "text": "Yerden çip buldum, dağıtıyorum. Benim param değil nasıl olsa.",
+   "seed": 31
+  },
+  {
+   "id": "s_para_v1",
+   "voice": "ev",
+   "text": "Yerden çip buldum, dağıtıyorum. Benim param değil nasıl olsa.",
+   "seed": 88
+  },
+  {
+   "id": "s_konfeti_v0",
+   "voice": "ev",
+   "text": "Kutlama! Neyi kutluyoruz bilmiyorum.",
+   "seed": 31
+  },
+  {
+   "id": "s_konfeti_v1",
+   "voice": "ev",
+   "text": "Kutlama! Neyi kutluyoruz bilmiyorum.",
+   "seed": 88
+  },
+  {
+   "id": "s_havuz_v0",
+   "voice": "ev",
+   "text": "Suya işeyen varsa elini kaldırsın. Kaldıran oldu, gördüm.",
+   "seed": 31
+  },
+  {
+   "id": "s_havuz_v1",
+   "voice": "ev",
+   "text": "Suya işeyen varsa elini kaldırsın. Kaldıran oldu, gördüm.",
+   "seed": 88
+  },
+  {
+   "id": "s_halay_v0",
+   "voice": "ev",
+   "text": "Halay başı benim! Mendil kimde?",
+   "seed": 31
+  },
+  {
+   "id": "s_halay_v1",
+   "voice": "ev",
+   "text": "Halay başı benim! Mendil kimde?",
+   "seed": 88
+  }
+ ]
+}

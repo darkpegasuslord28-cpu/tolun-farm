@@ -1,0 +1,266 @@
+{
+ "name": "masa6b",
+ "lang": "tr",
+ "voices": {
+  "ev": {
+   "ref": "piper:en_US-norman-medium",
+   "pitch": -3.5,
+   "exag": 0.68,
+   "cfg": 0.42
+  }
+ },
+ "lines": [
+  {
+   "id": "s_durt2_v0",
+   "voice": "ev",
+   "text": "Omzunda bir şey var. Benim elim.",
+   "seed": 31
+  },
+  {
+   "id": "s_durt2_v1",
+   "voice": "ev",
+   "text": "Omzunda bir şey var. Benim elim.",
+   "seed": 88
+  },
+  {
+   "id": "s_otur1_v0",
+   "voice": "ev",
+   "text": "Biraz da ben oturayım. Belim ağrıyor, iki yüz yaşındayım.",
+   "seed": 31
+  },
+  {
+   "id": "s_otur1_v1",
+   "voice": "ev",
+   "text": "Biraz da ben oturayım. Belim ağrıyor, iki yüz yaşındayım.",
+   "seed": 88
+  },
+  {
+   "id": "s_kos1_v0",
+   "voice": "ev",
+   "text": "Koşuyorum çünkü koşabiliyorum!",
+   "seed": 31
+  },
+  {
+   "id": "s_kos1_v1",
+   "voice": "ev",
+   "text": "Koşuyorum çünkü koşabiliyorum!",
+   "seed": 88
+  },
+  {
+   "id": "s_dans3_v0",
+   "voice": "ev",
+   "text": "Bu hareketi mezarda öğrendim.",
+   "seed": 31
+  },
+  {
+   "id": "s_dans3_v1",
+   "voice": "ev",
+   "text": "Bu hareketi mezarda öğrendim.",
+   "seed": 88
+  },
+  {
+   "id": "s_muzik2_v0",
+   "voice": "ev",
+   "text": "Bu şarkıyı size özel yaptırdım. Beğenmezseniz de çalacağım.",
+   "seed": 31
+  },
+  {
+   "id": "s_muzik2_v1",
+   "voice": "ev",
+   "text": "Bu şarkıyı size özel yaptırdım. Beğenmezseniz de çalacağım.",
+   "seed": 88
+  },
+  {
+   "id": "s_tv2_v0",
+   "voice": "ev",
+   "text": "Reklamlardan sonra beraberiz. Reklam da benim.",
+   "seed": 31
+  },
+  {
+   "id": "s_tv2_v1",
+   "voice": "ev",
+   "text": "Reklamlardan sonra beraberiz. Reklam da benim.",
+   "seed": 88
+  },
+  {
+   "id": "s_tv6_v0",
+   "voice": "ev",
+   "text": "Belgesel: İnsan yavrusu, telefona bakarken avlanıyor.",
+   "seed": 31
+  },
+  {
+   "id": "s_tv6_v1",
+   "voice": "ev",
+   "text": "Belgesel: İnsan yavrusu, telefona bakarken avlanıyor.",
+   "seed": 88
+  },
+  {
+   "id": "s_tv10_v0",
+   "voice": "ev",
+   "text": "Yarışma programı: Bilene bir şey yok, bilmeyene de yok.",
+   "seed": 31
+  },
+  {
+   "id": "s_tv10_v1",
+   "voice": "ev",
+   "text": "Yarışma programı: Bilene bir şey yok, bilmeyene de yok.",
+   "seed": 88
+  },
+  {
+   "id": "s_yavas4_v0",
+   "voice": "ev",
+   "text": "Acele et, mum bile sıkıldı.",
+   "seed": 31
+  },
+  {
+   "id": "s_yavas4_v1",
+   "voice": "ev",
+   "text": "Acele et, mum bile sıkıldı.",
+   "seed": 88
+  },
+  {
+   "id": "s_kotu4_v0",
+   "voice": "ev",
+   "text": "Kaybetmeyi spor hâline getirdin.",
+   "seed": 31
+  },
+  {
+   "id": "s_kotu4_v1",
+   "voice": "ev",
+   "text": "Kaybetmeyi spor hâline getirdin.",
+   "seed": 88
+  },
+  {
+   "id": "s_iyi2_v0",
+   "voice": "ev",
+   "text": "Şans. Kesinlikle şans.",
+   "seed": 31
+  },
+  {
+   "id": "s_iyi2_v1",
+   "voice": "ev",
+   "text": "Şans. Kesinlikle şans.",
+   "seed": 88
+  },
+  {
+   "id": "s_sus1_v0",
+   "voice": "ev",
+   "text": "Niye sustunuz? Mezarlık mı burası? Ha, evet.",
+   "seed": 31
+  },
+  {
+   "id": "s_sus1_v1",
+   "voice": "ev",
+   "text": "Niye sustunuz? Mezarlık mı burası? Ha, evet.",
+   "seed": 88
+  },
+  {
+   "id": "s_laf2_v0",
+   "voice": "ev",
+   "text": "Geçen hafta bir misafirim vardı. Hâlâ var. Bodrumda.",
+   "seed": 31
+  },
+  {
+   "id": "s_laf2_v1",
+   "voice": "ev",
+   "text": "Geçen hafta bir misafirim vardı. Hâlâ var. Bodrumda.",
+   "seed": 88
+  },
+  {
+   "id": "s_laf6_v0",
+   "voice": "ev",
+   "text": "Hanginiz terlikle geldi? Söyleyin, küsmem.",
+   "seed": 31
+  },
+  {
+   "id": "s_laf6_v1",
+   "voice": "ev",
+   "text": "Hanginiz terlikle geldi? Söyleyin, küsmem.",
+   "seed": 88
+  },
+  {
+   "id": "s_laf10_v0",
+   "voice": "ev",
+   "text": "Şimdi hepiniz aynı anda bana bakın. Tamam, yeter, utandım.",
+   "seed": 31
+  },
+  {
+   "id": "s_laf10_v1",
+   "voice": "ev",
+   "text": "Şimdi hepiniz aynı anda bana bakın. Tamam, yeter, utandım.",
+   "seed": 88
+  },
+  {
+   "id": "s_deprem_v0",
+   "voice": "ev",
+   "text": "Deprem oluyor! Şaka, göbeğim guruldadı.",
+   "seed": 31
+  },
+  {
+   "id": "s_deprem_v1",
+   "voice": "ev",
+   "text": "Deprem oluyor! Şaka, göbeğim guruldadı.",
+   "seed": 88
+  },
+  {
+   "id": "s_uyandi_v0",
+   "voice": "ev",
+   "text": "Kim kazandı? Kimse mi? Tahmin etmiştim.",
+   "seed": 31
+  },
+  {
+   "id": "s_uyandi_v1",
+   "voice": "ev",
+   "text": "Kim kazandı? Kimse mi? Tahmin etmiştim.",
+   "seed": 88
+  },
+  {
+   "id": "s_vergi_v0",
+   "voice": "ev",
+   "text": "Vergi zamanı! Herkesten bir çip aldım. Teşekkür ederim.",
+   "seed": 31
+  },
+  {
+   "id": "s_vergi_v1",
+   "voice": "ev",
+   "text": "Vergi zamanı! Herkesten bir çip aldım. Teşekkür ederim.",
+   "seed": 88
+  },
+  {
+   "id": "s_isik_v0",
+   "voice": "ev",
+   "text": "Elektrik faturasını ödememişim.",
+   "seed": 31
+  },
+  {
+   "id": "s_isik_v1",
+   "voice": "ev",
+   "text": "Elektrik faturasını ödememişim.",
+   "seed": 88
+  },
+  {
+   "id": "s_balik_v0",
+   "voice": "ev",
+   "text": "Balıklar sana gülüyor. Balıkça biliyorum.",
+   "seed": 31
+  },
+  {
+   "id": "s_balik_v1",
+   "voice": "ev",
+   "text": "Balıklar sana gülüyor. Balıkça biliyorum.",
+   "seed": 88
+  },
+  {
+   "id": "s_osur_v0",
+   "voice": "ev",
+   "text": "Bu sefer benden. Özür dilemiyorum.",
+   "seed": 31
+  },
+  {
+   "id": "s_osur_v1",
+   "voice": "ev",
+   "text": "Bu sefer benden. Özür dilemiyorum.",
+   "seed": 88
+  }
+ ]
+}
