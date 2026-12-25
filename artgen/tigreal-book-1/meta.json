@@ -1,0 +1,43 @@
+{
+ "name": "tigreal-book-1",
+ "model": "Lykon/dreamshaper-8",
+ "license": "CreativeML OpenRAIL-M (model); outputs ours",
+ "shots": [
+  {
+   "id": "prologue_v0",
+   "prompt": "a vast fortified white-stone city on a cliff at dusk, beyond it a dark southern wasteland of jagged rocks where a red glowing chasm splits the earth, tiny banners, wide establishing view, mist, storybook illustration, ink and watercolor, muted earthy palette with deep blues and warm ochre, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, atmospheric depth, soft volumetric light, detailed",
+   "seed": 5000,
+   "sec": 279.3
+  },
+  {
+   "id": "prologue_v1",
+   "prompt": "a vast fortified white-stone city on a cliff at dusk, beyond it a dark southern wasteland of jagged rocks where a red glowing chasm splits the earth, tiny banners, wide establishing view, mist, storybook illustration, ink and watercolor, muted earthy palette with deep blues and warm ochre, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, atmospheric depth, soft volumetric light, detailed",
+   "seed": 5007,
+   "sec": 283.3
+  },
+  {
+   "id": "prologue_v2",
+   "prompt": "a vast fortified white-stone city on a cliff at dusk, beyond it a dark southern wasteland of jagged rocks where a red glowing chasm splits the earth, tiny banners, wide establishing view, mist, storybook illustration, ink and watercolor, muted earthy palette with deep blues and warm ochre, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, atmospheric depth, soft volumetric light, detailed",
+   "seed": 5014,
+   "sec": 285.9
+  },
+  {
+   "id": "house_v0",
+   "prompt": "a grand noble hall with tall windows and old family banners with a silver lion, a stern grey-haired nobleman with a trimmed grey beard in a dark blue velvet coat with a silver chain of office standing over a sturdy young boy in a plain blue tunic seen from behind, face hidden, cold candlelight, long shadows, storybook illustration, ink and watercolor, muted earthy palette with deep blues and warm ochre, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, atmospheric depth, soft volumetric light, detailed",
+   "seed": 5021,
+   "sec": 285.5
+  },
+  {
+   "id": "house_v1",
+   "prompt": "a grand noble hall with tall windows and old family banners with a silver lion, a stern grey-haired nobleman with a trimmed grey beard in a dark blue velvet coat with a silver chain of office standing over a sturdy young boy in a plain blue tunic seen from behind, face hidden, cold candlelight, long shadows, storybook illustration, ink and watercolor, muted earthy palette with deep blues and warm ochre, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, atmospheric depth, soft volumetric light, detailed",
+   "seed": 5028,
+   "sec": 285.1
+  },
+  {
+   "id": "house_v2",
+   "prompt": "a grand noble hall with tall windows and old family banners with a silver lion, a stern grey-haired nobleman with a trimmed grey beard in a dark blue velvet coat with a silver chain of office standing over a sturdy young boy in a plain blue tunic seen from behind, face hidden, cold candlelight, long shadows, storybook illustration, ink and watercolor, muted earthy palette with deep blues and warm ochre, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, atmospheric depth, soft volumetric light, detailed",
+   "seed": 5035,
+   "sec": 285.1
+  }
+ ]
+}
