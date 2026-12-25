@@ -31,8 +31,9 @@ function dinleyici(x,y,z,a,b){if(!ac)return;const l=ac.listener,fx=-Math.sin(a)*
 function tik(x,y,z,v,yk){if(!ac||SUS)return;const o=ac.createOscillator(),g=ac.createGain(),t=ac.currentTime,p=pan3(x,y,z,{ref:.8});o.type='square';o.frequency.value=yk?2100:1650;g.gain.setValueAtTime(v,t);g.gain.exponentialRampToValueAtTime(.0004,t+.022);o.connect(g).connect(p);p.connect(kuru);p.connect(yanki);o.start(t);o.stop(t+.03)}
 function alcal(v=.8,s=1.6){if(!ac||SUS)return;const o=ac.createOscillator(),g=ac.createGain(),t=ac.currentTime;o.frequency.setValueAtTime(74,t);o.frequency.exponentialRampToValueAtTime(24,t+s);g.gain.setValueAtTime(.0001,t);g.gain.exponentialRampToValueAtTime(v,t+.03);g.gain.exponentialRampToValueAtTime(.0005,t+s);o.connect(g).connect(ana);o.start(t);o.stop(t+s)}
 // ---- müzik
-const MZ={};let mzS='';function muzik(n,v=.5){mzS=n;MZ._v=v;if(n&&!MZ[n]){const a=new Audio('muzik/'+n+'.mp3');a.loop=n!='son';a.volume=0;MZ[n]=a}}
-setInterval(()=>{for(const k in MZ){const a=MZ[k];if(k=='_v')continue;const h=k==mzS&&!SUS&&!document.hidden?MZ._v:0;if(h>0&&a.paused)a.play().catch(()=>{});try{a.volume=Math.max(0,Math.min(1,a.volume+(h-a.volume)*.05))}catch{}if(!h&&a.volume<.01&&!a.paused)a.pause()}},100);
+// Web Audio'dan geçer: iPhone'da da kısılır. MZK: 0 kapalı, 1 çok az, 2 orta
+const MZ={},MZS=[0,.5,1.2];let MZK=1;try{MZK=+(localStorage['eb-muz']??1)}catch{}let mzS='';function muzik(n,v=.5){mzS=n;MZ._v=v;if(n&&!MZ[n]&&ac){const a=new Audio('muzik/'+n+'.mp3');a.loop=n!='son';const s=ac.createMediaElementSource(a),f=ac.createBiquadFilter(),g=ac.createGain();f.type='lowpass';f.frequency.value=1800;g.gain.value=0;s.connect(f).connect(g).connect(ana);MZ[n]={a,g,v:0}}}
+setInterval(()=>{if(!ac)return;for(const k in MZ){if(k=='_v')continue;const m=MZ[k],h=k==mzS&&!SUS&&!document.hidden?MZ._v*MZS[MZK]:0;if(h>0&&m.a.paused&&!m.a.ended)m.a.play().catch(()=>{});m.v+=(h-m.v)*.045;m.g.gain.setTargetAtTime(m.v,ac.currentTime,.08);if(!h&&m.v<.004&&!m.a.paused)m.a.pause()}},100);
 // ---- iki telefon: veri + sesli konuşma
 const AG={al:()=>{},bagli:false,kayit:[]};
 AG.yolla=m=>{const c=AG.c;if(AG.bc)AG.bc.postMessage(m);else if(c?.open){if(m.t=='p'&&(c.dataChannel?.bufferedAmount||0)>60000)return;c.send(m)}};
