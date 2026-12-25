@@ -1,0 +1,43 @@
+{
+ "name": "lastone-ep3",
+ "model": "Lykon/dreamshaper-8",
+ "license": "CreativeML OpenRAIL-M (model); outputs ours",
+ "shots": [
+  {
+   "id": "jungle1",
+   "prompt": "cloud forest canopy at night in panama, huge mossy tree trunk with a round dark water filled tree hole, bromeliads, turquoise moonlit mist, soft magenta orchids",
+   "seed": 2101,
+   "sec": 251.7
+  },
+  {
+   "id": "jungle2",
+   "prompt": "cloud forest canopy at night in panama, huge mossy tree trunk with a round dark water filled tree hole, bromeliads, turquoise moonlit mist, soft magenta orchids",
+   "seed": 2202,
+   "sec": 248.3
+  },
+  {
+   "id": "quiet1",
+   "prompt": "silent empty cloud forest after rain, pale sickly violet grey mist, bare vines, dead still dark stream, lonely",
+   "seed": 2303,
+   "sec": 248.8
+  },
+  {
+   "id": "quiet2",
+   "prompt": "silent empty cloud forest after rain, pale sickly violet grey mist, bare vines, dead still dark stream, lonely",
+   "seed": 2404,
+   "sec": 248.9
+  },
+  {
+   "id": "room1",
+   "prompt": "inside a small humid greenhouse at night, glass panes with condensation, tropical plants in pots, warm pink and teal lamp light, empty",
+   "seed": 2505,
+   "sec": 248.9
+  },
+  {
+   "id": "room2",
+   "prompt": "inside a small humid greenhouse at night, glass panes with condensation, tropical plants in pots, warm pink and teal lamp light, empty",
+   "seed": 2606,
+   "sec": 248.6
+  }
+ ]
+}
