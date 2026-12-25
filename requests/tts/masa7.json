@@ -1,0 +1,278 @@
+{
+ "name": "masa7",
+ "lang": "tr",
+ "voices": {
+  "ev": {
+   "ref": "piper:en_US-norman-medium",
+   "pitch": -3.5,
+   "exag": 0.66,
+   "cfg": 0.42
+  }
+ },
+ "lines": [
+  {
+   "id": "s_can1_v0",
+   "voice": "ev",
+   "text": "Can, bu şarkı sana gelsin. Dinle ve utan.",
+   "seed": 53
+  },
+  {
+   "id": "s_can1_v1",
+   "voice": "ev",
+   "text": "Can, bu şarkı sana gelsin. Dinle ve utan.",
+   "seed": 97
+  },
+  {
+   "id": "s_ogul1_v0",
+   "voice": "ev",
+   "text": "Oğulcan, sıradaki şarkı senin. Oyunu sen yaptırdın, cezasını da çek.",
+   "seed": 53
+  },
+  {
+   "id": "s_ogul1_v1",
+   "voice": "ev",
+   "text": "Oğulcan, sıradaki şarkı senin. Oyunu sen yaptırdın, cezasını da çek.",
+   "seed": 97
+  },
+  {
+   "id": "s_yaren1_v0",
+   "voice": "ev",
+   "text": "Yaren, bu parça sana özel. Mendilini hazırla.",
+   "seed": 53
+  },
+  {
+   "id": "s_yaren1_v1",
+   "voice": "ev",
+   "text": "Yaren, bu parça sana özel. Mendilini hazırla.",
+   "seed": 97
+  },
+  {
+   "id": "s_can2_v0",
+   "voice": "ev",
+   "text": "Can! Adın üç harf, düşünme süren üç saat.",
+   "seed": 53
+  },
+  {
+   "id": "s_can2_v1",
+   "voice": "ev",
+   "text": "Can! Adın üç harf, düşünme süren üç saat.",
+   "seed": 97
+  },
+  {
+   "id": "s_can3_v0",
+   "voice": "ev",
+   "text": "Can, canın kaç tane kaldı? Ben sayamadım, üzüldüm.",
+   "seed": 53
+  },
+  {
+   "id": "s_can3_v1",
+   "voice": "ev",
+   "text": "Can, canın kaç tane kaldı? Ben sayamadım, üzüldüm.",
+   "seed": 97
+  },
+  {
+   "id": "s_can4_v0",
+   "voice": "ev",
+   "text": "Can, sen oynarken masanın canı çıkıyor.",
+   "seed": 53
+  },
+  {
+   "id": "s_can4_v1",
+   "voice": "ev",
+   "text": "Can, sen oynarken masanın canı çıkıyor.",
+   "seed": 97
+  },
+  {
+   "id": "s_ogul2_v0",
+   "voice": "ev",
+   "text": "Oğulcan, şampiyon havasıyla oturdun, turist gibi oynuyorsun.",
+   "seed": 53
+  },
+  {
+   "id": "s_ogul2_v1",
+   "voice": "ev",
+   "text": "Oğulcan, şampiyon havasıyla oturdun, turist gibi oynuyorsun.",
+   "seed": 97
+  },
+  {
+   "id": "s_ogul3_v0",
+   "voice": "ev",
+   "text": "Oğulcan, kahveyi güzel yaparsın diyorlar. Kumarı değil ama.",
+   "seed": 53
+  },
+  {
+   "id": "s_ogul3_v1",
+   "voice": "ev",
+   "text": "Oğulcan, kahveyi güzel yaparsın diyorlar. Kumarı değil ama.",
+   "seed": 97
+  },
+  {
+   "id": "s_ogul4_v0",
+   "voice": "ev",
+   "text": "Oğulcan, bu oyunu isteyen sendin. Şimdi ağlamak yok.",
+   "seed": 53
+  },
+  {
+   "id": "s_ogul4_v1",
+   "voice": "ev",
+   "text": "Oğulcan, bu oyunu isteyen sendin. Şimdi ağlamak yok.",
+   "seed": 97
+  },
+  {
+   "id": "s_yaren2_v0",
+   "voice": "ev",
+   "text": "Yaren, sen gülünce ben bile korkuyorum.",
+   "seed": 53
+  },
+  {
+   "id": "s_yaren2_v1",
+   "voice": "ev",
+   "text": "Yaren, sen gülünce ben bile korkuyorum.",
+   "seed": 97
+  },
+  {
+   "id": "s_yaren3_v0",
+   "voice": "ev",
+   "text": "Yaren, sessizsin. Ya plan kuruyorsun ya uyuyorsun.",
+   "seed": 53
+  },
+  {
+   "id": "s_yaren3_v1",
+   "voice": "ev",
+   "text": "Yaren, sessizsin. Ya plan kuruyorsun ya uyuyorsun.",
+   "seed": 97
+  },
+  {
+   "id": "s_yaren4_v0",
+   "voice": "ev",
+   "text": "Yaren, seni masada tutuyorum çünkü bir tek sen beni dinliyorsun.",
+   "seed": 53
+  },
+  {
+   "id": "s_yaren4_v1",
+   "voice": "ev",
+   "text": "Yaren, seni masada tutuyorum çünkü bir tek sen beni dinliyorsun.",
+   "seed": 97
+  },
+  {
+   "id": "s_akr_v0",
+   "voice": "ev",
+   "text": "Şimdi adınla akrostiş yapıyorum. Kötü olacak, uyarıyorum.",
+   "seed": 53
+  },
+  {
+   "id": "s_akr_v1",
+   "voice": "ev",
+   "text": "Şimdi adınla akrostiş yapıyorum. Kötü olacak, uyarıyorum.",
+   "seed": 97
+  },
+  {
+   "id": "s_akr_can_v0",
+   "voice": "ev",
+   "text": "C: Cesur sanıyor kendini. A: Aslında mumdan korkuyor. N: Ne diyeyim, Can işte.",
+   "seed": 53
+  },
+  {
+   "id": "s_akr_can_v1",
+   "voice": "ev",
+   "text": "C: Cesur sanıyor kendini. A: Aslında mumdan korkuyor. N: Ne diyeyim, Can işte.",
+   "seed": 97
+  },
+  {
+   "id": "s_akr_yaren_v0",
+   "voice": "ev",
+   "text": "Y: Yavaş oynar. A: Ama hızlı kaybeder. R: Rakipleri rahattır. E: Elinde mum kalmaz. N: Neyse, seviyoruz.",
+   "seed": 53
+  },
+  {
+   "id": "s_akr_yaren_v1",
+   "voice": "ev",
+   "text": "Y: Yavaş oynar. A: Ama hızlı kaybeder. R: Rakipleri rahattır. E: Elinde mum kalmaz. N: Neyse, seviyoruz.",
+   "seed": 97
+  },
+  {
+   "id": "s_akr_ogul_v0",
+   "voice": "ev",
+   "text": "O: Oturdu masaya. Ğ: Ğ ile başlayan kelime yok, şansı da yok. U: Uyandırın şunu. L: Lafı bol. C: Cebi boş. A: Aklı yolda. N: Nokta.",
+   "seed": 53
+  },
+  {
+   "id": "s_akr_ogul_v1",
+   "voice": "ev",
+   "text": "O: Oturdu masaya. Ğ: Ğ ile başlayan kelime yok, şansı da yok. U: Uyandırın şunu. L: Lafı bol. C: Cebi boş. A: Aklı yolda. N: Nokta.",
+   "seed": 97
+  },
+  {
+   "id": "s_sarki1_v0",
+   "voice": "ev",
+   "text": "Bu şarkı sana gelsin!",
+   "seed": 53
+  },
+  {
+   "id": "s_sarki1_v1",
+   "voice": "ev",
+   "text": "Bu şarkı sana gelsin!",
+   "seed": 97
+  },
+  {
+   "id": "s_uclu_v0",
+   "voice": "ev",
+   "text": "Can, Oğulcan, Yaren. Üç kişi, yarım strateji.",
+   "seed": 53
+  },
+  {
+   "id": "s_uclu_v1",
+   "voice": "ev",
+   "text": "Can, Oğulcan, Yaren. Üç kişi, yarım strateji.",
+   "seed": 97
+  },
+  {
+   "id": "s_korkma_v0",
+   "voice": "ev",
+   "text": "Güldünüz, tamam. Şimdi arkanıza bakın.",
+   "seed": 53
+  },
+  {
+   "id": "s_korkma_v1",
+   "voice": "ev",
+   "text": "Güldünüz, tamam. Şimdi arkanıza bakın.",
+   "seed": 97
+  },
+  {
+   "id": "s_kim4_v0",
+   "voice": "ev",
+   "text": "Odada kaç kişisiniz? Ben bir fazla sayıyorum.",
+   "seed": 53
+  },
+  {
+   "id": "s_kim4_v1",
+   "voice": "ev",
+   "text": "Odada kaç kişisiniz? Ben bir fazla sayıyorum.",
+   "seed": 97
+  },
+  {
+   "id": "ev_bahce_v0",
+   "voice": "ev",
+   "text": "Bahçeye çıktık. Lütfen çimlere basmayın.",
+   "seed": 53
+  },
+  {
+   "id": "ev_bahce_v1",
+   "voice": "ev",
+   "text": "Bahçeye çıktık. Lütfen çimlere basmayın.",
+   "seed": 97
+  },
+  {
+   "id": "ev_cal_v0",
+   "voice": "ev",
+   "text": "Yakalayın, hırsız var!",
+   "seed": 53
+  },
+  {
+   "id": "ev_cal_v1",
+   "voice": "ev",
+   "text": "Yakalayın, hırsız var!",
+   "seed": 97
+  }
+ ]
+}

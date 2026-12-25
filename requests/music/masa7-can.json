@@ -1,0 +1,30 @@
+{
+ "name": "masa7-can",
+ "lang": "tr",
+ "tracks": [
+  {
+   "id": "cana",
+   "title": "Can’a Gelsin",
+   "bpm": 116,
+   "keyscale": "A minor",
+   "caption": "funny Turkish oriental pop, darbuka, clarinet, cheerful cheeky male voice, party clapping, comedic, catchy, natural human vocal performance, clear Turkish pronunciation",
+   "lyrics": "[Intro]\nCan, Can, bu sana gelsin\n\n[Verse 1]\nCebinde çip yok ama havası var\nAğzında plan çok, sonucu zarar\nNerede bir tuzak var, koşup basar\n\n[Chorus]\nCan Can, canımızın içi\nKaybederken bile rahat içi\nCan Can, bir mumu kaldı\nOnu da üfledi, doğum günü sandı\n\n[Verse 2]\nSaklandı dolaba, telefonu çaldı\nBalık tutacaktı, çizmeyi aldı\nKöpekbalığına selam verdi\nHayvan utandı, geri döndü\n\n[Chorus]\nCan Can, canımızın içi\nKaybederken bile rahat içi\nCan Can, bir mumu kaldı\nOnu da üfledi, doğum günü sandı\n\n[Outro]\nCan, Can, bu sana gelsin",
+   "duration": 78,
+   "steps": 24,
+   "lang": "tr",
+   "seed": 5300
+  },
+  {
+   "id": "canb",
+   "title": "Can’a Gelsin",
+   "bpm": 116,
+   "keyscale": "A minor",
+   "caption": "funny Turkish oriental pop, darbuka, clarinet, cheerful cheeky male voice, party clapping, comedic, catchy, natural human vocal performance, clear Turkish pronunciation",
+   "lyrics": "[Intro]\nCan, Can, bu sana gelsin\n\n[Verse 1]\nCebinde çip yok ama havası var\nAğzında plan çok, sonucu zarar\nNerede bir tuzak var, koşup basar\n\n[Chorus]\nCan Can, canımızın içi\nKaybederken bile rahat içi\nCan Can, bir mumu kaldı\nOnu da üfledi, doğum günü sandı\n\n[Verse 2]\nSaklandı dolaba, telefonu çaldı\nBalık tutacaktı, çizmeyi aldı\nKöpekbalığına selam verdi\nHayvan utandı, geri döndü\n\n[Chorus]\nCan Can, canımızın içi\nKaybederken bile rahat içi\nCan Can, bir mumu kaldı\nOnu da üfledi, doğum günü sandı\n\n[Outro]\nCan, Can, bu sana gelsin",
+   "duration": 78,
+   "steps": 24,
+   "lang": "tr",
+   "seed": 5301
+  }
+ ]
+}
