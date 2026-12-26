@@ -67,12 +67,11 @@ function macBasla(p,mum){G={p,tur:0,faz:'giris',z:9,sm:LST.sure??1,cm:LST.ceza??
 function faz(f,t,k='b'){G.faz=f;sure(t,k)}
 // başka yere ışınla, sonra f() ile sürdür
 function isinla(y,f){if(!yerVar(y))y='konak';if(y==G.yer){f();return}K.son=f;G.on=G.yer;G.yer=y;G.yt=0;faz('isin',3.4);G.z=3.4;olay('isin',{y});yolla()}
-function secime(){G.tur++;if(G.tur==6&&!G.kr){G.kr=1;olay('kiyamet',{})}G.o=null;G.oyun='';G.yt++;G.kader=G.tur>2&&Math.random()<.28?sec(['lanet','sans']):'';G.cil=G.tur>1&&Math.random()<.3?sec(Object.keys(CILGIN)):'';const n=CAN().length,hum=CAN().filter(insan).length,uy=MASA.filter(x=>G.yay&&x=='ask'?false:x=='yab'?hum>=3:x=='kim'?n>=3:x=='ask'?n>=3&&G.cm==3:x=='gul'?hum>=2&&CAN().filter(insan).every(i=>G.p[i].mk==1):true),dis=DIS.filter(d=>!YERD[d]||yerVar(YERD[d]));
-  if(G.tur%2==0){const g=desteden('dis',dis)[0];G.kart=[g];G.secen=-1;oyuna(g);return}
-  const kr=desteden('masa',uy,3);if(Math.random()<.3)kr[2]=desteden('dis',dis)[0];
+function secime(){G.tur++;if(G.tur==6&&!G.kr){G.kr=1;olay('kiyamet',{})}G.o=null;G.oyun='';G.yt++;G.kader=G.tur>2&&Math.random()<.28?sec(['lanet','sans']):'';G.cil=G.tur>1&&Math.random()<.3?sec(Object.keys(CILGIN)):'';const n=CAN().length,hum=CAN().filter(insan).length,uy=MASA.filter(x=>G.yay&&x=='ask'?false:x=='yab'?hum>=3:x=='kim'||x=='kel'?n>=3:x=='mil'?hum>=2||n>=2:x=='ask'?n>=3&&G.cm==3:x=='gul'?hum>=2&&CAN().filter(insan).every(i=>G.p[i].mk==1):true),dis=DIS.filter(d=>!YERD[d]||yerVar(YERD[d]));
+  const kr=karis([...desteden('masa',uy,3),...desteden('dis',dis,3)]);
   const yl=['konak','hastane','orman','mahzen','bahce','sahil'].filter(y=>y!=G.yer&&yerVar(y)),y=G.tur>1&&yl.length&&(G.yt>1||Math.random()<.6)?sec(yl):['salon','ada','saha'].includes(G.yer)?'konak':G.yer;
-  isinla(y,()=>{G.kart=kr;G.secen=G.kay!==undefined&&G.p[G.kay]?G.kay:sec(CAN());K.bt=rnd(1.5,3);faz('sec',14,'d');olay('ses',{r:'ev_sec'});yolla()})}
-function oyuna(g){if(G.kart?.length==3)for(const k of G.kart)if(k!=g){const a=MASA.includes(k)?'masa':'dis';(DST[a]||=[]).unshift(k)}G.kart=[g];G.oyun=g;if(DIS.includes(g)){G.sonDis.push(g);if(G.sonDis.length>3)G.sonDis.shift()}isinla(YERD[g]||G.yer,tanit)}
+  isinla(y,()=>{secBas(kr);yolla()})}
+function oyuna(g){if(G.kart?.length>=3)for(const k of G.kart)if(k!=g){const a=MASA.includes(k)?'masa':'dis';(DST[a]||=[]).unshift(k)}G.kart=[g];G.oyun=g;if(DIS.includes(g)){G.sonDis.push(g);if(G.sonDis.length>3)G.sonDis.shift()}isinla(YERD[g]||G.yer,tanit)}
 function tanit(){faz('tanit',G.gor?.includes(G.oyun)?9:14,'d');(G.gor||=[]).push(G.oyun);G.son.push(G.oyun);if(G.son.length>4)G.son.shift();olay('ses',{r:'ev_g_'+G.oyun});yolla()}
 function kaybet(L,neden){if(G.sln&&!L.filter(canli).length){salona();return}L=[...new Set(L)].filter(canli);if(!L.length){faz('ara',3);yolla();return}G.kayL=L;G.neden=neden;for(const i of CAN())if(!L.includes(i))cipli(i,2);G.kay=L[0];faz('sonuc',5);olay('kaybetti',{l:L,neden});yolla()}
 function topa(){const i=G.kayL.shift();G.kay=i;G.hedef=i;G.dolu=Math.min(5,3+((G.tur-1)/2|0));if(G.p.length==2)G.dolu=Math.min(5,G.dolu+1);G.dolu=kis(G.dolu+(G.kader=='lanet'?1:G.kader=='sans'?-1:0),1,5);K.f=karis([0,1,2,3,4,5]).slice(0,G.dolu);G.kesik=[];G.guv=[];G.tahmin={};G.secF=-1;faz('top',16,'d');K.bt=rnd(2.5,6);olay('topcik',{i});yolla()}
@@ -256,7 +255,7 @@ function yap(i,m){if(!G||!G.p[i])return;const p=G.p[i];if(G.arz&&!['el','tak','d
 let senk=0;
 function sim(dt){if(!G)return;if(YERI_!=G.yer&&G.faz!='isin')return;if(arzSim(dt)){for(const p of G.p)if(p.elz>0)p.elz-=dt;if((senk-=dt)<0){senk=1.2;yolla()}return}sovSim(dt);if(G.z>5000&&!['salon','ada'].includes(G.faz)&&!CAN().some(insan))G.z=G.zt=G.zb=20;G.z-=dt;for(const p of G.p)if(p.ur>0)p.ur-=dt;for(const p of G.p){if(p.elz>0)p.elz-=dt;if(p.alz>0)p.alz-=dt;if(p.klz>0)p.klz-=dt}if(K.cvp&&(K.cvp.t-=dt)<0){const c=K.cvp;K.cvp=null;elYap(c.i,c)}if((K.kel2=(K.kel2??20)-dt)<0){K.kel2=rnd(14,34);const b=CAN().filter(oto);if(b.length&&['sec','sonuc','patladi','oyun'].includes(G.faz)&&!oyunMu('der')&&!oyunMu('gul')&&!DIS.includes(G.oyun)){const q=sec(b);if(Math.random()<.3)aletYap(q,{a:sec(Object.keys(ALET)),h:sec(CAN())});else elYap(q,{e:sec(Object.keys(EL)),h:sec(CAN())})}}senk-=dt;if(senk<0){senk=1.2;yolla()}
   geziSim(dt);switch(G.faz){case'ada':adaSim(dt);break;case'giris':if(G.z<=0)secime();break;
-  case'sec':if(oto(G.secen)&&(K.bt-=dt)<0||G.z<=0)oyuna(sec(G.kart));break;
+  case'sec':if(G.ork){secOy(dt);break}if(oto(G.secen)&&(K.bt-=dt)<0||G.z<=0)oyuna(sec(G.kart));break;
   case'isin':if(G.z<=0&&YERI_==G.yer){const f=K.son;K.son=null;f?f():secime()}break;
   case'tanit':if(G.z<=0||G.zb-G.z>2.6&&hazir()){faz('oyun',9);OYUN[G.oyun].bas()}break;case'oyun':OYUN[G.oyun].kare(dt);if(MASA.includes(G.oyun)&&!G.o?.ac&&(K.ani=(K.ani??rnd(55,85))-dt)<0){K.ani=rnd(75,125);if(G.oyun!='gul'){if(G.sln||Math.random()<.5)sakaYap();else olay('ani',{k:sec(['lamba','ayak','fisilti','radyo','siluet','kapi','nefes'])})}}break;
   case'salon':yarisSim(dt);break;case'sonuc':if(G.z<=0){if(G.sln&&G.yer=='saha')salona();else topa()}break;case'ara':if(G.z<=0){if(G.sln)salona();else secime()}break;

@@ -73,7 +73,7 @@ function sovYap(k,o={}){const L=CAN().length?CAN():[0],H=L.filter(insan),i=o.i??
 const SOVD=['durt','laf','otur','laf','sarki','laf','durt','kos','laf','foto','laf','para','uyku','laf','boo','osur','laf','deprem','laf','ters','sarki','vergi','laf','kuc','durt','grev','laf','isik','korku','laf','konfeti','halay','laf','korku'],SOVB=['dans','tv','tv','akros'];
 function sovSim(dt){if((G.sov??1)==0)return;const h=[0,1,.34][G.sov??1];K.sbz=(K.sbz??rnd(120,170))-dt;K.svz=(K.svz??rnd(30,45))-dt;if(!evMusait())return;
   if(K.sbz<0&&hukum()){K.sbz=rnd(260,400)*h;K.svz=Math.max(K.svz,16);let k=desteden('sovb',SOVB)[0];if(k=='akros'&&!isimli().length)k='tv';sovYap(k);return}
-  if(K.svz<0){K.svz=rnd(42,75)*h;const k=desteden('sov',SOVH)[0];if(['kos','otur','minik','kucak','cinbas','balon'].includes(k)&&(oyunMu('kutu')||oyunMu('goz')||oyunMu('san')||G.faz=='top'))return;sovYap(k);return}
+  if(K.svz<0){K.svz=rnd(38,66)*h;const k=desteden('sov',SOVH)[0];if(['kos','otur','minik','kucak','cinbas','balon'].includes(k)&&(oyunMu('kutu')||oyunMu('goz')||oyunMu('san')||G.faz=='top'))return;sovYap(k);return}
   // sessizlik ve bağırma
   const L=G.p.map((p,i)=>i).filter(i=>insan(i)&&G.p[i].mk==1);if(L.length>1){const v=Math.max(...L.map(i=>i==0?(mikGecer()?mikSeviye():0):konusuyor(G.p[i].id)));K.ssz=v>.10?0:(K.ssz||0)+dt;K.bgz=(K.bgz||0)-dt;if(K.ssz>75){K.ssz=0;olay('sov',{k:'laf',i:0,w:0,r:lafCek('sus')})}if(v>.97&&K.bgz<0&&REPV('s_bagir')){K.bgz=90;olay('sov',{k:'laf',i:0,w:0,r:'s_bagir'})}}
   if(G.sm==2&&G.sk=='d'&&G.faz=='oyun'){K.yvz=(K.yvz||0)+dt;if(K.yvz>38){K.yvz=0;olay('sov',{k:'laf',i:0,w:0,r:lafCek('yavas')})}}else K.yvz=0}
