@@ -1,0 +1,31 @@
+{
+ "name": "tolun-asker-dekor",
+ "model": "Lykon/dreamshaper-8",
+ "license": "CreativeML OpenRAIL-M (model); outputs ours",
+ "shots": [
+  {
+   "id": "ayli",
+   "prompt": "snowy anatolian mountain village at night under a huge full moon, indigo and lavender sky, flat roofed stone houses with one warm lit window, bare poplar trees, soft falling snow, quiet and tender",
+   "seed": 13,
+   "sec": 115.1
+  },
+  {
+   "id": "ayli2",
+   "prompt": "anatolian village rooftops covered in snow at night, big silver moon, violet and deep blue sky, stars, a single glowing window, chimney smoke, peaceful longing",
+   "seed": 29,
+   "sec": 114.5
+  },
+  {
+   "id": "bahar",
+   "prompt": "anatolian hills in early spring, blossoming almond and cherry trees with white and pink flowers, fresh green meadows, red poppies, winding dirt road leading to a small village, bright clear sky, joyful homecoming",
+   "seed": 5,
+   "sec": 114.6
+  },
+  {
+   "id": "bahar2",
+   "prompt": "spring orchard in an anatolian village, white almond blossoms, petals in the air, emerald grass, stone wall and wooden gate, distant mountains, soft golden light, hopeful",
+   "seed": 17,
+   "sec": 114.9
+  }
+ ]
+}
