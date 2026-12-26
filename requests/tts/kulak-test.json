@@ -1,0 +1,164 @@
+{
+ "name": "kulak-test",
+ "lang": "tr",
+ "voices": {
+  "a": {
+   "ref": "piper:en_US-joe-medium",
+   "pitch": 0,
+   "exag": 0.5,
+   "cfg": 0.5
+  },
+  "b": {
+   "ref": "piper:en_US-amy-medium",
+   "pitch": 0,
+   "exag": 0.5,
+   "cfg": 0.5
+  }
+ },
+ "lines": [
+  {
+   "id": "kt_a0",
+   "voice": "a",
+   "text": "Yönetici, bana bir hak ver lütfen.",
+   "seed": 7
+  },
+  {
+   "id": "kt_a1",
+   "voice": "a",
+   "text": "Yönetici, oyunu değiştirelim.",
+   "seed": 7
+  },
+  {
+   "id": "kt_a2",
+   "voice": "a",
+   "text": "Yönetici, bize bir fıkra anlat.",
+   "seed": 7
+  },
+  {
+   "id": "kt_a3",
+   "voice": "a",
+   "text": "Futbol oynayalım.",
+   "seed": 7
+  },
+  {
+   "id": "kt_a4",
+   "voice": "a",
+   "text": "Yönetici nasılsın?",
+   "seed": 7
+  },
+  {
+   "id": "kt_a5",
+   "voice": "a",
+   "text": "Yalvarırım bir can daha ver.",
+   "seed": 7
+  },
+  {
+   "id": "kt_a6",
+   "voice": "a",
+   "text": "Yönetici, şakaları azalt biraz.",
+   "seed": 7
+  },
+  {
+   "id": "kt_a7",
+   "voice": "a",
+   "text": "Güncellemede araba yarışı olsun.",
+   "seed": 7
+  },
+  {
+   "id": "kt_a8",
+   "voice": "a",
+   "text": "Çok sıkıldık yönetici.",
+   "seed": 7
+  },
+  {
+   "id": "kt_a9",
+   "voice": "a",
+   "text": "Evet, değişsin.",
+   "seed": 7
+  },
+  {
+   "id": "kt_a10",
+   "voice": "a",
+   "text": "Yönetici, sence kim kazanacak?",
+   "seed": 7
+  },
+  {
+   "id": "kt_a11",
+   "voice": "a",
+   "text": "Hayır, istemiyorum.",
+   "seed": 7
+  },
+  {
+   "id": "kt_b0",
+   "voice": "b",
+   "text": "Yönetici, bana bir hak ver lütfen.",
+   "seed": 7
+  },
+  {
+   "id": "kt_b1",
+   "voice": "b",
+   "text": "Yönetici, oyunu değiştirelim.",
+   "seed": 7
+  },
+  {
+   "id": "kt_b2",
+   "voice": "b",
+   "text": "Yönetici, bize bir fıkra anlat.",
+   "seed": 7
+  },
+  {
+   "id": "kt_b3",
+   "voice": "b",
+   "text": "Futbol oynayalım.",
+   "seed": 7
+  },
+  {
+   "id": "kt_b4",
+   "voice": "b",
+   "text": "Yönetici nasılsın?",
+   "seed": 7
+  },
+  {
+   "id": "kt_b5",
+   "voice": "b",
+   "text": "Yalvarırım bir can daha ver.",
+   "seed": 7
+  },
+  {
+   "id": "kt_b6",
+   "voice": "b",
+   "text": "Yönetici, şakaları azalt biraz.",
+   "seed": 7
+  },
+  {
+   "id": "kt_b7",
+   "voice": "b",
+   "text": "Güncellemede araba yarışı olsun.",
+   "seed": 7
+  },
+  {
+   "id": "kt_b8",
+   "voice": "b",
+   "text": "Çok sıkıldık yönetici.",
+   "seed": 7
+  },
+  {
+   "id": "kt_b9",
+   "voice": "b",
+   "text": "Evet, değişsin.",
+   "seed": 7
+  },
+  {
+   "id": "kt_b10",
+   "voice": "b",
+   "text": "Yönetici, sence kim kazanacak?",
+   "seed": 7
+  },
+  {
+   "id": "kt_b11",
+   "voice": "b",
+   "text": "Hayır, istemiyorum.",
+   "seed": 7
+  }
+ ]
+}
