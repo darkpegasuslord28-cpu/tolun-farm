@@ -1,0 +1,350 @@
+{
+ "name": "masa13h",
+ "lang": "tr",
+ "voices": {
+  "ev": {
+   "ref": "piper:en_US-norman-medium",
+   "pitch": -3.5,
+   "exag": 0.78,
+   "cfg": 0.42
+  }
+ },
+ "lines": [
+  {
+   "id": "s_y_efendim12_v0",
+   "voice": "ev",
+   "text": "Evet, sevgili kurbanım?",
+   "seed": 29
+  },
+  {
+   "id": "s_y_efendim12_v1",
+   "voice": "ev",
+   "text": "Evet, sevgili kurbanım?",
+   "seed": 83
+  },
+  {
+   "id": "s_y_eh12_v0",
+   "voice": "ev",
+   "text": "Tabii ki evet. Sonra da pişman olursun.",
+   "seed": 29
+  },
+  {
+   "id": "s_y_eh12_v1",
+   "voice": "ev",
+   "text": "Tabii ki evet. Sonra da pişman olursun.",
+   "seed": 83
+  },
+  {
+   "id": "s_y_kim8_v0",
+   "voice": "ev",
+   "text": "Bu işi yapan kişi hâlâ inkâr ediyor.",
+   "seed": 29
+  },
+  {
+   "id": "s_y_kim8_v1",
+   "voice": "ev",
+   "text": "Bu işi yapan kişi hâlâ inkâr ediyor.",
+   "seed": 83
+  },
+  {
+   "id": "s_y_zaman4_v0",
+   "voice": "ev",
+   "text": "Sen büyüyünce. Yani hiç.",
+   "seed": 29
+  },
+  {
+   "id": "s_y_zaman4_v1",
+   "voice": "ev",
+   "text": "Sen büyüyünce. Yani hiç.",
+   "seed": 83
+  },
+  {
+   "id": "s_y_ne5_v0",
+   "voice": "ev",
+   "text": "Cevap kırk iki. Soru yanlış.",
+   "seed": 29
+  },
+  {
+   "id": "s_y_ne5_v1",
+   "voice": "ev",
+   "text": "Cevap kırk iki. Soru yanlış.",
+   "seed": 83
+  },
+  {
+   "id": "s_y_genel11_v0",
+   "voice": "ev",
+   "text": "Bunu yazıyorum. Mahkemede lazım olur.",
+   "seed": 29
+  },
+  {
+   "id": "s_y_genel11_v1",
+   "voice": "ev",
+   "text": "Bunu yazıyorum. Mahkemede lazım olur.",
+   "seed": 83
+  },
+  {
+   "id": "s_y_anlamadi4_v0",
+   "voice": "ev",
+   "text": "Türkçesi neydi onun?",
+   "seed": 29
+  },
+  {
+   "id": "s_y_anlamadi4_v1",
+   "voice": "ev",
+   "text": "Türkçesi neydi onun?",
+   "seed": 83
+  },
+  {
+   "id": "s_y_yal15_v0",
+   "voice": "ev",
+   "text": "Anneni ara, o versin.",
+   "seed": 29
+  },
+  {
+   "id": "s_y_yal15_v1",
+   "voice": "ev",
+   "text": "Anneni ara, o versin.",
+   "seed": 83
+  },
+  {
+   "id": "s_y_kufur7_v0",
+   "voice": "ev",
+   "text": "Bu küfrü ben icat ettim, telif isterim.",
+   "seed": 29
+  },
+  {
+   "id": "s_y_kufur7_v1",
+   "voice": "ev",
+   "text": "Bu küfrü ben icat ettim, telif isterim.",
+   "seed": 83
+  },
+  {
+   "id": "s_y_selam6_v0",
+   "voice": "ev",
+   "text": "Hoş geldin. Kaçış yok, çay var.",
+   "seed": 29
+  },
+  {
+   "id": "s_y_selam6_v1",
+   "voice": "ev",
+   "text": "Hoş geldin. Kaçış yok, çay var.",
+   "seed": 83
+  },
+  {
+   "id": "s_y_ask4_v0",
+   "voice": "ev",
+   "text": "Kalp dediğin kas. Seninki de antrenmansız.",
+   "seed": 29
+  },
+  {
+   "id": "s_y_ask4_v1",
+   "voice": "ev",
+   "text": "Kalp dediğin kas. Seninki de antrenmansız.",
+   "seed": 83
+  },
+  {
+   "id": "s_y_korkmaz4_v0",
+   "voice": "ev",
+   "text": "Öyle diyen son kişinin ayakkabıları hâlâ kapıda.",
+   "seed": 29
+  },
+  {
+   "id": "s_y_korkmaz4_v1",
+   "voice": "ev",
+   "text": "Öyle diyen son kişinin ayakkabıları hâlâ kapıda.",
+   "seed": 83
+  },
+  {
+   "id": "s_y_sagol4_v0",
+   "voice": "ev",
+   "text": "Ne demek, her zaman. Yani bir daha isteme.",
+   "seed": 29
+  },
+  {
+   "id": "s_y_sagol4_v1",
+   "voice": "ev",
+   "text": "Ne demek, her zaman. Yani bir daha isteme.",
+   "seed": 83
+  },
+  {
+   "id": "s_y_enkotu2_v0",
+   "voice": "ev",
+   "text": "En kötünüzü seçemiyorum, yarış çok çekişmeli.",
+   "seed": 29
+  },
+  {
+   "id": "s_y_enkotu2_v1",
+   "voice": "ev",
+   "text": "En kötünüzü seçemiyorum, yarış çok çekişmeli.",
+   "seed": 83
+  },
+  {
+   "id": "s_y_anne2_v0",
+   "voice": "ev",
+   "text": "Anneni aradım. Seni geri istemedi.",
+   "seed": 29
+  },
+  {
+   "id": "s_y_anne2_v1",
+   "voice": "ev",
+   "text": "Anneni aradım. Seni geri istemedi.",
+   "seed": 83
+  },
+  {
+   "id": "s_y_sus4_v0",
+   "voice": "ev",
+   "text": "Sustum. Ama içimden konuşuyorum.",
+   "seed": 29
+  },
+  {
+   "id": "s_y_sus4_v1",
+   "voice": "ev",
+   "text": "Sustum. Ama içimden konuşuyorum.",
+   "seed": 83
+  },
+  {
+   "id": "s_y_laf1_v0",
+   "voice": "ev",
+   "text": "Buna laf atmak istemiyorum, zaten hayat atmış.",
+   "seed": 29
+  },
+  {
+   "id": "s_y_laf1_v1",
+   "voice": "ev",
+   "text": "Buna laf atmak istemiyorum, zaten hayat atmış.",
+   "seed": 83
+  },
+  {
+   "id": "s_y_laf9_v0",
+   "voice": "ev",
+   "text": "Karizması var ama evde unutmuş.",
+   "seed": 29
+  },
+  {
+   "id": "s_y_laf9_v1",
+   "voice": "ev",
+   "text": "Karizması var ama evde unutmuş.",
+   "seed": 83
+  },
+  {
+   "id": "s_y_evlen1_v0",
+   "voice": "ev",
+   "text": "Evlenelim mi? Olur. Mehir olarak altı mum isterim.",
+   "seed": 29
+  },
+  {
+   "id": "s_y_evlen1_v1",
+   "voice": "ev",
+   "text": "Evlenelim mi? Olur. Mehir olarak altı mum isterim.",
+   "seed": 83
+  },
+  {
+   "id": "s_y_kirbac1_v0",
+   "voice": "ev",
+   "text": "Kırbaç mı? Bakıyorum hevesliyiz.",
+   "seed": 29
+  },
+  {
+   "id": "s_y_kirbac1_v1",
+   "voice": "ev",
+   "text": "Kırbaç mı? Bakıyorum hevesliyiz.",
+   "seed": 83
+  },
+  {
+   "id": "s_tk8_v0",
+   "voice": "ev",
+   "text": "Kaybeden sensin ama utanan ben.",
+   "seed": 29
+  },
+  {
+   "id": "s_tk8_v1",
+   "voice": "ev",
+   "text": "Kaybeden sensin ama utanan ben.",
+   "seed": 83
+  },
+  {
+   "id": "s_tk16_v0",
+   "voice": "ev",
+   "text": "Mumun seni görünce kendi söndü.",
+   "seed": 29
+  },
+  {
+   "id": "s_tk16_v1",
+   "voice": "ev",
+   "text": "Mumun seni görünce kendi söndü.",
+   "seed": 83
+  },
+  {
+   "id": "s_lf6_v0",
+   "voice": "ev",
+   "text": "Aranızda biri diğerine yanık. Mumdan bahsediyorum. Belki.",
+   "seed": 29
+  },
+  {
+   "id": "s_lf6_v1",
+   "voice": "ev",
+   "text": "Aranızda biri diğerine yanık. Mumdan bahsediyorum. Belki.",
+   "seed": 83
+  },
+  {
+   "id": "s_lf14_v0",
+   "voice": "ev",
+   "text": "Bu evde herkes bir şey saklar. Ben cesedi sakladım.",
+   "seed": 29
+  },
+  {
+   "id": "s_lf14_v1",
+   "voice": "ev",
+   "text": "Bu evde herkes bir şey saklar. Ben cesedi sakladım.",
+   "seed": 83
+  },
+  {
+   "id": "s_kr6_v0",
+   "voice": "ev",
+   "text": "Acıdı mı? Güzel. Gıdıkladı mı? Daha kötü.",
+   "seed": 29
+  },
+  {
+   "id": "s_kr6_v1",
+   "voice": "ev",
+   "text": "Acıdı mı? Güzel. Gıdıkladı mı? Daha kötü.",
+   "seed": 83
+  },
+  {
+   "id": "s_gl2_v0",
+   "voice": "ev",
+   "text": "Gol! Kaleci tabuttaymış.",
+   "seed": 29
+  },
+  {
+   "id": "s_gl2_v1",
+   "voice": "ev",
+   "text": "Gol! Kaleci tabuttaymış.",
+   "seed": 83
+  },
+  {
+   "id": "s_ml6_v0",
+   "voice": "ev",
+   "text": "Doğru cevap! Seyirciler şokta, ben de.",
+   "seed": 29
+  },
+  {
+   "id": "s_ml6_v1",
+   "voice": "ev",
+   "text": "Doğru cevap! Seyirciler şokta, ben de.",
+   "seed": 83
+  },
+  {
+   "id": "s_ml14_v0",
+   "voice": "ev",
+   "text": "Çekiliyor! Akıllıca. Korkakça ama akıllıca.",
+   "seed": 29
+  },
+  {
+   "id": "s_ml14_v1",
+   "voice": "ev",
+   "text": "Çekiliyor! Akıllıca. Korkakça ama akıllıca.",
+   "seed": 83
+  }
+ ]
+}
