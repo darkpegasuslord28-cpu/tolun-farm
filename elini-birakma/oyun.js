@@ -196,8 +196,10 @@ function lobi(){if(OYNA||!KOD)return;const e=$('#lobi');$('#menu').classList.rem
   $('#lM').onclick=mik;if(E()&&BEN.hazir&&KAR.hazir&&b){basla();AG.yolla({t:'bas',g:G});oyunaGir()}}
 async function mik(){sesAc();try{await AG.mikAc()}catch{DURUM='';alert('Mikrofona izin verilmedi. İstersen telefonla konuşarak oynayın.')}lobi()}
 function gir(ev){const ad=$('#ad').value.trim().replace(/[<>&]/g,'')||(ev?'Abi':'Kardeş');BEN.ad=ad;dep.yaz('ad',ad);sesAc();tam();ben=ev?0:1;if(ev)KOD=kodYap();AG.ev=ev;if(window.Peer||location.search.includes('net=bc'))AG.kur(KOD,ev);lobi()}
-const tamMi=()=>!!(document.fullscreenElement||document.webkitFullscreenElement)||APP;
-let tamIs=0;async function tam(){try{navigator.wakeLock?.request('screen').catch(()=>{})}catch{}if(APP){screen.orientation?.lock?.('landscape').catch(()=>{});return}if(tamMi()||tamIs)return;tamIs=1;const e=document.documentElement;try{if(e.requestFullscreen)await e.requestFullscreen({navigationUI:'hide'});else e.webkitRequestFullscreen?.()}catch{}tamIs=0;try{await screen.orientation?.lock?.('landscape')}catch{}tamDur()}
+const kapli=()=>Math.max(innerWidth,innerHeight)>=Math.max(screen.width,screen.height)-4&&Math.min(innerWidth,innerHeight)>=Math.min(screen.width,screen.height)-4;
+// uygulama gibi açılmak tam ekran demek değil: üst çubuk hâlâ duruyor olabilir
+const tamMi=()=>!!(document.fullscreenElement||document.webkitFullscreenElement)||matchMedia('(display-mode: fullscreen)').matches&&(kapli()||tamDn>2);
+let tamIs=0,tamDn=0;async function tam(){try{navigator.wakeLock?.request('screen').catch(()=>{})}catch{}if(APP)screen.orientation?.lock?.('landscape')?.catch?.(()=>{});if(tamMi()||tamIs)return;tamIs=1;tamDn++;const e=document.documentElement;try{if(e.requestFullscreen)await e.requestFullscreen({navigationUI:'hide'});else e.webkitRequestFullscreen?.()}catch{}tamIs=0;try{await screen.orientation?.lock?.('landscape')}catch{}tamDur()}
 function tamDur(){$('#bT').style.display=!fareOK&&!IOS&&!tamMi()?'block':'none';setTimeout(boyut,80);setTimeout(boyut,450)}
 document.addEventListener('fullscreenchange',tamDur);document.addEventListener('webkitfullscreenchange',tamDur);
 let YUKLE=null;addEventListener('beforeinstallprompt',e=>{e.preventDefault();YUKLE=e;$('#bY').style.display='block'});addEventListener('appinstalled',()=>{$('#bY').style.display='none';$('#dur').textContent='Yüklendi. Oyunu ana ekrandaki simgeden aç.'});
