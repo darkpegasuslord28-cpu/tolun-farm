@@ -1,0 +1,15 @@
+{
+ "id": "ezan_b7",
+ "title": "Akşam Ezanı",
+ "caption": "nostalgic accordion waltz, very deep bass male voice answered by bright crystal girl soprano, mandolin, accordion, soft strings, music box, tender twilight, clear diction",
+ "bpm": 96,
+ "keyscale": "G major",
+ "lyrics": "[Chorus - male vocal, very deep bass, low and warm, sung immediately]\nAkşam ezanı okundu, yandı sokak lambası\ncebimde misketler, dizimde çocukluk yarası\n\n[Chorus - girl vocal, bright crystal high soprano, solo]\nBalkondan seslendi annem: \"Hadi, sofra kuruldu!\"\nbeş dakika daha anne, gökyüzü mora boyandı\n\n[Outro - both voices together, soft]",
+ "duration": 52,
+ "steps": 14,
+ "lang": "tr",
+ "seed": 7,
+ "gen_seconds": 340,
+ "model": "ACE-Step 1.5 turbo (MIT)",
+ "credit": "Music generated with ACE-Step 1.5 (MIT License)"
+}
