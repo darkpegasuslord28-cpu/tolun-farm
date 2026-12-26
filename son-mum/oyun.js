@@ -55,8 +55,8 @@ function konus(r,o={}){if(!REP[r])return;const p=szOnc(r),t=szSimdi(),kal=SZ.b-t
   if(kal>0){if(p==1)return;if(p<4&&(SZ.p>1||kal<1.3)){if(!SZ.q||p>=SZ.q.p)SZ.q={r,o,p,z:t+(p==3?8:5)};return}szKes()}
   if(p==4)SZ.q=null;szBasla(r,o,p)}
 function szBasla(r,o,p){const s=REP[r],n=++SZ.n,t=szSimdi(),[x,y,z]=evYer(),HZL=.94;if(r[0]=='s')sonra(25,()=>{delete TMP['rep/'+r]});
-  const son=d=>{SZ.b=szSimdi()+d;clearTimeout(SZ.z);SZ.z=setTimeout(szSira,d*1000+30)};Object.assign(SZ,{p,r});son(Math.max(1.4,s.length*.09));
-  SZ.h=ses(r,{rep:1,x:o.x??x,y:o.y??y,z:o.z??z,v:o.v??1.7,hiz:HZL,ref:3.4,filtre:o.fis?'fisilti':undefined,yan:.5});
+  const son=d=>{SZ.b=szSimdi()+d;clearTimeout(SZ.z);SZ.z=setTimeout(szSira,d*1000+30)};Object.assign(SZ,{p,r,bag:!!o.bag});son(Math.max(1.4,s.length*.09));
+  SZ.h=ses(r,{rep:1,x:o.x??x,y:o.y??y,z:o.z??z,v:(o.v??1.7)*(o.bag?1.3:1),hiz:HZL,ref:3.4,filtre:o.fis?'fisilti':undefined,yan:.5});
   if(ac&&!SUS)al('rep/'+r).then(b=>{if(SZ.n!=n)return;const d=b?b.duration/HZL+.25:.1;son(d);for(const f of SZ.on)f(d);if(SRK&&T0<SRK.b&&SRK.g){const g=SRK.g.gain,v=SRK.sv||=g.value,a=ac.currentTime;g.cancelScheduledValues(a);g.setTargetAtTime(v*.25,a,.12);g.setTargetAtTime(v,a+d,.3)}});
   altyazi(o.alt||s,Math.max(2.4,s.length*.085))}
 // söz bitince sıradaki; bayatladıysa atlanır
