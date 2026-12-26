@@ -1,0 +1,350 @@
+{
+ "name": "masa13g",
+ "lang": "tr",
+ "voices": {
+  "ev": {
+   "ref": "piper:en_US-norman-medium",
+   "pitch": -3.5,
+   "exag": 0.78,
+   "cfg": 0.42
+  }
+ },
+ "lines": [
+  {
+   "id": "s_y_efendim11_v0",
+   "voice": "ev",
+   "text": "Adımı duydum. İyi bir şey de.",
+   "seed": 29
+  },
+  {
+   "id": "s_y_efendim11_v1",
+   "voice": "ev",
+   "text": "Adımı duydum. İyi bir şey de.",
+   "seed": 83
+  },
+  {
+   "id": "s_y_eh11_v0",
+   "voice": "ev",
+   "text": "Yüzde elli evet, yüzde elli yandın.",
+   "seed": 29
+  },
+  {
+   "id": "s_y_eh11_v1",
+   "voice": "ev",
+   "text": "Yüzde elli evet, yüzde elli yandın.",
+   "seed": 83
+  },
+  {
+   "id": "s_y_kim7_v0",
+   "voice": "ev",
+   "text": "Hepiniz. Topluca rezilsiniz.",
+   "seed": 29
+  },
+  {
+   "id": "s_y_kim7_v1",
+   "voice": "ev",
+   "text": "Hepiniz. Topluca rezilsiniz.",
+   "seed": 83
+  },
+  {
+   "id": "s_y_zaman3_v0",
+   "voice": "ev",
+   "text": "Salı günü. Hangi salı olduğunu söylemem.",
+   "seed": 29
+  },
+  {
+   "id": "s_y_zaman3_v1",
+   "voice": "ev",
+   "text": "Salı günü. Hangi salı olduğunu söylemem.",
+   "seed": 83
+  },
+  {
+   "id": "s_y_ne4_v0",
+   "voice": "ev",
+   "text": "Bir bilene sor. Yani bana değil.",
+   "seed": 29
+  },
+  {
+   "id": "s_y_ne4_v1",
+   "voice": "ev",
+   "text": "Bir bilene sor. Yani bana değil.",
+   "seed": 83
+  },
+  {
+   "id": "s_y_genel10_v0",
+   "voice": "ev",
+   "text": "Terapistin buna ne diyor?",
+   "seed": 29
+  },
+  {
+   "id": "s_y_genel10_v1",
+   "voice": "ev",
+   "text": "Terapistin buna ne diyor?",
+   "seed": 83
+  },
+  {
+   "id": "s_y_genel18_v0",
+   "voice": "ev",
+   "text": "Bu cümleyi kurarken beynin yardım istedi mi?",
+   "seed": 29
+  },
+  {
+   "id": "s_y_genel18_v1",
+   "voice": "ev",
+   "text": "Bu cümleyi kurarken beynin yardım istedi mi?",
+   "seed": 83
+  },
+  {
+   "id": "s_y_yal14_v0",
+   "voice": "ev",
+   "text": "Bir mum için bu hâle düşülür mü? Düşülürmüş.",
+   "seed": 29
+  },
+  {
+   "id": "s_y_yal14_v1",
+   "voice": "ev",
+   "text": "Bir mum için bu hâle düşülür mü? Düşülürmüş.",
+   "seed": 83
+  },
+  {
+   "id": "s_y_kufur6_v0",
+   "voice": "ev",
+   "text": "Dilini ısır. Ya da ben ısırayım.",
+   "seed": 29
+  },
+  {
+   "id": "s_y_kufur6_v1",
+   "voice": "ev",
+   "text": "Dilini ısır. Ya da ben ısırayım.",
+   "seed": 83
+  },
+  {
+   "id": "s_y_selam5_v0",
+   "voice": "ev",
+   "text": "Oo, kimleri görüyorum. Keşke görmeseydim.",
+   "seed": 29
+  },
+  {
+   "id": "s_y_selam5_v1",
+   "voice": "ev",
+   "text": "Oo, kimleri görüyorum. Keşke görmeseydim.",
+   "seed": 83
+  },
+  {
+   "id": "s_y_ask3_v0",
+   "voice": "ev",
+   "text": "Eski sevgilini mi düşünüyorsun? O seni düşünmüyor.",
+   "seed": 29
+  },
+  {
+   "id": "s_y_ask3_v1",
+   "voice": "ev",
+   "text": "Eski sevgilini mi düşünüyorsun? O seni düşünmüyor.",
+   "seed": 83
+  },
+  {
+   "id": "s_y_korkmaz3_v0",
+   "voice": "ev",
+   "text": "Tamam cesur yürek. Işığı kapatıyorum.",
+   "seed": 29
+  },
+  {
+   "id": "s_y_korkmaz3_v1",
+   "voice": "ev",
+   "text": "Tamam cesur yürek. Işığı kapatıyorum.",
+   "seed": 83
+  },
+  {
+   "id": "s_y_sagol3_v0",
+   "voice": "ev",
+   "text": "Teşekkür karın doyurmuyor. Karnım da yok zaten.",
+   "seed": 29
+  },
+  {
+   "id": "s_y_sagol3_v1",
+   "voice": "ev",
+   "text": "Teşekkür karın doyurmuyor. Karnım da yok zaten.",
+   "seed": 83
+  },
+  {
+   "id": "s_y_kazan4_v0",
+   "voice": "ev",
+   "text": "Yazı tura attım. Para bile kararsız kaldı.",
+   "seed": 29
+  },
+  {
+   "id": "s_y_kazan4_v1",
+   "voice": "ev",
+   "text": "Yazı tura attım. Para bile kararsız kaldı.",
+   "seed": 83
+  },
+  {
+   "id": "s_y_git3_v0",
+   "voice": "ev",
+   "text": "Gidemezsin. Kapıyı kilitledim, anahtarı yuttum.",
+   "seed": 29
+  },
+  {
+   "id": "s_y_git3_v1",
+   "voice": "ev",
+   "text": "Gidemezsin. Kapıyı kilitledim, anahtarı yuttum.",
+   "seed": 83
+  },
+  {
+   "id": "s_y_yas2_v0",
+   "voice": "ev",
+   "text": "Yaşımı söylersem emekli maaşımı keserler.",
+   "seed": 29
+  },
+  {
+   "id": "s_y_yas2_v1",
+   "voice": "ev",
+   "text": "Yaşımı söylersem emekli maaşımı keserler.",
+   "seed": 83
+  },
+  {
+   "id": "s_y_fikra13_v0",
+   "voice": "ev",
+   "text": "Vampir kan bankasına gitmiş. Memur sormuş: Bağış mı? Vampir: Hayır, para çekme.",
+   "seed": 29
+  },
+  {
+   "id": "s_y_fikra13_v1",
+   "voice": "ev",
+   "text": "Vampir kan bankasına gitmiş. Memur sormuş: Bağış mı? Vampir: Hayır, para çekme.",
+   "seed": 83
+  },
+  {
+   "id": "s_y_laf8_v0",
+   "voice": "ev",
+   "text": "Navigasyon bile ona “sen bilirsin” diyor.",
+   "seed": 29
+  },
+  {
+   "id": "s_y_laf8_v1",
+   "voice": "ev",
+   "text": "Navigasyon bile ona “sen bilirsin” diyor.",
+   "seed": 83
+  },
+  {
+   "id": "s_y_soyun4_v0",
+   "voice": "ev",
+   "text": "O dediğini yaparız ama kelepçenin anahtarı kayıp.",
+   "seed": 29
+  },
+  {
+   "id": "s_y_soyun4_v1",
+   "voice": "ev",
+   "text": "O dediğini yaparız ama kelepçenin anahtarı kayıp.",
+   "seed": 83
+  },
+  {
+   "id": "s_y_kelepce1_v0",
+   "voice": "ev",
+   "text": "Kelepçe mi istediniz? Anahtarı yok, baştan söyleyeyim.",
+   "seed": 29
+  },
+  {
+   "id": "s_y_kelepce1_v1",
+   "voice": "ev",
+   "text": "Kelepçe mi istediniz? Anahtarı yok, baştan söyleyeyim.",
+   "seed": 83
+  },
+  {
+   "id": "s_tk7_v0",
+   "voice": "ev",
+   "text": "Ruhun bile izlerken bedeninden çıktı.",
+   "seed": 29
+  },
+  {
+   "id": "s_tk7_v1",
+   "voice": "ev",
+   "text": "Ruhun bile izlerken bedeninden çıktı.",
+   "seed": 83
+  },
+  {
+   "id": "s_tk15_v0",
+   "voice": "ev",
+   "text": "Bu kayıp aileden mi geliyor?",
+   "seed": 29
+  },
+  {
+   "id": "s_tk15_v1",
+   "voice": "ev",
+   "text": "Bu kayıp aileden mi geliyor?",
+   "seed": 83
+  },
+  {
+   "id": "s_lf5_v0",
+   "voice": "ev",
+   "text": "Masanın altında bir el var. Kimin olduğunu saymayalım.",
+   "seed": 29
+  },
+  {
+   "id": "s_lf5_v1",
+   "voice": "ev",
+   "text": "Masanın altında bir el var. Kimin olduğunu saymayalım.",
+   "seed": 83
+  },
+  {
+   "id": "s_lf13_v0",
+   "voice": "ev",
+   "text": "Bir bardak su getirin. Bana değil, ezik oynayana.",
+   "seed": 29
+  },
+  {
+   "id": "s_lf13_v1",
+   "voice": "ev",
+   "text": "Bir bardak su getirin. Bana değil, ezik oynayana.",
+   "seed": 83
+  },
+  {
+   "id": "s_kr5_v0",
+   "voice": "ev",
+   "text": "Bu kırbaç dedemden kalma. İlişkisi de öyle bitti.",
+   "seed": 29
+  },
+  {
+   "id": "s_kr5_v1",
+   "voice": "ev",
+   "text": "Bu kırbaç dedemden kalma. İlişkisi de öyle bitti.",
+   "seed": 83
+  },
+  {
+   "id": "s_gl1_v0",
+   "voice": "ev",
+   "text": "Gol! Seyirciler mezardan kalktı.",
+   "seed": 29
+  },
+  {
+   "id": "s_gl1_v1",
+   "voice": "ev",
+   "text": "Gol! Seyirciler mezardan kalktı.",
+   "seed": 83
+  },
+  {
+   "id": "s_ml5_v0",
+   "voice": "ev",
+   "text": "Doğru! Tamamen şans ama doğru!",
+   "seed": 29
+  },
+  {
+   "id": "s_ml5_v1",
+   "voice": "ev",
+   "text": "Doğru! Tamamen şans ama doğru!",
+   "seed": 83
+  },
+  {
+   "id": "s_ml13_v0",
+   "voice": "ev",
+   "text": "Telefon jokeri! Arkadaşını aradık, açmak istemedi.",
+   "seed": 29
+  },
+  {
+   "id": "s_ml13_v1",
+   "voice": "ev",
+   "text": "Telefon jokeri! Arkadaşını aradık, açmak istemedi.",
+   "seed": 83
+  }
+ ]
+}
