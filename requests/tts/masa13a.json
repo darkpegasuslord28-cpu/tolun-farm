@@ -1,0 +1,362 @@
+{
+ "name": "masa13a",
+ "lang": "tr",
+ "voices": {
+  "ev": {
+   "ref": "piper:en_US-norman-medium",
+   "pitch": -3.5,
+   "exag": 0.78,
+   "cfg": 0.42
+  }
+ },
+ "lines": [
+  {
+   "id": "s_y_efendim5_v0",
+   "voice": "ev",
+   "text": "Dinliyorum, söyle bakalım.",
+   "seed": 29
+  },
+  {
+   "id": "s_y_efendim5_v1",
+   "voice": "ev",
+   "text": "Dinliyorum, söyle bakalım.",
+   "seed": 83
+  },
+  {
+   "id": "s_y_efendim13_v0",
+   "voice": "ev",
+   "text": "Çağırdın, geldim. Hesap sende.",
+   "seed": 29
+  },
+  {
+   "id": "s_y_efendim13_v1",
+   "voice": "ev",
+   "text": "Çağırdın, geldim. Hesap sende.",
+   "seed": 83
+  },
+  {
+   "id": "s_y_eh13_v0",
+   "voice": "ev",
+   "text": "İmkânsız. Ama senden beklenir.",
+   "seed": 29
+  },
+  {
+   "id": "s_y_eh13_v1",
+   "voice": "ev",
+   "text": "İmkânsız. Ama senden beklenir.",
+   "seed": 83
+  },
+  {
+   "id": "s_y_kim9_v0",
+   "voice": "ev",
+   "text": "Cevap, en çok bağıran.",
+   "seed": 29
+  },
+  {
+   "id": "s_y_kim9_v1",
+   "voice": "ev",
+   "text": "Cevap, en çok bağıran.",
+   "seed": 83
+  },
+  {
+   "id": "s_y_zaman5_v0",
+   "voice": "ev",
+   "text": "Beş dakika sonra. Dört yüz yıldır öyle diyorum.",
+   "seed": 29
+  },
+  {
+   "id": "s_y_zaman5_v1",
+   "voice": "ev",
+   "text": "Beş dakika sonra. Dört yüz yıldır öyle diyorum.",
+   "seed": 83
+  },
+  {
+   "id": "s_y_ne6_v0",
+   "voice": "ev",
+   "text": "Ansiklopedi miyim ben? Hayaletim.",
+   "seed": 29
+  },
+  {
+   "id": "s_y_ne6_v1",
+   "voice": "ev",
+   "text": "Ansiklopedi miyim ben? Hayaletim.",
+   "seed": 83
+  },
+  {
+   "id": "s_y_genel12_v0",
+   "voice": "ev",
+   "text": "Sen konuşunca mumlar kendini söndürmek istiyor.",
+   "seed": 29
+  },
+  {
+   "id": "s_y_genel12_v1",
+   "voice": "ev",
+   "text": "Sen konuşunca mumlar kendini söndürmek istiyor.",
+   "seed": 83
+  },
+  {
+   "id": "s_y_anlamadi5_v0",
+   "voice": "ev",
+   "text": "Kelimeleri tek tek yolla, birleştiririm.",
+   "seed": 29
+  },
+  {
+   "id": "s_y_anlamadi5_v1",
+   "voice": "ev",
+   "text": "Kelimeleri tek tek yolla, birleştiririm.",
+   "seed": 83
+  },
+  {
+   "id": "s_y_yal16_v0",
+   "voice": "ev",
+   "text": "Olur. Bir böbrek karşılığında.",
+   "seed": 29
+  },
+  {
+   "id": "s_y_yal16_v1",
+   "voice": "ev",
+   "text": "Olur. Bir böbrek karşılığında.",
+   "seed": 83
+  },
+  {
+   "id": "s_y_kufur8_v0",
+   "voice": "ev",
+   "text": "Annen bu ağızla mı öpüyor seni?",
+   "seed": 29
+  },
+  {
+   "id": "s_y_kufur8_v1",
+   "voice": "ev",
+   "text": "Annen bu ağızla mı öpüyor seni?",
+   "seed": 83
+  },
+  {
+   "id": "s_y_sev3_v0",
+   "voice": "ev",
+   "text": "Beni sevme. Sonuncusu bahçede gömülü.",
+   "seed": 29
+  },
+  {
+   "id": "s_y_sev3_v1",
+   "voice": "ev",
+   "text": "Beni sevme. Sonuncusu bahçede gömülü.",
+   "seed": 83
+  },
+  {
+   "id": "s_y_iltifat3_v0",
+   "voice": "ev",
+   "text": "Yağ çekme, mum tutuşur.",
+   "seed": 29
+  },
+  {
+   "id": "s_y_iltifat3_v1",
+   "voice": "ev",
+   "text": "Yağ çekme, mum tutuşur.",
+   "seed": 83
+  },
+  {
+   "id": "s_y_sikil3_v0",
+   "voice": "ev",
+   "text": "Sıkıldın mı? Al sana heyecan: Arkana bak.",
+   "seed": 29
+  },
+  {
+   "id": "s_y_sikil3_v1",
+   "voice": "ev",
+   "text": "Sıkıldın mı? Al sana heyecan: Arkana bak.",
+   "seed": 83
+  },
+  {
+   "id": "s_y_ozur2_v0",
+   "voice": "ev",
+   "text": "Özür güzel. Yanında tatlı da olsaydı.",
+   "seed": 29
+  },
+  {
+   "id": "s_y_ozur2_v1",
+   "voice": "ev",
+   "text": "Özür güzel. Yanında tatlı da olsaydı.",
+   "seed": 83
+  },
+  {
+   "id": "s_y_enkotu3_v0",
+   "voice": "ev",
+   "text": "İsim veremem ama şu an “ben miyim?” diye düşünen.",
+   "seed": 29
+  },
+  {
+   "id": "s_y_enkotu3_v1",
+   "voice": "ev",
+   "text": "İsim veremem ama şu an “ben miyim?” diye düşünen.",
+   "seed": 83
+  },
+  {
+   "id": "s_y_meydan2_v0",
+   "voice": "ev",
+   "text": "Bu özgüven nereden geliyor? İadesi var mı?",
+   "seed": 29
+  },
+  {
+   "id": "s_y_meydan2_v1",
+   "voice": "ev",
+   "text": "Bu özgüven nereden geliyor? İadesi var mı?",
+   "seed": 83
+  },
+  {
+   "id": "s_y_fikra7_v0",
+   "voice": "ev",
+   "text": "Adamın biri doktora demiş ki: Doktor bey, geceleri kendimi mum sanıyorum. Doktor demiş ki: Işığı kapatınca sönersin.",
+   "seed": 29
+  },
+  {
+   "id": "s_y_fikra7_v1",
+   "voice": "ev",
+   "text": "Adamın biri doktora demiş ki: Doktor bey, geceleri kendimi mum sanıyorum. Doktor demiş ki: Işığı kapatınca sönersin.",
+   "seed": 83
+  },
+  {
+   "id": "s_y_laf2_v0",
+   "voice": "ev",
+   "text": "Bu arkadaş yedek lastik gibi: Var ama kimse kullanmıyor.",
+   "seed": 29
+  },
+  {
+   "id": "s_y_laf2_v1",
+   "voice": "ev",
+   "text": "Bu arkadaş yedek lastik gibi: Var ama kimse kullanmıyor.",
+   "seed": 83
+  },
+  {
+   "id": "s_y_laf10_v0",
+   "voice": "ev",
+   "text": "Bunu yaratırken biri çay molasına çıkmış.",
+   "seed": 29
+  },
+  {
+   "id": "s_y_laf10_v1",
+   "voice": "ev",
+   "text": "Bunu yaratırken biri çay molasına çıkmış.",
+   "seed": 83
+  },
+  {
+   "id": "s_y_evlen2_v0",
+   "voice": "ev",
+   "text": "Teklifini annene ileteceğim. O da reddeder.",
+   "seed": 29
+  },
+  {
+   "id": "s_y_evlen2_v1",
+   "voice": "ev",
+   "text": "Teklifini annene ileteceğim. O da reddeder.",
+   "seed": 83
+  },
+  {
+   "id": "s_tk1_v0",
+   "voice": "ev",
+   "text": "Bu nasıl kaybetmek? Ders olarak okutulur.",
+   "seed": 29
+  },
+  {
+   "id": "s_tk1_v1",
+   "voice": "ev",
+   "text": "Bu nasıl kaybetmek? Ders olarak okutulur.",
+   "seed": 83
+  },
+  {
+   "id": "s_tk9_v0",
+   "voice": "ev",
+   "text": "Bu performansla tabut bile iade edilir.",
+   "seed": 29
+  },
+  {
+   "id": "s_tk9_v1",
+   "voice": "ev",
+   "text": "Bu performansla tabut bile iade edilir.",
+   "seed": 83
+  },
+  {
+   "id": "s_tk17_v0",
+   "voice": "ev",
+   "text": "İnternet mi dondu, sen mi?",
+   "seed": 29
+  },
+  {
+   "id": "s_tk17_v1",
+   "voice": "ev",
+   "text": "İnternet mi dondu, sen mi?",
+   "seed": 83
+  },
+  {
+   "id": "s_lf7_v0",
+   "voice": "ev",
+   "text": "Romantik ortam, mum ışığı… Keşke yüzleriniz olmasaydı.",
+   "seed": 29
+  },
+  {
+   "id": "s_lf7_v1",
+   "voice": "ev",
+   "text": "Romantik ortam, mum ışığı… Keşke yüzleriniz olmasaydı.",
+   "seed": 83
+  },
+  {
+   "id": "s_lf15_v0",
+   "voice": "ev",
+   "text": "Sessizce oturun. Dolaptaki uyandı.",
+   "seed": 29
+  },
+  {
+   "id": "s_lf15_v1",
+   "voice": "ev",
+   "text": "Sessizce oturun. Dolaptaki uyandı.",
+   "seed": 83
+  },
+  {
+   "id": "s_kr7_v0",
+   "voice": "ev",
+   "text": "Güvenli kelime neydi? Yoktu, doğru.",
+   "seed": 29
+  },
+  {
+   "id": "s_kr7_v1",
+   "voice": "ev",
+   "text": "Güvenli kelime neydi? Yoktu, doğru.",
+   "seed": 83
+  },
+  {
+   "id": "s_gl3_v0",
+   "voice": "ev",
+   "text": "Bu top kaleye değil, kalbime girdi.",
+   "seed": 29
+  },
+  {
+   "id": "s_gl3_v1",
+   "voice": "ev",
+   "text": "Bu top kaleye değil, kalbime girdi.",
+   "seed": 83
+  },
+  {
+   "id": "s_ml7_v0",
+   "voice": "ev",
+   "text": "Doğru. Bunu bilmene ailecek şaşırdık.",
+   "seed": 29
+  },
+  {
+   "id": "s_ml7_v1",
+   "voice": "ev",
+   "text": "Doğru. Bunu bilmene ailecek şaşırdık.",
+   "seed": 83
+  },
+  {
+   "id": "s_ml15_v0",
+   "voice": "ev",
+   "text": "Bir milyon! İnanmıyorum. Hile varsa sonra öderim, yani ödemem.",
+   "seed": 29
+  },
+  {
+   "id": "s_ml15_v1",
+   "voice": "ev",
+   "text": "Bir milyon! İnanmıyorum. Hile varsa sonra öderim, yani ödemem.",
+   "seed": 83
+  }
+ ]
+}
