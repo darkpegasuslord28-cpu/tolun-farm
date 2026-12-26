@@ -1,0 +1,362 @@
+{
+ "name": "masa14a",
+ "lang": "tr",
+ "voices": {
+  "ev": {
+   "ref": "piper:en_US-norman-medium",
+   "pitch": -3.5,
+   "exag": 0.8,
+   "cfg": 0.42
+  }
+ },
+ "lines": [
+  {
+   "id": "s_fav1_v0",
+   "voice": "ev",
+   "text": "Kararımı verdim. Bu masadan birini kendime eş seçiyorum!",
+   "seed": 29
+  },
+  {
+   "id": "s_fav1_v1",
+   "voice": "ev",
+   "text": "Kararımı verdim. Bu masadan birini kendime eş seçiyorum!",
+   "seed": 83
+  },
+  {
+   "id": "s_fav3_v0",
+   "voice": "ev",
+   "text": "Dikkat! Bu gece biri benimle evli. Kendisi yeni öğreniyor.",
+   "seed": 29
+  },
+  {
+   "id": "s_fav3_v1",
+   "voice": "ev",
+   "text": "Dikkat! Bu gece biri benimle evli. Kendisi yeni öğreniyor.",
+   "seed": 83
+  },
+  {
+   "id": "s_fav_ogul1_v0",
+   "voice": "ev",
+   "text": "Oğulcan, bu gece benim eşimsin. Çeyizini getir.",
+   "seed": 29
+  },
+  {
+   "id": "s_fav_ogul1_v1",
+   "voice": "ev",
+   "text": "Oğulcan, bu gece benim eşimsin. Çeyizini getir.",
+   "seed": 83
+  },
+  {
+   "id": "s_fvh1_v0",
+   "voice": "ev",
+   "text": "Eşime küçük bir hediye. Size de selam söyledi.",
+   "seed": 29
+  },
+  {
+   "id": "s_fvh1_v1",
+   "voice": "ev",
+   "text": "Eşime küçük bir hediye. Size de selam söyledi.",
+   "seed": 83
+  },
+  {
+   "id": "s_fvh3_v0",
+   "voice": "ev",
+   "text": "Rüşvet değil bu, sevgi.",
+   "seed": 29
+  },
+  {
+   "id": "s_fvh3_v1",
+   "voice": "ev",
+   "text": "Rüşvet değil bu, sevgi.",
+   "seed": 83
+  },
+  {
+   "id": "s_fvh5_v0",
+   "voice": "ev",
+   "text": "Bunu ona verdim, çünkü ötekiler çok çirkin.",
+   "seed": 29
+  },
+  {
+   "id": "s_fvh5_v1",
+   "voice": "ev",
+   "text": "Bunu ona verdim, çünkü ötekiler çok çirkin.",
+   "seed": 83
+  },
+  {
+   "id": "s_fvi2_v0",
+   "voice": "ev",
+   "text": "Eşime kopya verdim. Evet, gözünüzün önünde.",
+   "seed": 29
+  },
+  {
+   "id": "s_fvi2_v1",
+   "voice": "ev",
+   "text": "Eşime kopya verdim. Evet, gözünüzün önünde.",
+   "seed": 83
+  },
+  {
+   "id": "s_fvk1_v0",
+   "voice": "ev",
+   "text": "Kiminle konuşuyorsun sen? Ben buradayım!",
+   "seed": 29
+  },
+  {
+   "id": "s_fvk1_v1",
+   "voice": "ev",
+   "text": "Kiminle konuşuyorsun sen? Ben buradayım!",
+   "seed": 83
+  },
+  {
+   "id": "s_fvk3_v0",
+   "voice": "ev",
+   "text": "Eşimin yanına yakın oturmayın dedim lan!",
+   "seed": 29
+  },
+  {
+   "id": "s_fvk3_v1",
+   "voice": "ev",
+   "text": "Eşimin yanına yakın oturmayın dedim lan!",
+   "seed": 83
+  },
+  {
+   "id": "s_fvk5_v0",
+   "voice": "ev",
+   "text": "Bu gülüş kime? Bana hiç öyle gülmedin.",
+   "seed": 29
+  },
+  {
+   "id": "s_fvk5_v1",
+   "voice": "ev",
+   "text": "Bu gülüş kime? Bana hiç öyle gülmedin.",
+   "seed": 83
+  },
+  {
+   "id": "s_fvs2_v0",
+   "voice": "ev",
+   "text": "Kes lan! Bu evin sahibi kim?",
+   "seed": 29
+  },
+  {
+   "id": "s_fvs2_v1",
+   "voice": "ev",
+   "text": "Kes lan! Bu evin sahibi kim?",
+   "seed": 83
+  },
+  {
+   "id": "s_fvs4_v0",
+   "voice": "ev",
+   "text": "Kuralı ben koydum, ben bozarım.",
+   "seed": 29
+  },
+  {
+   "id": "s_fvs4_v1",
+   "voice": "ev",
+   "text": "Kuralı ben koydum, ben bozarım.",
+   "seed": 83
+  },
+  {
+   "id": "s_fvs6_v0",
+   "voice": "ev",
+   "text": "Çeneni kapat, yoksa mumunu ben üflerim.",
+   "seed": 29
+  },
+  {
+   "id": "s_fvs6_v1",
+   "voice": "ev",
+   "text": "Çeneni kapat, yoksa mumunu ben üflerim.",
+   "seed": 83
+  },
+  {
+   "id": "s_fvb2_v0",
+   "voice": "ev",
+   "text": "Bitti. Beni hak etmiyorsun. Sıradaki!",
+   "seed": 29
+  },
+  {
+   "id": "s_fvb2_v1",
+   "voice": "ev",
+   "text": "Bitti. Beni hak etmiyorsun. Sıradaki!",
+   "seed": 83
+  },
+  {
+   "id": "s_fvd1_v0",
+   "voice": "ev",
+   "text": "Eşim kaybetmedi. Hakem benim, sonucu değiştirdim.",
+   "seed": 29
+  },
+  {
+   "id": "s_fvd1_v1",
+   "voice": "ev",
+   "text": "Eşim kaybetmedi. Hakem benim, sonucu değiştirdim.",
+   "seed": 83
+  },
+  {
+   "id": "s_fvd3_v0",
+   "voice": "ev",
+   "text": "Kural mı? Yırttım onu.",
+   "seed": 29
+  },
+  {
+   "id": "s_fvd3_v1",
+   "voice": "ev",
+   "text": "Kural mı? Yırttım onu.",
+   "seed": 83
+  },
+  {
+   "id": "s_y_kufur11_v0",
+   "voice": "ev",
+   "text": "Ne diyorsun lan sen?",
+   "seed": 29
+  },
+  {
+   "id": "s_y_kufur11_v1",
+   "voice": "ev",
+   "text": "Ne diyorsun lan sen?",
+   "seed": 83
+  },
+  {
+   "id": "s_y_kufur13_v0",
+   "voice": "ev",
+   "text": "O küfrü alır, katlar, geri veririm.",
+   "seed": 29
+  },
+  {
+   "id": "s_y_kufur13_v1",
+   "voice": "ev",
+   "text": "O küfrü alır, katlar, geri veririm.",
+   "seed": 83
+  },
+  {
+   "id": "s_y_genel19_v0",
+   "voice": "ev",
+   "text": "Lan ne anlattın be, beynim aktı.",
+   "seed": 29
+  },
+  {
+   "id": "s_y_genel19_v1",
+   "voice": "ev",
+   "text": "Lan ne anlattın be, beynim aktı.",
+   "seed": 83
+  },
+  {
+   "id": "s_y_genel21_v0",
+   "voice": "ev",
+   "text": "Hiç sikimde değil ama anlat, vakit geçsin.",
+   "seed": 29
+  },
+  {
+   "id": "s_y_genel21_v1",
+   "voice": "ev",
+   "text": "Hiç sikimde değil ama anlat, vakit geçsin.",
+   "seed": 83
+  },
+  {
+   "id": "s_y_yal21_v0",
+   "voice": "ev",
+   "text": "Hak mı? Nah alırsın.",
+   "seed": 29
+  },
+  {
+   "id": "s_y_yal21_v1",
+   "voice": "ev",
+   "text": "Hak mı? Nah alırsın.",
+   "seed": 83
+  },
+  {
+   "id": "s_y_yal23_v0",
+   "voice": "ev",
+   "text": "Sana hak verene kadar kendime mezar kazarım.",
+   "seed": 29
+  },
+  {
+   "id": "s_y_yal23_v1",
+   "voice": "ev",
+   "text": "Sana hak verene kadar kendime mezar kazarım.",
+   "seed": 83
+  },
+  {
+   "id": "s_y_laf14_v0",
+   "voice": "ev",
+   "text": "Bu arkadaşın beyni tatile gitmiş, dönüş bileti almamış.",
+   "seed": 29
+  },
+  {
+   "id": "s_y_laf14_v1",
+   "voice": "ev",
+   "text": "Bu arkadaşın beyni tatile gitmiş, dönüş bileti almamış.",
+   "seed": 83
+  },
+  {
+   "id": "s_y_eh16_v0",
+   "voice": "ev",
+   "text": "Evet lan, evet. Rahatladın mı?",
+   "seed": 29
+  },
+  {
+   "id": "s_y_eh16_v1",
+   "voice": "ev",
+   "text": "Evet lan, evet. Rahatladın mı?",
+   "seed": 83
+  },
+  {
+   "id": "s_y_kim10_v0",
+   "voice": "ev",
+   "text": "Kim olacak lan, sen.",
+   "seed": 29
+  },
+  {
+   "id": "s_y_kim10_v1",
+   "voice": "ev",
+   "text": "Kim olacak lan, sen.",
+   "seed": 83
+  },
+  {
+   "id": "s_y_ne9_v0",
+   "voice": "ev",
+   "text": "Ne bileyim lan ben? Google mıyım?",
+   "seed": 29
+  },
+  {
+   "id": "s_y_ne9_v1",
+   "voice": "ev",
+   "text": "Ne bileyim lan ben? Google mıyım?",
+   "seed": 83
+  },
+  {
+   "id": "s_tk20_v0",
+   "voice": "ev",
+   "text": "Bok gibi oynadın. Samimi söylüyorum.",
+   "seed": 29
+  },
+  {
+   "id": "s_tk20_v1",
+   "voice": "ev",
+   "text": "Bok gibi oynadın. Samimi söylüyorum.",
+   "seed": 83
+  },
+  {
+   "id": "s_tk22_v0",
+   "voice": "ev",
+   "text": "Kıçınla oynasan daha iyiydi.",
+   "seed": 29
+  },
+  {
+   "id": "s_tk22_v1",
+   "voice": "ev",
+   "text": "Kıçınla oynasan daha iyiydi.",
+   "seed": 83
+  },
+  {
+   "id": "s_lf18_v0",
+   "voice": "ev",
+   "text": "Bu masadaki libido, mumdan çok yanıyor.",
+   "seed": 29
+  },
+  {
+   "id": "s_lf18_v1",
+   "voice": "ev",
+   "text": "Bu masadaki libido, mumdan çok yanıyor.",
+   "seed": 83
+  }
+ ]
+}
