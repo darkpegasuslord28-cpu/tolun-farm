@@ -46,7 +46,21 @@ let ALT=0,ORT=0,FL=0,TIT=0,KORKU=0,SOGU=0,SARS=0,DUMAN=0,KAR_=0,TOPA={r:0,h:0,a:
 function altyazi(s,t){if(!AYAR.alt)return;const e=$('#alt');e.textContent=s;e.style.opacity=1;ALT=T0+t}
 function orta(s,t=3){const e=$('#orta');e.innerHTML=s;e.style.opacity=1;ORT=T0+t}
 const evYer=()=>EV?.g.visible?[EV.g.position.x,2,EV.g.position.z]:[2.6,1.9,2.2];
-function konus(r,o={}){const s=REP[r];if(!s)return;if(r[0]=='s')sonra(25,()=>{delete TMP['rep/'+r]});const[x,y,z]=evYer();ses(r,{rep:1,x:o.x??x,y:o.y??y,z:o.z??z,v:o.v??1.7,hiz:.94,ref:3.4,filtre:o.fis?'fisilti':undefined,yan:.5});altyazi(s,Math.max(2.4,s.length*.085))}
+// Tek ağız: Ev Sahibi aynı anda yalnız bir şey söyler.
+// 4 oyun komutu (hemen, sözü keser) · 3 oyuncuya cevap · 2 kural ve olay · 1 laf atma (meşgulse söylenmez)
+const SZ={b:0,p:0,r:'',h:null,q:null,n:0,z:0,on:[]},szSimdi=()=>performance.now()/1000,szMesgul=()=>szSimdi()<SZ.b;
+const szOnc=r=>/^ev_(der|yat|ebe|gordum|nefes|bak)/.test(r)?4:/^s_y_/.test(r)?3:/^s_(akr|tv|kiyamet)/.test(r)?2:/^(s_|ev_(t\d|saka|osur|orta|arka|guldun|kay|bos|vur|cal|it$))/.test(r)?1:2;
+function szKes(){SZ.h?.dur(.12);SZ.h=null;SZ.b=0;SZ.n++}
+function konus(r,o={}){if(!REP[r])return;const p=szOnc(r),t=szSimdi(),kal=SZ.b-t;if(p==1&&(SZ.q||SRK&&T0<SRK.b))return;
+  if(kal>0){if(p==1)return;if(p<4&&(SZ.p>1||kal<1.3)){if(!SZ.q||p>=SZ.q.p)SZ.q={r,o,p,z:t+(p==3?8:5)};return}szKes()}
+  if(p==4)SZ.q=null;szBasla(r,o,p)}
+function szBasla(r,o,p){const s=REP[r],n=++SZ.n,t=szSimdi(),[x,y,z]=evYer(),HZL=.94;if(r[0]=='s')sonra(25,()=>{delete TMP['rep/'+r]});
+  const son=d=>{SZ.b=szSimdi()+d;clearTimeout(SZ.z);SZ.z=setTimeout(szSira,d*1000+30)};Object.assign(SZ,{p,r});son(Math.max(1.4,s.length*.09));
+  SZ.h=ses(r,{rep:1,x:o.x??x,y:o.y??y,z:o.z??z,v:o.v??1.7,hiz:HZL,ref:3.4,filtre:o.fis?'fisilti':undefined,yan:.5});
+  if(ac&&!SUS)al('rep/'+r).then(b=>{if(SZ.n!=n)return;const d=b?b.duration/HZL+.25:.1;son(d);for(const f of SZ.on)f(d);if(SRK&&T0<SRK.b&&SRK.g){const g=SRK.g.gain,v=SRK.sv||=g.value,a=ac.currentTime;g.cancelScheduledValues(a);g.setTargetAtTime(v*.25,a,.12);g.setTargetAtTime(v,a+d,.3)}});
+  altyazi(o.alt||s,Math.max(2.4,s.length*.085))}
+// söz bitince sıradaki; bayatladıysa atlanır
+function szSira(){const q=SZ.q;if(!q||szMesgul())return;SZ.q=null;if(!OYNA||!G||szSimdi()>q.z||/^ev_g_/.test(q.r)&&q.r!='ev_g_'+G.oyun)return;szBasla(q.r,q.o,q.p)}
 function vurus(v=1){ses('gong',{v:.45*v,hiz:.42,yan:.4});alcal(.7*v);try{navigator.vibrate?.([40,30,120])}catch{}}
 function cizirti(t,v=.3){if(!ac)return;const n=ac.sampleRate*t|0,b=ac.createBuffer(1,n,ac.sampleRate),d=b.getChannelData(0);for(let i=0;i<n;i++)d[i]=(Math.random()*2-1)*(.35+.65*(Math.random()<.02?1:.25))*Math.min(1,i/3000);const s=ac.createBufferSource(),f=ac.createBiquadFilter(),g=ac.createGain(),p=pan3(0,1,0,{ref:1.6});f.type='highpass';f.frequency.value=2600;g.gain.value=v;s.buffer=b;s.connect(f);f.connect(g);g.connect(p);p.connect(kuru);p.connect(yanki);s.start()}
 const YERI=i=>{const s=oturur(i);if(s>=0)return[SAND[s][0],1.2,SAND[s][1]];if(i==ben)return[BEN.x,1.4,BEN.z];const k=KISI[i];return k?[k.x,1.4+(k.y||0),k.z]:[0,1,0]};
@@ -66,7 +80,7 @@ function olayAl(m){if(!G)return;kazanc(m);if(m.n=='patla'&&m.v)sonra(.1,()=>G&&p
   case'sansus':MZDUR=0;ses('cizik',{v:1.1});orta('OTUR!',1.2);FL=.3;try{navigator.vibrate?.(90)}catch{}break;case'oturdu':sesT('sandalye1',m.i,{v:.9,uz:.9});break;
   case'arabas':ses('salter',{v:1});ses('ruzgarus',{v:.7});vurus(.7);sonra(1,()=>orta('Mumun senin renginde yanıyor.<br>Yavaş yürürsen seni duymaz.',5));break;
   case'mumaldi':if(b){ses('kibrit',{v:.7});orta('Mumun sende. Masaya dön!',3)}break;case'mumkoydu':sesT('can',m.i,{v:.8});orta(b?'Yetiştin.':tmz(AD(m.i))+' masaya döndü.',2);break;
-  case'duydu':ses('ev_yakin',{rep:1,x:m.x,y:1.9,z:m.z,v:1.8,hiz:.85,ref:2.6,yan:1});altyazi(REP.ev_yakin,2.5);break;
+  case'duydu':szKes();ses('ev_yakin',{rep:1,x:m.x,y:1.9,z:m.z,v:1.8,hiz:.85,ref:2.6,yan:1});altyazi(REP.ev_yakin,2.5);break;
   case'evyakala':if(b){YAK=1.15;ses('ciglik',{v:1.1,hiz:.55});ses('keman',{v:.7,hiz:.5,uz:1.2});vurus(1.2)}else sesT('ciglik',m.i,{v:1.1,hiz:.8,ref:3});break;
   case'kaybetti':{const n=m.l.map(i=>tmz(AD(i))).join(', ');sonra(.2,()=>konus(sec(['ev_kay1',...TASAK])));orta(`${n}<br><span style="font-size:.6em;color:#d9c6a0">${String(m.neden).replace(/[<>&]/g,'')}</span>`,4.4);ses('tramp',{v:.5,gec:.4});break}
   case'topcik':TOPA={r:1,h:G.p[m.i].sn,a:TOPA.a,ge:0,yan:0};ses('vinc',{x:0,y:.8,z:0,v:.8,ref:2.4,uz:2.6});sonra(1.8,()=>konus(sec(['ev_kay2','ev_kay2','ev_kay3'])));KORKU=Math.max(KORKU,b?.7:.3);break;

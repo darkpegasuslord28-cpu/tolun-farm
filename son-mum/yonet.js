@@ -28,7 +28,7 @@ function kulakSes(b){let e=0;for(let i=0;i<b.length;i+=4)e+=b[i]*b[i];e=Math.sqr
 function kulakBit(){KL.dol=0;KL.ses=0;KL.r.retrieveFinalResult();clearTimeout(KL.bit);KL.bit=setTimeout(soyle_,3500);dinCiz()}
 function soyle_(){KL.bit=0;const s=KL.buf.trim();KL.buf='';if(s&&OYNA&&G)iste({f:'soz',s:s.slice(0,140)})}
 setInterval(()=>{if(!OYNA||!MIK.acik)return;if(!KL.d&&KL.ac&&T0>4&&G&&!ISIN)kulakKur();else if(KL.d=='hazir')kulakTak()},1500);
-const _konus=konus;konus=function(r,o){_konus(r,o);const s=REP[r];if(s)KL.sag=Math.max(KL.sag,simdi()+Math.max(1.2,s.length*.075))};
+SZ.on.push(d=>{KL.sag=Math.max(KL.sag,simdi()+d)});
 // ================= BEYİN (oda sahibinin telefonunda)
 const YN={dn:0,mes:0,yal:{},odl:{},son:{},nb:{},kar:0,sz:0,bek:null,kul:{},is:null};
 const HITAP=/\b(yone\w*|ev sahi\w*|evsahi\w*|hocam|patron|sunucu|reis)\b/,OYAD={fut:'futbol|mac',vol:'voleybol',sum:'sumo',yak:'yakar ?top|yakartop',san:'sandalye',ara:'karanlik arama',sak:'saklambac',hey:'kipirdama',lab:'labirent|muhur',yat:'yatak',bal:'balik',hav:'nefes',eli:'elim sende|kovalamaca',zar:'zar\\w*',kutu:'kara kutu|kutu',akil:'akil sinavi|bilgi yarismasi|soru cevap',goz:'goz karari',yab:'yabanci',tek:'tek kalan',pak:'paket|bomba',kad:'kadeh|zehir',guv:'paylas\\w*|guven oyunu',kim:'kim daha',der:'diyor ki',gul:'gulme\\w*',ask:'kalp kalbe|flort\\w*',tah:'kac tane|tahmin',dyn:'dogru mu yalan mi|dogru yalan',haf:'isik sirasi',kod:'kasa\\w*|hirsiz\\w*',lam:'lamba|gaz lambasi',fis:'fisilti',des:'deste|lanetli deste',ruh:'ruhunu? kurtar\\w*|ruh oyunu',mez:'mezar\\w*',cin:'cin\\b|cuce\\w*',ren:'renk\\w*',say:'sayi avi',esl:'esini bul|eslestirme'},
@@ -111,7 +111,10 @@ function degistir(d){if(d.h){if(d.h=='masa'&&!G.sln)return;gidelim(d.h);return}
   G.so={};K.don=0;K.cz=-1;G.kayL=[];G.sis=null;G.du=null;G.ada=null;G.o=null;G.cil='';for(const p of G.p){p.ayk=0;p.cal=''}if(G.sln&&!partiL().includes(g)&&!MASA.includes(g)){G.sln=0;G.tv=null}
   G.kart=[g];G.secen=-1;oyuna(g)}
 // ---------- saat gibi işleyen kısım
-function yonSim(dt){const n=simdi();if(YN.is&&n>YN.is.t){const f=YN.is.f;YN.is=null;f()}
+function yonSim(dt){const n=simdi();
+  // konuşurken ya da sizi dinlerken yeni numara başlatmaz
+  {const m=szMesgul()||SZ.q?3:n<YN.dn?7:0;if(m){K.svz=Math.max(K.svz??30,m);K.sbz=Math.max(K.sbz??120,m);K.ani=Math.max(K.ani??60,m)}}
+if(YN.is&&n>YN.is.t){const f=YN.is.f;YN.is=null;f()}
   if(YN.deg&&n>YN.deg.t&&oyUygun()){const d=YN.deg;YN.deg=null;degistir(d);return}
   if(G.oyl&&(G.oyl.z-=dt)<0)oyBit(0);
   if(YN.bek&&n>YN.mes){const[i,s,b]=YN.bek;YN.bek=null;YN.dn=Math.max(YN.dn,n+1);if(n-b<9)duy(i,s)}
@@ -123,7 +126,7 @@ const _yap=yap;yap=function(i,m){if(G&&G.p[i])switch(m.f){case'soz':{const n=sim
 const _mac=macBasla;macBasla=function(...a){Object.assign(YN,{dn:0,mes:0,yal:{},odl:{},son:{},nb:{},sel:{},is:null,deg:null,bek:null,sz:simdi()+45,ss:0});dep.yaz('evol',1);if(KL.d=='hazir')YN.kul[0]=1;_mac(...a)};
 const _giz=gizAl;gizAl=function(m){if(m.k=='kuralac'){kuralAc(m.z&&KATEGORI[m.z]?m.z:undefined);return}_giz(m)};
 const _olay=olayAl;olayAl=function(m){if(!G)return;switch(m.n){
-  case'yonet_':{konus(m.r);if(m.ad&&!/_(can|ogul|yaren)\d/.test(m.r)&&(m.k=='kes'))altyazi(`${tmz(m.ad)}! ${REP[m.r]}`,3.6);DIN.b=T0+(m.d||0);DIN.s='';sohbet('Yönetici',REP[m.r]);if(m.k=='kes'||m.k.startsWith('kes_')){SARS=.5;ses('gong',{v:.4})}if(m.k=='kufur')SARS=.2;dinCiz();return}
+  case'yonet_':{konus(m.r,m.ad&&m.k=='kes'?{alt:`${tmz(m.ad)}! ${REP[m.r]}`}:{});DIN.b=T0+(m.d||0);DIN.s='';sohbet('Yönetici',REP[m.r]);if(m.k=='kes'||m.k.startsWith('kes_')){SARS=.5;ses('gong',{v:.4})}if(m.k=='kufur')SARS=.2;dinCiz();return}
   case'duydu_':DIN.s=`${m.i==ben?'Sen':tmz(AD(m.i))}: ${tmzU(m.s)}`;DIN.sz=T0+4;sohbet(tmz(AD(m.i)),tmzU(m.s),1);dinCiz();return;
   case'odul_':sonra(1.6,()=>{ses(m.m?'kibrit':'bozuk',{v:.8});orta(`${m.i==ben?'Sana':tmz(AD(m.i))+' için'} ${m.m?'+1 mum':'+4 çip'}`,2.4)});return;
   case'not_':{const L=dep.al('not',[]);L.unshift({a:tmz(AD(m.i)),s:tmzU(m.s),t:Date.now()});dep.yaz('not',L.slice(0,60));sonra(.4,()=>orta(`📝 ${tmzU(m.s)}`,2.6));yonCiz();return}
