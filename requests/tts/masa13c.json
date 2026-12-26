@@ -1,0 +1,362 @@
+{
+ "name": "masa13c",
+ "lang": "tr",
+ "voices": {
+  "ev": {
+   "ref": "piper:en_US-norman-medium",
+   "pitch": -3.5,
+   "exag": 0.78,
+   "cfg": 0.42
+  }
+ },
+ "lines": [
+  {
+   "id": "s_y_efendim7_v0",
+   "voice": "ev",
+   "text": "Ne istiyorsun yine?",
+   "seed": 29
+  },
+  {
+   "id": "s_y_efendim7_v1",
+   "voice": "ev",
+   "text": "Ne istiyorsun yine?",
+   "seed": 83
+  },
+  {
+   "id": "s_y_eh7_v0",
+   "voice": "ev",
+   "text": "Yok artık. Onu nereden çıkardın?",
+   "seed": 29
+  },
+  {
+   "id": "s_y_eh7_v1",
+   "voice": "ev",
+   "text": "Yok artık. Onu nereden çıkardın?",
+   "seed": 83
+  },
+  {
+   "id": "s_y_eh15_v0",
+   "voice": "ev",
+   "text": "Öyle bir ihtimal var. Fizik kuralları izin verirse.",
+   "seed": 29
+  },
+  {
+   "id": "s_y_eh15_v1",
+   "voice": "ev",
+   "text": "Öyle bir ihtimal var. Fizik kuralları izin verirse.",
+   "seed": 83
+  },
+  {
+   "id": "s_y_neden5_v0",
+   "voice": "ev",
+   "text": "Bilseydim burada mum bekler miydim?",
+   "seed": 29
+  },
+  {
+   "id": "s_y_neden5_v1",
+   "voice": "ev",
+   "text": "Bilseydim burada mum bekler miydim?",
+   "seed": 83
+  },
+  {
+   "id": "s_y_nasily3_v0",
+   "voice": "ev",
+   "text": "Çok basit. Senin için değil tabii.",
+   "seed": 29
+  },
+  {
+   "id": "s_y_nasily3_v1",
+   "voice": "ev",
+   "text": "Çok basit. Senin için değil tabii.",
+   "seed": 83
+  },
+  {
+   "id": "s_y_ne8_v0",
+   "voice": "ev",
+   "text": "Şöyle anlatayım. Anlatmayayım.",
+   "seed": 29
+  },
+  {
+   "id": "s_y_ne8_v1",
+   "voice": "ev",
+   "text": "Şöyle anlatayım. Anlatmayayım.",
+   "seed": 83
+  },
+  {
+   "id": "s_y_genel14_v0",
+   "voice": "ev",
+   "text": "İçini dök. Sonra yerleri de sil.",
+   "seed": 29
+  },
+  {
+   "id": "s_y_genel14_v1",
+   "voice": "ev",
+   "text": "İçini dök. Sonra yerleri de sil.",
+   "seed": 83
+  },
+  {
+   "id": "s_y_anlamadi7_v0",
+   "voice": "ev",
+   "text": "Bunu bir de ayıkken söyle.",
+   "seed": 29
+  },
+  {
+   "id": "s_y_anlamadi7_v1",
+   "voice": "ev",
+   "text": "Bunu bir de ayıkken söyle.",
+   "seed": 83
+  },
+  {
+   "id": "s_y_yal18_v0",
+   "voice": "ev",
+   "text": "Duygulandım. Geçti.",
+   "seed": 29
+  },
+  {
+   "id": "s_y_yal18_v1",
+   "voice": "ev",
+   "text": "Duygulandım. Geçti.",
+   "seed": 83
+  },
+  {
+   "id": "s_y_nasil4_v0",
+   "voice": "ev",
+   "text": "Kemiklerim sızlıyor. Yağmur var herhâlde.",
+   "seed": 29
+  },
+  {
+   "id": "s_y_nasil4_v1",
+   "voice": "ev",
+   "text": "Kemiklerim sızlıyor. Yağmur var herhâlde.",
+   "seed": 83
+  },
+  {
+   "id": "s_y_sev5_v0",
+   "voice": "ev",
+   "text": "Tamam ama ilk buluşma mezarlıkta.",
+   "seed": 29
+  },
+  {
+   "id": "s_y_sev5_v1",
+   "voice": "ev",
+   "text": "Tamam ama ilk buluşma mezarlıkta.",
+   "seed": 83
+  },
+  {
+   "id": "s_y_iltifat5_v0",
+   "voice": "ev",
+   "text": "Bunu bir de kira gününde söyle.",
+   "seed": 29
+  },
+  {
+   "id": "s_y_iltifat5_v1",
+   "voice": "ev",
+   "text": "Bunu bir de kira gününde söyle.",
+   "seed": 83
+  },
+  {
+   "id": "s_y_komik3_v0",
+   "voice": "ev",
+   "text": "Ben espri yapmıyorum, sizin hâliniz komik.",
+   "seed": 29
+  },
+  {
+   "id": "s_y_komik3_v1",
+   "voice": "ev",
+   "text": "Ben espri yapmıyorum, sizin hâliniz komik.",
+   "seed": 83
+  },
+  {
+   "id": "s_y_hile4_v0",
+   "voice": "ev",
+   "text": "Hileyi yapan belli. Ama komik, o yüzden susuyorum.",
+   "seed": 29
+  },
+  {
+   "id": "s_y_hile4_v1",
+   "voice": "ev",
+   "text": "Hileyi yapan belli. Ama komik, o yüzden susuyorum.",
+   "seed": 83
+  },
+  {
+   "id": "s_y_para2_v0",
+   "voice": "ev",
+   "text": "Para var ama size yok.",
+   "seed": 29
+  },
+  {
+   "id": "s_y_para2_v1",
+   "voice": "ev",
+   "text": "Para var ama size yok.",
+   "seed": 83
+  },
+  {
+   "id": "s_y_yardim2_v0",
+   "voice": "ev",
+   "text": "İpucu: Bu oyunda telefonun ekranına bakman lazım.",
+   "seed": 29
+  },
+  {
+   "id": "s_y_yardim2_v1",
+   "voice": "ev",
+   "text": "İpucu: Bu oyunda telefonun ekranına bakman lazım.",
+   "seed": 83
+  },
+  {
+   "id": "s_y_fikra9_v0",
+   "voice": "ev",
+   "text": "Zombi restorana gitmiş. Garson sormuş: Ne alırsınız? Zombi: Garson.",
+   "seed": 29
+  },
+  {
+   "id": "s_y_fikra9_v1",
+   "voice": "ev",
+   "text": "Zombi restorana gitmiş. Garson sormuş: Ne alırsınız? Zombi: Garson.",
+   "seed": 83
+  },
+  {
+   "id": "s_y_laf4_v0",
+   "voice": "ev",
+   "text": "Aynaya bakınca ayna özür diliyor.",
+   "seed": 29
+  },
+  {
+   "id": "s_y_laf4_v1",
+   "voice": "ev",
+   "text": "Aynaya bakınca ayna özür diliyor.",
+   "seed": 83
+  },
+  {
+   "id": "s_y_laf12_v0",
+   "voice": "ev",
+   "text": "Kaybetmeyi spor yapmış, olimpiyatlara hazırlanıyor.",
+   "seed": 29
+  },
+  {
+   "id": "s_y_laf12_v1",
+   "voice": "ev",
+   "text": "Kaybetmeyi spor yapmış, olimpiyatlara hazırlanıyor.",
+   "seed": 83
+  },
+  {
+   "id": "s_y_is2_v0",
+   "voice": "ev",
+   "text": "Patronun aradı. Ölüyüm dedim, inanmadı.",
+   "seed": 29
+  },
+  {
+   "id": "s_y_is2_v1",
+   "voice": "ev",
+   "text": "Patronun aradı. Ölüyüm dedim, inanmadı.",
+   "seed": 83
+  },
+  {
+   "id": "s_tk3_v0",
+   "voice": "ev",
+   "text": "Rakibin bile üzüldü. Yalan, çok güldü.",
+   "seed": 29
+  },
+  {
+   "id": "s_tk3_v1",
+   "voice": "ev",
+   "text": "Rakibin bile üzüldü. Yalan, çok güldü.",
+   "seed": 83
+  },
+  {
+   "id": "s_tk11_v0",
+   "voice": "ev",
+   "text": "Strateji neydi? Acındırmak mı?",
+   "seed": 29
+  },
+  {
+   "id": "s_tk11_v1",
+   "voice": "ev",
+   "text": "Strateji neydi? Acındırmak mı?",
+   "seed": 83
+  },
+  {
+   "id": "s_lf1_v0",
+   "voice": "ev",
+   "text": "Bu masada bir kişi fazla rahat. Birazdan düzeltirim.",
+   "seed": 29
+  },
+  {
+   "id": "s_lf1_v1",
+   "voice": "ev",
+   "text": "Bu masada bir kişi fazla rahat. Birazdan düzeltirim.",
+   "seed": 83
+  },
+  {
+   "id": "s_lf9_v0",
+   "voice": "ev",
+   "text": "Tavandaki lekeye bakmayın. O da size bakıyor.",
+   "seed": 29
+  },
+  {
+   "id": "s_lf9_v1",
+   "voice": "ev",
+   "text": "Tavandaki lekeye bakmayın. O da size bakıyor.",
+   "seed": 83
+  },
+  {
+   "id": "s_kr1_v0",
+   "voice": "ev",
+   "text": "Ohh! Bunu ben bile hissettim.",
+   "seed": 29
+  },
+  {
+   "id": "s_kr1_v1",
+   "voice": "ev",
+   "text": "Ohh! Bunu ben bile hissettim.",
+   "seed": 83
+  },
+  {
+   "id": "s_klp2_v0",
+   "voice": "ev",
+   "text": "Artık birlikte yürüyeceksiniz. Tuvaleti konuşmadık.",
+   "seed": 29
+  },
+  {
+   "id": "s_klp2_v1",
+   "voice": "ev",
+   "text": "Artık birlikte yürüyeceksiniz. Tuvaleti konuşmadık.",
+   "seed": 83
+  },
+  {
+   "id": "s_ml1_v0",
+   "voice": "ev",
+   "text": "Kim Mumyoner Olmak İster yarışmasına hoş geldiniz! Ödül bir milyon. Cebimde beş var.",
+   "seed": 29
+  },
+  {
+   "id": "s_ml1_v1",
+   "voice": "ev",
+   "text": "Kim Mumyoner Olmak İster yarışmasına hoş geldiniz! Ödül bir milyon. Cebimde beş var.",
+   "seed": 83
+  },
+  {
+   "id": "s_ml9_v0",
+   "voice": "ev",
+   "text": "Yanlış. İlkokul öğretmenin şu an ağlıyor.",
+   "seed": 29
+  },
+  {
+   "id": "s_ml9_v1",
+   "voice": "ev",
+   "text": "Yanlış. İlkokul öğretmenin şu an ağlıyor.",
+   "seed": 83
+  },
+  {
+   "id": "ev_g_kel_v0",
+   "voice": "ev",
+   "text": "Kelepçeli Çift. Ya aynı şeyi düşünürsünüz ya kırbacı yersiniz.",
+   "seed": 29
+  },
+  {
+   "id": "ev_g_kel_v1",
+   "voice": "ev",
+   "text": "Kelepçeli Çift. Ya aynı şeyi düşünürsünüz ya kırbacı yersiniz.",
+   "seed": 83
+  }
+ ]
+}
