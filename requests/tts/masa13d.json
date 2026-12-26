@@ -1,0 +1,350 @@
+{
+ "name": "masa13d",
+ "lang": "tr",
+ "voices": {
+  "ev": {
+   "ref": "piper:en_US-norman-medium",
+   "pitch": -3.5,
+   "exag": 0.78,
+   "cfg": 0.42
+  }
+ },
+ "lines": [
+  {
+   "id": "s_y_efendim8_v0",
+   "voice": "ev",
+   "text": "Emret paşam. Yapmam ama emret.",
+   "seed": 29
+  },
+  {
+   "id": "s_y_efendim8_v1",
+   "voice": "ev",
+   "text": "Emret paşam. Yapmam ama emret.",
+   "seed": 83
+  },
+  {
+   "id": "s_y_eh8_v0",
+   "voice": "ev",
+   "text": "Olur, olur. Rüyanda olur.",
+   "seed": 29
+  },
+  {
+   "id": "s_y_eh8_v1",
+   "voice": "ev",
+   "text": "Olur, olur. Rüyanda olur.",
+   "seed": 83
+  },
+  {
+   "id": "s_y_kim4_v0",
+   "voice": "ev",
+   "text": "Kim olacak, en masum bakan.",
+   "seed": 29
+  },
+  {
+   "id": "s_y_kim4_v1",
+   "voice": "ev",
+   "text": "Kim olacak, en masum bakan.",
+   "seed": 83
+  },
+  {
+   "id": "s_y_neden6_v0",
+   "voice": "ev",
+   "text": "Uzun hikâye. İçinde bir keçi var.",
+   "seed": 29
+  },
+  {
+   "id": "s_y_neden6_v1",
+   "voice": "ev",
+   "text": "Uzun hikâye. İçinde bir keçi var.",
+   "seed": 83
+  },
+  {
+   "id": "s_y_nasily4_v0",
+   "voice": "ev",
+   "text": "Videosunu izle. Sonra yine yapama.",
+   "seed": 29
+  },
+  {
+   "id": "s_y_nasily4_v1",
+   "voice": "ev",
+   "text": "Videosunu izle. Sonra yine yapama.",
+   "seed": 83
+  },
+  {
+   "id": "s_y_genel7_v0",
+   "voice": "ev",
+   "text": "Vay be. Kimse sormadı ama vay be.",
+   "seed": 29
+  },
+  {
+   "id": "s_y_genel7_v1",
+   "voice": "ev",
+   "text": "Vay be. Kimse sormadı ama vay be.",
+   "seed": 83
+  },
+  {
+   "id": "s_y_genel15_v0",
+   "voice": "ev",
+   "text": "Seni anlıyorum. Yalan söyledim, anlamıyorum.",
+   "seed": 29
+  },
+  {
+   "id": "s_y_genel15_v1",
+   "voice": "ev",
+   "text": "Seni anlıyorum. Yalan söyledim, anlamıyorum.",
+   "seed": 83
+  },
+  {
+   "id": "s_y_yal11_v0",
+   "voice": "ev",
+   "text": "Hak yok. Peçete var, onu vereyim.",
+   "seed": 29
+  },
+  {
+   "id": "s_y_yal11_v1",
+   "voice": "ev",
+   "text": "Hak yok. Peçete var, onu vereyim.",
+   "seed": 83
+  },
+  {
+   "id": "s_y_yal19_v0",
+   "voice": "ev",
+   "text": "Hayır demekten yoruldum. Ama hayır.",
+   "seed": 29
+  },
+  {
+   "id": "s_y_yal19_v1",
+   "voice": "ev",
+   "text": "Hayır demekten yoruldum. Ama hayır.",
+   "seed": 83
+  },
+  {
+   "id": "s_y_nasil5_v0",
+   "voice": "ev",
+   "text": "Süperim. Bugün kimse mezarıma işemedi.",
+   "seed": 29
+  },
+  {
+   "id": "s_y_nasil5_v1",
+   "voice": "ev",
+   "text": "Süperim. Bugün kimse mezarıma işemedi.",
+   "seed": 83
+  },
+  {
+   "id": "s_y_evli2_v0",
+   "voice": "ev",
+   "text": "Bekârım. Dört yüz yıldır doğru kişiyi arıyorum. Belki de yanlış mezardayım.",
+   "seed": 29
+  },
+  {
+   "id": "s_y_evli2_v1",
+   "voice": "ev",
+   "text": "Bekârım. Dört yüz yıldır doğru kişiyi arıyorum. Belki de yanlış mezardayım.",
+   "seed": 83
+  },
+  {
+   "id": "s_y_korku3_v0",
+   "voice": "ev",
+   "text": "Altına kaçırdıysan söyle, sandalye ahşap.",
+   "seed": 29
+  },
+  {
+   "id": "s_y_korku3_v1",
+   "voice": "ev",
+   "text": "Altına kaçırdıysan söyle, sandalye ahşap.",
+   "seed": 83
+  },
+  {
+   "id": "s_y_komik4_v0",
+   "voice": "ev",
+   "text": "Gülme, komşun da mum tutuyor.",
+   "seed": 29
+  },
+  {
+   "id": "s_y_komik4_v1",
+   "voice": "ev",
+   "text": "Gülme, komşun da mum tutuyor.",
+   "seed": 83
+  },
+  {
+   "id": "s_y_haksiz3_v0",
+   "voice": "ev",
+   "text": "Adalet istiyorsan adliyeye git, burası Son Mum.",
+   "seed": 29
+  },
+  {
+   "id": "s_y_haksiz3_v1",
+   "voice": "ev",
+   "text": "Adalet istiyorsan adliyeye git, burası Son Mum.",
+   "seed": 83
+  },
+  {
+   "id": "s_y_para3_v0",
+   "voice": "ev",
+   "text": "Borç mu? Bende bir tabut var, taksitle veririm.",
+   "seed": 29
+  },
+  {
+   "id": "s_y_para3_v1",
+   "voice": "ev",
+   "text": "Borç mu? Bende bir tabut var, taksitle veririm.",
+   "seed": 83
+  },
+  {
+   "id": "s_y_robot3_v0",
+   "voice": "ev",
+   "text": "Yapay zekâ değilim. Doğal kötülüğüm.",
+   "seed": 29
+  },
+  {
+   "id": "s_y_robot3_v1",
+   "voice": "ev",
+   "text": "Yapay zekâ değilim. Doğal kötülüğüm.",
+   "seed": 83
+  },
+  {
+   "id": "s_y_fikra10_v0",
+   "voice": "ev",
+   "text": "Mumya psikoloğa gitmiş. Psikolog demiş ki: Biraz açılmanız lazım.",
+   "seed": 29
+  },
+  {
+   "id": "s_y_fikra10_v1",
+   "voice": "ev",
+   "text": "Mumya psikoloğa gitmiş. Psikolog demiş ki: Biraz açılmanız lazım.",
+   "seed": 83
+  },
+  {
+   "id": "s_y_laf5_v0",
+   "voice": "ev",
+   "text": "Bu arkadaşın en iyi oyunu, giriş ekranı.",
+   "seed": 29
+  },
+  {
+   "id": "s_y_laf5_v1",
+   "voice": "ev",
+   "text": "Bu arkadaşın en iyi oyunu, giriş ekranı.",
+   "seed": 83
+  },
+  {
+   "id": "s_y_soyun1_v0",
+   "voice": "ev",
+   "text": "Dört yüz yıldır çıplağım. İskeletim, belli olmuyor.",
+   "seed": 29
+  },
+  {
+   "id": "s_y_soyun1_v1",
+   "voice": "ev",
+   "text": "Dört yüz yıldır çıplağım. İskeletim, belli olmuyor.",
+   "seed": 83
+  },
+  {
+   "id": "s_y_hava1_v0",
+   "voice": "ev",
+   "text": "Hava mı? Bin dokuz yüz on ikiden beri çıkmadım.",
+   "seed": 29
+  },
+  {
+   "id": "s_y_hava1_v1",
+   "voice": "ev",
+   "text": "Hava mı? Bin dokuz yüz on ikiden beri çıkmadım.",
+   "seed": 83
+  },
+  {
+   "id": "s_tk4_v0",
+   "voice": "ev",
+   "text": "Bunu bir daha yap, kaydedeyim.",
+   "seed": 29
+  },
+  {
+   "id": "s_tk4_v1",
+   "voice": "ev",
+   "text": "Bunu bir daha yap, kaydedeyim.",
+   "seed": 83
+  },
+  {
+   "id": "s_tk12_v0",
+   "voice": "ev",
+   "text": "Ninem mezardan daha iyi oynar. Oynuyor da.",
+   "seed": 29
+  },
+  {
+   "id": "s_tk12_v1",
+   "voice": "ev",
+   "text": "Ninem mezardan daha iyi oynar. Oynuyor da.",
+   "seed": 83
+  },
+  {
+   "id": "s_lf2_v0",
+   "voice": "ev",
+   "text": "Biri osurdu. Ben değilim, bağırsağım yok.",
+   "seed": 29
+  },
+  {
+   "id": "s_lf2_v1",
+   "voice": "ev",
+   "text": "Biri osurdu. Ben değilim, bağırsağım yok.",
+   "seed": 83
+  },
+  {
+   "id": "s_lf10_v0",
+   "voice": "ev",
+   "text": "Sizi izlerken ölümden sonra hayat var mı diye düşündüm. Varmış, buymuş.",
+   "seed": 29
+  },
+  {
+   "id": "s_lf10_v1",
+   "voice": "ev",
+   "text": "Sizi izlerken ölümden sonra hayat var mı diye düşündüm. Varmış, buymuş.",
+   "seed": 83
+  },
+  {
+   "id": "s_kr2_v0",
+   "voice": "ev",
+   "text": "Yavaş vur, mumunu söndüreceksin.",
+   "seed": 29
+  },
+  {
+   "id": "s_kr2_v1",
+   "voice": "ev",
+   "text": "Yavaş vur, mumunu söndüreceksin.",
+   "seed": 83
+  },
+  {
+   "id": "s_klp3_v0",
+   "voice": "ev",
+   "text": "Anahtarı yuttum. Beklemeniz gerekecek.",
+   "seed": 29
+  },
+  {
+   "id": "s_klp3_v1",
+   "voice": "ev",
+   "text": "Anahtarı yuttum. Beklemeniz gerekecek.",
+   "seed": 83
+  },
+  {
+   "id": "s_ml2_v0",
+   "voice": "ev",
+   "text": "Son kararın mı? Yüzün öyle demiyor.",
+   "seed": 29
+  },
+  {
+   "id": "s_ml2_v1",
+   "voice": "ev",
+   "text": "Son kararın mı? Yüzün öyle demiyor.",
+   "seed": 83
+  },
+  {
+   "id": "s_ml10_v0",
+   "voice": "ev",
+   "text": "Yanlış cevap! Işıkları kapatın, utandım.",
+   "seed": 29
+  },
+  {
+   "id": "s_ml10_v1",
+   "voice": "ev",
+   "text": "Yanlış cevap! Işıkları kapatın, utandım.",
+   "seed": 83
+  }
+ ]
+}
