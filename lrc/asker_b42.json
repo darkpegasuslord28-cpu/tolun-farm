@@ -1,0 +1,50 @@
+{
+ "words": [
+  [
+   "tezkere",
+   31.68,
+   33.08
+  ],
+  [
+   "cebimde",
+   33.08,
+   34.48
+  ],
+  [
+   "gönlüm",
+   34.8,
+   35.62
+  ],
+  [
+   "yolunda",
+   35.62,
+   38.28
+  ]
+ ],
+ "lines": [
+  {
+   "line": "Yastığımın altında katlanmış bir mektup",
+   "start": null,
+   "end": null,
+   "score": 0.2
+  },
+  {
+   "line": "kokusu sıla, satırları buğu buğu",
+   "start": null,
+   "end": null,
+   "score": 0.2
+  },
+  {
+   "line": "Ağlama anam, dönerim bahar bitmeden",
+   "start": null,
+   "end": null,
+   "score": 0.28
+  },
+  {
+   "line": "tezkere cebimde, gönlüm yolunda",
+   "start": 31.68,
+   "end": 38.28,
+   "score": 1.0
+  }
+ ]
+}
