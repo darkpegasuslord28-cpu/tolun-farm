@@ -1,0 +1,362 @@
+{
+ "name": "masa13b",
+ "lang": "tr",
+ "voices": {
+  "ev": {
+   "ref": "piper:en_US-norman-medium",
+   "pitch": -3.5,
+   "exag": 0.78,
+   "cfg": 0.42
+  }
+ },
+ "lines": [
+  {
+   "id": "s_y_efendim6_v0",
+   "voice": "ev",
+   "text": "Buradayım. Dökül.",
+   "seed": 29
+  },
+  {
+   "id": "s_y_efendim6_v1",
+   "voice": "ev",
+   "text": "Buradayım. Dökül.",
+   "seed": 83
+  },
+  {
+   "id": "s_y_efendim14_v0",
+   "voice": "ev",
+   "text": "Konuş, süren başladı.",
+   "seed": 29
+  },
+  {
+   "id": "s_y_efendim14_v1",
+   "voice": "ev",
+   "text": "Konuş, süren başladı.",
+   "seed": 83
+  },
+  {
+   "id": "s_y_eh14_v0",
+   "voice": "ev",
+   "text": "Bana göre hayır. Annene göre de hayır.",
+   "seed": 29
+  },
+  {
+   "id": "s_y_eh14_v1",
+   "voice": "ev",
+   "text": "Bana göre hayır. Annene göre de hayır.",
+   "seed": 83
+  },
+  {
+   "id": "s_y_neden4_v0",
+   "voice": "ev",
+   "text": "Çünkü hayat kısa, akıl daha kısa.",
+   "seed": 29
+  },
+  {
+   "id": "s_y_neden4_v1",
+   "voice": "ev",
+   "text": "Çünkü hayat kısa, akıl daha kısa.",
+   "seed": 83
+  },
+  {
+   "id": "s_y_nasily2_v0",
+   "voice": "ev",
+   "text": "Gözünü kapat, dua et, düğmeye bas.",
+   "seed": 29
+  },
+  {
+   "id": "s_y_nasily2_v1",
+   "voice": "ev",
+   "text": "Gözünü kapat, dua et, düğmeye bas.",
+   "seed": 83
+  },
+  {
+   "id": "s_y_ne7_v0",
+   "voice": "ev",
+   "text": "Vallahi bilmiyorum, ölüyüm ben.",
+   "seed": 29
+  },
+  {
+   "id": "s_y_ne7_v1",
+   "voice": "ev",
+   "text": "Vallahi bilmiyorum, ölüyüm ben.",
+   "seed": 83
+  },
+  {
+   "id": "s_y_genel13_v0",
+   "voice": "ev",
+   "text": "Aynen, aynen. Neyi onayladığımı bilmiyorum.",
+   "seed": 29
+  },
+  {
+   "id": "s_y_genel13_v1",
+   "voice": "ev",
+   "text": "Aynen, aynen. Neyi onayladığımı bilmiyorum.",
+   "seed": 83
+  },
+  {
+   "id": "s_y_anlamadi6_v0",
+   "voice": "ev",
+   "text": "Bir şey dedin ama evren kabul etmedi.",
+   "seed": 29
+  },
+  {
+   "id": "s_y_anlamadi6_v1",
+   "voice": "ev",
+   "text": "Bir şey dedin ama evren kabul etmedi.",
+   "seed": 83
+  },
+  {
+   "id": "s_y_yal17_v0",
+   "voice": "ev",
+   "text": "Diz çöktün mü? O hâlde kalk, işe yaramadı.",
+   "seed": 29
+  },
+  {
+   "id": "s_y_yal17_v1",
+   "voice": "ev",
+   "text": "Diz çöktün mü? O hâlde kalk, işe yaramadı.",
+   "seed": 83
+  },
+  {
+   "id": "s_y_kufur9_v0",
+   "voice": "ev",
+   "text": "Sakin ol şampiyon, tansiyonun mum gibi oynadı.",
+   "seed": 29
+  },
+  {
+   "id": "s_y_kufur9_v1",
+   "voice": "ev",
+   "text": "Sakin ol şampiyon, tansiyonun mum gibi oynadı.",
+   "seed": 83
+  },
+  {
+   "id": "s_y_sev4_v0",
+   "voice": "ev",
+   "text": "Ay, kızardım. Kanım olsa kızarırdım.",
+   "seed": 29
+  },
+  {
+   "id": "s_y_sev4_v1",
+   "voice": "ev",
+   "text": "Ay, kızardım. Kanım olsa kızarırdım.",
+   "seed": 83
+  },
+  {
+   "id": "s_y_iltifat4_v0",
+   "voice": "ev",
+   "text": "Devam et, bir tane daha söyle.",
+   "seed": 29
+  },
+  {
+   "id": "s_y_iltifat4_v1",
+   "voice": "ev",
+   "text": "Devam et, bir tane daha söyle.",
+   "seed": 83
+  },
+  {
+   "id": "s_y_sikil4_v0",
+   "voice": "ev",
+   "text": "Ben dört yüz yıldır buradayım, sen on dakikada sıkıldın.",
+   "seed": 29
+  },
+  {
+   "id": "s_y_sikil4_v1",
+   "voice": "ev",
+   "text": "Ben dört yüz yıldır buradayım, sen on dakikada sıkıldın.",
+   "seed": 83
+  },
+  {
+   "id": "s_y_hile3_v0",
+   "voice": "ev",
+   "text": "Hile yok. Sen kötü oynuyorsun, aradaki farkı öğren.",
+   "seed": 29
+  },
+  {
+   "id": "s_y_hile3_v1",
+   "voice": "ev",
+   "text": "Hile yok. Sen kötü oynuyorsun, aradaki farkı öğren.",
+   "seed": 83
+  },
+  {
+   "id": "s_y_durum2_v0",
+   "voice": "ev",
+   "text": "Durum vahim. Ayrıntısı ekranda.",
+   "seed": 29
+  },
+  {
+   "id": "s_y_durum2_v1",
+   "voice": "ev",
+   "text": "Durum vahim. Ayrıntısı ekranda.",
+   "seed": 83
+  },
+  {
+   "id": "s_y_kaybettim2_v0",
+   "voice": "ev",
+   "text": "Üzülme. Bir sonrakini de kaybedersin.",
+   "seed": 29
+  },
+  {
+   "id": "s_y_kaybettim2_v1",
+   "voice": "ev",
+   "text": "Üzülme. Bir sonrakini de kaybedersin.",
+   "seed": 83
+  },
+  {
+   "id": "s_y_fikra8_v0",
+   "voice": "ev",
+   "text": "Kurt adam berbere girmiş. Berber sormuş: Neresini alalım? Kurt adam: Hepsini, akşama randevum var.",
+   "seed": 29
+  },
+  {
+   "id": "s_y_fikra8_v1",
+   "voice": "ev",
+   "text": "Kurt adam berbere girmiş. Berber sormuş: Neresini alalım? Kurt adam: Hepsini, akşama randevum var.",
+   "seed": 83
+  },
+  {
+   "id": "s_y_laf3_v0",
+   "voice": "ev",
+   "text": "Zekâsı uçak modunda. Pilotu da yok.",
+   "seed": 29
+  },
+  {
+   "id": "s_y_laf3_v1",
+   "voice": "ev",
+   "text": "Zekâsı uçak modunda. Pilotu da yok.",
+   "seed": 83
+  },
+  {
+   "id": "s_y_laf11_v0",
+   "voice": "ev",
+   "text": "Fotoğrafta güzel çıkıyor. Kendisi çıkmayınca.",
+   "seed": 29
+  },
+  {
+   "id": "s_y_laf11_v1",
+   "voice": "ev",
+   "text": "Fotoğrafta güzel çıkıyor. Kendisi çıkmayınca.",
+   "seed": 83
+  },
+  {
+   "id": "s_y_is1_v0",
+   "voice": "ev",
+   "text": "İş mi? Burada kadro dolu. Bütün hayaletler sigortasız.",
+   "seed": 29
+  },
+  {
+   "id": "s_y_is1_v1",
+   "voice": "ev",
+   "text": "İş mi? Burada kadro dolu. Bütün hayaletler sigortasız.",
+   "seed": 83
+  },
+  {
+   "id": "s_tk2_v0",
+   "voice": "ev",
+   "text": "Tebrikler. Kaybetmenin yeni bir yolunu buldun.",
+   "seed": 29
+  },
+  {
+   "id": "s_tk2_v1",
+   "voice": "ev",
+   "text": "Tebrikler. Kaybetmenin yeni bir yolunu buldun.",
+   "seed": 83
+  },
+  {
+   "id": "s_tk10_v0",
+   "voice": "ev",
+   "text": "Oynadın mı, yoksa ekrana mı oturdun?",
+   "seed": 29
+  },
+  {
+   "id": "s_tk10_v1",
+   "voice": "ev",
+   "text": "Oynadın mı, yoksa ekrana mı oturdun?",
+   "seed": 83
+  },
+  {
+   "id": "s_tk18_v0",
+   "voice": "ev",
+   "text": "Gelecek hafta yine bekleriz. Kaybetmeye.",
+   "seed": 29
+  },
+  {
+   "id": "s_tk18_v1",
+   "voice": "ev",
+   "text": "Gelecek hafta yine bekleriz. Kaybetmeye.",
+   "seed": 83
+  },
+  {
+   "id": "s_lf8_v0",
+   "voice": "ev",
+   "text": "Bu gece biri kelepçelenecek. Polis çağırmadım.",
+   "seed": 29
+  },
+  {
+   "id": "s_lf8_v1",
+   "voice": "ev",
+   "text": "Bu gece biri kelepçelenecek. Polis çağırmadım.",
+   "seed": 83
+  },
+  {
+   "id": "s_lf16_v0",
+   "voice": "ev",
+   "text": "Şöyle yakın yakın oturun. Biriniz ısırırsa ötekiler kaçar.",
+   "seed": 29
+  },
+  {
+   "id": "s_lf16_v1",
+   "voice": "ev",
+   "text": "Şöyle yakın yakın oturun. Biriniz ısırırsa ötekiler kaçar.",
+   "seed": 83
+  },
+  {
+   "id": "s_klp1_v0",
+   "voice": "ev",
+   "text": "Kelepçeyi takıyorum. Balayınız hayırlı olsun.",
+   "seed": 29
+  },
+  {
+   "id": "s_klp1_v1",
+   "voice": "ev",
+   "text": "Kelepçeyi takıyorum. Balayınız hayırlı olsun.",
+   "seed": 83
+  },
+  {
+   "id": "s_gl4_v0",
+   "voice": "ev",
+   "text": "Vurdu, gol oldu, ben bile inanmadım.",
+   "seed": 29
+  },
+  {
+   "id": "s_gl4_v1",
+   "voice": "ev",
+   "text": "Vurdu, gol oldu, ben bile inanmadım.",
+   "seed": 83
+  },
+  {
+   "id": "s_ml8_v0",
+   "voice": "ev",
+   "text": "Yanlış! Ödülün: Hiçbir şey. Paketleyelim mi?",
+   "seed": 29
+  },
+  {
+   "id": "s_ml8_v1",
+   "voice": "ev",
+   "text": "Yanlış! Ödülün: Hiçbir şey. Paketleyelim mi?",
+   "seed": 83
+  },
+  {
+   "id": "ev_g_mil_v0",
+   "voice": "ev",
+   "text": "Kim Mumyoner Olmak İster! Yarışmacı koltuğa, diğerleri bahise.",
+   "seed": 29
+  },
+  {
+   "id": "ev_g_mil_v1",
+   "voice": "ev",
+   "text": "Kim Mumyoner Olmak İster! Yarışmacı koltuğa, diğerleri bahise.",
+   "seed": 83
+  }
+ ]
+}
