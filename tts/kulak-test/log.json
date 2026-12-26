@@ -1,0 +1,170 @@
+[
+ {
+  "id": "kt_a0",
+  "voice": "a",
+  "ok": true,
+  "sec": 53.4,
+  "dur": 3.32
+ },
+ {
+  "id": "kt_a1",
+  "voice": "a",
+  "ok": true,
+  "sec": 75.6,
+  "dur": 7.44
+ },
+ {
+  "id": "kt_a2",
+  "voice": "a",
+  "ok": true,
+  "sec": 47.6,
+  "dur": 4.0
+ },
+ {
+  "id": "kt_a3",
+  "voice": "a",
+  "ok": true,
+  "sec": 62.9,
+  "dur": 5.84
+ },
+ {
+  "id": "kt_a4",
+  "voice": "a",
+  "ok": true,
+  "sec": 27.9,
+  "dur": 1.52
+ },
+ {
+  "id": "kt_a5",
+  "voice": "a",
+  "ok": true,
+  "sec": 50.8,
+  "dur": 4.32
+ },
+ {
+  "id": "kt_a6",
+  "voice": "a",
+  "ok": true,
+  "sec": 52.9,
+  "dur": 4.6
+ },
+ {
+  "id": "kt_a7",
+  "voice": "a",
+  "ok": true,
+  "sec": 44.6,
+  "dur": 3.72
+ },
+ {
+  "id": "kt_a8",
+  "voice": "a",
+  "ok": true,
+  "sec": 50.6,
+  "dur": 4.32
+ },
+ {
+  "id": "kt_a9",
+  "voice": "a",
+  "ok": true,
+  "sec": 32.5,
+  "dur": 2.24
+ },
+ {
+  "id": "kt_a10",
+  "voice": "a",
+  "ok": true,
+  "sec": 36.8,
+  "dur": 2.6
+ },
+ {
+  "id": "kt_a11",
+  "voice": "a",
+  "ok": true,
+  "sec": 52.9,
+  "dur": 4.48
+ },
+ {
+  "id": "kt_b0",
+  "voice": "b",
+  "ok": true,
+  "sec": 45.1,
+  "dur": 3.56
+ },
+ {
+  "id": "kt_b1",
+  "voice": "b",
+  "ok": true,
+  "sec": 56.3,
+  "dur": 5.0
+ },
+ {
+  "id": "kt_b2",
+  "voice": "b",
+  "ok": true,
+  "sec": 45.2,
+  "dur": 3.6
+ },
+ {
+  "id": "kt_b3",
+  "voice": "b",
+  "ok": true,
+  "sec": 39.0,
+  "dur": 2.92
+ },
+ {
+  "id": "kt_b4",
+  "voice": "b",
+  "ok": true,
+  "sec": 29.2,
+  "dur": 1.68
+ },
+ {
+  "id": "kt_b5",
+  "voice": "b",
+  "ok": true,
+  "sec": 46.6,
+  "dur": 3.8
+ },
+ {
+  "id": "kt_b6",
+  "voice": "b",
+  "ok": true,
+  "sec": 41.2,
+  "dur": 3.12
+ },
+ {
+  "id": "kt_b7",
+  "voice": "b",
+  "ok": true,
+  "sec": 41.1,
+  "dur": 3.16
+ },
+ {
+  "id": "kt_b8",
+  "voice": "b",
+  "ok": true,
+  "sec": 42.5,
+  "dur": 3.44
+ },
+ {
+  "id": "kt_b9",
+  "voice": "b",
+  "ok": true,
+  "sec": 44.9,
+  "dur": 3.72
+ },
+ {
+  "id": "kt_b10",
+  "voice": "b",
+  "ok": true,
+  "sec": 38.5,
+  "dur": 2.96
+ },
+ {
+  "id": "kt_b11",
+  "voice": "b",
+  "ok": true,
+  "sec": 44.7,
+  "dur": 3.8
+ }
+]
