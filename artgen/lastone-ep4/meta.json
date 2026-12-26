@@ -1,0 +1,43 @@
+{
+ "name": "lastone-ep4",
+ "model": "Lykon/dreamshaper-8",
+ "license": "CreativeML OpenRAIL-M (model); outputs ours",
+ "shots": [
+  {
+   "id": "isle1",
+   "prompt": "dry volcanic island shore of the galapagos, black and rust lava rocks, tall prickly pear cactus trees, ochre dust, turquoise sea on the horizon, warm late morning light",
+   "seed": 3101,
+   "sec": 255.2
+  },
+  {
+   "id": "isle2",
+   "prompt": "dry volcanic island shore of the galapagos, black and rust lava rocks, tall prickly pear cactus trees, ochre dust, turquoise sea on the horizon, warm late morning light",
+   "seed": 3202,
+   "sec": 256.1
+  },
+  {
+   "id": "bare1",
+   "prompt": "barren volcanic island slope stripped of all plants, ochre and rust red dusty earth, dry broken bushes, pale hot hazy sky, empty, lonely",
+   "seed": 3301,
+   "sec": 256.7
+  },
+  {
+   "id": "bare2",
+   "prompt": "barren volcanic island slope stripped of all plants, ochre and rust red dusty earth, dry broken bushes, pale hot hazy sky, empty, lonely",
+   "seed": 3402,
+   "sec": 257.5
+  },
+  {
+   "id": "pen1",
+   "prompt": "tropical garden enclosure with low dark lava stone walls, tall cactus trees, green shrubs, small stone water pool, soft golden afternoon light, empty",
+   "seed": 3501,
+   "sec": 257.7
+  },
+  {
+   "id": "pen2",
+   "prompt": "tropical garden enclosure with low dark lava stone walls, tall cactus trees, green shrubs, small stone water pool, soft golden afternoon light, empty",
+   "seed": 3602,
+   "sec": 256.7
+  }
+ ]
+}
