@@ -1,0 +1,15 @@
+{
+ "id": "ezan_a42",
+ "title": "Akşam Ezanı",
+ "caption": "1970s Anatolian psychedelic folk pop, male falsetto voice answered by warm smoky female alto, electric saz, fender rhodes, brushed drums, warm bass, golden dusk, nostalgic, clear diction",
+ "bpm": 84,
+ "keyscale": "D minor",
+ "lyrics": "[Chorus - male vocal, ethereal falsetto, airy and high, sung immediately]\nAkşam ezanı okundu, yandı sokak lambası\ncebimde misketler, dizimde çocukluk yarası\n\n[Chorus - female vocal, warm smoky alto, solo]\nBalkondan seslendi annem: \"Hadi, sofra kuruldu!\"\nbeş dakika daha anne, gökyüzü mora boyandı\n\n[Outro - both voices together, soft]",
+ "duration": 52,
+ "steps": 14,
+ "lang": "tr",
+ "seed": 42,
+ "gen_seconds": 289,
+ "model": "ACE-Step 1.5 turbo (MIT)",
+ "credit": "Music generated with ACE-Step 1.5 (MIT License)"
+}
