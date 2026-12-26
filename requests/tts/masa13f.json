@@ -1,0 +1,350 @@
+{
+ "name": "masa13f",
+ "lang": "tr",
+ "voices": {
+  "ev": {
+   "ref": "piper:en_US-norman-medium",
+   "pitch": -3.5,
+   "exag": 0.78,
+   "cfg": 0.42
+  }
+ },
+ "lines": [
+  {
+   "id": "s_y_efendim10_v0",
+   "voice": "ev",
+   "text": "Söyle canım. Yani, söyle.",
+   "seed": 29
+  },
+  {
+   "id": "s_y_efendim10_v1",
+   "voice": "ev",
+   "text": "Söyle canım. Yani, söyle.",
+   "seed": 83
+  },
+  {
+   "id": "s_y_eh10_v0",
+   "voice": "ev",
+   "text": "Hayır dersem ağlar mısın? O zaman hayır.",
+   "seed": 29
+  },
+  {
+   "id": "s_y_eh10_v1",
+   "voice": "ev",
+   "text": "Hayır dersem ağlar mısın? O zaman hayır.",
+   "seed": 83
+  },
+  {
+   "id": "s_y_kim6_v0",
+   "voice": "ev",
+   "text": "İpucu vereyim: Şu an nefes alıyor.",
+   "seed": 29
+  },
+  {
+   "id": "s_y_kim6_v1",
+   "voice": "ev",
+   "text": "İpucu vereyim: Şu an nefes alıyor.",
+   "seed": 83
+  },
+  {
+   "id": "s_y_neden8_v0",
+   "voice": "ev",
+   "text": "Çünkü anneni dinlemedin.",
+   "seed": 29
+  },
+  {
+   "id": "s_y_neden8_v1",
+   "voice": "ev",
+   "text": "Çünkü anneni dinlemedin.",
+   "seed": 83
+  },
+  {
+   "id": "s_y_ne3_v0",
+   "voice": "ev",
+   "text": "Bunu sorman bile bana yetti.",
+   "seed": 29
+  },
+  {
+   "id": "s_y_ne3_v1",
+   "voice": "ev",
+   "text": "Bunu sorman bile bana yetti.",
+   "seed": 83
+  },
+  {
+   "id": "s_y_genel9_v0",
+   "voice": "ev",
+   "text": "Devam et, uykum geliyordu zaten.",
+   "seed": 29
+  },
+  {
+   "id": "s_y_genel9_v1",
+   "voice": "ev",
+   "text": "Devam et, uykum geliyordu zaten.",
+   "seed": 83
+  },
+  {
+   "id": "s_y_genel17_v0",
+   "voice": "ev",
+   "text": "Bir de bana sor. Dört yüz yıldır bekârım.",
+   "seed": 29
+  },
+  {
+   "id": "s_y_genel17_v1",
+   "voice": "ev",
+   "text": "Bir de bana sor. Dört yüz yıldır bekârım.",
+   "seed": 83
+  },
+  {
+   "id": "s_y_yal13_v0",
+   "voice": "ev",
+   "text": "Bankaya git, ben kredi vermiyorum.",
+   "seed": 29
+  },
+  {
+   "id": "s_y_yal13_v1",
+   "voice": "ev",
+   "text": "Bankaya git, ben kredi vermiyorum.",
+   "seed": 83
+  },
+  {
+   "id": "s_y_kufur5_v0",
+   "voice": "ev",
+   "text": "O lafı kursakta bırak, orası daha temiz.",
+   "seed": 29
+  },
+  {
+   "id": "s_y_kufur5_v1",
+   "voice": "ev",
+   "text": "O lafı kursakta bırak, orası daha temiz.",
+   "seed": 83
+  },
+  {
+   "id": "s_y_selam4_v0",
+   "voice": "ev",
+   "text": "Selam. Ceplerini boşalt, içeri gir.",
+   "seed": 29
+  },
+  {
+   "id": "s_y_selam4_v1",
+   "voice": "ev",
+   "text": "Selam. Ceplerini boşalt, içeri gir.",
+   "seed": 83
+  },
+  {
+   "id": "s_y_ask2_v0",
+   "voice": "ev",
+   "text": "Aşk güzel şey. Uzaktan. Başkasının başına gelince.",
+   "seed": 29
+  },
+  {
+   "id": "s_y_ask2_v1",
+   "voice": "ev",
+   "text": "Aşk güzel şey. Uzaktan. Başkasının başına gelince.",
+   "seed": 83
+  },
+  {
+   "id": "s_y_korku5_v0",
+   "voice": "ev",
+   "text": "O kalp sesi senden mi geliyor, komşudan mı?",
+   "seed": 29
+  },
+  {
+   "id": "s_y_korku5_v1",
+   "voice": "ev",
+   "text": "O kalp sesi senden mi geliyor, komşudan mı?",
+   "seed": 83
+  },
+  {
+   "id": "s_y_komikdegil4_v0",
+   "voice": "ev",
+   "text": "Şakam sana ağır geldi, altyazı açayım mı?",
+   "seed": 29
+  },
+  {
+   "id": "s_y_komikdegil4_v1",
+   "voice": "ev",
+   "text": "Şakam sana ağır geldi, altyazı açayım mı?",
+   "seed": 83
+  },
+  {
+   "id": "s_y_kazan3_v0",
+   "voice": "ev",
+   "text": "Kazanan ben olurum, siz figüransınız.",
+   "seed": 29
+  },
+  {
+   "id": "s_y_kazan3_v1",
+   "voice": "ev",
+   "text": "Kazanan ben olurum, siz figüransınız.",
+   "seed": 83
+  },
+  {
+   "id": "s_y_aclik2_v0",
+   "voice": "ev",
+   "text": "Dolapta geçen yüzyıldan kalma lahmacun var.",
+   "seed": 29
+  },
+  {
+   "id": "s_y_aclik2_v1",
+   "voice": "ev",
+   "text": "Dolapta geçen yüzyıldan kalma lahmacun var.",
+   "seed": 83
+  },
+  {
+   "id": "s_y_nerede3_v0",
+   "voice": "ev",
+   "text": "Yatağının altındayım. Orayı da bir süpür.",
+   "seed": 29
+  },
+  {
+   "id": "s_y_nerede3_v1",
+   "voice": "ev",
+   "text": "Yatağının altındayım. Orayı da bir süpür.",
+   "seed": 83
+  },
+  {
+   "id": "s_y_fikra12_v0",
+   "voice": "ev",
+   "text": "Hayalet sevgilisinden ayrılmış. Neden diye sormuşlar. Beni hiç görmüyordu, demiş.",
+   "seed": 29
+  },
+  {
+   "id": "s_y_fikra12_v1",
+   "voice": "ev",
+   "text": "Hayalet sevgilisinden ayrılmış. Neden diye sormuşlar. Beni hiç görmüyordu, demiş.",
+   "seed": 83
+  },
+  {
+   "id": "s_y_laf7_v0",
+   "voice": "ev",
+   "text": "Sessiz kalınca akıllı görünüyor. Keşke hep sussa.",
+   "seed": 29
+  },
+  {
+   "id": "s_y_laf7_v1",
+   "voice": "ev",
+   "text": "Sessiz kalınca akıllı görünüyor. Keşke hep sussa.",
+   "seed": 83
+  },
+  {
+   "id": "s_y_soyun3_v0",
+   "voice": "ev",
+   "text": "Burası aile mezarlığı, edepli ol.",
+   "seed": 29
+  },
+  {
+   "id": "s_y_soyun3_v1",
+   "voice": "ev",
+   "text": "Burası aile mezarlığı, edepli ol.",
+   "seed": 83
+  },
+  {
+   "id": "s_y_takim2_v0",
+   "voice": "ev",
+   "text": "Hakem bendim. Penaltıydı.",
+   "seed": 29
+  },
+  {
+   "id": "s_y_takim2_v1",
+   "voice": "ev",
+   "text": "Hakem bendim. Penaltıydı.",
+   "seed": 83
+  },
+  {
+   "id": "s_tk6_v0",
+   "voice": "ev",
+   "text": "Kedin oynasa daha iyiydi.",
+   "seed": 29
+  },
+  {
+   "id": "s_tk6_v1",
+   "voice": "ev",
+   "text": "Kedin oynasa daha iyiydi.",
+   "seed": 83
+  },
+  {
+   "id": "s_tk14_v0",
+   "voice": "ev",
+   "text": "Alkışlayalım. Hayır, alkışlamayalım.",
+   "seed": 29
+  },
+  {
+   "id": "s_tk14_v1",
+   "voice": "ev",
+   "text": "Alkışlayalım. Hayır, alkışlamayalım.",
+   "seed": 83
+  },
+  {
+   "id": "s_lf4_v0",
+   "voice": "ev",
+   "text": "Kapıda biri var. Yok, benmişim.",
+   "seed": 29
+  },
+  {
+   "id": "s_lf4_v1",
+   "voice": "ev",
+   "text": "Kapıda biri var. Yok, benmişim.",
+   "seed": 83
+  },
+  {
+   "id": "s_lf12_v0",
+   "voice": "ev",
+   "text": "Sandalyenizin ayağı gıcırdıyor. Kilo mu aldınız?",
+   "seed": 29
+  },
+  {
+   "id": "s_lf12_v1",
+   "voice": "ev",
+   "text": "Sandalyenizin ayağı gıcırdıyor. Kilo mu aldınız?",
+   "seed": 83
+  },
+  {
+   "id": "s_kr4_v0",
+   "voice": "ev",
+   "text": "Bir daha! Yani, ayıp oldu.",
+   "seed": 29
+  },
+  {
+   "id": "s_kr4_v1",
+   "voice": "ev",
+   "text": "Bir daha! Yani, ayıp oldu.",
+   "seed": 83
+  },
+  {
+   "id": "s_klp5_v0",
+   "voice": "ev",
+   "text": "Kelepçeyi çözdüm. İsteyen evde devam edebilir.",
+   "seed": 29
+  },
+  {
+   "id": "s_klp5_v1",
+   "voice": "ev",
+   "text": "Kelepçeyi çözdüm. İsteyen evde devam edebilir.",
+   "seed": 83
+  },
+  {
+   "id": "s_ml4_v0",
+   "voice": "ev",
+   "text": "Emin misin? Ben olsam emin olmazdım.",
+   "seed": 29
+  },
+  {
+   "id": "s_ml4_v1",
+   "voice": "ev",
+   "text": "Emin misin? Ben olsam emin olmazdım.",
+   "seed": 83
+  },
+  {
+   "id": "s_ml12_v0",
+   "voice": "ev",
+   "text": "Seyirciye soruyoruz. Seyirci de senden beter.",
+   "seed": 29
+  },
+  {
+   "id": "s_ml12_v1",
+   "voice": "ev",
+   "text": "Seyirciye soruyoruz. Seyirci de senden beter.",
+   "seed": 83
+  }
+ ]
+}
