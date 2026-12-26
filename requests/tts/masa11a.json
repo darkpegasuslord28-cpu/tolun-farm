@@ -1,0 +1,422 @@
+{
+ "name": "masa11a",
+ "lang": "tr",
+ "voices": {
+  "ev": {
+   "ref": "piper:en_US-norman-medium",
+   "pitch": -3.5,
+   "exag": 0.72,
+   "cfg": 0.42
+  }
+ },
+ "lines": [
+  {
+   "id": "s_y_dinle1_v0",
+   "voice": "ev",
+   "text": "Sustunuz. Sormak istediğiniz bir şey var mı? Dinliyorum.",
+   "seed": 29
+  },
+  {
+   "id": "s_y_dinle1_v1",
+   "voice": "ev",
+   "text": "Sustunuz. Sormak istediğiniz bir şey var mı? Dinliyorum.",
+   "seed": 83
+  },
+  {
+   "id": "s_y_dinle6_v0",
+   "voice": "ev",
+   "text": "Bir isteği olan varsa şimdi söylesin.",
+   "seed": 29
+  },
+  {
+   "id": "s_y_dinle6_v1",
+   "voice": "ev",
+   "text": "Bir isteği olan varsa şimdi söylesin.",
+   "seed": 83
+  },
+  {
+   "id": "s_y_selam1_v0",
+   "voice": "ev",
+   "text": "Selam. Mumun nasıl, iyi mi?",
+   "seed": 29
+  },
+  {
+   "id": "s_y_selam1_v1",
+   "voice": "ev",
+   "text": "Selam. Mumun nasıl, iyi mi?",
+   "seed": 83
+  },
+  {
+   "id": "s_y_nasil3_v0",
+   "voice": "ev",
+   "text": "Şikâyetim yok. Dinleyen de yok zaten.",
+   "seed": 29
+  },
+  {
+   "id": "s_y_nasil3_v1",
+   "voice": "ev",
+   "text": "Şikâyetim yok. Dinleyen de yok zaten.",
+   "seed": 83
+  },
+  {
+   "id": "s_y_yas1_v0",
+   "voice": "ev",
+   "text": "Dört yüz yaşındayım. Krem kullanıyorum.",
+   "seed": 29
+  },
+  {
+   "id": "s_y_yas1_v1",
+   "voice": "ev",
+   "text": "Dört yüz yaşındayım. Krem kullanıyorum.",
+   "seed": 83
+  },
+  {
+   "id": "s_y_sev2_v0",
+   "voice": "ev",
+   "text": "Bu ani oldu. Önce ailemle tanış.",
+   "seed": 29
+  },
+  {
+   "id": "s_y_sev2_v1",
+   "voice": "ev",
+   "text": "Bu ani oldu. Önce ailemle tanış.",
+   "seed": 83
+  },
+  {
+   "id": "s_y_kufur2_v0",
+   "voice": "ev",
+   "text": "Duydum onu. Büyük harflerle not aldım.",
+   "seed": 29
+  },
+  {
+   "id": "s_y_kufur2_v1",
+   "voice": "ev",
+   "text": "Duydum onu. Büyük harflerle not aldım.",
+   "seed": 83
+  },
+  {
+   "id": "s_y_korkmaz1_v0",
+   "voice": "ev",
+   "text": "Korkmuyormuş. Arkandaki öyle demiyor.",
+   "seed": 29
+  },
+  {
+   "id": "s_y_korkmaz1_v1",
+   "voice": "ev",
+   "text": "Korkmuyormuş. Arkandaki öyle demiyor.",
+   "seed": 83
+  },
+  {
+   "id": "s_y_sagol2_v0",
+   "voice": "ev",
+   "text": "Teşekkürü mum olarak alıyorum.",
+   "seed": 29
+  },
+  {
+   "id": "s_y_sagol2_v1",
+   "voice": "ev",
+   "text": "Teşekkürü mum olarak alıyorum.",
+   "seed": 83
+  },
+  {
+   "id": "s_y_haksiz2_v0",
+   "voice": "ev",
+   "text": "Ağlama, mumun ıslanır.",
+   "seed": 29
+  },
+  {
+   "id": "s_y_haksiz2_v1",
+   "voice": "ev",
+   "text": "Ağlama, mumun ıslanır.",
+   "seed": 83
+  },
+  {
+   "id": "s_y_sus1_v0",
+   "voice": "ev",
+   "text": "Tamam, sustum. Lazım olursam seslenin.",
+   "seed": 29
+  },
+  {
+   "id": "s_y_sus1_v1",
+   "voice": "ev",
+   "text": "Tamam, sustum. Lazım olursam seslenin.",
+   "seed": 83
+  },
+  {
+   "id": "s_y_kazan2_v0",
+   "voice": "ev",
+   "text": "Şu an en iyi oynayan, masanın kendisi.",
+   "seed": 29
+  },
+  {
+   "id": "s_y_kazan2_v1",
+   "voice": "ev",
+   "text": "Şu an en iyi oynayan, masanın kendisi.",
+   "seed": 83
+  },
+  {
+   "id": "s_y_fikra3_v0",
+   "voice": "ev",
+   "text": "Adam mezarlıkta ıslık çalıyormuş. Biri bağırmış: Kes şunu, uyumaya çalışıyoruz!",
+   "seed": 29
+  },
+  {
+   "id": "s_y_fikra3_v1",
+   "voice": "ev",
+   "text": "Adam mezarlıkta ıslık çalıyormuş. Biri bağırmış: Kes şunu, uyumaya çalışıyoruz!",
+   "seed": 83
+  },
+  {
+   "id": "s_y_sarki2_v0",
+   "voice": "ev",
+   "text": "İstek parça geldi. Kulaklarınızı ben ödemem.",
+   "seed": 29
+  },
+  {
+   "id": "s_y_sarki2_v1",
+   "voice": "ev",
+   "text": "İstek parça geldi. Kulaklarınızı ben ödemem.",
+   "seed": 83
+  },
+  {
+   "id": "s_y_ac1_v0",
+   "voice": "ev",
+   "text": "Müziği açtım. Komşu da yok zaten.",
+   "seed": 29
+  },
+  {
+   "id": "s_y_ac1_v1",
+   "voice": "ev",
+   "text": "Müziği açtım. Komşu da yok zaten.",
+   "seed": 83
+  },
+  {
+   "id": "s_y_uyku1_v0",
+   "voice": "ev",
+   "text": "Uyu sen. Uyandıracak birileri bulunur.",
+   "seed": 29
+  },
+  {
+   "id": "s_y_uyku1_v1",
+   "voice": "ev",
+   "text": "Uyu sen. Uyandıracak birileri bulunur.",
+   "seed": 83
+  },
+  {
+   "id": "s_y_anne1_v0",
+   "voice": "ev",
+   "text": "Annene selam söyle. Terliği bende kaldı.",
+   "seed": 29
+  },
+  {
+   "id": "s_y_anne1_v1",
+   "voice": "ev",
+   "text": "Annene selam söyle. Terliği bende kaldı.",
+   "seed": 83
+  },
+  {
+   "id": "s_y_hizli1_v0",
+   "voice": "ev",
+   "text": "Tamam, hızlanıyoruz. Düşünme süresini kıstım.",
+   "seed": 29
+  },
+  {
+   "id": "s_y_hizli1_v1",
+   "voice": "ev",
+   "text": "Tamam, hızlanıyoruz. Düşünme süresini kıstım.",
+   "seed": 83
+  },
+  {
+   "id": "s_y_eh1_v0",
+   "voice": "ev",
+   "text": "Evet. Ama sonunu beğenmeyeceksin.",
+   "seed": 29
+  },
+  {
+   "id": "s_y_eh1_v1",
+   "voice": "ev",
+   "text": "Evet. Ama sonunu beğenmeyeceksin.",
+   "seed": 83
+  },
+  {
+   "id": "s_y_eh6_v0",
+   "voice": "ev",
+   "text": "Bunu ancak ölüler bilir. Sordum, evet dediler.",
+   "seed": 29
+  },
+  {
+   "id": "s_y_eh6_v1",
+   "voice": "ev",
+   "text": "Bunu ancak ölüler bilir. Sordum, evet dediler.",
+   "seed": 83
+  },
+  {
+   "id": "s_y_neden2_v0",
+   "voice": "ev",
+   "text": "Nedeni var ama moralin bozulur.",
+   "seed": 29
+  },
+  {
+   "id": "s_y_neden2_v1",
+   "voice": "ev",
+   "text": "Nedeni var ama moralin bozulur.",
+   "seed": 83
+  },
+  {
+   "id": "s_y_ne1_v0",
+   "voice": "ev",
+   "text": "Güzel soru. Cevabı da güzeldi, unuttum.",
+   "seed": 29
+  },
+  {
+   "id": "s_y_ne1_v1",
+   "voice": "ev",
+   "text": "Güzel soru. Cevabı da güzeldi, unuttum.",
+   "seed": 83
+  },
+  {
+   "id": "s_y_genel1_v0",
+   "voice": "ev",
+   "text": "Hı hı, devam et. Dinliyormuş gibi yapıyorum.",
+   "seed": 29
+  },
+  {
+   "id": "s_y_genel1_v1",
+   "voice": "ev",
+   "text": "Hı hı, devam et. Dinliyormuş gibi yapıyorum.",
+   "seed": 83
+  },
+  {
+   "id": "s_y_genel6_v0",
+   "voice": "ev",
+   "text": "Sen öyle diyorsan öyledir. Değildir de, öyle olsun.",
+   "seed": 29
+  },
+  {
+   "id": "s_y_genel6_v1",
+   "voice": "ev",
+   "text": "Sen öyle diyorsan öyledir. Değildir de, öyle olsun.",
+   "seed": 83
+  },
+  {
+   "id": "s_y_yal2_v0",
+   "voice": "ev",
+   "text": "Hak verilmez, kaybedilir.",
+   "seed": 29
+  },
+  {
+   "id": "s_y_yal2_v1",
+   "voice": "ev",
+   "text": "Hak verilmez, kaybedilir.",
+   "seed": 83
+  },
+  {
+   "id": "s_y_yal7_v0",
+   "voice": "ev",
+   "text": "Ağlayanın mumu daha çabuk söner.",
+   "seed": 29
+  },
+  {
+   "id": "s_y_yal7_v1",
+   "voice": "ev",
+   "text": "Ağlayanın mumu daha çabuk söner.",
+   "seed": 83
+  },
+  {
+   "id": "s_y_odul2_v0",
+   "voice": "ev",
+   "text": "Yüreğim yok ama içim sızladı. Al bakalım.",
+   "seed": 29
+  },
+  {
+   "id": "s_y_odul2_v1",
+   "voice": "ev",
+   "text": "Yüreğim yok ama içim sızladı. Al bakalım.",
+   "seed": 83
+  },
+  {
+   "id": "s_y_kes2_v0",
+   "voice": "ev",
+   "text": "Yeter be! Mum bitmedi, sabrım bitti.",
+   "seed": 29
+  },
+  {
+   "id": "s_y_kes2_v1",
+   "voice": "ev",
+   "text": "Yeter be! Mum bitmedi, sabrım bitti.",
+   "seed": 83
+  },
+  {
+   "id": "s_y_kes_ogul2_v0",
+   "voice": "ev",
+   "text": "Oğulcan, hâlâ mı? Yalvara yalvara mumu erittin.",
+   "seed": 29
+  },
+  {
+   "id": "s_y_kes_ogul2_v1",
+   "voice": "ev",
+   "text": "Oğulcan, hâlâ mı? Yalvara yalvara mumu erittin.",
+   "seed": 83
+  },
+  {
+   "id": "s_y_selam_can1_v0",
+   "voice": "ev",
+   "text": "Can, hoş geldin. Yerin hazır, mumun kısa.",
+   "seed": 29
+  },
+  {
+   "id": "s_y_selam_can1_v1",
+   "voice": "ev",
+   "text": "Can, hoş geldin. Yerin hazır, mumun kısa.",
+   "seed": 83
+  },
+  {
+   "id": "s_y_hk_ogul1_v0",
+   "voice": "ev",
+   "text": "Oğulcan hakkında konuşmam. Avukatım izin vermiyor.",
+   "seed": 29
+  },
+  {
+   "id": "s_y_hk_ogul1_v1",
+   "voice": "ev",
+   "text": "Oğulcan hakkında konuşmam. Avukatım izin vermiyor.",
+   "seed": 83
+  },
+  {
+   "id": "s_y_oyac2_v0",
+   "voice": "ev",
+   "text": "Oylama açtım. Oy birliği şart.",
+   "seed": 29
+  },
+  {
+   "id": "s_y_oyac2_v1",
+   "voice": "ev",
+   "text": "Oylama açtım. Oy birliği şart.",
+   "seed": 83
+  },
+  {
+   "id": "s_y_oysonra1_v0",
+   "voice": "ev",
+   "text": "Şu an olmaz. Bu iş bitsin, hemen bakarım.",
+   "seed": 29
+  },
+  {
+   "id": "s_y_oysonra1_v1",
+   "voice": "ev",
+   "text": "Şu an olmaz. Bu iş bitsin, hemen bakarım.",
+   "seed": 83
+  },
+  {
+   "id": "s_y_not5_v0",
+   "voice": "ev",
+   "text": "Bunu da listeye ekledim.",
+   "seed": 29
+  },
+  {
+   "id": "s_y_not5_v1",
+   "voice": "ev",
+   "text": "Bunu da listeye ekledim.",
+   "seed": 83
+  }
+ ]
+}
