@@ -1,0 +1,41 @@
+{
+ "name": "lastone-ep4",
+ "style": "hand painted theatre backdrop, gouache painting, layered silhouettes, soft light in the centre, atmospheric depth, miniature stage scenery",
+ "negative": "people, person, animal, tortoise, turtle, bird, text, letters, watermark, logo, signature, frame, border, blurry, lowres, cartoon, photo",
+ "width": 576,
+ "height": 1024,
+ "steps": 7,
+ "cfg": 1.6,
+ "shots": [
+  {
+   "id": "isle1",
+   "prompt": "dry volcanic island shore of the galapagos, black and rust lava rocks, tall prickly pear cactus trees, ochre dust, turquoise sea on the horizon, warm late morning light",
+   "seed": 3101
+  },
+  {
+   "id": "isle2",
+   "prompt": "dry volcanic island shore of the galapagos, black and rust lava rocks, tall prickly pear cactus trees, ochre dust, turquoise sea on the horizon, warm late morning light",
+   "seed": 3202
+  },
+  {
+   "id": "bare1",
+   "prompt": "barren volcanic island slope stripped of all plants, ochre and rust red dusty earth, dry broken bushes, pale hot hazy sky, empty, lonely",
+   "seed": 3301
+  },
+  {
+   "id": "bare2",
+   "prompt": "barren volcanic island slope stripped of all plants, ochre and rust red dusty earth, dry broken bushes, pale hot hazy sky, empty, lonely",
+   "seed": 3402
+  },
+  {
+   "id": "pen1",
+   "prompt": "tropical garden enclosure with low dark lava stone walls, tall cactus trees, green shrubs, small stone water pool, soft golden afternoon light, empty",
+   "seed": 3501
+  },
+  {
+   "id": "pen2",
+   "prompt": "tropical garden enclosure with low dark lava stone walls, tall cactus trees, green shrubs, small stone water pool, soft golden afternoon light, empty",
+   "seed": 3602
+  }
+ ]
+}
