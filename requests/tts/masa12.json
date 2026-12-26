@@ -1,0 +1,134 @@
+{
+ "name": "masa12",
+ "lang": "tr",
+ "voices": {
+  "ev": {
+   "ref": "piper:en_US-norman-medium",
+   "pitch": -3.5,
+   "exag": 0.9,
+   "cfg": 0.4
+  }
+ },
+ "lines": [
+  {
+   "id": "s_y_sessiz1_v0",
+   "voice": "ev",
+   "text": "Sessiz olun! Burada önemli bir şey anlatıyorum.",
+   "seed": 29
+  },
+  {
+   "id": "s_y_sessiz1_v1",
+   "voice": "ev",
+   "text": "Sessiz olun! Burada önemli bir şey anlatıyorum.",
+   "seed": 83
+  },
+  {
+   "id": "s_y_sessiz2_v0",
+   "voice": "ev",
+   "text": "Susun bir dakika! Kendi sesimi duyamıyorum.",
+   "seed": 29
+  },
+  {
+   "id": "s_y_sessiz2_v1",
+   "voice": "ev",
+   "text": "Susun bir dakika! Kendi sesimi duyamıyorum.",
+   "seed": 83
+  },
+  {
+   "id": "s_y_sessiz3_v0",
+   "voice": "ev",
+   "text": "Hop, hop! Sonra bilmiyorduk demeyin. Dinleyin!",
+   "seed": 29
+  },
+  {
+   "id": "s_y_sessiz3_v1",
+   "voice": "ev",
+   "text": "Hop, hop! Sonra bilmiyorduk demeyin. Dinleyin!",
+   "seed": 83
+  },
+  {
+   "id": "s_y_sessiz4_v0",
+   "voice": "ev",
+   "text": "Pazar yeri mi burası? Sessizlik!",
+   "seed": 29
+  },
+  {
+   "id": "s_y_sessiz4_v1",
+   "voice": "ev",
+   "text": "Pazar yeri mi burası? Sessizlik!",
+   "seed": 83
+  },
+  {
+   "id": "s_y_sessiz5_v0",
+   "voice": "ev",
+   "text": "Hepiniz aynı anda konuşunca mumlar bile şaşırıyor. Susun!",
+   "seed": 29
+  },
+  {
+   "id": "s_y_sessiz5_v1",
+   "voice": "ev",
+   "text": "Hepiniz aynı anda konuşunca mumlar bile şaşırıyor. Susun!",
+   "seed": 83
+  },
+  {
+   "id": "s_y_sessiz6_v0",
+   "voice": "ev",
+   "text": "Tamam, siz bitirin. Ben beklerim. Dört yüz yıldır bekliyorum.",
+   "seed": 29
+  },
+  {
+   "id": "s_y_sessiz6_v1",
+   "voice": "ev",
+   "text": "Tamam, siz bitirin. Ben beklerim. Dört yüz yıldır bekliyorum.",
+   "seed": 83
+  },
+  {
+   "id": "s_y_sessiz7_v0",
+   "voice": "ev",
+   "text": "Duyulmuyor muyum? O zaman bağırıyorum!",
+   "seed": 29
+  },
+  {
+   "id": "s_y_sessiz7_v1",
+   "voice": "ev",
+   "text": "Duyulmuyor muyum? O zaman bağırıyorum!",
+   "seed": 83
+  },
+  {
+   "id": "s_y_sessiz8_v0",
+   "voice": "ev",
+   "text": "Bir daha söylüyorum. Bu sefer dinleyin!",
+   "seed": 29
+  },
+  {
+   "id": "s_y_sessiz8_v1",
+   "voice": "ev",
+   "text": "Bir daha söylüyorum. Bu sefer dinleyin!",
+   "seed": 83
+  },
+  {
+   "id": "s_y_sessiz9_v0",
+   "voice": "ev",
+   "text": "Gürültüden ölüler uyandı. Sessiz olun!",
+   "seed": 29
+  },
+  {
+   "id": "s_y_sessiz9_v1",
+   "voice": "ev",
+   "text": "Gürültüden ölüler uyandı. Sessiz olun!",
+   "seed": 83
+  },
+  {
+   "id": "s_y_sessiz10_v0",
+   "voice": "ev",
+   "text": "Sesinizi kıstım. Kumanda bende.",
+   "seed": 29
+  },
+  {
+   "id": "s_y_sessiz10_v1",
+   "voice": "ev",
+   "text": "Sesinizi kıstım. Kumanda bende.",
+   "seed": 83
+  }
+ ]
+}
