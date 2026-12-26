@@ -1,0 +1,266 @@
+{
+ "name": "masa16",
+ "lang": "tr",
+ "voices": {
+  "ev": {
+   "ref": "piper:en_US-norman-medium",
+   "pitch": -3.5,
+   "exag": 0.7,
+   "cfg": 0.42
+  }
+ },
+ "lines": [
+  {
+   "id": "s_ger1_v0",
+   "voice": "ev",
+   "text": "Birinizin mumu titriyor.",
+   "seed": 29
+  },
+  {
+   "id": "s_ger1_v1",
+   "voice": "ev",
+   "text": "Birinizin mumu titriyor.",
+   "seed": 83
+  },
+  {
+   "id": "s_ger1_v2",
+   "voice": "ev",
+   "text": "Birinizin mumu titriyor.",
+   "seed": 47
+  },
+  {
+   "id": "s_ger2_v0",
+   "voice": "ev",
+   "text": "Süre azalıyor. Nefesin de öyle.",
+   "seed": 29
+  },
+  {
+   "id": "s_ger2_v1",
+   "voice": "ev",
+   "text": "Süre azalıyor. Nefesin de öyle.",
+   "seed": 83
+  },
+  {
+   "id": "s_ger2_v2",
+   "voice": "ev",
+   "text": "Süre azalıyor. Nefesin de öyle.",
+   "seed": 47
+  },
+  {
+   "id": "s_ger3_v0",
+   "voice": "ev",
+   "text": "Arkandaki sandalye neden çekildi?",
+   "seed": 29
+  },
+  {
+   "id": "s_ger3_v1",
+   "voice": "ev",
+   "text": "Arkandaki sandalye neden çekildi?",
+   "seed": 83
+  },
+  {
+   "id": "s_ger3_v2",
+   "voice": "ev",
+   "text": "Arkandaki sandalye neden çekildi?",
+   "seed": 47
+  },
+  {
+   "id": "s_ger4_v0",
+   "voice": "ev",
+   "text": "Şimdi hata yaparsan, seni ben alırım.",
+   "seed": 29
+  },
+  {
+   "id": "s_ger4_v1",
+   "voice": "ev",
+   "text": "Şimdi hata yaparsan, seni ben alırım.",
+   "seed": 83
+  },
+  {
+   "id": "s_ger4_v2",
+   "voice": "ev",
+   "text": "Şimdi hata yaparsan, seni ben alırım.",
+   "seed": 47
+  },
+  {
+   "id": "s_ger5_v0",
+   "voice": "ev",
+   "text": "Kapıyı kim açtı?",
+   "seed": 29
+  },
+  {
+   "id": "s_ger5_v1",
+   "voice": "ev",
+   "text": "Kapıyı kim açtı?",
+   "seed": 83
+  },
+  {
+   "id": "s_ger5_v2",
+   "voice": "ev",
+   "text": "Kapıyı kim açtı?",
+   "seed": 47
+  },
+  {
+   "id": "s_ger6_v0",
+   "voice": "ev",
+   "text": "Bu gece biriniz eve dönmeyecek.",
+   "seed": 29
+  },
+  {
+   "id": "s_ger6_v1",
+   "voice": "ev",
+   "text": "Bu gece biriniz eve dönmeyecek.",
+   "seed": 83
+  },
+  {
+   "id": "s_ger6_v2",
+   "voice": "ev",
+   "text": "Bu gece biriniz eve dönmeyecek.",
+   "seed": 47
+  },
+  {
+   "id": "s_ger7_v0",
+   "voice": "ev",
+   "text": "Kalbini duyuyorum. Çok hızlı atıyor.",
+   "seed": 29
+  },
+  {
+   "id": "s_ger7_v1",
+   "voice": "ev",
+   "text": "Kalbini duyuyorum. Çok hızlı atıyor.",
+   "seed": 83
+  },
+  {
+   "id": "s_ger7_v2",
+   "voice": "ev",
+   "text": "Kalbini duyuyorum. Çok hızlı atıyor.",
+   "seed": 47
+  },
+  {
+   "id": "s_ger8_v0",
+   "voice": "ev",
+   "text": "Karanlıkta biri adını söyledi.",
+   "seed": 29
+  },
+  {
+   "id": "s_ger8_v1",
+   "voice": "ev",
+   "text": "Karanlıkta biri adını söyledi.",
+   "seed": 83
+  },
+  {
+   "id": "s_ger8_v2",
+   "voice": "ev",
+   "text": "Karanlıkta biri adını söyledi.",
+   "seed": 47
+  },
+  {
+   "id": "s_ger9_v0",
+   "voice": "ev",
+   "text": "Seçimini yap. Geri dönüşü yok.",
+   "seed": 29
+  },
+  {
+   "id": "s_ger9_v1",
+   "voice": "ev",
+   "text": "Seçimini yap. Geri dönüşü yok.",
+   "seed": 83
+  },
+  {
+   "id": "s_ger9_v2",
+   "voice": "ev",
+   "text": "Seçimini yap. Geri dönüşü yok.",
+   "seed": 47
+  },
+  {
+   "id": "s_ger10_v0",
+   "voice": "ev",
+   "text": "Mumun sönünce sıra bana gelecek.",
+   "seed": 29
+  },
+  {
+   "id": "s_ger10_v1",
+   "voice": "ev",
+   "text": "Mumun sönünce sıra bana gelecek.",
+   "seed": 83
+  },
+  {
+   "id": "s_ger10_v2",
+   "voice": "ev",
+   "text": "Mumun sönünce sıra bana gelecek.",
+   "seed": 47
+  },
+  {
+   "id": "s_kzn1_v0",
+   "voice": "ev",
+   "text": "Bu masadan tek kişi kalkacak.",
+   "seed": 29
+  },
+  {
+   "id": "s_kzn1_v1",
+   "voice": "ev",
+   "text": "Bu masadan tek kişi kalkacak.",
+   "seed": 83
+  },
+  {
+   "id": "s_kzn1_v2",
+   "voice": "ev",
+   "text": "Bu masadan tek kişi kalkacak.",
+   "seed": 47
+  },
+  {
+   "id": "s_kzn2_v0",
+   "voice": "ev",
+   "text": "Son mumlar yanıyor. Artık şaka yok.",
+   "seed": 29
+  },
+  {
+   "id": "s_kzn2_v1",
+   "voice": "ev",
+   "text": "Son mumlar yanıyor. Artık şaka yok.",
+   "seed": 83
+  },
+  {
+   "id": "s_kzn2_v2",
+   "voice": "ev",
+   "text": "Son mumlar yanıyor. Artık şaka yok.",
+   "seed": 47
+  },
+  {
+   "id": "s_kzn3_v0",
+   "voice": "ev",
+   "text": "İki kişi kaldı. Biriniz kazanacak.",
+   "seed": 29
+  },
+  {
+   "id": "s_kzn3_v1",
+   "voice": "ev",
+   "text": "İki kişi kaldı. Biriniz kazanacak.",
+   "seed": 83
+  },
+  {
+   "id": "s_kzn3_v2",
+   "voice": "ev",
+   "text": "İki kişi kaldı. Biriniz kazanacak.",
+   "seed": 47
+  },
+  {
+   "id": "s_kzn4_v0",
+   "voice": "ev",
+   "text": "Bir mumun kaldı. Bunu kaybedersen her şey biter.",
+   "seed": 29
+  },
+  {
+   "id": "s_kzn4_v1",
+   "voice": "ev",
+   "text": "Bir mumun kaldı. Bunu kaybedersen her şey biter.",
+   "seed": 83
+  },
+  {
+   "id": "s_kzn4_v2",
+   "voice": "ev",
+   "text": "Bir mumun kaldı. Bunu kaybedersen her şey biter.",
+   "seed": 47
+  }
+ ]
+}
