@@ -1,0 +1,182 @@
+{
+ "name": "masa15",
+ "lang": "tr",
+ "voices": {
+  "ev": {
+   "ref": "piper:en_US-norman-medium",
+   "pitch": -3.5,
+   "exag": 0.7,
+   "cfg": 0.42
+  }
+ },
+ "lines": [
+  {
+   "id": "ev_g_hai_v0",
+   "voice": "ev",
+   "text": "Hain Kim? Aranızda bir hain var. Belki de yok.",
+   "seed": 29
+  },
+  {
+   "id": "ev_g_hai_v1",
+   "voice": "ev",
+   "text": "Hain Kim? Aranızda bir hain var. Belki de yok.",
+   "seed": 83
+  },
+  {
+   "id": "ev_g_del_v0",
+   "voice": "ev",
+   "text": "Kim Delirdi? Biriniz ötekilerden farklı şeyler gördü. O kişi bunu bilmiyor.",
+   "seed": 29
+  },
+  {
+   "id": "ev_g_del_v1",
+   "voice": "ev",
+   "text": "Kim Delirdi? Biriniz ötekilerden farklı şeyler gördü. O kişi bunu bilmiyor.",
+   "seed": 83
+  },
+  {
+   "id": "ev_g_yln_v0",
+   "voice": "ev",
+   "text": "Yalan Makinesi. Gözünün içine bakıp yalan söyleyecekler.",
+   "seed": 29
+  },
+  {
+   "id": "ev_g_yln_v1",
+   "voice": "ev",
+   "text": "Yalan Makinesi. Gözünün içine bakıp yalan söyleyecekler.",
+   "seed": 83
+  },
+  {
+   "id": "ev_g_gon_v0",
+   "voice": "ev",
+   "text": "Kurban. Biriniz yanacak, yoksa hepiniz yanarsınız.",
+   "seed": 29
+  },
+  {
+   "id": "ev_g_gon_v1",
+   "voice": "ev",
+   "text": "Kurban. Biriniz yanacak, yoksa hepiniz yanarsınız.",
+   "seed": 83
+  },
+  {
+   "id": "s_psi1_v0",
+   "voice": "ev",
+   "text": "Arkadaşlarına güveniyor musun? Ben olsam güvenmezdim.",
+   "seed": 29
+  },
+  {
+   "id": "s_psi1_v1",
+   "voice": "ev",
+   "text": "Arkadaşlarına güveniyor musun? Ben olsam güvenmezdim.",
+   "seed": 83
+  },
+  {
+   "id": "s_psi2_v0",
+   "voice": "ev",
+   "text": "Az önce sesi titreyen kimdi?",
+   "seed": 29
+  },
+  {
+   "id": "s_psi2_v1",
+   "voice": "ev",
+   "text": "Az önce sesi titreyen kimdi?",
+   "seed": 83
+  },
+  {
+   "id": "s_psi3_v0",
+   "voice": "ev",
+   "text": "Suçlu olan, şu an en rahat görünen.",
+   "seed": 29
+  },
+  {
+   "id": "s_psi3_v1",
+   "voice": "ev",
+   "text": "Suçlu olan, şu an en rahat görünen.",
+   "seed": 83
+  },
+  {
+   "id": "s_psi4_v0",
+   "voice": "ev",
+   "text": "Emin misin? Hafızan sana daha önce de yalan söyledi.",
+   "seed": 29
+  },
+  {
+   "id": "s_psi4_v1",
+   "voice": "ev",
+   "text": "Emin misin? Hafızan sana daha önce de yalan söyledi.",
+   "seed": 83
+  },
+  {
+   "id": "s_hain1_v0",
+   "voice": "ev",
+   "text": "Hain buydu! Yüzüne baka baka kandırdı sizi.",
+   "seed": 29
+  },
+  {
+   "id": "s_hain1_v1",
+   "voice": "ev",
+   "text": "Hain buydu! Yüzüne baka baka kandırdı sizi.",
+   "seed": 83
+  },
+  {
+   "id": "s_hain2_v0",
+   "voice": "ev",
+   "text": "Yanlış kişiyi yaktınız. Hain hâlâ gülüyor.",
+   "seed": 29
+  },
+  {
+   "id": "s_hain2_v1",
+   "voice": "ev",
+   "text": "Yanlış kişiyi yaktınız. Hain hâlâ gülüyor.",
+   "seed": 83
+  },
+  {
+   "id": "s_hain3_v0",
+   "voice": "ev",
+   "text": "Hain yoktu. Birbirinizi boşuna yediniz.",
+   "seed": 29
+  },
+  {
+   "id": "s_hain3_v1",
+   "voice": "ev",
+   "text": "Hain yoktu. Birbirinizi boşuna yediniz.",
+   "seed": 83
+  },
+  {
+   "id": "s_kurb1_v0",
+   "voice": "ev",
+   "text": "Kimse gönüllü olmadı. Hepiniz bencilsiniz, hepiniz yandınız.",
+   "seed": 29
+  },
+  {
+   "id": "s_kurb1_v1",
+   "voice": "ev",
+   "text": "Kimse gönüllü olmadı. Hepiniz bencilsiniz, hepiniz yandınız.",
+   "seed": 83
+  },
+  {
+   "id": "s_kurb2_v0",
+   "voice": "ev",
+   "text": "Hepiniz kendini feda etti. Midem bulandı, çok duygusal.",
+   "seed": 29
+  },
+  {
+   "id": "s_kurb2_v1",
+   "voice": "ev",
+   "text": "Hepiniz kendini feda etti. Midem bulandı, çok duygusal.",
+   "seed": 83
+  },
+  {
+   "id": "s_kurb3_v0",
+   "voice": "ev",
+   "text": "Biri yandı, ötekiler sustu. Bunu unutma.",
+   "seed": 29
+  },
+  {
+   "id": "s_kurb3_v1",
+   "voice": "ev",
+   "text": "Biri yandı, ötekiler sustu. Bunu unutma.",
+   "seed": 83
+  }
+ ]
+}
