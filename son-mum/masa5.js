@@ -1,6 +1,6 @@
 // Masadaki 5. kişi: Yönetici oturur, konuşana bakar, ağzı gerçek sesiyle oynar, oy verir, soru sorar
 const M5={g:null,et:null,an:null,b:null,a:0,by:0,bx:0,hd:-1,ht:0,ag:0,el:0};
-SZ.on.push(()=>{try{if(!SZ.h?.g)return;if(!M5.an){M5.an=ac.createAnalyser();M5.an.fftSize=512;M5.b=new Uint8Array(512)}SZ.h.g.connect(M5.an)}catch{}});
+SZ.on.push(()=>{try{if(!SZ.h?.g)return;if(!M5.an){M5.an=BUS(ac.createAnalyser());M5.an.fftSize=512;M5.b=new Uint8Array(512)}SZ.h.g.connect(M5.an)}catch{}});
 const agizSes=()=>{if(!szMesgul())return 0;if(SZ.r=='yzk'||!M5.an)return .4+.4*Math.sin(T0*13)*Math.sin(T0*7.3);M5.an.getByteTimeDomainData(M5.b);let m=0;for(const v of M5.b)m=Math.max(m,Math.abs(v-128));return Math.min(1,m/70)};
 // boş sandalye varsa ona, yoksa iki kişinin arasına çekilen beşinci sandalyeye oturur
 function m5Yer(){const s=G.p[ben]?.sn??0,dolu=G.p.map(p=>p.sn),bos=[0,1,2,3].find(q=>!dolu.includes(q)&&q!=s);if(bos!==undefined)return[Math.atan2(SAND[bos][0],SAND[bos][1]),1.42,bos];return[Math.atan2(SAND[s][0],SAND[s][1])+Math.PI*.745,1.5,-1]}
