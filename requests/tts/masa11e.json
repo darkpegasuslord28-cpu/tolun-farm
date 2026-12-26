@@ -1,0 +1,410 @@
+{
+ "name": "masa11e",
+ "lang": "tr",
+ "voices": {
+  "ev": {
+   "ref": "piper:en_US-norman-medium",
+   "pitch": -3.5,
+   "exag": 0.72,
+   "cfg": 0.42
+  }
+ },
+ "lines": [
+  {
+   "id": "s_y_dinle5_v0",
+   "voice": "ev",
+   "text": "Dert dinleme saati geldi. Buyurun.",
+   "seed": 29
+  },
+  {
+   "id": "s_y_dinle5_v1",
+   "voice": "ev",
+   "text": "Dert dinleme saati geldi. Buyurun.",
+   "seed": 83
+  },
+  {
+   "id": "s_y_efendim4_v0",
+   "voice": "ev",
+   "text": "Buyur. Ama kısa kes.",
+   "seed": 29
+  },
+  {
+   "id": "s_y_efendim4_v1",
+   "voice": "ev",
+   "text": "Buyur. Ama kısa kes.",
+   "seed": 83
+  },
+  {
+   "id": "s_y_nasil2_v0",
+   "voice": "ev",
+   "text": "Sizi görmeden önce daha iyiydim.",
+   "seed": 29
+  },
+  {
+   "id": "s_y_nasil2_v1",
+   "voice": "ev",
+   "text": "Sizi görmeden önce daha iyiydim.",
+   "seed": 83
+  },
+  {
+   "id": "s_y_robot2_v0",
+   "voice": "ev",
+   "text": "Robot değilim. Robot olsam size katlanmazdım.",
+   "seed": 29
+  },
+  {
+   "id": "s_y_robot2_v1",
+   "voice": "ev",
+   "text": "Robot değilim. Robot olsam size katlanmazdım.",
+   "seed": 83
+  },
+  {
+   "id": "s_y_sev1_v0",
+   "voice": "ev",
+   "text": "Ben de sizi seviyorum. Kimseye söylemeyin, işim bozulur.",
+   "seed": 29
+  },
+  {
+   "id": "s_y_sev1_v1",
+   "voice": "ev",
+   "text": "Ben de sizi seviyorum. Kimseye söylemeyin, işim bozulur.",
+   "seed": 83
+  },
+  {
+   "id": "s_y_kufur1_v0",
+   "voice": "ev",
+   "text": "Ağzını topla. Bu masada dört yüz yıllık terbiye var.",
+   "seed": 29
+  },
+  {
+   "id": "s_y_kufur1_v1",
+   "voice": "ev",
+   "text": "Ağzını topla. Bu masada dört yüz yıllık terbiye var.",
+   "seed": 83
+  },
+  {
+   "id": "s_y_korku2_v0",
+   "voice": "ev",
+   "text": "Korkma, ben buradayım. Asıl sorun da bu zaten.",
+   "seed": 29
+  },
+  {
+   "id": "s_y_korku2_v1",
+   "voice": "ev",
+   "text": "Korkma, ben buradayım. Asıl sorun da bu zaten.",
+   "seed": 83
+  },
+  {
+   "id": "s_y_sagol1_v0",
+   "voice": "ev",
+   "text": "Rica ederim. Hesaba yazdım.",
+   "seed": 29
+  },
+  {
+   "id": "s_y_sagol1_v1",
+   "voice": "ev",
+   "text": "Rica ederim. Hesaba yazdım.",
+   "seed": 83
+  },
+  {
+   "id": "s_y_haksiz1_v0",
+   "voice": "ev",
+   "text": "Hayat da haksız. Ben sadece müdürüyüm.",
+   "seed": 29
+  },
+  {
+   "id": "s_y_haksiz1_v1",
+   "voice": "ev",
+   "text": "Hayat da haksız. Ben sadece müdürüyüm.",
+   "seed": 83
+  },
+  {
+   "id": "s_y_komikdegil2_v0",
+   "voice": "ev",
+   "text": "Espriyi anlamadın. Anlatayım mı? Anlatmam.",
+   "seed": 29
+  },
+  {
+   "id": "s_y_komikdegil2_v1",
+   "voice": "ev",
+   "text": "Espriyi anlamadın. Anlatayım mı? Anlatmam.",
+   "seed": 83
+  },
+  {
+   "id": "s_y_kazan1_v0",
+   "voice": "ev",
+   "text": "Kim mi kazanacak? Ben.",
+   "seed": 29
+  },
+  {
+   "id": "s_y_kazan1_v1",
+   "voice": "ev",
+   "text": "Kim mi kazanacak? Ben.",
+   "seed": 83
+  },
+  {
+   "id": "s_y_fikra2_v0",
+   "voice": "ev",
+   "text": "Vampir dişçiye gitmiş. Dişçi sormuş: Kanıyor mu? Vampir demiş ki: İnşallah.",
+   "seed": 29
+  },
+  {
+   "id": "s_y_fikra2_v1",
+   "voice": "ev",
+   "text": "Vampir dişçiye gitmiş. Dişçi sormuş: Kanıyor mu? Vampir demiş ki: İnşallah.",
+   "seed": 83
+  },
+  {
+   "id": "s_y_sarki1_v0",
+   "voice": "ev",
+   "text": "Peki, çalıyorum. Ama eşlik etmek yasak.",
+   "seed": 29
+  },
+  {
+   "id": "s_y_sarki1_v1",
+   "voice": "ev",
+   "text": "Peki, çalıyorum. Ama eşlik etmek yasak.",
+   "seed": 83
+  },
+  {
+   "id": "s_y_kis1_v0",
+   "voice": "ev",
+   "text": "Müziği kıstım. Şimdi kemiklerinizi duyuyorum.",
+   "seed": 29
+  },
+  {
+   "id": "s_y_kis1_v1",
+   "voice": "ev",
+   "text": "Müziği kıstım. Şimdi kemiklerinizi duyuyorum.",
+   "seed": 83
+  },
+  {
+   "id": "s_y_aclik1_v0",
+   "voice": "ev",
+   "text": "Aç mısınız? Mutfakta üç yüz yıllık çorba var.",
+   "seed": 29
+  },
+  {
+   "id": "s_y_aclik1_v1",
+   "voice": "ev",
+   "text": "Aç mısınız? Mutfakta üç yüz yıllık çorba var.",
+   "seed": 83
+  },
+  {
+   "id": "s_y_para1_v0",
+   "voice": "ev",
+   "text": "Para bende de yok. Çatı akıyor, görmüyor musun?",
+   "seed": 29
+  },
+  {
+   "id": "s_y_para1_v1",
+   "voice": "ev",
+   "text": "Para bende de yok. Çatı akıyor, görmüyor musun?",
+   "seed": 83
+  },
+  {
+   "id": "s_y_yardim1_v0",
+   "voice": "ev",
+   "text": "Yardım mı? Tamam, sana bir ipucu: Kaybetme.",
+   "seed": 29
+  },
+  {
+   "id": "s_y_yardim1_v1",
+   "voice": "ev",
+   "text": "Yardım mı? Tamam, sana bir ipucu: Kaybetme.",
+   "seed": 83
+  },
+  {
+   "id": "s_y_isik1_v0",
+   "voice": "ev",
+   "text": "Işık mı? Fatura kimin üstüne?",
+   "seed": 29
+  },
+  {
+   "id": "s_y_isik1_v1",
+   "voice": "ev",
+   "text": "Işık mı? Fatura kimin üstüne?",
+   "seed": 83
+  },
+  {
+   "id": "s_y_eh5_v0",
+   "voice": "ev",
+   "text": "Hayır. Ama yüzünü görünce az kalsın evet diyecektim.",
+   "seed": 29
+  },
+  {
+   "id": "s_y_eh5_v1",
+   "voice": "ev",
+   "text": "Hayır. Ama yüzünü görünce az kalsın evet diyecektim.",
+   "seed": 83
+  },
+  {
+   "id": "s_y_neden1_v0",
+   "voice": "ev",
+   "text": "Neden mi? Canım öyle istedi.",
+   "seed": 29
+  },
+  {
+   "id": "s_y_neden1_v1",
+   "voice": "ev",
+   "text": "Neden mi? Canım öyle istedi.",
+   "seed": 83
+  },
+  {
+   "id": "s_y_nasily1_v0",
+   "voice": "ev",
+   "text": "Önce derin bir nefes al. Sonra yine kaybet.",
+   "seed": 29
+  },
+  {
+   "id": "s_y_nasily1_v1",
+   "voice": "ev",
+   "text": "Önce derin bir nefes al. Sonra yine kaybet.",
+   "seed": 83
+  },
+  {
+   "id": "s_y_anlamadi3_v0",
+   "voice": "ev",
+   "text": "Ne dedin? Araya rüzgâr girdi.",
+   "seed": 29
+  },
+  {
+   "id": "s_y_anlamadi3_v1",
+   "voice": "ev",
+   "text": "Ne dedin? Araya rüzgâr girdi.",
+   "seed": 83
+  },
+  {
+   "id": "s_y_genel5_v0",
+   "voice": "ev",
+   "text": "Çok doğru. Kimse inanmaz ama doğru.",
+   "seed": 29
+  },
+  {
+   "id": "s_y_genel5_v1",
+   "voice": "ev",
+   "text": "Çok doğru. Kimse inanmaz ama doğru.",
+   "seed": 83
+  },
+  {
+   "id": "s_y_yal1_v0",
+   "voice": "ev",
+   "text": "Hak mı? Bakkala yaz, geçerken alırsın.",
+   "seed": 29
+  },
+  {
+   "id": "s_y_yal1_v1",
+   "voice": "ev",
+   "text": "Hak mı? Bakkala yaz, geçerken alırsın.",
+   "seed": 83
+  },
+  {
+   "id": "s_y_yal6_v0",
+   "voice": "ev",
+   "text": "Dizlerinin üstünde misin? Göremiyorum. Hayır.",
+   "seed": 29
+  },
+  {
+   "id": "s_y_yal6_v1",
+   "voice": "ev",
+   "text": "Dizlerinin üstünde misin? Göremiyorum. Hayır.",
+   "seed": 83
+  },
+  {
+   "id": "s_y_odul1_v0",
+   "voice": "ev",
+   "text": "Tamam, tamam. Al şu mumu, kimseye söyleme.",
+   "seed": 29
+  },
+  {
+   "id": "s_y_odul1_v1",
+   "voice": "ev",
+   "text": "Tamam, tamam. Al şu mumu, kimseye söyleme.",
+   "seed": 83
+  },
+  {
+   "id": "s_y_kes1_v0",
+   "voice": "ev",
+   "text": "Kes ulan, kes! Oyuna bak artık!",
+   "seed": 29
+  },
+  {
+   "id": "s_y_kes1_v1",
+   "voice": "ev",
+   "text": "Kes ulan, kes! Oyuna bak artık!",
+   "seed": 83
+  },
+  {
+   "id": "s_y_kes_ogul1_v0",
+   "voice": "ev",
+   "text": "Oğulcan! Kes ulan, kes! Oyuna bak artık!",
+   "seed": 29
+  },
+  {
+   "id": "s_y_kes_ogul1_v1",
+   "voice": "ev",
+   "text": "Oğulcan! Kes ulan, kes! Oyuna bak artık!",
+   "seed": 83
+  },
+  {
+   "id": "s_y_odul_yaren1_v0",
+   "voice": "ev",
+   "text": "Yaren, iyi yalvardın. Al şu mumu, gözüm görmesin.",
+   "seed": 29
+  },
+  {
+   "id": "s_y_odul_yaren1_v1",
+   "voice": "ev",
+   "text": "Yaren, iyi yalvardın. Al şu mumu, gözüm görmesin.",
+   "seed": 83
+  },
+  {
+   "id": "s_y_hk_can2_v0",
+   "voice": "ev",
+   "text": "Can strateji yaptığını sanıyor. Masa bile gülüyor.",
+   "seed": 29
+  },
+  {
+   "id": "s_y_hk_can2_v1",
+   "voice": "ev",
+   "text": "Can strateji yaptığını sanıyor. Masa bile gülüyor.",
+   "seed": 83
+  },
+  {
+   "id": "s_y_oyac1_v0",
+   "voice": "ev",
+   "text": "Oyun değişsin mi? Hepiniz evet derseniz değişir.",
+   "seed": 29
+  },
+  {
+   "id": "s_y_oyac1_v1",
+   "voice": "ev",
+   "text": "Oyun değişsin mi? Hepiniz evet derseniz değişir.",
+   "seed": 83
+  },
+  {
+   "id": "s_y_oyno2_v0",
+   "voice": "ev",
+   "text": "Anlaşamadınız. Hiç şaşırmadım.",
+   "seed": 29
+  },
+  {
+   "id": "s_y_oyno2_v1",
+   "voice": "ev",
+   "text": "Anlaşamadınız. Hiç şaşırmadım.",
+   "seed": 83
+  },
+  {
+   "id": "s_y_not4_v0",
+   "voice": "ev",
+   "text": "Güzel fikir. Benim aklıma geldi diyeceğim.",
+   "seed": 29
+  },
+  {
+   "id": "s_y_not4_v1",
+   "voice": "ev",
+   "text": "Güzel fikir. Benim aklıma geldi diyeceğim.",
+   "seed": 83
+  }
+ ]
+}
