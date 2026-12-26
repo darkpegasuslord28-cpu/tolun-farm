@@ -1,0 +1,350 @@
+{
+ "name": "masa13e",
+ "lang": "tr",
+ "voices": {
+  "ev": {
+   "ref": "piper:en_US-norman-medium",
+   "pitch": -3.5,
+   "exag": 0.78,
+   "cfg": 0.42
+  }
+ },
+ "lines": [
+  {
+   "id": "s_y_efendim9_v0",
+   "voice": "ev",
+   "text": "Kulağım sende. Tek kulağım kaldı zaten.",
+   "seed": 29
+  },
+  {
+   "id": "s_y_efendim9_v1",
+   "voice": "ev",
+   "text": "Kulağım sende. Tek kulağım kaldı zaten.",
+   "seed": 83
+  },
+  {
+   "id": "s_y_eh9_v0",
+   "voice": "ev",
+   "text": "Evet. Bunu da mezar taşına yazarız.",
+   "seed": 29
+  },
+  {
+   "id": "s_y_eh9_v1",
+   "voice": "ev",
+   "text": "Evet. Bunu da mezar taşına yazarız.",
+   "seed": 83
+  },
+  {
+   "id": "s_y_kim5_v0",
+   "voice": "ev",
+   "text": "Söylerim ama arkadaşlığınız biter.",
+   "seed": 29
+  },
+  {
+   "id": "s_y_kim5_v1",
+   "voice": "ev",
+   "text": "Söylerim ama arkadaşlığınız biter.",
+   "seed": 83
+  },
+  {
+   "id": "s_y_neden7_v0",
+   "voice": "ev",
+   "text": "Sebebi yok. Sen de öylesin.",
+   "seed": 29
+  },
+  {
+   "id": "s_y_neden7_v1",
+   "voice": "ev",
+   "text": "Sebebi yok. Sen de öylesin.",
+   "seed": 83
+  },
+  {
+   "id": "s_y_nasily5_v0",
+   "voice": "ev",
+   "text": "Başkası yaparken izle, sonra ben yaptım de.",
+   "seed": 29
+  },
+  {
+   "id": "s_y_nasily5_v1",
+   "voice": "ev",
+   "text": "Başkası yaparken izle, sonra ben yaptım de.",
+   "seed": 83
+  },
+  {
+   "id": "s_y_genel8_v0",
+   "voice": "ev",
+   "text": "Bunu anlatırken utanmadın, helal olsun.",
+   "seed": 29
+  },
+  {
+   "id": "s_y_genel8_v1",
+   "voice": "ev",
+   "text": "Bunu anlatırken utanmadın, helal olsun.",
+   "seed": 83
+  },
+  {
+   "id": "s_y_genel16_v0",
+   "voice": "ev",
+   "text": "Güzel dedin. Kimden duydun?",
+   "seed": 29
+  },
+  {
+   "id": "s_y_genel16_v1",
+   "voice": "ev",
+   "text": "Güzel dedin. Kimden duydun?",
+   "seed": 83
+  },
+  {
+   "id": "s_y_yal12_v0",
+   "voice": "ev",
+   "text": "Yalvarışını beğenmedim. Baştan al, duygulu olsun.",
+   "seed": 29
+  },
+  {
+   "id": "s_y_yal12_v1",
+   "voice": "ev",
+   "text": "Yalvarışını beğenmedim. Baştan al, duygulu olsun.",
+   "seed": 83
+  },
+  {
+   "id": "s_y_yal20_v0",
+   "voice": "ev",
+   "text": "Sana hak verirsem herkes ister. Bir de sen hak etmedin.",
+   "seed": 29
+  },
+  {
+   "id": "s_y_yal20_v1",
+   "voice": "ev",
+   "text": "Sana hak verirsem herkes ister. Bir de sen hak etmedin.",
+   "seed": 83
+  },
+  {
+   "id": "s_y_nasil6_v0",
+   "voice": "ev",
+   "text": "Sen sorana kadar iyiydim.",
+   "seed": 29
+  },
+  {
+   "id": "s_y_nasil6_v1",
+   "voice": "ev",
+   "text": "Sen sorana kadar iyiydim.",
+   "seed": 83
+  },
+  {
+   "id": "s_y_evli3_v0",
+   "voice": "ev",
+   "text": "Bir kere evlendim. Ölüm bizi ayırdı. Sonra yine birleştirdi, kurtulamadım.",
+   "seed": 29
+  },
+  {
+   "id": "s_y_evli3_v1",
+   "voice": "ev",
+   "text": "Bir kere evlendim. Ölüm bizi ayırdı. Sonra yine birleştirdi, kurtulamadım.",
+   "seed": 83
+  },
+  {
+   "id": "s_y_korku4_v0",
+   "voice": "ev",
+   "text": "Korkunun ecele faydası yok. Bana var, eğleniyorum.",
+   "seed": 29
+  },
+  {
+   "id": "s_y_korku4_v1",
+   "voice": "ev",
+   "text": "Korkunun ecele faydası yok. Bana var, eğleniyorum.",
+   "seed": 83
+  },
+  {
+   "id": "s_y_komikdegil3_v0",
+   "voice": "ev",
+   "text": "Peki, ağlatacak bir şey anlatayım: Senin skorun.",
+   "seed": 29
+  },
+  {
+   "id": "s_y_komikdegil3_v1",
+   "voice": "ev",
+   "text": "Peki, ağlatacak bir şey anlatayım: Senin skorun.",
+   "seed": 83
+  },
+  {
+   "id": "s_y_haksiz4_v0",
+   "voice": "ev",
+   "text": "Haklısın. Yine de kaybettin.",
+   "seed": 29
+  },
+  {
+   "id": "s_y_haksiz4_v1",
+   "voice": "ev",
+   "text": "Haklısın. Yine de kaybettin.",
+   "seed": 83
+  },
+  {
+   "id": "s_y_uyku2_v0",
+   "voice": "ev",
+   "text": "Uykun mu geldi? Tabutlar arkada, çarşafı yeni değişti.",
+   "seed": 29
+  },
+  {
+   "id": "s_y_uyku2_v1",
+   "voice": "ev",
+   "text": "Uykun mu geldi? Tabutlar arkada, çarşafı yeni değişti.",
+   "seed": 83
+  },
+  {
+   "id": "s_y_olu2_v0",
+   "voice": "ev",
+   "text": "Teknik olarak ölüyüm. Ama sabahları senden dinç kalkıyorum.",
+   "seed": 29
+  },
+  {
+   "id": "s_y_olu2_v1",
+   "voice": "ev",
+   "text": "Teknik olarak ölüyüm. Ama sabahları senden dinç kalkıyorum.",
+   "seed": 83
+  },
+  {
+   "id": "s_y_fikra11_v0",
+   "voice": "ev",
+   "text": "İki iskelet kavga etmiş. Biri demiş ki: Senin derdin ne? Öteki: Kemiklerime kadar kırıldım.",
+   "seed": 29
+  },
+  {
+   "id": "s_y_fikra11_v1",
+   "voice": "ev",
+   "text": "İki iskelet kavga etmiş. Biri demiş ki: Senin derdin ne? Öteki: Kemiklerime kadar kırıldım.",
+   "seed": 83
+  },
+  {
+   "id": "s_y_laf6_v0",
+   "voice": "ev",
+   "text": "Beyni var, garantisi bitmiş.",
+   "seed": 29
+  },
+  {
+   "id": "s_y_laf6_v1",
+   "voice": "ev",
+   "text": "Beyni var, garantisi bitmiş.",
+   "seed": 83
+  },
+  {
+   "id": "s_y_soyun2_v0",
+   "voice": "ev",
+   "text": "Yavaş gel, önce bir çay ısmarla.",
+   "seed": 29
+  },
+  {
+   "id": "s_y_soyun2_v1",
+   "voice": "ev",
+   "text": "Yavaş gel, önce bir çay ısmarla.",
+   "seed": 83
+  },
+  {
+   "id": "s_y_takim1_v0",
+   "voice": "ev",
+   "text": "Takım tutmuyorum. Tuttuğum herkes kaybetti.",
+   "seed": 29
+  },
+  {
+   "id": "s_y_takim1_v1",
+   "voice": "ev",
+   "text": "Takım tutmuyorum. Tuttuğum herkes kaybetti.",
+   "seed": 83
+  },
+  {
+   "id": "s_tk5_v0",
+   "voice": "ev",
+   "text": "Telefonu ters mi tutuyordun?",
+   "seed": 29
+  },
+  {
+   "id": "s_tk5_v1",
+   "voice": "ev",
+   "text": "Telefonu ters mi tutuyordun?",
+   "seed": 83
+  },
+  {
+   "id": "s_tk13_v0",
+   "voice": "ev",
+   "text": "Bir an kazanacaksın sandım. Güldüm.",
+   "seed": 29
+  },
+  {
+   "id": "s_tk13_v1",
+   "voice": "ev",
+   "text": "Bir an kazanacaksın sandım. Güldüm.",
+   "seed": 83
+  },
+  {
+   "id": "s_lf3_v0",
+   "voice": "ev",
+   "text": "Şu an herkes masum numarası yapıyor.",
+   "seed": 29
+  },
+  {
+   "id": "s_lf3_v1",
+   "voice": "ev",
+   "text": "Şu an herkes masum numarası yapıyor.",
+   "seed": 83
+  },
+  {
+   "id": "s_lf11_v0",
+   "voice": "ev",
+   "text": "Az önce saydım. Masada bir kişi fazla.",
+   "seed": 29
+  },
+  {
+   "id": "s_lf11_v1",
+   "voice": "ev",
+   "text": "Az önce saydım. Masada bir kişi fazla.",
+   "seed": 83
+  },
+  {
+   "id": "s_kr3_v0",
+   "voice": "ev",
+   "text": "Fazla zevk aldın. Sıradaki sensin.",
+   "seed": 29
+  },
+  {
+   "id": "s_kr3_v1",
+   "voice": "ev",
+   "text": "Fazla zevk aldın. Sıradaki sensin.",
+   "seed": 83
+  },
+  {
+   "id": "s_klp4_v0",
+   "voice": "ev",
+   "text": "Biri düşerse öteki de düşer. Evlilik gibi.",
+   "seed": 29
+  },
+  {
+   "id": "s_klp4_v1",
+   "voice": "ev",
+   "text": "Biri düşerse öteki de düşer. Evlilik gibi.",
+   "seed": 83
+  },
+  {
+   "id": "s_ml3_v0",
+   "voice": "ev",
+   "text": "Son kararın mı? Annene danışmak ister misin?",
+   "seed": 29
+  },
+  {
+   "id": "s_ml3_v1",
+   "voice": "ev",
+   "text": "Son kararın mı? Annene danışmak ister misin?",
+   "seed": 83
+  },
+  {
+   "id": "s_ml11_v0",
+   "voice": "ev",
+   "text": "Yarı yarıya! İki yanlışı aldım, sana iki dert kaldı.",
+   "seed": 29
+  },
+  {
+   "id": "s_ml11_v1",
+   "voice": "ev",
+   "text": "Yarı yarıya! İki yanlışı aldım, sana iki dert kaldı.",
+   "seed": 83
+  }
+ ]
+}
