@@ -63,7 +63,7 @@ const yerVar=y=>y=='konak'||!!YB[y]?.hazir,NOK=()=>YA?.j.nok||{};
 function sure(t,k='d'){const s=G.sm??1;G.sk=k;G.zg=k=='b'||k=='d'&&s==2?0:1;G.z=G.zt=k=='d'?(s==2?99999:t*(s?2:1)):k=='a'?t*[1,1.4,2][s]:t*[1,1.25,1.4][s];G.zb=G.z;G.hzr=[]}
 const hazir=()=>G.zb-G.z>1.5&&CAN().filter(insan).every(i=>G.hzr.includes(i));
 let K={};                                               // yalnızca ev sahibinde duran gizli bilgiler
-function macBasla(p,mum){G={p,tur:0,faz:'giris',z:9,sm:LST.sure??1,cm:LST.ceza??2,sov:dep.al('sov',1),yer:'konak',yt:0,mumMax:Math.max(3,mum),son:[],sonDis:[],sec:null,oyun:'',o:null,kazan:-1,dolu:2,hzr:[]};K={sor:karis(SORU.map((_,i)=>i)),kel:karis(KELIME.map((_,i)=>i)),kon:karis(KONU.map((_,i)=>i)),kim:karis(KIMSORU.map((_,i)=>i)),cz:-1,ck:{}};faz('giris',9,'b');olay('ses',{r:'ev_hos'});sonra(5.2,()=>G&&olay('ses',{r:'ev_kural'}));yolla()}
+function macBasla(p,mum){G={p,tur:0,faz:'giris',z:9,sm:LST.sure??1,cm:LST.ceza??2,sov:dep.al('sov2',1),yer:'konak',yt:0,mumMax:Math.max(3,mum),son:[],sonDis:[],sec:null,oyun:'',o:null,kazan:-1,dolu:2,hzr:[]};K={sor:karis(SORU.map((_,i)=>i)),kel:karis(KELIME.map((_,i)=>i)),kon:karis(KONU.map((_,i)=>i)),kim:karis(KIMSORU.map((_,i)=>i)),cz:-1,ck:{}};faz('giris',9,'b');olay('ses',{r:'ev_hos'});sonra(5.2,()=>G&&olay('ses',{r:'ev_kural'}));yolla()}
 function faz(f,t,k='b'){G.faz=f;sure(t,k)}
 // başka yere ışınla, sonra f() ile sürdür
 function isinla(y,f){if(!yerVar(y))y='konak';if(y==G.yer){f();return}K.son=f;G.on=G.yer;G.yer=y;G.yt=0;faz('isin',3.4);G.z=3.4;olay('isin',{y});yolla()}
@@ -258,7 +258,7 @@ function sim(dt){if(!G)return;if(YERI_!=G.yer&&G.faz!='isin')return;if(arzSim(dt
   geziSim(dt);switch(G.faz){case'ada':adaSim(dt);break;case'giris':if(G.z<=0)secime();break;
   case'sec':if(oto(G.secen)&&(K.bt-=dt)<0||G.z<=0)oyuna(sec(G.kart));break;
   case'isin':if(G.z<=0&&YERI_==G.yer){const f=K.son;K.son=null;f?f():secime()}break;
-  case'tanit':if(G.z<=0||G.zb-G.z>2.6&&hazir()){faz('oyun',9);OYUN[G.oyun].bas()}break;case'oyun':OYUN[G.oyun].kare(dt);if(MASA.includes(G.oyun)&&!G.o?.ac&&(K.ani=(K.ani??rnd(30,55))-dt)<0){K.ani=rnd(35,65);if(G.oyun!='gul'){if(G.sln||Math.random()<.5)sakaYap();else olay('ani',{k:sec(['lamba','ayak','fisilti','radyo','siluet','kapi','nefes'])})}}break;
+  case'tanit':if(G.z<=0||G.zb-G.z>2.6&&hazir()){faz('oyun',9);OYUN[G.oyun].bas()}break;case'oyun':OYUN[G.oyun].kare(dt);if(MASA.includes(G.oyun)&&!G.o?.ac&&(K.ani=(K.ani??rnd(55,85))-dt)<0){K.ani=rnd(75,125);if(G.oyun!='gul'){if(G.sln||Math.random()<.5)sakaYap();else olay('ani',{k:sec(['lamba','ayak','fisilti','radyo','siluet','kapi','nefes'])})}}break;
   case'salon':yarisSim(dt);break;case'sonuc':if(G.z<=0){if(G.sln&&G.yer=='saha')salona();else topa()}break;case'ara':if(G.z<=0){if(G.sln)salona();else secime()}break;
   case'top':if(oto(G.hedef)){if((K.bt-=dt)<0){const q=G.p[G.hedef],e=q.esya.find(x=>x!='mum'),n=q.esya.length;if(e)yap(G.hedef,{f:'esya',e});if(e&&q.esya.length<n)K.bt=rnd(1.5,3);else fitil(sec([0,1,2,3,4,5].filter(f=>!G.kesik.includes(f)&&(!G.guv.length||G.guv.includes(f)))))}}else if(G.z<=0)fitil(sec([0,1,2,3,4,5].filter(f=>!G.kesik.includes(f))));break;
   case'yan':if(G.z<=0)patla();break;case'patladi':if(G.z<=0)sonrasi();break;case'ceza':if(!insan(G.cz.i)&&G.cz.f<3||G.z<=0){if(G.cz.f==0&&insan(G.cz.i))cezaYap(G.cz.i,{f:'dog'});else if(G.cz.f==1&&insan(G.cz.i))cezaYap(G.cz.i,{f:'c',s:Math.random()*3|0});else sonrasi()}break;

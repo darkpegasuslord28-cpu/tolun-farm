@@ -6,6 +6,7 @@
 - Müzik: ACE-Step 1.5 (MIT), konuşmalar: Chatterbox Multilingual (MIT); Tolun Farm'da üretildi; Ev Sahibi şarkılarının sözleri oyuna özel yazıldı
 - Bahçe, sahil ve ada modelleri: Poly Haven, CC0; palmiye, gemi, toplar ve silahlar kendi çizimimiz
 - Sinemadaki şarkı klipleri: TOLUN (Tolun Farm)
+- Yönetici’nin konuşma tanıması: vosk-browser ve vosk-model-small-tr-0.3, Apache 2.0, Copyright 2019 Alpha Cephei Inc. (kulak/LISANS.txt)
 
 ## Sinemadaki manzara fotoğrafları (kırpılıp küçültüldü)
 - Sunrise Matterhorn full Moon, Nicojonesgodel, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Sunrise_Matterhorn_full_Moon.jpg

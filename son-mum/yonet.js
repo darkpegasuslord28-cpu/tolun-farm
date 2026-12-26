@@ -1,0 +1,142 @@
+// Yönetici: oyuncuları dinler, anlar, cevap verir. Konuşma tanıma her telefonda kendi içinde çalışır (Vosk, Türkçe), ses dışarı gitmez.
+const sade=s=>String(s||'').toLocaleLowerCase('tr').replace(/[âàá]/g,'a').replace(/ğ/g,'g').replace(/ı/g,'i').replace(/i̇/g,'i').replace(/ş/g,'s').replace(/ç/g,'c').replace(/ö/g,'o').replace(/[üû]/g,'u').replace(/[^a-z0-9? ]/g,' ').replace(/\s+/g,' ').trim();
+const simdi=()=>performance.now()/1000;
+for(const k in REP){const m=/^(s_y_.+?)\d+$/.exec(k);if(m)(LAFD[m[1]]||=[]).push(k)}
+// ================= KULAK (her telefonda)
+const KL={d:'',m:null,r:null,g:null,ac:dep.al('kulak',1),on:[],dol:0,ses:0,bos:0,n:0,buf:'',son:0,yz:0,taban:.004,sag:0,s:''};
+const kulakVar=()=>typeof WebAssembly=='object'&&typeof Worker=='function'&&typeof indexedDB=='object';
+async function kulakKur(){if(KL.d||!KL.ac||!kulakVar())return;if(dep.al('kulakC',0)>=2){KL.d='cok';return}KL.d='iniyor';kulakCiz();
+  // bellek yetmeyip sayfa kapanırsa bir daha kendiliğinden denemez
+  dep.yaz('kulakC',dep.al('kulakC',0)+1);
+  try{if(!window.Vosk)await new Promise((a,h)=>{const s=document.createElement('script');s.src='kulak/vosk.js';s.onload=a;s.onerror=h;document.head.append(s)});
+    KL.m=await Vosk.createModel(new URL('kulak/tr.tar.gz',location.href).href,-1);KL.d='hazir';kulakTak();setTimeout(()=>dep.yaz('kulakC',0),15000);iste({f:'kulak',s:1});if(!dep.al('kulakB',0)){dep.yaz('kulakB',1);orta('Yönetici artık seni duyuyor.<br><span style="font-size:.6em">“Yönetici” de, sonra söyle.</span>',4.5)}
+  }catch(e){KL.d='hata';dep.yaz('kulakC',0);console.warn('kulak',e)}kulakCiz()}
+function kulakKapa(){KL.ac=0;dep.yaz('kulak',0);try{KL.dg?.disconnect();KL.r?.remove();KL.m?.terminate()}catch{}Object.assign(KL,{d:'',m:null,r:null,g:null,dg:null});if(OYNA)iste({f:'kulak',s:0});kulakCiz()}
+// mikrofonun kazanç düğümüne bağlanır: sessize alınınca o da duymaz
+let KWK=null;async function kulakTak(){if(KL.d!='hazir'||!MIK.acik||!MIK.g||KL.g===MIK.g)return;KL.g=MIK.g;try{KL.dg?.disconnect()}catch{}
+  if(!KL.r){KL.r=new KL.m.KaldiRecognizer(ac.sampleRate);KL.r.on('result',e=>{const t=e.result?.text||'';if(t)KL.buf+=' '+t;if(KL.bit){clearTimeout(KL.bit);KL.bit=setTimeout(soyle_,220)}})}
+  let d;if(ac.audioWorklet)try{KWK||=ac.audioWorklet.addModule(URL.createObjectURL(new Blob(["registerProcessor('kulak',class extends AudioWorkletProcessor{constructor(){super();this.b=new Float32Array(4096);this.n=0}process(i){const c=i[0][0];if(c)for(let k=0;k<c.length;k++){this.b[this.n++]=c[k];if(this.n==4096){this.port.postMessage(this.b.slice());this.n=0}}return true}})"],{type:'text/javascript'})));await KWK;d=new AudioWorkletNode(ac,'kulak',{numberOfInputs:1,numberOfOutputs:1});d.port.onmessage=e=>kulakSes(e.data)}catch{d=null}
+  if(!d){d=ac.createScriptProcessor(4096,1,1);d.onaudioprocess=e=>kulakSes(new Float32Array(e.inputBuffer.getChannelData(0)))}
+  const z=ac.createGain();z.gain.value=0;if(KL.g!==MIK.g)return;MIK.g.connect(d);d.connect(z).connect(ac.destination);KL.dg=d}
+// yalnız konuşma varken çözer; pil ve işlemci harcamasın
+function kulakSes(b){let e=0;for(let i=0;i<b.length;i+=4)e+=b[i]*b[i];e=Math.sqrt(e/(b.length/4));const t=simdi();
+  // Yönetici konuşurken ya da hoparlörden arkadaşın sesi gelirken kendini kandırma
+  let yan=0;for(const id in KS)yan=Math.max(yan,konusuyor(id));const gec=!OYNA||!G||t<KL.sag||yan>.25&&e<.05;if(gec){if(KL.dol)kulakBit();KL.on.length=0;return}
+  if(!KL.dol)KL.taban+=(e-KL.taban)*(e<KL.taban?.3:.02);const var_=e>Math.max(.010,Math.min(.05,KL.taban*2.8));
+  if(!KL.dol){KL.on.push(b);if(KL.on.length>4)KL.on.shift();KL.ses=var_?KL.ses+1:0;if(KL.ses>=2){KL.dol=1;KL.bos=0;KL.n=0;if(!KL.bit)KL.buf='';for(const x of KL.on)KL.r.acceptWaveformFloat(x,ac.sampleRate);KL.on.length=0;dinCiz()}return}
+  KL.r.acceptWaveformFloat(b,ac.sampleRate);KL.n++;KL.bos=var_?0:KL.bos+1;if(KL.bos*4096/ac.sampleRate>.62||KL.n*4096/ac.sampleRate>8)kulakBit()}
+function kulakBit(){KL.dol=0;KL.ses=0;KL.r.retrieveFinalResult();clearTimeout(KL.bit);KL.bit=setTimeout(soyle_,3500);dinCiz()}
+function soyle_(){KL.bit=0;const s=KL.buf.trim();KL.buf='';if(s&&OYNA&&G)iste({f:'soz',s:s.slice(0,140)})}
+setInterval(()=>{if(!OYNA||!MIK.acik)return;if(!KL.d&&KL.ac&&T0>4&&G&&!ISIN)kulakKur();else if(KL.d=='hazir')kulakTak()},1500);
+const _konus=konus;konus=function(r,o){_konus(r,o);const s=REP[r];if(s)KL.sag=Math.max(KL.sag,simdi()+Math.max(1.2,s.length*.075))};
+// ================= BEYİN (oda sahibinin telefonunda)
+const YN={dn:0,mes:0,yal:{},odl:{},son:{},nb:{},kar:0,sz:0,bek:null,kul:{},is:null};
+const HITAP=/\b(yone\w*|ev sahi\w*|evsahi\w*|hocam|patron|sunucu|reis)\b/,OYAD={fut:'futbol|mac',vol:'voleybol',sum:'sumo',yak:'yakar ?top|yakartop',san:'sandalye',ara:'karanlik arama',sak:'saklambac',hey:'kipirdama',lab:'labirent|muhur',yat:'yatak',bal:'balik',hav:'nefes',eli:'elim sende|kovalamaca',zar:'zar\\w*',kutu:'kara kutu|kutu',akil:'akil sinavi|bilgi yarismasi|soru cevap',goz:'goz karari',yab:'yabanci',tek:'tek kalan',pak:'paket|bomba',kad:'kadeh|zehir',guv:'paylas\\w*|guven oyunu',kim:'kim daha',der:'diyor ki',gul:'gulme\\w*',ask:'kalp kalbe|flort\\w*',tah:'kac tane|tahmin',dyn:'dogru mu yalan mi|dogru yalan',haf:'isik sirasi',kod:'kasa\\w*|hirsiz\\w*',lam:'lamba|gaz lambasi',fis:'fisilti',des:'deste|lanetli deste',ruh:'ruhunu? kurtar\\w*|ruh oyunu',mez:'mezar\\w*',cin:'cin\\b|cuce\\w*',ren:'renk\\w*',say:'sayi avi',esl:'esini bul|eslestirme'},
+ YERK={ada:'ada\\b|adaya|gemi\\w*|sefer\\w*',sinema:'sinema\\w*|film\\w*',bahce:'bahce\\w*|havuz\\w*',sahil:'deniz\\w*|sahil\\w*|balik tut\\w*',salon:'kumar\\w*|casino|gazino',saha:'saha\\w*',masa:'masaya'};
+const GIT=/gidelim|gidek|gecelim|gecek|gotur|donelim|cikalim|\bac\b|acalim|acsana|istiyor|oynayalim|oynayak|oynat|oynasak|yapalim|gitsek|gecsek|olsun|gidebilir|gecebilir/;
+const adBul=t=>/og[ou]l ?can|ogulcan/.test(t)?'ogul':/yaren|yarin (hakkinda|nasil)/.test(t)?'yaren':/\bcan\b(?! ver| istiyor| daha)/.test(t)?'can':'';
+// [desen, cevap anahtarı, ek iş, sesle çağrılmadan da çalışır mı]
+const NIYET=[
+ [/muzig?\w* .*(kis|kapa|azalt|sustur|dusur)|(kis|kapa)\w* .*muzi/,'kis',()=>olay('muzik_',{k:-1})],[/muzi\w* .*(ac|yukselt|arttir)|(ac|yukselt)\w* .*muzi/,'ac',()=>olay('muzik_',{k:1})],
+ [/duraklat|mola ver|durdur|bekleyin|bir dakika dur/,'dur',()=>{DUR=true}],[/devam (et|edelim|edek|edebilir)|\bdevam$/,'devam',()=>{DUR=false}],
+ [/hizlan|hizli oyna|cok yavas|uzun suruyor|sureyi (kis|azalt)/,'hizli',()=>sureYap(0)],[/yavasla|cok hizli|yetisemiyo|sureyi (uzat|arttir)|sure az/,'yavas',()=>sureYap(1)],
+ [/(sus|susar|cok konus|cok saka|saka yapma|sakalari azalt|kapa cene|sussana|yeter saka)/,'sus',()=>{G.sov=Math.max(0,(G.sov??1)-1);dep.yaz('sov2',G.sov);yolla()}],[/saka yap|konussana|bir sey (soyle|anlat)|sakalari arttir|neden sustun|niye sustun|eglendir/,'acil',()=>{G.sov=Math.min(2,(G.sov??1)+1);dep.yaz('sov2',G.sov);K.svz=5;yolla()}],
+ [/fikra|espri/,'fikra'],[/sarki|turku|muzik cal/,'sarki',()=>gosteri('sarki')],[/\bdans|oynat bizi|halay/,'dans',()=>gosteri('dans')],[/televizyon|kanal|haber/,'tv',()=>gosteri('tv')],[/korkut|korku ver|korkutsana/,'korkut',()=>gosteri('korku')],
+ [/kural|nasil oynan|anlamadim oyunu|ne yapicaz|ne yapacagiz|nasil oyna/,'kural',i=>gizli(i,{k:'kuralac',z:G.oyun||''})],
+ [/hak(kin)?da ne|nasil biri|hakkinda/,'hk'],[/en (kotu|salak|aptal|beceriksiz|cirkin)/,'enkotu'],[/kim (kazan|yen|onde)|en iyi kim|kim en iyi/,'kazan'],[/kac mum|durum ne|durumlar|puan|skor/,'durum'],
+ [/\bmerhaba|\bselam|hosbulduk|iyi aksamlar|iyi geceler yon|gunaydin/,'selam'],[/nasilsin|naber|ne haber|iyi misin|keyifler/,'nasil'],[/yapay zeka|robot|bilgisayar misin|insan misin|gercek misin/,'robot'],[/kimsin|adin ne|ismin ne|sen kim/,'kimsin'],[/kac yas|yasin kac/,'yas'],[/olu mu|yasiyor mu|hayalet mi/,'olu'],[/nerdesin|neredesin|nereye gittin|orada mi/,'nerede'],[/duyuyor|beni duy|sesim geli|dinliyor mu/,'efendim'],
+ [/seni sev|asigim sana|sana asik|sevgilim/,'sev'],[/evli mi|karin var|sevgilin var|bekar mi/,'evli'],[/\bask\b|asik/,'ask'],[/adam(sin)?$|harika|supersin|cok iyisin|yakisikli|krals|kralsin|helal|aferin|bravo|guzelsin/,'iltifat'],
+ [/\b(aptal|gerizekal\w*|geri zekal\w*|manyak\w*|serefsiz\w*|lan|ulan|mal misin|pislik|dangalak|okuz|esek\w*|hayvan\w*|siktir\w*|amk|oros\w*|pic|pust|got\w*|sacmala\w*|bok\w*)\b/,'kufur'],
+ [/kork(mu|ma)(yo|z|m)|korkutamazsin|korkmam/,'korkmaz'],[/korku(yo|nc|ttu|dum)|cok korku|korktu/,'korku'],[/sikil(di|iyo)|sikici|bayik|bikti/,'sikil'],[/tesekkur|sag ?ol|eyvallah/,'sagol'],[/ozur|pardon|kusura bakma/,'ozur'],[/hile|torpil|sike var/,'hile'],[/haksiz|adil degil|adaletsiz|olmaz boyle/,'haksiz'],[/komik degil|hic komik|guldurme/,'komikdegil'],[/cok komik|guldum|koptum|haha/,'komik'],
+ [/saat kac/,'saat'],[/adimi bil|ben kimim|ismimi/,'adim'],[/\bacik(tim|tik)|yemek|karnim/,'aclik'],[/uykum|uyuyacag|uyku/,'uyku'],[/gorusuruz|hosca ?kal|gidiyorum|cikiyorum|bay ?bay/,'git'],[/\bpara|borc|zengin/,'para'],[/annem|annen|anneni/,'anne'],[/yalan/,'yalan'],[/kazanac|yenec|ben kazan|yenerim/,'meydan'],[/kaybettim|yine ben|hep ben/,'kaybettim'],[/yardim|ipucu|ne yapayim/,'yardim'],[/isigi|isik/,'isik'],
+ [/\bkim\b|kimin|kime\b/,'kim'],[/neden|niye|nicin/,'neden'],[/ne zaman/,'zaman'],[/nasil/,'nasily'],[/\bm[iu]\b|\bm[iu](sin|yim|yiz|siniz|dir|yor)\w*/,'eh'],[/\bne\b|neyi|hangi|nedir|nerede|nereye|kac\b/,'ne']];
+const HAFIF=new Set(['kim','neden','zaman','nasily','eh','ne','para','isik','yalan','anne','ask']);   // tek başına konuşmada karışmasın
+function sureYap(n){G.sm=LST.sure=n;dep.yaz('sure',n);if(G.sk=='d')sure(16,'d');yolla()}
+function gosteri(k){K.svz=Math.max(K.svz??0,40);YN.is={t:simdi()+3.2,f:()=>{if(G.arz||!evMusait()||['dans','tv'].includes(k)&&!hukum())return cevap(0,'oysonra');sovYap(k)}}}
+// cevap: kaydı seç, söylet, kulağı biraz daha açık tut
+function cevap(i,k,o={}){const t=simdi(),r=LAFD['s_y_'+k]?lafCek('s_y_'+k):'';if(!r)return false;const u=Math.max(1.4,REP[r].length*.08);YN.mes=t+u;YN.dn=o.kapa?0:t+u+(o.ac||8);olay('yonet_',{i,r,k,ad:o.ad||'',d:o.kapa?0:+(u+(o.ac||8)).toFixed(1)});return true}
+const isimK=(i,k)=>{const a=adK(G.p[i].ad);return a&&LAFD[`s_y_${k}_${a}`]?`${k}_${a}`:k};
+function duy(i,ham,yaz){if(!G||!G.p[i]||G.p[i].bot||G.faz=='isin'||oyunMu('gul')&&!yaz)return;const s=tmzU(ham),t=sade(ham),n=simdi();if(!t)return;
+  if(G.oyl&&oySoz(i,t))return;
+  const cag=HITAP.test(t),dinl=n<YN.dn,acik=cag||dinl||!!yaz,q=t.replace(HITAP,' ').replace(/\s+/g,' ').trim(),kel=q?q.split(' ').length:0;
+  // not almayı bekliyordu
+  if(YN.nb[i]>n&&kel>1){YN.nb[i]=0;return notAl(i,s)}
+  if(n<YN.mes-.3&&!yaz){if(acik)YN.bek=[i,ham,n];return}
+  if(acik)olay('duydu_',{i,s});
+  // istek ve öneri
+  if(/guncelle|gunceleme|not (al|et)\b|notlarina|ozellik|eklensin|ekle(yin|sene|seniz|r misin|yelim|nsin)?\b|yeni oyun (olsa|getir|yap)|olsa (guzel|super|iyi)|keske/.test(q)&&(acik||/guncelle|not al/.test(q))){const oz=q.replace(/guncelle\w*|not (al|et)\w*|istiyo\w*|bir|sey\w*|lutfen|ekle\w*|yap\w*|notlarina/g,'').trim();if(oz.length<4){YN.nb[i]=n+14;return cevap(i,'efendim',{ac:12})}return notAl(i,s)}
+  // oyun ya da yer değiştirme
+  const d=degisIste(q);if(d&&(acik||d.net))return oyAc(i,d);
+  // yalvarma
+  if(/hak\b.*(ver|daha|istiyor|tani)|\b(can|mum)\w* (ver|hediye|istiyor)|\b(bir)?(can|hak|mum)\w* daha|bircan|yalvar|\bacı? bana|bana aci|ne olur|\bnolur|kurtar(in)? beni|(lutfen).*(ver|affet)|affet/.test(q)&&!/hakkinda/.test(q))return yalvar(i,t);
+  let k='',f=null;for(const[re,a,g]of NIYET)if(re.test(q)){k=a;f=g;break}
+  if(!acik){if(k&&!HAFIF.has(k)&&!f&&n>YN.kar&&!['akil','yab','pak','der','fis'].some(oyunMu)&&Math.random()<.16){YN.kar=n+50;cevap(i,k)}return}
+  if(!kel)return cevap(i,!YN.sel?.[i]&&YILK(i)?isimK(i,'selam'):'efendim',{ac:9});
+  const es=YN.son[i];if(es&&es.t==q&&n-es.n<45&&kel>1&&!f){YN.son[i]=null;return cevap(i,'tekrar')}YN.son[i]={t:q,n};
+  if(k=='hk'){const a=adBul(q);k=a&&LAFD['s_y_hk_'+a]?'hk_'+a:'enkotu'}else if(k=='selam')k=isimK(i,'selam');
+  else if(!k)k=kel>2?'genel':cag||yaz?'anlamadi':'';
+  if(!k)return;f?.(i);cevap(i,k,{ac:k=='sus'||k=='git'?.5:8})}
+const YILK=i=>{(YN.sel||={})[i]=1;return true},tmzU=s=>String(s||'').replace(/[<>&"]/g,'').slice(0,140);
+// ---------- yalvarma: çoğu zaman alay, nadiren ödül, uzatana ismiyle azar
+function yalvar(i,t){const n=simdi(),y=YN.yal[i]||={n:0,son:0,sus:0};if(n-y.son>200)y.n=0;y.son=n;y.n++;const ad=tmz(G.p[i].ad);
+  if(n<y.sus){if(y.n%3==0)cevap(i,isimK(i,'kes'),{ad,kapa:1});return}
+  if(YN.odl[i]&&y.n>1&&Math.random()<.5)return cevap(i,'verdim');
+  if(y.n>=5){y.sus=n+50;y.n=0;return cevap(i,isimK(i,'kes'),{ad,kapa:1})}
+  const nazik=/lutfen|yalvar|nolur|ne olur/.test(t),top=Object.keys(YN.odl).length;
+  if(y.n>=2&&!YN.odl[i]&&top<2&&Math.random()<(nazik?.26:.13)){YN.odl[i]=1;y.n=0;const p=G.p[i],m=canli(i)&&p.mum<G.mumMax&&!G.kr&&!['top','yan','patladi','sonuc'].includes(G.faz);if(m)p.mum++;else cipli(i,4);cevap(i,m?isimK(i,'odul'):'odulc',{ad});olay('odul_',{i,m:m?1:0});yolla();return}
+  cevap(i,'yal')}
+// ---------- notlar: herkesin telefonunda saklanır
+function notAl(i,s){olay('not_',{i,s:s.replace(/^\s*(yönetici\w*|yönetmen\w*|ev sahibi\w*)[ ,]*/i,'').slice(0,140)});cevap(i,'not')}
+// ---------- oylama
+function degisIste(q){const git=GIT.test(q);let g='',h='';for(const k in OYAD)if(KATEGORI[k]&&new RegExp('\\b('+OYAD[k]+')').test(q)){g=k;break}
+  for(const k in YERK)if(GIDIS[k]&&new RegExp('\\b('+YERK[k]+')').test(q)){h=k;break}
+  const oy=/(oyun|mac|sey)\w* .*(degis|gecelim|gec\b|bitir|atla)|degis(tir|elim|sin|ek|sek)\w*|bask(a|asi)\w* (bir )?(oyun|sey|yer)|bu oyunu? .*(istemi|sevme|birak|kapat)/.test(q);
+  if(g&&(git||oy)&&!(h&&g=='bal'&&!/oyna/.test(q)))return{g,net:/oynayalim|oynayak|gecelim/.test(q)||oy};if(h&&git)return{h,net:/gidelim|gecelim|cikalim/.test(q)};if(oy)return{net:/oyun/.test(q)};return null}
+const oyInsan=()=>G.p.map((_,i)=>i).filter(insan),oyUygun=()=>['sec','tanit','oyun','salon','ada','mola'].includes(G.faz)&&!G.arz&&!G.sis&&YERI_==G.yer&&!ISIN;
+function oyAc(i,d){if(G.oyl||G.faz=='bitti')return;const n=simdi();if(n<(YN.oyc||0))return cevap(i,'oysonra');if(d.h&&(d.h!='masa'&&!yerVar(GIDIS[d.h][2])||d.h=='masa'&&!G.sln||d.h=='salon'&&G.yay))return cevap(i,'oysonra');if(d.g&&!oyOlur(d.g))return cevap(i,'oysonra');
+  const s=d.g?`${KATEGORI[d.g][1]} oynansın mı?`:d.h?`${GIDIS[d.h][1]}: gidelim mi?`:'Oyun değişsin mi?';G.oyl={s,g:d.g||'',h:d.h||'',i,e:{[i]:1},z:22};yolla();if(oyInsan().length>1)cevap(i,'oyac',{ac:22});else oyBak()}
+function oyVer(i,v){if(!G.oyl||G.oyl.b||!insan(i))return;G.oyl.e[i]=v?1:0;yolla();oyBak()}
+function oySoz(i,t){const h=/\b(hayir|olmaz|istemi\w*|yok|kalsin|gerek yok)\b/.test(t),e=/\b(evet|olur|tamam|degissin|degisin|aynen|kabul|onayli\w*|hadi|he|tabi\w*|olsun)\b/.test(t);if(h||e){oyVer(i,!h);return 1}return 0}
+function oyBak(){const O=G.oyl,L=oyInsan();if(L.some(i=>O.e[i]===0)){oyBit(0);return}if(L.every(i=>O.e[i]===1))oyBit(1)}
+function oyBit(v){const O=G.oyl;G.oyl=null;YN.oyc=simdi()+(v?20:35);yolla();if(!v){cevap(0,'oyno');return}cevap(0,oyUygun()?'oyok':'oysonra',{ac:.5});YN.deg={g:O.g,h:O.h,t:simdi()+2.4}}
+function oyOlur(g){const A=CAN(),h=A.filter(insan);if(!KATEGORI[g]||!OYUN[g]||g==G.oyun&&G.faz=='oyun')return false;if(YERD[g]&&!yerVar(YERD[g]))return false;if(g=='yab')return h.length>=3;if(g=='kim')return A.length>=3;if(g=='ask')return A.length>=3&&!G.yay;if(g=='gul')return h.length>=2&&h.every(i=>G.p[i].mk==1);return true}
+function degistir(d){if(d.h){if(d.h=='masa'&&!G.sln)return;gidelim(d.h);return}
+  let g=d.g;if(!g){const M=G.sln?partiL():Math.random()<.55?MASA:DIS;g=desteden(M===MASA?'masa':M===DIS?'dis':'parti',M.filter(x=>x!=G.oyun&&oyOlur(x)&&x!='ask'))[0]||'akil'}
+  G.so={};K.don=0;K.cz=-1;G.kayL=[];G.sis=null;G.du=null;G.ada=null;G.o=null;G.cil='';for(const p of G.p){p.ayk=0;p.cal=''}if(G.sln&&!partiL().includes(g)&&!MASA.includes(g)){G.sln=0;G.tv=null}
+  G.kart=[g];G.secen=-1;oyuna(g)}
+// ---------- saat gibi işleyen kısım
+function yonSim(dt){const n=simdi();if(YN.is&&n>YN.is.t){const f=YN.is.f;YN.is=null;f()}
+  if(YN.deg&&n>YN.deg.t&&oyUygun()){const d=YN.deg;YN.deg=null;degistir(d);return}
+  if(G.oyl&&(G.oyl.z-=dt)<0)oyBit(0);
+  if(YN.bek&&n>YN.mes){const[i,s,b]=YN.bek;YN.bek=null;YN.dn=Math.max(YN.dn,n+1);if(n-b<9)duy(i,s)}
+  // sessizlik: önce sözü oyunculara bırakır
+  const L=G.p.map((p,i)=>i).filter(i=>insan(i)&&G.p[i].mk==1);if(L.length&&(G.sov??1)&&L.some(i=>YN.kul[i])){const v=Math.max(...L.map(i=>i==0?(mikGecer()?mikSeviye():0):konusuyor(G.p[i].id)));YN.ss=v>.10||n<YN.mes||n<YN.dn?0:(YN.ss||0)+dt;if(YN.ss>15&&n>YN.sz&&evMusait()&&!SRK&&!G.oyl&&['sec','tanit','salon','mola','oyun'].includes(G.faz)&&!(G.faz=='oyun'&&!SOVO.includes(G.oyun))){YN.ss=0;YN.sz=n+rnd(85,140);K.svz=Math.max(K.svz??0,26);cevap(0,'dinle',{ac:13})}}}
+// oyunun içine bağlanma
+const _sim=sim;sim=function(dt){if(G)yonSim(dt);if(G)_sim(dt)};
+const _yap=yap;yap=function(i,m){if(G&&G.p[i])switch(m.f){case'soz':{const n=simdi(),z=YN.hz||={};if(n<(z[i]||0))return;z[i]=n+.5;duy(i,m.s,m.y);return}case'kulak':YN.kul[i]=m.s?1:0;return;case'yoy':oyVer(i,m.s);return}_yap(i,m)};
+const _mac=macBasla;macBasla=function(...a){Object.assign(YN,{dn:0,mes:0,yal:{},odl:{},son:{},nb:{},sel:{},is:null,deg:null,bek:null,sz:simdi()+45,ss:0});if(KL.d=='hazir')YN.kul[0]=1;_mac(...a)};
+const _giz=gizAl;gizAl=function(m){if(m.k=='kuralac'){kuralAc(m.z&&KATEGORI[m.z]?m.z:undefined);return}_giz(m)};
+const _olay=olayAl;olayAl=function(m){if(!G)return;switch(m.n){
+  case'yonet_':{konus(m.r);if(m.ad&&!/_(can|ogul|yaren)\d/.test(m.r)&&(m.k=='kes'))altyazi(`${tmz(m.ad)}! ${REP[m.r]}`,3.6);DIN.b=T0+(m.d||0);DIN.s='';sohbet('Yönetici',REP[m.r]);if(m.k=='kes'||m.k.startsWith('kes_')){SARS=.5;ses('gong',{v:.4})}if(m.k=='kufur')SARS=.2;dinCiz();return}
+  case'duydu_':DIN.s=`${m.i==ben?'Sen':tmz(AD(m.i))}: ${tmzU(m.s)}`;DIN.sz=T0+4;sohbet(tmz(AD(m.i)),tmzU(m.s),1);dinCiz();return;
+  case'odul_':sonra(1.6,()=>{ses(m.m?'kibrit':'bozuk',{v:.8});orta(`${m.i==ben?'Sana':tmz(AD(m.i))+' için'} ${m.m?'+1 mum':'+4 çip'}`,2.4)});return;
+  case'not_':{const L=dep.al('not',[]);L.unshift({a:tmz(AD(m.i)),s:tmzU(m.s),t:Date.now()});dep.yaz('not',L.slice(0,60));sonra(.4,()=>orta(`📝 ${tmzU(m.s)}`,2.6));yonCiz();return}
+  case'muzik_':SEV.muzik=kis(m.k<0?SEV.muzik*.4:Math.max(.12,SEV.muzik*1.9),0,1);sevYaz();return}_olay(m)};
+// ================= EKRAN
+const DIN={b:0,s:'',sz:0},SHB=[];let dinS='';
+function sohbet(a,s,o){SHB.push([a,s,o]);if(SHB.length>24)SHB.shift();yonCiz()}
+function dinCiz(){const e=$('#dinl'),a=OYNA&&G&&T0<DIN.b,y=T0<DIN.sz&&DIN.s?DIN.s:a?'Yönetici sizi dinliyor':KL.d=='iniyor'&&T0<60?'':'',s=y+'|'+a+'|'+(KL.dol?1:0);if(s==dinS)return;dinS=s;e.textContent=y;e.className=y?'ac':'';$('#bV').className=(a?'din':'')+(KL.dol&&KL.d=='hazir'?' ko':'')}
+setInterval(()=>{dinCiz();oyCiz()},250);
+let oyS='';function oyCiz(){const e=$('#oyl'),O=OYNA&&G?.oyl,s=O?JSON.stringify([O.s,O.e,ben]):'';if(s==oyS)return;oyS=s;e.className=O?'ac':'';if(!O)return;const L=G.p.map((_,i)=>i).filter(insan),v=O.e[ben]!==undefined;e.innerHTML=`<b>${O.s}</b><span>${L.map(i=>`<i style="color:${O.e[i]===1?'#7fd68a':O.e[i]===0?'#ff7a5e':'#a89a80'}">${tmz(AD(i))} ${O.e[i]===1?'✓':O.e[i]===0?'✗':'…'}</i>`).join('')}</span>${v||!insan(ben)?'':'<div><button class="ana" data-v="1">Evet</button><button data-v="0">Hayır</button></div>'}`;for(const b of e.querySelectorAll('button'))b.onclick=()=>{ses('dugme',{v:.3});iste({f:'yoy',s:+b.dataset.v})}}
+const HAZR=['Bana bir hak ver','Oyunu değiştirelim','Bize fıkra anlat','Şarkı söyle','Bizi korkut','Şakaları azalt'];
+function yonAc(){$('#yonp').classList.add('ac');yonCiz()}
+function yonCiz(){const p=$('#yonp');if(!p?.classList.contains('ac'))return;const L=dep.al('not',[]),kd=!MIK.acik?'Mikrofonun kapalı. Açarsan seni duyar, ya da aşağıya yaz.':{iniyor:'Yönetici’nin kulağı iniyor (bir kereye mahsus, 40 MB).',hazir:'Seni duyuyor. Önce “Yönetici” de, sonra söyle.',hata:'Kulağı inemedi. Yazarak konuşabilirsin.',cok:'Bu telefonda sesle dinleme kapandı. Yazarak konuşabilirsin.'}[KL.d]||(KL.ac?'Birazdan dinlemeye başlayacak.':'Sesle dinleme kapalı. Ayarlar, Mikrofon’dan açılır.');
+  $('#yoD').textContent=kd;const s=$('#yoS');s.innerHTML=SHB.length?SHB.slice(-10).map(([a,x,o])=>`<p class="${o?'be':''}"><b>${a}</b> ${x}</p>`).join(''):'<p>Henüz konuşmadınız.</p>';s.scrollTop=1e5;$('#yoN').innerHTML=L.length?L.slice(0,20).map(n=>`<p>📝 ${tmzU(n.s)} <small>${tmz(n.a)}</small></p>`).join(''):'<p>“Güncellemede şu olsun” de, buraya yazar.</p>';$('#yoK').style.display=$('#yoX').style.display=L.length?'':'none';$('#yoM').style.display=MIK.acik?'none':''}
+{const h=$('#hud'),d=document.createElement('div');d.innerHTML='<button id="bV" aria-label="Yönetici ile konuş">🗣️</button><div id="dinl"></div><div id="oyl"></div>';h.append(...d.children);
+ const p=document.createElement('div');p.className='ek';p.id='yonp';p.innerHTML=`<div class="yl1"><div class="tb"><b>Yönetici</b><button id="yoM">Mikrofonu aç</button><button class="ana" id="yoKp">Kapat</button></div><small id="yoD"></small><div id="yoS"></div><div class="yoh">${HAZR.map(x=>`<button data-hz="1">${x}</button>`).join('')}</div><div class="sr"><input id="yoI" maxlength="120" placeholder="Yönetici’ye yaz" autocomplete="off"><button class="ana" id="yoG">Söyle</button></div></div><div class="yl2"><div class="tb"><b>Notları</b><button id="yoK">Kopyala</button><button id="yoX">Sil</button></div><div id="yoN"></div></div>`;$('#kok').append(p);
+ const st=document.createElement('style');st.textContent=`#bV{position:absolute;left:max(12px,env(safe-area-inset-left));top:54px;width:44px;height:44px;min-height:0;padding:0;border-radius:50%;font-size:21px;display:flex;align-items:center;justify-content:center;background:rgba(12,8,6,.6)}#bV.din{border:2px solid #ffb347;box-shadow:0 0 14px rgba(255,179,71,.7);animation:dinl 1.1s infinite alternate}#bV.ko{border-color:#7fd68a;background:rgba(30,70,36,.8)}@keyframes dinl{to{box-shadow:0 0 3px rgba(255,179,71,.3)}}#dinl{position:absolute;left:calc(max(12px,env(safe-area-inset-left)) + 52px);top:62px;max-width:25%;padding:5px 11px;font-size:14px;line-height:1.25;color:#ffdf9e;background:rgba(12,8,6,.78);display:none;pointer-events:none;z-index:3}#dinl.ac{display:block}#oyl{position:absolute;left:max(12px,env(safe-area-inset-left));top:106px;display:none;flex-direction:column;gap:8px;align-items:center;padding:11px 18px;background:rgba(12,8,6,.95);border:1px solid #ffb347;z-index:6;text-align:center;min-width:200px;max-width:32%}#oyl.ac{display:flex}#oyl b{font-size:17px;font-family:Georgia,serif}#oyl span{display:flex;flex-wrap:wrap;justify-content:center;gap:4px 12px;font-size:14px}#oyl i{font-style:normal}#oyl div{display:flex;gap:10px}#oyl button{min-width:76px;padding:0 10px}#yonp .sr input{flex:1;width:auto;min-width:0}#yonp .sr button{flex:none;width:96px}
+#yonp{background:#0a0705;gap:16px;z-index:8}.yl1,.yl2{display:flex;flex-direction:column;gap:7px;min-height:0;min-width:0}.yl1{flex:1.7}.yl2{flex:1;border-left:1px solid #3c2a1a;padding-left:14px}#yonp .tb b{flex:1;font-family:Georgia,serif;font-size:20px;color:#ffb347}#yonp .tb button{flex:none;padding:0 12px}#yoD{color:#c9b894;font-size:13px}#yoS,#yoN{flex:1;overflow:auto;min-height:40px;touch-action:pan-y;font-size:15px;line-height:1.3}#yoS p,#yoN p{margin:3px 0}#yoS b{color:#ff9d7a;font-weight:600}#yoS .be b{color:#8fc3ec}#yoN small{color:#a89a80}.yoh{display:flex;gap:6px;flex-wrap:wrap}.yoh button{min-height:34px;font-size:13px;padding:0 10px}`;document.head.append(st);
+ const de=s=>{if(!OYNA||!s.trim())return;iste({f:'soz',s,y:1})};$('#bV').onclick=()=>{sesAc();yonAc()};$('#yoKp').onclick=()=>p.classList.remove('ac');$('#yoG').onclick=()=>{de($('#yoI').value);$('#yoI').value='';$('#yoI').blur()};$('#yoI').onkeydown=e=>{if(e.key=='Enter')$('#yoG').click()};for(const b of p.querySelectorAll('[data-hz]'))b.onclick=()=>{ses('dugme',{v:.25});de(b.textContent)};$('#yoM').onclick=async()=>{sesAc();await AG.mikAc();yonCiz()};
+ const mt=()=>dep.al('not',[]).map(n=>`- ${n.s} (${n.a})`).join('\n');$('#yoK').onclick=async e=>{try{await navigator.clipboard.writeText('Son Mum istekleri:\n'+mt());e.target.textContent='Kopyalandı'}catch{e.target.textContent='Olmadı'}setTimeout(()=>e.target.textContent='Kopyala',1600)};let sl=0;$('#yoX').onclick=e=>{if(!sl){sl=1;e.target.textContent='Emin misin?';setTimeout(()=>{sl=0;e.target.textContent='Sil'},2500);return}dep.yaz('not',[]);sl=0;e.target.textContent='Sil';yonCiz()}}
+function kulakCiz(){yonCiz();if($('#ayar').classList.contains('ac')&&AT=='mik')ayarCiz()}
+const _ayar=ayarCiz;ayarCiz=function(){_ayar();if(AT!='mik')return;const e=$('#ayi');e.append(satir('Yönetici beni duysun',dug(KL.d=='iniyor'?'Açık (iniyor…)':KL.d=='hata'?'Tekrar dene':'Açık',()=>{KL.ac=1;dep.yaz('kulak',1);if(['hata','cok'].includes(KL.d)){KL.d='';dep.yaz('kulakC',0)}kulakKur();ayarCiz()},KL.ac&&KL.d!='cok'),dug('Kapalı',()=>{kulakKapa();ayarCiz()},!KL.ac||KL.d=='cok')),not('Sesin yalnız bu telefonda yazıya çevrilir, hiçbir sunucuya gitmez. İlk seferde 40 MB iner, sonra saklanır. Telefon kasarsa kapat, yazarak da konuşabilirsin.'))};
