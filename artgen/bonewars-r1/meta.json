@@ -1,0 +1,19 @@
+{
+ "name": "bonewars-r1",
+ "model": "SG161222/RealVisXL_V4.0",
+ "license": "CreativeML OpenRAIL-M (model); outputs ours",
+ "shots": [
+  {
+   "id": "trike",
+   "prompt": "a Triceratops dinosaur, three long horns, huge bony neck frill, beaked mouth, scaly reptile skin, walking through ferns in a Cretaceous forest at golden hour, realistic paleoart, photorealistic, cinematic, soft haze, 35mm film, documentary still",
+   "seed": 811,
+   "sec": 254.7
+  },
+  {
+   "id": "trike_b",
+   "prompt": "a Triceratops dinosaur, three long horns, huge bony neck frill, beaked mouth, scaly reptile skin, standing in a misty floodplain in a Cretaceous forest at golden hour, realistic paleoart, photorealistic, cinematic, soft haze, 35mm film, documentary still",
+   "seed": 812,
+   "sec": 244.6
+  }
+ ]
+}
