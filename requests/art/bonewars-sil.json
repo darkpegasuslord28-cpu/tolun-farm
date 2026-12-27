@@ -1,0 +1,31 @@
+{
+ "name": "bonewars-sil",
+ "style": "",
+ "negative": "color, texture, shading, background details, text, watermark, multiple animals",
+ "width": 1024,
+ "height": 576,
+ "steps": 6,
+ "cfg": 1.5,
+ "shots": [
+  {
+   "id": "sil_stego",
+   "prompt": "solid black silhouette of a stegosaurus in side view, plain white background, flat, clean edges, scientific illustration",
+   "seed": 6000
+  },
+  {
+   "id": "sil_apato",
+   "prompt": "solid black silhouette of an apatosaurus long-necked dinosaur in side view, plain white background, flat, clean edges",
+   "seed": 6001
+  },
+  {
+   "id": "sil_human",
+   "prompt": "solid black silhouette of a standing adult man in side view, plain white background, flat, clean edges",
+   "seed": 6002
+  },
+  {
+   "id": "sil_elasmo",
+   "prompt": "solid black silhouette of an elasmosaurus plesiosaur with a very long neck in side view, plain white background, flat, clean edges",
+   "seed": 6003
+  }
+ ]
+}
