@@ -1,0 +1,109 @@
+{
+ "name": "bwshort-b",
+ "lang": "en",
+ "voices": {
+  "n": {
+   "ref": "url:https://raw.githubusercontent.com/darkpegasuslord28-cpu/tolun-farm/main/refs/docnar_en.wav"
+  }
+ },
+ "lines": [
+  {
+   "id": "1649478754_0",
+   "voice": "n",
+   "text": "Wyoming, 1879.",
+   "exag": 0.5,
+   "cfg": 0.3
+  },
+  {
+   "id": "1649478754_1",
+   "voice": "n",
+   "text": "These men are destroying dinosaur bones.",
+   "exag": 0.5,
+   "cfg": 0.3
+  },
+  {
+   "id": "1649478754_2",
+   "voice": "n",
+   "text": "On purpose.",
+   "exag": 0.5,
+   "cfg": 0.3
+  },
+  {
+   "id": "55b8bed7a9_0",
+   "voice": "n",
+   "text": "They worked for Othniel Marsh, a professor at Yale.",
+   "exag": 0.7,
+   "cfg": 0.35
+  },
+  {
+   "id": "da09bdda63_0",
+   "voice": "n",
+   "text": "His greatest rival was Edward Cope.",
+   "exag": 0.7,
+   "cfg": 0.35
+  },
+  {
+   "id": "da09bdda63_1",
+   "voice": "n",
+   "text": "Once, they had been friends.",
+   "exag": 0.85,
+   "cfg": 0.35
+  },
+  {
+   "id": "a4090ce191_0",
+   "voice": "n",
+   "text": "Now they were racing to find more dinosaurs than anyone in history.",
+   "exag": 0.58,
+   "cfg": 0.45
+  },
+  {
+   "id": "2344504adc_0",
+   "voice": "n",
+   "text": "They paid spies, and raced to name every bone first.",
+   "exag": 0.7,
+   "cfg": 0.35
+  },
+  {
+   "id": "0909aa4da6_0",
+   "voice": "n",
+   "text": "And when a quarry was finished, the leftover bones were smashed, so the other side could never have them.",
+   "exag": 0.5,
+   "cfg": 0.3
+  },
+  {
+   "id": "a9f0e4e7de_0",
+   "voice": "n",
+   "text": "Fossils that waited millions of years to be found.",
+   "exag": 0.5,
+   "cfg": 0.3
+  },
+  {
+   "id": "a9f0e4e7de_1",
+   "voice": "n",
+   "text": "Gone in one night.",
+   "exag": 0.5,
+   "cfg": 0.3
+  },
+  {
+   "id": "6848ab045e_0",
+   "voice": "n",
+   "text": "And yet, this war gave us Stegosaurus, Triceratops, and Brontosaurus.",
+   "exag": 0.58,
+   "cfg": 0.45
+  },
+  {
+   "id": "32f4fedf5a_0",
+   "voice": "n",
+   "text": "How two friends ended up destroying the thing they loved most...",
+   "exag": 0.58,
+   "cfg": 0.45
+  },
+  {
+   "id": "32f4fedf5a_1",
+   "voice": "n",
+   "text": "is one of the strangest stories in science.",
+   "exag": 0.58,
+   "cfg": 0.45
+  }
+ ]
+}
