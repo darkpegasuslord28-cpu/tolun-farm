@@ -1,0 +1,186 @@
+{
+ "name": "bonewars-vo",
+ "lang": "en",
+ "voices": {
+  "n": {
+   "ref": "url:https://raw.githubusercontent.com/darkpegasuslord28-cpu/tolun-farm/main/refs/docnar_en.wav"
+  }
+ },
+ "lines": [
+  {
+   "id": "8b2e748c6d_0",
+   "voice": "n",
+   "text": "Not ordinary bones.",
+   "exag": 0.5,
+   "cfg": 0.3
+  },
+  {
+   "id": "824608eeed_0",
+   "voice": "n",
+   "text": "Their names were Edward Drinker Cope and Othniel Charles Marsh.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "192782ee27_2",
+   "voice": "n",
+   "text": "People lined up to see it.",
+   "exag": 0.58,
+   "cfg": 0.45
+  },
+  {
+   "id": "127077ba57_1",
+   "voice": "n",
+   "text": "Workers digging a well had found old bones.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "b347917b29_2",
+   "voice": "n",
+   "text": "They were friends.",
+   "exag": 0.6,
+   "cfg": 0.5
+  },
+  {
+   "id": "af31be009f_2",
+   "voice": "n",
+   "text": "A sea monster more than ten metres long.",
+   "exag": 0.58,
+   "cfg": 0.45
+  },
+  {
+   "id": "ec85f8a307_0",
+   "voice": "n",
+   "text": "Cope was humiliated.",
+   "exag": 0.85,
+   "cfg": 0.35
+  },
+  {
+   "id": "dff8b8a519_0",
+   "voice": "n",
+   "text": "Dryptosaurus.",
+   "exag": 0.85,
+   "cfg": 0.35
+  },
+  {
+   "id": "9d9ef4bcd9_1",
+   "voice": "n",
+   "text": "Railroads were cutting through land no scientist had ever studied.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "8e23c09dd9_1",
+   "voice": "n",
+   "text": "Marsh met the Lakota leader Red Cloud, and later carried his complaints about corrupt government agents all the way to Washington.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "f719eeec39_1",
+   "voice": "n",
+   "text": "Sometimes the same animal got two different names.",
+   "exag": 0.7,
+   "cfg": 0.35
+  },
+  {
+   "id": "d02c4ca164_0",
+   "voice": "n",
+   "text": "Then came 1877.",
+   "exag": 0.6,
+   "cfg": 0.5
+  },
+  {
+   "id": "9489bf0c00_2",
+   "voice": "n",
+   "text": "And with that, he lit the fuse.",
+   "exag": 0.7,
+   "cfg": 0.35
+  },
+  {
+   "id": "d7c4652025_1",
+   "voice": "n",
+   "text": "The place was called Como Bluff.",
+   "exag": 0.58,
+   "cfg": 0.45
+  },
+  {
+   "id": "d53222b568_0",
+   "voice": "n",
+   "text": "But a secret that big does not stay buried.",
+   "exag": 0.7,
+   "cfg": 0.35
+  },
+  {
+   "id": "f64f980782_1",
+   "voice": "n",
+   "text": "Carlin, angry at Marsh, went to work for Cope.",
+   "exag": 0.7,
+   "cfg": 0.35
+  },
+  {
+   "id": "b8bc6c0b90_1",
+   "voice": "n",
+   "text": "A plant eater the size of a bus, with tall plates down its back and spikes on its tail.",
+   "exag": 0.58,
+   "cfg": 0.45
+  },
+  {
+   "id": "d609747f9d_1",
+   "voice": "n",
+   "text": "Three horns, and a massive bony shield.",
+   "exag": 0.58,
+   "cfg": 0.45
+  },
+  {
+   "id": "dee9889ee5_1",
+   "voice": "n",
+   "text": "A grown human would barely reach its knee.",
+   "exag": 0.58,
+   "cfg": 0.45
+  },
+  {
+   "id": "c4ae8bd671_1",
+   "voice": "n",
+   "text": "For years, scientists said Brontosaurus never really existed.",
+   "exag": 0.58,
+   "cfg": 0.45
+  },
+  {
+   "id": "222593f9d3_0",
+   "voice": "n",
+   "text": "Cope had spent years collecting every mistake Marsh ever made, every rumor, every complaint from his workers.",
+   "exag": 0.7,
+   "cfg": 0.35
+  },
+  {
+   "id": "b167e19bc6_1",
+   "voice": "n",
+   "text": "Two of America's most famous scientists, accusing each other of theft, lies and incompetence.",
+   "exag": 0.7,
+   "cfg": 0.35
+  },
+  {
+   "id": "509ce1319e_0",
+   "voice": "n",
+   "text": "Marsh lost his government funding.",
+   "exag": 0.55,
+   "cfg": 0.3
+  },
+  {
+   "id": "d5c99fb9f0_1",
+   "voice": "n",
+   "text": "He died two years later.",
+   "exag": 0.55,
+   "cfg": 0.3
+  },
+  {
+   "id": "2ef4dc9430_0",
+   "voice": "n",
+   "text": "Two men who could have been friends.",
+   "exag": 0.45,
+   "cfg": 0.5
+  }
+ ]
+}
