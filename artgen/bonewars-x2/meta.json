@@ -1,0 +1,31 @@
+{
+ "name": "bonewars-x2",
+ "model": "SG161222/RealVisXL_V4.0",
+ "license": "CreativeML OpenRAIL-M (model); outputs ours",
+ "shots": [
+  {
+   "id": "hadro_hall",
+   "prompt": "a crowd of people in 1860s clothing seen from behind looking at a mounted dinosaur skeleton in a 19th century museum hall, gaslight, photorealistic, cinematic, golden hour light, soft haze, highly detailed, 35mm film, documentary still",
+   "seed": 5205,
+   "sec": 258.1
+  },
+  {
+   "id": "laelaps",
+   "prompt": "two predatory dinosaurs Dryptosaurus leaping and fighting in a Cretaceous swamp at dusk, realistic, dramatic, photorealistic, cinematic, golden hour light, soft haze, highly detailed, 35mm film, documentary still",
+   "seed": 5206,
+   "sec": 236.0
+  },
+  {
+   "id": "printing_press",
+   "prompt": "a 19th century printing press with fresh printed pages, ink, warm workshop light, close-up, photorealistic, cinematic, golden hour light, soft haze, highly detailed, 35mm film, documentary still",
+   "seed": 5207,
+   "sec": 234.0
+  },
+  {
+   "id": "capitol",
+   "prompt": "the United States Capitol building in Washington in the 1880s at golden hour, horse carriages, seen from a distance, photorealistic, cinematic, golden hour light, soft haze, highly detailed, 35mm film, documentary still",
+   "seed": 5208,
+   "sec": 237.3
+  }
+ ]
+}
