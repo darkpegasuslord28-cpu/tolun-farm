@@ -1,0 +1,41 @@
+{
+ "name": "miya-book-8",
+ "style": "",
+ "negative": "text, letters, words, watermark, logo, signature, photo, 3d render, cgi, blurry, lowres, deformed hands, extra limbs, extra fingers, nsfw, anime, cleavage, nude, purple armor",
+ "width": 1024,
+ "height": 704,
+ "steps": 6,
+ "cfg": 1.5,
+ "shots": [
+  {
+   "id": "march_v0",
+   "prompt": "a huge horde of horned demons with torches marching out of a dark misty swamp along the foot of jagged mountains at night, red glow, wide view, storybook illustration, ink and watercolor, moonlit palette of deep blues, silver and soft violet with warm amber accents, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, atmospheric depth, soft volumetric light, detailed",
+   "seed": 6394
+  },
+  {
+   "id": "march_v1",
+   "prompt": "a huge horde of horned demons with torches marching out of a dark misty swamp along the foot of jagged mountains at night, red glow, wide view, storybook illustration, ink and watercolor, moonlit palette of deep blues, silver and soft violet with warm amber accents, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, atmospheric depth, soft volumetric light, detailed",
+   "seed": 6401
+  },
+  {
+   "id": "march_v2",
+   "prompt": "a huge horde of horned demons with torches marching out of a dark misty swamp along the foot of jagged mountains at night, red glow, wide view, storybook illustration, ink and watercolor, moonlit palette of deep blues, silver and soft violet with warm amber accents, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, atmospheric depth, soft volumetric light, detailed",
+   "seed": 6408
+  },
+  {
+   "id": "moonlit_v0",
+   "prompt": "a horde of horned demons storming into a glowing moonlit forest, elves with long pointed ears in simple grey and green cloaks archers shooting from the trees, fire spreading between silver trunks, storybook illustration, ink and watercolor, moonlit palette of deep blues, silver and soft violet with warm amber accents, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, atmospheric depth, soft volumetric light, detailed",
+   "seed": 6415
+  },
+  {
+   "id": "moonlit_v1",
+   "prompt": "a horde of horned demons storming into a glowing moonlit forest, elves with long pointed ears in simple grey and green cloaks archers shooting from the trees, fire spreading between silver trunks, storybook illustration, ink and watercolor, moonlit palette of deep blues, silver and soft violet with warm amber accents, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, atmospheric depth, soft volumetric light, detailed",
+   "seed": 6422
+  },
+  {
+   "id": "moonlit_v2",
+   "prompt": "a horde of horned demons storming into a glowing moonlit forest, elves with long pointed ears in simple grey and green cloaks archers shooting from the trees, fire spreading between silver trunks, storybook illustration, ink and watercolor, moonlit palette of deep blues, silver and soft violet with warm amber accents, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, atmospheric depth, soft volumetric light, detailed",
+   "seed": 6429
+  }
+ ]
+}
