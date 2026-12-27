@@ -1,0 +1,49 @@
+{
+ "name": "dmanisi-7",
+ "model": "SG161222/RealVisXL_V4.0",
+ "license": "CreativeML OpenRAIL-M (model); outputs ours",
+ "shots": [
+  {
+   "id": "herd_followers",
+   "prompt": "a small group of early prehistoric humans (Homo erectus) with heavy brows, short dark body hair, wearing simple animal hide wraps following a distant herd of deer across a river valley, seen from far behind, golden light, photorealistic, cinematic, golden hour, soft haze, highly detailed, 35mm film, documentary still, national geographic",
+   "seed": 7300,
+   "sec": 333.1
+  },
+  {
+   "id": "vultures",
+   "prompt": "vultures circling in the morning sky over the edge of a prehistoric woodland, golden light, photorealistic, cinematic, golden hour, soft haze, highly detailed, 35mm film, documentary still, national geographic",
+   "seed": 7301,
+   "sec": 319.7
+  },
+  {
+   "id": "band_look_vultures",
+   "prompt": "a small group of early prehistoric humans (Homo erectus) with heavy brows, short dark body hair, wearing simple animal hide wraps looking up at circling vultures, seen from behind, tense, morning light, photorealistic, cinematic, golden hour, soft haze, highly detailed, 35mm film, documentary still, national geographic",
+   "seed": 7302,
+   "sec": 323.9
+  },
+  {
+   "id": "band_sneak",
+   "prompt": "a small group of early prehistoric humans (Homo erectus) with heavy brows, short dark body hair, wearing simple animal hide wraps moving quietly through tall grass holding stones, seen from behind, tense, photorealistic, cinematic, golden hour, soft haze, highly detailed, 35mm film, documentary still, national geographic",
+   "seed": 7303,
+   "sec": 324.4
+  },
+  {
+   "id": "cat_on_kill",
+   "prompt": "a saber-toothed cat crouched over a deer carcass in tall grass, seen from a distance through grass, tense, not gory, photorealistic, cinematic, golden hour, soft haze, highly detailed, 35mm film, documentary still, national geographic",
+   "seed": 7304,
+   "sec": 319.9
+  },
+  {
+   "id": "marrow_bones",
+   "prompt": "broken animal bones and stone tools on a snowy rock, prehistoric, cold blue light, close-up, not gory, photorealistic, cinematic, golden hour, soft haze, highly detailed, 35mm film, documentary still, national geographic",
+   "seed": 7305,
+   "sec": 324.4
+  },
+  {
+   "id": "excavation_brush",
+   "prompt": "an archaeologist's hands brushing reddish soil away from fossil bones at a dig site, close-up, golden light, photorealistic, cinematic, golden hour, soft haze, highly detailed, 35mm film, documentary still, national geographic",
+   "seed": 7306,
+   "sec": 324.6
+  }
+ ]
+}
