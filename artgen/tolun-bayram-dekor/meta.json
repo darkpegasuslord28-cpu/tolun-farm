@@ -1,0 +1,31 @@
+{
+ "name": "tolun-bayram-dekor",
+ "model": "Lykon/dreamshaper-8",
+ "license": "CreativeML OpenRAIL-M (model); outputs ours",
+ "shots": [
+  {
+   "id": "safak",
+   "prompt": "view through an old lace-curtained window of a turkish town at dawn, soft peach and golden sunrise sky, rose pink clouds, tiled rooftops, a cypress tree, first rays of morning light, tender and hopeful",
+   "seed": 11,
+   "sec": 242.5
+  },
+  {
+   "id": "safak2",
+   "prompt": "old anatolian town rooftops at sunrise seen from a window, apricot and gold sky, pink clouds, chimneys, doves flying, warm gentle morning glow, nostalgic",
+   "seed": 23,
+   "sec": 239.9
+  },
+  {
+   "id": "sokak",
+   "prompt": "festive sunny morning street in an old turkish neighborhood, colorful wooden ottoman houses with bay windows, turquoise and red doors, geraniums in pots, cobblestones, strings of colorful paper bunting, clear turquoise sky, joyful nostalgic",
+   "seed": 7,
+   "sec": 239.5
+  },
+  {
+   "id": "sokak2",
+   "prompt": "old turkish neighborhood courtyard on a holiday morning, pastel wooden houses, open turquoise door, vine over the wall, red geraniums, paper garlands, bright sunlight, warm and joyful",
+   "seed": 31,
+   "sec": 239.3
+  }
+ ]
+}
