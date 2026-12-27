@@ -1,0 +1,41 @@
+{
+ "name": "miya-book-7",
+ "style": "",
+ "negative": "text, letters, words, watermark, logo, signature, photo, 3d render, cgi, blurry, lowres, deformed hands, extra limbs, extra fingers, nsfw, anime, cleavage, nude, purple armor",
+ "width": 1024,
+ "height": 704,
+ "steps": 6,
+ "cfg": 1.5,
+ "shots": [
+  {
+   "id": "siblings_v0",
+   "prompt": "a tall elf man with long pale gold hair in simple white and green robes holding a plain wooden staff, seen from behind, face hidden and a slender elf archer woman with long silver-white hair in a plain dark grey hooded cloak, seen from behind, face hidden standing apart on a moonlit wooden balcony high in a giant tree, turned away from each other, the forest below, tension and sorrow, storybook illustration, ink and watercolor, moonlit palette of deep blues, silver and soft violet with warm amber accents, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, atmospheric depth, soft volumetric light, detailed",
+   "seed": 6352
+  },
+  {
+   "id": "siblings_v1",
+   "prompt": "a tall elf man with long pale gold hair in simple white and green robes holding a plain wooden staff, seen from behind, face hidden and a slender elf archer woman with long silver-white hair in a plain dark grey hooded cloak, seen from behind, face hidden standing apart on a moonlit wooden balcony high in a giant tree, turned away from each other, the forest below, tension and sorrow, storybook illustration, ink and watercolor, moonlit palette of deep blues, silver and soft violet with warm amber accents, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, atmospheric depth, soft volumetric light, detailed",
+   "seed": 6359
+  },
+  {
+   "id": "siblings_v2",
+   "prompt": "a tall elf man with long pale gold hair in simple white and green robes holding a plain wooden staff, seen from behind, face hidden and a slender elf archer woman with long silver-white hair in a plain dark grey hooded cloak, seen from behind, face hidden standing apart on a moonlit wooden balcony high in a giant tree, turned away from each other, the forest below, tension and sorrow, storybook illustration, ink and watercolor, moonlit palette of deep blues, silver and soft violet with warm amber accents, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, atmospheric depth, soft volumetric light, detailed",
+   "seed": 6366
+  },
+  {
+   "id": "choose_v0",
+   "prompt": "families of elves with long pointed ears in simple grey and green cloaks gathering under a shimmering silver dome of light at the edge of a forest, mothers holding children, looking out into darkness, storybook illustration, ink and watercolor, moonlit palette of deep blues, silver and soft violet with warm amber accents, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, atmospheric depth, soft volumetric light, detailed",
+   "seed": 6373
+  },
+  {
+   "id": "choose_v1",
+   "prompt": "families of elves with long pointed ears in simple grey and green cloaks gathering under a shimmering silver dome of light at the edge of a forest, mothers holding children, looking out into darkness, storybook illustration, ink and watercolor, moonlit palette of deep blues, silver and soft violet with warm amber accents, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, atmospheric depth, soft volumetric light, detailed",
+   "seed": 6380
+  },
+  {
+   "id": "choose_v2",
+   "prompt": "families of elves with long pointed ears in simple grey and green cloaks gathering under a shimmering silver dome of light at the edge of a forest, mothers holding children, looking out into darkness, storybook illustration, ink and watercolor, moonlit palette of deep blues, silver and soft violet with warm amber accents, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, atmospheric depth, soft volumetric light, detailed",
+   "seed": 6387
+  }
+ ]
+}
