@@ -1,0 +1,88 @@
+{
+ "name": "depths-vo3",
+ "lang": "en",
+ "voices": {
+  "n": {
+   "ref": "url:https://raw.githubusercontent.com/darkpegasuslord28-cpu/tolun-farm/main/refs/docnar_en.wav"
+  }
+ },
+ "lines": [
+  {
+   "id": "bda5837c58_0",
+   "voice": "n",
+   "text": "And the sperm whales are hunting something very specific.",
+   "exag": 0.8,
+   "cfg": 0.3
+  },
+  {
+   "id": "bda5837c58_1",
+   "voice": "n",
+   "text": "The giant squid.",
+   "exag": 0.95,
+   "cfg": 0.3
+  },
+  {
+   "id": "dc252982e4_0",
+   "voice": "n",
+   "text": "For centuries, sailors told stories of monsters with long arms.",
+   "exag": 0.58,
+   "cfg": 0.45
+  },
+  {
+   "id": "dc252982e4_1",
+   "voice": "n",
+   "text": "But scientists only ever saw dead ones, washed up on beaches.",
+   "exag": 0.58,
+   "cfg": 0.45
+  },
+  {
+   "id": "5e1c813593_0",
+   "voice": "n",
+   "text": "Then two researchers in Japan noticed sperm whales near the Ogasawara Islands with sucker marks on their skin.",
+   "exag": 0.58,
+   "cfg": 0.45
+  },
+  {
+   "id": "5e1c813593_1",
+   "voice": "n",
+   "text": "Scars from fights with giant squid.",
+   "exag": 0.58,
+   "cfg": 0.45
+  },
+  {
+   "id": "a9cfc2e065_0",
+   "voice": "n",
+   "text": "They lowered a camera on a baited line, about nine hundred metres down.",
+   "exag": 0.7,
+   "cfg": 0.35
+  },
+  {
+   "id": "a9cfc2e065_1",
+   "voice": "n",
+   "text": "And on the thirtieth of September, two thousand four, something attacked the bait.",
+   "exag": 0.7,
+   "cfg": 0.35
+  },
+  {
+   "id": "f3ac0e7602_0",
+   "voice": "n",
+   "text": "It was the first time anyone had photographed a living giant squid in the deep sea.",
+   "exag": 0.58,
+   "cfg": 0.45
+  },
+  {
+   "id": "ae58c87085_0",
+   "voice": "n",
+   "text": "In two thousand twelve, the same scientist, Tsunemi Kubodera, finally filmed one swimming in its home, from a submersible.",
+   "exag": 0.58,
+   "cfg": 0.45
+  },
+  {
+   "id": "ae58c87085_1",
+   "voice": "n",
+   "text": "The secret was silence, and very dim light.",
+   "exag": 0.58,
+   "cfg": 0.45
+  }
+ ]
+}
