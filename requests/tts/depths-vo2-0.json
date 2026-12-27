@@ -1,0 +1,165 @@
+{
+ "name": "depths-vo2",
+ "lang": "en",
+ "voices": {
+  "n": {
+   "ref": "url:https://raw.githubusercontent.com/darkpegasuslord28-cpu/tolun-farm/main/refs/docnar_en.wav"
+  }
+ },
+ "lines": [
+  {
+   "id": "97f4bac62d_0",
+   "voice": "n",
+   "text": "On average, the ocean is almost four kilometres deep.",
+   "exag": 0.58,
+   "cfg": 0.45
+  },
+  {
+   "id": "97f4bac62d_1",
+   "voice": "n",
+   "text": "But in a few places, it goes down nearly three times farther.",
+   "exag": 0.58,
+   "cfg": 0.45
+  },
+  {
+   "id": "5411f3b91d_0",
+   "voice": "n",
+   "text": "In very clear water, a trace of sunlight can reach about a thousand metres down.",
+   "exag": 0.7,
+   "cfg": 0.35
+  },
+  {
+   "id": "5411f3b91d_1",
+   "voice": "n",
+   "text": "But below two hundred, there is rarely enough to matter.",
+   "exag": 0.7,
+   "cfg": 0.35
+  },
+  {
+   "id": "909ae477dd_0",
+   "voice": "n",
+   "text": "And already, at around two hundred metres, the pressure is enough to collapse a pair of lungs.",
+   "exag": 0.7,
+   "cfg": 0.35
+  },
+  {
+   "id": "909ae477dd_1",
+   "voice": "n",
+   "text": "A human's, or even a whale's.",
+   "exag": 0.7,
+   "cfg": 0.35
+  },
+  {
+   "id": "73b240c2ca_0",
+   "voice": "n",
+   "text": "Elephant seals come here too.",
+   "exag": 0.73,
+   "cfg": 0.45
+  },
+  {
+   "id": "73b240c2ca_1",
+   "voice": "n",
+   "text": "They have been recorded diving deeper than fifteen hundred metres, for hours at a time.",
+   "exag": 0.58,
+   "cfg": 0.45
+  },
+  {
+   "id": "f8c4d2bd52_0",
+   "voice": "n",
+   "text": "Most of their hunting dives last around an hour.",
+   "exag": 0.58,
+   "cfg": 0.45
+  },
+  {
+   "id": "f8c4d2bd52_1",
+   "voice": "n",
+   "text": "And they do it again and again, many times a day.",
+   "exag": 0.58,
+   "cfg": 0.45
+  },
+  {
+   "id": "bac3da3d0a_0",
+   "voice": "n",
+   "text": "Many animals down here are transparent, or have no eyes at all.",
+   "exag": 0.58,
+   "cfg": 0.45
+  },
+  {
+   "id": "bac3da3d0a_1",
+   "voice": "n",
+   "text": "In a world without light, eyes are not much use.",
+   "exag": 0.58,
+   "cfg": 0.45
+  },
+  {
+   "id": "6115225d17_0",
+   "voice": "n",
+   "text": "The same team also caught two snailfish at eight thousand twenty-two metres.",
+   "exag": 0.58,
+   "cfg": 0.45
+  },
+  {
+   "id": "6115225d17_1",
+   "voice": "n",
+   "text": "The first fish ever brought up from below eight thousand metres.",
+   "exag": 0.58,
+   "cfg": 0.45
+  },
+  {
+   "id": "7188c02c10_0",
+   "voice": "n",
+   "text": "But why can a fish live at eight thousand metres, and not at eleven thousand?",
+   "exag": 0.8,
+   "cfg": 0.3
+  },
+  {
+   "id": "b57f6f46d0_0",
+   "voice": "n",
+   "text": "At these depths, pressure squeezes water into the delicate folds of proteins, and stops them from working.",
+   "exag": 0.7,
+   "cfg": 0.35
+  },
+  {
+   "id": "8ce1683b63_0",
+   "voice": "n",
+   "text": "Deep sea fish fight back with a molecule called T M A O, which protects their proteins.",
+   "exag": 0.58,
+   "cfg": 0.45
+  },
+  {
+   "id": "8ce1683b63_1",
+   "voice": "n",
+   "text": "The deeper a fish lives, the more of it it carries.",
+   "exag": 0.58,
+   "cfg": 0.45
+  },
+  {
+   "id": "59718beddd_0",
+   "voice": "n",
+   "text": "But too much of it, and the proteins become so stable they can no longer flex.",
+   "exag": 0.7,
+   "cfg": 0.35
+  },
+  {
+   "id": "59718beddd_1",
+   "voice": "n",
+   "text": "Scientists calculated that this limit should be reached at around eight thousand two hundred metres.",
+   "exag": 0.7,
+   "cfg": 0.35
+  },
+  {
+   "id": "2f88619d8d_0",
+   "voice": "n",
+   "text": "And that is almost exactly where the deepest fish are found.",
+   "exag": 0.5,
+   "cfg": 0.3
+  },
+  {
+   "id": "2f88619d8d_1",
+   "voice": "n",
+   "text": "Below about eight thousand four hundred metres, no fish has ever been seen.",
+   "exag": 0.5,
+   "cfg": 0.3
+  }
+ ]
+}
