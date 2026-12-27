@@ -1,0 +1,27 @@
+{
+ "name": "dmanisi-r2",
+ "model": "SG161222/RealVisXL_V4.0",
+ "style": "",
+ "negative": "text, letters, watermark, logo, cartoon, anime, illustration, painting, nude, naked, nsfw, breasts, nipples, genitals, cleavage, modern clothing, deformed, blurry, lowres, extra limbs, extra fingers, modern people, jeans, jacket, gorilla, chimpanzee, monkey, ape face, lion mane",
+ "width": 1024,
+ "height": 576,
+ "steps": 6,
+ "cfg": 1.5,
+ "shots": [
+  {
+   "id": "band_sneak",
+   "prompt": "seen from behind, a small group of early prehistoric humans Homo erectus, upright human bodies, heavy brow ridges, human faces not ape, wearing animal hide wraps crouching and moving through tall golden grass holding stones, tense, photorealistic, cinematic, golden hour, soft haze, highly detailed, 35mm film, documentary still, national geographic",
+   "seed": 7600
+  },
+  {
+   "id": "cat_on_kill",
+   "prompt": "a Smilodon-like saber-toothed cat with two very long upper fangs crouched over a dead deer in tall grass, seen from a distance, not gory, realistic paleoart, photorealistic, cinematic, golden hour, soft haze, highly detailed, 35mm film, documentary still, national geographic",
+   "seed": 7601
+  },
+  {
+   "id": "marrow_bones",
+   "prompt": "cracked open large animal bones next to simple sharp stone flakes on a frosty rock, prehistoric, cold blue light, close-up, not gory, photorealistic, cinematic, golden hour, soft haze, highly detailed, 35mm film, documentary still, national geographic",
+   "seed": 7602
+  }
+ ]
+}
