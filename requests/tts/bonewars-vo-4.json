@@ -1,0 +1,186 @@
+{
+ "name": "bonewars-vo",
+ "lang": "en",
+ "voices": {
+  "n": {
+   "ref": "url:https://raw.githubusercontent.com/darkpegasuslord28-cpu/tolun-farm/main/refs/docnar_en.wav"
+  }
+ },
+ "lines": [
+  {
+   "id": "8b2e748c6d_2",
+   "voice": "n",
+   "text": "Some of the most important fossils ever found.",
+   "exag": 0.5,
+   "cfg": 0.3
+  },
+  {
+   "id": "ac5e26b572_1",
+   "voice": "n",
+   "text": "He was brilliant, fast, and impossible to stop.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "ef07e88711_1",
+   "voice": "n",
+   "text": "But he had something Cope did not.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "cb2b201207_0",
+   "voice": "n",
+   "text": "Those little horses would make him famous.",
+   "exag": 0.58,
+   "cfg": 0.45
+  },
+  {
+   "id": "72ef6e0f74_1",
+   "voice": "n",
+   "text": "A small gesture of respect between two young men who loved the same thing.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "c5111e7941_1",
+   "voice": "n",
+   "text": "Cope had put the head on the wrong end.",
+   "exag": 0.7,
+   "cfg": 0.35
+  },
+  {
+   "id": "ec85f8a307_2",
+   "voice": "n",
+   "text": "He never forgave Marsh.",
+   "exag": 0.85,
+   "cfg": 0.35
+  },
+  {
+   "id": "ae00e7cbd1_0",
+   "voice": "n",
+   "text": "And Marsh had already started playing dirty.",
+   "exag": 0.7,
+   "cfg": 0.35
+  },
+  {
+   "id": "580f3d53f2_0",
+   "voice": "n",
+   "text": "Marsh led expeditions of Yale students into the West, escorted by soldiers.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "e33bdd434c_1",
+   "voice": "n",
+   "text": "Ancient birds, with teeth.",
+   "exag": 0.73,
+   "cfg": 0.45
+  },
+  {
+   "id": "13d301137d_0",
+   "voice": "n",
+   "text": "Cope worked like a man possessed.",
+   "exag": 0.7,
+   "cfg": 0.35
+  },
+  {
+   "id": "9937ffd186_0",
+   "voice": "n",
+   "text": "Near the town of Morrison, Colorado, a schoolteacher named Arthur Lakes was out walking in the hills.",
+   "exag": 0.58,
+   "cfg": 0.45
+  },
+  {
+   "id": "5f253c3809_1",
+   "voice": "n",
+   "text": "Meanwhile, another teacher found bones near Ca\u00f1on City and sent them to Cope.",
+   "exag": 0.7,
+   "cfg": 0.35
+  },
+  {
+   "id": "003f8828a8_0",
+   "voice": "n",
+   "text": "Arthur Lakes later joined the diggers there, and painted what he saw.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "4f7b802828_0",
+   "voice": "n",
+   "text": "Como Bluff turned into a battlefield.",
+   "exag": 0.7,
+   "cfg": 0.35
+  },
+  {
+   "id": "a4925b4f15_0",
+   "voice": "n",
+   "text": "Treasures that had waited millions of years to be found, destroyed in a single night.",
+   "exag": 0.4,
+   "cfg": 0.3
+  },
+  {
+   "id": "09e5c9beac_1",
+   "voice": "n",
+   "text": "And a brain famously smaller than you might expect.",
+   "exag": 0.58,
+   "cfg": 0.45
+  },
+  {
+   "id": "bec1e0d520_1",
+   "voice": "n",
+   "text": "Diplodocus.",
+   "exag": 0.73,
+   "cfg": 0.45
+  },
+  {
+   "id": "13618dcc55_1",
+   "voice": "n",
+   "text": "Marsh even put the wrong head on one of his giant skeletons, a mistake that confused scientists for nearly a century.",
+   "exag": 0.7,
+   "cfg": 0.35
+  },
+  {
+   "id": "fd5cf2b9d1_0",
+   "voice": "n",
+   "text": "Then, in 2015, a new study looked again at the bones, and brought Brontosaurus back.",
+   "exag": 0.58,
+   "cfg": 0.45
+  },
+  {
+   "id": "5b3de4999a_0",
+   "voice": "n",
+   "text": "By then, Marsh had become the chief paleontologist of the United States Geological Survey.",
+   "exag": 0.7,
+   "cfg": 0.35
+  },
+  {
+   "id": "acfaf939c5_1",
+   "voice": "n",
+   "text": "And both men looked terrible.",
+   "exag": 0.85,
+   "cfg": 0.35
+  },
+  {
+   "id": "6121cb9144_0",
+   "voice": "n",
+   "text": "Cope died in 1897.",
+   "exag": 0.55,
+   "cfg": 0.3
+  },
+  {
+   "id": "f3b494ede1_1",
+   "voice": "n",
+   "text": "Millions of children walk beneath them every year, staring up in wonder.",
+   "exag": 0.58,
+   "cfg": 0.45
+  },
+  {
+   "id": "2ef4dc9430_2",
+   "voice": "n",
+   "text": "And instead, turned the greatest discovery of their lives into a war.",
+   "exag": 0.45,
+   "cfg": 0.5
+  }
+ ]
+}
