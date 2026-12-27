@@ -1,0 +1,31 @@
+{
+ "name": "bonewars-4",
+ "model": "SG161222/RealVisXL_V4.0",
+ "license": "CreativeML OpenRAIL-M (model); outputs ours",
+ "shots": [
+  {
+   "id": "two_camps",
+   "prompt": "two separate camps of tents on opposite hills in the American badlands at dusk, campfires, tense atmosphere, seen from far, photorealistic, cinematic, golden hour light, soft haze, highly detailed, 35mm film, documentary still",
+   "seed": 5012,
+   "sec": 383.6
+  },
+  {
+   "id": "lakes_hills",
+   "prompt": "a man in a 19th century coat and hat seen from behind discovering a giant fossil bone sticking out of a hillside near Morrison Colorado, golden hour, photorealistic, cinematic, golden hour light, soft haze, highly detailed, 35mm film, documentary still",
+   "seed": 5013,
+   "sec": 375.1
+  },
+  {
+   "id": "letters_desk",
+   "prompt": "a stack of 19th century letters sealed with wax and a sketch of a giant bone on a wooden desk, candle light, photorealistic, cinematic, golden hour light, soft haze, highly detailed, 35mm film, documentary still",
+   "seed": 5014,
+   "sec": 381.1
+  },
+  {
+   "id": "railroad_men",
+   "prompt": "two 19th century railroad workers seen from behind standing on a hill near train tracks in Wyoming, looking at bones in the ground, golden hour, photorealistic, cinematic, golden hour light, soft haze, highly detailed, 35mm film, documentary still",
+   "seed": 5015,
+   "sec": 385.3
+  }
+ ]
+}
