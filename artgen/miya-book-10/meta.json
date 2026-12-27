@@ -1,0 +1,43 @@
+{
+ "name": "miya-book-10",
+ "model": "Lykon/dreamshaper-8",
+ "license": "CreativeML OpenRAIL-M (model); outputs ours",
+ "shots": [
+  {
+   "id": "ashes_v0",
+   "prompt": "a grey ash-covered forest at dawn, charred giant trunks, elves with long pointed ears in simple grey and green cloaks kneeling and mourning among the ashes, smoke drifting, silence, storybook illustration, ink and watercolor, moonlit palette of deep blues, silver and soft violet with warm amber accents, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, atmospheric depth, soft volumetric light, detailed",
+   "seed": 6478,
+   "sec": 238.1
+  },
+  {
+   "id": "ashes_v1",
+   "prompt": "a grey ash-covered forest at dawn, charred giant trunks, elves with long pointed ears in simple grey and green cloaks kneeling and mourning among the ashes, smoke drifting, silence, storybook illustration, ink and watercolor, moonlit palette of deep blues, silver and soft violet with warm amber accents, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, atmospheric depth, soft volumetric light, detailed",
+   "seed": 6485,
+   "sec": 239.3
+  },
+  {
+   "id": "ashes_v2",
+   "prompt": "a grey ash-covered forest at dawn, charred giant trunks, elves with long pointed ears in simple grey and green cloaks kneeling and mourning among the ashes, smoke drifting, silence, storybook illustration, ink and watercolor, moonlit palette of deep blues, silver and soft violet with warm amber accents, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, atmospheric depth, soft volumetric light, detailed",
+   "seed": 6492,
+   "sec": 241.3
+  },
+  {
+   "id": "pray_v0",
+   "prompt": "a slender elf archer woman with long silver-white hair in a plain dark grey hooded cloak, seen from behind, face hidden kneeling alone at a moon altar at night in an empty temple, many candles, head bowed, moonlight thin and pale, storybook illustration, ink and watercolor, moonlit palette of deep blues, silver and soft violet with warm amber accents, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, atmospheric depth, soft volumetric light, detailed",
+   "seed": 6499,
+   "sec": 238.0
+  },
+  {
+   "id": "pray_v1",
+   "prompt": "a slender elf archer woman with long silver-white hair in a plain dark grey hooded cloak, seen from behind, face hidden kneeling alone at a moon altar at night in an empty temple, many candles, head bowed, moonlight thin and pale, storybook illustration, ink and watercolor, moonlit palette of deep blues, silver and soft violet with warm amber accents, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, atmospheric depth, soft volumetric light, detailed",
+   "seed": 6506,
+   "sec": 238.0
+  },
+  {
+   "id": "pray_v2",
+   "prompt": "a slender elf archer woman with long silver-white hair in a plain dark grey hooded cloak, seen from behind, face hidden kneeling alone at a moon altar at night in an empty temple, many candles, head bowed, moonlight thin and pale, storybook illustration, ink and watercolor, moonlit palette of deep blues, silver and soft violet with warm amber accents, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, atmospheric depth, soft volumetric light, detailed",
+   "seed": 6513,
+   "sec": 240.4
+  }
+ ]
+}
