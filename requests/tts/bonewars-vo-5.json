@@ -1,0 +1,186 @@
+{
+ "name": "bonewars-vo",
+ "lang": "en",
+ "voices": {
+  "n": {
+   "ref": "url:https://raw.githubusercontent.com/darkpegasuslord28-cpu/tolun-farm/main/refs/docnar_en.wav"
+  }
+ },
+ "lines": [
+  {
+   "id": "c9830d0859_0",
+   "voice": "n",
+   "text": "They are destroying them on purpose.",
+   "exag": 0.5,
+   "cfg": 0.3
+  },
+  {
+   "id": "ac5e26b572_2",
+   "voice": "n",
+   "text": "By eighteen, he was already publishing scientific papers.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "ef07e88711_2",
+   "voice": "n",
+   "text": "An uncle named George Peabody, one of the richest men in the world.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "cb2b201207_1",
+   "voice": "n",
+   "text": "They showed, step by step, how horses changed over millions of years.",
+   "exag": 0.58,
+   "cfg": 0.45
+  },
+  {
+   "id": "4ad67a0aa2_0",
+   "voice": "n",
+   "text": "But friendship between rivals rarely lasts.",
+   "exag": 0.7,
+   "cfg": 0.35
+  },
+  {
+   "id": "c5111e7941_2",
+   "voice": "n",
+   "text": "On the tip of its tail.",
+   "exag": 0.7,
+   "cfg": 0.35
+  },
+  {
+   "id": "9aa1c9e2e1_0",
+   "voice": "n",
+   "text": "Years earlier, Cope had named a fierce leaping predator from New Jersey.",
+   "exag": 0.7,
+   "cfg": 0.35
+  },
+  {
+   "id": "ae00e7cbd1_1",
+   "voice": "n",
+   "text": "At the fossil pits of New Jersey, where Cope worked, Marsh quietly paid the pit owners to send the best bones to him instead.",
+   "exag": 0.7,
+   "cfg": 0.35
+  },
+  {
+   "id": "580f3d53f2_1",
+   "voice": "n",
+   "text": "Cope rode out with government surveys.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "8b92e2ab11_0",
+   "voice": "n",
+   "text": "Charles Darwin himself wrote to him.",
+   "exag": 0.58,
+   "cfg": 0.45
+  },
+  {
+   "id": "13d301137d_1",
+   "voice": "n",
+   "text": "In a single summer in Kansas and Wyoming, he described dozens of new animals, writing papers by candlelight in his tent.",
+   "exag": 0.7,
+   "cfg": 0.35
+  },
+  {
+   "id": "9937ffd186_1",
+   "voice": "n",
+   "text": "He found bones so huge he could hardly believe they were real.",
+   "exag": 0.58,
+   "cfg": 0.45
+  },
+  {
+   "id": "b7b55d1a2a_0",
+   "voice": "n",
+   "text": "And then, a letter arrived at Yale, signed by two railroad workers calling themselves Harlow and Edwards.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "003f8828a8_1",
+   "voice": "n",
+   "text": "Men in the wind and the cold, lifting giants out of the rock.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "52976f60d7_0",
+   "voice": "n",
+   "text": "Cope sent his own men to steal the site from under Marsh's nose.",
+   "exag": 0.7,
+   "cfg": 0.35
+  },
+  {
+   "id": "a4925b4f15_1",
+   "voice": "n",
+   "text": "Out of spite.",
+   "exag": 0.55,
+   "cfg": 0.3
+  },
+  {
+   "id": "457c44963f_0",
+   "voice": "n",
+   "text": "Allosaurus.",
+   "exag": 0.85,
+   "cfg": 0.35
+  },
+  {
+   "id": "bec1e0d520_2",
+   "voice": "n",
+   "text": "Apatosaurus.",
+   "exag": 0.73,
+   "cfg": 0.45
+  },
+  {
+   "id": "cfe734d788_0",
+   "voice": "n",
+   "text": "Before Cope and Marsh, only nine dinosaur species were known in North America.",
+   "exag": 0.58,
+   "cfg": 0.45
+  },
+  {
+   "id": "fd5cf2b9d1_1",
+   "voice": "n",
+   "text": "More than a century later, the bone wars were still being settled.",
+   "exag": 0.58,
+   "cfg": 0.45
+  },
+  {
+   "id": "5b3de4999a_1",
+   "voice": "n",
+   "text": "Government money, government power.",
+   "exag": 0.85,
+   "cfg": 0.35
+  },
+  {
+   "id": "6fa83f4055_0",
+   "voice": "n",
+   "text": "In the end, nobody won.",
+   "exag": 0.55,
+   "cfg": 0.3
+  },
+  {
+   "id": "6121cb9144_1",
+   "voice": "n",
+   "text": "Even then, he had one last challenge for his rival.",
+   "exag": 0.4,
+   "cfg": 0.3
+  },
+  {
+   "id": "4c657725df_0",
+   "voice": "n",
+   "text": "Most of them have never heard the names Cope and Marsh.",
+   "exag": 0.58,
+   "cfg": 0.45
+  },
+  {
+   "id": "05c9af9ece_0",
+   "voice": "n",
+   "text": "So, was it worth it?",
+   "exag": 0.6,
+   "cfg": 0.5
+  }
+ ]
+}
