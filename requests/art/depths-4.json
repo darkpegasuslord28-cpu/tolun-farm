@@ -1,0 +1,47 @@
+{
+ "name": "depths-4",
+ "model": "SG161222/RealVisXL_V4.0",
+ "style": "",
+ "negative": "text, letters, watermark, logo, cartoon, anime, illustration, painting, diver, scuba diver, human, deformed, blurry, lowres, nsfw",
+ "width": 1024,
+ "height": 576,
+ "steps": 6,
+ "cfg": 1.5,
+ "shots": [
+  {
+   "id": "reef_sunlight",
+   "prompt": "a bright coral reef with colorful fish in clear sunlit water, sunbeams, photorealistic underwater photography, cinematic, highly detailed, national geographic, deep sea documentary still",
+   "seed": 8103
+  },
+  {
+   "id": "twilight_blue",
+   "prompt": "deep blue twilight ocean water at 500 meters, faint blue glow from above, a few silvery fish, photorealistic underwater photography, cinematic, highly detailed, national geographic, deep sea documentary still",
+   "seed": 8107
+  },
+  {
+   "id": "migration_up",
+   "prompt": "countless small fish, shrimp and jellyfish rising upward through dark blue water at night, photorealistic underwater photography, cinematic, highly detailed, national geographic, deep sea documentary still",
+   "seed": 8111
+  },
+  {
+   "id": "gulper",
+   "prompt": "a gulper eel with a huge mouth in the dark deep sea, faint light, photorealistic underwater photography, cinematic, highly detailed, national geographic, deep sea documentary still",
+   "seed": 8115
+  },
+  {
+   "id": "sea_pigs",
+   "prompt": "a group of pinkish sea pig sea cucumbers walking on deep sea mud, submersible light, photorealistic underwater photography, cinematic, highly detailed, national geographic, deep sea documentary still",
+   "seed": 8119
+  },
+  {
+   "id": "whale_fall",
+   "prompt": "the skeleton of a whale on the deep sea floor covered with scavengers, submersible light, not gory, photorealistic underwater photography, cinematic, highly detailed, national geographic, deep sea documentary still",
+   "seed": 8123
+  },
+  {
+   "id": "snailfish",
+   "prompt": "a small pale translucent snailfish swimming calmly near the deep trench floor, lander camera light, photorealistic underwater photography, cinematic, highly detailed, national geographic, deep sea documentary still",
+   "seed": 8127
+  }
+ ]
+}
