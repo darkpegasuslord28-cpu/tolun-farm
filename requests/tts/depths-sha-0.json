@@ -1,0 +1,95 @@
+{
+ "name": "depths-sha",
+ "lang": "en",
+ "voices": {
+  "n": {
+   "ref": "url:https://raw.githubusercontent.com/darkpegasuslord28-cpu/tolun-farm/main/refs/docnar_en.wav"
+  }
+ },
+ "lines": [
+  {
+   "id": "3278b68bcb_0",
+   "voice": "n",
+   "text": "Below eight thousand four hundred metres, no fish has ever been seen.",
+   "exag": 0.8,
+   "cfg": 0.3
+  },
+  {
+   "id": "1b01746f39_0",
+   "voice": "n",
+   "text": "The ocean goes almost eleven kilometres deep.",
+   "exag": 0.7,
+   "cfg": 0.35
+  },
+  {
+   "id": "1b01746f39_1",
+   "voice": "n",
+   "text": "So why do fish stop?",
+   "exag": 0.85,
+   "cfg": 0.35
+  },
+  {
+   "id": "7d6d82db6e_0",
+   "voice": "n",
+   "text": "In two thousand twenty two, a camera filmed a snailfish at eight thousand three hundred thirty-six metres.",
+   "exag": 0.58,
+   "cfg": 0.45
+  },
+  {
+   "id": "7d6d82db6e_1",
+   "voice": "n",
+   "text": "The deepest fish ever filmed.",
+   "exag": 0.73,
+   "cfg": 0.45
+  },
+  {
+   "id": "eb990864d1_0",
+   "voice": "n",
+   "text": "At that depth, pressure pushes water into the folds of proteins, and stops them working.",
+   "exag": 0.7,
+   "cfg": 0.35
+  },
+  {
+   "id": "c2938607d2_0",
+   "voice": "n",
+   "text": "Deep sea fish protect themselves with a molecule called T M A O.",
+   "exag": 0.58,
+   "cfg": 0.45
+  },
+  {
+   "id": "c2938607d2_1",
+   "voice": "n",
+   "text": "The deeper they live, the more they need.",
+   "exag": 0.58,
+   "cfg": 0.45
+  },
+  {
+   "id": "03bc6c2a38_0",
+   "voice": "n",
+   "text": "But too much, and their muscles stop working.",
+   "exag": 0.7,
+   "cfg": 0.35
+  },
+  {
+   "id": "03bc6c2a38_1",
+   "voice": "n",
+   "text": "Scientists calculated the limit at about eight thousand two hundred metres.",
+   "exag": 0.7,
+   "cfg": 0.35
+  },
+  {
+   "id": "feb65d6c35_0",
+   "voice": "n",
+   "text": "Almost exactly where the deepest fish live.",
+   "exag": 0.58,
+   "cfg": 0.45
+  },
+  {
+   "id": "50bdfea506_0",
+   "voice": "n",
+   "text": "And that is only one of five worlds between the surface and the bottom.",
+   "exag": 0.58,
+   "cfg": 0.45
+  }
+ ]
+}
