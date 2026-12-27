@@ -1,0 +1,31 @@
+{
+ "name": "depths-6",
+ "model": "SG161222/RealVisXL_V4.0",
+ "license": "CreativeML OpenRAIL-M (model); outputs ours",
+ "shots": [
+  {
+   "id": "giant_squid",
+   "prompt": "a giant squid Architeuthis with long tentacles drifting in dark deep blue water, faint light, realistic, huge eye, photorealistic underwater photography, cinematic, highly detailed, national geographic, deep sea documentary still",
+   "seed": 8500,
+   "sec": 416.3
+  },
+  {
+   "id": "sperm_whale_scars",
+   "prompt": "close-up of a sperm whale's dark skin covered with circular sucker scar marks, underwater, dim blue light, photorealistic underwater photography, cinematic, highly detailed, national geographic, deep sea documentary still",
+   "seed": 8501,
+   "sec": 407.1
+  },
+  {
+   "id": "squid_bait",
+   "prompt": "a giant squid's long tentacles wrapping around a baited line in dark water, flash photograph, deep sea, photorealistic underwater photography, cinematic, highly detailed, national geographic, deep sea documentary still",
+   "seed": 8502,
+   "sec": 410.0
+  },
+  {
+   "id": "squid_sub",
+   "prompt": "a giant squid seen through the dome window of a small submersible in dim red light, deep sea, realistic, photorealistic underwater photography, cinematic, highly detailed, national geographic, deep sea documentary still",
+   "seed": 8503,
+   "sec": 410.9
+  }
+ ]
+}
