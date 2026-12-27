@@ -1,0 +1,116 @@
+{
+ "name": "depths-vo",
+ "lang": "en",
+ "voices": {
+  "n": {
+   "ref": "url:https://raw.githubusercontent.com/darkpegasuslord28-cpu/tolun-farm/main/refs/docnar_en.wav"
+  }
+ },
+ "lines": [
+  {
+   "id": "90ea35f2f4_0",
+   "voice": "n",
+   "text": "And on the way down, you will pass through five different worlds.",
+   "exag": 0.58,
+   "cfg": 0.45
+  },
+  {
+   "id": "3d1887d622_1",
+   "voice": "n",
+   "text": "Blue, bright, and full of life.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "941d59e3e3_1",
+   "voice": "n",
+   "text": "Dolphins hunt in it.",
+   "exag": 0.6,
+   "cfg": 0.5
+  },
+  {
+   "id": "38838ce2b5_1",
+   "voice": "n",
+   "text": "Two hundred to one thousand metres.",
+   "exag": 0.7,
+   "cfg": 0.35
+  },
+  {
+   "id": "3f95f3b36a_0",
+   "voice": "n",
+   "text": "Swordfish and squid hunt through this dim water.",
+   "exag": 0.7,
+   "cfg": 0.35
+  },
+  {
+   "id": "7eacfbf7ed_0",
+   "voice": "n",
+   "text": "The midnight zone.",
+   "exag": 0.5,
+   "cfg": 0.3
+  },
+  {
+   "id": "1efaf1c4a9_1",
+   "voice": "n",
+   "text": "Flashes, glowing spots, blue sparks in the dark.",
+   "exag": 0.58,
+   "cfg": 0.45
+  },
+  {
+   "id": "957dcf44bf_2",
+   "voice": "n",
+   "text": "When a meal comes, they cannot afford to miss it.",
+   "exag": 0.5,
+   "cfg": 0.3
+  },
+  {
+   "id": "85ead63cac_0",
+   "voice": "n",
+   "text": "Another stayed underwater for two hundred twenty-two minutes.",
+   "exag": 0.58,
+   "cfg": 0.45
+  },
+  {
+   "id": "8ddcfa4ae5_2",
+   "voice": "n",
+   "text": "Cold, dark, and silent.",
+   "exag": 0.5,
+   "cfg": 0.3
+  },
+  {
+   "id": "5d8a6aa7e9_0",
+   "voice": "n",
+   "text": "Almost everything they eat falls from above.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "58967b2560_0",
+   "voice": "n",
+   "text": "Below six thousand metres, scientists call it the hadal zone.",
+   "exag": 0.5,
+   "cfg": 0.3
+  },
+  {
+   "id": "5e454931f9_0",
+   "voice": "n",
+   "text": "And in two thousand twenty two, a robotic camera in a trench near Japan filmed something remarkable.",
+   "exag": 0.58,
+   "cfg": 0.45
+  },
+  {
+   "id": "797cc03ffb_0",
+   "voice": "n",
+   "text": "In nineteen sixty, two men sealed themselves inside a vessel called the Trieste, and sank to the bottom of the Challenger Deep.",
+   "exag": 0.58,
+   "cfg": 0.45
+  },
+  {
+   "id": "18d9aea154_0",
+   "voice": "n",
+   "text": "Most of the ocean is dark, cold, and crushing.",
+   "exag": 0.45,
+   "cfg": 0.5
+  }
+ ]
+}
