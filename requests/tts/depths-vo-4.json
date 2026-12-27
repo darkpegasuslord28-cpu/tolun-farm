@@ -1,0 +1,116 @@
+{
+ "name": "depths-vo",
+ "lang": "en",
+ "voices": {
+  "n": {
+   "ref": "url:https://raw.githubusercontent.com/darkpegasuslord28-cpu/tolun-farm/main/refs/docnar_en.wav"
+  }
+ },
+ "lines": [
+  {
+   "id": "985e4df435_0",
+   "voice": "n",
+   "text": "At the very bottom, it is about eleven hundred.",
+   "exag": 0.8,
+   "cfg": 0.3
+  },
+  {
+   "id": "3d1887d622_0",
+   "voice": "n",
+   "text": "This is the ocean most of us know.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "941d59e3e3_0",
+   "voice": "n",
+   "text": "Tuna and sharks cruise through it.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "38838ce2b5_0",
+   "voice": "n",
+   "text": "The twilight zone.",
+   "exag": 0.85,
+   "cfg": 0.35
+  },
+  {
+   "id": "6e4d488208_1",
+   "voice": "n",
+   "text": "Many have silvery sides that reflect light, or bellies that glow, to erase their own shadows.",
+   "exag": 0.7,
+   "cfg": 0.35
+  },
+  {
+   "id": "4e86e90ea1_1",
+   "voice": "n",
+   "text": "And almost no one ever sees it.",
+   "exag": 0.58,
+   "cfg": 0.45
+  },
+  {
+   "id": "1efaf1c4a9_0",
+   "voice": "n",
+   "text": "The only light comes from the animals themselves.",
+   "exag": 0.58,
+   "cfg": 0.45
+  },
+  {
+   "id": "957dcf44bf_1",
+   "voice": "n",
+   "text": "So many hunters here have huge mouths and stretchy stomachs.",
+   "exag": 0.5,
+   "cfg": 0.3
+  },
+  {
+   "id": "ae59d8d4fc_0",
+   "voice": "n",
+   "text": "One was tracked diving to two thousand nine hundred ninety-two metres.",
+   "exag": 0.58,
+   "cfg": 0.45
+  },
+  {
+   "id": "8ddcfa4ae5_1",
+   "voice": "n",
+   "text": "Vast, flat plains of soft mud, stretching across much of the planet.",
+   "exag": 0.5,
+   "cfg": 0.3
+  },
+  {
+   "id": "b7864f6991_0",
+   "voice": "n",
+   "text": "Some sea cucumbers here can even swim, drifting above the mud like ghosts.",
+   "exag": 0.58,
+   "cfg": 0.45
+  },
+  {
+   "id": "a69a4437c4_1",
+   "voice": "n",
+   "text": "The trenches.",
+   "exag": 0.5,
+   "cfg": 0.3
+  },
+  {
+   "id": "b55f67da80_1",
+   "voice": "n",
+   "text": "Scavenging amphipods, little shrimp-like creatures, swarm over anything that falls.",
+   "exag": 0.5,
+   "cfg": 0.3
+  },
+  {
+   "id": "c86a24a568_1",
+   "voice": "n",
+   "text": "Down, and down, toward the deepest place on Earth.",
+   "exag": 0.5,
+   "cfg": 0.3
+  },
+  {
+   "id": "2f40d36e92_1",
+   "voice": "n",
+   "text": "Eleven kilometres of water, and five different worlds.",
+   "exag": 0.58,
+   "cfg": 0.45
+  }
+ ]
+}
