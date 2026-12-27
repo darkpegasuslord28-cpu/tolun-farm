@@ -1,0 +1,123 @@
+{
+ "name": "depths-vo",
+ "lang": "en",
+ "voices": {
+  "n": {
+   "ref": "url:https://raw.githubusercontent.com/darkpegasuslord28-cpu/tolun-farm/main/refs/docnar_en.wav"
+  }
+ },
+ "lines": [
+  {
+   "id": "9c0b817a7e_1",
+   "voice": "n",
+   "text": "Slowly.",
+   "exag": 0.5,
+   "cfg": 0.3
+  },
+  {
+   "id": "b6f0bca414_0",
+   "voice": "n",
+   "text": "Let's go down.",
+   "exag": 0.95,
+   "cfg": 0.3
+  },
+  {
+   "id": "e4bb0d01a3_1",
+   "voice": "n",
+   "text": "Tiny drifting plankton turn sunlight into food, and feed almost everything else.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "4de3e6e07d_0",
+   "voice": "n",
+   "text": "Look up, and you can still see the sun.",
+   "exag": 0.58,
+   "cfg": 0.45
+  },
+  {
+   "id": "7f7b409731_1",
+   "voice": "n",
+   "text": "Too dim for plants.",
+   "exag": 0.85,
+   "cfg": 0.35
+  },
+  {
+   "id": "c9830844e0_0",
+   "voice": "n",
+   "text": "When the sun goes down, countless creatures from the twilight zone swim upward to feed near the surface.",
+   "exag": 0.58,
+   "cfg": 0.45
+  },
+  {
+   "id": "e47f5f39ca_0",
+   "voice": "n",
+   "text": "No sunlight reaches here.",
+   "exag": 0.5,
+   "cfg": 0.3
+  },
+  {
+   "id": "5149239688_0",
+   "voice": "n",
+   "text": "Here lives the anglerfish.",
+   "exag": 0.5,
+   "cfg": 0.3
+  },
+  {
+   "id": "3f681f7f6d_1",
+   "voice": "n",
+   "text": "Sperm whales dive into the midnight zone to hunt.",
+   "exag": 0.58,
+   "cfg": 0.45
+  },
+  {
+   "id": "e82ca3ac43_0",
+   "voice": "n",
+   "text": "The abyss.",
+   "exag": 0.5,
+   "cfg": 0.3
+  },
+  {
+   "id": "91c74ed1c6_1",
+   "voice": "n",
+   "text": "Sea pigs, a kind of sea cucumber, crawl along the bottom in small groups, eating the mud.",
+   "exag": 0.58,
+   "cfg": 0.45
+  },
+  {
+   "id": "3f9ce2e92c_0",
+   "voice": "n",
+   "text": "Sometimes, something much bigger arrives.",
+   "exag": 0.55,
+   "cfg": 0.3
+  },
+  {
+   "id": "d97ad107d1_0",
+   "voice": "n",
+   "text": "Down here, the pressure reaches about eleven hundred atmospheres.",
+   "exag": 0.7,
+   "cfg": 0.35
+  },
+  {
+   "id": "9cfa3b753b_0",
+   "voice": "n",
+   "text": "The deepest fish ever filmed.",
+   "exag": 0.73,
+   "cfg": 0.45
+  },
+  {
+   "id": "e1549c49fa_1",
+   "voice": "n",
+   "text": "Deeper than Mount Everest is tall.",
+   "exag": 0.58,
+   "cfg": 0.45
+  },
+  {
+   "id": "eff6b6233c_0",
+   "voice": "n",
+   "text": "We have walked on the Moon.",
+   "exag": 0.58,
+   "cfg": 0.45
+  }
+ ]
+}
