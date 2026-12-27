@@ -1,0 +1,27 @@
+{
+ "name": "depths-r1",
+ "model": "SG161222/RealVisXL_V4.0",
+ "style": "",
+ "negative": "text, letters, watermark, logo, cartoon, anime, illustration, painting, diver, scuba diver, human, deformed, blurry, lowres, nsfw",
+ "width": 1024,
+ "height": 576,
+ "steps": 6,
+ "cfg": 1.5,
+ "shots": [
+  {
+   "id": "anglerfish",
+   "prompt": "a deep sea anglerfish in total darkness with a bright glowing bioluminescent lure dangling on a stalk from its forehead in front of its open toothy mouth, photorealistic underwater photography, cinematic, highly detailed, national geographic, deep sea documentary still",
+   "seed": 8400
+  },
+  {
+   "id": "marine_snow",
+   "prompt": "countless tiny white particles of marine snow slowly drifting down through dark deep blue water, lit by a single submersible spotlight beam, calm, photorealistic underwater photography, cinematic, highly detailed, national geographic, deep sea documentary still",
+   "seed": 8401
+  },
+  {
+   "id": "twilight_blue",
+   "prompt": "underwater view at 500 meters depth, very dim deep blue water, faint blue glow from far above, a few small silvery fish, no surface visible, photorealistic underwater photography, cinematic, highly detailed, national geographic, deep sea documentary still",
+   "seed": 8402
+  }
+ ]
+}
