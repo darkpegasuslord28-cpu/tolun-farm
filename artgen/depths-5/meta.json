@@ -1,0 +1,19 @@
+{
+ "name": "depths-5",
+ "model": "SG161222/RealVisXL_V4.0",
+ "license": "CreativeML OpenRAIL-M (model); outputs ours",
+ "shots": [
+  {
+   "id": "elephant_seal",
+   "prompt": "an elephant seal diving down into deep dark blue water, faint light from above, realistic, photorealistic underwater photography, cinematic, highly detailed, national geographic, deep sea documentary still",
+   "seed": 8300,
+   "sec": 181.1
+  },
+  {
+   "id": "transparent_creature",
+   "prompt": "a transparent eyeless deep sea creature glowing faintly in total darkness, ghostly, realistic, photorealistic underwater photography, cinematic, highly detailed, national geographic, deep sea documentary still",
+   "seed": 8301,
+   "sec": 166.4
+  }
+ ]
+}
