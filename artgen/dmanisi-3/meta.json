@@ -1,0 +1,49 @@
+{
+ "name": "dmanisi-3",
+ "model": "SG161222/RealVisXL_V4.0",
+ "license": "CreativeML OpenRAIL-M (model); outputs ours",
+ "shots": [
+  {
+   "id": "band_silhouette",
+   "prompt": "silhouettes of a small group of early prehistoric humans (Homo erectus) with heavy brows, short dark body hair, wearing simple animal hide wraps on a hill against a starry night sky, seen from behind, photorealistic, cinematic, golden hour, soft haze, highly detailed, 35mm film, documentary still, national geographic",
+   "seed": 7102,
+   "sec": 211.9
+  },
+  {
+   "id": "band_closeup_back",
+   "prompt": "close view from behind over the shoulder of one of the early prehistoric humans (Homo erectus) with heavy brows, short dark body hair, wearing simple animal hide wraps, looking at a valley with a lake, photorealistic, cinematic, golden hour, soft haze, highly detailed, 35mm film, documentary still, national geographic",
+   "seed": 7108,
+   "sec": 198.6
+  },
+  {
+   "id": "tall_grass_dusk",
+   "prompt": "tall grass moving in the wind at dusk beside a lake, something hidden in it, ominous, prehistoric, photorealistic, cinematic, golden hour, soft haze, highly detailed, 35mm film, documentary still, national geographic",
+   "seed": 7114,
+   "sec": 204.2
+  },
+  {
+   "id": "homotherium",
+   "prompt": "a Homotherium saber-toothed cat walking across open grassland, long legs, realistic paleoart, golden hour, photorealistic, cinematic, golden hour, soft haze, highly detailed, 35mm film, documentary still, national geographic",
+   "seed": 7120,
+   "sec": 195.9
+  },
+  {
+   "id": "throwing_stones",
+   "prompt": "a group of early prehistoric humans (Homo erectus) with heavy brows, short dark body hair, wearing simple animal hide wraps shouting and throwing stones at a saber-toothed cat near a carcass, seen from a distance, dust, photorealistic, cinematic, golden hour, soft haze, highly detailed, 35mm film, documentary still, national geographic",
+   "seed": 7126,
+   "sec": 195.0
+  },
+  {
+   "id": "old_one_back",
+   "prompt": "an old frail hominin wrapped in animal hide sitting alone on a rock at dusk, seen from behind, photorealistic, cinematic, golden hour, soft haze, highly detailed, 35mm film, documentary still, national geographic",
+   "seed": 7132,
+   "sec": 194.9
+  },
+  {
+   "id": "huddle_snow",
+   "prompt": "a small group of early prehistoric humans (Homo erectus) with heavy brows, short dark body hair, wearing simple animal hide wraps huddled together among rocks in the snow at night, wrapped in hides, cold, seen from a distance, photorealistic, cinematic, golden hour, soft haze, highly detailed, 35mm film, documentary still, national geographic",
+   "seed": 7138,
+   "sec": 197.5
+  }
+ ]
+}
