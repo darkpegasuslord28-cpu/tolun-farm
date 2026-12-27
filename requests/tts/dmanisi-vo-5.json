@@ -1,0 +1,158 @@
+{
+ "name": "dmanisi-vo",
+ "lang": "en",
+ "voices": {
+  "n": {
+   "ref": "url:https://raw.githubusercontent.com/darkpegasuslord28-cpu/tolun-farm/main/refs/docnar_en.wav"
+  }
+ },
+ "lines": [
+  {
+   "id": "d4374b5e59_0",
+   "voice": "n",
+   "text": "They are a long way from home.",
+   "exag": 0.5,
+   "cfg": 0.3
+  },
+  {
+   "id": "c8047132ea_1",
+   "voice": "n",
+   "text": "Then, some groups began to move.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "9cc50e194e_1",
+   "voice": "n",
+   "text": "At a place called Dmanisi.",
+   "exag": 0.73,
+   "cfg": 0.45
+  },
+  {
+   "id": "6e087418ea_1",
+   "voice": "n",
+   "text": "On average, around six hundred thirty cubic centimetres.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "ab0812c514_0",
+   "voice": "n",
+   "text": "Dmanisi, back then, looked nothing like it does today.",
+   "exag": 0.58,
+   "cfg": 0.45
+  },
+  {
+   "id": "ef961b70a8_0",
+   "voice": "n",
+   "text": "Wild horses grazed on the plains.",
+   "exag": 0.58,
+   "cfg": 0.45
+  },
+  {
+   "id": "be74a24688_0",
+   "voice": "n",
+   "text": "They had no spears with stone points.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "8d442af709_1",
+   "voice": "n",
+   "text": "It is one of the oldest toolmaking traditions on Earth.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "ac7a36852e_0",
+   "voice": "n",
+   "text": "Why would anyone carry rocks uphill?",
+   "exag": 0.8,
+   "cfg": 0.3
+  },
+  {
+   "id": "89c8f1c36b_0",
+   "voice": "n",
+   "text": "Homotherium.",
+   "exag": 0.85,
+   "cfg": 0.35
+  },
+  {
+   "id": "4304e6e7e5_0",
+   "voice": "n",
+   "text": "Imagine walking to the lake for water, knowing that the grass on both sides could hide a saber-toothed cat.",
+   "exag": 0.5,
+   "cfg": 0.3
+  },
+  {
+   "id": "25cf893a9c_0",
+   "voice": "n",
+   "text": "But the killers left something behind.",
+   "exag": 0.7,
+   "cfg": 0.35
+  },
+  {
+   "id": "fea63e30ab_0",
+   "voice": "n",
+   "text": "Then a few seconds to grab what they could, and run.",
+   "exag": 0.7,
+   "cfg": 0.35
+  },
+  {
+   "id": "11bd390bb3_2",
+   "voice": "n",
+   "text": "And it worked.",
+   "exag": 0.95,
+   "cfg": 0.3
+  },
+  {
+   "id": "691f0da554_1",
+   "voice": "n",
+   "text": "Which means this person lived for a long time, with almost no teeth.",
+   "exag": 0.4,
+   "cfg": 0.3
+  },
+  {
+   "id": "c8196e3e97_0",
+   "voice": "n",
+   "text": "Some researchers think the others may have cared for them.",
+   "exag": 0.4,
+   "cfg": 0.3
+  },
+  {
+   "id": "7e5eb10175_0",
+   "voice": "n",
+   "text": "And then, winter came.",
+   "exag": 0.85,
+   "cfg": 0.35
+  },
+  {
+   "id": "cbadeaf55c_3",
+   "voice": "n",
+   "text": "And the predators were just as hungry as the humans.",
+   "exag": 0.7,
+   "cfg": 0.35
+  },
+  {
+   "id": "eec7191edb_0",
+   "voice": "n",
+   "text": "Not every night ended well.",
+   "exag": 0.5,
+   "cfg": 0.3
+  },
+  {
+   "id": "8c7dd81a54_2",
+   "voice": "n",
+   "text": "Thousands of tools.",
+   "exag": 0.73,
+   "cfg": 0.45
+  },
+  {
+   "id": "8e9891cea5_1",
+   "voice": "n",
+   "text": "They had each other.",
+   "exag": 0.6,
+   "cfg": 0.5
+  }
+ ]
+}
