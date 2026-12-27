@@ -1,0 +1,31 @@
+{
+ "name": "bonewars-2",
+ "model": "SG161222/RealVisXL_V4.0",
+ "license": "CreativeML OpenRAIL-M (model); outputs ours",
+ "shots": [
+  {
+   "id": "berlin_street",
+   "prompt": "a cobblestone street in Berlin in the 1860s at golden hour, horse carriage, two gentlemen in long coats walking away seen from behind, photorealistic, cinematic, golden hour light, soft haze, highly detailed, 35mm film, documentary still",
+   "seed": 5004,
+   "sec": 331.2
+  },
+  {
+   "id": "desk_fossils",
+   "prompt": "a 19th century scientist's wooden desk with fossil specimens, handwritten notes, a quill and an oil lamp, warm window light, photorealistic, cinematic, golden hour light, soft haze, highly detailed, 35mm film, documentary still",
+   "seed": 5005,
+   "sec": 305.9
+  },
+  {
+   "id": "elasmo_sea",
+   "prompt": "a long-necked plesiosaur swimming in a prehistoric ocean, sunlight rays through the water, realistic, photorealistic, cinematic, golden hour light, soft haze, highly detailed, 35mm film, documentary still",
+   "seed": 5006,
+   "sec": 312.3
+  },
+  {
+   "id": "burning_papers",
+   "prompt": "old printed journal pages burning in a fireplace in a dark 19th century study, close-up, photorealistic, cinematic, golden hour light, soft haze, highly detailed, 35mm film, documentary still",
+   "seed": 5007,
+   "sec": 310.5
+  }
+ ]
+}
