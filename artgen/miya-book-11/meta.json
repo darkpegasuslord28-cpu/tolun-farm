@@ -1,0 +1,43 @@
+{
+ "name": "miya-book-11",
+ "model": "Lykon/dreamshaper-8",
+ "license": "CreativeML OpenRAIL-M (model); outputs ours",
+ "shots": [
+  {
+   "id": "dimming_v0",
+   "prompt": "a full moon fading behind dark clouds over a vast forest, the silver glow of the trees dimming into shadow, melancholy, wide view, storybook illustration, ink and watercolor, moonlit palette of deep blues, silver and soft violet with warm amber accents, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, atmospheric depth, soft volumetric light, detailed",
+   "seed": 6520,
+   "sec": 281.9
+  },
+  {
+   "id": "dimming_v1",
+   "prompt": "a full moon fading behind dark clouds over a vast forest, the silver glow of the trees dimming into shadow, melancholy, wide view, storybook illustration, ink and watercolor, moonlit palette of deep blues, silver and soft violet with warm amber accents, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, atmospheric depth, soft volumetric light, detailed",
+   "seed": 6527,
+   "sec": 284.3
+  },
+  {
+   "id": "dimming_v2",
+   "prompt": "a full moon fading behind dark clouds over a vast forest, the silver glow of the trees dimming into shadow, melancholy, wide view, storybook illustration, ink and watercolor, moonlit palette of deep blues, silver and soft violet with warm amber accents, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, atmospheric depth, soft volumetric light, detailed",
+   "seed": 6534,
+   "sec": 282.2
+  },
+  {
+   "id": "estesweak_v0",
+   "prompt": "a tall elf man with long pale gold hair in simple white and green robes holding a plain wooden staff, seen from behind, face hidden sitting weakened on stone steps leaning on his staff, his white robes in dim fading light, an empty temple hall, sorrow, storybook illustration, ink and watercolor, moonlit palette of deep blues, silver and soft violet with warm amber accents, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, atmospheric depth, soft volumetric light, detailed",
+   "seed": 6541,
+   "sec": 283.7
+  },
+  {
+   "id": "estesweak_v1",
+   "prompt": "a tall elf man with long pale gold hair in simple white and green robes holding a plain wooden staff, seen from behind, face hidden sitting weakened on stone steps leaning on his staff, his white robes in dim fading light, an empty temple hall, sorrow, storybook illustration, ink and watercolor, moonlit palette of deep blues, silver and soft violet with warm amber accents, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, atmospheric depth, soft volumetric light, detailed",
+   "seed": 6548,
+   "sec": 282.0
+  },
+  {
+   "id": "estesweak_v2",
+   "prompt": "a tall elf man with long pale gold hair in simple white and green robes holding a plain wooden staff, seen from behind, face hidden sitting weakened on stone steps leaning on his staff, his white robes in dim fading light, an empty temple hall, sorrow, storybook illustration, ink and watercolor, moonlit palette of deep blues, silver and soft violet with warm amber accents, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, atmospheric depth, soft volumetric light, detailed",
+   "seed": 6555,
+   "sec": 282.1
+  }
+ ]
+}
