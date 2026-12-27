@@ -1,0 +1,109 @@
+{
+ "name": "depths-shb",
+ "lang": "en",
+ "voices": {
+  "n": {
+   "ref": "url:https://raw.githubusercontent.com/darkpegasuslord28-cpu/tolun-farm/main/refs/docnar_en.wav"
+  }
+ },
+ "lines": [
+  {
+   "id": "b0d7205a4c_0",
+   "voice": "n",
+   "text": "This whale held its breath for two hundred twenty-two minutes.",
+   "exag": 0.8,
+   "cfg": 0.3
+  },
+  {
+   "id": "48111a3a16_0",
+   "voice": "n",
+   "text": "Cuvier's beaked whale.",
+   "exag": 0.73,
+   "cfg": 0.45
+  },
+  {
+   "id": "48111a3a16_1",
+   "voice": "n",
+   "text": "The deepest diving mammal ever recorded.",
+   "exag": 0.58,
+   "cfg": 0.45
+  },
+  {
+   "id": "3da277f651_0",
+   "voice": "n",
+   "text": "One was tracked diving to two thousand nine hundred ninety-two metres.",
+   "exag": 0.5,
+   "cfg": 0.3
+  },
+  {
+   "id": "3da277f651_1",
+   "voice": "n",
+   "text": "Deep into the midnight zone.",
+   "exag": 0.5,
+   "cfg": 0.3
+  },
+  {
+   "id": "0053397644_0",
+   "voice": "n",
+   "text": "At just two hundred metres, the pressure already collapses a pair of lungs.",
+   "exag": 0.7,
+   "cfg": 0.35
+  },
+  {
+   "id": "0053397644_1",
+   "voice": "n",
+   "text": "A human's, or a whale's.",
+   "exag": 0.85,
+   "cfg": 0.35
+  },
+  {
+   "id": "3299061991_0",
+   "voice": "n",
+   "text": "Down there, there is no sunlight at all.",
+   "exag": 0.58,
+   "cfg": 0.45
+  },
+  {
+   "id": "3299061991_1",
+   "voice": "n",
+   "text": "The only light comes from the animals.",
+   "exag": 0.58,
+   "cfg": 0.45
+  },
+  {
+   "id": "7c5ca68ea8_0",
+   "voice": "n",
+   "text": "And they do not do it once.",
+   "exag": 0.58,
+   "cfg": 0.45
+  },
+  {
+   "id": "7c5ca68ea8_1",
+   "voice": "n",
+   "text": "Most hunting dives last about an hour, many times a day.",
+   "exag": 0.58,
+   "cfg": 0.45
+  },
+  {
+   "id": "c4997b9b8c_0",
+   "voice": "n",
+   "text": "Scientists think huge oxygen stores and a slow metabolism help them do it.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "7d4c202c2f_0",
+   "voice": "n",
+   "text": "And that is only the midnight zone.",
+   "exag": 0.58,
+   "cfg": 0.45
+  },
+  {
+   "id": "7d4c202c2f_1",
+   "voice": "n",
+   "text": "Below it, there are two more worlds.",
+   "exag": 0.58,
+   "cfg": 0.45
+  }
+ ]
+}
