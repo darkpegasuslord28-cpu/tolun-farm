@@ -1,0 +1,49 @@
+{
+ "name": "dmanisi-6",
+ "model": "SG161222/RealVisXL_V4.0",
+ "license": "CreativeML OpenRAIL-M (model); outputs ours",
+ "shots": [
+  {
+   "id": "river_walk",
+   "prompt": "a small group of early prehistoric humans (Homo erectus) with heavy brows, short dark body hair, wearing simple animal hide wraps walking along a wide river valley with mountains in the distance, seen from far away, photorealistic, cinematic, golden hour, soft haze, highly detailed, 35mm film, documentary still, national geographic",
+   "seed": 7105,
+   "sec": 217.1
+  },
+  {
+   "id": "horses_rhino",
+   "prompt": "wild horses grazing on a plain and a two-horned woolly-less Etruscan rhinoceros wading in a lake, prehistoric, golden hour, photorealistic, cinematic, golden hour, soft haze, highly detailed, 35mm film, documentary still, national geographic",
+   "seed": 7111,
+   "sec": 198.8
+  },
+  {
+   "id": "stone_pile",
+   "prompt": "a pile of ordinary rounded stones on a rocky hilltop, prehistoric camp, dusk, photorealistic, cinematic, golden hour, soft haze, highly detailed, 35mm film, documentary still, national geographic",
+   "seed": 7117,
+   "sec": 209.7
+  },
+  {
+   "id": "pov_grass_lake",
+   "prompt": "first person view walking through a narrow path in tall grass toward a lake, tense, dusk, photorealistic, cinematic, golden hour, soft haze, highly detailed, 35mm film, documentary still, national geographic",
+   "seed": 7123,
+   "sec": 204.9
+  },
+  {
+   "id": "cutting_meat",
+   "prompt": "close-up of hands using a sharp stone flake to cut meat from a bone on a rock, warm light, photorealistic, cinematic, golden hour, soft haze, highly detailed, 35mm film, documentary still, national geographic",
+   "seed": 7129,
+   "sec": 200.9
+  },
+  {
+   "id": "old_one_sunset",
+   "prompt": "an old hominin sitting beside a younger one on a hilltop looking at the sunset over a lake, seen from behind, photorealistic, cinematic, golden hour, soft haze, highly detailed, 35mm film, documentary still, national geographic",
+   "seed": 7135,
+   "sec": 202.3
+  },
+  {
+   "id": "skulls_table",
+   "prompt": "several hominin fossil skull casts on a laboratory table, soft light, scientific, close-up, photorealistic, cinematic, golden hour, soft haze, highly detailed, 35mm film, documentary still, national geographic",
+   "seed": 7141,
+   "sec": 206.4
+  }
+ ]
+}
