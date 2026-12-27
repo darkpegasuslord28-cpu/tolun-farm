@@ -1,0 +1,22 @@
+{
+ "name": "depths-5",
+ "model": "SG161222/RealVisXL_V4.0",
+ "style": "",
+ "negative": "text, letters, watermark, logo, cartoon, anime, illustration, painting, diver, scuba diver, human, deformed, blurry, lowres, nsfw",
+ "width": 1024,
+ "height": 576,
+ "steps": 6,
+ "cfg": 1.5,
+ "shots": [
+  {
+   "id": "elephant_seal",
+   "prompt": "an elephant seal diving down into deep dark blue water, faint light from above, realistic, photorealistic underwater photography, cinematic, highly detailed, national geographic, deep sea documentary still",
+   "seed": 8300
+  },
+  {
+   "id": "transparent_creature",
+   "prompt": "a transparent eyeless deep sea creature glowing faintly in total darkness, ghostly, realistic, photorealistic underwater photography, cinematic, highly detailed, national geographic, deep sea documentary still",
+   "seed": 8301
+  }
+ ]
+}
