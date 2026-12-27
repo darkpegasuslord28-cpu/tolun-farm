@@ -1,0 +1,41 @@
+{
+ "name": "miya-book-13",
+ "style": "",
+ "negative": "text, letters, words, watermark, logo, signature, photo, 3d render, cgi, blurry, lowres, deformed hands, extra limbs, extra fingers, nsfw, anime, cleavage, nude, purple armor",
+ "width": 1024,
+ "height": 704,
+ "steps": 6,
+ "cfg": 1.5,
+ "shots": [
+  {
+   "id": "bow_v0",
+   "prompt": "close view of slender hands lifting an ornate silver longbow from a white stone altar, moonlight pouring onto the bow, silver dust in the air, dark background, storybook illustration, ink and watercolor, moonlit palette of deep blues, silver and soft violet with warm amber accents, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, atmospheric depth, soft volumetric light, detailed",
+   "seed": 6604
+  },
+  {
+   "id": "bow_v1",
+   "prompt": "close view of slender hands lifting an ornate silver longbow from a white stone altar, moonlight pouring onto the bow, silver dust in the air, dark background, storybook illustration, ink and watercolor, moonlit palette of deep blues, silver and soft violet with warm amber accents, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, atmospheric depth, soft volumetric light, detailed",
+   "seed": 6611
+  },
+  {
+   "id": "bow_v2",
+   "prompt": "close view of slender hands lifting an ornate silver longbow from a white stone altar, moonlight pouring onto the bow, silver dust in the air, dark background, storybook illustration, ink and watercolor, moonlit palette of deep blues, silver and soft violet with warm amber accents, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, atmospheric depth, soft volumetric light, detailed",
+   "seed": 6618
+  },
+  {
+   "id": "battle_v0",
+   "prompt": "a slender elf archer woman with long silver-white hair in a plain dark grey hooded cloak, seen from behind, face hidden drawing a silver longbow on a high branch, elves with long pointed ears in simple grey and green cloaks archers beside her in the trees, an orc horde with torches below in a moonlit forest, storybook illustration, ink and watercolor, moonlit palette of deep blues, silver and soft violet with warm amber accents, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, atmospheric depth, soft volumetric light, detailed",
+   "seed": 6625
+  },
+  {
+   "id": "battle_v1",
+   "prompt": "a slender elf archer woman with long silver-white hair in a plain dark grey hooded cloak, seen from behind, face hidden drawing a silver longbow on a high branch, elves with long pointed ears in simple grey and green cloaks archers beside her in the trees, an orc horde with torches below in a moonlit forest, storybook illustration, ink and watercolor, moonlit palette of deep blues, silver and soft violet with warm amber accents, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, atmospheric depth, soft volumetric light, detailed",
+   "seed": 6632
+  },
+  {
+   "id": "battle_v2",
+   "prompt": "a slender elf archer woman with long silver-white hair in a plain dark grey hooded cloak, seen from behind, face hidden drawing a silver longbow on a high branch, elves with long pointed ears in simple grey and green cloaks archers beside her in the trees, an orc horde with torches below in a moonlit forest, storybook illustration, ink and watercolor, moonlit palette of deep blues, silver and soft violet with warm amber accents, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, atmospheric depth, soft volumetric light, detailed",
+   "seed": 6639
+  }
+ ]
+}
