@@ -1,0 +1,43 @@
+{
+ "name": "miya-book-14",
+ "model": "Lykon/dreamshaper-8",
+ "license": "CreativeML OpenRAIL-M (model); outputs ours",
+ "shots": [
+  {
+   "id": "volley_v0",
+   "prompt": "hundreds of glowing silver arrows arcing across a night sky over a forest like falling stars, a huge full moon, an army of orcs below, wide view, storybook illustration, ink and watercolor, moonlit palette of deep blues, silver and soft violet with warm amber accents, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, atmospheric depth, soft volumetric light, detailed",
+   "seed": 6646,
+   "sec": 235.2
+  },
+  {
+   "id": "volley_v1",
+   "prompt": "hundreds of glowing silver arrows arcing across a night sky over a forest like falling stars, a huge full moon, an army of orcs below, wide view, storybook illustration, ink and watercolor, moonlit palette of deep blues, silver and soft violet with warm amber accents, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, atmospheric depth, soft volumetric light, detailed",
+   "seed": 6653,
+   "sec": 236.7
+  },
+  {
+   "id": "volley_v2",
+   "prompt": "hundreds of glowing silver arrows arcing across a night sky over a forest like falling stars, a huge full moon, an army of orcs below, wide view, storybook illustration, ink and watercolor, moonlit palette of deep blues, silver and soft violet with warm amber accents, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, atmospheric depth, soft volumetric light, detailed",
+   "seed": 6660,
+   "sec": 236.6
+  },
+  {
+   "id": "moon_v0",
+   "prompt": "a slender elf archer woman with long silver-white hair in a plain dark grey hooded cloak, seen from behind, face hidden standing on a cliff edge holding a silver longbow, facing a giant full moon over a vast forest, cloak blowing, hopeful, wide view, storybook illustration, ink and watercolor, moonlit palette of deep blues, silver and soft violet with warm amber accents, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, atmospheric depth, soft volumetric light, detailed",
+   "seed": 6667,
+   "sec": 236.6
+  },
+  {
+   "id": "moon_v1",
+   "prompt": "a slender elf archer woman with long silver-white hair in a plain dark grey hooded cloak, seen from behind, face hidden standing on a cliff edge holding a silver longbow, facing a giant full moon over a vast forest, cloak blowing, hopeful, wide view, storybook illustration, ink and watercolor, moonlit palette of deep blues, silver and soft violet with warm amber accents, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, atmospheric depth, soft volumetric light, detailed",
+   "seed": 6674,
+   "sec": 237.1
+  },
+  {
+   "id": "moon_v2",
+   "prompt": "a slender elf archer woman with long silver-white hair in a plain dark grey hooded cloak, seen from behind, face hidden standing on a cliff edge holding a silver longbow, facing a giant full moon over a vast forest, cloak blowing, hopeful, wide view, storybook illustration, ink and watercolor, moonlit palette of deep blues, silver and soft violet with warm amber accents, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, atmospheric depth, soft volumetric light, detailed",
+   "seed": 6681,
+   "sec": 237.0
+  }
+ ]
+}
