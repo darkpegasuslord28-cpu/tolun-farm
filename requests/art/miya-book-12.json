@@ -1,0 +1,41 @@
+{
+ "name": "miya-book-12",
+ "style": "",
+ "negative": "text, letters, words, watermark, logo, signature, photo, 3d render, cgi, blurry, lowres, deformed hands, extra limbs, extra fingers, nsfw, anime, cleavage, nude, purple armor",
+ "width": 1024,
+ "height": 704,
+ "steps": 6,
+ "cfg": 1.5,
+ "shots": [
+  {
+   "id": "orcs_v0",
+   "prompt": "a huge horde of orcs with war drums and banners gathering in a stormy rocky wasteland, lightning, a giant orc warlord with a huge axe standing on a rock far away, wide view, storybook illustration, ink and watercolor, moonlit palette of deep blues, silver and soft violet with warm amber accents, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, atmospheric depth, soft volumetric light, detailed",
+   "seed": 6562
+  },
+  {
+   "id": "orcs_v1",
+   "prompt": "a huge horde of orcs with war drums and banners gathering in a stormy rocky wasteland, lightning, a giant orc warlord with a huge axe standing on a rock far away, wide view, storybook illustration, ink and watercolor, moonlit palette of deep blues, silver and soft violet with warm amber accents, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, atmospheric depth, soft volumetric light, detailed",
+   "seed": 6569
+  },
+  {
+   "id": "orcs_v2",
+   "prompt": "a huge horde of orcs with war drums and banners gathering in a stormy rocky wasteland, lightning, a giant orc warlord with a huge axe standing on a rock far away, wide view, storybook illustration, ink and watercolor, moonlit palette of deep blues, silver and soft violet with warm amber accents, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, atmospheric depth, soft volumetric light, detailed",
+   "seed": 6576
+  },
+  {
+   "id": "horn_v0",
+   "prompt": "an elf in a grey cloak seen from behind blowing a great ancient curved horn on a high wooden platform in a giant tree, moonlit forest below, mist, storybook illustration, ink and watercolor, moonlit palette of deep blues, silver and soft violet with warm amber accents, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, atmospheric depth, soft volumetric light, detailed",
+   "seed": 6583
+  },
+  {
+   "id": "horn_v1",
+   "prompt": "an elf in a grey cloak seen from behind blowing a great ancient curved horn on a high wooden platform in a giant tree, moonlit forest below, mist, storybook illustration, ink and watercolor, moonlit palette of deep blues, silver and soft violet with warm amber accents, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, atmospheric depth, soft volumetric light, detailed",
+   "seed": 6590
+  },
+  {
+   "id": "horn_v2",
+   "prompt": "an elf in a grey cloak seen from behind blowing a great ancient curved horn on a high wooden platform in a giant tree, moonlit forest below, mist, storybook illustration, ink and watercolor, moonlit palette of deep blues, silver and soft violet with warm amber accents, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, atmospheric depth, soft volumetric light, detailed",
+   "seed": 6597
+  }
+ ]
+}
