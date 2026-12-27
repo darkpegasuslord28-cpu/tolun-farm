@@ -1,0 +1,102 @@
+{
+ "name": "dmanisi-sha",
+ "lang": "en",
+ "voices": {
+  "n": {
+   "ref": "url:https://raw.githubusercontent.com/darkpegasuslord28-cpu/tolun-farm/main/refs/docnar_en.wav"
+  }
+ },
+ "lines": [
+  {
+   "id": "813ed158bb_0",
+   "voice": "n",
+   "text": "This man lost every tooth but one.",
+   "exag": 0.8,
+   "cfg": 0.3
+  },
+  {
+   "id": "813ed158bb_1",
+   "voice": "n",
+   "text": "And kept living for years.",
+   "exag": 0.95,
+   "cfg": 0.3
+  },
+  {
+   "id": "72a2e07bf0_0",
+   "voice": "n",
+   "text": "One point eight million years ago, in what is now Georgia.",
+   "exag": 0.58,
+   "cfg": 0.45
+  },
+  {
+   "id": "8a7b6b9d59_0",
+   "voice": "n",
+   "text": "His skull was found at Dmanisi, among some of the earliest humans ever found outside Africa.",
+   "exag": 0.58,
+   "cfg": 0.45
+  },
+  {
+   "id": "d46db1016f_0",
+   "voice": "n",
+   "text": "Bone had grown over the empty sockets.",
+   "exag": 0.4,
+   "cfg": 0.3
+  },
+  {
+   "id": "d46db1016f_1",
+   "voice": "n",
+   "text": "So he survived a long time without teeth.",
+   "exag": 0.4,
+   "cfg": 0.3
+  },
+  {
+   "id": "d518673b8e_0",
+   "voice": "n",
+   "text": "No cooking pots.",
+   "exag": 0.55,
+   "cfg": 0.3
+  },
+  {
+   "id": "d518673b8e_1",
+   "voice": "n",
+   "text": "No soft food.",
+   "exag": 0.55,
+   "cfg": 0.3
+  },
+  {
+   "id": "d518673b8e_2",
+   "voice": "n",
+   "text": "Just raw meat, roots and hard plants.",
+   "exag": 0.4,
+   "cfg": 0.3
+  },
+  {
+   "id": "22738bae7e_0",
+   "voice": "n",
+   "text": "Some scientists think the others cared for him.",
+   "exag": 0.4,
+   "cfg": 0.3
+  },
+  {
+   "id": "22738bae7e_1",
+   "voice": "n",
+   "text": "Sharing food, maybe pounding it soft with stones.",
+   "exag": 0.4,
+   "cfg": 0.3
+  },
+  {
+   "id": "bcbde1fe69_0",
+   "voice": "n",
+   "text": "And all of this, in a valley full of saber-toothed cats.",
+   "exag": 0.7,
+   "cfg": 0.35
+  },
+  {
+   "id": "285afd42c3_0",
+   "voice": "n",
+   "text": "How these small humans survived there is one of the most incredible stories in our past.",
+   "exag": 0.58,
+   "cfg": 0.45
+  }
+ ]
+}
