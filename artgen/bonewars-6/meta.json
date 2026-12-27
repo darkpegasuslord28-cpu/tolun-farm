@@ -1,0 +1,31 @@
+{
+ "name": "bonewars-6",
+ "model": "SG161222/RealVisXL_V4.0",
+ "license": "CreativeML OpenRAIL-M (model); outputs ours",
+ "shots": [
+  {
+   "id": "trike",
+   "prompt": "a Triceratops standing in a ferns landscape at golden hour, three horns, large frill, realistic, photorealistic, cinematic, golden hour light, soft haze, highly detailed, 35mm film, documentary still",
+   "seed": 5020,
+   "sec": 167.1
+  },
+  {
+   "id": "sauropods",
+   "prompt": "a herd of long-necked Diplodocus walking across a Jurassic river plain at sunset, realistic, epic scale, haze, photorealistic, cinematic, golden hour light, soft haze, highly detailed, 35mm film, documentary still",
+   "seed": 5021,
+   "sec": 162.2
+  },
+  {
+   "id": "drawer",
+   "prompt": "an old wooden desk drawer filled with letters, newspaper clippings and notes, 19th century study, lamp light, photorealistic, cinematic, golden hour light, soft haze, highly detailed, 35mm film, documentary still",
+   "seed": 5022,
+   "sec": 163.4
+  },
+  {
+   "id": "newspaper_readers",
+   "prompt": "people in 1890 New York reading newspapers on a street corner, seen from behind, morning light, photorealistic, cinematic, golden hour light, soft haze, highly detailed, 35mm film, documentary still",
+   "seed": 5023,
+   "sec": 165.2
+  }
+ ]
+}
