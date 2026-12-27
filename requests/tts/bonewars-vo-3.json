@@ -1,0 +1,186 @@
+{
+ "name": "bonewars-vo",
+ "lang": "en",
+ "voices": {
+  "n": {
+   "ref": "url:https://raw.githubusercontent.com/darkpegasuslord28-cpu/tolun-farm/main/refs/docnar_en.wav"
+  }
+ },
+ "lines": [
+  {
+   "id": "8b2e748c6d_1",
+   "voice": "n",
+   "text": "Dinosaur bones, millions of years old.",
+   "exag": 0.5,
+   "cfg": 0.3
+  },
+  {
+   "id": "ac5e26b572_0",
+   "voice": "n",
+   "text": "Cope was born in Philadelphia, in 1840, to a wealthy Quaker family.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "ef07e88711_0",
+   "voice": "n",
+   "text": "Marsh was nine years older, quieter, and slower.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "127077ba57_2",
+   "voice": "n",
+   "text": "Marsh walked over, picked them up, and saw tiny ancient horses.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "72ef6e0f74_0",
+   "voice": "n",
+   "text": "They even named new species after each other.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "c5111e7941_0",
+   "voice": "n",
+   "text": "There was just one problem.",
+   "exag": 0.85,
+   "cfg": 0.35
+  },
+  {
+   "id": "ec85f8a307_1",
+   "voice": "n",
+   "text": "He tried to buy up every copy of the journal that had printed his mistake.",
+   "exag": 0.7,
+   "cfg": 0.35
+  },
+  {
+   "id": "dff8b8a519_1",
+   "voice": "n",
+   "text": "Even the names became weapons.",
+   "exag": 0.85,
+   "cfg": 0.35
+  },
+  {
+   "id": "2db744c8c1_0",
+   "voice": "n",
+   "text": "And in those badlands, under the dust, lay a graveyard of giants.",
+   "exag": 0.58,
+   "cfg": 0.45
+  },
+  {
+   "id": "e33bdd434c_0",
+   "voice": "n",
+   "text": "In the chalk of Kansas, Marsh found something even stranger.",
+   "exag": 0.58,
+   "cfg": 0.45
+  },
+  {
+   "id": "591e3dbdfe_0",
+   "voice": "n",
+   "text": "Cope even bought his own scientific journal, so he could publish faster than anyone could check his work.",
+   "exag": 0.7,
+   "cfg": 0.35
+  },
+  {
+   "id": "d02c4ca164_1",
+   "voice": "n",
+   "text": "The year everything exploded.",
+   "exag": 0.6,
+   "cfg": 0.5
+  },
+  {
+   "id": "5f253c3809_0",
+   "voice": "n",
+   "text": "Marsh paid Lakes one hundred dollars and told him to keep quiet.",
+   "exag": 0.7,
+   "cfg": 0.35
+  },
+  {
+   "id": "d7c4652025_2",
+   "voice": "n",
+   "text": "It would become one of the richest dinosaur sites on Earth.",
+   "exag": 0.58,
+   "cfg": 0.45
+  },
+  {
+   "id": "d53222b568_1",
+   "voice": "n",
+   "text": "Within months, a local newspaper was hinting at a fortune in giant bones near the railroad.",
+   "exag": 0.7,
+   "cfg": 0.35
+  },
+  {
+   "id": "e6045d8a9c_0",
+   "voice": "n",
+   "text": "And when a quarry was finished, some crews smashed the remaining bones, so the other side couldn't have them.",
+   "exag": 0.5,
+   "cfg": 0.3
+  },
+  {
+   "id": "09e5c9beac_0",
+   "voice": "n",
+   "text": "Up to nine meters long.",
+   "exag": 0.73,
+   "cfg": 0.45
+  },
+  {
+   "id": "bec1e0d520_0",
+   "voice": "n",
+   "text": "And the long necked giants.",
+   "exag": 0.73,
+   "cfg": 0.45
+  },
+  {
+   "id": "13618dcc55_0",
+   "voice": "n",
+   "text": "In their rush, they made mistakes.",
+   "exag": 0.7,
+   "cfg": 0.35
+  },
+  {
+   "id": "c4ae8bd671_2",
+   "voice": "n",
+   "text": "That it was just another name for Apatosaurus.",
+   "exag": 0.58,
+   "cfg": 0.45
+  },
+  {
+   "id": "222593f9d3_1",
+   "voice": "n",
+   "text": "He kept it all in a drawer.",
+   "exag": 0.7,
+   "cfg": 0.35
+  },
+  {
+   "id": "acfaf939c5_0",
+   "voice": "n",
+   "text": "The whole country was watching.",
+   "exag": 0.85,
+   "cfg": 0.35
+  },
+  {
+   "id": "509ce1319e_1",
+   "voice": "n",
+   "text": "The man who once had a fortune behind him had to ask Yale for a salary.",
+   "exag": 0.4,
+   "cfg": 0.3
+  },
+  {
+   "id": "f3b494ede1_0",
+   "voice": "n",
+   "text": "Today, the bones they fought over stand in museums around the world.",
+   "exag": 0.58,
+   "cfg": 0.45
+  },
+  {
+   "id": "2ef4dc9430_1",
+   "voice": "n",
+   "text": "Who could have shared everything.",
+   "exag": 0.6,
+   "cfg": 0.5
+  }
+ ]
+}
