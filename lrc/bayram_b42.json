@@ -1,0 +1,125 @@
+{
+ "words": [
+  [
+   "baş",
+   16.14,
+   17.54
+  ],
+  [
+   "ucumda",
+   17.54,
+   18.72
+  ],
+  [
+   "yeni",
+   18.72,
+   19.34
+  ],
+  [
+   "ayakkabı",
+   19.34,
+   22.6
+  ],
+  [
+   "kolonya",
+   22.64,
+   23.96
+  ],
+  [
+   "kokar",
+   23.96,
+   25.44
+  ],
+  [
+   "kapılar",
+   25.44,
+   28.3
+  ],
+  [
+   "şeker",
+   31.3,
+   32.7
+  ],
+  [
+   "tabağı",
+   32.7,
+   34.1
+  ],
+  [
+   "dolu",
+   34.1,
+   34.92
+  ],
+  [
+   "öperim",
+   34.92,
+   38.54
+  ],
+  [
+   "nenemin",
+   38.54,
+   39.44
+  ],
+  [
+   "elini",
+   39.44,
+   41.18
+  ],
+  [
+   "alnıma",
+   41.5,
+   42.3
+  ],
+  [
+   "koyarım",
+   42.3,
+   43.4
+  ],
+  [
+   "bir",
+   43.4,
+   44.28
+  ],
+  [
+   "bayram",
+   44.28,
+   45.16
+  ],
+  [
+   "korsam",
+   45.16,
+   46.52
+  ],
+  [
+   "yine",
+   46.52,
+   46.98
+  ]
+ ],
+ "lines": [
+  {
+   "line": "Baş ucumda yeni ayakkabı, kalbim pır pır",
+   "start": 16.14,
+   "end": 28.3,
+   "score": 0.78
+  },
+  {
+   "line": "kolonya kokar kapılar, şeker tabağı dolu",
+   "start": 31.3,
+   "end": 41.18,
+   "score": 0.44
+  },
+  {
+   "line": "Öperim nenemin elini, alnıma koyarım",
+   "start": 41.5,
+   "end": 46.52,
+   "score": 0.42
+  },
+  {
+   "line": "bir bayram sabahı daha, çocuk olsam yine",
+   "start": null,
+   "end": null,
+   "score": 0.19
+  }
+ ]
+}
