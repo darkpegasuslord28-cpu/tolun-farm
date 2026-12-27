@@ -1,0 +1,52 @@
+{
+ "name": "depths-2",
+ "model": "SG161222/RealVisXL_V4.0",
+ "style": "",
+ "negative": "text, letters, watermark, logo, cartoon, anime, illustration, painting, diver, scuba diver, human, deformed, blurry, lowres, nsfw",
+ "width": 1024,
+ "height": 576,
+ "steps": 6,
+ "cfg": 1.5,
+ "shots": [
+  {
+   "id": "light_fading",
+   "prompt": "blue ocean water getting darker with depth, last rays of sunlight fading, vast and empty, photorealistic underwater photography, cinematic, highly detailed, national geographic, deep sea documentary still",
+   "seed": 8101
+  },
+  {
+   "id": "dolphins_tuna",
+   "prompt": "a pod of dolphins and a school of tuna in open blue sunlit ocean, photorealistic underwater photography, cinematic, highly detailed, national geographic, deep sea documentary still",
+   "seed": 8105
+  },
+  {
+   "id": "swordfish_squid",
+   "prompt": "a swordfish chasing squid in dim deep blue water, photorealistic underwater photography, cinematic, highly detailed, national geographic, deep sea documentary still",
+   "seed": 8109
+  },
+  {
+   "id": "bioluminescence",
+   "prompt": "glowing blue bioluminescent jellyfish and creatures in the pitch black deep sea, photorealistic underwater photography, cinematic, highly detailed, national geographic, deep sea documentary still",
+   "seed": 8113
+  },
+  {
+   "id": "beaked_whale",
+   "prompt": "a Cuvier's beaked whale swimming in deep blue water, side view, photorealistic underwater photography, cinematic, highly detailed, national geographic, deep sea documentary still",
+   "seed": 8117
+  },
+  {
+   "id": "swimming_cucumber",
+   "prompt": "a translucent swimming sea cucumber drifting above the deep sea floor, ghostly, submersible light, photorealistic underwater photography, cinematic, highly detailed, national geographic, deep sea documentary still",
+   "seed": 8121
+  },
+  {
+   "id": "amphipods",
+   "prompt": "a swarm of pale amphipods scavenging on bait on the deep trench floor, lander camera light, photorealistic underwater photography, cinematic, highly detailed, national geographic, deep sea documentary still",
+   "seed": 8125
+  },
+  {
+   "id": "trieste",
+   "prompt": "the 1960 bathyscaphe Trieste deep diving vessel descending in dark water, its lights on, historical, photorealistic underwater photography, cinematic, highly detailed, national geographic, deep sea documentary still",
+   "seed": 8129
+  }
+ ]
+}
