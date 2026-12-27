@@ -1,0 +1,32 @@
+{
+ "name": "bwshort-a2",
+ "lang": "en",
+ "voices": {
+  "n": {
+   "ref": "url:https://raw.githubusercontent.com/darkpegasuslord28-cpu/tolun-farm/main/refs/docnar_en.wav"
+  }
+ },
+ "lines": [
+  {
+   "id": "658eba7a29_0",
+   "voice": "n",
+   "text": "This man put the head on the tail.",
+   "exag": 0.8,
+   "cfg": 0.3
+  },
+  {
+   "id": "036e3f91cb_0",
+   "voice": "n",
+   "text": "In 1868, Edward Cope found a giant sea reptile in Kansas.",
+   "exag": 0.58,
+   "cfg": 0.45
+  },
+  {
+   "id": "036e3f91cb_1",
+   "voice": "n",
+   "text": "A monster more than ten metres long.",
+   "exag": 0.58,
+   "cfg": 0.45
+  }
+ ]
+}
