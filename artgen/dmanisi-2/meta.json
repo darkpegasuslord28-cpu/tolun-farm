@@ -1,0 +1,49 @@
+{
+ "name": "dmanisi-2",
+ "model": "SG161222/RealVisXL_V4.0",
+ "license": "CreativeML OpenRAIL-M (model); outputs ours",
+ "shots": [
+  {
+   "id": "hill_night",
+   "prompt": "a small group of early prehistoric humans (Homo erectus) with heavy brows, short dark body hair, wearing simple animal hide wraps huddled together on a rocky hilltop above a lake at night, seen from a distance, moonlight, photorealistic, cinematic, golden hour, soft haze, highly detailed, 35mm film, documentary still, national geographic",
+   "seed": 7101,
+   "sec": 419.3
+  },
+  {
+   "id": "band_walk_back",
+   "prompt": "a small group of early prehistoric humans (Homo erectus) with heavy brows, short dark body hair, wearing simple animal hide wraps walking up a grassy slope, seen from behind, mountains ahead, photorealistic, cinematic, golden hour, soft haze, highly detailed, 35mm film, documentary still, national geographic",
+   "seed": 7107,
+   "sec": 404.1
+  },
+  {
+   "id": "band_lake",
+   "prompt": "a small group of early prehistoric humans (Homo erectus) with heavy brows, short dark body hair, wearing simple animal hide wraps at the edge of a lake drinking water, seen from a distance, reeds, golden light, photorealistic, cinematic, golden hour, soft haze, highly detailed, 35mm film, documentary still, national geographic",
+   "seed": 7113,
+   "sec": 413.4
+  },
+  {
+   "id": "megantereon",
+   "prompt": "a Megantereon saber-toothed cat crouching in tall grass, long blade-like upper canines, realistic paleoart, photorealistic, cinematic, golden hour, soft haze, highly detailed, 35mm film, documentary still, national geographic",
+   "seed": 7119,
+   "sec": 414.6
+  },
+  {
+   "id": "carcass",
+   "prompt": "a half-eaten deer carcass in the grass, birds above, prehistoric valley, realistic, not gory, photorealistic, cinematic, golden hour, soft haze, highly detailed, 35mm film, documentary still, national geographic",
+   "seed": 7125,
+   "sec": 415.2
+  },
+  {
+   "id": "old_skull",
+   "prompt": "an ancient toothless hominin fossil skull with healed jaw on a dark museum table, dramatic light, photorealistic, cinematic, golden hour, soft haze, highly detailed, 35mm film, documentary still, national geographic",
+   "seed": 7131,
+   "sec": 415.7
+  },
+  {
+   "id": "snow_cat",
+   "prompt": "a saber-toothed cat walking through snow at the edge of a forest, breath visible, cold blue light, photorealistic, cinematic, golden hour, soft haze, highly detailed, 35mm film, documentary still, national geographic",
+   "seed": 7137,
+   "sec": 416.1
+  }
+ ]
+}
