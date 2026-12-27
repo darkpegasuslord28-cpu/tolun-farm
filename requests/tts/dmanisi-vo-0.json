@@ -1,0 +1,165 @@
+{
+ "name": "dmanisi-vo",
+ "lang": "en",
+ "voices": {
+  "n": {
+   "ref": "url:https://raw.githubusercontent.com/darkpegasuslord28-cpu/tolun-farm/main/refs/docnar_en.wav"
+  }
+ },
+ "lines": [
+  {
+   "id": "26deb91375_0",
+   "voice": "n",
+   "text": "It is night, one point eight million years ago.",
+   "exag": 0.5,
+   "cfg": 0.3
+  },
+  {
+   "id": "d4374b5e59_1",
+   "voice": "n",
+   "text": "Farther than any humans had ever gone before.",
+   "exag": 0.5,
+   "cfg": 0.3
+  },
+  {
+   "id": "e59b7b9595_0",
+   "voice": "n",
+   "text": "Not in one great journey.",
+   "exag": 0.6,
+   "cfg": 0.5
+  },
+  {
+   "id": "6353a152c3_0",
+   "voice": "n",
+   "text": "Their fossils and tools are between about one point seven seven and one point eight five million years old.",
+   "exag": 0.58,
+   "cfg": 0.45
+  },
+  {
+   "id": "06d80e1929_0",
+   "voice": "n",
+   "text": "Scientists still argue about what to call them.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "0747f1e454_0",
+   "voice": "n",
+   "text": "It was wetter and greener.",
+   "exag": 0.73,
+   "cfg": 0.45
+  },
+  {
+   "id": "ef961b70a8_1",
+   "voice": "n",
+   "text": "Rhinoceroses, with two horns, waded in the shallows.",
+   "exag": 0.58,
+   "cfg": 0.45
+  },
+  {
+   "id": "be74a24688_1",
+   "voice": "n",
+   "text": "No bows.",
+   "exag": 0.6,
+   "cfg": 0.5
+  },
+  {
+   "id": "f4d51cc529_0",
+   "voice": "n",
+   "text": "At Dmanisi alone, more than ten thousand stone tools have been found.",
+   "exag": 0.58,
+   "cfg": 0.45
+  },
+  {
+   "id": "df9684dab5_0",
+   "voice": "n",
+   "text": "Some scientists have a theory.",
+   "exag": 0.85,
+   "cfg": 0.35
+  },
+  {
+   "id": "89c8f1c36b_1",
+   "voice": "n",
+   "text": "Another saber-tooth, taller and longer-legged, a hunter of open ground.",
+   "exag": 0.7,
+   "cfg": 0.35
+  },
+  {
+   "id": "6c8c2b0938_0",
+   "voice": "n",
+   "text": "You would not go alone.",
+   "exag": 0.85,
+   "cfg": 0.35
+  },
+  {
+   "id": "25cf893a9c_1",
+   "voice": "n",
+   "text": "Carcasses.",
+   "exag": 0.85,
+   "cfg": 0.35
+  },
+  {
+   "id": "730d6efaab_0",
+   "voice": "n",
+   "text": "It would explain the piles of stones.",
+   "exag": 0.58,
+   "cfg": 0.45
+  },
+  {
+   "id": "25d035d182_0",
+   "voice": "n",
+   "text": "Among the fossils at Dmanisi is one that tells a different kind of story.",
+   "exag": 0.4,
+   "cfg": 0.3
+  },
+  {
+   "id": "78b928a3b4_0",
+   "voice": "n",
+   "text": "Think about that.",
+   "exag": 0.55,
+   "cfg": 0.3
+  },
+  {
+   "id": "c8196e3e97_1",
+   "voice": "n",
+   "text": "Sharing food, perhaps pounding it soft with stones.",
+   "exag": 0.4,
+   "cfg": 0.3
+  },
+  {
+   "id": "48ea7b1e81_0",
+   "voice": "n",
+   "text": "The winters at Dmanisi were cold.",
+   "exag": 0.7,
+   "cfg": 0.35
+  },
+  {
+   "id": "b82cee5505_0",
+   "voice": "n",
+   "text": "Nights were long.",
+   "exag": 0.5,
+   "cfg": 0.3
+  },
+  {
+   "id": "4252d05c5a_0",
+   "voice": "n",
+   "text": "And yet, they did not disappear.",
+   "exag": 0.58,
+   "cfg": 0.45
+  },
+  {
+   "id": "0a149209c3_0",
+   "voice": "n",
+   "text": "Small humans, with small brains, had walked out of Africa, crossed mountains, and survived among saber-toothed cats.",
+   "exag": 0.58,
+   "cfg": 0.45
+  },
+  {
+   "id": "8e9891cea5_2",
+   "voice": "n",
+   "text": "And perhaps, they took care of their old.",
+   "exag": 0.45,
+   "cfg": 0.5
+  }
+ ]
+}
