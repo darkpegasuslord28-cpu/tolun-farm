@@ -1,0 +1,31 @@
+{
+ "name": "bonewars-5",
+ "model": "SG161222/RealVisXL_V4.0",
+ "license": "CreativeML OpenRAIL-M (model); outputs ours",
+ "shots": [
+  {
+   "id": "spy_ridge",
+   "prompt": "a lone horse rider on a ridge watching a fossil quarry from a distance at dusk, 19th century, silhouette, photorealistic, cinematic, golden hour light, soft haze, highly detailed, 35mm film, documentary still",
+   "seed": 5016,
+   "sec": 330.6
+  },
+  {
+   "id": "digger_rest",
+   "prompt": "a tired 19th century fossil digger sitting on a crate at a quarry, face in shadow, pickaxe, golden hour, photorealistic, cinematic, golden hour light, soft haze, highly detailed, 35mm film, documentary still",
+   "seed": 5017,
+   "sec": 320.4
+  },
+  {
+   "id": "stego",
+   "prompt": "a Stegosaurus walking through a Jurassic forest clearing at golden hour, tall back plates, tail spikes, realistic, misty, photorealistic, cinematic, golden hour light, soft haze, highly detailed, 35mm film, documentary still",
+   "seed": 5018,
+   "sec": 321.8
+  },
+  {
+   "id": "allo",
+   "prompt": "an Allosaurus hunting in a Jurassic floodplain at sunrise, realistic, dust, dramatic low angle, photorealistic, cinematic, golden hour light, soft haze, highly detailed, 35mm film, documentary still",
+   "seed": 5019,
+   "sec": 320.0
+  }
+ ]
+}
