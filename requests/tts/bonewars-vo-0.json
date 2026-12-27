@@ -1,0 +1,186 @@
+{
+ "name": "bonewars-vo",
+ "lang": "en",
+ "voices": {
+  "n": {
+   "ref": "url:https://raw.githubusercontent.com/darkpegasuslord28-cpu/tolun-farm/main/refs/docnar_en.wav"
+  }
+ },
+ "lines": [
+  {
+   "id": "458739473a_0",
+   "voice": "n",
+   "text": "Wyoming, 1879.",
+   "exag": 0.5,
+   "cfg": 0.3
+  },
+  {
+   "id": "c9830d0859_1",
+   "voice": "n",
+   "text": "Because if they can't keep them, they will make sure their rival never gets them either.",
+   "exag": 0.5,
+   "cfg": 0.3
+  },
+  {
+   "id": "192782ee27_0",
+   "voice": "n",
+   "text": "Philadelphia was the perfect place for a boy like him.",
+   "exag": 0.58,
+   "cfg": 0.45
+  },
+  {
+   "id": "eced2e5086_0",
+   "voice": "n",
+   "text": "Peabody's money built a museum at Yale, and made Marsh America's first professor of paleontology.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "b347917b29_0",
+   "voice": "n",
+   "text": "In 1864, the two men met in Berlin.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "af31be009f_0",
+   "voice": "n",
+   "text": "In 1868, Cope proudly showed the world a giant sea reptile from Kansas.",
+   "exag": 0.58,
+   "cfg": 0.45
+  },
+  {
+   "id": "f1f3a7c353_0",
+   "voice": "n",
+   "text": "Marsh noticed.",
+   "exag": 0.85,
+   "cfg": 0.35
+  },
+  {
+   "id": "9aa1c9e2e1_1",
+   "voice": "n",
+   "text": "He called it Laelaps.",
+   "exag": 0.85,
+   "cfg": 0.35
+  },
+  {
+   "id": "8d7477f3b5_0",
+   "voice": "n",
+   "text": "The real battlefield, though, was out west.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "580f3d53f2_2",
+   "voice": "n",
+   "text": "Both men raced to name every new creature first.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "8b92e2ab11_1",
+   "voice": "n",
+   "text": "Marsh's fossils, he said, were the best support his theory of evolution had received in twenty years.",
+   "exag": 0.58,
+   "cfg": 0.45
+  },
+  {
+   "id": "4c9c3b05b5_0",
+   "voice": "n",
+   "text": "By 1873, the friendship was gone.",
+   "exag": 0.7,
+   "cfg": 0.35
+  },
+  {
+   "id": "9489bf0c00_0",
+   "voice": "n",
+   "text": "He wrote to Marsh.",
+   "exag": 0.85,
+   "cfg": 0.35
+  },
+  {
+   "id": "b7b55d1a2a_1",
+   "voice": "n",
+   "text": "They had found a hill in Wyoming covered in bones.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "c420eefc24_0",
+   "voice": "n",
+   "text": "Marsh hired them immediately, and told them one thing above all.",
+   "exag": 0.7,
+   "cfg": 0.35
+  },
+  {
+   "id": "52976f60d7_1",
+   "voice": "n",
+   "text": "Strangers appeared at the quarries, pretending to be someone else, asking too many questions.",
+   "exag": 0.7,
+   "cfg": 0.35
+  },
+  {
+   "id": "b778804b57_0",
+   "voice": "n",
+   "text": "And yet, out of all that hatred, came something extraordinary.",
+   "exag": 0.58,
+   "cfg": 0.45
+  },
+  {
+   "id": "457c44963f_1",
+   "voice": "n",
+   "text": "The top hunter of its world, long before Tyrannosaurus was born.",
+   "exag": 0.7,
+   "cfg": 0.35
+  },
+  {
+   "id": "bec1e0d520_3",
+   "voice": "n",
+   "text": "Animals longer than two buses, whose footsteps shook the ground.",
+   "exag": 0.58,
+   "cfg": 0.45
+  },
+  {
+   "id": "cfe734d788_1",
+   "voice": "n",
+   "text": "Together, they described more than one hundred and thirty.",
+   "exag": 0.58,
+   "cfg": 0.45
+  },
+  {
+   "id": "59062a1e8c_0",
+   "voice": "n",
+   "text": "But the war wasn't over.",
+   "exag": 0.85,
+   "cfg": 0.35
+  },
+  {
+   "id": "5b3de4999a_2",
+   "voice": "n",
+   "text": "Cope saw it as one more thing stolen from him.",
+   "exag": 0.7,
+   "cfg": 0.35
+  },
+  {
+   "id": "76043579f9_0",
+   "voice": "n",
+   "text": "Cope had spent his fortune on fossils and bad investments.",
+   "exag": 0.4,
+   "cfg": 0.3
+  },
+  {
+   "id": "6121cb9144_2",
+   "voice": "n",
+   "text": "He donated his own skull to science, so his brain could be measured against Marsh's.",
+   "exag": 0.4,
+   "cfg": 0.3
+  },
+  {
+   "id": "d22ad9d405_0",
+   "voice": "n",
+   "text": "Marsh's fossils filled Yale's Peabody Museum.",
+   "exag": 0.58,
+   "cfg": 0.45
+  }
+ ]
+}
