@@ -1,0 +1,165 @@
+{
+ "name": "dmanisi-vo",
+ "lang": "en",
+ "voices": {
+  "n": {
+   "ref": "url:https://raw.githubusercontent.com/darkpegasuslord28-cpu/tolun-farm/main/refs/docnar_en.wav"
+  }
+ },
+ "lines": [
+  {
+   "id": "26deb91375_1",
+   "voice": "n",
+   "text": "Somewhere in the dark grass, something is watching.",
+   "exag": 0.5,
+   "cfg": 0.3
+  },
+  {
+   "id": "a9f98328bf_0",
+   "voice": "n",
+   "text": "This is the story of the first humans we know of who lived outside Africa.",
+   "exag": 0.58,
+   "cfg": 0.45
+  },
+  {
+   "id": "e59b7b9595_1",
+   "voice": "n",
+   "text": "Step by step, generation after generation, following animals, rivers and lakes.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "d113b1f38b_0",
+   "voice": "n",
+   "text": "And they were not quite like us.",
+   "exag": 0.8,
+   "cfg": 0.3
+  },
+  {
+   "id": "06d80e1929_1",
+   "voice": "n",
+   "text": "Homo erectus, Homo georgicus, or something in between.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "0747f1e454_1",
+   "voice": "n",
+   "text": "Woodland and open grassland surrounded a lake, a little like the Mediterranean.",
+   "exag": 0.58,
+   "cfg": 0.45
+  },
+  {
+   "id": "4ebf517ee0_0",
+   "voice": "n",
+   "text": "And striding across the grass was a bird taller than any human.",
+   "exag": 0.58,
+   "cfg": 0.45
+  },
+  {
+   "id": "be74a24688_2",
+   "voice": "n",
+   "text": "No metal.",
+   "exag": 0.6,
+   "cfg": 0.5
+  },
+  {
+   "id": "3aaa1747f1_0",
+   "voice": "n",
+   "text": "But there is something stranger.",
+   "exag": 0.85,
+   "cfg": 0.35
+  },
+  {
+   "id": "df9684dab5_1",
+   "voice": "n",
+   "text": "And it has to do with the most dangerous animals in the valley.",
+   "exag": 0.7,
+   "cfg": 0.35
+  },
+  {
+   "id": "bf32db0703_0",
+   "voice": "n",
+   "text": "A big jaguar-like cat called Panthera gombaszoegensis.",
+   "exag": 0.7,
+   "cfg": 0.35
+  },
+  {
+   "id": "6c8c2b0938_1",
+   "voice": "n",
+   "text": "You would go together.",
+   "exag": 0.85,
+   "cfg": 0.35
+  },
+  {
+   "id": "25cf893a9c_2",
+   "voice": "n",
+   "text": "Half-eaten deer, still full of meat and marrow.",
+   "exag": 0.7,
+   "cfg": 0.35
+  },
+  {
+   "id": "730d6efaab_1",
+   "voice": "n",
+   "text": "Ammunition, waiting on the hill.",
+   "exag": 0.73,
+   "cfg": 0.45
+  },
+  {
+   "id": "75b5b76355_0",
+   "voice": "n",
+   "text": "Scientists call it Skull Four.",
+   "exag": 0.55,
+   "cfg": 0.3
+  },
+  {
+   "id": "78b928a3b4_1",
+   "voice": "n",
+   "text": "In a world of raw meat, roots and hard plants.",
+   "exag": 0.4,
+   "cfg": 0.3
+  },
+  {
+   "id": "b783f1c91b_0",
+   "voice": "n",
+   "text": "Others say the old one may have done it alone, pounding soft tissue with tools.",
+   "exag": 0.4,
+   "cfg": 0.3
+  },
+  {
+   "id": "48ea7b1e81_1",
+   "voice": "n",
+   "text": "For humans who had come from Africa, this was something new.",
+   "exag": 0.7,
+   "cfg": 0.35
+  },
+  {
+   "id": "b82cee5505_1",
+   "voice": "n",
+   "text": "The group pressed close together for warmth, among the rocks.",
+   "exag": 0.5,
+   "cfg": 0.3
+  },
+  {
+   "id": "21a205ea39_0",
+   "voice": "n",
+   "text": "Their bones lay buried for one point eight million years, beneath a hill in the Caucasus.",
+   "exag": 0.58,
+   "cfg": 0.45
+  },
+  {
+   "id": "0ca42da6c0_0",
+   "voice": "n",
+   "text": "They were not the strongest animals in the valley.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "7a1d60245d_0",
+   "voice": "n",
+   "text": "One point eight million years later, their great journey is still going on.",
+   "exag": 0.58,
+   "cfg": 0.45
+  }
+ ]
+}
