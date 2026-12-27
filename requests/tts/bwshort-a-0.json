@@ -1,0 +1,130 @@
+{
+ "name": "bwshort-a",
+ "lang": "en",
+ "voices": {
+  "n": {
+   "ref": "url:https://raw.githubusercontent.com/darkpegasuslord28-cpu/tolun-farm/main/refs/docnar_en.wav"
+  }
+ },
+ "lines": [
+  {
+   "id": "056b18f794_0",
+   "voice": "n",
+   "text": "In 1868, this man made one of the most embarrassing mistakes in science.",
+   "exag": 0.7,
+   "cfg": 0.35
+  },
+  {
+   "id": "5ddb13c711_0",
+   "voice": "n",
+   "text": "Edward Cope had found a giant sea reptile in Kansas.",
+   "exag": 0.58,
+   "cfg": 0.45
+  },
+  {
+   "id": "5ddb13c711_1",
+   "voice": "n",
+   "text": "A monster more than ten metres long.",
+   "exag": 0.58,
+   "cfg": 0.45
+  },
+  {
+   "id": "c99fb2765e_0",
+   "voice": "n",
+   "text": "He named it Elasmosaurus, drew the skeleton, and proudly published it.",
+   "exag": 0.58,
+   "cfg": 0.45
+  },
+  {
+   "id": "83d0ffe087_0",
+   "voice": "n",
+   "text": "There was one problem.",
+   "exag": 0.85,
+   "cfg": 0.35
+  },
+  {
+   "id": "83d0ffe087_1",
+   "voice": "n",
+   "text": "The short neck...",
+   "exag": 0.85,
+   "cfg": 0.35
+  },
+  {
+   "id": "83d0ffe087_2",
+   "voice": "n",
+   "text": "was actually the tail.",
+   "exag": 0.85,
+   "cfg": 0.35
+  },
+  {
+   "id": "c05e892fb9_0",
+   "voice": "n",
+   "text": "Cope had put the head on the wrong end.",
+   "exag": 0.7,
+   "cfg": 0.35
+  },
+  {
+   "id": "1395d1c715_0",
+   "voice": "n",
+   "text": "And the man who made sure everyone heard about it was his friend.",
+   "exag": 0.7,
+   "cfg": 0.35
+  },
+  {
+   "id": "1395d1c715_1",
+   "voice": "n",
+   "text": "Othniel Marsh.",
+   "exag": 0.85,
+   "cfg": 0.35
+  },
+  {
+   "id": "4436aaaefe_0",
+   "voice": "n",
+   "text": "Cope tried to buy up every copy of the journal to hide it.",
+   "exag": 0.7,
+   "cfg": 0.35
+  },
+  {
+   "id": "c34aab96cf_0",
+   "voice": "n",
+   "text": "It didn't work.",
+   "exag": 0.5,
+   "cfg": 0.3
+  },
+  {
+   "id": "c34aab96cf_1",
+   "voice": "n",
+   "text": "And that mistake turned two friends into enemies, in a war that would last thirty years.",
+   "exag": 0.5,
+   "cfg": 0.3
+  },
+  {
+   "id": "dc43cea512_0",
+   "voice": "n",
+   "text": "Spies.",
+   "exag": 0.5,
+   "cfg": 0.3
+  },
+  {
+   "id": "dc43cea512_1",
+   "voice": "n",
+   "text": "Stolen fossils.",
+   "exag": 0.5,
+   "cfg": 0.3
+  },
+  {
+   "id": "dc43cea512_2",
+   "voice": "n",
+   "text": "Dinosaurs smashed in the dark.",
+   "exag": 0.5,
+   "cfg": 0.3
+  },
+  {
+   "id": "dc43cea512_3",
+   "voice": "n",
+   "text": "The Bone Wars.",
+   "exag": 0.5,
+   "cfg": 0.3
+  }
+ ]
+}
