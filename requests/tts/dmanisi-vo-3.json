@@ -1,0 +1,158 @@
+{
+ "name": "dmanisi-vo",
+ "lang": "en",
+ "voices": {
+  "n": {
+   "ref": "url:https://raw.githubusercontent.com/darkpegasuslord28-cpu/tolun-farm/main/refs/docnar_en.wav"
+  }
+ },
+ "lines": [
+  {
+   "id": "30a4c2f3fe_1",
+   "voice": "n",
+   "text": "They cannot see it.",
+   "exag": 0.5,
+   "cfg": 0.3
+  },
+  {
+   "id": "07d119d39d_0",
+   "voice": "n",
+   "text": "For millions of years, the story of humans was an African story.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "c29568b74f_1",
+   "voice": "n",
+   "text": "In the mountains of the Caucasus, in what is now the country of Georgia.",
+   "exag": 0.58,
+   "cfg": 0.45
+  },
+  {
+   "id": "f7e1b7fbf8_1",
+   "voice": "n",
+   "text": "Between about one hundred forty-five and one hundred sixty-six centimetres tall, and only forty to fifty kilograms.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "1cb0743d3f_1",
+   "voice": "n",
+   "text": "They had survived the journey.",
+   "exag": 0.73,
+   "cfg": 0.45
+  },
+  {
+   "id": "c9aedba4f1_1",
+   "voice": "n",
+   "text": "They were everywhere.",
+   "exag": 0.73,
+   "cfg": 0.45
+  },
+  {
+   "id": "610adc0965_0",
+   "voice": "n",
+   "text": "For a small group of humans, this valley was full of food.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "34ab55e493_1",
+   "voice": "n",
+   "text": "Simple, sharp flakes, struck from river cobbles.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "3aaa1747f1_2",
+   "voice": "n",
+   "text": "Not tools.",
+   "exag": 0.85,
+   "cfg": 0.35
+  },
+  {
+   "id": "5977bc01d9_0",
+   "voice": "n",
+   "text": "Megantereon.",
+   "exag": 0.85,
+   "cfg": 0.35
+  },
+  {
+   "id": "36a340fd61_1",
+   "voice": "n",
+   "text": "And bears.",
+   "exag": 0.95,
+   "cfg": 0.3
+  },
+  {
+   "id": "e024f0e1a8_0",
+   "voice": "n",
+   "text": "These humans were not the top predators.",
+   "exag": 0.7,
+   "cfg": 0.35
+  },
+  {
+   "id": "ea3da11778_0",
+   "voice": "n",
+   "text": "A group of small humans, shouting, hurling rocks.",
+   "exag": 0.7,
+   "cfg": 0.35
+  },
+  {
+   "id": "11bd390bb3_0",
+   "voice": "n",
+   "text": "It was dangerous.",
+   "exag": 0.95,
+   "cfg": 0.3
+  },
+  {
+   "id": "f2ea349473_0",
+   "voice": "n",
+   "text": "When this person died, they had lost every tooth but one.",
+   "exag": 0.4,
+   "cfg": 0.3
+  },
+  {
+   "id": "78b928a3b4_3",
+   "voice": "n",
+   "text": "No soft food.",
+   "exag": 0.55,
+   "cfg": 0.3
+  },
+  {
+   "id": "3c8af39b18_1",
+   "voice": "n",
+   "text": "But one point eight million years ago, someone without teeth kept living.",
+   "exag": 0.4,
+   "cfg": 0.3
+  },
+  {
+   "id": "cbadeaf55c_1",
+   "voice": "n",
+   "text": "Fewer fruits.",
+   "exag": 0.85,
+   "cfg": 0.35
+  },
+  {
+   "id": "51a5188a08_1",
+   "voice": "n",
+   "text": "The five skulls of Dmanisi were all found within just a few square metres.",
+   "exag": 0.7,
+   "cfg": 0.35
+  },
+  {
+   "id": "8c7dd81a54_0",
+   "voice": "n",
+   "text": "Five skulls.",
+   "exag": 0.73,
+   "cfg": 0.45
+  },
+  {
+   "id": "0ca42da6c0_2",
+   "voice": "n",
+   "text": "Not the most dangerous.",
+   "exag": 0.6,
+   "cfg": 0.5
+  }
+ ]
+}
