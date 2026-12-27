@@ -1,0 +1,41 @@
+{
+ "name": "miya-book-1",
+ "style": "",
+ "negative": "text, letters, words, watermark, logo, signature, photo, 3d render, cgi, blurry, lowres, deformed hands, extra limbs, extra fingers, nsfw, anime, cleavage, nude, purple armor",
+ "width": 1024,
+ "height": 704,
+ "steps": 6,
+ "cfg": 1.5,
+ "shots": [
+  {
+   "id": "prologue_v0",
+   "prompt": "a vast ancient moonlit forest of giant silver-barked trees, elven lantern houses built among the branches, a colossal glowing tree at the center, full moon, mist, wide establishing view, storybook illustration, ink and watercolor, moonlit palette of deep blues, silver and soft violet with warm amber accents, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, atmospheric depth, soft volumetric light, detailed",
+   "seed": 6100
+  },
+  {
+   "id": "prologue_v1",
+   "prompt": "a vast ancient moonlit forest of giant silver-barked trees, elven lantern houses built among the branches, a colossal glowing tree at the center, full moon, mist, wide establishing view, storybook illustration, ink and watercolor, moonlit palette of deep blues, silver and soft violet with warm amber accents, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, atmospheric depth, soft volumetric light, detailed",
+   "seed": 6107
+  },
+  {
+   "id": "prologue_v2",
+   "prompt": "a vast ancient moonlit forest of giant silver-barked trees, elven lantern houses built among the branches, a colossal glowing tree at the center, full moon, mist, wide establishing view, storybook illustration, ink and watercolor, moonlit palette of deep blues, silver and soft violet with warm amber accents, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, atmospheric depth, soft volumetric light, detailed",
+   "seed": 6114
+  },
+  {
+   "id": "elves_v0",
+   "prompt": "a tranquil glade village in a moonlit forest, elves with long pointed ears in simple grey and green cloaks lighting lanterns and weaving, a stream with glowing flowers, peaceful night, storybook illustration, ink and watercolor, moonlit palette of deep blues, silver and soft violet with warm amber accents, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, atmospheric depth, soft volumetric light, detailed",
+   "seed": 6121
+  },
+  {
+   "id": "elves_v1",
+   "prompt": "a tranquil glade village in a moonlit forest, elves with long pointed ears in simple grey and green cloaks lighting lanterns and weaving, a stream with glowing flowers, peaceful night, storybook illustration, ink and watercolor, moonlit palette of deep blues, silver and soft violet with warm amber accents, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, atmospheric depth, soft volumetric light, detailed",
+   "seed": 6128
+  },
+  {
+   "id": "elves_v2",
+   "prompt": "a tranquil glade village in a moonlit forest, elves with long pointed ears in simple grey and green cloaks lighting lanterns and weaving, a stream with glowing flowers, peaceful night, storybook illustration, ink and watercolor, moonlit palette of deep blues, silver and soft violet with warm amber accents, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, atmospheric depth, soft volumetric light, detailed",
+   "seed": 6135
+  }
+ ]
+}
