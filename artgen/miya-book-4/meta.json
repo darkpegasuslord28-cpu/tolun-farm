@@ -1,0 +1,43 @@
+{
+ "name": "miya-book-4",
+ "model": "Lykon/dreamshaper-8",
+ "license": "CreativeML OpenRAIL-M (model); outputs ours",
+ "shots": [
+  {
+   "id": "aegis_v0",
+   "prompt": "a vast translucent silver dome of moonlight covering an entire ancient forest at night, full moon above, faint runes shimmering in the dome, wide view, storybook illustration, ink and watercolor, moonlit palette of deep blues, silver and soft violet with warm amber accents, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, atmospheric depth, soft volumetric light, detailed",
+   "seed": 6226,
+   "sec": 285.8
+  },
+  {
+   "id": "aegis_v1",
+   "prompt": "a vast translucent silver dome of moonlight covering an entire ancient forest at night, full moon above, faint runes shimmering in the dome, wide view, storybook illustration, ink and watercolor, moonlit palette of deep blues, silver and soft violet with warm amber accents, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, atmospheric depth, soft volumetric light, detailed",
+   "seed": 6233,
+   "sec": 287.1
+  },
+  {
+   "id": "aegis_v2",
+   "prompt": "a vast translucent silver dome of moonlight covering an entire ancient forest at night, full moon above, faint runes shimmering in the dome, wide view, storybook illustration, ink and watercolor, moonlit palette of deep blues, silver and soft violet with warm amber accents, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, atmospheric depth, soft volumetric light, detailed",
+   "seed": 6240,
+   "sec": 284.4
+  },
+  {
+   "id": "slumber_v0",
+   "prompt": "a white marble statue of a serene veiled goddess lying asleep on a stone altar in a moonlit temple, silver light falling through the roof, flowers around, storybook illustration, ink and watercolor, moonlit palette of deep blues, silver and soft violet with warm amber accents, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, atmospheric depth, soft volumetric light, detailed",
+   "seed": 6247,
+   "sec": 283.9
+  },
+  {
+   "id": "slumber_v1",
+   "prompt": "a white marble statue of a serene veiled goddess lying asleep on a stone altar in a moonlit temple, silver light falling through the roof, flowers around, storybook illustration, ink and watercolor, moonlit palette of deep blues, silver and soft violet with warm amber accents, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, atmospheric depth, soft volumetric light, detailed",
+   "seed": 6254,
+   "sec": 285.7
+  },
+  {
+   "id": "slumber_v2",
+   "prompt": "a white marble statue of a serene veiled goddess lying asleep on a stone altar in a moonlit temple, silver light falling through the roof, flowers around, storybook illustration, ink and watercolor, moonlit palette of deep blues, silver and soft violet with warm amber accents, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, atmospheric depth, soft volumetric light, detailed",
+   "seed": 6261,
+   "sec": 283.7
+  }
+ ]
+}
