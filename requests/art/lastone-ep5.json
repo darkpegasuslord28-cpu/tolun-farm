@@ -1,0 +1,41 @@
+{
+ "name": "lastone-ep5",
+ "style": "hand painted theatre backdrop, gouache painting, layered silhouettes, soft light in the centre, atmospheric depth, miniature stage scenery",
+ "negative": "people, person, animal, bird, parrot, text, letters, watermark, logo, signature, frame, border, blurry, lowres, cartoon, photo",
+ "width": 576,
+ "height": 1024,
+ "steps": 7,
+ "cfg": 1.6,
+ "shots": [
+  {
+   "id": "swamp1",
+   "prompt": "flooded cypress forest of the american south, huge old bald cypress trunks with hanging moss, still green water, golden mist, warm early morning light",
+   "seed": 4101
+  },
+  {
+   "id": "swamp2",
+   "prompt": "flooded cypress forest of the american south, huge old bald cypress trunks with hanging moss, still green water, golden mist, warm early morning light",
+   "seed": 4202
+  },
+  {
+   "id": "orchard1",
+   "prompt": "old apple orchard on a hillside in autumn, rows of apple trees with red fruit, split rail wooden fence, dry golden grass, low orange evening sun",
+   "seed": 4301
+  },
+  {
+   "id": "orchard2",
+   "prompt": "old apple orchard on a hillside in autumn, rows of apple trees with red fruit, split rail wooden fence, dry golden grass, low orange evening sun",
+   "seed": 4402
+  },
+  {
+   "id": "aviary1",
+   "prompt": "empty interior of a victorian garden aviary pavilion, tall arched windows with iron lattice, dark teal painted wood, bare winter trees and falling snow outside, soft blue grey light",
+   "seed": 4501
+  },
+  {
+   "id": "aviary2",
+   "prompt": "empty interior of a victorian garden aviary pavilion, tall arched windows with iron lattice, dark teal painted wood, bare winter trees and falling snow outside, soft blue grey light",
+   "seed": 4602
+  }
+ ]
+}
