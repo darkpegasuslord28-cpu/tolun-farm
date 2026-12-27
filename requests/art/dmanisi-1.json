@@ -1,0 +1,52 @@
+{
+ "name": "dmanisi-1",
+ "model": "SG161222/RealVisXL_V4.0",
+ "style": "",
+ "negative": "text, letters, watermark, logo, cartoon, anime, illustration, painting, nude, naked, nsfw, breasts, nipples, genitals, cleavage, modern clothing, deformed, blurry, lowres, extra limbs, extra fingers",
+ "width": 1024,
+ "height": 576,
+ "steps": 6,
+ "cfg": 1.5,
+ "shots": [
+  {
+   "id": "cat_eyes",
+   "prompt": "the glowing eyes of a large saber-toothed cat in tall grass at night, moonlight, only eyes and outline visible, photorealistic, cinematic, golden hour, soft haze, highly detailed, 35mm film, documentary still, national geographic",
+   "seed": 7100
+  },
+  {
+   "id": "fossil_skull_dirt",
+   "prompt": "an ancient hominin fossil skull half-buried in reddish soil at an archaeological dig, brushes, close-up, photorealistic, cinematic, golden hour, soft haze, highly detailed, 35mm film, documentary still, national geographic",
+   "seed": 7106
+  },
+  {
+   "id": "giant_ostrich",
+   "prompt": "a giant prehistoric ostrich taller than a human striding across grassland, realistic, golden hour, photorealistic, cinematic, golden hour, soft haze, highly detailed, 35mm film, documentary still, national geographic",
+   "seed": 7112
+  },
+  {
+   "id": "cat_shadow_rocks",
+   "prompt": "the shadow of a large saber-toothed cat moving between rocks at dusk, photorealistic, cinematic, golden hour, soft haze, highly detailed, 35mm film, documentary still, national geographic",
+   "seed": 7118
+  },
+  {
+   "id": "band_lake_stones",
+   "prompt": "a small group of early prehistoric humans (Homo erectus) with heavy brows, short dark body hair, wearing simple animal hide wraps walking together to a lake, each holding a stone, seen from behind, tense, photorealistic, cinematic, golden hour, soft haze, highly detailed, 35mm film, documentary still, national geographic",
+   "seed": 7124
+  },
+  {
+   "id": "band_fire_less_dusk",
+   "prompt": "a small group of early prehistoric humans (Homo erectus) with heavy brows, short dark body hair, wearing simple animal hide wraps sitting together on rocks eating at dusk, no fire, seen from a distance, golden light, photorealistic, cinematic, golden hour, soft haze, highly detailed, 35mm film, documentary still, national geographic",
+   "seed": 7130
+  },
+  {
+   "id": "snow_valley",
+   "prompt": "a prehistoric valley and lake in winter, snow on the grass, cold blue light, mountains, photorealistic, cinematic, golden hour, soft haze, highly detailed, 35mm film, documentary still, national geographic",
+   "seed": 7136
+  },
+  {
+   "id": "band_ridge_sunrise",
+   "prompt": "a small group of early prehistoric humans (Homo erectus) with heavy brows, short dark body hair, wearing simple animal hide wraps standing on a mountain ridge at sunrise looking at a vast land ahead, seen from behind, epic, photorealistic, cinematic, golden hour, soft haze, highly detailed, 35mm film, documentary still, national geographic",
+   "seed": 7142
+  }
+ ]
+}
