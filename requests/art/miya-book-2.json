@@ -1,0 +1,41 @@
+{
+ "name": "miya-book-2",
+ "style": "",
+ "negative": "text, letters, words, watermark, logo, signature, photo, 3d render, cgi, blurry, lowres, deformed hands, extra limbs, extra fingers, nsfw, anime, cleavage, nude, purple armor",
+ "width": 1024,
+ "height": 704,
+ "steps": 6,
+ "cfg": 1.5,
+ "shots": [
+  {
+   "id": "strife_v0",
+   "prompt": "long ago, a line of elves with long pointed ears in simple grey and green cloaks fleeing through a burning forest carrying children and bundles, smoke and red sky, sorrow, wide view, storybook illustration, ink and watercolor, moonlit palette of deep blues, silver and soft violet with warm amber accents, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, atmospheric depth, soft volumetric light, detailed",
+   "seed": 6142
+  },
+  {
+   "id": "strife_v1",
+   "prompt": "long ago, a line of elves with long pointed ears in simple grey and green cloaks fleeing through a burning forest carrying children and bundles, smoke and red sky, sorrow, wide view, storybook illustration, ink and watercolor, moonlit palette of deep blues, silver and soft violet with warm amber accents, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, atmospheric depth, soft volumetric light, detailed",
+   "seed": 6149
+  },
+  {
+   "id": "strife_v2",
+   "prompt": "long ago, a line of elves with long pointed ears in simple grey and green cloaks fleeing through a burning forest carrying children and bundles, smoke and red sky, sorrow, wide view, storybook illustration, ink and watercolor, moonlit palette of deep blues, silver and soft violet with warm amber accents, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, atmospheric depth, soft volumetric light, detailed",
+   "seed": 6156
+  },
+  {
+   "id": "goddess_v0",
+   "prompt": "a towering serene figure of pale silver moonlight in flowing veils, face indistinct, glowing leading a long procession of elves with long pointed ears in simple grey and green cloaks across a dark valley toward a distant forest under a huge full moon, storybook illustration, ink and watercolor, moonlit palette of deep blues, silver and soft violet with warm amber accents, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, atmospheric depth, soft volumetric light, detailed",
+   "seed": 6163
+  },
+  {
+   "id": "goddess_v1",
+   "prompt": "a towering serene figure of pale silver moonlight in flowing veils, face indistinct, glowing leading a long procession of elves with long pointed ears in simple grey and green cloaks across a dark valley toward a distant forest under a huge full moon, storybook illustration, ink and watercolor, moonlit palette of deep blues, silver and soft violet with warm amber accents, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, atmospheric depth, soft volumetric light, detailed",
+   "seed": 6170
+  },
+  {
+   "id": "goddess_v2",
+   "prompt": "a towering serene figure of pale silver moonlight in flowing veils, face indistinct, glowing leading a long procession of elves with long pointed ears in simple grey and green cloaks across a dark valley toward a distant forest under a huge full moon, storybook illustration, ink and watercolor, moonlit palette of deep blues, silver and soft violet with warm amber accents, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, atmospheric depth, soft volumetric light, detailed",
+   "seed": 6177
+  }
+ ]
+}
