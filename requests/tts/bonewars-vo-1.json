@@ -1,0 +1,186 @@
+{
+ "name": "bonewars-vo",
+ "lang": "en",
+ "voices": {
+  "n": {
+   "ref": "url:https://raw.githubusercontent.com/darkpegasuslord28-cpu/tolun-farm/main/refs/docnar_en.wav"
+  }
+ },
+ "lines": [
+  {
+   "id": "458739473a_1",
+   "voice": "n",
+   "text": "In the middle of the night, a group of men are smashing bones with hammers.",
+   "exag": 0.5,
+   "cfg": 0.3
+  },
+  {
+   "id": "e36eaa3649_0",
+   "voice": "n",
+   "text": "This is the story of two scientists who hated each other so much, they changed what we know about dinosaurs forever.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "192782ee27_1",
+   "voice": "n",
+   "text": "In 1868, its Academy of Natural Sciences put up the first mounted dinosaur skeleton in the world.",
+   "exag": 0.58,
+   "cfg": 0.45
+  },
+  {
+   "id": "127077ba57_0",
+   "voice": "n",
+   "text": "In 1868, Marsh's train stopped at a small station in Nebraska.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "b347917b29_1",
+   "voice": "n",
+   "text": "They spent days together, walking, talking about fossils.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "af31be009f_1",
+   "voice": "n",
+   "text": "He called it Elasmosaurus.",
+   "exag": 0.73,
+   "cfg": 0.45
+  },
+  {
+   "id": "f1f3a7c353_1",
+   "voice": "n",
+   "text": "And he made sure everyone else noticed too.",
+   "exag": 0.7,
+   "cfg": 0.35
+  },
+  {
+   "id": "9aa1c9e2e1_2",
+   "voice": "n",
+   "text": "Marsh discovered the name was already taken by a tiny mite, and renamed Cope's dinosaur himself.",
+   "exag": 0.7,
+   "cfg": 0.35
+  },
+  {
+   "id": "9d9ef4bcd9_0",
+   "voice": "n",
+   "text": "In the 1870s, the American West was opening up.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "8e23c09dd9_0",
+   "voice": "n",
+   "text": "Marsh's students rode through land where the Plains nations still lived.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "f719eeec39_0",
+   "voice": "n",
+   "text": "They sent telegrams in a hurry, announcing discoveries before they had even finished studying them.",
+   "exag": 0.7,
+   "cfg": 0.35
+  },
+  {
+   "id": "4c9c3b05b5_1",
+   "voice": "n",
+   "text": "What was left was a war.",
+   "exag": 0.7,
+   "cfg": 0.35
+  },
+  {
+   "id": "9489bf0c00_1",
+   "voice": "n",
+   "text": "He also sent bones to Cope.",
+   "exag": 0.7,
+   "cfg": 0.35
+  },
+  {
+   "id": "d7c4652025_0",
+   "voice": "n",
+   "text": "Their real names were William Reed and William Carlin.",
+   "exag": 0.58,
+   "cfg": 0.45
+  },
+  {
+   "id": "c420eefc24_1",
+   "voice": "n",
+   "text": "Tell no one.",
+   "exag": 0.85,
+   "cfg": 0.35
+  },
+  {
+   "id": "f64f980782_0",
+   "voice": "n",
+   "text": "Workers changed sides when they weren't paid on time.",
+   "exag": 0.7,
+   "cfg": 0.35
+  },
+  {
+   "id": "b8bc6c0b90_0",
+   "voice": "n",
+   "text": "Stegosaurus.",
+   "exag": 0.73,
+   "cfg": 0.45
+  },
+  {
+   "id": "d609747f9d_0",
+   "voice": "n",
+   "text": "Triceratops.",
+   "exag": 0.73,
+   "cfg": 0.45
+  },
+  {
+   "id": "dee9889ee5_0",
+   "voice": "n",
+   "text": "An Apatosaurus could grow to more than twenty meters long.",
+   "exag": 0.58,
+   "cfg": 0.45
+  },
+  {
+   "id": "c4ae8bd671_0",
+   "voice": "n",
+   "text": "And here's a twist.",
+   "exag": 0.73,
+   "cfg": 0.45
+  },
+  {
+   "id": "59062a1e8c_1",
+   "voice": "n",
+   "text": "It was about to become public.",
+   "exag": 0.7,
+   "cfg": 0.35
+  },
+  {
+   "id": "b167e19bc6_0",
+   "voice": "n",
+   "text": "In 1890, a New York newspaper ran the story on its front page.",
+   "exag": 0.7,
+   "cfg": 0.35
+  },
+  {
+   "id": "76043579f9_1",
+   "voice": "n",
+   "text": "He ended up selling parts of his collection just to survive.",
+   "exag": 0.4,
+   "cfg": 0.3
+  },
+  {
+   "id": "d5c99fb9f0_0",
+   "voice": "n",
+   "text": "Marsh never accepted.",
+   "exag": 0.55,
+   "cfg": 0.3
+  },
+  {
+   "id": "d22ad9d405_1",
+   "voice": "n",
+   "text": "Cope's collection was bought by the American Museum of Natural History, in New York.",
+   "exag": 0.58,
+   "cfg": 0.45
+  }
+ ]
+}
