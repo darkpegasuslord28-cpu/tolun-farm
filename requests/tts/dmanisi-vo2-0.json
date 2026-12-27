@@ -1,0 +1,193 @@
+{
+ "name": "dmanisi-vo2",
+ "lang": "en",
+ "voices": {
+  "n": {
+   "ref": "url:https://raw.githubusercontent.com/darkpegasuslord28-cpu/tolun-farm/main/refs/docnar_en.wav"
+  }
+ },
+ "lines": [
+  {
+   "id": "8537d0e5ea_0",
+   "voice": "n",
+   "text": "They are a long way from home.",
+   "exag": 0.5,
+   "cfg": 0.3
+  },
+  {
+   "id": "8537d0e5ea_1",
+   "voice": "n",
+   "text": "Far beyond the lands their ancestors had ever known.",
+   "exag": 0.5,
+   "cfg": 0.3
+  },
+  {
+   "id": "2007fe1c9d_0",
+   "voice": "n",
+   "text": "This is the story of some of the earliest humans ever found outside Africa.",
+   "exag": 0.58,
+   "cfg": 0.45
+  },
+  {
+   "id": "2007fe1c9d_1",
+   "voice": "n",
+   "text": "And of everything that tried to kill them.",
+   "exag": 0.58,
+   "cfg": 0.45
+  },
+  {
+   "id": "8323ac4792_0",
+   "voice": "n",
+   "text": "Why did they leave?",
+   "exag": 0.6,
+   "cfg": 0.5
+  },
+  {
+   "id": "8323ac4792_1",
+   "voice": "n",
+   "text": "No one knows for sure.",
+   "exag": 0.6,
+   "cfg": 0.5
+  },
+  {
+   "id": "8323ac4792_2",
+   "voice": "n",
+   "text": "Perhaps they simply followed the herds they lived on, one valley at a time.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "92744ed88f_0",
+   "voice": "n",
+   "text": "Nobody decided to leave Africa.",
+   "exag": 0.6,
+   "cfg": 0.5
+  },
+  {
+   "id": "92744ed88f_1",
+   "voice": "n",
+   "text": "Nobody even knew there was an Africa to leave.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "92744ed88f_2",
+   "voice": "n",
+   "text": "They were only looking for the next good place to live.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "a9e6afe9f8_0",
+   "voice": "n",
+   "text": "Picture it.",
+   "exag": 0.5,
+   "cfg": 0.3
+  },
+  {
+   "id": "a9e6afe9f8_1",
+   "voice": "n",
+   "text": "Morning.",
+   "exag": 0.5,
+   "cfg": 0.3
+  },
+  {
+   "id": "a9e6afe9f8_2",
+   "voice": "n",
+   "text": "Vultures are circling over the edge of the woodland.",
+   "exag": 0.5,
+   "cfg": 0.3
+  },
+  {
+   "id": "063b63ea24_0",
+   "voice": "n",
+   "text": "The group knows what that means.",
+   "exag": 0.7,
+   "cfg": 0.35
+  },
+  {
+   "id": "063b63ea24_1",
+   "voice": "n",
+   "text": "Something has made a kill.",
+   "exag": 0.85,
+   "cfg": 0.35
+  },
+  {
+   "id": "a62cab602a_0",
+   "voice": "n",
+   "text": "They move quietly, stones in hand.",
+   "exag": 0.5,
+   "cfg": 0.3
+  },
+  {
+   "id": "a62cab602a_1",
+   "voice": "n",
+   "text": "The strongest in front, the young ones behind.",
+   "exag": 0.5,
+   "cfg": 0.3
+  },
+  {
+   "id": "dc1a521ea8_0",
+   "voice": "n",
+   "text": "Through the grass, they see it.",
+   "exag": 0.7,
+   "cfg": 0.35
+  },
+  {
+   "id": "dc1a521ea8_1",
+   "voice": "n",
+   "text": "A saber-toothed cat, crouched over a deer.",
+   "exag": 0.7,
+   "cfg": 0.35
+  },
+  {
+   "id": "6505f530c3_0",
+   "voice": "n",
+   "text": "This is the most dangerous moment of their day.",
+   "exag": 0.8,
+   "cfg": 0.3
+  },
+  {
+   "id": "5270af4774_0",
+   "voice": "n",
+   "text": "In the cold, every scrap of food mattered.",
+   "exag": 0.7,
+   "cfg": 0.35
+  },
+  {
+   "id": "5270af4774_1",
+   "voice": "n",
+   "text": "Marrow and fat could be the difference between living and dying.",
+   "exag": 0.7,
+   "cfg": 0.35
+  },
+  {
+   "id": "af3e543530_0",
+   "voice": "n",
+   "text": "The very young, the old, and the injured were the most at risk.",
+   "exag": 0.4,
+   "cfg": 0.3
+  },
+  {
+   "id": "efb90c1247_0",
+   "voice": "n",
+   "text": "And out there in the dark, the cats were hunting too.",
+   "exag": 0.5,
+   "cfg": 0.3
+  },
+  {
+   "id": "4085eeafb1_0",
+   "voice": "n",
+   "text": "Today, Dmanisi is a quiet hill in southern Georgia, about eighty-five kilometres from the capital, Tbilisi.",
+   "exag": 0.58,
+   "cfg": 0.45
+  },
+  {
+   "id": "cb57ea440c_0",
+   "voice": "n",
+   "text": "Alongside the skulls, scientists have found more than a hundred other bones from their bodies.",
+   "exag": 0.58,
+   "cfg": 0.45
+  }
+ ]
+}
