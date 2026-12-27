@@ -1,0 +1,47 @@
+{
+ "name": "dmanisi-5",
+ "model": "SG161222/RealVisXL_V4.0",
+ "style": "",
+ "negative": "text, letters, watermark, logo, cartoon, anime, illustration, painting, nude, naked, nsfw, breasts, nipples, genitals, cleavage, modern clothing, deformed, blurry, lowres, extra limbs, extra fingers",
+ "width": 1024,
+ "height": 576,
+ "steps": 6,
+ "cfg": 1.5,
+ "shots": [
+  {
+   "id": "savanna_walk",
+   "prompt": "a small group of early prehistoric humans (Homo erectus) with heavy brows, short dark body hair, wearing simple animal hide wraps walking across the African savanna at golden hour, seen from behind, acacia trees, photorealistic, cinematic, golden hour, soft haze, highly detailed, 35mm film, documentary still, national geographic",
+   "seed": 7104
+  },
+  {
+   "id": "deer_herd",
+   "prompt": "a herd of deer moving through a sunlit prehistoric woodland, golden light, dust, photorealistic, cinematic, golden hour, soft haze, highly detailed, 35mm film, documentary still, national geographic",
+   "seed": 7110
+  },
+  {
+   "id": "flakes_closeup",
+   "prompt": "simple sharp stone flakes and a chopper tool on a flat rock, macro, warm light, photorealistic, cinematic, golden hour, soft haze, highly detailed, 35mm film, documentary still, national geographic",
+   "seed": 7116
+  },
+  {
+   "id": "hyena_bear",
+   "prompt": "a prehistoric hyena and a brown bear near a lake shore at dusk, seen from a distance, realistic, photorealistic, cinematic, golden hour, soft haze, highly detailed, 35mm film, documentary still, national geographic",
+   "seed": 7122
+  },
+  {
+   "id": "running_meat",
+   "prompt": "early prehistoric humans (Homo erectus) with heavy brows, short dark body hair, wearing simple animal hide wraps running away across grass carrying a deer leg, seen from behind, motion blur, photorealistic, cinematic, golden hour, soft haze, highly detailed, 35mm film, documentary still, national geographic",
+   "seed": 7128
+  },
+  {
+   "id": "pounding_alone",
+   "prompt": "close-up of old wrinkled hairy hands pounding food on a flat stone with a round rock, photorealistic, cinematic, golden hour, soft haze, highly detailed, 35mm film, documentary still, national geographic",
+   "seed": 7134
+  },
+  {
+   "id": "dig_site_today",
+   "prompt": "an archaeological excavation site on a hill in Georgia with medieval stone ruins nearby, tarps and grid strings, golden hour, photorealistic, cinematic, golden hour, soft haze, highly detailed, 35mm film, documentary still, national geographic",
+   "seed": 7140
+  }
+ ]
+}
