@@ -1,0 +1,49 @@
+{
+ "name": "dmanisi-4",
+ "model": "SG161222/RealVisXL_V4.0",
+ "license": "CreativeML OpenRAIL-M (model); outputs ours",
+ "shots": [
+  {
+   "id": "dawn_valley",
+   "prompt": "a green valley with a lake in the Caucasus mountains at dawn, mist, woodland and grassland, prehistoric, epic wide, photorealistic, cinematic, golden hour, soft haze, highly detailed, 35mm film, documentary still, national geographic",
+   "seed": 7103,
+   "sec": 375.8
+  },
+  {
+   "id": "lake_woodland",
+   "prompt": "a prehistoric lake shore surrounded by woodland and open grassland, Mediterranean-like, golden light, wide, photorealistic, cinematic, golden hour, soft haze, highly detailed, 35mm film, documentary still, national geographic",
+   "seed": 7109,
+   "sec": 371.9
+  },
+  {
+   "id": "knapping_hands",
+   "prompt": "close-up of hairy hands striking a river cobble with another stone to make a sharp flake, sparks of dust, warm light, photorealistic, cinematic, golden hour, soft haze, highly detailed, 35mm film, documentary still, national geographic",
+   "seed": 7115,
+   "sec": 370.0
+  },
+  {
+   "id": "panthera",
+   "prompt": "a large jaguar-like prehistoric big cat resting on a tree branch in a woodland, realistic paleoart, photorealistic, cinematic, golden hour, soft haze, highly detailed, 35mm film, documentary still, national geographic",
+   "seed": 7121,
+   "sec": 373.0
+  },
+  {
+   "id": "cat_backing",
+   "prompt": "a saber-toothed cat stepping back and snarling from flying stones, realistic, dust, golden light, photorealistic, cinematic, golden hour, soft haze, highly detailed, 35mm film, documentary still, national geographic",
+   "seed": 7127,
+   "sec": 375.4
+  },
+  {
+   "id": "sharing_food",
+   "prompt": "early prehistoric humans (Homo erectus) with heavy brows, short dark body hair, wearing simple animal hide wraps sharing food with an old frail member of the group, seen from a distance, warm golden light, photorealistic, cinematic, golden hour, soft haze, highly detailed, 35mm film, documentary still, national geographic",
+   "seed": 7133,
+   "sec": 373.3
+  },
+  {
+   "id": "den_bones",
+   "prompt": "scattered bones in a rocky hollow at night, a predator's den, moonlight, ominous, not gory, photorealistic, cinematic, golden hour, soft haze, highly detailed, 35mm film, documentary still, national geographic",
+   "seed": 7139,
+   "sec": 372.6
+  }
+ ]
+}
