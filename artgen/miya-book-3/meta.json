@@ -1,0 +1,43 @@
+{
+ "name": "miya-book-3",
+ "model": "Lykon/dreamshaper-8",
+ "license": "CreativeML OpenRAIL-M (model); outputs ours",
+ "shots": [
+  {
+   "id": "humanwar_v0",
+   "prompt": "elves with long pointed ears in simple grey and green cloaks archers on wooden forest walls shooting arrows at an advancing human army with banners and siege ladders, dusk, smoke, storybook illustration, ink and watercolor, moonlit palette of deep blues, silver and soft violet with warm amber accents, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, atmospheric depth, soft volumetric light, detailed",
+   "seed": 6184,
+   "sec": 140.2
+  },
+  {
+   "id": "humanwar_v1",
+   "prompt": "elves with long pointed ears in simple grey and green cloaks archers on wooden forest walls shooting arrows at an advancing human army with banners and siege ladders, dusk, smoke, storybook illustration, ink and watercolor, moonlit palette of deep blues, silver and soft violet with warm amber accents, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, atmospheric depth, soft volumetric light, detailed",
+   "seed": 6191,
+   "sec": 141.3
+  },
+  {
+   "id": "humanwar_v2",
+   "prompt": "elves with long pointed ears in simple grey and green cloaks archers on wooden forest walls shooting arrows at an advancing human army with banners and siege ladders, dusk, smoke, storybook illustration, ink and watercolor, moonlit palette of deep blues, silver and soft violet with warm amber accents, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, atmospheric depth, soft volumetric light, detailed",
+   "seed": 6198,
+   "sec": 141.2
+  },
+  {
+   "id": "swamp_v0",
+   "prompt": "a dark corrupted swamp with twisted dead trees and creeping purple-black mist, shadowy elf figures with glowing violet eyes emerging from the fog, eerie, storybook illustration, ink and watercolor, moonlit palette of deep blues, silver and soft violet with warm amber accents, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, atmospheric depth, soft volumetric light, detailed",
+   "seed": 6205,
+   "sec": 139.8
+  },
+  {
+   "id": "swamp_v1",
+   "prompt": "a dark corrupted swamp with twisted dead trees and creeping purple-black mist, shadowy elf figures with glowing violet eyes emerging from the fog, eerie, storybook illustration, ink and watercolor, moonlit palette of deep blues, silver and soft violet with warm amber accents, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, atmospheric depth, soft volumetric light, detailed",
+   "seed": 6212,
+   "sec": 140.1
+  },
+  {
+   "id": "swamp_v2",
+   "prompt": "a dark corrupted swamp with twisted dead trees and creeping purple-black mist, shadowy elf figures with glowing violet eyes emerging from the fog, eerie, storybook illustration, ink and watercolor, moonlit palette of deep blues, silver and soft violet with warm amber accents, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, atmospheric depth, soft volumetric light, detailed",
+   "seed": 6219,
+   "sec": 140.0
+  }
+ ]
+}
