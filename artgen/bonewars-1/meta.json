@@ -1,0 +1,31 @@
+{
+ "name": "bonewars-1",
+ "model": "SG161222/RealVisXL_V4.0",
+ "license": "CreativeML OpenRAIL-M (model); outputs ours",
+ "shots": [
+  {
+   "id": "night_smash",
+   "prompt": "silhouettes of three 19th century men with sledgehammers breaking large fossil bones in a dusty quarry at night, lantern light, seen from a distance, Wyoming badlands, photorealistic, cinematic, golden hour light, soft haze, highly detailed, 35mm film, documentary still",
+   "seed": 5000,
+   "sec": 248.9
+  },
+  {
+   "id": "bones_ground",
+   "prompt": "huge broken dinosaur fossil bones lying in the dirt of a dig site at night, lantern light, dust in the air, photorealistic, cinematic, golden hour light, soft haze, highly detailed, 35mm film, documentary still",
+   "seed": 5001,
+   "sec": 226.3
+  },
+  {
+   "id": "night_lantern",
+   "prompt": "a single oil lantern on a rock at an old fossil quarry at night, broken bones scattered, stars above, badlands, photorealistic, cinematic, golden hour light, soft haze, highly detailed, 35mm film, documentary still",
+   "seed": 5002,
+   "sec": 228.0
+  },
+  {
+   "id": "museum_hall",
+   "prompt": "a grand 19th century natural history museum hall with wooden display cases and fossils, warm light through tall windows, empty, photorealistic, cinematic, golden hour light, soft haze, highly detailed, 35mm film, documentary still",
+   "seed": 5003,
+   "sec": 230.5
+  }
+ ]
+}
