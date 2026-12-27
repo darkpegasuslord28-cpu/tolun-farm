@@ -1,0 +1,42 @@
+{
+ "name": "dmanisi-r3",
+ "model": "SG161222/RealVisXL_V4.0",
+ "style": "",
+ "negative": "text, letters, watermark, logo, cartoon, anime, illustration, painting, nude, naked, nsfw, breasts, nipples, genitals, cleavage, modern clothing, deformed, blurry, lowres, extra limbs, extra fingers, modern people, jeans, jacket, gorilla, chimpanzee, monkey, ape face, lion mane",
+ "width": 1024,
+ "height": 576,
+ "steps": 6,
+ "cfg": 1.5,
+ "shots": [
+  {
+   "id": "den_bones",
+   "prompt": "scattered old animal bones and deer antlers in a dark rocky hollow at night, a predator den, moonlight, ominous, no human skulls, photorealistic, cinematic, highly detailed, 35mm film, documentary still, national geographic",
+   "seed": 7700
+  },
+  {
+   "id": "hill_night",
+   "prompt": "silhouettes of a small group of early prehistoric humans Homo erectus with upright human bodies, wearing animal hide wraps huddled on a rocky hilltop above a moonlit lake at night, seen from far away and behind, only outlines visible, photorealistic, cinematic, highly detailed, 35mm film, documentary still, national geographic",
+   "seed": 7701
+  },
+  {
+   "id": "old_skull",
+   "prompt": "an ancient fossil hominin skull with no teeth, smooth healed toothless jaw, heavy brow ridge, small braincase, on a dark museum table, dramatic side light, photorealistic, cinematic, highly detailed, 35mm film, documentary still, national geographic",
+   "seed": 7702
+  },
+  {
+   "id": "sharing_food",
+   "prompt": "seen from behind, early prehistoric humans Homo erectus with upright human bodies, wearing animal hide wraps sitting in a circle around an old frail member wrapped in fur, passing him food, warm golden light, from a distance, golden hour, photorealistic, cinematic, highly detailed, 35mm film, documentary still, national geographic",
+   "seed": 7703
+  },
+  {
+   "id": "snow_cat",
+   "prompt": "a Megantereon saber-toothed cat with two long saber fangs walking through snow at the forest edge, breath visible, cold blue light, realistic paleoart, photorealistic, cinematic, highly detailed, 35mm film, documentary still, national geographic",
+   "seed": 7704
+  },
+  {
+   "id": "cat_backing",
+   "prompt": "a saber-toothed cat with two long saber fangs snarling and stepping back as stones fly toward it, dust, golden light, realistic paleoart, golden hour, photorealistic, cinematic, highly detailed, 35mm film, documentary still, national geographic",
+   "seed": 7705
+  }
+ ]
+}
