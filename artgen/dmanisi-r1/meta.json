@@ -1,0 +1,67 @@
+{
+ "name": "dmanisi-r1",
+ "model": "SG161222/RealVisXL_V4.0",
+ "license": "CreativeML OpenRAIL-M (model); outputs ours",
+ "shots": [
+  {
+   "id": "band_silhouette",
+   "prompt": "silhouettes of four primitive early prehistoric human Homo erectus, upright human body, heavy brow ridge, flat nose, human face not ape, short dark hair, wearing animal hide wraps around the waist and shoulders with spears-less bare hands on a rocky hill against a starry night sky, seen from behind, wild hair, photorealistic, cinematic, golden hour, soft haze, highly detailed, 35mm film, documentary still, national geographic",
+   "seed": 7500,
+   "sec": 355.8
+  },
+  {
+   "id": "homotherium",
+   "prompt": "a Homotherium scimitar-toothed cat walking across grassland, two long flat saber fangs hanging below the jaw, short tail, sloping back, hyena-like long front legs, realistic paleoart reconstruction, photorealistic, cinematic, golden hour, soft haze, highly detailed, 35mm film, documentary still, national geographic",
+   "seed": 7501,
+   "sec": 327.6
+  },
+  {
+   "id": "huddle_snow",
+   "prompt": "a small group of early prehistoric human Homo erectus, upright human body, heavy brow ridge, flat nose, human face not ape, short dark hair, wearing animal hide wraps around the waist and shoulders huddled together among snowy rocks at night, wrapped in thick fur hides, cold breath, seen from a distance, moonlight, photorealistic, cinematic, golden hour, soft haze, highly detailed, 35mm film, documentary still, national geographic",
+   "seed": 7502,
+   "sec": 329.1
+  },
+  {
+   "id": "horses_rhino",
+   "prompt": "a prehistoric two-horned rhinoceros (Stephanorhinus) wading in a lake shore with wild horses grazing behind, golden hour, realistic, photorealistic, cinematic, golden hour, soft haze, highly detailed, 35mm film, documentary still, national geographic",
+   "seed": 7503,
+   "sec": 331.9
+  },
+  {
+   "id": "pov_grass_lake",
+   "prompt": "first person view of a narrow trampled path through tall golden grass toward a lake at dusk, no people, tense, ominous, photorealistic, cinematic, golden hour, soft haze, highly detailed, 35mm film, documentary still, national geographic",
+   "seed": 7504,
+   "sec": 331.7
+  },
+  {
+   "id": "running_meat",
+   "prompt": "two early prehistoric human Homo erectus, upright human body, heavy brow ridge, flat nose, human face not ape, short dark hair, wearing animal hide wraps around the waist and shoulders running away across a grassy plain carrying a large piece of meat, seen from behind and far away, dust, photorealistic, cinematic, golden hour, soft haze, highly detailed, 35mm film, documentary still, national geographic",
+   "seed": 7505,
+   "sec": 331.3
+  },
+  {
+   "id": "throwing_stones",
+   "prompt": "a group of early prehistoric human Homo erectus, upright human body, heavy brow ridge, flat nose, human face not ape, short dark hair, wearing animal hide wraps around the waist and shoulders throwing rocks at a saber-toothed cat with two long blade fangs that is guarding a deer carcass, seen from far away, dust, tense, photorealistic, cinematic, golden hour, soft haze, highly detailed, 35mm film, documentary still, national geographic",
+   "seed": 7506,
+   "sec": 330.4
+  },
+  {
+   "id": "skulls_table",
+   "prompt": "several fossil casts of Homo erectus skulls with heavy brow ridges, low sloping forehead and protruding jaw on a laboratory table, scientific, soft light, photorealistic, cinematic, golden hour, soft haze, highly detailed, 35mm film, documentary still, national geographic",
+   "seed": 7507,
+   "sec": 340.0
+  },
+  {
+   "id": "megantereon",
+   "prompt": "a Megantereon saber-toothed cat with two very long blade-like upper canines visible past the chin, crouching in tall grass, muscular, short tail, realistic paleoart reconstruction, photorealistic, cinematic, golden hour, soft haze, highly detailed, 35mm film, documentary still, national geographic",
+   "seed": 7508,
+   "sec": 342.0
+  },
+  {
+   "id": "cat_eyes",
+   "prompt": "two glowing eyes of a big cat in dark tall grass at night, moonlit, faint outline of long saber fangs, photorealistic, cinematic, golden hour, soft haze, highly detailed, 35mm film, documentary still, national geographic",
+   "seed": 7509,
+   "sec": 340.0
+  }
+ ]
+}
