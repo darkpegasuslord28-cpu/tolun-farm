@@ -1,0 +1,43 @@
+{
+ "name": "miya-book-5",
+ "model": "Lykon/dreamshaper-8",
+ "license": "CreativeML OpenRAIL-M (model); outputs ours",
+ "shots": [
+  {
+   "id": "temple_v0",
+   "prompt": "a slender elf archer woman with long silver-white hair in a plain dark grey hooded cloak, seen from behind, face hidden kneeling in prayer before a moon altar inside a white marble temple among giant trees, candles, moonbeams through tall arches, storybook illustration, ink and watercolor, moonlit palette of deep blues, silver and soft violet with warm amber accents, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, atmospheric depth, soft volumetric light, detailed",
+   "seed": 6268,
+   "sec": 139.9
+  },
+  {
+   "id": "temple_v1",
+   "prompt": "a slender elf archer woman with long silver-white hair in a plain dark grey hooded cloak, seen from behind, face hidden kneeling in prayer before a moon altar inside a white marble temple among giant trees, candles, moonbeams through tall arches, storybook illustration, ink and watercolor, moonlit palette of deep blues, silver and soft violet with warm amber accents, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, atmospheric depth, soft volumetric light, detailed",
+   "seed": 6275,
+   "sec": 138.6
+  },
+  {
+   "id": "temple_v2",
+   "prompt": "a slender elf archer woman with long silver-white hair in a plain dark grey hooded cloak, seen from behind, face hidden kneeling in prayer before a moon altar inside a white marble temple among giant trees, candles, moonbeams through tall arches, storybook illustration, ink and watercolor, moonlit palette of deep blues, silver and soft violet with warm amber accents, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, atmospheric depth, soft volumetric light, detailed",
+   "seed": 6282,
+   "sec": 138.8
+  },
+  {
+   "id": "years_v0",
+   "prompt": "a white marble moon temple in a forest clearing in deep snow, a single lit window, falling snow, quiet night, seasons passing, storybook illustration, ink and watercolor, moonlit palette of deep blues, silver and soft violet with warm amber accents, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, atmospheric depth, soft volumetric light, detailed",
+   "seed": 6289,
+   "sec": 137.6
+  },
+  {
+   "id": "years_v1",
+   "prompt": "a white marble moon temple in a forest clearing in deep snow, a single lit window, falling snow, quiet night, seasons passing, storybook illustration, ink and watercolor, moonlit palette of deep blues, silver and soft violet with warm amber accents, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, atmospheric depth, soft volumetric light, detailed",
+   "seed": 6296,
+   "sec": 137.4
+  },
+  {
+   "id": "years_v2",
+   "prompt": "a white marble moon temple in a forest clearing in deep snow, a single lit window, falling snow, quiet night, seasons passing, storybook illustration, ink and watercolor, moonlit palette of deep blues, silver and soft violet with warm amber accents, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, atmospheric depth, soft volumetric light, detailed",
+   "seed": 6303,
+   "sec": 137.3
+  }
+ ]
+}
