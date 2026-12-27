@@ -1,0 +1,37 @@
+{
+ "name": "brand-banners-a",
+ "model": "SG161222/RealVisXL_V4.0",
+ "style": "",
+ "negative": "text, letters, watermark, logo, signature, cartoon, anime, people, faces, deformed, blurry, lowres, nsfw",
+ "width": 1344,
+ "height": 576,
+ "steps": 6,
+ "cfg": 1.5,
+ "shots": [
+  {
+   "id": "banner_deeptime_1",
+   "prompt": "a vast prehistoric valley at golden hour with a herd of mammoths and a distant volcano, mist, ultra wide panoramic landscape, photorealistic, cinematic lighting, ultra detailed, dramatic, 8k, award winning photograph",
+   "seed": 951
+  },
+  {
+   "id": "banner_deepblue_1",
+   "prompt": "an ultra wide panoramic underwater scene from sunlit blue surface fading into deep dark ocean, a whale silhouette, god rays, photorealistic, cinematic lighting, ultra detailed, dramatic, 8k, award winning photograph",
+   "seed": 951
+  },
+  {
+   "id": "banner_ancient_1",
+   "prompt": "ultra wide panoramic view of ancient stone ruins and monumental pillars at sunset in a desert valley, golden light, dust, photorealistic, cinematic lighting, ultra detailed, dramatic, 8k, award winning photograph",
+   "seed": 951
+  },
+  {
+   "id": "banner_lantern_1",
+   "prompt": "ultra wide panoramic moody scene of a stormy sea with a distant lighthouse-like lantern glow, mythic sky, epic clouds, ancient temple ruins on a cliff, photorealistic, cinematic lighting, ultra detailed, dramatic, 8k, award winning photograph",
+   "seed": 951
+  },
+  {
+   "id": "banner_sacred_1",
+   "prompt": "ultra wide panoramic view of an ancient desert landscape at dawn with soft light rays over mountains and a distant old city, serene, spiritual, photorealistic, cinematic lighting, ultra detailed, dramatic, 8k, award winning photograph",
+   "seed": 951
+  }
+ ]
+}
