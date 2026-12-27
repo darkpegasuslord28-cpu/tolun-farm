@@ -1,0 +1,17 @@
+{
+ "name": "bonewars-8",
+ "model": "SG161222/RealVisXL_V4.0",
+ "style": "",
+ "negative": "text, letters, watermark, logo, signature, cartoon, anime, illustration, painting, deformed, blurry, lowres, extra limbs, close-up face, modern clothing, nsfw",
+ "width": 1024,
+ "height": 576,
+ "steps": 6,
+ "cfg": 1.5,
+ "shots": [
+  {
+   "id": "badlands_sunset",
+   "prompt": "the Wyoming badlands at sunset, two distant figures far apart on separate hills, golden light, emotional, photorealistic, cinematic, golden hour light, soft haze, highly detailed, 35mm film, documentary still",
+   "seed": 5028
+  }
+ ]
+}
