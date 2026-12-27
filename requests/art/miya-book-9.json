@@ -1,0 +1,41 @@
+{
+ "name": "miya-book-9",
+ "style": "",
+ "negative": "text, letters, words, watermark, logo, signature, photo, 3d render, cgi, blurry, lowres, deformed hands, extra limbs, extra fingers, nsfw, anime, cleavage, nude, purple armor",
+ "width": 1024,
+ "height": 704,
+ "steps": 6,
+ "cfg": 1.5,
+ "shots": [
+  {
+   "id": "tree_v0",
+   "prompt": "a colossal ancient tree of life engulfed in towering flames at night, burning elven houses in its branches, embers raining down like fire on the forest, storybook illustration, ink and watercolor, moonlit palette of deep blues, silver and soft violet with warm amber accents, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, atmospheric depth, soft volumetric light, detailed",
+   "seed": 6436
+  },
+  {
+   "id": "tree_v1",
+   "prompt": "a colossal ancient tree of life engulfed in towering flames at night, burning elven houses in its branches, embers raining down like fire on the forest, storybook illustration, ink and watercolor, moonlit palette of deep blues, silver and soft violet with warm amber accents, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, atmospheric depth, soft volumetric light, detailed",
+   "seed": 6443
+  },
+  {
+   "id": "tree_v2",
+   "prompt": "a colossal ancient tree of life engulfed in towering flames at night, burning elven houses in its branches, embers raining down like fire on the forest, storybook illustration, ink and watercolor, moonlit palette of deep blues, silver and soft violet with warm amber accents, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, atmospheric depth, soft volumetric light, detailed",
+   "seed": 6450
+  },
+  {
+   "id": "thamuz_v0",
+   "prompt": "a hulking demon made of fire and black stone with molten glowing cracks, face hidden in shadow standing before a burning giant tree, flames raining from the sky, tiny fleeing elves, menacing scale, storybook illustration, ink and watercolor, moonlit palette of deep blues, silver and soft violet with warm amber accents, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, atmospheric depth, soft volumetric light, detailed",
+   "seed": 6457
+  },
+  {
+   "id": "thamuz_v1",
+   "prompt": "a hulking demon made of fire and black stone with molten glowing cracks, face hidden in shadow standing before a burning giant tree, flames raining from the sky, tiny fleeing elves, menacing scale, storybook illustration, ink and watercolor, moonlit palette of deep blues, silver and soft violet with warm amber accents, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, atmospheric depth, soft volumetric light, detailed",
+   "seed": 6464
+  },
+  {
+   "id": "thamuz_v2",
+   "prompt": "a hulking demon made of fire and black stone with molten glowing cracks, face hidden in shadow standing before a burning giant tree, flames raining from the sky, tiny fleeing elves, menacing scale, storybook illustration, ink and watercolor, moonlit palette of deep blues, silver and soft violet with warm amber accents, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, atmospheric depth, soft volumetric light, detailed",
+   "seed": 6471
+  }
+ ]
+}
