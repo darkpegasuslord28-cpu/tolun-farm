@@ -1,0 +1,56 @@
+{
+ "name": "miya-book-r1",
+ "style": "",
+ "negative": "text, letters, words, watermark, logo, signature, photo, 3d render, cgi, blurry, lowres, deformed hands, extra limbs, extra fingers, nsfw, anime, cleavage, nude, purple armor, horns, horned helmet",
+ "width": 1024,
+ "height": 704,
+ "steps": 6,
+ "cfg": 1.5,
+ "shots": [
+  {
+   "id": "bow_v0",
+   "prompt": "still life close-up of an ornate silver longbow lying on a white marble altar, a beam of moonlight falling on it, silver dust sparkling, candles, dark temple background, storybook illustration, ink and watercolor, moonlit palette of deep blues, silver and soft violet with warm amber accents, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, atmospheric depth, soft volumetric light, detailed",
+   "seed": 10164
+  },
+  {
+   "id": "bow_v1",
+   "prompt": "still life close-up of an ornate silver longbow lying on a white marble altar, a beam of moonlight falling on it, silver dust sparkling, candles, dark temple background, storybook illustration, ink and watercolor, moonlit palette of deep blues, silver and soft violet with warm amber accents, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, atmospheric depth, soft volumetric light, detailed",
+   "seed": 10175
+  },
+  {
+   "id": "bow_v2",
+   "prompt": "still life close-up of an ornate silver longbow lying on a white marble altar, a beam of moonlight falling on it, silver dust sparkling, candles, dark temple background, storybook illustration, ink and watercolor, moonlit palette of deep blues, silver and soft violet with warm amber accents, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, atmospheric depth, soft volumetric light, detailed",
+   "seed": 10186
+  },
+  {
+   "id": "tree_v0",
+   "prompt": "a colossal ancient tree completely engulfed in roaring orange flames from roots to crown at night, burning branches, embers and fire raining down onto a dark forest, wide view, storybook illustration, ink and watercolor, moonlit palette of deep blues, silver and soft violet with warm amber accents, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, atmospheric depth, soft volumetric light, detailed",
+   "seed": 10197
+  },
+  {
+   "id": "tree_v1",
+   "prompt": "a colossal ancient tree completely engulfed in roaring orange flames from roots to crown at night, burning branches, embers and fire raining down onto a dark forest, wide view, storybook illustration, ink and watercolor, moonlit palette of deep blues, silver and soft violet with warm amber accents, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, atmospheric depth, soft volumetric light, detailed",
+   "seed": 10208
+  },
+  {
+   "id": "tree_v2",
+   "prompt": "a colossal ancient tree completely engulfed in roaring orange flames from roots to crown at night, burning branches, embers and fire raining down onto a dark forest, wide view, storybook illustration, ink and watercolor, moonlit palette of deep blues, silver and soft violet with warm amber accents, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, atmospheric depth, soft volumetric light, detailed",
+   "seed": 10219
+  },
+  {
+   "id": "battle_v0",
+   "prompt": "an elf archer with long silver-white hair in a grey hooded cloak seen from behind, drawing a longbow and aiming an arrow, standing on a giant tree branch, a moonlit forest below full of orc torches, full moon, storybook illustration, ink and watercolor, moonlit palette of deep blues, silver and soft violet with warm amber accents, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, atmospheric depth, soft volumetric light, detailed",
+   "seed": 10230
+  },
+  {
+   "id": "battle_v1",
+   "prompt": "an elf archer with long silver-white hair in a grey hooded cloak seen from behind, drawing a longbow and aiming an arrow, standing on a giant tree branch, a moonlit forest below full of orc torches, full moon, storybook illustration, ink and watercolor, moonlit palette of deep blues, silver and soft violet with warm amber accents, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, atmospheric depth, soft volumetric light, detailed",
+   "seed": 10241
+  },
+  {
+   "id": "battle_v2",
+   "prompt": "an elf archer with long silver-white hair in a grey hooded cloak seen from behind, drawing a longbow and aiming an arrow, standing on a giant tree branch, a moonlit forest below full of orc torches, full moon, storybook illustration, ink and watercolor, moonlit palette of deep blues, silver and soft violet with warm amber accents, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, atmospheric depth, soft volumetric light, detailed",
+   "seed": 10252
+  }
+ ]
+}
