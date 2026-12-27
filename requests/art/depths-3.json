@@ -1,0 +1,52 @@
+{
+ "name": "depths-3",
+ "model": "SG161222/RealVisXL_V4.0",
+ "style": "",
+ "negative": "text, letters, watermark, logo, cartoon, anime, illustration, painting, diver, scuba diver, human, deformed, blurry, lowres, nsfw",
+ "width": 1024,
+ "height": 576,
+ "steps": 6,
+ "cfg": 1.5,
+ "shots": [
+  {
+   "id": "five_worlds",
+   "prompt": "a vertical cross-section of the ocean from bright blue surface to pitch black deep trench, gradient of light, cinematic, photorealistic underwater photography, cinematic, highly detailed, national geographic, deep sea documentary still",
+   "seed": 8102
+  },
+  {
+   "id": "look_up_sun",
+   "prompt": "view from underwater looking up at the sun shining through the ocean surface, shimmering light, photorealistic underwater photography, cinematic, highly detailed, national geographic, deep sea documentary still",
+   "seed": 8106
+  },
+  {
+   "id": "night_surface",
+   "prompt": "the ocean surface at night under the moon seen from below, dark blue, photorealistic underwater photography, cinematic, highly detailed, national geographic, deep sea documentary still",
+   "seed": 8110
+  },
+  {
+   "id": "anglerfish",
+   "prompt": "a deep sea anglerfish with a glowing lure in front of its toothy mouth in total darkness, photorealistic underwater photography, cinematic, highly detailed, national geographic, deep sea documentary still",
+   "seed": 8114
+  },
+  {
+   "id": "abyssal_plain",
+   "prompt": "a vast flat abyssal plain of soft grey mud on the deep sea floor, lit by a submersible light, empty, photorealistic underwater photography, cinematic, highly detailed, national geographic, deep sea documentary still",
+   "seed": 8118
+  },
+  {
+   "id": "marine_snow",
+   "prompt": "marine snow particles drifting down through dark deep water, lit by a spotlight, photorealistic underwater photography, cinematic, highly detailed, national geographic, deep sea documentary still",
+   "seed": 8122
+  },
+  {
+   "id": "lander_camera",
+   "prompt": "a scientific deep sea lander with cameras and lights resting on the trench floor in darkness, photorealistic underwater photography, cinematic, highly detailed, national geographic, deep sea documentary still",
+   "seed": 8126
+  },
+  {
+   "id": "look_up_far",
+   "prompt": "looking up from the deep ocean floor into endless darkness above, a few particles in light, photorealistic underwater photography, cinematic, highly detailed, national geographic, deep sea documentary still",
+   "seed": 8130
+  }
+ ]
+}
