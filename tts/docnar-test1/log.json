@@ -1,0 +1,44 @@
+[
+ {
+  "id": "t1",
+  "voice": "docnar",
+  "ok": true,
+  "sec": 70.5,
+  "dur": 6.16
+ },
+ {
+  "id": "t2",
+  "voice": "docnar",
+  "ok": true,
+  "sec": 33.5,
+  "dur": 2.64
+ },
+ {
+  "id": "t3",
+  "voice": "docnar",
+  "ok": true,
+  "sec": 71.6,
+  "dur": 7.48
+ },
+ {
+  "id": "t4",
+  "voice": "docnar",
+  "ok": true,
+  "sec": 44.4,
+  "dur": 3.96
+ },
+ {
+  "id": "t5",
+  "voice": "docnar",
+  "ok": true,
+  "sec": 54.9,
+  "dur": 5.48
+ },
+ {
+  "id": "t6",
+  "voice": "docnar",
+  "ok": true,
+  "sec": 28.4,
+  "dur": 1.96
+ }
+]
