@@ -1,0 +1,37 @@
+{
+ "name": "brand-icons-a",
+ "model": "SG161222/RealVisXL_V4.0",
+ "style": "",
+ "negative": "text, letters, watermark, logo, signature, cartoon, anime, people, faces, deformed, blurry, lowres, nsfw",
+ "width": 832,
+ "height": 832,
+ "steps": 6,
+ "cfg": 1.5,
+ "shots": [
+  {
+   "id": "icon_deeptime_1",
+   "prompt": "a saber-toothed cat skull fossil glowing in warm amber rim light on a pure black background, centered, symmetrical, iconic, photorealistic, cinematic lighting, ultra detailed, dramatic, 8k, award winning photograph",
+   "seed": 901
+  },
+  {
+   "id": "icon_deepblue_1",
+   "prompt": "a deep sea anglerfish glowing lure in pitch black water, single blue-white light, centered, iconic, mysterious, photorealistic, cinematic lighting, ultra detailed, dramatic, 8k, award winning photograph",
+   "seed": 901
+  },
+  {
+   "id": "icon_ancient_1",
+   "prompt": "an ancient carved T-shaped stone pillar with animal reliefs lit by torchlight on a black background, centered, iconic, photorealistic, cinematic lighting, ultra detailed, dramatic, 8k, award winning photograph",
+   "seed": 901
+  },
+  {
+   "id": "icon_lantern_1",
+   "prompt": "an old brass lantern glowing warmly on top of a closed ancient leather book, black background, centered, iconic, photorealistic, cinematic lighting, ultra detailed, dramatic, 8k, award winning photograph",
+   "seed": 901
+  },
+  {
+   "id": "icon_sacred_1",
+   "prompt": "an ancient parchment scroll partly unrolled under a single candle, soft golden light rays, black background, centered, iconic, photorealistic, cinematic lighting, ultra detailed, dramatic, 8k, award winning photograph",
+   "seed": 901
+  }
+ ]
+}
