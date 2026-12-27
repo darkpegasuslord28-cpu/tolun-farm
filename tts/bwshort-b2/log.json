@@ -1,0 +1,30 @@
+[
+ {
+  "id": "3e076b0e4b_0",
+  "voice": "n",
+  "ok": true,
+  "sec": 32.1,
+  "dur": 1.8
+ },
+ {
+  "id": "3e076b0e4b_1",
+  "voice": "n",
+  "ok": true,
+  "sec": 23.0,
+  "dur": 1.76
+ },
+ {
+  "id": "ac8c25aa77_0",
+  "voice": "n",
+  "ok": true,
+  "sec": 23.1,
+  "dur": 1.8
+ },
+ {
+  "id": "ac8c25aa77_1",
+  "voice": "n",
+  "ok": true,
+  "sec": 38.7,
+  "dur": 3.96
+ }
+]
