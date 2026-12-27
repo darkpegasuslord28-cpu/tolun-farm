@@ -1,0 +1,144 @@
+{
+ "name": "dmanisi-shb",
+ "lang": "en",
+ "voices": {
+  "n": {
+   "ref": "url:https://raw.githubusercontent.com/darkpegasuslord28-cpu/tolun-farm/main/refs/docnar_en.wav"
+  }
+ },
+ "lines": [
+  {
+   "id": "457ec70c65_0",
+   "voice": "n",
+   "text": "These humans stole food from saber-toothed cats.",
+   "exag": 0.8,
+   "cfg": 0.3
+  },
+  {
+   "id": "edba14c9f4_0",
+   "voice": "n",
+   "text": "Dmanisi, Georgia.",
+   "exag": 0.73,
+   "cfg": 0.45
+  },
+  {
+   "id": "edba14c9f4_1",
+   "voice": "n",
+   "text": "One point eight million years ago.",
+   "exag": 0.58,
+   "cfg": 0.45
+  },
+  {
+   "id": "a91ef78ccf_0",
+   "voice": "n",
+   "text": "They were small.",
+   "exag": 0.6,
+   "cfg": 0.5
+  },
+  {
+   "id": "a91ef78ccf_1",
+   "voice": "n",
+   "text": "Forty to fifty kilograms, with brains less than half the size of ours.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "6f88ba5e05_0",
+   "voice": "n",
+   "text": "And the valley was full of killers.",
+   "exag": 0.7,
+   "cfg": 0.35
+  },
+  {
+   "id": "6f88ba5e05_1",
+   "voice": "n",
+   "text": "Megantereon.",
+   "exag": 0.85,
+   "cfg": 0.35
+  },
+  {
+   "id": "6f88ba5e05_2",
+   "voice": "n",
+   "text": "Homotherium.",
+   "exag": 0.85,
+   "cfg": 0.35
+  },
+  {
+   "id": "6f88ba5e05_3",
+   "voice": "n",
+   "text": "Hyenas.",
+   "exag": 0.85,
+   "cfg": 0.35
+  },
+  {
+   "id": "6f88ba5e05_4",
+   "voice": "n",
+   "text": "Bears.",
+   "exag": 0.85,
+   "cfg": 0.35
+  },
+  {
+   "id": "0d901a6a05_0",
+   "voice": "n",
+   "text": "Archaeologists found piles of ordinary stones carried up to the site.",
+   "exag": 0.7,
+   "cfg": 0.35
+  },
+  {
+   "id": "0d901a6a05_1",
+   "voice": "n",
+   "text": "Not tools.",
+   "exag": 0.85,
+   "cfg": 0.35
+  },
+  {
+   "id": "0d901a6a05_2",
+   "voice": "n",
+   "text": "Just rocks.",
+   "exag": 0.85,
+   "cfg": 0.35
+  },
+  {
+   "id": "31a99e1dfd_0",
+   "voice": "n",
+   "text": "One idea: ammunition.",
+   "exag": 0.85,
+   "cfg": 0.35
+  },
+  {
+   "id": "31a99e1dfd_1",
+   "voice": "n",
+   "text": "Throw stones, drive the cat off its kill, grab the meat, and run.",
+   "exag": 0.7,
+   "cfg": 0.35
+  },
+  {
+   "id": "7ba44ef5a2_0",
+   "voice": "n",
+   "text": "Dangerous.",
+   "exag": 0.73,
+   "cfg": 0.45
+  },
+  {
+   "id": "7ba44ef5a2_1",
+   "voice": "n",
+   "text": "Desperate.",
+   "exag": 0.73,
+   "cfg": 0.45
+  },
+  {
+   "id": "7ba44ef5a2_2",
+   "voice": "n",
+   "text": "And maybe exactly how they survived.",
+   "exag": 0.58,
+   "cfg": 0.45
+  },
+  {
+   "id": "c759cfd92f_0",
+   "voice": "n",
+   "text": "The full story of these humans is one of the strangest in our past.",
+   "exag": 0.58,
+   "cfg": 0.45
+  }
+ ]
+}
