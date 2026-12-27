@@ -1,0 +1,18 @@
+{
+ "name": "tolun-kukla-eksik-a42",
+ "lang": "tr",
+ "tracks": [
+  {
+   "id": "eksik_a42",
+   "title": "Bir Tek Sen Eksiksin",
+   "caption": "very deep resonant bass baritone male voice answered by soft children's choir, slow nostalgic waltz, music box, upright piano, baglama, soft strings, snowy new year's night, bittersweet, clear diction",
+   "bpm": 72,
+   "keyscale": "A minor",
+   "lyrics": "[Chorus - male vocal, very deep resonant bass baritone, slow, sung immediately]\nTombala torbası şıngırdar, sofrada portakal kokusu\ntelevizyonda eski bir film, camda buğulu yılbaşı\n\n[Chorus - children's choir, soft and high, in unison]\nHerkes burada, gülüyoruz, bir tek sen eksiksin\nboş sandalyene bir tabak koydum, belki gelirsin\n\n[Outro - deep male voice and children's choir together, soft]",
+   "duration": 52,
+   "steps": 14,
+   "lang": "tr",
+   "seed": 42
+  }
+ ]
+}

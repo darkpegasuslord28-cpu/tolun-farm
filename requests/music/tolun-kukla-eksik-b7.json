@@ -1,0 +1,18 @@
+{
+ "name": "tolun-kukla-eksik-b7",
+ "lang": "tr",
+ "tracks": [
+  {
+   "id": "eksik_b7",
+   "title": "Bir Tek Sen Eksiksin",
+   "caption": "husky smoky female contralto answered by bright young boy voice, retro 1980s Turkish synth pop ballad, soft drum machine, warm analog synth pads, glockenspiel, fretless bass, new year's eve living room, nostalgic, clear diction",
+   "bpm": 80,
+   "keyscale": "E minor",
+   "lyrics": "[Chorus - female vocal, husky smoky contralto, sung immediately]\nTombala torbası şıngırdar, sofrada portakal kokusu\ntelevizyonda eski bir film, camda buğulu yılbaşı\n\n[Chorus - young boy solo, bright clear high voice]\nHerkes burada, gülüyoruz, bir tek sen eksiksin\nboş sandalyene bir tabak koydum, belki gelirsin\n\n[Outro - both voices together, soft]",
+   "duration": 52,
+   "steps": 14,
+   "lang": "tr",
+   "seed": 7
+  }
+ ]
+}
