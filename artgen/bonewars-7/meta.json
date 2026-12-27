@@ -1,0 +1,31 @@
+{
+ "name": "bonewars-7",
+ "model": "SG161222/RealVisXL_V4.0",
+ "license": "CreativeML OpenRAIL-M (model); outputs ours",
+ "shots": [
+  {
+   "id": "empty_study",
+   "prompt": "an empty 19th century study with dusty fossil shelves half empty, sunlight through window, melancholic, photorealistic, cinematic, golden hour light, soft haze, highly detailed, 35mm film, documentary still",
+   "seed": 5024,
+   "sec": 258.7
+  },
+  {
+   "id": "candle_out",
+   "prompt": "a candle just blown out with a thin trail of smoke on a desk beside a fossil skull, dark study, photorealistic, cinematic, golden hour light, soft haze, highly detailed, 35mm film, documentary still",
+   "seed": 5025,
+   "sec": 252.8
+  },
+  {
+   "id": "museum_kids",
+   "prompt": "children seen from behind looking up at a giant dinosaur skeleton in a modern natural history museum, warm light, wonder, photorealistic, cinematic, golden hour light, soft haze, highly detailed, 35mm film, documentary still",
+   "seed": 5026,
+   "sec": 253.9
+  },
+  {
+   "id": "museum_skeleton",
+   "prompt": "a giant sauropod skeleton in a natural history museum hall, low angle, dramatic light, photorealistic, cinematic, golden hour light, soft haze, highly detailed, 35mm film, documentary still",
+   "seed": 5027,
+   "sec": 252.4
+  }
+ ]
+}
