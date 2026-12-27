@@ -32,9 +32,9 @@ jobs:
       - if: steps.r.outputs.req != ''
         run: |
           R="https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git"
-          for i in 1 2 3 4 5 6; do
+          for i in $(seq 1 20); do
             rm -rf /tmp/tc && mkdir -p /tmp/tc && cd /tmp/tc && git init -q && git config user.name "tolun-farm-bot" && git config user.email "actions@users.noreply.github.com"
             if git fetch -q --depth 1 "$R" tts-cache; then git checkout -q -b tts-cache FETCH_HEAD; else git checkout -q -b tts-cache; fi
             mkdir -p tts && cp -r $GITHUB_WORKSPACE/tts/* tts/ && git add -A && git commit -qm "tts: ${{ steps.r.outputs.req }}" || exit 0
-            git push -q "$R" tts-cache && exit 0; sleep $((RANDOM % 20 + 5))
+            git push -q "$R" tts-cache && exit 0; sleep $((RANDOM % 40 + 5))
           done; exit 1
