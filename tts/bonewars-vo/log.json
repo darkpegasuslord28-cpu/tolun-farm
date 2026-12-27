@@ -1,0 +1,177 @@
+[
+ {
+  "id": "8b2e748c6d_2",
+  "voice": "n",
+  "ok": true,
+  "sec": 32.6,
+  "dur": 2.6
+ },
+ {
+  "id": "ac5e26b572_1",
+  "voice": "n",
+  "ok": true,
+  "sec": 24.6,
+  "dur": 3.72
+ },
+ {
+  "id": "ef07e88711_1",
+  "voice": "n",
+  "ok": true,
+  "sec": 18.5,
+  "dur": 2.2
+ },
+ {
+  "id": "cb2b201207_0",
+  "voice": "n",
+  "ok": true,
+  "sec": 19.3,
+  "dur": 2.48
+ },
+ {
+  "id": "72ef6e0f74_1",
+  "voice": "n",
+  "ok": true,
+  "sec": 27.4,
+  "dur": 4.32
+ },
+ {
+  "id": "c5111e7941_1",
+  "voice": "n",
+  "ok": true,
+  "sec": 19.2,
+  "dur": 2.48
+ },
+ {
+  "id": "ec85f8a307_2",
+  "voice": "n",
+  "ok": true,
+  "sec": 16.5,
+  "dur": 1.68
+ },
+ {
+  "id": "ae00e7cbd1_0",
+  "voice": "n",
+  "ok": true,
+  "sec": 19.8,
+  "dur": 2.56
+ },
+ {
+  "id": "580f3d53f2_0",
+  "voice": "n",
+  "ok": true,
+  "sec": 31.6,
+  "dur": 5.44
+ },
+ {
+  "id": "e33bdd434c_1",
+  "voice": "n",
+  "ok": true,
+  "sec": 18.1,
+  "dur": 2.08
+ },
+ {
+  "id": "13d301137d_0",
+  "voice": "n",
+  "ok": true,
+  "sec": 24.2,
+  "dur": 3.56
+ },
+ {
+  "id": "9937ffd186_0",
+  "voice": "n",
+  "ok": true,
+  "sec": 35.4,
+  "dur": 6.24
+ },
+ {
+  "id": "5f253c3809_1",
+  "voice": "n",
+  "ok": true,
+  "sec": 30.9,
+  "dur": 5.36
+ },
+ {
+  "id": "003f8828a8_0",
+  "voice": "n",
+  "ok": true,
+  "sec": 25.3,
+  "dur": 3.84
+ },
+ {
+  "id": "4f7b802828_0",
+  "voice": "n",
+  "ok": true,
+  "sec": 22.8,
+  "dur": 3.24
+ },
+ {
+  "id": "a4925b4f15_0",
+  "voice": "n",
+  "ok": true,
+  "sec": 32.1,
+  "dur": 5.48
+ },
+ {
+  "id": "09e5c9beac_1",
+  "voice": "n",
+  "ok": true,
+  "sec": 22.6,
+  "dur": 3.24
+ },
+ {
+  "id": "bec1e0d520_1",
+  "voice": "n",
+  "ok": true,
+  "sec": 18.4,
+  "dur": 2.12
+ },
+ {
+  "id": "13618dcc55_1",
+  "voice": "n",
+  "ok": true,
+  "sec": 36.3,
+  "dur": 6.44
+ },
+ {
+  "id": "fd5cf2b9d1_0",
+  "voice": "n",
+  "ok": true,
+  "sec": 33.5,
+  "dur": 6.0
+ },
+ {
+  "id": "5b3de4999a_0",
+  "voice": "n",
+  "ok": true,
+  "sec": 36.8,
+  "dur": 6.68
+ },
+ {
+  "id": "acfaf939c5_1",
+  "voice": "n",
+  "ok": true,
+  "sec": 18.9,
+  "dur": 2.24
+ },
+ {
+  "id": "6121cb9144_0",
+  "voice": "n",
+  "ok": true,
+  "sec": 18.0,
+  "dur": 2.08
+ },
+ {
+  "id": "f3b494ede1_1",
+  "voice": "n",
+  "ok": true,
+  "sec": 29.0,
+  "dur": 4.56
+ },
+ {
+  "id": "2ef4dc9430_2",
+  "voice": "n",
+  "ok": true,
+  "sec": 25.2,
+  "dur": 3.8
+ }
+]
