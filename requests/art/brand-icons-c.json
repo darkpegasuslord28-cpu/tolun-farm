@@ -1,0 +1,22 @@
+{
+ "name": "brand-icons-c",
+ "model": "SG161222/RealVisXL_V4.0",
+ "style": "",
+ "negative": "text, letters, watermark, logo, signature, cartoon, anime, people, faces, deformed, blurry, lowres, nsfw",
+ "width": 832,
+ "height": 832,
+ "steps": 6,
+ "cfg": 1.5,
+ "shots": [
+  {
+   "id": "icon_deeptime_3",
+   "prompt": "side view of a Smilodon saber-toothed cat fossil skull with two huge long upper saber fangs, glowing in warm amber rim light on a pure black background, centered, iconic, photorealistic, cinematic lighting, ultra detailed",
+   "seed": 933
+  },
+  {
+   "id": "icon_deeptime_4",
+   "prompt": "side view of a Smilodon saber-toothed cat fossil skull with two huge long upper saber fangs, glowing in warm amber rim light on a pure black background, centered, iconic, photorealistic, cinematic lighting, ultra detailed",
+   "seed": 934
+  }
+ ]
+}
