@@ -1,0 +1,116 @@
+{
+ "name": "depths-vo",
+ "lang": "en",
+ "voices": {
+  "n": {
+   "ref": "url:https://raw.githubusercontent.com/darkpegasuslord28-cpu/tolun-farm/main/refs/docnar_en.wav"
+  }
+ },
+ "lines": [
+  {
+   "id": "8ed996ca1f_0",
+   "voice": "n",
+   "text": "Every ten metres, the weight of another whole atmosphere presses down on you.",
+   "exag": 0.7,
+   "cfg": 0.35
+  },
+  {
+   "id": "21accce045_1",
+   "voice": "n",
+   "text": "From the surface, down to two hundred metres.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "f93251363c_0",
+   "voice": "n",
+   "text": "And yet, this bright layer is only about three percent of the entire ocean.",
+   "exag": 0.58,
+   "cfg": 0.45
+  },
+  {
+   "id": "4de3e6e07d_2",
+   "voice": "n",
+   "text": "Because it is about to disappear.",
+   "exag": 0.58,
+   "cfg": 0.45
+  },
+  {
+   "id": "6e4d488208_0",
+   "voice": "n",
+   "text": "So the animals here have learned to hide.",
+   "exag": 0.7,
+   "cfg": 0.35
+  },
+  {
+   "id": "4e86e90ea1_0",
+   "voice": "n",
+   "text": "It happens across the whole planet, every single night.",
+   "exag": 0.58,
+   "cfg": 0.45
+  },
+  {
+   "id": "e47f5f39ca_2",
+   "voice": "n",
+   "text": "It is pitch black.",
+   "exag": 0.5,
+   "cfg": 0.3
+  },
+  {
+   "id": "957dcf44bf_0",
+   "voice": "n",
+   "text": "Food is rare in the dark.",
+   "exag": 0.5,
+   "cfg": 0.3
+  },
+  {
+   "id": "74f50d5b05_1",
+   "voice": "n",
+   "text": "Cuvier's beaked whale.",
+   "exag": 0.73,
+   "cfg": 0.45
+  },
+  {
+   "id": "8ddcfa4ae5_0",
+   "voice": "n",
+   "text": "This is the deep sea floor.",
+   "exag": 0.5,
+   "cfg": 0.3
+  },
+  {
+   "id": "6ed7c050bc_1",
+   "voice": "n",
+   "text": "Basket stars wave their tangled arms in the current.",
+   "exag": 0.58,
+   "cfg": 0.45
+  },
+  {
+   "id": "a69a4437c4_0",
+   "voice": "n",
+   "text": "And then, the floor opens up.",
+   "exag": 0.5,
+   "cfg": 0.3
+  },
+  {
+   "id": "b55f67da80_0",
+   "voice": "n",
+   "text": "Very few kinds of animals can survive it.",
+   "exag": 0.5,
+   "cfg": 0.3
+  },
+  {
+   "id": "c86a24a568_0",
+   "voice": "n",
+   "text": "Below that, the trench keeps going.",
+   "exag": 0.5,
+   "cfg": 0.3
+  },
+  {
+   "id": "2f40d36e92_0",
+   "voice": "n",
+   "text": "Somewhere far above you, there is sunlight, and reefs, and dolphins.",
+   "exag": 0.58,
+   "cfg": 0.45
+  }
+ ]
+}
