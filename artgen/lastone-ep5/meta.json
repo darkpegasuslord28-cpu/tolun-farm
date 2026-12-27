@@ -1,0 +1,43 @@
+{
+ "name": "lastone-ep5",
+ "model": "Lykon/dreamshaper-8",
+ "license": "CreativeML OpenRAIL-M (model); outputs ours",
+ "shots": [
+  {
+   "id": "swamp1",
+   "prompt": "flooded cypress forest of the american south, huge old bald cypress trunks with hanging moss, still green water, golden mist, warm early morning light",
+   "seed": 4101,
+   "sec": 250.0
+  },
+  {
+   "id": "swamp2",
+   "prompt": "flooded cypress forest of the american south, huge old bald cypress trunks with hanging moss, still green water, golden mist, warm early morning light",
+   "seed": 4202,
+   "sec": 252.5
+  },
+  {
+   "id": "orchard1",
+   "prompt": "old apple orchard on a hillside in autumn, rows of apple trees with red fruit, split rail wooden fence, dry golden grass, low orange evening sun",
+   "seed": 4301,
+   "sec": 253.3
+  },
+  {
+   "id": "orchard2",
+   "prompt": "old apple orchard on a hillside in autumn, rows of apple trees with red fruit, split rail wooden fence, dry golden grass, low orange evening sun",
+   "seed": 4402,
+   "sec": 252.4
+  },
+  {
+   "id": "aviary1",
+   "prompt": "empty interior of a victorian garden aviary pavilion, tall arched windows with iron lattice, dark teal painted wood, bare winter trees and falling snow outside, soft blue grey light",
+   "seed": 4501,
+   "sec": 251.4
+  },
+  {
+   "id": "aviary2",
+   "prompt": "empty interior of a victorian garden aviary pavilion, tall arched windows with iron lattice, dark teal painted wood, bare winter trees and falling snow outside, soft blue grey light",
+   "seed": 4602,
+   "sec": 251.3
+  }
+ ]
+}
