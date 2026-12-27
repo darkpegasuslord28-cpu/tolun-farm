@@ -1,0 +1,52 @@
+{
+ "name": "depths-1",
+ "model": "SG161222/RealVisXL_V4.0",
+ "style": "",
+ "negative": "text, letters, watermark, logo, cartoon, anime, illustration, painting, diver, scuba diver, human, deformed, blurry, lowres, nsfw",
+ "width": 1024,
+ "height": 576,
+ "steps": 6,
+ "cfg": 1.5,
+ "shots": [
+  {
+   "id": "sinking_pov",
+   "prompt": "first person view sinking below the ocean surface, sunbeams through blue water, bubbles, looking down into darkness, photorealistic underwater photography, cinematic, highly detailed, national geographic, deep sea documentary still",
+   "seed": 8100
+  },
+  {
+   "id": "plankton_light",
+   "prompt": "macro view of tiny drifting plankton glowing in sunlit blue water, photorealistic underwater photography, cinematic, highly detailed, national geographic, deep sea documentary still",
+   "seed": 8104
+  },
+  {
+   "id": "hatchetfish",
+   "prompt": "a silvery deep sea hatchetfish with glowing belly photophores in dark blue water, photorealistic underwater photography, cinematic, highly detailed, national geographic, deep sea documentary still",
+   "seed": 8108
+  },
+  {
+   "id": "pitch_black",
+   "prompt": "pitch black deep ocean water with a few tiny blue bioluminescent sparks, photorealistic underwater photography, cinematic, highly detailed, national geographic, deep sea documentary still",
+   "seed": 8112
+  },
+  {
+   "id": "sperm_whale_dive",
+   "prompt": "a sperm whale diving down into dark deep water, shafts of faint light above, photorealistic underwater photography, cinematic, highly detailed, national geographic, deep sea documentary still",
+   "seed": 8116
+  },
+  {
+   "id": "sea_spider",
+   "prompt": "a long-legged giant sea spider walking on the deep sea floor and a basket star, submersible light, photorealistic underwater photography, cinematic, highly detailed, national geographic, deep sea documentary still",
+   "seed": 8120
+  },
+  {
+   "id": "trench_walls",
+   "prompt": "steep dark rock walls of a deep ocean trench descending into darkness, submersible light, photorealistic underwater photography, cinematic, highly detailed, national geographic, deep sea documentary still",
+   "seed": 8124
+  },
+  {
+   "id": "deepest_dark",
+   "prompt": "absolute darkness of the deepest ocean trench, faint particles in a single beam of light, photorealistic underwater photography, cinematic, highly detailed, national geographic, deep sea documentary still",
+   "seed": 8128
+  }
+ ]
+}
