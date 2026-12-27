@@ -1,0 +1,41 @@
+{
+ "name": "miya-book-6",
+ "style": "",
+ "negative": "text, letters, words, watermark, logo, signature, photo, 3d render, cgi, blurry, lowres, deformed hands, extra limbs, extra fingers, nsfw, anime, cleavage, nude, purple armor",
+ "width": 1024,
+ "height": 704,
+ "steps": 6,
+ "cfg": 1.5,
+ "shots": [
+  {
+   "id": "abyss_v0",
+   "prompt": "a vast burning plain with a red glowing chasm in the earth, a horde of shadowy horned demons facing an army of armored human knights, stalemate, smoke, wide view, storybook illustration, ink and watercolor, moonlit palette of deep blues, silver and soft violet with warm amber accents, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, atmospheric depth, soft volumetric light, detailed",
+   "seed": 6310
+  },
+  {
+   "id": "abyss_v1",
+   "prompt": "a vast burning plain with a red glowing chasm in the earth, a horde of shadowy horned demons facing an army of armored human knights, stalemate, smoke, wide view, storybook illustration, ink and watercolor, moonlit palette of deep blues, silver and soft violet with warm amber accents, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, atmospheric depth, soft volumetric light, detailed",
+   "seed": 6317
+  },
+  {
+   "id": "abyss_v2",
+   "prompt": "a vast burning plain with a red glowing chasm in the earth, a horde of shadowy horned demons facing an army of armored human knights, stalemate, smoke, wide view, storybook illustration, ink and watercolor, moonlit palette of deep blues, silver and soft violet with warm amber accents, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, atmospheric depth, soft volumetric light, detailed",
+   "seed": 6324
+  },
+  {
+   "id": "council_v0",
+   "prompt": "a great hall inside a giant hollow tree lit by lanterns, a tall elf man with long pale gold hair in simple white and green robes holding a plain wooden staff, seen from behind, face hidden standing and arguing before a divided crowd of elves with long pointed ears in simple grey and green cloaks, tension, storybook illustration, ink and watercolor, moonlit palette of deep blues, silver and soft violet with warm amber accents, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, atmospheric depth, soft volumetric light, detailed",
+   "seed": 6331
+  },
+  {
+   "id": "council_v1",
+   "prompt": "a great hall inside a giant hollow tree lit by lanterns, a tall elf man with long pale gold hair in simple white and green robes holding a plain wooden staff, seen from behind, face hidden standing and arguing before a divided crowd of elves with long pointed ears in simple grey and green cloaks, tension, storybook illustration, ink and watercolor, moonlit palette of deep blues, silver and soft violet with warm amber accents, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, atmospheric depth, soft volumetric light, detailed",
+   "seed": 6338
+  },
+  {
+   "id": "council_v2",
+   "prompt": "a great hall inside a giant hollow tree lit by lanterns, a tall elf man with long pale gold hair in simple white and green robes holding a plain wooden staff, seen from behind, face hidden standing and arguing before a divided crowd of elves with long pointed ears in simple grey and green cloaks, tension, storybook illustration, ink and watercolor, moonlit palette of deep blues, silver and soft violet with warm amber accents, fine ink linework, hand-painted, aged paper texture, dark fantasy fairy tale, atmospheric depth, soft volumetric light, detailed",
+   "seed": 6345
+  }
+ ]
+}
