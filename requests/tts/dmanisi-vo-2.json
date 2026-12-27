@@ -1,0 +1,165 @@
+{
+ "name": "dmanisi-vo",
+ "lang": "en",
+ "voices": {
+  "n": {
+   "ref": "url:https://raw.githubusercontent.com/darkpegasuslord28-cpu/tolun-farm/main/refs/docnar_en.wav"
+  }
+ },
+ "lines": [
+  {
+   "id": "30a4c2f3fe_0",
+   "voice": "n",
+   "text": "On a rocky hill above a lake, a small group of humans huddle together.",
+   "exag": 0.5,
+   "cfg": 0.3
+  },
+  {
+   "id": "a9f98328bf_1",
+   "voice": "n",
+   "text": "And of everything that tried to kill them.",
+   "exag": 0.58,
+   "cfg": 0.45
+  },
+  {
+   "id": "c29568b74f_0",
+   "voice": "n",
+   "text": "Some of them ended up here.",
+   "exag": 0.58,
+   "cfg": 0.45
+  },
+  {
+   "id": "f7e1b7fbf8_0",
+   "voice": "n",
+   "text": "They were small.",
+   "exag": 0.6,
+   "cfg": 0.5
+  },
+  {
+   "id": "1cb0743d3f_0",
+   "voice": "n",
+   "text": "But whatever their name, they had done something astonishing.",
+   "exag": 0.58,
+   "cfg": 0.45
+  },
+  {
+   "id": "c9aedba4f1_0",
+   "voice": "n",
+   "text": "Herds of deer moved through the trees.",
+   "exag": 0.58,
+   "cfg": 0.45
+  },
+  {
+   "id": "4ebf517ee0_1",
+   "voice": "n",
+   "text": "A giant ostrich.",
+   "exag": 0.73,
+   "cfg": 0.45
+  },
+  {
+   "id": "34ab55e493_0",
+   "voice": "n",
+   "text": "What they had were stones.",
+   "exag": 0.6,
+   "cfg": 0.5
+  },
+  {
+   "id": "3aaa1747f1_1",
+   "voice": "n",
+   "text": "Piles of ordinary stones.",
+   "exag": 0.85,
+   "cfg": 0.35
+  },
+  {
+   "id": "c886c7371c_0",
+   "voice": "n",
+   "text": "The valley belonged to the killers.",
+   "exag": 0.7,
+   "cfg": 0.35
+  },
+  {
+   "id": "36a340fd61_0",
+   "voice": "n",
+   "text": "Hyenas.",
+   "exag": 0.95,
+   "cfg": 0.3
+  },
+  {
+   "id": "6c8c2b0938_2",
+   "voice": "n",
+   "text": "And you would carry a stone in your hand.",
+   "exag": 0.7,
+   "cfg": 0.35
+  },
+  {
+   "id": "a6a4c55f21_0",
+   "voice": "n",
+   "text": "One idea is that the humans of Dmanisi threw stones to drive the predators away from their kills.",
+   "exag": 0.7,
+   "cfg": 0.35
+  },
+  {
+   "id": "5290011b27_0",
+   "voice": "n",
+   "text": "And with sharp flakes, they could cut the meat from the bone, and smash the bones open for marrow.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "75b5b76355_1",
+   "voice": "n",
+   "text": "It belonged to an old individual.",
+   "exag": 0.4,
+   "cfg": 0.3
+  },
+  {
+   "id": "78b928a3b4_2",
+   "voice": "n",
+   "text": "No cooking pots.",
+   "exag": 0.55,
+   "cfg": 0.3
+  },
+  {
+   "id": "3c8af39b18_0",
+   "voice": "n",
+   "text": "We may never know for sure.",
+   "exag": 0.4,
+   "cfg": 0.3
+  },
+  {
+   "id": "cbadeaf55c_0",
+   "voice": "n",
+   "text": "Fewer plants.",
+   "exag": 0.85,
+   "cfg": 0.35
+  },
+  {
+   "id": "51a5188a08_0",
+   "voice": "n",
+   "text": "And here is something unsettling.",
+   "exag": 0.85,
+   "cfg": 0.35
+  },
+  {
+   "id": "2ebc3b986c_0",
+   "voice": "n",
+   "text": "When scientists finally dug them up, they changed the story of human evolution.",
+   "exag": 0.58,
+   "cfg": 0.45
+  },
+  {
+   "id": "0ca42da6c0_1",
+   "voice": "n",
+   "text": "Not the fastest.",
+   "exag": 0.6,
+   "cfg": 0.5
+  },
+  {
+   "id": "7a1d60245d_1",
+   "voice": "n",
+   "text": "Because in a way, we are still walking it.",
+   "exag": 0.58,
+   "cfg": 0.45
+  }
+ ]
+}
