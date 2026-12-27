@@ -1,0 +1,32 @@
+{
+ "name": "bonewars-3",
+ "model": "SG161222/RealVisXL_V4.0",
+ "style": "",
+ "negative": "text, letters, watermark, logo, signature, cartoon, anime, illustration, painting, deformed, blurry, lowres, extra limbs, close-up face, modern clothing, nsfw",
+ "width": 1024,
+ "height": 576,
+ "steps": 6,
+ "cfg": 1.5,
+ "shots": [
+  {
+   "id": "marl_pit",
+   "prompt": "a 19th century marl pit in New Jersey with workers digging, wooden carts, golden morning light, seen from far, photorealistic, cinematic, golden hour light, soft haze, highly detailed, 35mm film, documentary still",
+   "seed": 5008
+  },
+  {
+   "id": "railroad_west",
+   "prompt": "a steam locomotive crossing the vast American West prairie in the 1870s at golden hour, smoke trail, photorealistic, cinematic, golden hour light, soft haze, highly detailed, 35mm film, documentary still",
+   "seed": 5009
+  },
+  {
+   "id": "badlands_dawn",
+   "prompt": "vast eroded badlands of Wyoming at dawn, layered rock, long shadows, empty, epic, photorealistic, cinematic, golden hour light, soft haze, highly detailed, 35mm film, documentary still",
+   "seed": 5010
+  },
+  {
+   "id": "telegraph",
+   "prompt": "close-up of a 19th century telegraph key and a hand-written telegram on a wooden desk, warm lamp light, photorealistic, cinematic, golden hour light, soft haze, highly detailed, 35mm film, documentary still",
+   "seed": 5011
+  }
+ ]
+}
