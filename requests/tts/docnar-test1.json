@@ -1,0 +1,53 @@
+{
+ "name": "docnar-test1",
+ "lang": "en",
+ "voices": {
+  "docnar": {
+   "ref": "url:https://raw.githubusercontent.com/darkpegasuslord28-cpu/tolun-farm/main/refs/docnar_en.wav"
+  }
+ },
+ "lines": [
+  {
+   "id": "t1",
+   "voice": "docnar",
+   "text": "Wyoming, 1879. In the middle of the night, a group of men are smashing bones with hammers.",
+   "exag": 0.5,
+   "cfg": 0.3
+  },
+  {
+   "id": "t2",
+   "voice": "docnar",
+   "text": "They are destroying them on purpose.",
+   "exag": 0.75,
+   "cfg": 0.3
+  },
+  {
+   "id": "t3",
+   "voice": "docnar",
+   "text": "In 1864, the two men met in Berlin. They spent days together, walking, talking about fossils. They were friends.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "t4",
+   "voice": "docnar",
+   "text": "There was just one problem. Cope had put the head on the wrong end.",
+   "exag": 0.7,
+   "cfg": 0.35
+  },
+  {
+   "id": "t5",
+   "voice": "docnar",
+   "text": "Treasures that had waited millions of years to be found, destroyed in a single night.",
+   "exag": 0.4,
+   "cfg": 0.3
+  },
+  {
+   "id": "t6",
+   "voice": "docnar",
+   "text": "So, was it worth it?",
+   "exag": 0.55,
+   "cfg": 0.3
+  }
+ ]
+}
