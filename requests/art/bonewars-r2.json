@@ -1,0 +1,27 @@
+{
+ "name": "bonewars-r2",
+ "model": "SG161222/RealVisXL_V4.0",
+ "style": "",
+ "negative": "text, letters, watermark, logo, cartoon, anime, illustration, rhinoceros, rhino, mammal, jeans, modern clothing, sneakers, deformed, blurry, lowres, extra limbs, close-up face, nsfw",
+ "width": 1024,
+ "height": 576,
+ "steps": 6,
+ "cfg": 1.5,
+ "shots": [
+  {
+   "id": "railroad_men",
+   "prompt": "two 1870s railroad workers in wool trousers, suspenders, vests and wide-brim hats seen from behind standing beside a lonely railway line in the Wyoming prairie, photorealistic, cinematic, golden hour, soft haze, 35mm film, documentary still",
+   "seed": 901
+  },
+  {
+   "id": "stego",
+   "prompt": "a Stegosaurus dinosaur, small narrow head, double row of tall diamond-shaped bony plates along its arched back, four tail spikes, walking through a misty Jurassic conifer forest, realistic paleoart, photorealistic, cinematic, golden hour, soft haze, 35mm film, documentary still",
+   "seed": 902
+  },
+  {
+   "id": "stego_b",
+   "prompt": "a Stegosaurus dinosaur seen from the side, tiny head low to the ground, tall bony back plates, spiked tail, Jurassic plain at golden hour, realistic paleoart, photorealistic, cinematic, golden hour, soft haze, 35mm film, documentary still",
+   "seed": 903
+  }
+ ]
+}
