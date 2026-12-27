@@ -1,0 +1,37 @@
+{
+ "name": "bonewars-x1",
+ "model": "SG161222/RealVisXL_V4.0",
+ "style": "",
+ "negative": "text, letters, watermark, logo, signature, cartoon, anime, illustration, painting, deformed, blurry, lowres, extra limbs, close-up face, modern clothing, nsfw",
+ "width": 1024,
+ "height": 576,
+ "steps": 6,
+ "cfg": 1.5,
+ "shots": [
+  {
+   "id": "antelope_station",
+   "prompt": "a small 19th century railway station on the Nebraska prairie, workers near a dug well, a man in a long coat seen from behind looking at bones, golden hour, photorealistic, cinematic, golden hour light, soft haze, highly detailed, 35mm film, documentary still",
+   "seed": 5200
+  },
+  {
+   "id": "tiny_horses",
+   "prompt": "a small herd of tiny prehistoric horses the size of dogs in a misty ancient forest, realistic, golden light, photorealistic, cinematic, golden hour light, soft haze, highly detailed, 35mm film, documentary still",
+   "seed": 5201
+  },
+  {
+   "id": "plains_camp",
+   "prompt": "a Lakota tipi camp on the Great Plains at golden hour in the 1870s, seen from far away, horses grazing, peaceful, photorealistic, cinematic, golden hour light, soft haze, highly detailed, 35mm film, documentary still",
+   "seed": 5202
+  },
+  {
+   "id": "hesperornis",
+   "prompt": "a prehistoric toothed diving bird Hesperornis swimming in a shallow ancient sea, realistic, sunlight, photorealistic, cinematic, golden hour light, soft haze, highly detailed, 35mm film, documentary still",
+   "seed": 5203
+  },
+  {
+   "id": "tent_candle",
+   "prompt": "inside a canvas expedition tent at night in the 1870s, a candle, papers and fossil fragments on a camp table, a pen, photorealistic, cinematic, golden hour light, soft haze, highly detailed, 35mm film, documentary still",
+   "seed": 5204
+  }
+ ]
+}
