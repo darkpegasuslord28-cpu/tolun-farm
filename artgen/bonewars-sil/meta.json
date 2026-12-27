@@ -1,0 +1,31 @@
+{
+ "name": "bonewars-sil",
+ "model": "Lykon/dreamshaper-8",
+ "license": "CreativeML OpenRAIL-M (model); outputs ours",
+ "shots": [
+  {
+   "id": "sil_stego",
+   "prompt": "solid black silhouette of a stegosaurus in side view, plain white background, flat, clean edges, scientific illustration",
+   "seed": 6000,
+   "sec": 184.5
+  },
+  {
+   "id": "sil_apato",
+   "prompt": "solid black silhouette of an apatosaurus long-necked dinosaur in side view, plain white background, flat, clean edges",
+   "seed": 6001,
+   "sec": 184.9
+  },
+  {
+   "id": "sil_human",
+   "prompt": "solid black silhouette of a standing adult man in side view, plain white background, flat, clean edges",
+   "seed": 6002,
+   "sec": 185.5
+  },
+  {
+   "id": "sil_elasmo",
+   "prompt": "solid black silhouette of an elasmosaurus plesiosaur with a very long neck in side view, plain white background, flat, clean edges",
+   "seed": 6003,
+   "sec": 187.5
+  }
+ ]
+}
