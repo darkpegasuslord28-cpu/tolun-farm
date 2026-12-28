@@ -1,0 +1,144 @@
+{
+ "name": "gilgamesh-shb",
+ "lang": "en",
+ "voices": {
+  "n": {
+   "ref": "url:https://raw.githubusercontent.com/darkpegasuslord28-cpu/tolun-farm/main/refs/docnar_en.wav"
+  }
+ },
+ "lines": [
+  {
+   "id": "d8bcb5ee8c_0",
+   "voice": "n",
+   "text": "This tablet made a man take off his clothes.",
+   "exag": 0.8,
+   "cfg": 0.3
+  },
+  {
+   "id": "d1d2468f70_0",
+   "voice": "n",
+   "text": "London, eighteen seventy-two.",
+   "exag": 0.5,
+   "cfg": 0.3
+  },
+  {
+   "id": "fd3a37a2df_0",
+   "voice": "n",
+   "text": "George Smith.",
+   "exag": 0.6,
+   "cfg": 0.5
+  },
+  {
+   "id": "fd3a37a2df_1",
+   "voice": "n",
+   "text": "A self-taught engraver at the British Museum.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "bbdd07099e_0",
+   "voice": "n",
+   "text": "He could read cuneiform.",
+   "exag": 0.6,
+   "cfg": 0.5
+  },
+  {
+   "id": "bbdd07099e_1",
+   "voice": "n",
+   "text": "And on this broken clay, he found a flood.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "7d6675042f_0",
+   "voice": "n",
+   "text": "A god warns one man.",
+   "exag": 0.5,
+   "cfg": 0.3
+  },
+  {
+   "id": "7d6675042f_1",
+   "voice": "n",
+   "text": "Tear down your house.",
+   "exag": 0.5,
+   "cfg": 0.3
+  },
+  {
+   "id": "7d6675042f_2",
+   "voice": "n",
+   "text": "Build a boat.",
+   "exag": 0.5,
+   "cfg": 0.3
+  },
+  {
+   "id": "e0df9efb0c_0",
+   "voice": "n",
+   "text": "A storm flattens the land.",
+   "exag": 0.85,
+   "cfg": 0.35
+  },
+  {
+   "id": "e0df9efb0c_1",
+   "voice": "n",
+   "text": "The boat lands on a mountain.",
+   "exag": 0.7,
+   "cfg": 0.35
+  },
+  {
+   "id": "8d7d4e3716_0",
+   "voice": "n",
+   "text": "He sends out a dove.",
+   "exag": 0.73,
+   "cfg": 0.45
+  },
+  {
+   "id": "8d7d4e3716_1",
+   "voice": "n",
+   "text": "A swallow.",
+   "exag": 0.73,
+   "cfg": 0.45
+  },
+  {
+   "id": "8d7d4e3716_2",
+   "voice": "n",
+   "text": "A raven.",
+   "exag": 0.73,
+   "cfg": 0.45
+  },
+  {
+   "id": "cb52b11043_0",
+   "voice": "n",
+   "text": "It sounds like Noah.",
+   "exag": 0.73,
+   "cfg": 0.45
+  },
+  {
+   "id": "cb52b11043_1",
+   "voice": "n",
+   "text": "But it was written down first.",
+   "exag": 0.58,
+   "cfg": 0.45
+  },
+  {
+   "id": "cb52b11043_2",
+   "voice": "n",
+   "text": "In the Epic of Gilgamesh.",
+   "exag": 0.73,
+   "cfg": 0.45
+  },
+  {
+   "id": "30ee9fe45d_0",
+   "voice": "n",
+   "text": "His coworkers said he ran around the room shouting, and began to remove his clothes.",
+   "exag": 0.58,
+   "cfg": 0.45
+  },
+  {
+   "id": "afc3ebac93_0",
+   "voice": "n",
+   "text": "And that flood is only one chapter of a much bigger story.",
+   "exag": 0.58,
+   "cfg": 0.45
+  }
+ ]
+}
