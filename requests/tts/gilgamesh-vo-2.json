@@ -1,0 +1,242 @@
+{
+ "name": "gilgamesh-vo",
+ "lang": "en",
+ "voices": {
+  "n": {
+   "ref": "url:https://raw.githubusercontent.com/darkpegasuslord28-cpu/tolun-farm/main/refs/docnar_en.wav"
+  }
+ },
+ "lines": [
+  {
+   "id": "ad2086dedb_0",
+   "voice": "n",
+   "text": "It is covered in tiny wedge-shaped signs.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "00ec6afaf7_4",
+   "voice": "n",
+   "text": "A bird sent out to look for dry land.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "b4deaaba71_2",
+   "voice": "n",
+   "text": "Friendship, monsters, angry gods, and the one enemy no king can beat.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "1db215e169_1",
+   "voice": "n",
+   "text": "Rare for a king.",
+   "exag": 0.6,
+   "cfg": 0.5
+  },
+  {
+   "id": "26e3716816_0",
+   "voice": "n",
+   "text": "But fire does not destroy clay.",
+   "exag": 0.58,
+   "cfg": 0.45
+  },
+  {
+   "id": "49353c29d7_1",
+   "voice": "n",
+   "text": "And there, for years, nobody could read them.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "ad587c5e84_0",
+   "voice": "n",
+   "text": "A newspaper, the Daily Telegraph, sent him to Nineveh to search for the missing pieces.",
+   "exag": 0.58,
+   "cfg": 0.45
+  },
+  {
+   "id": "f848710af0_1",
+   "voice": "n",
+   "text": "Twelve tablets, in Akkadian.",
+   "exag": 0.6,
+   "cfg": 0.5
+  },
+  {
+   "id": "c8745c4d48_1",
+   "voice": "n",
+   "text": "Two-thirds god, one-third human.",
+   "exag": 0.6,
+   "cfg": 0.5
+  },
+  {
+   "id": "4554116eb4_1",
+   "voice": "n",
+   "text": "Arrogant, restless, giving his people no peace.",
+   "exag": 0.7,
+   "cfg": 0.35
+  },
+  {
+   "id": "a0812250ee_0",
+   "voice": "n",
+   "text": "He grazes with the gazelles, drinks with the animals, and breaks the hunters' traps.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "8a2942b71e_1",
+   "voice": "n",
+   "text": "He washes, dresses, and becomes, the poem says, a man.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "91b977036b_0",
+   "voice": "n",
+   "text": "One of the oldest friendships in literature.",
+   "exag": 0.58,
+   "cfg": 0.45
+  },
+  {
+   "id": "7cedce194c_1",
+   "voice": "n",
+   "text": "His mouth is fire.",
+   "exag": 0.85,
+   "cfg": 0.35
+  },
+  {
+   "id": "41effbfd10_0",
+   "voice": "n",
+   "text": "Then, in twenty eleven, a museum in Sulaymaniyah, in Iraqi Kurdistan, bought a batch of tablets from a smuggler.",
+   "exag": 0.58,
+   "cfg": 0.45
+  },
+  {
+   "id": "22b5a152d9_0",
+   "voice": "n",
+   "text": "For Humbaba, this racket is entertainment.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "3fe8c5dcbe_0",
+   "voice": "n",
+   "text": "Then they cut down the sacred cedars.",
+   "exag": 0.4,
+   "cfg": 0.3
+  },
+  {
+   "id": "cf346e5a3d_0",
+   "voice": "n",
+   "text": "Furious, Ishtar makes her father, the sky god Anu, give her the Bull of Heaven.",
+   "exag": 0.7,
+   "cfg": 0.35
+  },
+  {
+   "id": "64afd7f256_1",
+   "voice": "n",
+   "text": "The gods decide one of them must die.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "c3ca6040d9_1",
+   "voice": "n",
+   "text": "Without her, he would never have known bread, or clothes, or his friend.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "d2fb01ca07_1",
+   "voice": "n",
+   "text": "This will happen to him too.",
+   "exag": 0.5,
+   "cfg": 0.3
+  },
+  {
+   "id": "45137bf919_0",
+   "voice": "n",
+   "text": "Gilgamesh wanders the wild in animal skins, hunting lions with his bare hands.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "2ab7cb3065_0",
+   "voice": "n",
+   "text": "In an older version, she tells him he will never find the life he seeks.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "9bf7a0840c_0",
+   "voice": "n",
+   "text": "At last, he finds the immortal man.",
+   "exag": 0.5,
+   "cfg": 0.3
+  },
+  {
+   "id": "1a5e5c33ea_1",
+   "voice": "n",
+   "text": "Build a boat.",
+   "exag": 0.5,
+   "cfg": 0.3
+  },
+  {
+   "id": "212a4e0db7_1",
+   "voice": "n",
+   "text": "The poem says they cowered like dogs.",
+   "exag": 0.7,
+   "cfg": 0.35
+  },
+  {
+   "id": "fc25be4b4e_1",
+   "voice": "n",
+   "text": "The water is going down.",
+   "exag": 0.73,
+   "cfg": 0.45
+  },
+  {
+   "id": "de85cc47f2_1",
+   "voice": "n",
+   "text": "To beat death, first beat sleep.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "6a7379e6cc_1",
+   "voice": "n",
+   "text": "Dry.",
+   "exag": 0.55,
+   "cfg": 0.3
+  },
+  {
+   "id": "89182a6e99_0",
+   "voice": "n",
+   "text": "Gilgamesh ties stones to his feet, walks along the sea floor, and pulls it up.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "6a2b8df3f3_0",
+   "voice": "n",
+   "text": "And then he goes home.",
+   "exag": 0.73,
+   "cfg": 0.45
+  },
+  {
+   "id": "4fd5a4dc41_0",
+   "voice": "n",
+   "text": "George Smith never saw the whole story.",
+   "exag": 0.4,
+   "cfg": 0.3
+  },
+  {
+   "id": "1be404ae95_0",
+   "voice": "n",
+   "text": "Somewhere, in a museum drawer or under the ground, more pieces may be waiting.",
+   "exag": 0.45,
+   "cfg": 0.5
+  }
+ ]
+}
