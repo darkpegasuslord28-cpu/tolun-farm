@@ -1,0 +1,31 @@
+{
+ "name": "tolun-ezan-dekor",
+ "model": "Lykon/dreamshaper-8",
+ "license": "CreativeML OpenRAIL-M (model); outputs ours",
+ "shots": [
+  {
+   "id": "sokak",
+   "prompt": "narrow old turkish neighborhood street at dusk, two-storey wooden houses with balconies, warm yellow lit windows, old iron street lamp just turned on, cobblestones, deep orange and violet twilight sky, nostalgic 1980s evening",
+   "seed": 5,
+   "sec": 141.0
+  },
+  {
+   "id": "sokak2",
+   "prompt": "old anatolian back street at sunset, pastel houses with small balconies and laundry lines, glowing street lamp, cobblestone slope, sky fading from amber to purple, first star, warm nostalgic evening",
+   "seed": 19,
+   "sec": 141.3
+  },
+  {
+   "id": "mor",
+   "prompt": "rooftops of an old turkish town under a vast purple and magenta twilight sky, chimneys, tv antennas, lit windows, crescent moon and first stars, dreamy glowing clouds, magical evening",
+   "seed": 13,
+   "sec": 140.0
+  },
+  {
+   "id": "mor2",
+   "prompt": "panoramic view over tiled rooftops at blue hour, violet and rose sky, scattered lit windows like lanterns, crescent moon, soft glowing clouds, dreamy nostalgic",
+   "seed": 29,
+   "sec": 139.1
+  }
+ ]
+}
