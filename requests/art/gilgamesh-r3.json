@@ -1,0 +1,27 @@
+{
+ "name": "gilgamesh-r3",
+ "model": "SG161222/RealVisXL_V4.0",
+ "style": "",
+ "negative": "text, letters, watermark, logo, cartoon, anime, illustration, painting, nude, naked, nsfw, breasts, nipples, genitals, cleavage, bare chest, shirtless, modern clothing, sunglasses, deformed, blurry, lowres, extra limbs, extra fingers, monkey face, ape face, cross, rowboat",
+ "width": 1024,
+ "height": 576,
+ "steps": 6,
+ "cfg": 1.5,
+ "shots": [
+  {
+   "id": "excavation_1850",
+   "prompt": "1850s archaeological excavation at Nineveh, dozens of local workmen in robes and turbans digging deep trenches into a huge earth mound, baskets of earth, a giant carved stone winged human-headed bull relief half uncovered, golden light, wide, photorealistic, cinematic, dramatic lighting, highly detailed, 35mm film, epic historical film still, ancient Mesopotamia, Bronze Age",
+   "seed": 9900
+  },
+  {
+   "id": "siduri_talk",
+   "prompt": "an ancient woman in a modest veil pouring ale from a clay jug for a weary bearded wanderer wearing a lion skin over his shoulders, wooden table at a seaside tavern at the edge of the world, warm light, no jewelry, photorealistic, cinematic, dramatic lighting, highly detailed, 35mm film, epic historical film still, ancient Mesopotamia, Bronze Age",
+   "seed": 9919
+  },
+  {
+   "id": "flood_calm",
+   "prompt": "an endless calm flat grey sea after a great flood, a huge ancient wooden ark-like ship drifting alone in the distance, overcast sky, desolate, epic, photorealistic, cinematic, dramatic lighting, highly detailed, 35mm film, epic historical film still, ancient Mesopotamia, Bronze Age",
+   "seed": 9938
+  }
+ ]
+}
