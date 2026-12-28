@@ -1,0 +1,18 @@
+{
+ "name": "tolun-h1228-nova",
+ "lang": "tr",
+ "tracks": [
+  {
+   "id": "h1228_nova",
+   "title": "Kalbim Bildirim",
+   "bpm": 118,
+   "keyscale": "F major",
+   "caption": "Turkish dance-pop girl group song, bright layered female vocals with group harmonies, punchy synth bass, catchy synth hook, four-on-the-floor beat with darbuka accents, playful flirty romantic mood, clear Turkish diction, every word sung clearly and intelligibly, dynamic arrangement: soft intro, gradual build, big emotional chorus, breakdown before the final chorus, signature instrumental hook, short instrumental solo, wide dynamics, cinematic mix, vocals upfront",
+   "lyrics": "[Intro - synth hook]\n\n[Verse 1]\nEkranda adın yanınca dünya duruyor\niki mavi tik ve içim kıpır kıpır oluyor\n\"yazıyor\" yazısı çıkıp kayboluyor\nof ya, bu bekleyiş beni yoruyor\n\n[Pre-Chorus]\nBir emoji yolla\nyeter bana bu gece\n\n[Chorus]\nKalbim bildirim, çalıyor durmadan\nsesi açık, kapatamam bir an\nsen bir \"selam\" de, ben dans ederim\nkalbim bildirim, hep senden gelen\n\n[Verse 2]\nKızlar \"ağır ol\" diyor, ben hiç duymuyorum\npencereden bakıp şarkını söylüyorum\nbir fotoğraf beğendin, saatlerdir gülüyorum\nsöyle bakalım, sen de mi uyuyamıyorsun\n\n[Chorus]\nKalbim bildirim, çalıyor durmadan\nsesi açık, kapatamam bir an\nsen bir \"selam\" de, ben dans ederim\nkalbim bildirim, hep senden gelen\n\n[Instrumental Solo - synth and darbuka]\n\n[Bridge]\nŞarjım bitse de\nkalbim açık sana\n\n[Final Chorus]\nKalbim bildirim, çalıyor durmadan\nartık sessize almam hiçbir zaman\nsen bir \"selam\" de, ben dans ederim\nkalbim bildirim, hep senden gelen\n\n[Outro]",
+   "duration": 180,
+   "steps": 32,
+   "lang": "tr",
+   "seed": 2295
+  }
+ ]
+}
