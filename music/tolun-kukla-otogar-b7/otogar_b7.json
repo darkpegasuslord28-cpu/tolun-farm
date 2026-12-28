@@ -1,0 +1,15 @@
+{
+ "id": "otogar_b7",
+ "title": "Otogar",
+ "caption": "female trio close harmony answered by dusty low male baritone, bittersweet acoustic folk, nylon guitar, kanun, clarinet, upright bass, soft brushes, misty morning, nostalgic, clear diction",
+ "bpm": 88,
+ "keyscale": "E minor",
+ "lyrics": "[Chorus - female trio, close three-part harmony, sung immediately]\nOtogarda sarıldı annem, bavulum iple bağlı\nmendilinde gözyaşı, cebimde sıcak bir azık\n\n[Chorus - male vocal, dusty low baritone, solo]\nBir tas su döktü ardımdan: \"Su gibi git, su gibi gel\"\ncamda buğu, yolda sıla, el sallar annem hâlâ\n\n[Outro - both voices together, soft]",
+ "duration": 52,
+ "steps": 14,
+ "lang": "tr",
+ "seed": 7,
+ "gen_seconds": 235,
+ "model": "ACE-Step 1.5 turbo (MIT)",
+ "credit": "Music generated with ACE-Step 1.5 (MIT License)"
+}
