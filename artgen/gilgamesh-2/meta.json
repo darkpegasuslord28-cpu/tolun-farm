@@ -1,0 +1,67 @@
+{
+ "name": "gilgamesh-2",
+ "model": "SG161222/RealVisXL_V4.0",
+ "license": "CreativeML OpenRAIL-M (model); outputs ours",
+ "shots": [
+  {
+   "id": "tablet_macro",
+   "prompt": "extreme macro close-up of cuneiform wedge-shaped writing on a broken baked clay tablet, warm lamp light, shallow depth of field, photorealistic, cinematic, dramatic lighting, highly detailed, 35mm film, epic historical film still, ancient Mesopotamia, Bronze Age",
+   "seed": 8201,
+   "sec": 167.3
+  },
+  {
+   "id": "mound_desert",
+   "prompt": "a large grassy earth mound of ancient ruins in the plain beside a river in northern Iraq, lonely, golden hour, wide, photorealistic, cinematic, dramatic lighting, highly detailed, 35mm film, epic historical film still, ancient Mesopotamia, Bronze Age",
+   "seed": 8208,
+   "sec": 162.1
+  },
+  {
+   "id": "uruk_walls",
+   "prompt": "the massive mudbrick city walls of ancient Uruk with towers and a gate, people walking in, palm gardens, golden hour, epic, photorealistic, cinematic, dramatic lighting, highly detailed, 35mm film, epic historical film still, ancient Mesopotamia, Bronze Age",
+   "seed": 8215,
+   "sec": 163.8
+  },
+  {
+   "id": "animals_flee",
+   "prompt": "gazelles running away across the steppe, dust, seen from behind a lone wild man in hide wraps, sad, golden hour, photorealistic, cinematic, dramatic lighting, highly detailed, 35mm film, epic historical film still, ancient Mesopotamia, Bronze Age",
+   "seed": 8222,
+   "sec": 162.3
+  },
+  {
+   "id": "cedar_forest",
+   "prompt": "an ancient towering cedar forest on mountain slopes, huge old cedar trees, god rays through mist, mysterious, epic, photorealistic, cinematic, dramatic lighting, highly detailed, 35mm film, epic historical film still, ancient Mesopotamia, Bronze Age",
+   "seed": 8229,
+   "sec": 163.9
+  },
+  {
+   "id": "ishtar_angry",
+   "prompt": "the goddess Ishtar in a long jewelled robe and horned crown, furious, standing among storm clouds in the sky, fully clothed, photorealistic, cinematic, dramatic lighting, highly detailed, 35mm film, epic historical film still, ancient Mesopotamia, Bronze Age",
+   "seed": 8236,
+   "sec": 164.4
+  },
+  {
+   "id": "grief",
+   "prompt": "Gilgamesh, a powerful ancient Sumerian king with a long curled black beard and long black hair, wearing a pleated wool robe and a gold headband, sitting in grief beside a covered body on a bier at night, torches, seen from a distance, photorealistic, cinematic, dramatic lighting, highly detailed, 35mm film, epic historical film still, ancient Mesopotamia, Bronze Age",
+   "seed": 8243,
+   "sec": 163.9
+  },
+  {
+   "id": "siduri",
+   "prompt": "an ancient woman tavern keeper in a modest veil and robe standing at the door of a small house by the sea at the edge of the world, sunset, photorealistic, cinematic, dramatic lighting, highly detailed, 35mm film, epic historical film still, ancient Mesopotamia, Bronze Age",
+   "seed": 8250,
+   "sec": 165.3
+  },
+  {
+   "id": "flood_storm",
+   "prompt": "a huge ancient boat in a violent storm on a vast flood, giant waves, lightning, black clouds, epic, photorealistic, cinematic, dramatic lighting, highly detailed, 35mm film, epic historical film still, ancient Mesopotamia, Bronze Age",
+   "seed": 8257,
+   "sec": 165.8
+  },
+  {
+   "id": "pool",
+   "prompt": "a cool clear spring pool among palm trees in the desert, a lion skin and a small plant left on a rock at the edge, calm, photorealistic, cinematic, dramatic lighting, highly detailed, 35mm film, epic historical film still, ancient Mesopotamia, Bronze Age",
+   "seed": 8264,
+   "sec": 164.5
+  }
+ ]
+}
