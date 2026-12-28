@@ -1,0 +1,18 @@
+{
+ "name": "tolun-h1228-murekkep",
+ "lang": "tr",
+ "tracks": [
+  {
+   "id": "h1228_murekkep",
+   "title": "Kenarına Not Düştüm",
+   "bpm": 72,
+   "keyscale": "D minor",
+   "caption": "Turkish singer-songwriter acoustic ballad, warm gentle male voice, fingerpicked nylon guitar, soft cello, light piano, intimate and melancholic, poetic storytelling, clear Turkish diction, every word sung clearly and intelligibly, dynamic arrangement: soft intro, gradual build, big emotional chorus, breakdown before the final chorus, signature instrumental hook, short instrumental solo, wide dynamics, cinematic mix, vocals upfront",
+   "lyrics": "[Intro - fingerpicked guitar]\n\n[Verse 1]\nEski bir kitap buldum, sahafın en dibinde\nkenarına not düşmüş biri, kurşun kalemle\n\"burada güldük\" yazıyor, altında bir tarih\nsayfa kokusu sanki senin saçların gibi\n\n[Pre-Chorus]\nKimdi bilmiyorum\nama tanıdık bu yalnızlık\n\n[Chorus]\nKenarına not düştüm, okuyan anlasın diye\nher satırın yanına bir parça sen ekledim\nbelki bir gün biri bulur, biter bu hikâye\nben burada kaldım, sayfa yüz on yedi\n\n[Verse 2]\nOtobüste okudum, durağı kaçırdım yine\nyağmur camda yazı yazdı, silindi hemen\ninsan bazen bir cümlede bulur kendini\nbazen bir virgülde kaybolur, kimse görmeden\n\n[Chorus]\nKenarına not düştüm, okuyan anlasın diye\nher satırın yanına bir parça sen ekledim\nbelki bir gün biri bulur, biter bu hikâye\nben burada kaldım, sayfa yüz on yedi\n\n[Instrumental Solo - cello]\n\n[Bridge]\nKapattım kitabı\nama sayfayı kıvırdım\n\n[Final Chorus]\nKenarına not düştüm, sen de bir şey yaz diye\nboş bıraktım son sayfayı, adına bir yer\nbelki bir gün okursun, döner bu hikâye\nben hâlâ oradayım, sayfa yüz on yedi\n\n[Outro]",
+   "duration": 180,
+   "steps": 32,
+   "lang": "tr",
+   "seed": 2288
+  }
+ ]
+}
