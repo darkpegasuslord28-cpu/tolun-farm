@@ -1,0 +1,102 @@
+{
+ "name": "gilgamesh-sha",
+ "lang": "en",
+ "voices": {
+  "n": {
+   "ref": "url:https://raw.githubusercontent.com/darkpegasuslord28-cpu/tolun-farm/main/refs/docnar_en.wav"
+  }
+ },
+ "lines": [
+  {
+   "id": "a6747253b5_0",
+   "voice": "n",
+   "text": "This tablet cost eight hundred dollars.",
+   "exag": 0.8,
+   "cfg": 0.3
+  },
+  {
+   "id": "b667ea26af_0",
+   "voice": "n",
+   "text": "And it changed the oldest story ever written.",
+   "exag": 0.8,
+   "cfg": 0.3
+  },
+  {
+   "id": "dc5cbfa800_0",
+   "voice": "n",
+   "text": "In twenty eleven, a museum in Sulaymaniyah, Iraq, bought it from a smuggler.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "61a09303d6_0",
+   "voice": "n",
+   "text": "Inside were twenty lost lines of the Epic of Gilgamesh.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "f6116ddeac_0",
+   "voice": "n",
+   "text": "The Cedar Forest, home of the gods, guarded by the monster Humbaba.",
+   "exag": 0.7,
+   "cfg": 0.35
+  },
+  {
+   "id": "a6755646ea_0",
+   "voice": "n",
+   "text": "Scholars had imagined it silent and holy.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "a6755646ea_1",
+   "voice": "n",
+   "text": "The new lines say it was loud.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "855fddad67_0",
+   "voice": "n",
+   "text": "Noisy birds.",
+   "exag": 0.73,
+   "cfg": 0.45
+  },
+  {
+   "id": "855fddad67_1",
+   "voice": "n",
+   "text": "Cicadas.",
+   "exag": 0.73,
+   "cfg": 0.45
+  },
+  {
+   "id": "855fddad67_2",
+   "voice": "n",
+   "text": "Monkeys screaming in the trees.",
+   "exag": 0.73,
+   "cfg": 0.45
+  },
+  {
+   "id": "a64a4d1bb4_0",
+   "voice": "n",
+   "text": "And for Humbaba, that racket was entertainment.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "a64a4d1bb4_1",
+   "voice": "n",
+   "text": "Like music.",
+   "exag": 0.6,
+   "cfg": 0.5
+  },
+  {
+   "id": "44056b7d5d_0",
+   "voice": "n",
+   "text": "What happened when Gilgamesh entered that forest is only the beginning of the story.",
+   "exag": 0.58,
+   "cfg": 0.45
+  }
+ ]
+}
