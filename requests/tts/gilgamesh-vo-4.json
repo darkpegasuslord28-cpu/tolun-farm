@@ -1,0 +1,242 @@
+{
+ "name": "gilgamesh-vo",
+ "lang": "en",
+ "voices": {
+  "n": {
+   "ref": "url:https://raw.githubusercontent.com/darkpegasuslord28-cpu/tolun-farm/main/refs/docnar_en.wav"
+  }
+ },
+ "lines": [
+  {
+   "id": "00ec6afaf7_0",
+   "voice": "n",
+   "text": "He can.",
+   "exag": 0.6,
+   "cfg": 0.5
+  },
+  {
+   "id": "8528dc0e63_0",
+   "voice": "n",
+   "text": "Because this flood story was written down long before the Bible's.",
+   "exag": 0.58,
+   "cfg": 0.45
+  },
+  {
+   "id": "7e5aa04304_0",
+   "voice": "n",
+   "text": "Nineveh, northern Iraq.",
+   "exag": 0.6,
+   "cfg": 0.5
+  },
+  {
+   "id": "5f1b699c12_0",
+   "voice": "n",
+   "text": "Today more than thirty thousand tablets and fragments survive from his library.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "26e3716816_2",
+   "voice": "n",
+   "text": "The flames that ended the library helped preserve it.",
+   "exag": 0.58,
+   "cfg": 0.45
+  },
+  {
+   "id": "96e9781e91_1",
+   "voice": "n",
+   "text": "A banknote engraver who left school at fourteen.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "4a78769c86_1",
+   "voice": "n",
+   "text": "As if the story wanted to be found.",
+   "exag": 0.58,
+   "cfg": 0.45
+  },
+  {
+   "id": "8bf65c1209_0",
+   "voice": "n",
+   "text": "The poem begins with a city.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "038452a3e2_0",
+   "voice": "n",
+   "text": "Was he real?",
+   "exag": 0.6,
+   "cfg": 0.5
+  },
+  {
+   "id": "683b41a41e_1",
+   "voice": "n",
+   "text": "And the gods answer, in a way nobody expects.",
+   "exag": 0.5,
+   "cfg": 0.3
+  },
+  {
+   "id": "a298d42a42_1",
+   "voice": "n",
+   "text": "And a woman from the temple, Shamhat, is sent to meet the wild man.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "5982b3e63a_0",
+   "voice": "n",
+   "text": "They fight in a doorway.",
+   "exag": 0.6,
+   "cfg": 0.5
+  },
+  {
+   "id": "80eb319356_0",
+   "voice": "n",
+   "text": "Gilgamesh wants fame that will outlive him.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "e0edc46613_0",
+   "voice": "n",
+   "text": "On the road, Gilgamesh dreams of mountains falling, and fire raining from the sky.",
+   "exag": 0.5,
+   "cfg": 0.3
+  },
+  {
+   "id": "0a79b15cfc_1",
+   "voice": "n",
+   "text": "It held twenty lines of the epic that no one had read in modern times.",
+   "exag": 0.58,
+   "cfg": 0.45
+  },
+  {
+   "id": "8ff0e0cf6e_0",
+   "voice": "n",
+   "text": "The heroes fight him.",
+   "exag": 0.6,
+   "cfg": 0.5
+  },
+  {
+   "id": "0967baae26_0",
+   "voice": "n",
+   "text": "But the gods were watching.",
+   "exag": 0.5,
+   "cfg": 0.3
+  },
+  {
+   "id": "91d29afe44_1",
+   "voice": "n",
+   "text": "With each snort, the ground cracks open and men fall into the pits.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "e6cd30a117_0",
+   "voice": "n",
+   "text": "Enkidu falls sick.",
+   "exag": 0.6,
+   "cfg": 0.5
+  },
+  {
+   "id": "5cd680d9a5_0",
+   "voice": "n",
+   "text": "Gilgamesh will not let him go.",
+   "exag": 0.4,
+   "cfg": 0.3
+  },
+  {
+   "id": "3a0c299824_1",
+   "voice": "n",
+   "text": "To find a way to never die.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "329c63840e_0",
+   "voice": "n",
+   "text": "Behind it lies the tunnel of the sun.",
+   "exag": 0.5,
+   "cfg": 0.3
+  },
+  {
+   "id": "2ab7cb3065_2",
+   "voice": "n",
+   "text": "Food, music, a child holding your hand.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "6e88c37a4a_0",
+   "voice": "n",
+   "text": "The same story George Smith read in eighteen seventy-two.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "04a74ff4a1_0",
+   "voice": "n",
+   "text": "Utnapishtim builds the boat, and fills it with his family, craftsmen, and the animals of the field.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "550a47b0c9_1",
+   "voice": "n",
+   "text": "All the human beings have turned to clay.",
+   "exag": 0.4,
+   "cfg": 0.3
+  },
+  {
+   "id": "0b9808de2d_1",
+   "voice": "n",
+   "text": "If you know the story of Noah, this sounds very familiar.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "47499e61a4_0",
+   "voice": "n",
+   "text": "Gilgamesh sits down.",
+   "exag": 0.5,
+   "cfg": 0.3
+  },
+  {
+   "id": "6a7379e6cc_3",
+   "voice": "n",
+   "text": "Mouldy.",
+   "exag": 0.55,
+   "cfg": 0.3
+  },
+  {
+   "id": "fd9029a0e3_0",
+   "voice": "n",
+   "text": "On the way home, he stops to bathe in a cool pool.",
+   "exag": 0.5,
+   "cfg": 0.3
+  },
+  {
+   "id": "6a2b8df3f3_2",
+   "voice": "n",
+   "text": "Look at the brickwork, he says.",
+   "exag": 0.58,
+   "cfg": 0.45
+  },
+  {
+   "id": "4fd5a4dc41_2",
+   "voice": "n",
+   "text": "He was thirty-six.",
+   "exag": 0.55,
+   "cfg": 0.3
+  },
+  {
+   "id": "203f1c2274_1",
+   "voice": "n",
+   "text": "And a story that almost does.",
+   "exag": 0.58,
+   "cfg": 0.45
+  }
+ ]
+}
