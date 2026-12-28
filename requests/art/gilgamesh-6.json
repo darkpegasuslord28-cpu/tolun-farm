@@ -1,0 +1,57 @@
+{
+ "name": "gilgamesh-6",
+ "model": "SG161222/RealVisXL_V4.0",
+ "style": "",
+ "negative": "text, letters, watermark, logo, cartoon, anime, illustration, painting, nude, naked, nsfw, breasts, nipples, genitals, cleavage, bare chest, shirtless, modern clothing, sunglasses, deformed, blurry, lowres, extra limbs, extra fingers, monkey face, ape face",
+ "width": 1024,
+ "height": 576,
+ "steps": 6,
+ "cfg": 1.5,
+ "shots": [
+  {
+   "id": "library_shelves",
+   "prompt": "an ancient Assyrian palace library room with wooden shelves and baskets full of clay tablets, oil lamps, warm dim light, photorealistic, cinematic, dramatic lighting, highly detailed, 35mm film, epic historical film still, ancient Mesopotamia, Bronze Age",
+   "seed": 8605
+  },
+  {
+   "id": "smith_desert",
+   "prompt": "a young bearded Victorian man in an 1870s dark suit with a pith helmet riding a horse across a dry Mesopotamian plain toward ancient mounds, 1873, golden hour, photorealistic, cinematic, dramatic lighting, highly detailed, 35mm film, epic historical film still, ancient Mesopotamia, Bronze Age",
+   "seed": 8612
+  },
+  {
+   "id": "enkidu_wild",
+   "prompt": "Enkidu, a wild muscular man with long shaggy brown hair and beard, wearing rough animal hide wraps, crouching at the edge of a wilderness steppe at dawn, wild eyes, gazelles in the distance, photorealistic, cinematic, dramatic lighting, highly detailed, 35mm film, epic historical film still, ancient Mesopotamia, Bronze Age",
+   "seed": 8619
+  },
+  {
+   "id": "friends_embrace",
+   "prompt": "two ancient Mesopotamian men, a bearded king with a gold headband and a wild-haired man in a tunic, clasping arms as friends, laughing, golden light, photorealistic, cinematic, dramatic lighting, highly detailed, 35mm film, epic historical film still, ancient Mesopotamia, Bronze Age",
+   "seed": 8626
+  },
+  {
+   "id": "cedars_cut",
+   "prompt": "giant cedar trees cut down, stumps and logs in a ruined forest clearing, two small figures standing among them, sad light, photorealistic, cinematic, dramatic lighting, highly detailed, 35mm film, epic historical film still, ancient Mesopotamia, Bronze Age",
+   "seed": 8633
+  },
+  {
+   "id": "enkidu_sick",
+   "prompt": "a wild-haired man in a tunic lying sick on a simple bed in a dim mudbrick room, oil lamp, sweat, sorrow, photorealistic, cinematic, dramatic lighting, highly detailed, 35mm film, epic historical film still, ancient Mesopotamia, Bronze Age",
+   "seed": 8640
+  },
+  {
+   "id": "mashu_gate",
+   "prompt": "a gigantic gate carved into twin mountain peaks at sunset, two huge guardians half man half scorpion standing on either side, mythical, epic, photorealistic, cinematic, dramatic lighting, highly detailed, 35mm film, epic historical film still, ancient Mesopotamia, Bronze Age",
+   "seed": 8647
+  },
+  {
+   "id": "utnapishtim",
+   "prompt": "a very old man with a long white beard in simple robes sitting by the sea, wise, serene, golden light, photorealistic, cinematic, dramatic lighting, highly detailed, 35mm film, epic historical film still, ancient Mesopotamia, Bronze Age",
+   "seed": 8654
+  },
+  {
+   "id": "gilgamesh_sleeps",
+   "prompt": "Gilgamesh, a powerful ancient Sumerian king with a long curled black beard and long black hair, wearing a pleated wool robe and a gold headband, wearing a lion skin, asleep sitting against a wall, mist, night, photorealistic, cinematic, dramatic lighting, highly detailed, 35mm film, epic historical film still, ancient Mesopotamia, Bronze Age",
+   "seed": 8661
+  }
+ ]
+}
