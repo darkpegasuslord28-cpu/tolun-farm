@@ -1,0 +1,15 @@
+{
+ "id": "h1228_kul",
+ "title": "Son Vapur",
+ "bpm": 84,
+ "keyscale": "C minor",
+ "caption": "Turkish dark soul jazz-pop late night song, smoky husky female voice, muted trumpet, upright bass, brushed drums, Rhodes piano, slow melancholic city night mood, elegant and cinematic, clear Turkish diction, every word sung clearly and intelligibly, dynamic arrangement: soft intro, gradual build, big emotional chorus, breakdown before the final chorus, signature instrumental hook, short instrumental solo, wide dynamics, cinematic mix, vocals upfront",
+ "lyrics": "[Intro - muted trumpet]\n\n[Verse 1]\nSon vapur kalkıyor, martılar bile yorgun\niskelede bir simitçi sayıyor bozukluğu\nşehrin ışıkları denize dökülmüş\nben yine güverteye en son çıkanım\n\n[Pre-Chorus]\nRüzgâr soğuk\nama atkım sende kaldı\n\n[Chorus]\nSon vapur, karşıya götür beni\ngece yarısı, köprü ışıkta\nherkes evine, ben sana doğru\nson vapur, beklesin bu kez kıyı\n\n[Verse 2]\nÇay bardağı titrer, motor homurdanır\nyanımdaki yaşlı adam bir şarkı mırıldanır\n\"gençken ben de böyleydim\" der gülerek\ndalgalar alkışlar, gece dinler bizi\n\n[Chorus]\nSon vapur, karşıya götür beni\ngece yarısı, köprü ışıkta\nherkes evine, ben sana doğru\nson vapur, beklesin bu kez kıyı\n\n[Instrumental Solo - trumpet and Rhodes]\n\n[Bridge]\nKıyıda bir ışık\npencerende misin\n\n[Final Chorus]\nSon vapur, yanaştı iskeleye\ngece yarısı, sen de oradasın\nherkes evine, ben de evime\nson vapur, bu gece eve vardım\n\n[Outro]",
+ "duration": 180,
+ "steps": 32,
+ "lang": "tr",
+ "seed": 2302,
+ "gen_seconds": 657,
+ "model": "ACE-Step 1.5 turbo (MIT)",
+ "credit": "Music generated with ACE-Step 1.5 (MIT License)"
+}
