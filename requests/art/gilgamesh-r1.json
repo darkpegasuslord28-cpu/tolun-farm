@@ -1,0 +1,77 @@
+{
+ "name": "gilgamesh-r1",
+ "model": "SG161222/RealVisXL_V4.0",
+ "style": "",
+ "negative": "text, letters, watermark, logo, cartoon, anime, illustration, painting, nude, naked, nsfw, breasts, nipples, genitals, cleavage, bare chest, shirtless, modern clothing, sunglasses, deformed, blurry, lowres, extra limbs, extra fingers, monkey face, ape face, scuba, diving mask, viking",
+ "width": 1024,
+ "height": 576,
+ "steps": 6,
+ "cfg": 1.5,
+ "shots": [
+  {
+   "id": "pool",
+   "prompt": "a cool clear spring pool among palm trees in a desert oasis, an empty folded lion skin cloak and a small thorny green plant lying on a flat rock at the edge, no animals, calm, photorealistic, cinematic, dramatic lighting, highly detailed, 35mm film, epic historical film still, ancient Mesopotamia, Bronze Age",
+   "seed": 9300
+  },
+  {
+   "id": "ishtar_angry",
+   "prompt": "the ancient Mesopotamian goddess Ishtar, a regal woman in a long dark blue jewelled robe, wearing a tall golden headdress with curved bull horns, furious expression, standing among storm clouds, lightning, fully clothed, photorealistic, cinematic, dramatic lighting, highly detailed, 35mm film, epic historical film still, ancient Mesopotamia, Bronze Age",
+   "seed": 9313
+  },
+  {
+   "id": "ishtar",
+   "prompt": "the ancient Mesopotamian goddess Ishtar, a beautiful regal woman in a long flowing jewelled robe, wearing a tall golden headdress with curved bull horns, an eight-pointed golden star glowing behind her, temple courtyard, fully clothed, photorealistic, cinematic, dramatic lighting, highly detailed, 35mm film, epic historical film still, ancient Mesopotamia, Bronze Age",
+   "seed": 9326
+  },
+  {
+   "id": "tablet_macro",
+   "prompt": "extreme macro close-up of a broken ancient clay tablet densely covered with tiny cuneiform wedge marks in neat rows, warm lamp light, shallow depth of field, museum artifact, photorealistic, cinematic, dramatic lighting, highly detailed, 35mm film, epic historical film still, ancient Mesopotamia, Bronze Age",
+   "seed": 9339
+  },
+  {
+   "id": "bull_fallen",
+   "prompt": "a gigantic dead divine bull lying in the dust in front of ancient mudbrick city walls, two small bearded warriors in robes with spears standing beside it, dust settling, dramatic light, photorealistic, cinematic, dramatic lighting, highly detailed, 35mm film, epic historical film still, ancient Mesopotamia, Bronze Age",
+   "seed": 9352
+  },
+  {
+   "id": "nineveh_city",
+   "prompt": "the living ancient Assyrian capital Nineveh in its glory, massive palace with carved stone walls and huge winged bull statues at the gate, crowds in robes, Tigris river, golden hour, epic wide, photorealistic, cinematic, dramatic lighting, highly detailed, 35mm film, epic historical film still, ancient Mesopotamia, Bronze Age",
+   "seed": 9365
+  },
+  {
+   "id": "gods_council",
+   "prompt": "an assembly of ancient Mesopotamian gods in long pleated robes and tall tiered tiaras decorated with pairs of bull horns, long curled beards, seated on thrones in glowing clouds, solemn, judging, photorealistic, cinematic, dramatic lighting, highly detailed, 35mm film, epic historical film still, ancient Mesopotamia, Bronze Age",
+   "seed": 9378
+  },
+  {
+   "id": "underwater_plant",
+   "prompt": "an ancient bearded man in a short tunic with heavy stones tied to his ankles walking on the sea floor reaching for a thorny glowing plant, no diving gear, light rays from above, underwater, photorealistic, cinematic, dramatic lighting, highly detailed, 35mm film, epic historical film still, ancient Mesopotamia, Bronze Age",
+   "seed": 9391
+  },
+  {
+   "id": "enkidu_gazelles",
+   "prompt": "a wild man with long shaggy hair and beard, his body wrapped in rough brown animal hides covering his chest, kneeling to drink at a watering hole beside gazelles and antelopes on the steppe, golden hour, seen from a distance, photorealistic, cinematic, dramatic lighting, highly detailed, 35mm film, epic historical film still, ancient Mesopotamia, Bronze Age",
+   "seed": 9404
+  },
+  {
+   "id": "two_walls_sunset",
+   "prompt": "exactly two ancient Mesopotamian men standing side by side on top of mudbrick city walls at sunset, seen from behind, one wearing a gold headband, epic, photorealistic, cinematic, dramatic lighting, highly detailed, 35mm film, epic historical film still, ancient Mesopotamia, Bronze Age",
+   "seed": 9417
+  },
+  {
+   "id": "jewel_garden",
+   "prompt": "a mythical garden where the trees bear glowing gemstones instead of fruit, branches heavy with red carnelian and blue lapis lazuli jewels, glittering, by the sea, dreamlike, photorealistic, cinematic, dramatic lighting, highly detailed, 35mm film, epic historical film still, ancient Mesopotamia, Bronze Age",
+   "seed": 9430
+  },
+  {
+   "id": "loaves",
+   "prompt": "seven ancient round flatbreads in a row on a wooden board, the first ones dry and cracked, the last ones covered in green mould, still life, dim warm light, photorealistic, cinematic, dramatic lighting, highly detailed, 35mm film, epic historical film still, ancient Mesopotamia, Bronze Age",
+   "seed": 9443
+  },
+  {
+   "id": "grief",
+   "prompt": "an ancient bearded king in a robe kneeling and clinging to a body covered with a white cloth on a stone bier at night, torches, grief, seen from a distance, photorealistic, cinematic, dramatic lighting, highly detailed, 35mm film, epic historical film still, ancient Mesopotamia, Bronze Age",
+   "seed": 9456
+  }
+ ]
+}
