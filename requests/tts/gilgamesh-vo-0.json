@@ -1,0 +1,242 @@
+{
+ "name": "gilgamesh-vo",
+ "lang": "en",
+ "voices": {
+  "n": {
+   "ref": "url:https://raw.githubusercontent.com/darkpegasuslord28-cpu/tolun-farm/main/refs/docnar_en.wav"
+  }
+ },
+ "lines": [
+  {
+   "id": "c27fd304c4_0",
+   "voice": "n",
+   "text": "London, eighteen seventy-two.",
+   "exag": 0.5,
+   "cfg": 0.3
+  },
+  {
+   "id": "00ec6afaf7_2",
+   "voice": "n",
+   "text": "A man warned by a god.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "b4deaaba71_0",
+   "voice": "n",
+   "text": "The Epic of Gilgamesh.",
+   "exag": 0.6,
+   "cfg": 0.5
+  },
+  {
+   "id": "7e5aa04304_2",
+   "voice": "n",
+   "text": "Capital of the Assyrian Empire.",
+   "exag": 0.6,
+   "cfg": 0.5
+  },
+  {
+   "id": "d603be3b8e_0",
+   "voice": "n",
+   "text": "In six hundred twelve BC, Nineveh was destroyed.",
+   "exag": 0.7,
+   "cfg": 0.35
+  },
+  {
+   "id": "5a09f03239_0",
+   "voice": "n",
+   "text": "Then, in eighteen fifty-three, an archaeologist named Hormuzd Rassam dug up its tablets.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "f4caf807b4_0",
+   "voice": "n",
+   "text": "On the third of December, eighteen seventy-two, he read his flood story in public.",
+   "exag": 0.58,
+   "cfg": 0.45
+  },
+  {
+   "id": "5c09574f87_0",
+   "voice": "n",
+   "text": "The first Gilgamesh poems were written in Sumerian, around four thousand one hundred years ago.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "d1886e2daa_1",
+   "voice": "n",
+   "text": "One of the first true cities on Earth, ringed by a wall about nine kilometres long.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "038452a3e2_2",
+   "voice": "n",
+   "text": "Historians think a real Gilgamesh may have ruled Uruk, somewhere between twenty-eight hundred and twenty-five hundred BC.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "658f8feecb_0",
+   "voice": "n",
+   "text": "From it comes Enkidu.",
+   "exag": 0.6,
+   "cfg": 0.5
+  },
+  {
+   "id": "7848dbc2a7_1",
+   "voice": "n",
+   "text": "And when he tries to return to his animals, they run away from him.",
+   "exag": 0.4,
+   "cfg": 0.3
+  },
+  {
+   "id": "e4d17bfe27_0",
+   "voice": "n",
+   "text": "And then something strange happens.",
+   "exag": 0.73,
+   "cfg": 0.45
+  },
+  {
+   "id": "184908d132_0",
+   "voice": "n",
+   "text": "Far to the west lies the Cedar Forest, home of the gods, guarded by a monster named Humbaba.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "cac83004e0_0",
+   "voice": "n",
+   "text": "And then, they reach the forest.",
+   "exag": 0.5,
+   "cfg": 0.3
+  },
+  {
+   "id": "88afc0039c_1",
+   "voice": "n",
+   "text": "Noisy birds and cicadas.",
+   "exag": 0.73,
+   "cfg": 0.45
+  },
+  {
+   "id": "4b8859114e_0",
+   "voice": "n",
+   "text": "He begs for his life.",
+   "exag": 0.95,
+   "cfg": 0.3
+  },
+  {
+   "id": "e69b486d94_0",
+   "voice": "n",
+   "text": "He refuses.",
+   "exag": 0.85,
+   "cfg": 0.35
+  },
+  {
+   "id": "80180e2fa2_1",
+   "voice": "n",
+   "text": "Enkidu even hurls a piece of it at the goddess.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "e6cd30a117_2",
+   "voice": "n",
+   "text": "He curses the woman who brought him out of the wild.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "64ad55066a_1",
+   "voice": "n",
+   "text": "Until a maggot falls from Enkidu's nose.",
+   "exag": 0.4,
+   "cfg": 0.3
+  },
+  {
+   "id": "58a8b32cbe_1",
+   "voice": "n",
+   "text": "Utnapishtim.",
+   "exag": 0.6,
+   "cfg": 0.5
+  },
+  {
+   "id": "a9de7943da_0",
+   "voice": "n",
+   "text": "And he comes out into a garden where the trees grow jewels.",
+   "exag": 0.58,
+   "cfg": 0.45
+  },
+  {
+   "id": "3472794663_0",
+   "voice": "n",
+   "text": "A ferryman, Urshanabi, takes him across the Waters of Death.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "cf856ffeda_1",
+   "voice": "n",
+   "text": "But the god Ea warned one man, whispering through the wall of his reed house.",
+   "exag": 0.5,
+   "cfg": 0.3
+  },
+  {
+   "id": "55e110a745_1",
+   "voice": "n",
+   "text": "For six days and nights, wind and flood flatten the land.",
+   "exag": 0.7,
+   "cfg": 0.35
+  },
+  {
+   "id": "515b2afd9f_1",
+   "voice": "n",
+   "text": "He releases a dove, then a swallow, then a raven.",
+   "exag": 0.58,
+   "cfg": 0.45
+  },
+  {
+   "id": "fcdec50a69_1",
+   "voice": "n",
+   "text": "But this version was written down first.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "0ec860c627_0",
+   "voice": "n",
+   "text": "For every day he sleeps, Utnapishtim's wife bakes a loaf of bread, so he cannot deny it.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "66ff5d110a_0",
+   "voice": "n",
+   "text": "But there is one last secret.",
+   "exag": 0.58,
+   "cfg": 0.45
+  },
+  {
+   "id": "4359ce4f81_1",
+   "voice": "n",
+   "text": "It takes it, and as it slides away, it sheds its skin.",
+   "exag": 0.7,
+   "cfg": 0.35
+  },
+  {
+   "id": "47fae345eb_0",
+   "voice": "n",
+   "text": "The man who wanted to live forever finds the only forever a human gets.",
+   "exag": 0.58,
+   "cfg": 0.45
+  },
+  {
+   "id": "27e5aad3e2_1",
+   "voice": "n",
+   "text": "Parts of it are missing today.",
+   "exag": 0.45,
+   "cfg": 0.5
+  }
+ ]
+}
