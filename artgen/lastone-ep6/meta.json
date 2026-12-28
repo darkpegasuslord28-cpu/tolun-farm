@@ -1,0 +1,43 @@
+{
+ "name": "lastone-ep6",
+ "model": "Lykon/dreamshaper-8",
+ "license": "CreativeML OpenRAIL-M (model); outputs ours",
+ "shots": [
+  {
+   "id": "bush1",
+   "prompt": "tasmanian button grass plain with tall eucalyptus gum trees, blue dolerite mountains far away, pale pink and silver green dawn, low mist",
+   "seed": 5101,
+   "sec": 148.2
+  },
+  {
+   "id": "bush2",
+   "prompt": "tasmanian button grass plain with tall eucalyptus gum trees, blue dolerite mountains far away, pale pink and silver green dawn, low mist",
+   "seed": 5202,
+   "sec": 147.8
+  },
+  {
+   "id": "ferns1",
+   "prompt": "misty cool temperate rainforest with tree ferns and mossy fallen logs, silver green light, dark myrtle trunks",
+   "seed": 5301,
+   "sec": 147.7
+  },
+  {
+   "id": "ferns2",
+   "prompt": "misty cool temperate rainforest with tree ferns and mossy fallen logs, silver green light, dark myrtle trunks",
+   "seed": 5402,
+   "sec": 147.6
+  },
+  {
+   "id": "zoo1",
+   "prompt": "empty 1930s zoo yard on a hill above a harbour at dusk, old wooden sheds, bare winter trees, concrete ground, cold lilac and slate blue sky",
+   "seed": 5501,
+   "sec": 145.0
+  },
+  {
+   "id": "zoo2",
+   "prompt": "snowy mountain above a small harbour town at night, few warm lit windows, bare winter trees, frost, cold blue starry sky",
+   "seed": 5602,
+   "sec": 142.2
+  }
+ ]
+}
