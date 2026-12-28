@@ -1,0 +1,55 @@
+{
+ "name": "dans_hayvan_v7",
+ "model": "Lykon/dreamshaper-8",
+ "license": "CreativeML OpenRAIL-M (model); outputs ours",
+ "shots": [
+  {
+   "id": "h7_00",
+   "prompt": "Ankara angora goat with long silky white curls shaking its head at a village festival with colorful bunting",
+   "seed": 330,
+   "sec": 183.4
+  },
+  {
+   "id": "h7_01",
+   "prompt": "pair of storks clattering their beaks and bobbing on a chimney nest at sunset over a Turkish village",
+   "seed": 337,
+   "sec": 184.4
+  },
+  {
+   "id": "h7_02",
+   "prompt": "curious brown bear cub standing on hind legs swaying by a forest stream in the Black Sea highlands, misty green hills",
+   "seed": 344,
+   "sec": 185.4
+  },
+  {
+   "id": "h7_03",
+   "prompt": "fluffy Turkish Angora cat chasing a swinging blue evil eye bead hanging from a window, pastel lights",
+   "seed": 351,
+   "sec": 184.4
+  },
+  {
+   "id": "h7_04",
+   "prompt": "water buffalo calf splashing happily in a muddy pond at golden hour, droplets flying",
+   "seed": 358,
+   "sec": 184.0
+  },
+  {
+   "id": "h7_05",
+   "prompt": "group of ducks waddling in a line across a cobblestone street like a parade, festive string lights",
+   "seed": 365,
+   "sec": 183.8
+  },
+  {
+   "id": "h7_06",
+   "prompt": "street dog with a yellow ear tag hopping beside a simit cart on an Istanbul street at dusk, warm lamps",
+   "seed": 372,
+   "sec": 184.3
+  },
+  {
+   "id": "h7_07",
+   "prompt": "camel with a colorful tasseled bridle swaying its long neck in front of desert dunes at sunset, lanterns",
+   "seed": 379,
+   "sec": 184.1
+  }
+ ]
+}
