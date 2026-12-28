@@ -1,0 +1,14 @@
+{
+ "name": "lastone-ep6",
+ "style": "hand painted theatre backdrop, gouache painting, layered silhouettes, soft light in the centre, atmospheric depth, miniature stage scenery",
+ "negative": "people, person, animal, bird, dog, tiger, text, letters, watermark, logo, signature, frame, border, blurry, lowres, cartoon, photo",
+ "width": 576, "height": 1024, "steps": 7, "cfg": 1.6,
+ "shots": [
+  {"id": "bush1", "prompt": "tasmanian button grass plain with tall eucalyptus gum trees, blue dolerite mountains far away, pale pink and silver green dawn, low mist", "seed": 5101},
+  {"id": "bush2", "prompt": "tasmanian button grass plain with tall eucalyptus gum trees, blue dolerite mountains far away, pale pink and silver green dawn, low mist", "seed": 5202},
+  {"id": "ferns1", "prompt": "misty cool temperate rainforest with tree ferns and mossy fallen logs, silver green light, dark myrtle trunks", "seed": 5301},
+  {"id": "ferns2", "prompt": "misty cool temperate rainforest with tree ferns and mossy fallen logs, silver green light, dark myrtle trunks", "seed": 5402},
+  {"id": "zoo1", "prompt": "empty 1930s zoo yard on a hill above a harbour at dusk, old wooden sheds, bare winter trees, concrete ground, cold lilac and slate blue sky", "seed": 5501},
+  {"id": "zoo2", "prompt": "snowy mountain above a small harbour town at night, few warm lit windows, bare winter trees, frost, cold blue starry sky", "seed": 5602}
+ ]
+}
