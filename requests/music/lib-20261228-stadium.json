@@ -1,0 +1,29 @@
+{
+ "name": "lib-20261228-stadium",
+ "tracks": [
+  {
+   "id": "stadium_20261228_0",
+   "caption": "cinematic sports tension, pulsing strings, building drums, anticipation, instrumental",
+   "duration": 60,
+   "bpm": 110,
+   "keyscale": "B minor",
+   "seed": 7399780
+  },
+  {
+   "id": "stadium_20261228_1",
+   "caption": "cinematic sports tension, pulsing strings, building drums, anticipation, instrumental",
+   "duration": 60,
+   "bpm": 110,
+   "keyscale": "B minor",
+   "seed": 7399781
+  },
+  {
+   "id": "stadium_20261228_2",
+   "caption": "cinematic sports tension, pulsing strings, building drums, anticipation, instrumental",
+   "duration": 60,
+   "bpm": 110,
+   "keyscale": "B minor",
+   "seed": 7399782
+  }
+ ]
+}
