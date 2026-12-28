@@ -1,0 +1,235 @@
+{
+ "name": "gilgamesh-vo",
+ "lang": "en",
+ "voices": {
+  "n": {
+   "ref": "url:https://raw.githubusercontent.com/darkpegasuslord28-cpu/tolun-farm/main/refs/docnar_en.wav"
+  }
+ },
+ "lines": [
+  {
+   "id": "00ec6afaf7_1",
+   "voice": "n",
+   "text": "And he finds a flood.",
+   "exag": 0.6,
+   "cfg": 0.5
+  },
+  {
+   "id": "8528dc0e63_1",
+   "voice": "n",
+   "text": "And it was only one piece of something much bigger.",
+   "exag": 0.58,
+   "cfg": 0.45
+  },
+  {
+   "id": "7e5aa04304_1",
+   "voice": "n",
+   "text": "Seventh century BC.",
+   "exag": 0.6,
+   "cfg": 0.5
+  },
+  {
+   "id": "5f1b699c12_1",
+   "voice": "n",
+   "text": "Among them, a poem about a king called Gilgamesh.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "35a0414f24_0",
+   "voice": "n",
+   "text": "For two and a half thousand years, Gilgamesh lay silent under a mound of earth.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "b489ba671b_0",
+   "voice": "n",
+   "text": "He spent his lunch breaks at the museum, teaching himself to read a dead language.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "8309db1936_0",
+   "voice": "n",
+   "text": "So how old is it?",
+   "exag": 0.95,
+   "cfg": 0.3
+  },
+  {
+   "id": "d1886e2daa_0",
+   "voice": "n",
+   "text": "Uruk, in southern Iraq.",
+   "exag": 0.6,
+   "cfg": 0.5
+  },
+  {
+   "id": "038452a3e2_1",
+   "voice": "n",
+   "text": "Possibly.",
+   "exag": 0.6,
+   "cfg": 0.5
+  },
+  {
+   "id": "275aff3393_0",
+   "voice": "n",
+   "text": "The goddess Aruru takes a pinch of clay, and throws it into the wilderness.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "7848dbc2a7_0",
+   "voice": "n",
+   "text": "She stays with him.",
+   "exag": 0.55,
+   "cfg": 0.3
+  },
+  {
+   "id": "5982b3e63a_1",
+   "voice": "n",
+   "text": "Two giants, wrestling, until the doorposts shake.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "80eb319356_1",
+   "voice": "n",
+   "text": "So he picks the most dangerous journey he can imagine.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "e0edc46613_1",
+   "voice": "n",
+   "text": "Enkidu insists every dream is a good sign.",
+   "exag": 0.5,
+   "cfg": 0.3
+  },
+  {
+   "id": "88afc0039c_0",
+   "voice": "n",
+   "text": "And in those lines, the forest is loud.",
+   "exag": 0.58,
+   "cfg": 0.45
+  },
+  {
+   "id": "8ff0e0cf6e_1",
+   "voice": "n",
+   "text": "The sun god Shamash sends great winds, and Humbaba is trapped.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "00cd21a41b_0",
+   "voice": "n",
+   "text": "Back in Uruk, the goddess of love and war, Ishtar, asks Gilgamesh to marry her.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "80180e2fa2_0",
+   "voice": "n",
+   "text": "Together, the friends kill it.",
+   "exag": 0.6,
+   "cfg": 0.5
+  },
+  {
+   "id": "e6cd30a117_1",
+   "voice": "n",
+   "text": "For twelve days he gets worse.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "64ad55066a_0",
+   "voice": "n",
+   "text": "He clings to the body, and refuses to believe his friend is dead.",
+   "exag": 0.4,
+   "cfg": 0.3
+  },
+  {
+   "id": "58a8b32cbe_0",
+   "voice": "n",
+   "text": "One man knows the secret.",
+   "exag": 0.6,
+   "cfg": 0.5
+  },
+  {
+   "id": "329c63840e_1",
+   "voice": "n",
+   "text": "He walks through total darkness, hour after hour.",
+   "exag": 0.5,
+   "cfg": 0.3
+  },
+  {
+   "id": "c1e40dbed3_0",
+   "voice": "n",
+   "text": "Gilgamesh does not listen.",
+   "exag": 0.95,
+   "cfg": 0.3
+  },
+  {
+   "id": "cf856ffeda_0",
+   "voice": "n",
+   "text": "Long ago, the gods decided to wipe out humanity with a flood.",
+   "exag": 0.5,
+   "cfg": 0.3
+  },
+  {
+   "id": "55e110a745_0",
+   "voice": "n",
+   "text": "Then the storm comes.",
+   "exag": 0.85,
+   "cfg": 0.35
+  },
+  {
+   "id": "515b2afd9f_0",
+   "voice": "n",
+   "text": "The boat lodges on a mountain called Nimush.",
+   "exag": 0.58,
+   "cfg": 0.45
+  },
+  {
+   "id": "fcdec50a69_0",
+   "voice": "n",
+   "text": "Scholars still debate exactly how the two are connected.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "47499e61a4_1",
+   "voice": "n",
+   "text": "And almost at once, he falls asleep.",
+   "exag": 0.5,
+   "cfg": 0.3
+  },
+  {
+   "id": "6a7379e6cc_4",
+   "voice": "n",
+   "text": "He has failed.",
+   "exag": 0.55,
+   "cfg": 0.3
+  },
+  {
+   "id": "4359ce4f81_0",
+   "voice": "n",
+   "text": "A snake smells the plant.",
+   "exag": 0.85,
+   "cfg": 0.35
+  },
+  {
+   "id": "6a2b8df3f3_3",
+   "voice": "n",
+   "text": "Look at the city.",
+   "exag": 0.73,
+   "cfg": 0.45
+  },
+  {
+   "id": "27e5aad3e2_0",
+   "voice": "n",
+   "text": "And the epic is still not complete.",
+   "exag": 0.45,
+   "cfg": 0.5
+  }
+ ]
+}
