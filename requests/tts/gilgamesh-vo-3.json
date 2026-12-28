@@ -1,0 +1,242 @@
+{
+ "name": "gilgamesh-vo",
+ "lang": "en",
+ "voices": {
+  "n": {
+   "ref": "url:https://raw.githubusercontent.com/darkpegasuslord28-cpu/tolun-farm/main/refs/docnar_en.wav"
+  }
+ },
+ "lines": [
+  {
+   "id": "ad2086dedb_1",
+   "voice": "n",
+   "text": "Almost nobody alive can read them.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "e576855085_0",
+   "voice": "n",
+   "text": "His coworkers said he jumped up, ran around the room shouting, and began to take off his clothes.",
+   "exag": 0.8,
+   "cfg": 0.3
+  },
+  {
+   "id": "596f8487d4_0",
+   "voice": "n",
+   "text": "Our story survived because a library burned.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "1db215e169_2",
+   "voice": "n",
+   "text": "And he collected texts from across his empire.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "26e3716816_1",
+   "voice": "n",
+   "text": "It bakes it.",
+   "exag": 0.73,
+   "cfg": 0.45
+  },
+  {
+   "id": "96e9781e91_0",
+   "voice": "n",
+   "text": "Until George Smith.",
+   "exag": 0.6,
+   "cfg": 0.5
+  },
+  {
+   "id": "4a78769c86_0",
+   "voice": "n",
+   "text": "And within days, he found missing lines of the flood.",
+   "exag": 0.58,
+   "cfg": 0.45
+  },
+  {
+   "id": "770e0dd59e_0",
+   "voice": "n",
+   "text": "By the time the Assyrians copied it, it was already an ancient classic.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "c8745c4d48_2",
+   "voice": "n",
+   "text": "The strongest man alive.",
+   "exag": 0.6,
+   "cfg": 0.5
+  },
+  {
+   "id": "683b41a41e_0",
+   "voice": "n",
+   "text": "The people cry out to the gods.",
+   "exag": 0.5,
+   "cfg": 0.3
+  },
+  {
+   "id": "a298d42a42_0",
+   "voice": "n",
+   "text": "A frightened trapper asks for help.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "ab5980b863_0",
+   "voice": "n",
+   "text": "Then he hears about the king of Uruk, and marches into the city to challenge him.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "91b977036b_1",
+   "voice": "n",
+   "text": "And it will cost them everything.",
+   "exag": 0.58,
+   "cfg": 0.45
+  },
+  {
+   "id": "7cedce194c_2",
+   "voice": "n",
+   "text": "His breath is death.",
+   "exag": 0.85,
+   "cfg": 0.35
+  },
+  {
+   "id": "0a79b15cfc_0",
+   "voice": "n",
+   "text": "One cost eight hundred dollars.",
+   "exag": 0.73,
+   "cfg": 0.45
+  },
+  {
+   "id": "22b5a152d9_1",
+   "voice": "n",
+   "text": "Like music in his own green palace.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "3fe8c5dcbe_1",
+   "voice": "n",
+   "text": "The new tablet suggests they even felt regret.",
+   "exag": 0.4,
+   "cfg": 0.3
+  },
+  {
+   "id": "91d29afe44_0",
+   "voice": "n",
+   "text": "The bull comes down on Uruk.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "952c28c340_0",
+   "voice": "n",
+   "text": "And it will not be the king.",
+   "exag": 0.8,
+   "cfg": 0.3
+  },
+  {
+   "id": "e227e9098b_0",
+   "voice": "n",
+   "text": "And with Gilgamesh beside him, Enkidu dies.",
+   "exag": 0.4,
+   "cfg": 0.3
+  },
+  {
+   "id": "3a0c299824_0",
+   "voice": "n",
+   "text": "So he sets out to do the impossible.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "787116b1eb_0",
+   "voice": "n",
+   "text": "At the mountains of Mashu, where the sun sets, two scorpion people guard a gate.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "2ab7cb3065_1",
+   "voice": "n",
+   "text": "Enjoy simple things instead.",
+   "exag": 0.6,
+   "cfg": 0.5
+  },
+  {
+   "id": "9bf7a0840c_1",
+   "voice": "n",
+   "text": "And the immortal man tells him a story.",
+   "exag": 0.5,
+   "cfg": 0.3
+  },
+  {
+   "id": "1a5e5c33ea_2",
+   "voice": "n",
+   "text": "Abandon your wealth, and save your life.",
+   "exag": 0.5,
+   "cfg": 0.3
+  },
+  {
+   "id": "550a47b0c9_0",
+   "voice": "n",
+   "text": "When it ends, there is only water.",
+   "exag": 0.4,
+   "cfg": 0.3
+  },
+  {
+   "id": "0b9808de2d_0",
+   "voice": "n",
+   "text": "A warning from a god, a boat, animals, a mountain, birds.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "de85cc47f2_2",
+   "voice": "n",
+   "text": "Stay awake for six days and seven nights.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "6a7379e6cc_2",
+   "voice": "n",
+   "text": "Stale.",
+   "exag": 0.55,
+   "cfg": 0.3
+  },
+  {
+   "id": "89182a6e99_1",
+   "voice": "n",
+   "text": "He has done it.",
+   "exag": 0.6,
+   "cfg": 0.5
+  },
+  {
+   "id": "6a2b8df3f3_1",
+   "voice": "n",
+   "text": "He stands with the ferryman and points at the walls of Uruk.",
+   "exag": 0.58,
+   "cfg": 0.45
+  },
+  {
+   "id": "4fd5a4dc41_1",
+   "voice": "n",
+   "text": "In eighteen seventy-six, on another dig, he fell ill and died in Aleppo, Syria.",
+   "exag": 0.4,
+   "cfg": 0.3
+  },
+  {
+   "id": "203f1c2274_0",
+   "voice": "n",
+   "text": "A king who could not live forever.",
+   "exag": 0.58,
+   "cfg": 0.45
+  }
+ ]
+}
