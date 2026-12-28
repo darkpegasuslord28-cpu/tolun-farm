@@ -1,0 +1,62 @@
+{
+ "name": "gilgamesh-1",
+ "model": "SG161222/RealVisXL_V4.0",
+ "style": "",
+ "negative": "text, letters, watermark, logo, cartoon, anime, illustration, painting, nude, naked, nsfw, breasts, nipples, genitals, cleavage, bare chest, shirtless, modern clothing, sunglasses, deformed, blurry, lowres, extra limbs, extra fingers, monkey face, ape face",
+ "width": 1024,
+ "height": 576,
+ "steps": 6,
+ "cfg": 1.5,
+ "shots": [
+  {
+   "id": "smith_study",
+   "prompt": "a young bearded Victorian man in an 1870s dark suit in a dim 1870s museum study room cleaning a broken clay cuneiform tablet with a small brush, gas lamp, shelves of clay tablets, photorealistic, cinematic, dramatic lighting, highly detailed, 35mm film, epic historical film still, ancient Mesopotamia, Bronze Age",
+   "seed": 8100
+  },
+  {
+   "id": "tablet_ash",
+   "prompt": "broken baked clay tablets with cuneiform lying in ash and rubble, glowing embers, close-up, photorealistic, cinematic, dramatic lighting, highly detailed, 35mm film, epic historical film still, ancient Mesopotamia, Bronze Age",
+   "seed": 8107
+  },
+  {
+   "id": "scribe_copying",
+   "prompt": "an ancient Assyrian scribe with a curled beard pressing a reed stylus into a wet clay tablet, oil lamp, close-up of hands, photorealistic, cinematic, dramatic lighting, highly detailed, 35mm film, epic historical film still, ancient Mesopotamia, Bronze Age",
+   "seed": 8114
+  },
+  {
+   "id": "shamhat_meets",
+   "prompt": "an ancient Sumerian temple priestess in a long modest blue robe and jewellery, standing by a watering hole on the steppe, gazelles behind, golden hour, photorealistic, cinematic, dramatic lighting, highly detailed, 35mm film, epic historical film still, ancient Mesopotamia, Bronze Age",
+   "seed": 8121
+  },
+  {
+   "id": "dream_mountain",
+   "prompt": "a dreamlike scene of a mountain collapsing, lightning and fire raining from a dark sky, surreal, epic, photorealistic, cinematic, dramatic lighting, highly detailed, 35mm film, epic historical film still, ancient Mesopotamia, Bronze Age",
+   "seed": 8128
+  },
+  {
+   "id": "ishtar",
+   "prompt": "the ancient Mesopotamian goddess Ishtar, a beautiful regal woman in a long flowing jewelled robe and a horned crown, eight-pointed star glowing behind her, fully clothed, photorealistic, cinematic, dramatic lighting, highly detailed, 35mm film, epic historical film still, ancient Mesopotamia, Bronze Age",
+   "seed": 8135
+  },
+  {
+   "id": "enkidu_dies",
+   "prompt": "Gilgamesh, a powerful ancient Sumerian king with a long curled black beard and long black hair, wearing a pleated wool robe and a gold headband, kneeling beside a bed in a dim room, his head bowed beside his dying friend, oil lamp, grief, seen from the side, photorealistic, cinematic, dramatic lighting, highly detailed, 35mm film, epic historical film still, ancient Mesopotamia, Bronze Age",
+   "seed": 8142
+  },
+  {
+   "id": "jewel_garden",
+   "prompt": "a mythical garden where trees bear glowing jewels and gemstones instead of fruit, carnelian and lapis lazuli, by the sea, dreamlike, photorealistic, cinematic, dramatic lighting, highly detailed, 35mm film, epic historical film still, ancient Mesopotamia, Bronze Age",
+   "seed": 8149
+  },
+  {
+   "id": "ark_build",
+   "prompt": "ancient Mesopotamian workers building a huge wooden boat on land, ropes, scaffolding, animals waiting, golden hour, epic, photorealistic, cinematic, dramatic lighting, highly detailed, 35mm film, epic historical film still, ancient Mesopotamia, Bronze Age",
+   "seed": 8156
+  },
+  {
+   "id": "underwater_plant",
+   "prompt": "a man diving deep underwater with stones tied to his feet reaching for a thorny glowing plant on the sea floor, light rays, photorealistic, cinematic, dramatic lighting, highly detailed, 35mm film, epic historical film still, ancient Mesopotamia, Bronze Age",
+   "seed": 8163
+  }
+ ]
+}
