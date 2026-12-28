@@ -1,0 +1,242 @@
+{
+ "name": "gilgamesh-vo",
+ "lang": "en",
+ "voices": {
+  "n": {
+   "ref": "url:https://raw.githubusercontent.com/darkpegasuslord28-cpu/tolun-farm/main/refs/docnar_en.wav"
+  }
+ },
+ "lines": [
+  {
+   "id": "c27fd304c4_1",
+   "voice": "n",
+   "text": "In a back room of the British Museum, a young man is cleaning a broken piece of clay.",
+   "exag": 0.5,
+   "cfg": 0.3
+  },
+  {
+   "id": "00ec6afaf7_3",
+   "voice": "n",
+   "text": "A boat.",
+   "exag": 0.6,
+   "cfg": 0.5
+  },
+  {
+   "id": "b4deaaba71_1",
+   "voice": "n",
+   "text": "One of the oldest stories ever written.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "1db215e169_0",
+   "voice": "n",
+   "text": "Its king, Ashurbanipal, could read.",
+   "exag": 0.6,
+   "cfg": 0.5
+  },
+  {
+   "id": "d603be3b8e_1",
+   "voice": "n",
+   "text": "The palace burned, and the library with it.",
+   "exag": 0.7,
+   "cfg": 0.35
+  },
+  {
+   "id": "49353c29d7_0",
+   "voice": "n",
+   "text": "They were shipped to London.",
+   "exag": 0.6,
+   "cfg": 0.5
+  },
+  {
+   "id": "f4caf807b4_1",
+   "voice": "n",
+   "text": "The Prime Minister was in the audience.",
+   "exag": 0.58,
+   "cfg": 0.45
+  },
+  {
+   "id": "f848710af0_0",
+   "voice": "n",
+   "text": "Later, a scribe named Sin-leqi-unninni shaped the famous version.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "c8745c4d48_0",
+   "voice": "n",
+   "text": "Its king is Gilgamesh.",
+   "exag": 0.6,
+   "cfg": 0.5
+  },
+  {
+   "id": "4554116eb4_0",
+   "voice": "n",
+   "text": "But in the poem, he is a terrible king.",
+   "exag": 0.7,
+   "cfg": 0.35
+  },
+  {
+   "id": "658f8feecb_1",
+   "voice": "n",
+   "text": "A wild man covered in hair, who has never seen a city.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "8a2942b71e_0",
+   "voice": "n",
+   "text": "Among shepherds, she gives him bread and beer.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "e4d17bfe27_1",
+   "voice": "n",
+   "text": "Instead of enemies, they become best friends.",
+   "exag": 0.58,
+   "cfg": 0.45
+  },
+  {
+   "id": "7cedce194c_0",
+   "voice": "n",
+   "text": "His roar is the flood.",
+   "exag": 0.85,
+   "cfg": 0.35
+  },
+  {
+   "id": "f84d17e239_0",
+   "voice": "n",
+   "text": "For a long time, scholars imagined it as a silent, holy place.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "88afc0039c_2",
+   "voice": "n",
+   "text": "Monkeys screaming in the trees.",
+   "exag": 0.73,
+   "cfg": 0.45
+  },
+  {
+   "id": "4b8859114e_1",
+   "voice": "n",
+   "text": "They kill him anyway.",
+   "exag": 0.95,
+   "cfg": 0.3
+  },
+  {
+   "id": "e69b486d94_1",
+   "voice": "n",
+   "text": "And he insults her, listing her past lovers, and the terrible fates they met.",
+   "exag": 0.7,
+   "cfg": 0.35
+  },
+  {
+   "id": "64afd7f256_0",
+   "voice": "n",
+   "text": "They have killed Humbaba, and the Bull of Heaven.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "c3ca6040d9_0",
+   "voice": "n",
+   "text": "Then the sun god reminds him.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "d2fb01ca07_0",
+   "voice": "n",
+   "text": "In that moment, the strongest man in the world understands.",
+   "exag": 0.5,
+   "cfg": 0.3
+  },
+  {
+   "id": "58a8b32cbe_2",
+   "voice": "n",
+   "text": "The only human the gods ever made immortal.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "16d0ab3b20_0",
+   "voice": "n",
+   "text": "By the sea, he meets Siduri, an alewife who keeps a tavern at the edge of the world.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "3472794663_1",
+   "voice": "n",
+   "text": "One touch of that water means the end.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "1a5e5c33ea_0",
+   "voice": "n",
+   "text": "Tear down your house.",
+   "exag": 0.5,
+   "cfg": 0.3
+  },
+  {
+   "id": "212a4e0db7_0",
+   "voice": "n",
+   "text": "Even the gods are terrified.",
+   "exag": 0.85,
+   "cfg": 0.35
+  },
+  {
+   "id": "fc25be4b4e_0",
+   "voice": "n",
+   "text": "The raven does not come back.",
+   "exag": 0.58,
+   "cfg": 0.45
+  },
+  {
+   "id": "de85cc47f2_0",
+   "voice": "n",
+   "text": "Utnapishtim gives Gilgamesh a test.",
+   "exag": 0.6,
+   "cfg": 0.5
+  },
+  {
+   "id": "6a7379e6cc_0",
+   "voice": "n",
+   "text": "He wakes, and sees the loaves.",
+   "exag": 0.4,
+   "cfg": 0.3
+  },
+  {
+   "id": "66ff5d110a_1",
+   "voice": "n",
+   "text": "At the bottom of the sea grows a thorny plant that makes you young again.",
+   "exag": 0.58,
+   "cfg": 0.45
+  },
+  {
+   "id": "8a3a573e2d_0",
+   "voice": "n",
+   "text": "Gilgamesh sits down and weeps.",
+   "exag": 0.55,
+   "cfg": 0.3
+  },
+  {
+   "id": "47fae345eb_1",
+   "voice": "n",
+   "text": "What we build, and what we leave behind.",
+   "exag": 0.58,
+   "cfg": 0.45
+  },
+  {
+   "id": "f7da452049_0",
+   "voice": "n",
+   "text": "In twenty twenty-one, a three-thousand-five-hundred-year-old Gilgamesh tablet, smuggled out of Iraq, was finally sent back home.",
+   "exag": 0.58,
+   "cfg": 0.45
+  }
+ ]
+}
