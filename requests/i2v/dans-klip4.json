@@ -1,0 +1,72 @@
+{
+ "name": "dans-klip4",
+ "model": "wan",
+ "size": [
+  480,
+  832
+ ],
+ "frames": 81,
+ "steps": 40,
+ "items": [
+  {
+   "id": "h7_00",
+   "image": "https://raw.githubusercontent.com/darkpegasuslord28-cpu/tolun-farm/artgen-cache/artgen/dans_hayvan_v7/h7_00.png",
+   "seed": 7,
+   "prompt": "angora goat shaking its head and bouncing its curly white locks to the beat, natural animal body, funny, energetic, static camera, realistic"
+  },
+  {
+   "id": "h7_01",
+   "image": "https://raw.githubusercontent.com/darkpegasuslord28-cpu/tolun-farm/artgen-cache/artgen/dans_hayvan_v7/h7_01.png",
+   "seed": 7,
+   "prompt": "two storks clattering their beaks and bobbing their heads in rhythm on the roof, natural animal body, funny, energetic, static camera, realistic"
+  },
+  {
+   "id": "h7_02",
+   "image": "https://raw.githubusercontent.com/darkpegasuslord28-cpu/tolun-farm/artgen-cache/artgen/dans_hayvan_v7/h7_02.png",
+   "seed": 7,
+   "prompt": "bear cub swaying side to side on its hind legs by the stream, then dropping to all fours, natural animal body, funny, energetic, static camera, realistic"
+  },
+  {
+   "id": "h7_03",
+   "image": "https://raw.githubusercontent.com/darkpegasuslord28-cpu/tolun-farm/artgen-cache/artgen/dans_hayvan_v7/h7_03.png",
+   "seed": 7,
+   "prompt": "fluffy white cat swatting playfully at the swinging blue bead, wiggling its tail, natural animal body, funny, energetic, static camera, realistic"
+  },
+  {
+   "id": "h7_05",
+   "image": "https://raw.githubusercontent.com/darkpegasuslord28-cpu/tolun-farm/artgen-cache/artgen/dans_hayvan_v7/h7_05.png",
+   "seed": 7,
+   "prompt": "duck waddling forward and flapping its wings happily on the cobblestones, natural animal body, funny, energetic, static camera, realistic"
+  },
+  {
+   "id": "h7_07",
+   "image": "https://raw.githubusercontent.com/darkpegasuslord28-cpu/tolun-farm/artgen-cache/artgen/dans_hayvan_v7/h7_07.png",
+   "seed": 7,
+   "prompt": "camel swaying its long neck left and right, tassels swinging, sun setting, natural animal body, funny, energetic, static camera, realistic"
+  },
+  {
+   "id": "h8_00",
+   "image": "https://raw.githubusercontent.com/darkpegasuslord28-cpu/tolun-farm/artgen-cache/artgen/dans_hayvan_v8/h8_00.png",
+   "seed": 7,
+   "prompt": "golden retriever puppy jumping up and down catching falling confetti, tongue out, natural animal body, funny, energetic, static camera, realistic"
+  },
+  {
+   "id": "h8_01",
+   "image": "https://raw.githubusercontent.com/darkpegasuslord28-cpu/tolun-farm/artgen-cache/artgen/dans_hayvan_v8/h8_01.png",
+   "seed": 7,
+   "prompt": "meerkats bobbing their heads and turning to look around in sync, natural animal body, funny, energetic, static camera, realistic"
+  },
+  {
+   "id": "h8_02",
+   "image": "https://raw.githubusercontent.com/darkpegasuslord28-cpu/tolun-farm/artgen-cache/artgen/dans_hayvan_v8/h8_02.png",
+   "seed": 7,
+   "prompt": "red panda wiggling its fluffy tail and shifting on the tree trunk, natural animal body, funny, energetic, static camera, realistic"
+  },
+  {
+   "id": "h8_06",
+   "image": "https://raw.githubusercontent.com/darkpegasuslord28-cpu/tolun-farm/artgen-cache/artgen/dans_hayvan_v8/h8_06.png",
+   "seed": 7,
+   "prompt": "parrot bobbing its head up and down to the music on its perch, natural animal body, funny, energetic, static camera, realistic"
+  }
+ ]
+}
