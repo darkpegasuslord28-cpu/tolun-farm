@@ -1,0 +1,55 @@
+{
+ "name": "dans_hayvan_v8",
+ "model": "Lykon/dreamshaper-8",
+ "license": "CreativeML OpenRAIL-M (model); outputs ours",
+ "shots": [
+  {
+   "id": "h8_00",
+   "prompt": "golden retriever puppy jumping to catch confetti in a living room with fairy lights",
+   "seed": 386,
+   "sec": 107.1
+  },
+  {
+   "id": "h8_01",
+   "prompt": "meerkats standing tall in a row bobbing their heads, warm spotlight on savanna sand",
+   "seed": 393,
+   "sec": 107.3
+  },
+  {
+   "id": "h8_02",
+   "prompt": "red panda wiggling on a tree branch with a tiny party hat, soft bokeh lights",
+   "seed": 400,
+   "sec": 108.7
+  },
+  {
+   "id": "h8_03",
+   "prompt": "french bulldog wiggling its whole body on a dance floor with a mirror ball overhead",
+   "seed": 407,
+   "sec": 110.4
+  },
+  {
+   "id": "h8_04",
+   "prompt": "flamingos stepping in sync in shallow pink water at sunrise",
+   "seed": 414,
+   "sec": 109.3
+  },
+  {
+   "id": "h8_05",
+   "prompt": "pig rolling happily in a pile of autumn leaves, golden light",
+   "seed": 421,
+   "sec": 108.5
+  },
+  {
+   "id": "h8_06",
+   "prompt": "parrot bobbing its head on a perch next to a small radio, neon window light",
+   "seed": 428,
+   "sec": 108.8
+  },
+  {
+   "id": "h8_07",
+   "prompt": "kangaroo hopping mid-air over a grassy field at sunset, confetti falling",
+   "seed": 435,
+   "sec": 108.7
+  }
+ ]
+}
