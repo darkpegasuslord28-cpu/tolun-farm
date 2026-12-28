@@ -1,0 +1,18 @@
+{
+ "name": "tolun-kukla-otogar-a7",
+ "lang": "tr",
+ "tracks": [
+  {
+   "id": "otogar_a7",
+   "title": "Otogar",
+   "caption": "husky warm mature female voice answered by gentle young male tenor, 1980s Turkish arabesque ballad, baglama, string orchestra, soft darbuka, ney, bus station at dawn, bittersweet, nostalgic, clear diction",
+   "bpm": 76,
+   "keyscale": "A minor",
+   "lyrics": "[Chorus - female vocal, husky warm mature alto, sung immediately]\nOtogarda sarıldı annem, bavulum iple bağlı\nmendilinde gözyaşı, cebimde sıcak bir azık\n\n[Chorus - male vocal, gentle young tenor, solo]\nBir tas su döktü ardımdan: \"Su gibi git, su gibi gel\"\ncamda buğu, yolda sıla, el sallar annem hâlâ\n\n[Outro - both voices together, soft]",
+   "duration": 52,
+   "steps": 14,
+   "lang": "tr",
+   "seed": 7
+  }
+ ]
+}
