@@ -1,0 +1,120 @@
+{
+ "words": [
+  [
+   "akşam",
+   12.42,
+   13.82
+  ],
+  [
+   "ezanı",
+   13.82,
+   14.62
+  ],
+  [
+   "okundu",
+   14.62,
+   15.6
+  ],
+  [
+   "yandı",
+   15.7,
+   16.22
+  ],
+  [
+   "sokak",
+   16.22,
+   16.88
+  ],
+  [
+   "lambası",
+   16.88,
+   18.02
+  ],
+  [
+   "cebimde",
+   18.02,
+   22.48
+  ],
+  [
+   "misketler",
+   22.48,
+   23.76
+  ],
+  [
+   "dizimde",
+   24.1,
+   25.06
+  ],
+  [
+   "çocukluk",
+   25.06,
+   26.2
+  ],
+  [
+   "yarası",
+   26.2,
+   27.12
+  ],
+  [
+   "beş",
+   31.98,
+   33.38
+  ],
+  [
+   "dakika",
+   33.38,
+   33.74
+  ],
+  [
+   "daha",
+   33.74,
+   34.78
+  ],
+  [
+   "anne",
+   34.78,
+   35.52
+  ],
+  [
+   "gökyüzü",
+   35.86,
+   37.04
+  ],
+  [
+   "mora",
+   37.04,
+   37.7
+  ],
+  [
+   "boyandı",
+   37.7,
+   38.88
+  ]
+ ],
+ "lines": [
+  {
+   "line": "Akşam ezanı okundu, yandı sokak lambası",
+   "start": 12.42,
+   "end": 18.02,
+   "score": 1.0
+  },
+  {
+   "line": "cebimde misketler, dizimde çocukluk yarası",
+   "start": 18.02,
+   "end": 27.12,
+   "score": 1.0
+  },
+  {
+   "line": "Balkondan seslendi annem: \"Hadi, sofra kuruldu!\"",
+   "start": 33.74,
+   "end": 38.88,
+   "score": 0.38
+  },
+  {
+   "line": "beş dakika daha anne, gökyüzü mora boyandı",
+   "start": null,
+   "end": null,
+   "score": 0
+  }
+ ]
+}
