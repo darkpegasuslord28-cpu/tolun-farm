@@ -1,0 +1,41 @@
+{
+ "name": "layla-book-5",
+ "style": "",
+ "negative": "text, letters, words, numbers, watermark, logo, signature, photo, 3d render, cgi, blurry, lowres, deformed hands, extra limbs, extra fingers, nsfw, anime, cleavage, nude",
+ "width": 1024,
+ "height": 704,
+ "steps": 6,
+ "cfg": 1.5,
+ "shots": [
+  {
+   "id": "road_v0",
+   "prompt": "a young woman with short blonde hair in a plain brown leather coat, seen from behind, face hidden with a large heavy brass and steel energy cannon with glowing blue coils on her back walking along a lonely dirt road through wild hills under a starry sky, a campfire, wide view, storybook illustration, ink and watercolor, palette of brass gold, deep teal and night blue with warm amber lamplight, fine ink linework, hand-painted, aged paper texture, steampunk fairy tale, atmospheric depth, soft volumetric light, detailed",
+   "seed": 7468
+  },
+  {
+   "id": "road_v1",
+   "prompt": "a young woman with short blonde hair in a plain brown leather coat, seen from behind, face hidden with a large heavy brass and steel energy cannon with glowing blue coils on her back walking along a lonely dirt road through wild hills under a starry sky, a campfire, wide view, storybook illustration, ink and watercolor, palette of brass gold, deep teal and night blue with warm amber lamplight, fine ink linework, hand-painted, aged paper texture, steampunk fairy tale, atmospheric depth, soft volumetric light, detailed",
+   "seed": 7475
+  },
+  {
+   "id": "road_v2",
+   "prompt": "a young woman with short blonde hair in a plain brown leather coat, seen from behind, face hidden with a large heavy brass and steel energy cannon with glowing blue coils on her back walking along a lonely dirt road through wild hills under a starry sky, a campfire, wide view, storybook illustration, ink and watercolor, palette of brass gold, deep teal and night blue with warm amber lamplight, fine ink linework, hand-painted, aged paper texture, steampunk fairy tale, atmospheric depth, soft volumetric light, detailed",
+   "seed": 7482
+  },
+  {
+   "id": "village_v0",
+   "prompt": "a quiet poor village at the edge of a dark forest, empty swings, a dropped doll in the mud, worried villagers holding lanterns, grey sky, storybook illustration, ink and watercolor, palette of brass gold, deep teal and night blue with warm amber lamplight, fine ink linework, hand-painted, aged paper texture, steampunk fairy tale, atmospheric depth, soft volumetric light, detailed",
+   "seed": 7489
+  },
+  {
+   "id": "village_v1",
+   "prompt": "a quiet poor village at the edge of a dark forest, empty swings, a dropped doll in the mud, worried villagers holding lanterns, grey sky, storybook illustration, ink and watercolor, palette of brass gold, deep teal and night blue with warm amber lamplight, fine ink linework, hand-painted, aged paper texture, steampunk fairy tale, atmospheric depth, soft volumetric light, detailed",
+   "seed": 7496
+  },
+  {
+   "id": "village_v2",
+   "prompt": "a quiet poor village at the edge of a dark forest, empty swings, a dropped doll in the mud, worried villagers holding lanterns, grey sky, storybook illustration, ink and watercolor, palette of brass gold, deep teal and night blue with warm amber lamplight, fine ink linework, hand-painted, aged paper texture, steampunk fairy tale, atmospheric depth, soft volumetric light, detailed",
+   "seed": 7503
+  }
+ ]
+}
