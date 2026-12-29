@@ -1,0 +1,32 @@
+{
+ "name": "gilgamesh-r4",
+ "model": "SG161222/RealVisXL_V4.0",
+ "style": "",
+ "negative": "text, letters, watermark, logo, cartoon, anime, illustration, painting, nude, naked, nsfw, breasts, nipples, genitals, cleavage, bare chest, shirtless, modern clothing, sunglasses, deformed, blurry, lowres, extra limbs, extra fingers, monkey face, ape face, cross, rowboat, lion, big cat, animal, galleon, sails, ship",
+ "width": 1024,
+ "height": 576,
+ "steps": 6,
+ "cfg": 1.5,
+ "shots": [
+  {
+   "id": "pool",
+   "prompt": "a small cool clear spring pool among palm trees in the desert, a folded tawny animal-hide cloak and a small green thorny plant lying on a flat rock at the water's edge, no people, no animals, calm, golden light, photorealistic, cinematic, dramatic lighting, highly detailed, 35mm film, epic historical film still, ancient Mesopotamia, Bronze Age",
+   "seed": 9411
+  },
+  {
+   "id": "pool_b",
+   "prompt": "empty desert oasis, clear turquoise spring among reeds and date palms, a bundle of folded clothes on a stone beside the water, still water, morning light, no people, photorealistic, cinematic, dramatic lighting, highly detailed, 35mm film, epic historical film still, ancient Mesopotamia, Bronze Age",
+   "seed": 9433
+  },
+  {
+   "id": "loaves_fresh",
+   "prompt": "an elderly woman's hands placing a freshly baked round flat loaf of bread beside a sleeping man's head on a reed mat, oil lamp, warm light, close-up, ancient, photorealistic, cinematic, dramatic lighting, highly detailed, 35mm film, epic historical film still, ancient Mesopotamia, Bronze Age",
+   "seed": 9455
+  },
+  {
+   "id": "loaves_fresh_b",
+   "prompt": "seven round flat loaves of freshly baked ancient bread lined up on a wooden board in a mud-brick house, oil lamp, warm light, still life, photorealistic, cinematic, dramatic lighting, highly detailed, 35mm film, epic historical film still, ancient Mesopotamia, Bronze Age",
+   "seed": 9477
+  }
+ ]
+}
