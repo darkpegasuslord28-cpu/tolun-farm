@@ -1,0 +1,15 @@
+{
+ "id": "onluk_a42",
+ "title": "Siyah Önlük Beyaz Yaka",
+ "caption": "gritty raspy male rock voice answered by breathy whispery female voice, 1990s Anatolian rock ballad, electric baglama, clean electric guitar, soft drums, first school day winter morning, nostalgic, clear diction",
+ "bpm": 76,
+ "keyscale": "E minor",
+ "lyrics": "[Chorus - male vocal, gritty raspy rock voice, sung immediately]\nSiyah önlük, beyaz yaka, annem ördü saçlarımı\nbeslenme çantamda peynir, kalemimde diş izlerim\n\n[Chorus - female vocal, breathy soft whisper]\nOkul yolu kar beyazı, kapıda el sallar annem\no beyaz yaka hâlâ dolapta, ben hâlâ o çocuğum\n\n[Outro - raspy male and breathy female together, soft]",
+ "duration": 52,
+ "steps": 14,
+ "lang": "tr",
+ "seed": 42,
+ "gen_seconds": 235,
+ "model": "ACE-Step 1.5 turbo (MIT)",
+ "credit": "Music generated with ACE-Step 1.5 (MIT License)"
+}
