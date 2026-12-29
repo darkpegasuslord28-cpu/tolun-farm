@@ -1,0 +1,43 @@
+{
+ "name": "layla-book-3",
+ "model": "Lykon/dreamshaper-8",
+ "license": "CreativeML OpenRAIL-M (model); outputs ours",
+ "shots": [
+  {
+   "id": "walls_v0",
+   "prompt": "a little girl with short blonde hair in a plain brown coat, seen from behind, face hidden sitting on top of a high stone city wall looking out at wild green hills, forests and a distant road at sunset, longing, wide view, storybook illustration, ink and watercolor, palette of brass gold, deep teal and night blue with warm amber lamplight, fine ink linework, hand-painted, aged paper texture, steampunk fairy tale, atmospheric depth, soft volumetric light, detailed",
+   "seed": 7384,
+   "sec": 234.3
+  },
+  {
+   "id": "walls_v1",
+   "prompt": "a little girl with short blonde hair in a plain brown coat, seen from behind, face hidden sitting on top of a high stone city wall looking out at wild green hills, forests and a distant road at sunset, longing, wide view, storybook illustration, ink and watercolor, palette of brass gold, deep teal and night blue with warm amber lamplight, fine ink linework, hand-painted, aged paper texture, steampunk fairy tale, atmospheric depth, soft volumetric light, detailed",
+   "seed": 7391,
+   "sec": 232.9
+  },
+  {
+   "id": "walls_v2",
+   "prompt": "a little girl with short blonde hair in a plain brown coat, seen from behind, face hidden sitting on top of a high stone city wall looking out at wild green hills, forests and a distant road at sunset, longing, wide view, storybook illustration, ink and watercolor, palette of brass gold, deep teal and night blue with warm amber lamplight, fine ink linework, hand-painted, aged paper texture, steampunk fairy tale, atmospheric depth, soft volumetric light, detailed",
+   "seed": 7398,
+   "sec": 233.7
+  },
+  {
+   "id": "father_v0",
+   "prompt": "a thin inventor man in a leather apron and round brass goggles, face in shadow working at a bench on a large heavy brass and steel energy cannon with glowing blue coils, sparks and blue light, a little blonde girl watching from the doorway, night workshop, storybook illustration, ink and watercolor, palette of brass gold, deep teal and night blue with warm amber lamplight, fine ink linework, hand-painted, aged paper texture, steampunk fairy tale, atmospheric depth, soft volumetric light, detailed",
+   "seed": 7405,
+   "sec": 231.9
+  },
+  {
+   "id": "father_v1",
+   "prompt": "a thin inventor man in a leather apron and round brass goggles, face in shadow working at a bench on a large heavy brass and steel energy cannon with glowing blue coils, sparks and blue light, a little blonde girl watching from the doorway, night workshop, storybook illustration, ink and watercolor, palette of brass gold, deep teal and night blue with warm amber lamplight, fine ink linework, hand-painted, aged paper texture, steampunk fairy tale, atmospheric depth, soft volumetric light, detailed",
+   "seed": 7412,
+   "sec": 232.4
+  },
+  {
+   "id": "father_v2",
+   "prompt": "a thin inventor man in a leather apron and round brass goggles, face in shadow working at a bench on a large heavy brass and steel energy cannon with glowing blue coils, sparks and blue light, a little blonde girl watching from the doorway, night workshop, storybook illustration, ink and watercolor, palette of brass gold, deep teal and night blue with warm amber lamplight, fine ink linework, hand-painted, aged paper texture, steampunk fairy tale, atmospheric depth, soft volumetric light, detailed",
+   "seed": 7419,
+   "sec": 233.9
+  }
+ ]
+}
