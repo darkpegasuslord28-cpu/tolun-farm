@@ -1,0 +1,145 @@
+{
+ "words": [
+  [
+   "tizyonda",
+   15.5,
+   16.9
+  ],
+  [
+   "eski",
+   16.9,
+   17.38
+  ],
+  [
+   "bir",
+   17.38,
+   17.56
+  ],
+  [
+   "film",
+   17.56,
+   18.56
+  ],
+  [
+   "camda",
+   18.82,
+   22.36
+  ],
+  [
+   "buğulu",
+   22.36,
+   23.06
+  ],
+  [
+   "yılbaşı",
+   23.06,
+   24.5
+  ],
+  [
+   "herkes",
+   26.78,
+   27.62
+  ],
+  [
+   "bu",
+   27.62,
+   27.94
+  ],
+  [
+   "da",
+   27.94,
+   28.28
+  ],
+  [
+   "gülüyoruz",
+   28.28,
+   29.56
+  ],
+  [
+   "bir",
+   29.56,
+   29.84
+  ],
+  [
+   "tek",
+   29.84,
+   30.14
+  ],
+  [
+   "sen",
+   30.14,
+   30.6
+  ],
+  [
+   "neyseksin",
+   30.6,
+   32.38
+  ],
+  [
+   "boşsan",
+   32.38,
+   33.62
+  ],
+  [
+   "ben",
+   33.62,
+   33.96
+  ],
+  [
+   "yine",
+   33.96,
+   34.34
+  ],
+  [
+   "bir",
+   34.34,
+   34.62
+  ],
+  [
+   "tak",
+   34.62,
+   34.86
+  ],
+  [
+   "koydum",
+   34.86,
+   35.6
+  ],
+  [
+   "belki",
+   35.6,
+   36.56
+  ],
+  [
+   "gelirsin",
+   36.56,
+   37.4
+  ]
+ ],
+ "lines": [
+  {
+   "line": "Tombala torbası şıngırdar, sofrada portakal kokusu",
+   "start": null,
+   "end": null,
+   "score": 0.33
+  },
+  {
+   "line": "televizyonda eski bir film, camda buğulu yılbaşı",
+   "start": 15.5,
+   "end": 24.5,
+   "score": 0.96
+  },
+  {
+   "line": "Herkes burada, gülüyoruz, bir tek sen eksiksin",
+   "start": 26.78,
+   "end": 30.6,
+   "score": 0.85
+  },
+  {
+   "line": "boş sandalyene bir tabak koydum, belki gelirsin",
+   "start": 33.96,
+   "end": 37.4,
+   "score": 0.82
+  }
+ ]
+}
