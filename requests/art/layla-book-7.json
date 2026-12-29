@@ -1,0 +1,41 @@
+{
+ "name": "layla-book-7",
+ "style": "",
+ "negative": "text, letters, words, numbers, watermark, logo, signature, photo, 3d render, cgi, blurry, lowres, deformed hands, extra limbs, extra fingers, nsfw, anime, cleavage, nude",
+ "width": 1024,
+ "height": 704,
+ "steps": 6,
+ "cfg": 1.5,
+ "shots": [
+  {
+   "id": "rescue_v0",
+   "prompt": "small ragged children running out of a laboratory gate into a moonlit forest, a young woman with short blonde hair in a plain brown leather coat, seen from behind, face hidden firing a bright blue energy blast behind them, explosions, smoke, storybook illustration, ink and watercolor, palette of brass gold, deep teal and night blue with warm amber lamplight, fine ink linework, hand-painted, aged paper texture, steampunk fairy tale, atmospheric depth, soft volumetric light, detailed",
+   "seed": 7552
+  },
+  {
+   "id": "rescue_v1",
+   "prompt": "small ragged children running out of a laboratory gate into a moonlit forest, a young woman with short blonde hair in a plain brown leather coat, seen from behind, face hidden firing a bright blue energy blast behind them, explosions, smoke, storybook illustration, ink and watercolor, palette of brass gold, deep teal and night blue with warm amber lamplight, fine ink linework, hand-painted, aged paper texture, steampunk fairy tale, atmospheric depth, soft volumetric light, detailed",
+   "seed": 7559
+  },
+  {
+   "id": "rescue_v2",
+   "prompt": "small ragged children running out of a laboratory gate into a moonlit forest, a young woman with short blonde hair in a plain brown leather coat, seen from behind, face hidden firing a bright blue energy blast behind them, explosions, smoke, storybook illustration, ink and watercolor, palette of brass gold, deep teal and night blue with warm amber lamplight, fine ink linework, hand-painted, aged paper texture, steampunk fairy tale, atmospheric depth, soft volumetric light, detailed",
+   "seed": 7566
+  },
+  {
+   "id": "captured_v0",
+   "prompt": "a young woman with short blonde hair in a plain brown leather coat, seen from behind, face hidden on her knees surrounded by faceless scientists in long grey coats with dark goggles and black breathing masks with metal nets and shock rods, blue cannon on the floor, harsh light, storybook illustration, ink and watercolor, palette of brass gold, deep teal and night blue with warm amber lamplight, fine ink linework, hand-painted, aged paper texture, steampunk fairy tale, atmospheric depth, soft volumetric light, detailed",
+   "seed": 7573
+  },
+  {
+   "id": "captured_v1",
+   "prompt": "a young woman with short blonde hair in a plain brown leather coat, seen from behind, face hidden on her knees surrounded by faceless scientists in long grey coats with dark goggles and black breathing masks with metal nets and shock rods, blue cannon on the floor, harsh light, storybook illustration, ink and watercolor, palette of brass gold, deep teal and night blue with warm amber lamplight, fine ink linework, hand-painted, aged paper texture, steampunk fairy tale, atmospheric depth, soft volumetric light, detailed",
+   "seed": 7580
+  },
+  {
+   "id": "captured_v2",
+   "prompt": "a young woman with short blonde hair in a plain brown leather coat, seen from behind, face hidden on her knees surrounded by faceless scientists in long grey coats with dark goggles and black breathing masks with metal nets and shock rods, blue cannon on the floor, harsh light, storybook illustration, ink and watercolor, palette of brass gold, deep teal and night blue with warm amber lamplight, fine ink linework, hand-painted, aged paper texture, steampunk fairy tale, atmospheric depth, soft volumetric light, detailed",
+   "seed": 7587
+  }
+ ]
+}
