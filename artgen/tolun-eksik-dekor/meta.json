@@ -1,0 +1,31 @@
+{
+ "name": "tolun-eksik-dekor",
+ "model": "Lykon/dreamshaper-8",
+ "license": "CreativeML OpenRAIL-M (model); outputs ours",
+ "shots": [
+  {
+   "id": "salon",
+   "prompt": "cozy old turkish living room on new year's eve 1990s, lace curtains, frosted window with snow outside, emerald green walls, warm golden lamp light, old cabinet with glass dishes, bowl of tangerines, soft glow of an old television, nostalgic",
+   "seed": 7,
+   "sec": 235.9
+  },
+  {
+   "id": "salon2",
+   "prompt": "warm nostalgic apartment living room at night, dark green velvet sofa, crocheted doilies, golden lamplight, window with falling snow, plate of oranges and nuts, emerald and gold tones, bittersweet new year's night",
+   "seed": 23,
+   "sec": 236.5
+  },
+  {
+   "id": "kar",
+   "prompt": "snowy old town rooftops at midnight, silver and ice blue snow, glowing warm windows, gentle snowfall, distant soft golden fireworks in a deep teal night sky, chimneys with smoke, magical quiet new year's night",
+   "seed": 11,
+   "sec": 237.1
+  },
+  {
+   "id": "kar2",
+   "prompt": "panoramic snowy hillside neighborhood at night, ice blue and silver snow, warm lit windows like lanterns, soft snowfall, far golden sparkles in the sky, dreamy nostalgic winter night",
+   "seed": 31,
+   "sec": 236.5
+  }
+ ]
+}
