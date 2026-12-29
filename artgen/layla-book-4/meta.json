@@ -1,0 +1,43 @@
+{
+ "name": "layla-book-4",
+ "model": "Lykon/dreamshaper-8",
+ "license": "CreativeML OpenRAIL-M (model); outputs ours",
+ "shots": [
+  {
+   "id": "cannon_v0",
+   "prompt": "close view of a large heavy brass and steel energy cannon with glowing blue coils resting on a workbench at night, small hands reaching to lift it, blue glow, dark workshop, storybook illustration, ink and watercolor, palette of brass gold, deep teal and night blue with warm amber lamplight, fine ink linework, hand-painted, aged paper texture, steampunk fairy tale, atmospheric depth, soft volumetric light, detailed",
+   "seed": 7426,
+   "sec": 161.4
+  },
+  {
+   "id": "cannon_v1",
+   "prompt": "close view of a large heavy brass and steel energy cannon with glowing blue coils resting on a workbench at night, small hands reaching to lift it, blue glow, dark workshop, storybook illustration, ink and watercolor, palette of brass gold, deep teal and night blue with warm amber lamplight, fine ink linework, hand-painted, aged paper texture, steampunk fairy tale, atmospheric depth, soft volumetric light, detailed",
+   "seed": 7433,
+   "sec": 160.7
+  },
+  {
+   "id": "cannon_v2",
+   "prompt": "close view of a large heavy brass and steel energy cannon with glowing blue coils resting on a workbench at night, small hands reaching to lift it, blue glow, dark workshop, storybook illustration, ink and watercolor, palette of brass gold, deep teal and night blue with warm amber lamplight, fine ink linework, hand-painted, aged paper texture, steampunk fairy tale, atmospheric depth, soft volumetric light, detailed",
+   "seed": 7440,
+   "sec": 161.1
+  },
+  {
+   "id": "runaway_v0",
+   "prompt": "a young woman with short blonde hair in a plain brown leather coat, seen from behind, face hidden carrying a large heavy brass and steel energy cannon with glowing blue coils on her back, walking out of a huge brass city gate at night, lamps behind her, dark road ahead, storybook illustration, ink and watercolor, palette of brass gold, deep teal and night blue with warm amber lamplight, fine ink linework, hand-painted, aged paper texture, steampunk fairy tale, atmospheric depth, soft volumetric light, detailed",
+   "seed": 7447,
+   "sec": 173.7
+  },
+  {
+   "id": "runaway_v1",
+   "prompt": "a young woman with short blonde hair in a plain brown leather coat, seen from behind, face hidden carrying a large heavy brass and steel energy cannon with glowing blue coils on her back, walking out of a huge brass city gate at night, lamps behind her, dark road ahead, storybook illustration, ink and watercolor, palette of brass gold, deep teal and night blue with warm amber lamplight, fine ink linework, hand-painted, aged paper texture, steampunk fairy tale, atmospheric depth, soft volumetric light, detailed",
+   "seed": 7454,
+   "sec": 172.7
+  },
+  {
+   "id": "runaway_v2",
+   "prompt": "a young woman with short blonde hair in a plain brown leather coat, seen from behind, face hidden carrying a large heavy brass and steel energy cannon with glowing blue coils on her back, walking out of a huge brass city gate at night, lamps behind her, dark road ahead, storybook illustration, ink and watercolor, palette of brass gold, deep teal and night blue with warm amber lamplight, fine ink linework, hand-painted, aged paper texture, steampunk fairy tale, atmospheric depth, soft volumetric light, detailed",
+   "seed": 7461,
+   "sec": 176.7
+  }
+ ]
+}
