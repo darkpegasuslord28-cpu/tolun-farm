@@ -1,0 +1,18 @@
+{
+ "name": "gilgamesh-sha2",
+ "lang": "en",
+ "voices": {
+  "n": {
+   "ref": "url:https://raw.githubusercontent.com/darkpegasuslord28-cpu/tolun-farm/main/refs/docnar_en.wav"
+  }
+ },
+ "lines": [
+  {
+   "id": "ab0e5b040a_0",
+   "voice": "n",
+   "text": "Just eight hundred dollars.",
+   "exag": 0.95,
+   "cfg": 0.3
+  }
+ ]
+}
