@@ -1,0 +1,22 @@
+{
+ "model": "SG161222/RealVisXL_V4.0",
+ "style": "",
+ "negative": "text, letters, watermark, logo, signature, cartoon, anime, people, deformed, blurry, lowres, nsfw, nude",
+ "steps": 6,
+ "cfg": 1.5,
+ "name": "mythborn-banner",
+ "width": 1344,
+ "height": 768,
+ "shots": [
+  {
+   "id": "banner_myth_1",
+   "prompt": "colossal ancient stone statues of forgotten gods half buried in mist on a mountain pass, lightning storm sky, warm golden light breaking on the horizon, epic wide landscape, photorealistic, cinematic lighting, ultra detailed, dramatic, 8k, award winning photograph",
+   "seed": 911
+  },
+  {
+   "id": "banner_myth_2",
+   "prompt": "a giant sea serpent silhouette rising from a stormy ocean at night under lightning, tiny ancient wooden sailing ship, epic wide landscape, photorealistic, cinematic lighting, ultra detailed, dramatic, 8k, award winning photograph",
+   "seed": 911
+  }
+ ]
+}
