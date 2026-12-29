@@ -1,0 +1,43 @@
+{
+ "name": "lastone-ep7",
+ "model": "Lykon/dreamshaper-8",
+ "license": "CreativeML OpenRAIL-M (model); outputs ours",
+ "shots": [
+  {
+   "id": "canyon1",
+   "prompt": "huge limestone canyon cliffs with horizontal terraced ledges, golden autumn beech forest far below, clear warm morning light, spanish pyrenees",
+   "seed": 7101,
+   "sec": 127.6
+  },
+  {
+   "id": "canyon2",
+   "prompt": "huge limestone canyon cliffs with horizontal terraced ledges, golden autumn beech forest far below, clear warm morning light, spanish pyrenees",
+   "seed": 7202,
+   "sec": 123.0
+  },
+  {
+   "id": "snow1",
+   "prompt": "deep snowy fir forest on a mountain slope, tall dark fir trunks, soft falling snow, cold teal and pale rose winter light",
+   "seed": 7301,
+   "sec": 123.5
+  },
+  {
+   "id": "snow2",
+   "prompt": "deep snowy fir forest on a mountain slope, tall dark fir trunks, soft falling snow, cold teal and pale rose winter light",
+   "seed": 7402,
+   "sec": 124.7
+  },
+  {
+   "id": "barn1",
+   "prompt": "empty old stable interior with wooden beams, one bright window, straw floor, warm amber light, calm",
+   "seed": 7501,
+   "sec": 125.1
+  },
+  {
+   "id": "barn2",
+   "prompt": "empty old stable interior with wooden beams, one bright window, straw floor, warm amber light, calm",
+   "seed": 7602,
+   "sec": 126.0
+  }
+ ]
+}
