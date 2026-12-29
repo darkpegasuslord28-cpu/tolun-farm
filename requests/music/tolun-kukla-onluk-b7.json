@@ -1,0 +1,18 @@
+{
+ "name": "tolun-kukla-onluk-b7",
+ "lang": "tr",
+ "tracks": [
+  {
+   "id": "onluk_b7",
+   "title": "Siyah Önlük Beyaz Yaka",
+   "caption": "crystal clear high female soprano answered by warm male tenor, 1970s orchestral Turkish pop, lush strings, soft brass, clarinet, first school day winter morning, nostalgic, clear diction",
+   "bpm": 88,
+   "keyscale": "D major",
+   "lyrics": "[Chorus - female vocal, crystal clear high soprano, sung immediately]\nSiyah önlük, beyaz yaka, annem ördü saçlarımı\nbeslenme çantamda peynir, kalemimde diş izlerim\n\n[Chorus - male vocal, warm tenor]\nOkul yolu kar beyazı, kapıda el sallar annem\no beyaz yaka hâlâ dolapta, ben hâlâ o çocuğum\n\n[Outro - soprano and tenor together, soft]",
+   "duration": 52,
+   "steps": 14,
+   "lang": "tr",
+   "seed": 7
+  }
+ ]
+}
