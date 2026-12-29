@@ -1,0 +1,41 @@
+{
+ "name": "layla-book-6",
+ "style": "",
+ "negative": "text, letters, words, numbers, watermark, logo, signature, photo, 3d render, cgi, blurry, lowres, deformed hands, extra limbs, extra fingers, nsfw, anime, cleavage, nude",
+ "width": 1024,
+ "height": 704,
+ "steps": 6,
+ "cfg": 1.5,
+ "shots": [
+  {
+   "id": "lab_v0",
+   "prompt": "a grim dark fortress laboratory hidden in a misty forest, smokestacks, pipes, cold green lights in the windows, iron gates, ominous, storybook illustration, ink and watercolor, palette of brass gold, deep teal and night blue with warm amber lamplight, fine ink linework, hand-painted, aged paper texture, steampunk fairy tale, atmospheric depth, soft volumetric light, detailed",
+   "seed": 7510
+  },
+  {
+   "id": "lab_v1",
+   "prompt": "a grim dark fortress laboratory hidden in a misty forest, smokestacks, pipes, cold green lights in the windows, iron gates, ominous, storybook illustration, ink and watercolor, palette of brass gold, deep teal and night blue with warm amber lamplight, fine ink linework, hand-painted, aged paper texture, steampunk fairy tale, atmospheric depth, soft volumetric light, detailed",
+   "seed": 7517
+  },
+  {
+   "id": "lab_v2",
+   "prompt": "a grim dark fortress laboratory hidden in a misty forest, smokestacks, pipes, cold green lights in the windows, iron gates, ominous, storybook illustration, ink and watercolor, palette of brass gold, deep teal and night blue with warm amber lamplight, fine ink linework, hand-painted, aged paper texture, steampunk fairy tale, atmospheric depth, soft volumetric light, detailed",
+   "seed": 7524
+  },
+  {
+   "id": "cages_v0",
+   "prompt": "small ragged children locked in iron cages inside a dark laboratory hall, green glass tanks, cables, cold light, a young woman with short blonde hair in a plain brown leather coat, seen from behind, face hidden breaking a lock, storybook illustration, ink and watercolor, palette of brass gold, deep teal and night blue with warm amber lamplight, fine ink linework, hand-painted, aged paper texture, steampunk fairy tale, atmospheric depth, soft volumetric light, detailed",
+   "seed": 7531
+  },
+  {
+   "id": "cages_v1",
+   "prompt": "small ragged children locked in iron cages inside a dark laboratory hall, green glass tanks, cables, cold light, a young woman with short blonde hair in a plain brown leather coat, seen from behind, face hidden breaking a lock, storybook illustration, ink and watercolor, palette of brass gold, deep teal and night blue with warm amber lamplight, fine ink linework, hand-painted, aged paper texture, steampunk fairy tale, atmospheric depth, soft volumetric light, detailed",
+   "seed": 7538
+  },
+  {
+   "id": "cages_v2",
+   "prompt": "small ragged children locked in iron cages inside a dark laboratory hall, green glass tanks, cables, cold light, a young woman with short blonde hair in a plain brown leather coat, seen from behind, face hidden breaking a lock, storybook illustration, ink and watercolor, palette of brass gold, deep teal and night blue with warm amber lamplight, fine ink linework, hand-painted, aged paper texture, steampunk fairy tale, atmospheric depth, soft volumetric light, detailed",
+   "seed": 7545
+  }
+ ]
+}
