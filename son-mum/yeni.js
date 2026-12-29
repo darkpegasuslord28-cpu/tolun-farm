@@ -26,7 +26,7 @@ OYUN.mil={bas(){const A=CAN(),H=A.filter(insan),y=desteden('mily'+G.p.length,(H.
     if(o.c!=d){if(o.n>4)this.bit(enAzP(o.p,Object.keys(o.p).map(Number).filter(canli)),`${AD(o.yr)} ${MILP[3]} ile kurtuldu. En kötü bahisçi yandı.`);else this.bit(o.yr,`${AD(o.yr)} ${o.n}. soruda elendi. Doğrusu: ${K.dog}`);return}
     if(o.n>=7){olay('milses',{r:'s_ml15'});this.basari(0)}else this.yeni()}};
 // ---------- Yapar mı Yapmaz mı
-OYUN.tny={bas(){K.ts=karis(CAN());G.o={n:0,x:{},say:Math.max(4,CAN().length)};this.yeni()},
+OYUN.tny={bas(){K.ts=karis(CAN());G.o={n:0,x:{},say:Math.min(6,Math.max(4,CAN().length))};this.yeni()},
   yeni(){const o=G.o;o.n++;if(!K.ts.length)K.ts=karis(CAN());o.h=K.ts.pop();if(!canli(o.h))o.h=sec(CAN());const y=yas18()&&Math.random()<.55;o.q=desteden(y?'yapy':'yap',(y?YAPMY:YAPM).map((_,i)=>i))[0];o.q=(y?YAPMY:YAPM)[o.q].replace('{}',AD(o.h));o.ok=[];o.ac=null;K.c={};K.bt={};for(const i of CAN())K.bt[i]=rnd(2,7);sure(24);olay('soru',{});yolla()},
   yap(i,m){const o=G.o;if(m.f!='yp'||o.ac||!canli(i)||K.c[i]!==undefined)return;K.c[i]=m.s?1:0;o.ok.push(i);yolla()},
   kare(dt){const o=G.o,A=CAN();if(o.ac){if(G.z>0)return;if(o.n<o.say)this.yeni();else enCok(o,()=>this.yeni(),o.say+3,(i,m)=>`${AD(i)} ${m} kez yanıldı. Arkadaşlarını hiç tanımıyor.`);return}
