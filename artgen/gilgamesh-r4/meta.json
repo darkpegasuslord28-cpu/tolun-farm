@@ -1,0 +1,31 @@
+{
+ "name": "gilgamesh-r4",
+ "model": "SG161222/RealVisXL_V4.0",
+ "license": "CreativeML OpenRAIL-M (model); outputs ours",
+ "shots": [
+  {
+   "id": "pool",
+   "prompt": "a small cool clear spring pool among palm trees in the desert, a folded tawny animal-hide cloak and a small green thorny plant lying on a flat rock at the water's edge, no people, no animals, calm, golden light, photorealistic, cinematic, dramatic lighting, highly detailed, 35mm film, epic historical film still, ancient Mesopotamia, Bronze Age",
+   "seed": 9411,
+   "sec": 363.0
+  },
+  {
+   "id": "pool_b",
+   "prompt": "empty desert oasis, clear turquoise spring among reeds and date palms, a bundle of folded clothes on a stone beside the water, still water, morning light, no people, photorealistic, cinematic, dramatic lighting, highly detailed, 35mm film, epic historical film still, ancient Mesopotamia, Bronze Age",
+   "seed": 9433,
+   "sec": 349.5
+  },
+  {
+   "id": "loaves_fresh",
+   "prompt": "an elderly woman's hands placing a freshly baked round flat loaf of bread beside a sleeping man's head on a reed mat, oil lamp, warm light, close-up, ancient, photorealistic, cinematic, dramatic lighting, highly detailed, 35mm film, epic historical film still, ancient Mesopotamia, Bronze Age",
+   "seed": 9455,
+   "sec": 354.3
+  },
+  {
+   "id": "loaves_fresh_b",
+   "prompt": "seven round flat loaves of freshly baked ancient bread lined up on a wooden board in a mud-brick house, oil lamp, warm light, still life, photorealistic, cinematic, dramatic lighting, highly detailed, 35mm film, epic historical film still, ancient Mesopotamia, Bronze Age",
+   "seed": 9477,
+   "sec": 353.8
+  }
+ ]
+}
