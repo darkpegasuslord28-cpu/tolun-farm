@@ -1,0 +1,230 @@
+{
+ "name": "masa17",
+ "lang": "tr",
+ "voices": {
+  "ev": {
+   "ref": "piper:en_US-norman-medium",
+   "pitch": -3.5,
+   "exag": 0.7,
+   "cfg": 0.42
+  }
+ },
+ "lines": [
+  {
+   "id": "s_ay1_v0",
+   "voice": "ev",
+   "text": "Siz ikiniz. Birbirinizi çok koruyorsunuz. Benimle gelin.",
+   "seed": 29
+  },
+  {
+   "id": "s_ay1_v1",
+   "voice": "ev",
+   "text": "Siz ikiniz. Birbirinizi çok koruyorsunuz. Benimle gelin.",
+   "seed": 83
+  },
+  {
+   "id": "s_ay1_v2",
+   "voice": "ev",
+   "text": "Siz ikiniz. Birbirinizi çok koruyorsunuz. Benimle gelin.",
+   "seed": 47
+  },
+  {
+   "id": "s_ay2_v0",
+   "voice": "ev",
+   "text": "Aynaya bak. Arkanda duran kim?",
+   "seed": 29
+  },
+  {
+   "id": "s_ay2_v1",
+   "voice": "ev",
+   "text": "Aynaya bak. Arkanda duran kim?",
+   "seed": 83
+  },
+  {
+   "id": "s_ay2_v2",
+   "voice": "ev",
+   "text": "Aynaya bak. Arkanda duran kim?",
+   "seed": 47
+  },
+  {
+   "id": "s_ay3_v0",
+   "voice": "ev",
+   "text": "Dönme. Dönersen seni görür.",
+   "seed": 29
+  },
+  {
+   "id": "s_ay3_v1",
+   "voice": "ev",
+   "text": "Dönme. Dönersen seni görür.",
+   "seed": 83
+  },
+  {
+   "id": "s_ay3_v2",
+   "voice": "ev",
+   "text": "Dönme. Dönersen seni görür.",
+   "seed": 47
+  },
+  {
+   "id": "s_ay4_v0",
+   "voice": "ev",
+   "text": "O senin arkadaşın değil.",
+   "seed": 29
+  },
+  {
+   "id": "s_ay4_v1",
+   "voice": "ev",
+   "text": "O senin arkadaşın değil.",
+   "seed": 83
+  },
+  {
+   "id": "s_ay4_v2",
+   "voice": "ev",
+   "text": "O senin arkadaşın değil.",
+   "seed": 47
+  },
+  {
+   "id": "s_ay5_v0",
+   "voice": "ev",
+   "text": "Onu bırak, seni bırakayım.",
+   "seed": 29
+  },
+  {
+   "id": "s_ay5_v1",
+   "voice": "ev",
+   "text": "Onu bırak, seni bırakayım.",
+   "seed": 83
+  },
+  {
+   "id": "s_ay5_v2",
+   "voice": "ev",
+   "text": "Onu bırak, seni bırakayım.",
+   "seed": 47
+  },
+  {
+   "id": "s_ay6_v0",
+   "voice": "ev",
+   "text": "Bağırsan da kimse duymaz.",
+   "seed": 29
+  },
+  {
+   "id": "s_ay6_v1",
+   "voice": "ev",
+   "text": "Bağırsan da kimse duymaz.",
+   "seed": 83
+  },
+  {
+   "id": "s_ay6_v2",
+   "voice": "ev",
+   "text": "Bağırsan da kimse duymaz.",
+   "seed": 47
+  },
+  {
+   "id": "s_ay7_v0",
+   "voice": "ev",
+   "text": "Aynalar kırılıyor. O artık içeride değil.",
+   "seed": 29
+  },
+  {
+   "id": "s_ay7_v1",
+   "voice": "ev",
+   "text": "Aynalar kırılıyor. O artık içeride değil.",
+   "seed": 83
+  },
+  {
+   "id": "s_ay7_v2",
+   "voice": "ev",
+   "text": "Aynalar kırılıyor. O artık içeride değil.",
+   "seed": 47
+  },
+  {
+   "id": "s_ay8_v0",
+   "voice": "ev",
+   "text": "Şimdi seç. Onu mu koruyacaksın, kendini mi?",
+   "seed": 29
+  },
+  {
+   "id": "s_ay8_v1",
+   "voice": "ev",
+   "text": "Şimdi seç. Onu mu koruyacaksın, kendini mi?",
+   "seed": 83
+  },
+  {
+   "id": "s_ay8_v2",
+   "voice": "ev",
+   "text": "Şimdi seç. Onu mu koruyacaksın, kendini mi?",
+   "seed": 47
+  },
+  {
+   "id": "s_ay9_v0",
+   "voice": "ev",
+   "text": "Biri diğerini sattı.",
+   "seed": 29
+  },
+  {
+   "id": "s_ay9_v1",
+   "voice": "ev",
+   "text": "Biri diğerini sattı.",
+   "seed": 83
+  },
+  {
+   "id": "s_ay9_v2",
+   "voice": "ev",
+   "text": "Biri diğerini sattı.",
+   "seed": 47
+  },
+  {
+   "id": "s_ay10_v0",
+   "voice": "ev",
+   "text": "İkiniz de sustunuz. Bedelini birlikte ödeyin.",
+   "seed": 29
+  },
+  {
+   "id": "s_ay10_v1",
+   "voice": "ev",
+   "text": "İkiniz de sustunuz. Bedelini birlikte ödeyin.",
+   "seed": 83
+  },
+  {
+   "id": "s_ay10_v2",
+   "voice": "ev",
+   "text": "İkiniz de sustunuz. Bedelini birlikte ödeyin.",
+   "seed": 47
+  },
+  {
+   "id": "s_ay11_v0",
+   "voice": "ev",
+   "text": "Tam arkandayım.",
+   "seed": 29
+  },
+  {
+   "id": "s_ay11_v1",
+   "voice": "ev",
+   "text": "Tam arkandayım.",
+   "seed": 83
+  },
+  {
+   "id": "s_ay11_v2",
+   "voice": "ev",
+   "text": "Tam arkandayım.",
+   "seed": 47
+  },
+  {
+   "id": "s_ay12_v0",
+   "voice": "ev",
+   "text": "Dostluğunuz bu kadarmış.",
+   "seed": 29
+  },
+  {
+   "id": "s_ay12_v1",
+   "voice": "ev",
+   "text": "Dostluğunuz bu kadarmış.",
+   "seed": 83
+  },
+  {
+   "id": "s_ay12_v2",
+   "voice": "ev",
+   "text": "Dostluğunuz bu kadarmış.",
+   "seed": 47
+  }
+ ]
+}
