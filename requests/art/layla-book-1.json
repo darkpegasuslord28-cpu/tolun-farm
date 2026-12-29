@@ -1,0 +1,41 @@
+{
+ "name": "layla-book-1",
+ "style": "",
+ "negative": "text, letters, words, numbers, watermark, logo, signature, photo, 3d render, cgi, blurry, lowres, deformed hands, extra limbs, extra fingers, nsfw, anime, cleavage, nude",
+ "width": 1024,
+ "height": 704,
+ "steps": 6,
+ "cfg": 1.5,
+ "shots": [
+  {
+   "id": "eruditio_v0",
+   "prompt": "a grand steampunk city of science at dusk, a tall glowing spire of knowledge at the center, brass towers, bridges, airships, gas lamps, city walls, wide establishing view, storybook illustration, ink and watercolor, palette of brass gold, deep teal and night blue with warm amber lamplight, fine ink linework, hand-painted, aged paper texture, steampunk fairy tale, atmospheric depth, soft volumetric light, detailed",
+   "seed": 7300
+  },
+  {
+   "id": "eruditio_v1",
+   "prompt": "a grand steampunk city of science at dusk, a tall glowing spire of knowledge at the center, brass towers, bridges, airships, gas lamps, city walls, wide establishing view, storybook illustration, ink and watercolor, palette of brass gold, deep teal and night blue with warm amber lamplight, fine ink linework, hand-painted, aged paper texture, steampunk fairy tale, atmospheric depth, soft volumetric light, detailed",
+   "seed": 7307
+  },
+  {
+   "id": "eruditio_v2",
+   "prompt": "a grand steampunk city of science at dusk, a tall glowing spire of knowledge at the center, brass towers, bridges, airships, gas lamps, city walls, wide establishing view, storybook illustration, ink and watercolor, palette of brass gold, deep teal and night blue with warm amber lamplight, fine ink linework, hand-painted, aged paper texture, steampunk fairy tale, atmospheric depth, soft volumetric light, detailed",
+   "seed": 7314
+  },
+  {
+   "id": "workshop_v0",
+   "prompt": "an empty cluttered inventor's workshop at night, blueprints, gears, glowing tubes, two empty chairs, a single lamp, lonely, no people, storybook illustration, ink and watercolor, palette of brass gold, deep teal and night blue with warm amber lamplight, fine ink linework, hand-painted, aged paper texture, steampunk fairy tale, atmospheric depth, soft volumetric light, detailed",
+   "seed": 7321
+  },
+  {
+   "id": "workshop_v1",
+   "prompt": "an empty cluttered inventor's workshop at night, blueprints, gears, glowing tubes, two empty chairs, a single lamp, lonely, no people, storybook illustration, ink and watercolor, palette of brass gold, deep teal and night blue with warm amber lamplight, fine ink linework, hand-painted, aged paper texture, steampunk fairy tale, atmospheric depth, soft volumetric light, detailed",
+   "seed": 7328
+  },
+  {
+   "id": "workshop_v2",
+   "prompt": "an empty cluttered inventor's workshop at night, blueprints, gears, glowing tubes, two empty chairs, a single lamp, lonely, no people, storybook illustration, ink and watercolor, palette of brass gold, deep teal and night blue with warm amber lamplight, fine ink linework, hand-painted, aged paper texture, steampunk fairy tale, atmospheric depth, soft volumetric light, detailed",
+   "seed": 7335
+  }
+ ]
+}
