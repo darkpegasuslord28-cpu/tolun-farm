@@ -1,0 +1,41 @@
+{
+ "name": "layla-book-2",
+ "style": "",
+ "negative": "text, letters, words, numbers, watermark, logo, signature, photo, 3d render, cgi, blurry, lowres, deformed hands, extra limbs, extra fingers, nsfw, anime, cleavage, nude",
+ "width": 1024,
+ "height": 704,
+ "steps": 6,
+ "cfg": 1.5,
+ "shots": [
+  {
+   "id": "grandpa_v0",
+   "prompt": "an old man with a white beard in a worn dark blue guard coat teaching a little girl with short blonde hair in a plain brown coat, seen from behind, face hidden to aim a small toy pistol at tin cans on a rooftop of a brass city at sunset, warm, storybook illustration, ink and watercolor, palette of brass gold, deep teal and night blue with warm amber lamplight, fine ink linework, hand-painted, aged paper texture, steampunk fairy tale, atmospheric depth, soft volumetric light, detailed",
+   "seed": 7342
+  },
+  {
+   "id": "grandpa_v1",
+   "prompt": "an old man with a white beard in a worn dark blue guard coat teaching a little girl with short blonde hair in a plain brown coat, seen from behind, face hidden to aim a small toy pistol at tin cans on a rooftop of a brass city at sunset, warm, storybook illustration, ink and watercolor, palette of brass gold, deep teal and night blue with warm amber lamplight, fine ink linework, hand-painted, aged paper texture, steampunk fairy tale, atmospheric depth, soft volumetric light, detailed",
+   "seed": 7349
+  },
+  {
+   "id": "grandpa_v2",
+   "prompt": "an old man with a white beard in a worn dark blue guard coat teaching a little girl with short blonde hair in a plain brown coat, seen from behind, face hidden to aim a small toy pistol at tin cans on a rooftop of a brass city at sunset, warm, storybook illustration, ink and watercolor, palette of brass gold, deep teal and night blue with warm amber lamplight, fine ink linework, hand-painted, aged paper texture, steampunk fairy tale, atmospheric depth, soft volumetric light, detailed",
+   "seed": 7356
+  },
+  {
+   "id": "books_v0",
+   "prompt": "a little girl with short blonde hair in a plain brown coat, seen from behind, face hidden slumped bored over a huge pile of science books and diagrams at a desk, looking out of a round window at the sky, storybook illustration, ink and watercolor, palette of brass gold, deep teal and night blue with warm amber lamplight, fine ink linework, hand-painted, aged paper texture, steampunk fairy tale, atmospheric depth, soft volumetric light, detailed",
+   "seed": 7363
+  },
+  {
+   "id": "books_v1",
+   "prompt": "a little girl with short blonde hair in a plain brown coat, seen from behind, face hidden slumped bored over a huge pile of science books and diagrams at a desk, looking out of a round window at the sky, storybook illustration, ink and watercolor, palette of brass gold, deep teal and night blue with warm amber lamplight, fine ink linework, hand-painted, aged paper texture, steampunk fairy tale, atmospheric depth, soft volumetric light, detailed",
+   "seed": 7370
+  },
+  {
+   "id": "books_v2",
+   "prompt": "a little girl with short blonde hair in a plain brown coat, seen from behind, face hidden slumped bored over a huge pile of science books and diagrams at a desk, looking out of a round window at the sky, storybook illustration, ink and watercolor, palette of brass gold, deep teal and night blue with warm amber lamplight, fine ink linework, hand-painted, aged paper texture, steampunk fairy tale, atmospheric depth, soft volumetric light, detailed",
+   "seed": 7377
+  }
+ ]
+}
