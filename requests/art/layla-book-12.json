@@ -1,0 +1,41 @@
+{
+ "name": "layla-book-12",
+ "style": "",
+ "negative": "text, letters, words, numbers, watermark, logo, signature, photo, 3d render, cgi, blurry, lowres, deformed hands, extra limbs, extra fingers, nsfw, anime, cleavage, nude",
+ "width": 1024,
+ "height": 704,
+ "steps": 6,
+ "cfg": 1.5,
+ "shots": [
+  {
+   "id": "exchange_v0",
+   "prompt": "a thin inventor man in a leather apron and round brass goggles, face in shadow walking alone toward the iron gates of a dark fortress laboratory at night, faceless scientists in long grey coats with dark goggles and black breathing masks waiting, rain, sacrifice, wide view, storybook illustration, ink and watercolor, palette of brass gold, deep teal and night blue with warm amber lamplight, fine ink linework, hand-painted, aged paper texture, steampunk fairy tale, atmospheric depth, soft volumetric light, detailed",
+   "seed": 7762
+  },
+  {
+   "id": "exchange_v1",
+   "prompt": "a thin inventor man in a leather apron and round brass goggles, face in shadow walking alone toward the iron gates of a dark fortress laboratory at night, faceless scientists in long grey coats with dark goggles and black breathing masks waiting, rain, sacrifice, wide view, storybook illustration, ink and watercolor, palette of brass gold, deep teal and night blue with warm amber lamplight, fine ink linework, hand-painted, aged paper texture, steampunk fairy tale, atmospheric depth, soft volumetric light, detailed",
+   "seed": 7769
+  },
+  {
+   "id": "exchange_v2",
+   "prompt": "a thin inventor man in a leather apron and round brass goggles, face in shadow walking alone toward the iron gates of a dark fortress laboratory at night, faceless scientists in long grey coats with dark goggles and black breathing masks waiting, rain, sacrifice, wide view, storybook illustration, ink and watercolor, palette of brass gold, deep teal and night blue with warm amber lamplight, fine ink linework, hand-painted, aged paper texture, steampunk fairy tale, atmospheric depth, soft volumetric light, detailed",
+   "seed": 7776
+  },
+  {
+   "id": "prototype_v0",
+   "prompt": "a young woman with short blonde hair in a plain brown leather coat, seen from behind, face hidden pulling a dusty cloth off a hidden machine in a secret workshop room, light pouring out, wonder, storybook illustration, ink and watercolor, palette of brass gold, deep teal and night blue with warm amber lamplight, fine ink linework, hand-painted, aged paper texture, steampunk fairy tale, atmospheric depth, soft volumetric light, detailed",
+   "seed": 7783
+  },
+  {
+   "id": "prototype_v1",
+   "prompt": "a young woman with short blonde hair in a plain brown leather coat, seen from behind, face hidden pulling a dusty cloth off a hidden machine in a secret workshop room, light pouring out, wonder, storybook illustration, ink and watercolor, palette of brass gold, deep teal and night blue with warm amber lamplight, fine ink linework, hand-painted, aged paper texture, steampunk fairy tale, atmospheric depth, soft volumetric light, detailed",
+   "seed": 7790
+  },
+  {
+   "id": "prototype_v2",
+   "prompt": "a young woman with short blonde hair in a plain brown leather coat, seen from behind, face hidden pulling a dusty cloth off a hidden machine in a secret workshop room, light pouring out, wonder, storybook illustration, ink and watercolor, palette of brass gold, deep teal and night blue with warm amber lamplight, fine ink linework, hand-painted, aged paper texture, steampunk fairy tale, atmospheric depth, soft volumetric light, detailed",
+   "seed": 7797
+  }
+ ]
+}
