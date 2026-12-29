@@ -1,0 +1,19 @@
+{
+ "name": "mythborn-banner",
+ "model": "SG161222/RealVisXL_V4.0",
+ "license": "CreativeML OpenRAIL-M (model); outputs ours",
+ "shots": [
+  {
+   "id": "banner_myth_1",
+   "prompt": "colossal ancient stone statues of forgotten gods half buried in mist on a mountain pass, lightning storm sky, warm golden light breaking on the horizon, epic wide landscape, photorealistic, cinematic lighting, ultra detailed, dramatic, 8k, award winning photograph",
+   "seed": 911,
+   "sec": 666.9
+  },
+  {
+   "id": "banner_myth_2",
+   "prompt": "a giant sea serpent silhouette rising from a stormy ocean at night under lightning, tiny ancient wooden sailing ship, epic wide landscape, photorealistic, cinematic lighting, ultra detailed, dramatic, 8k, award winning photograph",
+   "seed": 911,
+   "sec": 668.4
+  }
+ ]
+}
