@@ -1,0 +1,43 @@
+{
+ "name": "layla-book-9",
+ "model": "Lykon/dreamshaper-8",
+ "license": "CreativeML OpenRAIL-M (model); outputs ours",
+ "shots": [
+  {
+   "id": "release_v0",
+   "prompt": "a heavy iron cell door swinging open, bright light flooding into a dark dungeon, a young woman with short blonde hair in a plain brown leather coat, seen from behind, face hidden shielding her eyes, nobody there, storybook illustration, ink and watercolor, palette of brass gold, deep teal and night blue with warm amber lamplight, fine ink linework, hand-painted, aged paper texture, steampunk fairy tale, atmospheric depth, soft volumetric light, detailed",
+   "seed": 7636,
+   "sec": 148.2
+  },
+  {
+   "id": "release_v1",
+   "prompt": "a heavy iron cell door swinging open, bright light flooding into a dark dungeon, a young woman with short blonde hair in a plain brown leather coat, seen from behind, face hidden shielding her eyes, nobody there, storybook illustration, ink and watercolor, palette of brass gold, deep teal and night blue with warm amber lamplight, fine ink linework, hand-painted, aged paper texture, steampunk fairy tale, atmospheric depth, soft volumetric light, detailed",
+   "seed": 7643,
+   "sec": 149.1
+  },
+  {
+   "id": "release_v2",
+   "prompt": "a heavy iron cell door swinging open, bright light flooding into a dark dungeon, a young woman with short blonde hair in a plain brown leather coat, seen from behind, face hidden shielding her eyes, nobody there, storybook illustration, ink and watercolor, palette of brass gold, deep teal and night blue with warm amber lamplight, fine ink linework, hand-painted, aged paper texture, steampunk fairy tale, atmospheric depth, soft volumetric light, detailed",
+   "seed": 7650,
+   "sec": 149.9
+  },
+  {
+   "id": "return_v0",
+   "prompt": "a young woman with short blonde hair in a plain brown leather coat, seen from behind, face hidden standing in an empty dusty inventor's workshop, sheets over machines, cold morning light, silence, storybook illustration, ink and watercolor, palette of brass gold, deep teal and night blue with warm amber lamplight, fine ink linework, hand-painted, aged paper texture, steampunk fairy tale, atmospheric depth, soft volumetric light, detailed",
+   "seed": 7657,
+   "sec": 148.3
+  },
+  {
+   "id": "return_v1",
+   "prompt": "a young woman with short blonde hair in a plain brown leather coat, seen from behind, face hidden standing in an empty dusty inventor's workshop, sheets over machines, cold morning light, silence, storybook illustration, ink and watercolor, palette of brass gold, deep teal and night blue with warm amber lamplight, fine ink linework, hand-painted, aged paper texture, steampunk fairy tale, atmospheric depth, soft volumetric light, detailed",
+   "seed": 7664,
+   "sec": 150.6
+  },
+  {
+   "id": "return_v2",
+   "prompt": "a young woman with short blonde hair in a plain brown leather coat, seen from behind, face hidden standing in an empty dusty inventor's workshop, sheets over machines, cold morning light, silence, storybook illustration, ink and watercolor, palette of brass gold, deep teal and night blue with warm amber lamplight, fine ink linework, hand-painted, aged paper texture, steampunk fairy tale, atmospheric depth, soft volumetric light, detailed",
+   "seed": 7671,
+   "sec": 149.6
+  }
+ ]
+}
