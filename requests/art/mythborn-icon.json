@@ -1,0 +1,32 @@
+{
+ "model": "SG161222/RealVisXL_V4.0",
+ "style": "",
+ "negative": "text, letters, watermark, logo, signature, cartoon, anime, people, deformed, blurry, lowres, nsfw, nude",
+ "steps": 6,
+ "cfg": 1.5,
+ "name": "mythborn-icon",
+ "width": 832,
+ "height": 832,
+ "shots": [
+  {
+   "id": "icon_myth_1",
+   "prompt": "a single giant golden dragon eye with glowing amber iris and dark scales, extreme close-up, centered, iconic, mysterious, photorealistic, cinematic lighting, ultra detailed, dramatic, 8k, award winning photograph",
+   "seed": 911
+  },
+  {
+   "id": "icon_myth_2",
+   "prompt": "an ancient bronze horned bull head sculpture with glowing ember light behind it, pure black background, centered, symmetrical, iconic, photorealistic, cinematic lighting, ultra detailed, dramatic, 8k, award winning photograph",
+   "seed": 911
+  },
+  {
+   "id": "icon_myth_3",
+   "prompt": "a giant serpent coiled in a ring around a burning golden flame, dark bronze scales, pure black background, centered, symmetrical, iconic, photorealistic, cinematic lighting, ultra detailed, dramatic, 8k, award winning photograph",
+   "seed": 911
+  },
+  {
+   "id": "icon_myth_4",
+   "prompt": "an ancient weathered bronze war helmet with burning embers inside, pure black background, centered, symmetrical, iconic, photorealistic, cinematic lighting, ultra detailed, dramatic, 8k, award winning photograph",
+   "seed": 911
+  }
+ ]
+}
