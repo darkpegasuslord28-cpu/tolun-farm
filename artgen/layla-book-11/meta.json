@@ -1,0 +1,43 @@
+{
+ "name": "layla-book-11",
+ "model": "Lykon/dreamshaper-8",
+ "license": "CreativeML OpenRAIL-M (model); outputs ours",
+ "shots": [
+  {
+   "id": "deathbed_v0",
+   "prompt": "an old man with a white beard in a worn dark blue guard coat lying ill in bed in a candlelit room, a young woman with short blonde hair in a plain brown leather coat, seen from behind, face hidden sitting beside him holding his hand, quiet sorrow, storybook illustration, ink and watercolor, palette of brass gold, deep teal and night blue with warm amber lamplight, fine ink linework, hand-painted, aged paper texture, steampunk fairy tale, atmospheric depth, soft volumetric light, detailed",
+   "seed": 7720,
+   "sec": 147.1
+  },
+  {
+   "id": "deathbed_v1",
+   "prompt": "an old man with a white beard in a worn dark blue guard coat lying ill in bed in a candlelit room, a young woman with short blonde hair in a plain brown leather coat, seen from behind, face hidden sitting beside him holding his hand, quiet sorrow, storybook illustration, ink and watercolor, palette of brass gold, deep teal and night blue with warm amber lamplight, fine ink linework, hand-painted, aged paper texture, steampunk fairy tale, atmospheric depth, soft volumetric light, detailed",
+   "seed": 7727,
+   "sec": 150.0
+  },
+  {
+   "id": "deathbed_v2",
+   "prompt": "an old man with a white beard in a worn dark blue guard coat lying ill in bed in a candlelit room, a young woman with short blonde hair in a plain brown leather coat, seen from behind, face hidden sitting beside him holding his hand, quiet sorrow, storybook illustration, ink and watercolor, palette of brass gold, deep teal and night blue with warm amber lamplight, fine ink linework, hand-painted, aged paper texture, steampunk fairy tale, atmospheric depth, soft volumetric light, detailed",
+   "seed": 7734,
+   "sec": 147.9
+  },
+  {
+   "id": "truth_v0",
+   "prompt": "close view of an old man's wrinkled hand gripping a young woman's hand on a blanket, candlelight, tears, intimate, storybook illustration, ink and watercolor, palette of brass gold, deep teal and night blue with warm amber lamplight, fine ink linework, hand-painted, aged paper texture, steampunk fairy tale, atmospheric depth, soft volumetric light, detailed",
+   "seed": 7741,
+   "sec": 150.7
+  },
+  {
+   "id": "truth_v1",
+   "prompt": "close view of an old man's wrinkled hand gripping a young woman's hand on a blanket, candlelight, tears, intimate, storybook illustration, ink and watercolor, palette of brass gold, deep teal and night blue with warm amber lamplight, fine ink linework, hand-painted, aged paper texture, steampunk fairy tale, atmospheric depth, soft volumetric light, detailed",
+   "seed": 7748,
+   "sec": 148.7
+  },
+  {
+   "id": "truth_v2",
+   "prompt": "close view of an old man's wrinkled hand gripping a young woman's hand on a blanket, candlelight, tears, intimate, storybook illustration, ink and watercolor, palette of brass gold, deep teal and night blue with warm amber lamplight, fine ink linework, hand-painted, aged paper texture, steampunk fairy tale, atmospheric depth, soft volumetric light, detailed",
+   "seed": 7755,
+   "sec": 149.6
+  }
+ ]
+}
