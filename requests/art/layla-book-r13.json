@@ -1,0 +1,41 @@
+{
+ "name": "layla-book-r13",
+ "style": "",
+ "negative": "text, letters, words, numbers, watermark, logo, signature, photo, 3d render, cgi, blurry, lowres, deformed hands, extra limbs, extra fingers, nsfw, anime, cleavage, nude",
+ "width": 1024,
+ "height": 704,
+ "steps": 6,
+ "cfg": 1.5,
+ "shots": [
+  {
+   "id": "leviathan_v0",
+   "prompt": "a huge sleek prototype energy rifle with glowing blue core lying on a workbench, blueprints around, dramatic light, dust motes, storybook illustration, ink and watercolor, palette of brass gold, deep teal and night blue with warm amber lamplight, fine ink linework, hand-painted, aged paper texture, steampunk fairy tale, atmospheric depth, soft volumetric light, detailed",
+   "seed": 8304
+  },
+  {
+   "id": "leviathan_v1",
+   "prompt": "a huge sleek prototype energy rifle with glowing blue core lying on a workbench, blueprints around, dramatic light, dust motes, storybook illustration, ink and watercolor, palette of brass gold, deep teal and night blue with warm amber lamplight, fine ink linework, hand-painted, aged paper texture, steampunk fairy tale, atmospheric depth, soft volumetric light, detailed",
+   "seed": 8311
+  },
+  {
+   "id": "leviathan_v2",
+   "prompt": "a huge sleek prototype energy rifle with glowing blue core lying on a workbench, blueprints around, dramatic light, dust motes, storybook illustration, ink and watercolor, palette of brass gold, deep teal and night blue with warm amber lamplight, fine ink linework, hand-painted, aged paper texture, steampunk fairy tale, atmospheric depth, soft volumetric light, detailed",
+   "seed": 8318
+  },
+  {
+   "id": "resolve_v0",
+   "prompt": "a young woman with short blonde hair in a plain brown leather coat, seen from behind, face hidden standing on a high rooftop at dawn holding a large glowing rifle, a brass city spire and airships behind, determined, storybook illustration, ink and watercolor, palette of brass gold, deep teal and night blue with warm amber lamplight, fine ink linework, hand-painted, aged paper texture, steampunk fairy tale, atmospheric depth, soft volumetric light, detailed",
+   "seed": 8325
+  },
+  {
+   "id": "resolve_v1",
+   "prompt": "a young woman with short blonde hair in a plain brown leather coat, seen from behind, face hidden standing on a high rooftop at dawn holding a large glowing rifle, a brass city spire and airships behind, determined, storybook illustration, ink and watercolor, palette of brass gold, deep teal and night blue with warm amber lamplight, fine ink linework, hand-painted, aged paper texture, steampunk fairy tale, atmospheric depth, soft volumetric light, detailed",
+   "seed": 8332
+  },
+  {
+   "id": "resolve_v2",
+   "prompt": "a young woman with short blonde hair in a plain brown leather coat, seen from behind, face hidden standing on a high rooftop at dawn holding a large glowing rifle, a brass city spire and airships behind, determined, storybook illustration, ink and watercolor, palette of brass gold, deep teal and night blue with warm amber lamplight, fine ink linework, hand-painted, aged paper texture, steampunk fairy tale, atmospheric depth, soft volumetric light, detailed",
+   "seed": 8339
+  }
+ ]
+}
