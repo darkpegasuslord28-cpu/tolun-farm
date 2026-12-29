@@ -1,6 +1,6 @@
 // Oda kurucusunun yetkileri, sade ve gerilimli akış, üstten saha kamerası
 // ================= YETKİLER (oda kurucusunda durur, herkese G.izn ile gider)
-const IZB={ton:0,ses:1,tv:0,saka:0,baskin:1,es:0,vr:0,cil:0,b18:0,alet:0,sec:0,ger:1,dinl:1},izAl=()=>({...IZB,...dep.al('izin3',{})});
+const IZB={ton:0,ses:1,tv:0,saka:0,baskin:1,es:0,vr:0,cil:0,b18:0,alet:0,sec:0,ger:1,dinl:1,ay:1},izAl=()=>({...IZB,...dep.al('izin3',{})});
 function IZ(k){return(G?.izn??izAl())[k]??IZB[k]}
 const SOVT={tv:'tv',dans:'tv',halay:'tv',akros:'tv',sarki:'tv',foto:'tv',kos:'tv',boo:'baskin',korku:'baskin',cinbas:'baskin',laf:'laf',durt:'laf',otur:'laf'},sovTur=k=>SOVT[k]||'saka';
 // oyun oynanırken sus: yalnız kural ve sonuç sesi
@@ -42,7 +42,7 @@ function izYaz(k,v,cok){const z={...izAl(),[k]:v};dep.yaz('izin3',z);if(G&&E()&&
   if(mc)e.append(satir('Şimdi',dug('🛑 Her şeyi sustur',()=>{G.arz=null;olay('durdur_',{});yolla();$('#ayar').classList.remove('ac')},1),dug(DUR?'Devam et':'Duraklat',()=>{DUR=!DUR;olay('yazi',{s:DUR?'Oyun duraklatıldı.':'Oyun devam ediyor.'});y()}),dug('Beklemeyi geç',()=>{iste({f:'atla'});$('#ayar').classList.remove('ac')})),satir('Oyunu değiştir',dug(KRL?'Kapat':'Listeden aç',()=>{KRL^=1;y()})));
   if(mc&&KRL){const d=document.createElement('div');d.style.cssText='display:grid;grid-template-columns:repeat(3,1fr);gap:6px';for(const k of Object.keys(KATEGORI))if(oyOlur(k))d.append(dug(KATEGORI[k][1],()=>{KRL=0;YN.deg={g:k,h:'',t:simdi()+.3};olay('yazi',{s:`Oda kurucusu seçti: ${KATEGORI[k][1]}`});$('#ayar').classList.remove('ac')}));e.append(d)}
   e.append(satir('Hava',dug('🕯️ Ciddi, gerilim',()=>{for(const k in IZB)izYaz(k,IZB[k],1);y()},!IZ('ton')),dug('🎉 Eğlence',()=>{const v={ton:1,tv:1,saka:1,es:1,vr:1,cil:1,b18:1,alet:1};for(const k in v)izYaz(k,v[k],1);y()},IZ('ton'))),satir('Yönetici konuşması',...['Hiç','Yalnız arada','Her zaman'].map((s,i)=>dug(s,()=>{izYaz('ses',i);y()},((G?.sov??1)==0?0:IZ('ses'))==i))),not('“Yalnız arada”: oyun başlayınca susar, cevap vermez. Oyunlar arasında “yönetici” derseniz konuşur.'),
-  ik('Gerilim fısıltısı','ger'),ik('TV, reklam, dans, şarkı','tv'),ik('Ekran şakaları','saka'),ik('Korku baskınları','baskin'),ik('Eş seçme, kayırma','es'),ik('Sürpriz kurallı turlar','vr'),ik('Çılgın turlar (koca kafa, disko)','cil'),ik('Yönetici sesle dinlesin','dinl'),ik('+18 kaybeden görevi','b18'),ik('Oyuncular birbirine şaka alsın','alet'),
+  ik('Gerilim fısıltısı','ger'),ik('Aynalı oda (ortaklara)','ay'),ik('TV, reklam, dans, şarkı','tv'),ik('Ekran şakaları','saka'),ik('Korku baskınları','baskin'),ik('Eş seçme, kayırma','es'),ik('Sürpriz kurallı turlar','vr'),ik('Çılgın turlar (koca kafa, disko)','cil'),ik('Yönetici sesle dinlesin','dinl'),ik('+18 kaybeden görevi','b18'),ik('Oyuncular birbirine şaka alsın','alet'),
   satir('Oyunu kim seçer',dug('Hep birlikte',()=>{izYaz('sec',0);y()},!IZ('sec')),dug('Yalnız ben',()=>{izYaz('sec',1);y()},IZ('sec'))),not('Ayarlar bu telefonda saklanır, sonraki maçta da geçerli olur. Birini odadan çıkarmak için Oda sekmesine bak.'))}}
 let KRL=0;
 // ================= TAKINTI KIRICI: aynı sözcüğü durmadan kullanamaz
