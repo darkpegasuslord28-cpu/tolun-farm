@@ -1,0 +1,43 @@
+{
+ "name": "layla-book-8",
+ "model": "Lykon/dreamshaper-8",
+ "license": "CreativeML OpenRAIL-M (model); outputs ours",
+ "shots": [
+  {
+   "id": "dungeon_v0",
+   "prompt": "a young woman with short blonde hair in a plain brown leather coat, seen from behind, face hidden sitting alone hugging her knees in a dark stone dungeon cell, a thin beam of light through a barred window, despair, storybook illustration, ink and watercolor, palette of brass gold, deep teal and night blue with warm amber lamplight, fine ink linework, hand-painted, aged paper texture, steampunk fairy tale, atmospheric depth, soft volumetric light, detailed",
+   "seed": 7594,
+   "sec": 237.0
+  },
+  {
+   "id": "dungeon_v1",
+   "prompt": "a young woman with short blonde hair in a plain brown leather coat, seen from behind, face hidden sitting alone hugging her knees in a dark stone dungeon cell, a thin beam of light through a barred window, despair, storybook illustration, ink and watercolor, palette of brass gold, deep teal and night blue with warm amber lamplight, fine ink linework, hand-painted, aged paper texture, steampunk fairy tale, atmospheric depth, soft volumetric light, detailed",
+   "seed": 7601,
+   "sec": 238.3
+  },
+  {
+   "id": "dungeon_v2",
+   "prompt": "a young woman with short blonde hair in a plain brown leather coat, seen from behind, face hidden sitting alone hugging her knees in a dark stone dungeon cell, a thin beam of light through a barred window, despair, storybook illustration, ink and watercolor, palette of brass gold, deep teal and night blue with warm amber lamplight, fine ink linework, hand-painted, aged paper texture, steampunk fairy tale, atmospheric depth, soft volumetric light, detailed",
+   "seed": 7608,
+   "sec": 238.9
+  },
+  {
+   "id": "examine_v0",
+   "prompt": "faceless scientists in long grey coats with dark goggles and black breathing masks examining a large heavy brass and steel energy cannon with glowing blue coils on a steel table under a lamp in a laboratory, notes and instruments, sinister, storybook illustration, ink and watercolor, palette of brass gold, deep teal and night blue with warm amber lamplight, fine ink linework, hand-painted, aged paper texture, steampunk fairy tale, atmospheric depth, soft volumetric light, detailed",
+   "seed": 7615,
+   "sec": 237.4
+  },
+  {
+   "id": "examine_v1",
+   "prompt": "faceless scientists in long grey coats with dark goggles and black breathing masks examining a large heavy brass and steel energy cannon with glowing blue coils on a steel table under a lamp in a laboratory, notes and instruments, sinister, storybook illustration, ink and watercolor, palette of brass gold, deep teal and night blue with warm amber lamplight, fine ink linework, hand-painted, aged paper texture, steampunk fairy tale, atmospheric depth, soft volumetric light, detailed",
+   "seed": 7622,
+   "sec": 237.0
+  },
+  {
+   "id": "examine_v2",
+   "prompt": "faceless scientists in long grey coats with dark goggles and black breathing masks examining a large heavy brass and steel energy cannon with glowing blue coils on a steel table under a lamp in a laboratory, notes and instruments, sinister, storybook illustration, ink and watercolor, palette of brass gold, deep teal and night blue with warm amber lamplight, fine ink linework, hand-painted, aged paper texture, steampunk fairy tale, atmospheric depth, soft volumetric light, detailed",
+   "seed": 7629,
+   "sec": 236.7
+  }
+ ]
+}
