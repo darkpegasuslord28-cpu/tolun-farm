@@ -1,0 +1,41 @@
+{
+ "name": "layla-book-10",
+ "style": "",
+ "negative": "text, letters, words, numbers, watermark, logo, signature, photo, 3d render, cgi, blurry, lowres, deformed hands, extra limbs, extra fingers, nsfw, anime, cleavage, nude",
+ "width": 1024,
+ "height": 704,
+ "steps": 6,
+ "cfg": 1.5,
+ "shots": [
+  {
+   "id": "rumors_v0",
+   "prompt": "townspeople whispering in a rainy street of a brass city at night, umbrellas, gas lamps, an empty shuttered inventor's shop, gossip, gloom, storybook illustration, ink and watercolor, palette of brass gold, deep teal and night blue with warm amber lamplight, fine ink linework, hand-painted, aged paper texture, steampunk fairy tale, atmospheric depth, soft volumetric light, detailed",
+   "seed": 7678
+  },
+  {
+   "id": "rumors_v1",
+   "prompt": "townspeople whispering in a rainy street of a brass city at night, umbrellas, gas lamps, an empty shuttered inventor's shop, gossip, gloom, storybook illustration, ink and watercolor, palette of brass gold, deep teal and night blue with warm amber lamplight, fine ink linework, hand-painted, aged paper texture, steampunk fairy tale, atmospheric depth, soft volumetric light, detailed",
+   "seed": 7685
+  },
+  {
+   "id": "rumors_v2",
+   "prompt": "townspeople whispering in a rainy street of a brass city at night, umbrellas, gas lamps, an empty shuttered inventor's shop, gossip, gloom, storybook illustration, ink and watercolor, palette of brass gold, deep teal and night blue with warm amber lamplight, fine ink linework, hand-painted, aged paper texture, steampunk fairy tale, atmospheric depth, soft volumetric light, detailed",
+   "seed": 7692
+  },
+  {
+   "id": "years_v0",
+   "prompt": "a young woman with short blonde hair in a plain brown leather coat, seen from behind, face hidden training alone on a rooftop at night, shooting at targets, rain, the spire of a brass city behind, seasons passing, storybook illustration, ink and watercolor, palette of brass gold, deep teal and night blue with warm amber lamplight, fine ink linework, hand-painted, aged paper texture, steampunk fairy tale, atmospheric depth, soft volumetric light, detailed",
+   "seed": 7699
+  },
+  {
+   "id": "years_v1",
+   "prompt": "a young woman with short blonde hair in a plain brown leather coat, seen from behind, face hidden training alone on a rooftop at night, shooting at targets, rain, the spire of a brass city behind, seasons passing, storybook illustration, ink and watercolor, palette of brass gold, deep teal and night blue with warm amber lamplight, fine ink linework, hand-painted, aged paper texture, steampunk fairy tale, atmospheric depth, soft volumetric light, detailed",
+   "seed": 7706
+  },
+  {
+   "id": "years_v2",
+   "prompt": "a young woman with short blonde hair in a plain brown leather coat, seen from behind, face hidden training alone on a rooftop at night, shooting at targets, rain, the spire of a brass city behind, seasons passing, storybook illustration, ink and watercolor, palette of brass gold, deep teal and night blue with warm amber lamplight, fine ink linework, hand-painted, aged paper texture, steampunk fairy tale, atmospheric depth, soft volumetric light, detailed",
+   "seed": 7713
+  }
+ ]
+}
