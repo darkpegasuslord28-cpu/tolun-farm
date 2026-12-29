@@ -7,19 +7,19 @@
    "id": "excavation_1850",
    "prompt": "1850s archaeological excavation at Nineveh, dozens of local workmen in robes and turbans digging deep trenches into a huge earth mound, baskets of earth, a giant carved stone winged human-headed bull relief half uncovered, golden light, wide, photorealistic, cinematic, dramatic lighting, highly detailed, 35mm film, epic historical film still, ancient Mesopotamia, Bronze Age",
    "seed": 9900,
-   "sec": 218.0
+   "sec": 380.0
   },
   {
    "id": "siduri_talk",
    "prompt": "an ancient woman in a modest veil pouring ale from a clay jug for a weary bearded wanderer wearing a lion skin over his shoulders, wooden table at a seaside tavern at the edge of the world, warm light, no jewelry, photorealistic, cinematic, dramatic lighting, highly detailed, 35mm film, epic historical film still, ancient Mesopotamia, Bronze Age",
    "seed": 9919,
-   "sec": 204.2
+   "sec": 364.1
   },
   {
    "id": "flood_calm",
    "prompt": "an endless calm flat grey sea after a great flood, a huge ancient wooden ark-like ship drifting alone in the distance, overcast sky, desolate, epic, photorealistic, cinematic, dramatic lighting, highly detailed, 35mm film, epic historical film still, ancient Mesopotamia, Bronze Age",
    "seed": 9938,
-   "sec": 209.7
+   "sec": 370.7
   }
  ]
 }
