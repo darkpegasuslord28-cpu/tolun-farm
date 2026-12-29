@@ -1,0 +1,43 @@
+{
+ "name": "layla-book-10",
+ "model": "Lykon/dreamshaper-8",
+ "license": "CreativeML OpenRAIL-M (model); outputs ours",
+ "shots": [
+  {
+   "id": "rumors_v0",
+   "prompt": "townspeople whispering in a rainy street of a brass city at night, umbrellas, gas lamps, an empty shuttered inventor's shop, gossip, gloom, storybook illustration, ink and watercolor, palette of brass gold, deep teal and night blue with warm amber lamplight, fine ink linework, hand-painted, aged paper texture, steampunk fairy tale, atmospheric depth, soft volumetric light, detailed",
+   "seed": 7678,
+   "sec": 160.0
+  },
+  {
+   "id": "rumors_v1",
+   "prompt": "townspeople whispering in a rainy street of a brass city at night, umbrellas, gas lamps, an empty shuttered inventor's shop, gossip, gloom, storybook illustration, ink and watercolor, palette of brass gold, deep teal and night blue with warm amber lamplight, fine ink linework, hand-painted, aged paper texture, steampunk fairy tale, atmospheric depth, soft volumetric light, detailed",
+   "seed": 7685,
+   "sec": 159.1
+  },
+  {
+   "id": "rumors_v2",
+   "prompt": "townspeople whispering in a rainy street of a brass city at night, umbrellas, gas lamps, an empty shuttered inventor's shop, gossip, gloom, storybook illustration, ink and watercolor, palette of brass gold, deep teal and night blue with warm amber lamplight, fine ink linework, hand-painted, aged paper texture, steampunk fairy tale, atmospheric depth, soft volumetric light, detailed",
+   "seed": 7692,
+   "sec": 163.1
+  },
+  {
+   "id": "years_v0",
+   "prompt": "a young woman with short blonde hair in a plain brown leather coat, seen from behind, face hidden training alone on a rooftop at night, shooting at targets, rain, the spire of a brass city behind, seasons passing, storybook illustration, ink and watercolor, palette of brass gold, deep teal and night blue with warm amber lamplight, fine ink linework, hand-painted, aged paper texture, steampunk fairy tale, atmospheric depth, soft volumetric light, detailed",
+   "seed": 7699,
+   "sec": 162.0
+  },
+  {
+   "id": "years_v1",
+   "prompt": "a young woman with short blonde hair in a plain brown leather coat, seen from behind, face hidden training alone on a rooftop at night, shooting at targets, rain, the spire of a brass city behind, seasons passing, storybook illustration, ink and watercolor, palette of brass gold, deep teal and night blue with warm amber lamplight, fine ink linework, hand-painted, aged paper texture, steampunk fairy tale, atmospheric depth, soft volumetric light, detailed",
+   "seed": 7706,
+   "sec": 162.0
+  },
+  {
+   "id": "years_v2",
+   "prompt": "a young woman with short blonde hair in a plain brown leather coat, seen from behind, face hidden training alone on a rooftop at night, shooting at targets, rain, the spire of a brass city behind, seasons passing, storybook illustration, ink and watercolor, palette of brass gold, deep teal and night blue with warm amber lamplight, fine ink linework, hand-painted, aged paper texture, steampunk fairy tale, atmospheric depth, soft volumetric light, detailed",
+   "seed": 7713,
+   "sec": 159.5
+  }
+ ]
+}
