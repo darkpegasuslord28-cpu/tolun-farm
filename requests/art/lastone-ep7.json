@@ -1,0 +1,41 @@
+{
+ "name": "lastone-ep7",
+ "style": "hand painted theatre backdrop, gouache painting, layered silhouettes, soft light in the centre, atmospheric depth, miniature stage scenery",
+ "negative": "people, person, animal, bird, goat, deer, horse, house, text, letters, watermark, logo, signature, frame, border, blurry, lowres, cartoon, photo",
+ "width": 576,
+ "height": 1024,
+ "steps": 7,
+ "cfg": 1.6,
+ "shots": [
+  {
+   "id": "canyon1",
+   "prompt": "huge limestone canyon cliffs with horizontal terraced ledges, golden autumn beech forest far below, clear warm morning light, spanish pyrenees",
+   "seed": 7101
+  },
+  {
+   "id": "canyon2",
+   "prompt": "huge limestone canyon cliffs with horizontal terraced ledges, golden autumn beech forest far below, clear warm morning light, spanish pyrenees",
+   "seed": 7202
+  },
+  {
+   "id": "snow1",
+   "prompt": "deep snowy fir forest on a mountain slope, tall dark fir trunks, soft falling snow, cold teal and pale rose winter light",
+   "seed": 7301
+  },
+  {
+   "id": "snow2",
+   "prompt": "deep snowy fir forest on a mountain slope, tall dark fir trunks, soft falling snow, cold teal and pale rose winter light",
+   "seed": 7402
+  },
+  {
+   "id": "barn1",
+   "prompt": "empty old stable interior with wooden beams, one bright window, straw floor, warm amber light, calm",
+   "seed": 7501
+  },
+  {
+   "id": "barn2",
+   "prompt": "empty old stable interior with wooden beams, one bright window, straw floor, warm amber light, calm",
+   "seed": 7602
+  }
+ ]
+}
