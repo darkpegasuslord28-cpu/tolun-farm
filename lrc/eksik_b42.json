@@ -1,0 +1,100 @@
+{
+ "words": [
+  [
+   "müzik",
+   10.76,
+   12.16
+  ],
+  [
+   "herkes",
+   27.24,
+   28.64
+  ],
+  [
+   "burada",
+   28.64,
+   29.28
+  ],
+  [
+   "bir",
+   29.28,
+   30.46
+  ],
+  [
+   "triksen",
+   30.46,
+   31.24
+  ],
+  [
+   "eksiksin",
+   31.24,
+   32.88
+  ],
+  [
+   "boş",
+   32.88,
+   33.6
+  ],
+  [
+   "sandalye",
+   33.6,
+   34.68
+  ],
+  [
+   "ne",
+   34.68,
+   34.92
+  ],
+  [
+   "bir",
+   34.92,
+   35.46
+  ],
+  [
+   "tabak",
+   35.46,
+   35.98
+  ],
+  [
+   "koydum",
+   35.98,
+   37.1
+  ],
+  [
+   "belki",
+   37.1,
+   37.9
+  ],
+  [
+   "gerilsin",
+   37.9,
+   39.72
+  ]
+ ],
+ "lines": [
+  {
+   "line": "Tombala torbası şıngırdar, sofrada portakal kokusu",
+   "start": 32.88,
+   "end": 37.1,
+   "score": 0.42
+  },
+  {
+   "line": "televizyonda eski bir film, camda buğulu yılbaşı",
+   "start": null,
+   "end": null,
+   "score": 0.26
+  },
+  {
+   "line": "Herkes burada, gülüyoruz, bir tek sen eksiksin",
+   "start": null,
+   "end": null,
+   "score": 0.28
+  },
+  {
+   "line": "boş sandalyene bir tabak koydum, belki gelirsin",
+   "start": 37.1,
+   "end": 39.72,
+   "score": 0.4
+  }
+ ]
+}
