@@ -1,0 +1,52 @@
+{
+ "name": "yusuf1-r1",
+ "model": "SG161222/RealVisXL_V4.0",
+ "style": "",
+ "negative": "text, letters, watermark, logo, cartoon, anime, illustration, painting, nude, naked, nsfw, breasts, nipples, genitals, cleavage, bare chest, shirtless, topless, revealing clothing, modern clothing, sunglasses, deformed, blurry, lowres, extra limbs, extra fingers, monkey face, ape face, skulls, lampshade, electric lamp, hanger, modern coins",
+ "width": 1024,
+ "height": 576,
+ "steps": 6,
+ "cfg": 1.5,
+ "shots": [
+  {
+   "id": "bread_birds",
+   "prompt": "a flat woven reed basket of round flat ancient Egyptian loaves of bread, several small sparrows perched on the basket pecking at the bread, close-up, dramatic light, photorealistic, cinematic, dramatic lighting, highly detailed, 35mm film, epic historical film still, ancient Near East, Bronze Age",
+   "seed": 9700
+  },
+  {
+   "id": "lady",
+   "prompt": "an elegant ancient Egyptian noblewoman wearing a long white linen gown with long sleeves and a high closed neckline, a white linen shawl covering her shoulders, a black braided wig and gold jewellery, standing in a lamp-lit palace room, proud, modest, fully covered, photorealistic, cinematic, dramatic lighting, highly detailed, 35mm film, epic historical film still, ancient Near East, Bronze Age",
+   "seed": 9726
+  },
+  {
+   "id": "aziz_shirt",
+   "prompt": "a wealthy ancient Egyptian official with a broad gold collar holding up a torn white linen tunic in both hands and examining it closely, clay oil lamps, ancient Egyptian palace room, serious, no lampshade, photorealistic, cinematic, dramatic lighting, highly detailed, 35mm film, epic historical film still, ancient Near East, Bronze Age",
+   "seed": 9752
+  },
+  {
+   "id": "prison_door",
+   "prompt": "a heavy ancient wooden prison door standing half open in a thick stone wall, blinding golden daylight pouring through the opening into a dark stone cell, dust in the light beam, no people, photorealistic, cinematic, dramatic lighting, highly detailed, 35mm film, epic historical film still, ancient Near East, Bronze Age",
+   "seed": 9778
+  },
+  {
+   "id": "father_tent",
+   "prompt": "the entrance of a shepherd's tent at night, a small clay oil lamp burning on the ground, a wooden shepherd's staff leaning against the tent pole, a small folded child's robe beside it, stars above, no people, sorrowful, photorealistic, cinematic, dramatic lighting, highly detailed, 35mm film, epic historical film still, ancient Near East, Bronze Age",
+   "seed": 9804
+  },
+  {
+   "id": "light_door",
+   "prompt": "a tall doorway filled with blinding golden light in an ancient Egyptian banquet hall, a dark silhouette of a man in a long robe standing in the glare, face not visible, noblewomen seated at tables in the foreground seen from behind, photorealistic, cinematic, dramatic lighting, highly detailed, 35mm film, epic historical film still, ancient Near East, Bronze Age",
+   "seed": 9830
+  },
+  {
+   "id": "doors",
+   "prompt": "a long dim ancient Egyptian palace corridor with closed ornate wooden doors, clay oil lamps burning on tall stands, painted columns, tension, no people, no hanging lanterns, photorealistic, cinematic, dramatic lighting, highly detailed, 35mm film, epic historical film still, ancient Near East, Bronze Age",
+   "seed": 9856
+  },
+  {
+   "id": "prison_two",
+   "prompt": "two ancient Egyptian men wearing simple linen tunics that cover the chest, sitting on the floor of a stone prison cell listening intently toward someone off-camera, a beam of light, fully clothed, photorealistic, cinematic, dramatic lighting, highly detailed, 35mm film, epic historical film still, ancient Near East, Bronze Age",
+   "seed": 9882
+  }
+ ]
+}
