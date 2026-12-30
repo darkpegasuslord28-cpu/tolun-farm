@@ -1,0 +1,270 @@
+{
+ "name": "yusuf1-vo",
+ "lang": "en",
+ "voices": {
+  "n": {
+   "ref": "url:https://raw.githubusercontent.com/darkpegasuslord28-cpu/tolun-farm/main/refs/docnar_en.wav"
+  }
+ },
+ "lines": [
+  {
+   "id": "f73b500baa_0",
+   "voice": "n",
+   "text": "How does a boy, thrown into a well by his own brothers, end up holding the bread of an entire country?",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "ba88f6bb55_1",
+   "voice": "n",
+   "text": "From the well, to the palace.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "63e4c597df_0",
+   "voice": "n",
+   "text": "One of the youngest is Yusuf.",
+   "exag": 0.5,
+   "cfg": 0.3
+  },
+  {
+   "id": "798e4d4b5a_2",
+   "voice": "n",
+   "text": "Do not tell this dream to your brothers.",
+   "exag": 0.5,
+   "cfg": 0.3
+  },
+  {
+   "id": "43188362a7_2",
+   "voice": "n",
+   "text": "Sheaves of grain bowing to his sheaf.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "736a70f584_1",
+   "voice": "n",
+   "text": "And their first idea is the worst one.",
+   "exag": 0.7,
+   "cfg": 0.35
+  },
+  {
+   "id": "b7bd167ab5_1",
+   "voice": "n",
+   "text": "Reuben, the eldest.",
+   "exag": 0.6,
+   "cfg": 0.5
+  },
+  {
+   "id": "863fd98e00_1",
+   "voice": "n",
+   "text": "The pit was empty.",
+   "exag": 0.6,
+   "cfg": 0.5
+  },
+  {
+   "id": "99674ea6fa_1",
+   "voice": "n",
+   "text": "It is the key to the whole story.",
+   "exag": 0.8,
+   "cfg": 0.3
+  },
+  {
+   "id": "a9e0de78ed_0",
+   "voice": "n",
+   "text": "This is the first shirt.",
+   "exag": 0.95,
+   "cfg": 0.3
+  },
+  {
+   "id": "bce7683e88_0",
+   "voice": "n",
+   "text": "Then a caravan comes.",
+   "exag": 0.6,
+   "cfg": 0.5
+  },
+  {
+   "id": "f332e8c04b_0",
+   "voice": "n",
+   "text": "They hide him as merchandise.",
+   "exag": 0.55,
+   "cfg": 0.3
+  },
+  {
+   "id": "be9607420e_0",
+   "voice": "n",
+   "text": "From Dothan, in the hills, the way to Egypt led south, along the coast, to the Nile delta.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "653ad31fa9_1",
+   "voice": "n",
+   "text": "But it shows us the world it is set in.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "b1bf98861d_2",
+   "voice": "n",
+   "text": "Or we will adopt him as a son.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "c530726d1b_1",
+   "voice": "n",
+   "text": "The Quran says she closed the doors, and called him to her.",
+   "exag": 0.7,
+   "cfg": 0.35
+  },
+  {
+   "id": "a654fa716e_2",
+   "voice": "n",
+   "text": "And he runs for the door.",
+   "exag": 0.7,
+   "cfg": 0.35
+  },
+  {
+   "id": "3e4ea4e8b1_0",
+   "voice": "n",
+   "text": "Then a witness from her own family offers a test.",
+   "exag": 0.5,
+   "cfg": 0.3
+  },
+  {
+   "id": "688abce3e2_1",
+   "voice": "n",
+   "text": "And this time, it tells the truth.",
+   "exag": 0.58,
+   "cfg": 0.45
+  },
+  {
+   "id": "56f61952aa_1",
+   "voice": "n",
+   "text": "The wife of al-Aziz, they whisper, is chasing her own servant.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "2687f802ce_1",
+   "voice": "n",
+   "text": "This is none but a noble angel.",
+   "exag": 0.58,
+   "cfg": 0.45
+  },
+  {
+   "id": "9122c858fb_0",
+   "voice": "n",
+   "text": "And though they had seen the signs of his innocence, they imprisoned him anyway.",
+   "exag": 0.4,
+   "cfg": 0.3
+  },
+  {
+   "id": "116e1c4278_0",
+   "voice": "n",
+   "text": "Genesis gives them jobs.",
+   "exag": 0.6,
+   "cfg": 0.5
+  },
+  {
+   "id": "8cf2cc6c66_0",
+   "voice": "n",
+   "text": "The first will pour wine for his master again.",
+   "exag": 0.4,
+   "cfg": 0.3
+  },
+  {
+   "id": "b5ef041d8c_0",
+   "voice": "n",
+   "text": "Sold by his brothers.",
+   "exag": 0.6,
+   "cfg": 0.5
+  },
+  {
+   "id": "03ec82104a_1",
+   "voice": "n",
+   "text": "Seven green ears of grain, and seven others, dry.",
+   "exag": 0.5,
+   "cfg": 0.3
+  },
+  {
+   "id": "24a42dd4d7_0",
+   "voice": "n",
+   "text": "And at that moment, the cupbearer finally remembers.",
+   "exag": 0.58,
+   "cfg": 0.45
+  },
+  {
+   "id": "efc4df4cae_1",
+   "voice": "n",
+   "text": "He gives them a plan.",
+   "exag": 0.6,
+   "cfg": 0.5
+  },
+  {
+   "id": "143e2b66ea_1",
+   "voice": "n",
+   "text": "It is something extra.",
+   "exag": 0.73,
+   "cfg": 0.45
+  },
+  {
+   "id": "26a214feed_2",
+   "voice": "n",
+   "text": "Freedom is one step away.",
+   "exag": 0.5,
+   "cfg": 0.3
+  },
+  {
+   "id": "d00f8e3304_0",
+   "voice": "n",
+   "text": "So the king summons the women.",
+   "exag": 0.5,
+   "cfg": 0.3
+  },
+  {
+   "id": "928908b376_0",
+   "voice": "n",
+   "text": "The king tells him, today you are established with us, and trusted.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "de6d9c403f_0",
+   "voice": "n",
+   "text": "Seventeen when he was sold.",
+   "exag": 0.73,
+   "cfg": 0.45
+  },
+  {
+   "id": "06d5381e15_3",
+   "voice": "n",
+   "text": "And he was trusted, because he refused to leave until the truth came out.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "5bb395ad46_0",
+   "voice": "n",
+   "text": "And the seven fat years come.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "32a0e42b11_1",
+   "voice": "n",
+   "text": "From the man in charge of the storehouses.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "c80d2dd70c_0",
+   "voice": "n",
+   "text": "And there is still one shirt left.",
+   "exag": 0.5,
+   "cfg": 0.3
+  }
+ ]
+}
