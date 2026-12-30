@@ -17,7 +17,7 @@ function kareOlc(ham){if(!OYNA||document.hidden||!G)return;if(ham>.7&&ham<20&&T0
 // ağır yükleme oyun oynanırken yapılmaz
 const bosAn=()=>new Promise(a=>{const t0=performance.now(),b=()=>{if(OYNA&&G&&['oyun','tanit','top','yan'].includes(G.faz)&&performance.now()-t0<45000)setTimeout(b,700);else setTimeout(a,OYNA?500:120)};b()});
 // konuşma tanıma telefonu en çok yoran iş: kalabalıkta kapalı, oyun sırasında durur
-function kulakIzin(){return!!IZ('dinl')&&!((navigator.deviceMemory||8)<=3)&&!((G?.p||LOB).filter(p=>!p.bot).length>4)}
+function kulakIzin(){return!!IZ('dinl')&&!((navigator.deviceMemory||8)<=3)&&!((G?.p||LOB).filter(p=>!p.bot).length>4&&IZ('dinl')<2)}
 setInterval(()=>{if(KL.m&&OYNA&&G&&!kulakIzin()){const a=KL.ac;kulakKapa();KL.ac=a;dep.yaz('kulak',a)}},4000);
 // çözülmüş sesler birikmesin
 setInterval(()=>{const L=Object.keys(TMP).filter(k=>k.startsWith('rep/')&&!k.includes('yz'));for(const k of L.slice(0,Math.max(0,L.length-28)))delete TMP[k]},9000);
@@ -54,3 +54,7 @@ const _se=secime;secime=function(...a){const r=_se(...a);if(G&&!IZ('cil')&&G.cil
 {const _s=sahne;sahne=function(...a){_s(...a);const g=G;if(!g||IZ('ton')||YERI_!='konak'&&!sahada())return;if(sahada())return;const son=g.faz=='oyun'&&g.zg&&!g.o?.ac,u=son?1-kis(g.z/(g.zt||1),0,1):0,az=CAN().length<=2?1:0;U.uB.value*=1-.30*u-.12*az;POST.material.uniforms.uKor.value=Math.max(POST.material.uniforms.uKor.value,u*u*.30+az*.08);if(son&&g.z<10&&g.z>0)KORKU=Math.max(KORKU,.42+.4*(1-g.z/10))}}
 // kayıt: Ayarlar > Oda
 {const _a=ayarCiz;ayarCiz=function(){_a();if(AT!='oda')return;const e=$('#ayi'),n=SRN.L.length;e.append(satir('Sorun kaydı',dug(n?`📋 ${n} kaydı kopyala`:'Kayıt yok',async()=>{const s='Son Mum sorun kaydı\n'+SRN.L.join('\n');try{await navigator.clipboard.writeText(s);orta('Kopyalandı. Claude’a yapıştır.',2.5)}catch{prompt('Bunu kopyala:',s)}}),dug('Temizle',()=>{SRN.L=[];SRN.n={};dep.sil('srn');ayarCiz()})),not('Oyun donar ya da hata verirse kendiliğinden yazılır. İsim ve konuşma içermez.'))}}
+// ciddi havada da arada bir konuşur: her oyun seçiminde en çok bir kısa söz, kimse konuşmuyorken
+{let tr=-1,bk=0;const _s=sim;sim=function(dt){_s(dt);if(!G||IZ('ton')||!IZ('ses')||(G.sov??1)==0||G.faz!='sec'||G.cark)return;if(tr!=G.tur){tr=G.tur;bk=rnd(2,4);K.ars=0}if(K.ars||(bk-=dt)>0)return;if(!araVar(1.8)||szMesgul())return;K.ars=1;
+  const hz=()=>{if(!G)return;const L=['s_kzn1','s_ger1','s_ger6','s_ger7','s_ger10','s_ger9','s_ay6'].filter(REPV);if(L.length)olay('ger_',{r:desteden('ara',L)[0],i:sec(CAN()),w:0})};
+  if(beyinVar()&&!BY.is){BY.is=1;beyinSoyle(sec(CAN()),'Yeni oyun seçiliyor, kimse sana bir şey sormadı. Son elde olana ya da mum durumuna bakıp masaya tek kısa, soğuk ve gerilimli bir söz söyle. Birinin adını geçirebilirsin. Yalnızca - yazma.','').then(t=>{BY.is=0;if(!G)return;if(!t)return hz();sozYay({i:0,s:t,k:'oto'},()=>G.faz!='sec').then(()=>{if(TS.bek>simdi()&&G?.faz=='sec'){YN.mes=0;hz()}})})}else hz()}}

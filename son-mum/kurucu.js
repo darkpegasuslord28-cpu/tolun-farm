@@ -1,6 +1,8 @@
 // Oda kurucusunun yetkileri, sade ve gerilimli akış, üstten saha kamerası
 // ================= YETKİLER (oda kurucusunda durur, herkese G.izn ile gider)
-const IZB={ton:0,ses:1,tv:0,saka:0,baskin:1,es:0,vr:0,cil:0,b18:0,alet:0,sec:0,ger:1,dinl:1,ay:1},izAl=()=>({...IZB,...dep.al('izin3',{})});
+const IZB={ton:0,ses:1,tv:0,saka:1,baskin:1,es:0,vr:0,cil:0,b18:0,bey:1,alet:1,sec:0,ger:1,dinl:1,ay:1},izAl=()=>({...IZB,...dep.al('izin3',{})});
+// 30 Aralık: şakalar yeniden açık; eski kayıtta kapalı kalmışsa bir kez açılır
+if(!dep.al('iz30',0)){dep.yaz('iz30',1);const z=dep.al('izin3',null);if(z){delete z.alet;delete z.saka;dep.yaz('izin3',z)}}
 function IZ(k){return(G?.izn??izAl())[k]??IZB[k]}
 const SOVT={tv:'tv',dans:'tv',halay:'tv',akros:'tv',sarki:'tv',foto:'tv',kos:'tv',boo:'baskin',korku:'baskin',cinbas:'baskin',laf:'laf',durt:'laf',otur:'laf'},sovTur=k=>SOVT[k]||'saka';
 // oyun oynanırken sus: yalnız kural ve sonuç sesi
@@ -12,7 +14,7 @@ const araVar=(s=4)=>simdi()-SONK>s;
 const _sov=sovYap;sovYap=function(k,o){const t=sovTur(k);if(t=='laf'?SUSK():!IZ(t)||OYNK())return;_sov(k,o)};
 const _ss=sovSim;sovSim=function(dt){if(SUSK()||OYNK()&&IZ('ses')<2||!araVar())return;_ss(dt)};
 const _sy=sakaYap;sakaYap=function(){if(IZ('saka'))_sy()};
-const _al=aletYap;aletYap=function(i,m){if(!IZ('alet')||oto(i)&&!IZ('saka'))return;_al(i,m)};
+const _al=aletYap;aletYap=function(i,m){if(!IZ('alet')){if(!oto(i))olay('yazi',{s:'Oda kurucusu şakaları kapattı.'});return}if(oto(i)&&!IZ('saka'))return;_al(i,m)};
 const _fs=favSim;favSim=function(dt){if(!IZ('es')){if(G.fav!=null){G.fav=null;yolla()}return}if(OYNK()||!araVar(2))return;_fs(dt)};
 const _fd=favDe;favDe=function(...a){if(IZ('es')&&IZ('ses')&&!OYNK())_fd(...a)};
 const _fi=favItiraz;favItiraz=function(...a){return!OYNK()&&IZ('es')?_fi(...a):false};
@@ -41,8 +43,10 @@ function izYaz(k,v,cok){const z={...izAl(),[k]:v};dep.yaz('izin3',z);if(G&&E()&&
 {const _ay=ayarCiz;ayarCiz=function(){const kr=E()||!KOD;$('#aKur').style.display=kr?'':'none';if(AT=='kur'&&!kr)AT='ses';_ay();if(AT!='kur')return;const e=$('#ayi'),y=()=>ayarCiz(),ik=(ad,k)=>satir(ad,dug('Açık',()=>{izYaz(k,1);y()},IZ(k)),dug('Kapalı',()=>{izYaz(k,0);y()},!IZ(k))),mc=OYNA&&G;
   if(mc)e.append(satir('Şimdi',dug('🛑 Her şeyi sustur',()=>{G.arz=null;olay('durdur_',{});yolla();$('#ayar').classList.remove('ac')},1),dug(DUR?'Devam et':'Duraklat',()=>{DUR=!DUR;olay('yazi',{s:DUR?'Oyun duraklatıldı.':'Oyun devam ediyor.'});y()}),dug('Beklemeyi geç',()=>{iste({f:'atla'});$('#ayar').classList.remove('ac')})),satir('Oyunu değiştir',dug(KRL?'Kapat':'Listeden aç',()=>{KRL^=1;y()})));
   if(mc&&KRL){const d=document.createElement('div');d.style.cssText='display:grid;grid-template-columns:repeat(3,1fr);gap:6px';for(const k of Object.keys(KATEGORI))if(oyOlur(k))d.append(dug(KATEGORI[k][1],()=>{KRL=0;YN.deg={g:k,h:'',t:simdi()+.3};olay('yazi',{s:`Oda kurucusu seçti: ${KATEGORI[k][1]}`});$('#ayar').classList.remove('ac')}));e.append(d)}
+  const by=BY.k?(!IZ('bey')?'Kapalı. Yalnız hazır ve kısa sözler söyler.':BY.hata?'Açık ama takıldı: '+BY.hata:'Açık, çalışıyor.'):'Bu telefonda anahtar yok, o yüzden kendisi düşünüp cevap veremez.';
+  e.append(satir('🧠 Yönetici’nin beyni',...(BY.k?[dug('Açık',()=>{izYaz('bey',1);BY.bek=0;y()},IZ('bey')),dug('Kapalı',()=>{izYaz('bey',0,1);BY.no=(BY.no||0)+1;y()},!IZ('bey'))]:[dug('Anahtar ekle',()=>beyinAc(),1)])),not(by+(OYNA&&G&&!kulakIzin()&&IZ('dinl')?' Kalabalıkta mikrofondan dinlemez, 🗣️ düğmesinden yazın.':'')));
   e.append(satir('Hava',dug('🕯️ Ciddi, gerilim',()=>{for(const k in IZB)izYaz(k,IZB[k],1);y()},!IZ('ton')),dug('🎉 Eğlence',()=>{const v={ton:1,tv:1,saka:1,es:1,vr:1,cil:1,b18:1,alet:1};for(const k in v)izYaz(k,v[k],1);y()},IZ('ton'))),satir('Yönetici konuşması',...['Hiç','Yalnız arada','Her zaman'].map((s,i)=>dug(s,()=>{izYaz('ses',i);y()},((G?.sov??1)==0?0:IZ('ses'))==i))),not('“Yalnız arada”: oyun başlayınca susar, cevap vermez. Oyunlar arasında “yönetici” derseniz konuşur.'),
-  ik('Gerilim fısıltısı','ger'),ik('Aynalı oda (ortaklara)','ay'),ik('TV, reklam, dans, şarkı','tv'),ik('Ekran şakaları','saka'),ik('Korku baskınları','baskin'),ik('Eş seçme, kayırma','es'),ik('Sürpriz kurallı turlar','vr'),ik('Çılgın turlar (koca kafa, disko)','cil'),ik('Yönetici sesle dinlesin','dinl'),ik('+18 kaybeden görevi','b18'),ik('Oyuncular birbirine şaka alsın','alet'),
+  ik('Gerilim fısıltısı','ger'),ik('Aynalı oda (ortaklara)','ay'),ik('TV, reklam, dans, şarkı','tv'),ik('Ekran şakaları','saka'),ik('Korku baskınları','baskin'),ik('Eş seçme, kayırma','es'),ik('Sürpriz kurallı turlar','vr'),ik('Çılgın turlar (koca kafa, disko)','cil'),satir('Yönetici sesle dinlesin',dug('Kapalı',()=>{izYaz('dinl',0,1);y()},!IZ('dinl')),dug('4 kişiye kadar',()=>{izYaz('dinl',1);y()},IZ('dinl')==1),dug('Hep',()=>{izYaz('dinl',2);y()},IZ('dinl')==2)),ik('+18 kaybeden görevi','b18'),ik('Oyuncular birbirine şaka alsın','alet'),
   satir('Oyunu kim seçer',dug('Hep birlikte',()=>{izYaz('sec',0);y()},!IZ('sec')),dug('Yalnız ben',()=>{izYaz('sec',1);y()},IZ('sec'))),not('Ayarlar bu telefonda saklanır, sonraki maçta da geçerli olur. Birini odadan çıkarmak için Oda sekmesine bak.'))}}
 let KRL=0;
 // ================= TAKINTI KIRICI: aynı sözcüğü durmadan kullanamaz
