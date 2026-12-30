@@ -1,0 +1,86 @@
+[
+ {
+  "id": "kaya_sec",
+  "voice": "kaya",
+  "ok": true,
+  "sec": 24.1,
+  "dur": 1.96
+ },
+ {
+  "id": "kaya_ulti",
+  "voice": "kaya",
+  "ok": true,
+  "sec": 15.7,
+  "dur": 2.2
+ },
+ {
+  "id": "kaya_kazan",
+  "voice": "kaya",
+  "ok": true,
+  "sec": 18.2,
+  "dur": 2.96
+ },
+ {
+  "id": "golge_sec",
+  "voice": "golge",
+  "ok": true,
+  "sec": 18.4,
+  "dur": 2.92
+ },
+ {
+  "id": "golge_ulti",
+  "voice": "golge",
+  "ok": true,
+  "sec": 20.5,
+  "dur": 3.6
+ },
+ {
+  "id": "golge_kazan",
+  "voice": "golge",
+  "ok": true,
+  "sec": 17.4,
+  "dur": 2.8
+ },
+ {
+  "id": "ikiz_sec",
+  "voice": "ikiz",
+  "ok": true,
+  "sec": 22.4,
+  "dur": 4.2
+ },
+ {
+  "id": "ikiz_ulti",
+  "voice": "ikiz",
+  "ok": true,
+  "sec": 19.3,
+  "dur": 3.28
+ },
+ {
+  "id": "ikiz_kazan",
+  "voice": "ikiz",
+  "ok": true,
+  "sec": 19.6,
+  "dur": 3.36
+ },
+ {
+  "id": "cusse_sec",
+  "voice": "cusse",
+  "ok": true,
+  "sec": 16.9,
+  "dur": 2.6
+ },
+ {
+  "id": "cusse_ulti",
+  "voice": "cusse",
+  "ok": true,
+  "sec": 14.2,
+  "dur": 1.84
+ },
+ {
+  "id": "cusse_kazan",
+  "voice": "cusse",
+  "ok": true,
+  "sec": 22.4,
+  "dur": 4.16
+ }
+]
