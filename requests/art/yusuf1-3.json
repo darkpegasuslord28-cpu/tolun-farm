@@ -1,0 +1,62 @@
+{
+ "name": "yusuf1-3",
+ "model": "SG161222/RealVisXL_V4.0",
+ "style": "",
+ "negative": "text, letters, watermark, logo, cartoon, anime, illustration, painting, nude, naked, nsfw, breasts, nipples, genitals, cleavage, bare chest, shirtless, topless, revealing clothing, modern clothing, sunglasses, deformed, blurry, lowres, extra limbs, extra fingers, monkey face, ape face, skulls",
+ "width": 1024,
+ "height": 576,
+ "steps": 6,
+ "cfg": 1.5,
+ "shots": [
+  {
+   "id": "sheaves",
+   "prompt": "sheaves of golden wheat standing in a harvested field, one sheaf standing upright in the centre and the others leaning toward it, dreamlike golden light, no people, photorealistic, cinematic, dramatic lighting, highly detailed, 35mm film, epic historical film still, ancient Near East, Bronze Age",
+   "seed": 9184
+  },
+  {
+   "id": "granaries",
+   "prompt": "huge ancient Egyptian mudbrick granaries with domed roofs filled with grain, workers carrying sacks, scribes counting, bright sunlight, epic wide, photorealistic, cinematic, dramatic lighting, highly detailed, 35mm film, epic historical film still, ancient Near East, Bronze Age",
+   "seed": 9478
+  },
+  {
+   "id": "doors",
+   "prompt": "a row of closed ornate wooden doors along a dim ancient Egyptian palace corridor, oil lamps on stands, tension, no people, photorealistic, cinematic, dramatic lighting, highly detailed, 35mm film, epic historical film still, ancient Near East, Bronze Age",
+   "seed": 9275
+  },
+  {
+   "id": "shirt_light",
+   "prompt": "a simple folded white linen shirt on a wooden table, a single beam of golden light falling on it, dust in the air, no people, photorealistic, cinematic, dramatic lighting, highly detailed, 35mm film, epic historical film still, ancient Near East, Bronze Age",
+   "seed": 9527
+  },
+  {
+   "id": "grapes",
+   "prompt": "close-up of hands squeezing a bunch of dark grapes into a gold cup, juice dripping, ancient Egypt, warm light, photorealistic, cinematic, dramatic lighting, highly detailed, 35mm film, epic historical film still, ancient Near East, Bronze Age",
+   "seed": 9366
+  },
+  {
+   "id": "stars_dream",
+   "prompt": "a dreamlike night sky with eleven bright glowing stars, a full moon and a glowing sun low on the horizon over dark hills, surreal, majestic, no people, photorealistic, cinematic, dramatic lighting, highly detailed, 35mm film, epic historical film still, ancient Near East, Bronze Age",
+   "seed": 9163
+  },
+  {
+   "id": "harvest_nile",
+   "prompt": "golden wheat fields along the Nile with ancient Egyptian farmers harvesting with sickles, palm trees, aerial view, golden hour, photorealistic, cinematic, dramatic lighting, highly detailed, 35mm film, epic historical film still, ancient Near East, Bronze Age",
+   "seed": 9499
+  },
+  {
+   "id": "prison_two",
+   "prompt": "two ancient Egyptian men in simple kilts sitting on the floor of a stone prison cell listening intently toward someone off-camera, a beam of light, photorealistic, cinematic, dramatic lighting, highly detailed, 35mm film, epic historical film still, ancient Near East, Bronze Age",
+   "seed": 9380
+  },
+  {
+   "id": "robe_colors",
+   "prompt": "a beautiful ancient long-sleeved robe woven with bright coloured stripes hanging inside a shepherd's tent, warm light, no people, photorealistic, cinematic, dramatic lighting, highly detailed, 35mm film, epic historical film still, ancient Near East, Bronze Age",
+   "seed": 9177
+  },
+  {
+   "id": "cupbearer_king",
+   "prompt": "an ancient Egyptian cupbearer pouring wine into a gold cup for a seated king in a palace hall, lamp light, the cupbearer smiling, photorealistic, cinematic, dramatic lighting, highly detailed, 35mm film, epic historical film still, ancient Near East, Bronze Age",
+   "seed": 9387
+  }
+ ]
+}
