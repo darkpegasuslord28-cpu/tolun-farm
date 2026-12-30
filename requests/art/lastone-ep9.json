@@ -1,0 +1,41 @@
+{
+ "name": "lastone-ep9",
+ "style": "hand painted theatre backdrop, gouache painting, layered silhouettes, soft light in the centre, atmospheric depth, miniature stage scenery",
+ "negative": "people, person, man, woman, crowd, animal, text, letters, sign, watermark, logo, signature, frame, border, blurry, lowres, cartoon, photo",
+ "width": 576,
+ "height": 1024,
+ "steps": 7,
+ "cfg": 1.6,
+ "shots": [
+  {
+   "id": "river1",
+   "prompt": "wide calm bengal river delta at golden morning, distant palm trees and rice fields on low banks, big luminous hazy sky, 19th century, empty landscape",
+   "seed": 9101
+  },
+  {
+   "id": "river2",
+   "prompt": "wide calm bengal river delta at golden morning, distant palm trees and rice fields on low banks, big luminous hazy sky, 19th century, empty landscape",
+   "seed": 9138
+  },
+  {
+   "id": "lane1",
+   "prompt": "empty indian village lane at blue dusk, old ochre plaster house walls, closed wooden doors, warm glow from one window, neem tree, calm",
+   "seed": 9201
+  },
+  {
+   "id": "lane2",
+   "prompt": "empty indian village lane at blue dusk, old ochre plaster house walls, closed wooden doors, warm glow from one window, neem tree, calm",
+   "seed": 9238
+  },
+  {
+   "id": "office1",
+   "prompt": "empty old colonial post office hall interior at night, tall arched windows, teal green walls, wooden pigeonhole shelves, warm hanging lamp light",
+   "seed": 9301
+  },
+  {
+   "id": "office2",
+   "prompt": "empty old colonial post office hall interior at night, tall arched windows, teal green walls, wooden pigeonhole shelves, warm hanging lamp light",
+   "seed": 9338
+  }
+ ]
+}
