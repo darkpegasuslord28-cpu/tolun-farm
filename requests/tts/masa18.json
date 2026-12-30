@@ -1,0 +1,350 @@
+{
+ "name": "masa18",
+ "lang": "tr",
+ "voices": {
+  "ev": {
+   "ref": "piper:en_US-norman-medium",
+   "pitch": -3.5,
+   "exag": 0.7,
+   "cfg": 0.42
+  }
+ },
+ "lines": [
+  {
+   "id": "s_dm1_v0",
+   "voice": "ev",
+   "text": "Kim attı onu? Kim attı?",
+   "seed": 29
+  },
+  {
+   "id": "s_dm1_v1",
+   "voice": "ev",
+   "text": "Kim attı onu? Kim attı?",
+   "seed": 83
+  },
+  {
+   "id": "s_dm2_v0",
+   "voice": "ev",
+   "text": "Dört yüz yıllık pelerin bu. Leke çıkmıyor.",
+   "seed": 29
+  },
+  {
+   "id": "s_dm2_v1",
+   "voice": "ev",
+   "text": "Dört yüz yıllık pelerin bu. Leke çıkmıyor.",
+   "seed": 83
+  },
+  {
+   "id": "s_dm3_v0",
+   "voice": "ev",
+   "text": "Bir tane daha atarsan, salatayı seninle yaparım.",
+   "seed": 29
+  },
+  {
+   "id": "s_dm3_v1",
+   "voice": "ev",
+   "text": "Bir tane daha atarsan, salatayı seninle yaparım.",
+   "seed": 83
+  },
+  {
+   "id": "s_dm4_v0",
+   "voice": "ev",
+   "text": "Yüzüme gelmedi. Gururuma geldi.",
+   "seed": 29
+  },
+  {
+   "id": "s_dm4_v1",
+   "voice": "ev",
+   "text": "Yüzüme gelmedi. Gururuma geldi.",
+   "seed": 83
+  },
+  {
+   "id": "s_dm5_v0",
+   "voice": "ev",
+   "text": "Islattın beni. Hoşuma gitmedi diyemem.",
+   "seed": 29
+  },
+  {
+   "id": "s_dm5_v1",
+   "voice": "ev",
+   "text": "Islattın beni. Hoşuma gitmedi diyemem.",
+   "seed": 83
+  },
+  {
+   "id": "s_dm6_v0",
+   "voice": "ev",
+   "text": "Hayatta tutturduğun tek şey bu oldu.",
+   "seed": 29
+  },
+  {
+   "id": "s_dm6_v1",
+   "voice": "ev",
+   "text": "Hayatta tutturduğun tek şey bu oldu.",
+   "seed": 83
+  },
+  {
+   "id": "s_dm7_v0",
+   "voice": "ev",
+   "text": "Tadına baktım. Olmamış. Sen de olmamışsın.",
+   "seed": 29
+  },
+  {
+   "id": "s_dm7_v1",
+   "voice": "ev",
+   "text": "Tadına baktım. Olmamış. Sen de olmamışsın.",
+   "seed": 83
+  },
+  {
+   "id": "s_dm8_v0",
+   "voice": "ev",
+   "text": "Pazarcı mısın, katil mi? Karar ver.",
+   "seed": 29
+  },
+  {
+   "id": "s_dm8_v1",
+   "voice": "ev",
+   "text": "Pazarcı mısın, katil mi? Karar ver.",
+   "seed": 83
+  },
+  {
+   "id": "s_dm9_v0",
+   "voice": "ev",
+   "text": "Atın, atın. Hepinizi tek tek yazıyorum.",
+   "seed": 29
+  },
+  {
+   "id": "s_dm9_v1",
+   "voice": "ev",
+   "text": "Atın, atın. Hepinizi tek tek yazıyorum.",
+   "seed": 83
+  },
+  {
+   "id": "s_dm10_v0",
+   "voice": "ev",
+   "text": "Yeter! Sıradakini atanın mumunu üflerim.",
+   "seed": 29
+  },
+  {
+   "id": "s_dm10_v1",
+   "voice": "ev",
+   "text": "Yeter! Sıradakini atanın mumunu üflerim.",
+   "seed": 83
+  },
+  {
+   "id": "s_dm11_v0",
+   "voice": "ev",
+   "text": "Acımadı. Şimdi sıra bende.",
+   "seed": 29
+  },
+  {
+   "id": "s_dm11_v1",
+   "voice": "ev",
+   "text": "Acımadı. Şimdi sıra bende.",
+   "seed": 83
+  },
+  {
+   "id": "s_st1_v0",
+   "voice": "ev",
+   "text": "Adını her söylediğimde mumlar titriyor. Benden mi, senden mi?",
+   "seed": 29
+  },
+  {
+   "id": "s_st1_v1",
+   "voice": "ev",
+   "text": "Adını her söylediğimde mumlar titriyor. Benden mi, senden mi?",
+   "seed": 83
+  },
+  {
+   "id": "s_st2_v0",
+   "voice": "ev",
+   "text": "Sesin çok tatlı. Bir daha söyle, bu sefer kulağıma.",
+   "seed": 29
+  },
+  {
+   "id": "s_st2_v1",
+   "voice": "ev",
+   "text": "Sesin çok tatlı. Bir daha söyle, bu sefer kulağıma.",
+   "seed": 83
+  },
+  {
+   "id": "s_st3_v0",
+   "voice": "ev",
+   "text": "Bu gece benim odamda kal. Soğuktur ama alışırsın.",
+   "seed": 29
+  },
+  {
+   "id": "s_st3_v1",
+   "voice": "ev",
+   "text": "Bu gece benim odamda kal. Soğuktur ama alışırsın.",
+   "seed": 83
+  },
+  {
+   "id": "s_st4_v0",
+   "voice": "ev",
+   "text": "Öyle bakma bana. Dört yüz yıldır kimse öyle bakmadı.",
+   "seed": 29
+  },
+  {
+   "id": "s_st4_v1",
+   "voice": "ev",
+   "text": "Öyle bakma bana. Dört yüz yıldır kimse öyle bakmadı.",
+   "seed": 83
+  },
+  {
+   "id": "s_st5_v0",
+   "voice": "ev",
+   "text": "Pelerinimin altında iki kişilik yer var. Düşün.",
+   "seed": 29
+  },
+  {
+   "id": "s_st5_v1",
+   "voice": "ev",
+   "text": "Pelerinimin altında iki kişilik yer var. Düşün.",
+   "seed": 83
+  },
+  {
+   "id": "s_st6_v0",
+   "voice": "ev",
+   "text": "Nefesini dinliyorum. Yavaş. Acelemiz yok.",
+   "seed": 29
+  },
+  {
+   "id": "s_st6_v1",
+   "voice": "ev",
+   "text": "Nefesini dinliyorum. Yavaş. Acelemiz yok.",
+   "seed": 83
+  },
+  {
+   "id": "s_st7_v0",
+   "voice": "ev",
+   "text": "Dudağını ısırma. O benim işim.",
+   "seed": 29
+  },
+  {
+   "id": "s_st7_v1",
+   "voice": "ev",
+   "text": "Dudağını ısırma. O benim işim.",
+   "seed": 83
+  },
+  {
+   "id": "s_st8_v0",
+   "voice": "ev",
+   "text": "Sandalyeni ben ısıttım. Rica ederim.",
+   "seed": 29
+  },
+  {
+   "id": "s_st8_v1",
+   "voice": "ev",
+   "text": "Sandalyeni ben ısıttım. Rica ederim.",
+   "seed": 83
+  },
+  {
+   "id": "s_st9_v0",
+   "voice": "ev",
+   "text": "Tırnaklarım uzun ama sırt kaşırım. Aklında bulunsun.",
+   "seed": 29
+  },
+  {
+   "id": "s_st9_v1",
+   "voice": "ev",
+   "text": "Tırnaklarım uzun ama sırt kaşırım. Aklında bulunsun.",
+   "seed": 83
+  },
+  {
+   "id": "s_st10_v0",
+   "voice": "ev",
+   "text": "Kaybedersen kelepçe, kazanırsan yine kelepçe. Seç.",
+   "seed": 29
+  },
+  {
+   "id": "s_st10_v1",
+   "voice": "ev",
+   "text": "Kaybedersen kelepçe, kazanırsan yine kelepçe. Seç.",
+   "seed": 83
+  },
+  {
+   "id": "s_st11_v0",
+   "voice": "ev",
+   "text": "Bu gece rüyana geliyorum. Kapıyı açık bırak.",
+   "seed": 29
+  },
+  {
+   "id": "s_st11_v1",
+   "voice": "ev",
+   "text": "Bu gece rüyana geliyorum. Kapıyı açık bırak.",
+   "seed": 83
+  },
+  {
+   "id": "s_st12_v0",
+   "voice": "ev",
+   "text": "Sana asılmıyorum. Dört yüz yıldır böyleyim.",
+   "seed": 29
+  },
+  {
+   "id": "s_st12_v1",
+   "voice": "ev",
+   "text": "Sana asılmıyorum. Dört yüz yıldır böyleyim.",
+   "seed": 83
+  },
+  {
+   "id": "s_st13_v0",
+   "voice": "ev",
+   "text": "Bu kadar güzel kaybeden birini hiç görmedim.",
+   "seed": 29
+  },
+  {
+   "id": "s_st13_v1",
+   "voice": "ev",
+   "text": "Bu kadar güzel kaybeden birini hiç görmedim.",
+   "seed": 83
+  },
+  {
+   "id": "s_ad_ogulcan_v0",
+   "voice": "ev",
+   "text": "Oğulcan!",
+   "seed": 29
+  },
+  {
+   "id": "s_ad_ogulcan_v1",
+   "voice": "ev",
+   "text": "Oğulcan!",
+   "seed": 83
+  },
+  {
+   "id": "s_ad_can_v0",
+   "voice": "ev",
+   "text": "Can, sen!",
+   "seed": 29
+  },
+  {
+   "id": "s_ad_can_v1",
+   "voice": "ev",
+   "text": "Can, sen!",
+   "seed": 83
+  },
+  {
+   "id": "s_ad_yaren_v0",
+   "voice": "ev",
+   "text": "Yaren!",
+   "seed": 29
+  },
+  {
+   "id": "s_ad_yaren_v1",
+   "voice": "ev",
+   "text": "Yaren!",
+   "seed": 83
+  },
+  {
+   "id": "s_ad_yezda_v0",
+   "voice": "ev",
+   "text": "Yezda!",
+   "seed": 29
+  },
+  {
+   "id": "s_ad_yezda_v1",
+   "voice": "ev",
+   "text": "Yezda!",
+   "seed": 83
+  }
+ ]
+}
