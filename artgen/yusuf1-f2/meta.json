@@ -1,0 +1,43 @@
+{
+ "name": "yusuf1-f2",
+ "model": "SG161222/RealVisXL_V4.0",
+ "license": "CreativeML OpenRAIL-M (model); outputs ours",
+ "shots": [
+  {
+   "id": "youth_back",
+   "prompt": "a young man in simple white linen walking through a tall columned ancient Egyptian hall, seen from behind, face not visible, beams of sunlight, dignified, photorealistic, cinematic, dramatic lighting, highly detailed, 35mm film, epic historical film still, ancient Near East, Bronze Age",
+   "seed": 9268,
+   "sec": 314.4
+  },
+  {
+   "id": "cell_beam",
+   "prompt": "a man in a simple linen robe kneeling in prayer in a dark stone prison cell, seen from behind, face not visible, a beam of light falling on him from a high window, peaceful, photorealistic, cinematic, dramatic lighting, highly detailed, 35mm film, epic historical film still, ancient Near East, Bronze Age",
+   "seed": 9401,
+   "sec": 303.7
+  },
+  {
+   "id": "rope_light",
+   "prompt": "close-up of a rope rising out of a dark stone well into bright sunlight, a small boy's hand gripping the rope, dust in the air, photorealistic, cinematic, dramatic lighting, highly detailed, 35mm film, epic historical film still, ancient Near East, Bronze Age",
+   "seed": 9240,
+   "sec": 305.9
+  },
+  {
+   "id": "corridor_run",
+   "prompt": "a young man in white linen running down a dim ancient Egyptian palace corridor toward a door, seen from behind, face not visible, motion blur, lamp light, photorealistic, cinematic, dramatic lighting, highly detailed, 35mm film, epic historical film still, ancient Near East, Bronze Age",
+   "seed": 9289,
+   "sec": 302.9
+  },
+  {
+   "id": "father_hands",
+   "prompt": "close-up of an old man's wrinkled hands gently holding a young boy's small hands, warm oil lamp light, ancient wool robes, no faces visible, photorealistic, cinematic, dramatic lighting, highly detailed, 35mm film, epic historical film still, ancient Near East, Bronze Age",
+   "seed": 9170,
+   "sec": 308.1
+  },
+  {
+   "id": "walk_out",
+   "prompt": "a man in a simple white linen robe walking out of a dark stone prison gate into bright golden sunlight, seen from behind, face not visible, silhouette, hopeful, photorealistic, cinematic, dramatic lighting, highly detailed, 35mm film, epic historical film still, ancient Near East, Bronze Age",
+   "seed": 9471,
+   "sec": 314.2
+  }
+ ]
+}
