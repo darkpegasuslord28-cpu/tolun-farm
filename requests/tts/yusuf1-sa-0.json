@@ -1,0 +1,123 @@
+{
+ "name": "yusuf1-sa",
+ "lang": "en",
+ "voices": {
+  "n": {
+   "ref": "url:https://raw.githubusercontent.com/darkpegasuslord28-cpu/tolun-farm/main/refs/docnar_en.wav"
+  }
+ },
+ "lines": [
+  {
+   "id": "262335d6e4_0",
+   "voice": "n",
+   "text": "Torn from the back.",
+   "exag": 0.95,
+   "cfg": 0.3
+  },
+  {
+   "id": "b74ec792b1_0",
+   "voice": "n",
+   "text": "This shirt decided whether a slave lived free, or died in prison.",
+   "exag": 0.8,
+   "cfg": 0.3
+  },
+  {
+   "id": "7e5e6a1982_0",
+   "voice": "n",
+   "text": "Egypt.",
+   "exag": 0.6,
+   "cfg": 0.5
+  },
+  {
+   "id": "7e5e6a1982_1",
+   "voice": "n",
+   "text": "A young slave named Yusuf.",
+   "exag": 0.6,
+   "cfg": 0.5
+  },
+  {
+   "id": "7e5e6a1982_2",
+   "voice": "n",
+   "text": "Joseph, in the Bible.",
+   "exag": 0.6,
+   "cfg": 0.5
+  },
+  {
+   "id": "a802e4badc_0",
+   "voice": "n",
+   "text": "His master's wife closes the doors, and calls him to her.",
+   "exag": 0.5,
+   "cfg": 0.3
+  },
+  {
+   "id": "37930224eb_0",
+   "voice": "n",
+   "text": "He refuses, and runs.",
+   "exag": 0.85,
+   "cfg": 0.35
+  },
+  {
+   "id": "37930224eb_1",
+   "voice": "n",
+   "text": "She grabs his shirt, and it tears.",
+   "exag": 0.7,
+   "cfg": 0.35
+  },
+  {
+   "id": "5bada6bee8_0",
+   "voice": "n",
+   "text": "At the door stands her husband.",
+   "exag": 0.7,
+   "cfg": 0.35
+  },
+  {
+   "id": "5bada6bee8_1",
+   "voice": "n",
+   "text": "And she accuses Yusuf.",
+   "exag": 0.85,
+   "cfg": 0.35
+  },
+  {
+   "id": "a3d4cafc51_0",
+   "voice": "n",
+   "text": "Then a witness from her own family says, look at the shirt.",
+   "exag": 0.5,
+   "cfg": 0.3
+  },
+  {
+   "id": "55945bc992_0",
+   "voice": "n",
+   "text": "Torn in front, she is telling the truth.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "55945bc992_1",
+   "voice": "n",
+   "text": "Torn behind, she is lying.",
+   "exag": 0.6,
+   "cfg": 0.5
+  },
+  {
+   "id": "b64e1b153b_0",
+   "voice": "n",
+   "text": "It was torn from behind.",
+   "exag": 0.73,
+   "cfg": 0.45
+  },
+  {
+   "id": "b64e1b153b_1",
+   "voice": "n",
+   "text": "That is how the Quran tells it, in Surah Yusuf.",
+   "exag": 0.58,
+   "cfg": 0.45
+  },
+  {
+   "id": "41796633e8_0",
+   "voice": "n",
+   "text": "And this was only the second of three shirts in his story.",
+   "exag": 0.45,
+   "cfg": 0.5
+  }
+ ]
+}
