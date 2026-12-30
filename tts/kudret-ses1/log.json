@@ -1,0 +1,128 @@
+[
+ {
+  "id": "yildirim_sec",
+  "voice": "yildirim",
+  "ok": true,
+  "sec": 57.6,
+  "dur": 3.92
+ },
+ {
+  "id": "yildirim_ulti",
+  "voice": "yildirim",
+  "ok": true,
+  "sec": 51.7,
+  "dur": 4.6
+ },
+ {
+  "id": "yildirim_kazan",
+  "voice": "yildirim",
+  "ok": true,
+  "sec": 49.9,
+  "dur": 4.44
+ },
+ {
+  "id": "ayaz_sec",
+  "voice": "ayaz",
+  "ok": true,
+  "sec": 27.3,
+  "dur": 1.64
+ },
+ {
+  "id": "ayaz_ulti",
+  "voice": "ayaz",
+  "ok": true,
+  "sec": 25.6,
+  "dur": 1.44
+ },
+ {
+  "id": "ayaz_kazan",
+  "voice": "ayaz",
+  "ok": true,
+  "sec": 37.3,
+  "dur": 2.96
+ },
+ {
+  "id": "cekirge_sec",
+  "voice": "cekirge",
+  "ok": true,
+  "sec": 38.6,
+  "dur": 3.24
+ },
+ {
+  "id": "cekirge_ulti",
+  "voice": "cekirge",
+  "ok": true,
+  "sec": 37.6,
+  "dur": 3.04
+ },
+ {
+  "id": "cekirge_kazan",
+  "voice": "cekirge",
+  "ok": true,
+  "sec": 49.9,
+  "dur": 4.56
+ },
+ {
+  "id": "engerek_sec",
+  "voice": "engerek",
+  "ok": true,
+  "sec": 31.6,
+  "dur": 2.2
+ },
+ {
+  "id": "engerek_ulti",
+  "voice": "engerek",
+  "ok": true,
+  "sec": 34.2,
+  "dur": 2.48
+ },
+ {
+  "id": "engerek_kazan",
+  "voice": "engerek",
+  "ok": true,
+  "sec": 31.0,
+  "dur": 2.08
+ },
+ {
+  "id": "spiker_basla",
+  "voice": "spiker",
+  "ok": true,
+  "sec": 42.9,
+  "dur": 3.6
+ },
+ {
+  "id": "spiker_nakavt",
+  "voice": "spiker",
+  "ok": true,
+  "sec": 24.1,
+  "dur": 1.36
+ },
+ {
+  "id": "spiker_sonraunt",
+  "voice": "spiker",
+  "ok": true,
+  "sec": 23.8,
+  "dur": 1.32
+ },
+ {
+  "id": "spiker_seri",
+  "voice": "spiker",
+  "ok": true,
+  "sec": 41.3,
+  "dur": 3.6
+ },
+ {
+  "id": "spiker_boss",
+  "voice": "spiker",
+  "ok": true,
+  "sec": 45.5,
+  "dur": 4.08
+ },
+ {
+  "id": "spiker_kurtuldu",
+  "voice": "spiker",
+  "ok": true,
+  "sec": 34.2,
+  "dur": 2.64
+ }
+]
