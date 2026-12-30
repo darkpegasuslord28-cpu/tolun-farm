@@ -1,0 +1,270 @@
+{
+ "name": "yusuf1-vo",
+ "lang": "en",
+ "voices": {
+  "n": {
+   "ref": "url:https://raw.githubusercontent.com/darkpegasuslord28-cpu/tolun-farm/main/refs/docnar_en.wav"
+  }
+ },
+ "lines": [
+  {
+   "id": "8502f72455_0",
+   "voice": "n",
+   "text": "The Quran calls it the best of stories.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "ba88f6bb55_2",
+   "voice": "n",
+   "text": "And, as we go, where the two traditions meet, and where they part.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "63e4c597df_1",
+   "voice": "n",
+   "text": "And one night, he sees something he cannot keep to himself.",
+   "exag": 0.5,
+   "cfg": 0.3
+  },
+  {
+   "id": "6420188bad_0",
+   "voice": "n",
+   "text": "In Genesis, it is more dramatic.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "43188362a7_3",
+   "voice": "n",
+   "text": "Then the sun, the moon and eleven stars.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "736a70f584_2",
+   "voice": "n",
+   "text": "Kill Yusuf, or throw him out to some far land.",
+   "exag": 0.7,
+   "cfg": 0.35
+  },
+  {
+   "id": "b7bd167ab5_2",
+   "voice": "n",
+   "text": "He hopes to come back later, and rescue Joseph himself.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "863fd98e00_2",
+   "voice": "n",
+   "text": "There was no water in it.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "2ee42db5db_0",
+   "voice": "n",
+   "text": "At night, the brothers come home, weeping.",
+   "exag": 0.4,
+   "cfg": 0.3
+  },
+  {
+   "id": "a9e0de78ed_1",
+   "voice": "n",
+   "text": "And it is a lie.",
+   "exag": 0.95,
+   "cfg": 0.3
+  },
+  {
+   "id": "333e3a63d0_0",
+   "voice": "n",
+   "text": "Travellers, stopping at the well.",
+   "exag": 0.6,
+   "cfg": 0.5
+  },
+  {
+   "id": "f332e8c04b_1",
+   "voice": "n",
+   "text": "And they sell him for a reduced price.",
+   "exag": 0.4,
+   "cfg": 0.3
+  },
+  {
+   "id": "c09928e769_0",
+   "voice": "n",
+   "text": "We cannot see Yusuf's caravan.",
+   "exag": 0.6,
+   "cfg": 0.5
+  },
+  {
+   "id": "49a038456d_0",
+   "voice": "n",
+   "text": "In Egypt, a powerful man buys the boy.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "317bca6a47_0",
+   "voice": "n",
+   "text": "The slave boy grows up in a palace.",
+   "exag": 0.58,
+   "cfg": 0.45
+  },
+  {
+   "id": "d6924590d6_0",
+   "voice": "n",
+   "text": "Her name is never given.",
+   "exag": 0.6,
+   "cfg": 0.5
+  },
+  {
+   "id": "8ba1bda2d7_0",
+   "voice": "n",
+   "text": "She chases him.",
+   "exag": 0.85,
+   "cfg": 0.35
+  },
+  {
+   "id": "3e4ea4e8b1_1",
+   "voice": "n",
+   "text": "Look at the shirt.",
+   "exag": 0.5,
+   "cfg": 0.3
+  },
+  {
+   "id": "3741099f84_0",
+   "voice": "n",
+   "text": "Genesis tells it differently.",
+   "exag": 0.6,
+   "cfg": 0.5
+  },
+  {
+   "id": "0e22e6408f_0",
+   "voice": "n",
+   "text": "So she invites them to a banquet.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "5baa1ec2a9_0",
+   "voice": "n",
+   "text": "Now everyone knows.",
+   "exag": 0.85,
+   "cfg": 0.35
+  },
+  {
+   "id": "9122c858fb_1",
+   "voice": "n",
+   "text": "For a time.",
+   "exag": 0.55,
+   "cfg": 0.3
+  },
+  {
+   "id": "116e1c4278_1",
+   "voice": "n",
+   "text": "Pharaoh's cupbearer, and Pharaoh's baker.",
+   "exag": 0.6,
+   "cfg": 0.5
+  },
+  {
+   "id": "8cf2cc6c66_1",
+   "voice": "n",
+   "text": "The second will be crucified, and the birds will eat from his head.",
+   "exag": 0.4,
+   "cfg": 0.3
+  },
+  {
+   "id": "b5ef041d8c_1",
+   "voice": "n",
+   "text": "Lied about by a woman.",
+   "exag": 0.6,
+   "cfg": 0.5
+  },
+  {
+   "id": "665aae5b8f_0",
+   "voice": "n",
+   "text": "Here is a small detail.",
+   "exag": 0.6,
+   "cfg": 0.5
+  },
+  {
+   "id": "d01a9420ad_0",
+   "voice": "n",
+   "text": "Yusuf, O man of truth, he says in the prison.",
+   "exag": 0.5,
+   "cfg": 0.3
+  },
+  {
+   "id": "412a1b632c_0",
+   "voice": "n",
+   "text": "Plant for seven years.",
+   "exag": 0.6,
+   "cfg": 0.5
+  },
+  {
+   "id": "143e2b66ea_2",
+   "voice": "n",
+   "text": "As if Yusuf is telling them more than they asked.",
+   "exag": 0.58,
+   "cfg": 0.45
+  },
+  {
+   "id": "51dcf4d4be_0",
+   "voice": "n",
+   "text": "And Yusuf does not take that step.",
+   "exag": 0.8,
+   "cfg": 0.3
+  },
+  {
+   "id": "d00f8e3304_1",
+   "voice": "n",
+   "text": "And the wife of al-Aziz speaks.",
+   "exag": 0.5,
+   "cfg": 0.3
+  },
+  {
+   "id": "928908b376_1",
+   "voice": "n",
+   "text": "And Yusuf asks for one thing.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "de6d9c403f_1",
+   "voice": "n",
+   "text": "Thirty when he stood before the king.",
+   "exag": 0.58,
+   "cfg": 0.45
+  },
+  {
+   "id": "949f20b688_0",
+   "voice": "n",
+   "text": "Today, a canal that carries Nile water to the Fayum oasis is still called Bahr Yussef.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "5bb395ad46_1",
+   "voice": "n",
+   "text": "Just as he said.",
+   "exag": 0.6,
+   "cfg": 0.5
+  },
+  {
+   "id": "5ffa817189_0",
+   "voice": "n",
+   "text": "They will not recognise him.",
+   "exag": 0.5,
+   "cfg": 0.3
+  },
+  {
+   "id": "c80d2dd70c_1",
+   "voice": "n",
+   "text": "A third shirt.",
+   "exag": 0.5,
+   "cfg": 0.3
+  }
+ ]
+}
