@@ -1,0 +1,67 @@
+{
+ "name": "yusuf1-1",
+ "model": "SG161222/RealVisXL_V4.0",
+ "license": "CreativeML OpenRAIL-M (model); outputs ours",
+ "shots": [
+  {
+   "id": "shirt_blood",
+   "prompt": "a torn simple ancient linen tunic with a dark red stain lying on dry desert stones at dusk, no people, close-up, somber, photorealistic, cinematic, dramatic lighting, highly detailed, 35mm film, epic historical film still, ancient Near East, Bronze Age",
+   "seed": 9100,
+   "sec": 175.9
+  },
+  {
+   "id": "prison_wall",
+   "prompt": "close-up of many scratch marks counting days on a rough stone prison wall, a beam of light, dust, no people, photorealistic, cinematic, dramatic lighting, highly detailed, 35mm film, epic historical film still, ancient Near East, Bronze Age",
+   "seed": 9394,
+   "sec": 164.6
+  },
+  {
+   "id": "brothers_fire",
+   "prompt": "a group of bearded shepherds in ancient robes huddled whispering around a small campfire at night, seen from a distance, faces in shadow, tense, photorealistic, cinematic, dramatic lighting, highly detailed, 35mm film, epic historical film still, ancient Near East, Bronze Age",
+   "seed": 9191,
+   "sec": 163.7
+  },
+  {
+   "id": "rain_fields",
+   "prompt": "gentle rain falling on green wheat fields beside the Nile, farmers looking up happily, ancient Egypt, soft light, photorealistic, cinematic, dramatic lighting, highly detailed, 35mm film, epic historical film still, ancient Near East, Bronze Age",
+   "seed": 9443,
+   "sec": 164.0
+  },
+  {
+   "id": "lady",
+   "prompt": "an elegant ancient Egyptian noblewoman fully clothed in a long white linen dress with long sleeves and a high neckline, a black braided wig and gold jewellery, standing in a lamp-lit palace room, proud expression, modest, photorealistic, cinematic, dramatic lighting, highly detailed, 35mm film, epic historical film still, ancient Near East, Bronze Age",
+   "seed": 9282,
+   "sec": 165.8
+  },
+  {
+   "id": "grain_pour",
+   "prompt": "golden wheat grain pouring from sacks into a huge storage bin, ancient Egypt, dust glowing in shafts of sunlight, close-up, photorealistic, cinematic, dramatic lighting, highly detailed, 35mm film, epic historical film still, ancient Near East, Bronze Age",
+   "seed": 9492,
+   "sec": 166.0
+  },
+  {
+   "id": "bread_birds",
+   "prompt": "a basket of round flat loaves of bread with birds pecking at it, ancient Egypt, close-up, dramatic light, photorealistic, cinematic, dramatic lighting, highly detailed, 35mm film, epic historical film still, ancient Near East, Bronze Age",
+   "seed": 9373,
+   "sec": 165.7
+  },
+  {
+   "id": "aziz",
+   "prompt": "a wealthy ancient Egyptian official in fine white linen with a broad gold collar and a black wig, standing in a columned courtyard, dignified, fully clothed, photorealistic, cinematic, dramatic lighting, highly detailed, 35mm film, epic historical film still, ancient Near East, Bronze Age",
+   "seed": 9254,
+   "sec": 166.1
+  },
+  {
+   "id": "famine",
+   "prompt": "cracked dry earth and withered dead wheat under a harsh white sun, ancient Near East, a dry riverbed, wide, desolate, no people, photorealistic, cinematic, dramatic lighting, highly detailed, 35mm film, epic historical film still, ancient Near East, Bronze Age",
+   "seed": 9506,
+   "sec": 171.1
+  },
+  {
+   "id": "lady_accuse",
+   "prompt": "an ancient Egyptian noblewoman fully clothed in a long white linen dress with long sleeves, pointing accusingly, palace room, lamp light, dramatic, photorealistic, cinematic, dramatic lighting, highly detailed, 35mm film, epic historical film still, ancient Near East, Bronze Age",
+   "seed": 9303,
+   "sec": 168.1
+  }
+ ]
+}
