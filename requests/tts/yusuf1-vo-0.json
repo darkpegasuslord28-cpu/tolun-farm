@@ -1,0 +1,277 @@
+{
+ "name": "yusuf1-vo",
+ "lang": "en",
+ "voices": {
+  "n": {
+   "ref": "url:https://raw.githubusercontent.com/darkpegasuslord28-cpu/tolun-farm/main/refs/docnar_en.wav"
+  }
+ },
+ "lines": [
+  {
+   "id": "c811490449_0",
+   "voice": "n",
+   "text": "A shirt, stained with blood that is not his.",
+   "exag": 0.5,
+   "cfg": 0.3
+  },
+  {
+   "id": "8502f72455_1",
+   "voice": "n",
+   "text": "The Bible gives it fourteen chapters of Genesis.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "3a69627485_0",
+   "voice": "n",
+   "text": "It begins with a dream.",
+   "exag": 0.6,
+   "cfg": 0.5
+  },
+  {
+   "id": "2ea3b558eb_0",
+   "voice": "n",
+   "text": "Eleven stars, and the sun, and the moon.",
+   "exag": 0.58,
+   "cfg": 0.45
+  },
+  {
+   "id": "6420188bad_1",
+   "voice": "n",
+   "text": "Joseph is seventeen.",
+   "exag": 0.6,
+   "cfg": 0.5
+  },
+  {
+   "id": "d6afd53ff8_0",
+   "voice": "n",
+   "text": "Both books agree on what happens next.",
+   "exag": 0.7,
+   "cfg": 0.35
+  },
+  {
+   "id": "f8ad9571cf_0",
+   "voice": "n",
+   "text": "Then one of them says, no.",
+   "exag": 0.5,
+   "cfg": 0.3
+  },
+  {
+   "id": "4c595917be_0",
+   "voice": "n",
+   "text": "They ask their father to send Yusuf out with them.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "b9a65976ad_0",
+   "voice": "n",
+   "text": "The Quran adds something else.",
+   "exag": 0.73,
+   "cfg": 0.45
+  },
+  {
+   "id": "5a0b7dccf4_0",
+   "voice": "n",
+   "text": "We went racing, they say, and left Yusuf with our things.",
+   "exag": 0.4,
+   "cfg": 0.3
+  },
+  {
+   "id": "97473caabe_0",
+   "voice": "n",
+   "text": "In the Quran, unlike in Genesis, the father does not believe them.",
+   "exag": 0.4,
+   "cfg": 0.3
+  },
+  {
+   "id": "333e3a63d0_1",
+   "voice": "n",
+   "text": "They send their water drawer down with his bucket.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "f332e8c04b_2",
+   "voice": "n",
+   "text": "A few dirhams.",
+   "exag": 0.55,
+   "cfg": 0.3
+  },
+  {
+   "id": "c09928e769_1",
+   "voice": "n",
+   "text": "But we can see one very like it.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "cd637cc2da_0",
+   "voice": "n",
+   "text": "The Quran calls him al-Aziz, a title, something like the great one.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "317bca6a47_1",
+   "voice": "n",
+   "text": "He is given judgement and knowledge.",
+   "exag": 0.58,
+   "cfg": 0.45
+  },
+  {
+   "id": "d6924590d6_1",
+   "voice": "n",
+   "text": "Not in the Quran, and not in Genesis.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "8ba1bda2d7_1",
+   "voice": "n",
+   "text": "She grabs his shirt, and tears it, from behind.",
+   "exag": 0.7,
+   "cfg": 0.35
+  },
+  {
+   "id": "08295009a2_0",
+   "voice": "n",
+   "text": "If it is torn from the front, she has told the truth.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "3741099f84_1",
+   "voice": "n",
+   "text": "There, she catches his garment, and he leaves it in her hand and flees.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "0e22e6408f_1",
+   "voice": "n",
+   "text": "She seats them, and gives each one a knife.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "5baa1ec2a9_1",
+   "voice": "n",
+   "text": "And Yusuf is given a choice.",
+   "exag": 0.7,
+   "cfg": 0.35
+  },
+  {
+   "id": "3e2847aeaf_0",
+   "voice": "n",
+   "text": "In prison, he meets two young men.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "116e1c4278_2",
+   "voice": "n",
+   "text": "Egyptian tomb paintings show that world.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "7c53b1b537_0",
+   "voice": "n",
+   "text": "To the one he knows will be saved, he says one thing.",
+   "exag": 0.5,
+   "cfg": 0.3
+  },
+  {
+   "id": "b5ef041d8c_2",
+   "voice": "n",
+   "text": "Forgotten by a friend.",
+   "exag": 0.6,
+   "cfg": 0.5
+  },
+  {
+   "id": "665aae5b8f_1",
+   "voice": "n",
+   "text": "In Genesis, the ruler is Pharaoh.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "d01a9420ad_1",
+   "voice": "n",
+   "text": "Explain this dream to us.",
+   "exag": 0.5,
+   "cfg": 0.3
+  },
+  {
+   "id": "412a1b632c_1",
+   "voice": "n",
+   "text": "What you harvest, leave in its ear, except a little that you eat.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "74342c23aa_0",
+   "voice": "n",
+   "text": "The king says, bring him to me.",
+   "exag": 0.8,
+   "cfg": 0.3
+  },
+  {
+   "id": "9133c7856a_0",
+   "voice": "n",
+   "text": "Go back to your master, he tells the messenger.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "253d87d2e0_0",
+   "voice": "n",
+   "text": "Now the truth has become evident.",
+   "exag": 0.58,
+   "cfg": 0.45
+  },
+  {
+   "id": "928908b376_2",
+   "voice": "n",
+   "text": "Appoint me over the storehouses of the land.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "de6d9c403f_2",
+   "voice": "n",
+   "text": "Thirteen years, from the well to the palace.",
+   "exag": 0.58,
+   "cfg": 0.45
+  },
+  {
+   "id": "949f20b688_1",
+   "voice": "n",
+   "text": "The waterway of Joseph.",
+   "exag": 0.6,
+   "cfg": 0.5
+  },
+  {
+   "id": "62c03b81eb_0",
+   "voice": "n",
+   "text": "Then the famine.",
+   "exag": 0.55,
+   "cfg": 0.3
+  },
+  {
+   "id": "5ffa817189_1",
+   "voice": "n",
+   "text": "He will know them at once.",
+   "exag": 0.5,
+   "cfg": 0.3
+  },
+  {
+   "id": "c80d2dd70c_2",
+   "voice": "n",
+   "text": "In the Quran, it will be carried to a blind father.",
+   "exag": 0.5,
+   "cfg": 0.3
+  }
+ ]
+}
