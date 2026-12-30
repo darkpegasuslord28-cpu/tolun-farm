@@ -1,0 +1,270 @@
+{
+ "name": "yusuf1-vo",
+ "lang": "en",
+ "voices": {
+  "n": {
+   "ref": "url:https://raw.githubusercontent.com/darkpegasuslord28-cpu/tolun-farm/main/refs/docnar_en.wav"
+  }
+ },
+ "lines": [
+  {
+   "id": "1087487c1c_1",
+   "voice": "n",
+   "text": "And the prisoner refuses to walk out.",
+   "exag": 0.7,
+   "cfg": 0.35
+  },
+  {
+   "id": "ba88f6bb55_0",
+   "voice": "n",
+   "text": "Episode one.",
+   "exag": 0.6,
+   "cfg": 0.5
+  },
+  {
+   "id": "a76c6d9f84_2",
+   "voice": "n",
+   "text": "A father, Yaqub, known in the Bible as Jacob, and his twelve sons.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "798e4d4b5a_1",
+   "voice": "n",
+   "text": "And his father's answer is a warning.",
+   "exag": 0.5,
+   "cfg": 0.3
+  },
+  {
+   "id": "43188362a7_1",
+   "voice": "n",
+   "text": "Not one dream, but two.",
+   "exag": 0.6,
+   "cfg": 0.5
+  },
+  {
+   "id": "736a70f584_0",
+   "voice": "n",
+   "text": "That is how the Quran has them speak.",
+   "exag": 0.7,
+   "cfg": 0.35
+  },
+  {
+   "id": "b7bd167ab5_0",
+   "voice": "n",
+   "text": "In Genesis, that brother has a name.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "863fd98e00_0",
+   "voice": "n",
+   "text": "Genesis adds a small, cold detail.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "99674ea6fa_0",
+   "voice": "n",
+   "text": "Hold on to that line.",
+   "exag": 0.95,
+   "cfg": 0.3
+  },
+  {
+   "id": "cdf52d8342_1",
+   "voice": "n",
+   "text": "In Genesis, it is the blood of a young goat.",
+   "exag": 0.4,
+   "cfg": 0.3
+  },
+  {
+   "id": "97473caabe_3",
+   "voice": "n",
+   "text": "Patience is most fitting.",
+   "exag": 0.55,
+   "cfg": 0.3
+  },
+  {
+   "id": "d9d0d2135d_2",
+   "voice": "n",
+   "text": "Here is a boy.",
+   "exag": 0.95,
+   "cfg": 0.3
+  },
+  {
+   "id": "ffa594e35a_2",
+   "voice": "n",
+   "text": "Paid to traders called the Ishmaelites, who take him down to Egypt.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "653ad31fa9_0",
+   "voice": "n",
+   "text": "This is not proof of the story.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "b1bf98861d_1",
+   "voice": "n",
+   "text": "Perhaps he will benefit us.",
+   "exag": 0.6,
+   "cfg": 0.5
+  },
+  {
+   "id": "c530726d1b_0",
+   "voice": "n",
+   "text": "The wife of al-Aziz tries to seduce him.",
+   "exag": 0.7,
+   "cfg": 0.35
+  },
+  {
+   "id": "a654fa716e_1",
+   "voice": "n",
+   "text": "I seek refuge in God, he says.",
+   "exag": 0.7,
+   "cfg": 0.35
+  },
+  {
+   "id": "e3b61c7cda_1",
+   "voice": "n",
+   "text": "And it is his word against hers.",
+   "exag": 0.7,
+   "cfg": 0.35
+  },
+  {
+   "id": "688abce3e2_0",
+   "voice": "n",
+   "text": "The second shirt.",
+   "exag": 0.73,
+   "cfg": 0.45
+  },
+  {
+   "id": "56f61952aa_0",
+   "voice": "n",
+   "text": "The women of the city begin to talk.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "2687f802ce_0",
+   "voice": "n",
+   "text": "This is not a man, they say.",
+   "exag": 0.58,
+   "cfg": 0.45
+  },
+  {
+   "id": "bf50a98a90_1",
+   "voice": "n",
+   "text": "My Lord, prison is more to my liking than what they invite me to.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "d50a40aca5_0",
+   "voice": "n",
+   "text": "The second saw himself carrying bread on his head, and birds eating from it.",
+   "exag": 0.5,
+   "cfg": 0.3
+  },
+  {
+   "id": "056922de09_1",
+   "voice": "n",
+   "text": "Then he tells them the meaning.",
+   "exag": 0.5,
+   "cfg": 0.3
+  },
+  {
+   "id": "4d4aa3e6cf_0",
+   "voice": "n",
+   "text": "So Yusuf remained in prison several years.",
+   "exag": 0.4,
+   "cfg": 0.3
+  },
+  {
+   "id": "03ec82104a_0",
+   "voice": "n",
+   "text": "Seven fat cows, eaten by seven lean ones.",
+   "exag": 0.5,
+   "cfg": 0.3
+  },
+  {
+   "id": "dca4c9071f_1",
+   "voice": "n",
+   "text": "A mixture of false dreams, they say.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "efc4df4cae_0",
+   "voice": "n",
+   "text": "And Yusuf does more than interpret.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "143e2b66ea_0",
+   "voice": "n",
+   "text": "That last year is not in the king's dream at all.",
+   "exag": 0.58,
+   "cfg": 0.45
+  },
+  {
+   "id": "26a214feed_1",
+   "voice": "n",
+   "text": "The door is open.",
+   "exag": 0.5,
+   "cfg": 0.3
+  },
+  {
+   "id": "4e8f08bd50_1",
+   "voice": "n",
+   "text": "He will leave cleared, or not at all.",
+   "exag": 0.5,
+   "cfg": 0.3
+  },
+  {
+   "id": "73151bc87d_0",
+   "voice": "n",
+   "text": "The boy from the well walks out of prison with his name clean.",
+   "exag": 0.58,
+   "cfg": 0.45
+  },
+  {
+   "id": "fa4fd81146_2",
+   "voice": "n",
+   "text": "He is thirty years old.",
+   "exag": 0.6,
+   "cfg": 0.5
+  },
+  {
+   "id": "06d5381e15_2",
+   "voice": "n",
+   "text": "Because he was trusted.",
+   "exag": 0.6,
+   "cfg": 0.5
+  },
+  {
+   "id": "9df776513a_2",
+   "voice": "n",
+   "text": "But it shows how long his memory has lived beside that river.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "32a0e42b11_0",
+   "voice": "n",
+   "text": "And ten brothers set out for Egypt, to buy grain.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "659d3b6c9d_2",
+   "voice": "n",
+   "text": "While they do not realise who you are.",
+   "exag": 0.58,
+   "cfg": 0.45
+  }
+ ]
+}
