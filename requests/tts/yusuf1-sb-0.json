@@ -1,0 +1,130 @@
+{
+ "name": "yusuf1-sb",
+ "lang": "en",
+ "voices": {
+  "n": {
+   "ref": "url:https://raw.githubusercontent.com/darkpegasuslord28-cpu/tolun-farm/main/refs/docnar_en.wav"
+  }
+ },
+ "lines": [
+  {
+   "id": "d576f811de_0",
+   "voice": "n",
+   "text": "The door was open.",
+   "exag": 0.95,
+   "cfg": 0.3
+  },
+  {
+   "id": "d576f811de_1",
+   "voice": "n",
+   "text": "He said no.",
+   "exag": 0.95,
+   "cfg": 0.3
+  },
+  {
+   "id": "317ebe9b1e_0",
+   "voice": "n",
+   "text": "Yusuf had spent years in an Egyptian prison, for something he did not do.",
+   "exag": 0.5,
+   "cfg": 0.3
+  },
+  {
+   "id": "4c53a6bb43_0",
+   "voice": "n",
+   "text": "Then the king dreamed of seven fat cows, eaten by seven lean ones.",
+   "exag": 0.5,
+   "cfg": 0.3
+  },
+  {
+   "id": "5b293e4891_0",
+   "voice": "n",
+   "text": "Nobody could explain it.",
+   "exag": 0.6,
+   "cfg": 0.5
+  },
+  {
+   "id": "5b293e4891_1",
+   "voice": "n",
+   "text": "Except the prisoner.",
+   "exag": 0.6,
+   "cfg": 0.5
+  },
+  {
+   "id": "943b5ad809_0",
+   "voice": "n",
+   "text": "Seven years of plenty, he said.",
+   "exag": 0.58,
+   "cfg": 0.45
+  },
+  {
+   "id": "943b5ad809_1",
+   "voice": "n",
+   "text": "Then seven hard years.",
+   "exag": 0.73,
+   "cfg": 0.45
+  },
+  {
+   "id": "943b5ad809_2",
+   "voice": "n",
+   "text": "Store the grain in the ear.",
+   "exag": 0.58,
+   "cfg": 0.45
+  },
+  {
+   "id": "a7fc6de9c5_0",
+   "voice": "n",
+   "text": "The king said, bring him to me.",
+   "exag": 0.7,
+   "cfg": 0.35
+  },
+  {
+   "id": "a7fc6de9c5_1",
+   "voice": "n",
+   "text": "And Yusuf would not come.",
+   "exag": 0.85,
+   "cfg": 0.35
+  },
+  {
+   "id": "99cbc132ad_0",
+   "voice": "n",
+   "text": "First, ask about the women who cut their hands.",
+   "exag": 0.7,
+   "cfg": 0.35
+  },
+  {
+   "id": "99cbc132ad_1",
+   "voice": "n",
+   "text": "Clear my name.",
+   "exag": 0.85,
+   "cfg": 0.35
+  },
+  {
+   "id": "762dda6f49_0",
+   "voice": "n",
+   "text": "And the woman who had accused him said, it was I.",
+   "exag": 0.58,
+   "cfg": 0.45
+  },
+  {
+   "id": "762dda6f49_1",
+   "voice": "n",
+   "text": "He is of the truthful.",
+   "exag": 0.73,
+   "cfg": 0.45
+  },
+  {
+   "id": "c2a29672e2_0",
+   "voice": "n",
+   "text": "He walked out cleared, and was put in charge of the storehouses of the land.",
+   "exag": 0.58,
+   "cfg": 0.45
+  },
+  {
+   "id": "7d8d7517c6_0",
+   "voice": "n",
+   "text": "How a boy from a well got into that prison is the full story.",
+   "exag": 0.45,
+   "cfg": 0.5
+  }
+ ]
+}
