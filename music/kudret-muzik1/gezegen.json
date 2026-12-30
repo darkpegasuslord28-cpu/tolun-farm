@@ -1,0 +1,13 @@
+{
+ "id": "gezegen",
+ "title": "gezegen",
+ "caption": "mysterious alien planet exploration ambient, soft pulsing synth, distant bells, wide evolving pads, wonder and slight danger, instrumental, no vocals, loopable",
+ "duration": 80,
+ "bpm": 84,
+ "keyscale": "E minor",
+ "seed": 2102,
+ "steps": 8,
+ "gen_seconds": 308,
+ "model": "ACE-Step 1.5 turbo (MIT)",
+ "credit": "Music generated with ACE-Step 1.5 (MIT License)"
+}

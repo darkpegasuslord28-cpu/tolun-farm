@@ -1,0 +1,13 @@
+{
+ "id": "kapisma",
+ "title": "kapisma",
+ "caption": "intense superhero battle music, driving hybrid orchestral percussion, low brass ostinato, davul and bass synth, dark and powerful, not harsh, instrumental, no vocals, loopable",
+ "duration": 80,
+ "bpm": 130,
+ "keyscale": "C minor",
+ "seed": 2101,
+ "steps": 8,
+ "gen_seconds": 309,
+ "model": "ACE-Step 1.5 turbo (MIT)",
+ "credit": "Music generated with ACE-Step 1.5 (MIT License)"
+}

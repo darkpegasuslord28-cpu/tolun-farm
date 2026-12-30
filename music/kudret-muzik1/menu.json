@@ -1,0 +1,13 @@
+{
+ "id": "menu",
+ "title": "menu",
+ "caption": "heroic cinematic space theme, warm analog synth pads, noble french horns, anatolian ney flute touch, slow build, hopeful, instrumental, no vocals, loopable",
+ "duration": 80,
+ "bpm": 90,
+ "keyscale": "D minor",
+ "seed": 2100,
+ "steps": 8,
+ "gen_seconds": 308,
+ "model": "ACE-Step 1.5 turbo (MIT)",
+ "credit": "Music generated with ACE-Step 1.5 (MIT License)"
+}

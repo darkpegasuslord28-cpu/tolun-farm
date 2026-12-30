@@ -1,0 +1,13 @@
+{
+ "id": "boss",
+ "title": "boss",
+ "caption": "epic boss fight, huge taiko drums, deep choir pads without words, brass stabs, urgent strings, dark, instrumental, no vocals, loopable",
+ "duration": 80,
+ "bpm": 140,
+ "keyscale": "F minor",
+ "seed": 2103,
+ "steps": 8,
+ "gen_seconds": 311,
+ "model": "ACE-Step 1.5 turbo (MIT)",
+ "credit": "Music generated with ACE-Step 1.5 (MIT License)"
+}

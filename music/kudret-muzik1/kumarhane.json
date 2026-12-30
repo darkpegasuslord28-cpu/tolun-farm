@@ -1,0 +1,13 @@
+{
+ "id": "kumarhane",
+ "title": "kumarhane",
+ "caption": "cozy alien lounge jazz, muted trumpet, brushed drums, upright bass, playful clarinet, retro space cantina, instrumental, no vocals, loopable",
+ "duration": 80,
+ "bpm": 104,
+ "keyscale": "G minor",
+ "seed": 2104,
+ "steps": 8,
+ "gen_seconds": 313,
+ "model": "ACE-Step 1.5 turbo (MIT)",
+ "credit": "Music generated with ACE-Step 1.5 (MIT License)"
+}
