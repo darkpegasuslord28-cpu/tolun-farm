@@ -1,0 +1,277 @@
+{
+ "name": "yusuf1-vo",
+ "lang": "en",
+ "voices": {
+  "n": {
+   "ref": "url:https://raw.githubusercontent.com/darkpegasuslord28-cpu/tolun-farm/main/refs/docnar_en.wav"
+  }
+ },
+ "lines": [
+  {
+   "id": "a04c49bdff_0",
+   "voice": "n",
+   "text": "A shirt, torn from behind.",
+   "exag": 0.5,
+   "cfg": 0.3
+  },
+  {
+   "id": "8502f72455_2",
+   "voice": "n",
+   "text": "This is the story of Yusuf.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "a76c6d9f84_0",
+   "voice": "n",
+   "text": "The land of Canaan.",
+   "exag": 0.6,
+   "cfg": 0.5
+  },
+  {
+   "id": "2ea3b558eb_1",
+   "voice": "n",
+   "text": "All of them, bowing down to him.",
+   "exag": 0.58,
+   "cfg": 0.45
+  },
+  {
+   "id": "6420188bad_2",
+   "voice": "n",
+   "text": "His father gives him a special robe, often translated as a robe of many colours.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "d6afd53ff8_1",
+   "voice": "n",
+   "text": "The brothers' jealousy turns into a plan.",
+   "exag": 0.7,
+   "cfg": 0.35
+  },
+  {
+   "id": "f8ad9571cf_1",
+   "voice": "n",
+   "text": "Throw him into the bottom of a well.",
+   "exag": 0.5,
+   "cfg": 0.3
+  },
+  {
+   "id": "4c595917be_1",
+   "voice": "n",
+   "text": "He is afraid, he says, that a wolf will eat him while they are not paying attention.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "b9a65976ad_1",
+   "voice": "n",
+   "text": "In that moment, God tells the boy he will one day remind his brothers of this.",
+   "exag": 0.58,
+   "cfg": 0.45
+  },
+  {
+   "id": "5a0b7dccf4_1",
+   "voice": "n",
+   "text": "And a wolf ate him.",
+   "exag": 0.55,
+   "cfg": 0.3
+  },
+  {
+   "id": "97473caabe_1",
+   "voice": "n",
+   "text": "He answers with two words in Arabic.",
+   "exag": 0.4,
+   "cfg": 0.3
+  },
+  {
+   "id": "d9d0d2135d_0",
+   "voice": "n",
+   "text": "And the Quran records his surprise in a single shout.",
+   "exag": 0.8,
+   "cfg": 0.3
+  },
+  {
+   "id": "ffa594e35a_0",
+   "voice": "n",
+   "text": "Genesis names the price.",
+   "exag": 0.6,
+   "cfg": 0.5
+  },
+  {
+   "id": "a8a23eddc3_0",
+   "voice": "n",
+   "text": "Nearly four thousand years ago, in a tomb at Beni Hasan, an Egyptian artist painted traders from western Asia, possibly Canaanites, arriving in Egypt.",
+   "exag": 0.58,
+   "cfg": 0.45
+  },
+  {
+   "id": "cd637cc2da_1",
+   "voice": "n",
+   "text": "Genesis calls him Potiphar, an officer of Pharaoh and captain of the guard.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "317bca6a47_2",
+   "voice": "n",
+   "text": "And he grows up, the traditions say, extraordinarily beautiful.",
+   "exag": 0.58,
+   "cfg": 0.45
+  },
+  {
+   "id": "d6924590d6_2",
+   "voice": "n",
+   "text": "Later tradition called her Zulaikha.",
+   "exag": 0.6,
+   "cfg": 0.5
+  },
+  {
+   "id": "f86ec66b65_0",
+   "voice": "n",
+   "text": "And at the door, they find her husband.",
+   "exag": 0.8,
+   "cfg": 0.3
+  },
+  {
+   "id": "08295009a2_1",
+   "voice": "n",
+   "text": "If it is torn from the back, she has lied.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "3741099f84_2",
+   "voice": "n",
+   "text": "And the garment becomes her evidence against him.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "929450f266_0",
+   "voice": "n",
+   "text": "Then she tells Yusuf to come out before them.",
+   "exag": 0.5,
+   "cfg": 0.3
+  },
+  {
+   "id": "5baa1ec2a9_2",
+   "voice": "n",
+   "text": "Give in, or be imprisoned.",
+   "exag": 0.85,
+   "cfg": 0.35
+  },
+  {
+   "id": "8ada0b6de9_0",
+   "voice": "n",
+   "text": "Both have had dreams.",
+   "exag": 0.5,
+   "cfg": 0.3
+  },
+  {
+   "id": "116e1c4278_3",
+   "voice": "n",
+   "text": "Grapes picked, and trodden into wine.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "7c53b1b537_1",
+   "voice": "n",
+   "text": "Mention me to your master.",
+   "exag": 0.5,
+   "cfg": 0.3
+  },
+  {
+   "id": "b5ef041d8c_3",
+   "voice": "n",
+   "text": "And still, in both books, he never stops trusting God.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "665aae5b8f_2",
+   "voice": "n",
+   "text": "In the Quran's story of Yusuf, he is simply called the king.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "7dad2818e0_0",
+   "voice": "n",
+   "text": "Cows mattered in Egypt.",
+   "exag": 0.6,
+   "cfg": 0.5
+  },
+  {
+   "id": "f56986ea2c_0",
+   "voice": "n",
+   "text": "Then seven hard years will come, and eat what you stored.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "1bd61633b5_0",
+   "voice": "n",
+   "text": "And this is the moment.",
+   "exag": 0.85,
+   "cfg": 0.35
+  },
+  {
+   "id": "9133c7856a_1",
+   "voice": "n",
+   "text": "And ask him about the women who cut their hands.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "253d87d2e0_1",
+   "voice": "n",
+   "text": "It was I who sought to seduce him.",
+   "exag": 0.58,
+   "cfg": 0.45
+  },
+  {
+   "id": "fa4fd81146_0",
+   "voice": "n",
+   "text": "Genesis goes further.",
+   "exag": 0.6,
+   "cfg": 0.5
+  },
+  {
+   "id": "06d5381e15_0",
+   "voice": "n",
+   "text": "And so the answer to our question.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "9df776513a_0",
+   "voice": "n",
+   "text": "It was a natural branch of the Nile, enlarged by the pharaohs.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "62c03b81eb_1",
+   "voice": "n",
+   "text": "It spreads beyond Egypt, all the way to the hills of Canaan.",
+   "exag": 0.4,
+   "cfg": 0.3
+  },
+  {
+   "id": "659d3b6c9d_0",
+   "voice": "n",
+   "text": "Remember the promise in the well?",
+   "exag": 0.58,
+   "cfg": 0.45
+  },
+  {
+   "id": "0181a71a98_0",
+   "voice": "n",
+   "text": "That is episode two.",
+   "exag": 0.6,
+   "cfg": 0.5
+  }
+ ]
+}
