@@ -1,0 +1,128 @@
+{
+ "name": "kudret-ses1",
+ "lang": "tr",
+ "voices": {
+  "yildirim": {
+   "ref": "piper:en_US-ryan-medium",
+   "pitch": 0,
+   "exag": 0.6,
+   "cfg": 0.4
+  },
+  "ayaz": {
+   "ref": "piper:en_GB-cori-medium",
+   "pitch": -1,
+   "exag": 0.35,
+   "cfg": 0.4
+  },
+  "cekirge": {
+   "ref": "piper:en_US-kusal-medium",
+   "pitch": 2,
+   "exag": 0.75,
+   "cfg": 0.4
+  },
+  "engerek": {
+   "ref": "piper:en_US-kristin-medium",
+   "pitch": -3,
+   "exag": 0.5,
+   "cfg": 0.4
+  },
+  "spiker": {
+   "ref": "piper:tr_TR-fahrettin-medium",
+   "pitch": -2,
+   "exag": 0.75,
+   "cfg": 0.4
+  }
+ },
+ "lines": [
+  {
+   "id": "yildirim_sec",
+   "voice": "yildirim",
+   "text": "Göz kırpma, kaçırırsın."
+  },
+  {
+   "id": "yildirim_ulti",
+   "voice": "yildirim",
+   "text": "Gök benim sesim! Yıldırım!"
+  },
+  {
+   "id": "yildirim_kazan",
+   "voice": "yildirim",
+   "text": "Fırtına geçti, yer yerinde duruyor."
+  },
+  {
+   "id": "ayaz_sec",
+   "voice": "ayaz",
+   "text": "Nefesin donacak."
+  },
+  {
+   "id": "ayaz_ulti",
+   "voice": "ayaz",
+   "text": "Kıyamet soğuğu!"
+  },
+  {
+   "id": "ayaz_kazan",
+   "voice": "ayaz",
+   "text": "Buz tuttu, bitti."
+  },
+  {
+   "id": "cekirge_sec",
+   "voice": "cekirge",
+   "text": "Hop! Yukarıdayım!"
+  },
+  {
+   "id": "cekirge_ulti",
+   "voice": "cekirge",
+   "text": "Yer sarsılsın, geliyorum!"
+  },
+  {
+   "id": "cekirge_kazan",
+   "voice": "cekirge",
+   "text": "Zıpla da gel, bekliyorum."
+  },
+  {
+   "id": "engerek_sec",
+   "voice": "engerek",
+   "text": "Bir ısırık yeter."
+  },
+  {
+   "id": "engerek_ulti",
+   "voice": "engerek",
+   "text": "Zehrim damarında geziyor!"
+  },
+  {
+   "id": "engerek_kazan",
+   "voice": "engerek",
+   "text": "Panzehiri yok, üzgünüm."
+  },
+  {
+   "id": "spiker_basla",
+   "voice": "spiker",
+   "text": "Hazır mısınız? Dövüş başlasın!"
+  },
+  {
+   "id": "spiker_nakavt",
+   "voice": "spiker",
+   "text": "Nakavt!"
+  },
+  {
+   "id": "spiker_sonraunt",
+   "voice": "spiker",
+   "text": "Son raunt!"
+  },
+  {
+   "id": "spiker_seri",
+   "voice": "spiker",
+   "text": "Müthiş bir seri!"
+  },
+  {
+   "id": "spiker_boss",
+   "voice": "spiker",
+   "text": "Boss geliyor, hazırlanın!"
+  },
+  {
+   "id": "spiker_kurtuldu",
+   "voice": "spiker",
+   "text": "Gezegen kurtuldu!"
+  }
+ ]
+}

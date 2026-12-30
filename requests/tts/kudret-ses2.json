@@ -1,0 +1,92 @@
+{
+ "name": "kudret-ses2",
+ "lang": "tr",
+ "voices": {
+  "kaya": {
+   "ref": "piper:en_GB-alba-medium",
+   "pitch": -4,
+   "exag": 0.4,
+   "cfg": 0.4
+  },
+  "golge": {
+   "ref": "piper:en_US-norman-medium",
+   "pitch": -2,
+   "exag": 0.35,
+   "cfg": 0.4
+  },
+  "ikiz": {
+   "ref": "piper:en_US-amy-medium",
+   "pitch": 1,
+   "exag": 0.65,
+   "cfg": 0.4
+  },
+  "cusse": {
+   "ref": "piper:en_GB-northern_english_male-medium",
+   "pitch": -6,
+   "exag": 0.7,
+   "cfg": 0.4
+  }
+ },
+ "lines": [
+  {
+   "id": "kaya_sec",
+   "voice": "kaya",
+   "text": "Dağlar acele etmez."
+  },
+  {
+   "id": "kaya_ulti",
+   "voice": "kaya",
+   "text": "Toprak ana, uyan!"
+  },
+  {
+   "id": "kaya_kazan",
+   "voice": "kaya",
+   "text": "Kayaya yumruk atarsan, elin kırılır."
+  },
+  {
+   "id": "golge_sec",
+   "voice": "golge",
+   "text": "Beni görmedin. Görmeyeceksin."
+  },
+  {
+   "id": "golge_ulti",
+   "voice": "golge",
+   "text": "Işıklar... sönsün."
+  },
+  {
+   "id": "golge_kazan",
+   "voice": "golge",
+   "text": "Arkana bakmayı unuttun."
+  },
+  {
+   "id": "ikiz_sec",
+   "voice": "ikiz",
+   "text": "Hangimiz gerçek, bil bakalım?"
+  },
+  {
+   "id": "ikiz_ulti",
+   "voice": "ikiz",
+   "text": "Hepimiz birden!"
+  },
+  {
+   "id": "ikiz_kazan",
+   "voice": "ikiz",
+   "text": "Bir tek beni yenemedin, beş kişiydik."
+  },
+  {
+   "id": "cusse_sec",
+   "voice": "cusse",
+   "text": "Ben mi? Ben daha büyümedim."
+  },
+  {
+   "id": "cusse_ulti",
+   "voice": "cusse",
+   "text": "Şimdi büyüdüm!"
+  },
+  {
+   "id": "cusse_kazan",
+   "voice": "cusse",
+   "text": "Karınca gibi kaldın orada."
+  }
+ ]
+}

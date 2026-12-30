@@ -1,0 +1,92 @@
+{
+ "name": "kudret-ses4",
+ "lang": "tr",
+ "voices": {
+  "koz": {
+   "ref": "piper:en_US-hfc_female-medium",
+   "pitch": -1,
+   "exag": 0.75,
+   "cfg": 0.4
+  },
+  "saatci": {
+   "ref": "piper:en_GB-alan-medium",
+   "pitch": -2,
+   "exag": 0.4,
+   "cfg": 0.4
+  },
+  "yanki": {
+   "ref": "piper:en_US-lessac-medium",
+   "pitch": -1,
+   "exag": 0.6,
+   "cfg": 0.4
+  },
+  "ors": {
+   "ref": "piper:en_US-hfc_male-medium",
+   "pitch": -3,
+   "exag": 0.6,
+   "cfg": 0.4
+  }
+ },
+ "lines": [
+  {
+   "id": "koz_sec",
+   "voice": "koz",
+   "text": "Yaklaş da ısın biraz."
+  },
+  {
+   "id": "koz_ulti",
+   "voice": "koz",
+   "text": "Hepiniz kül olacaksınız!"
+  },
+  {
+   "id": "koz_kazan",
+   "voice": "koz",
+   "text": "Küllerimden kalkarım ben, sen kalkamazsın."
+  },
+  {
+   "id": "saatci_sec",
+   "voice": "saatci",
+   "text": "Bu anı daha önce yaşadım."
+  },
+  {
+   "id": "saatci_ulti",
+   "voice": "saatci",
+   "text": "Zaman, dur!"
+  },
+  {
+   "id": "saatci_kazan",
+   "voice": "saatci",
+   "text": "Kaç kere denesen de, sonuç aynı."
+  },
+  {
+   "id": "yanki_sec",
+   "voice": "yanki",
+   "text": "Sesimi duyacaksın."
+  },
+  {
+   "id": "yanki_ulti",
+   "voice": "yanki",
+   "text": "Son nota, en ağır nota!"
+  },
+  {
+   "id": "yanki_kazan",
+   "voice": "yanki",
+   "text": "Sessizlik. Ne güzel."
+  },
+  {
+   "id": "ors_sec",
+   "voice": "ors",
+   "text": "Çekicim soğumadan başlayalım."
+  },
+  {
+   "id": "ors_ulti",
+   "voice": "ors",
+   "text": "Ocak yansın, demir dövülsün!"
+  },
+  {
+   "id": "ors_kazan",
+   "voice": "ors",
+   "text": "Sağlam yaptım, bozulmaz."
+  }
+ ]
+}

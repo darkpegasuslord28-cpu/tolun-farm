@@ -1,0 +1,55 @@
+{
+ "name": "kudret-muzik1",
+ "tracks": [
+  {
+   "id": "menu",
+   "title": "menu",
+   "caption": "heroic cinematic space theme, warm analog synth pads, noble french horns, anatolian ney flute touch, slow build, hopeful, instrumental, no vocals, loopable",
+   "duration": 80,
+   "bpm": 90,
+   "keyscale": "D minor",
+   "seed": 2100,
+   "steps": 8
+  },
+  {
+   "id": "kapisma",
+   "title": "kapisma",
+   "caption": "intense superhero battle music, driving hybrid orchestral percussion, low brass ostinato, davul and bass synth, dark and powerful, not harsh, instrumental, no vocals, loopable",
+   "duration": 80,
+   "bpm": 130,
+   "keyscale": "C minor",
+   "seed": 2101,
+   "steps": 8
+  },
+  {
+   "id": "gezegen",
+   "title": "gezegen",
+   "caption": "mysterious alien planet exploration ambient, soft pulsing synth, distant bells, wide evolving pads, wonder and slight danger, instrumental, no vocals, loopable",
+   "duration": 80,
+   "bpm": 84,
+   "keyscale": "E minor",
+   "seed": 2102,
+   "steps": 8
+  },
+  {
+   "id": "boss",
+   "title": "boss",
+   "caption": "epic boss fight, huge taiko drums, deep choir pads without words, brass stabs, urgent strings, dark, instrumental, no vocals, loopable",
+   "duration": 80,
+   "bpm": 140,
+   "keyscale": "F minor",
+   "seed": 2103,
+   "steps": 8
+  },
+  {
+   "id": "kumarhane",
+   "title": "kumarhane",
+   "caption": "cozy alien lounge jazz, muted trumpet, brushed drums, upright bass, playful clarinet, retro space cantina, instrumental, no vocals, loopable",
+   "duration": 80,
+   "bpm": 104,
+   "keyscale": "G minor",
+   "seed": 2104,
+   "steps": 8
+  }
+ ]
+}

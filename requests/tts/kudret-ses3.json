@@ -1,0 +1,92 @@
+{
+ "name": "kudret-ses3",
+ "lang": "tr",
+ "voices": {
+  "poyraz": {
+   "ref": "piper:en_US-joe-medium",
+   "pitch": 2,
+   "exag": 0.6,
+   "cfg": 0.4
+  },
+  "miknatis": {
+   "ref": "piper:en_US-john-medium",
+   "pitch": -1,
+   "exag": 0.55,
+   "cfg": 0.4
+  },
+  "sarmasik": {
+   "ref": "piper:en_GB-jenny_dioco-medium",
+   "pitch": -1,
+   "exag": 0.45,
+   "cfg": 0.4
+  },
+  "kuyu": {
+   "ref": "piper:tr_TR-fahrettin-medium",
+   "pitch": -5,
+   "exag": 0.35,
+   "cfg": 0.4
+  }
+ },
+ "lines": [
+  {
+   "id": "poyraz_sec",
+   "voice": "poyraz",
+   "text": "Ayağım yere değmez benim."
+  },
+  {
+   "id": "poyraz_ulti",
+   "voice": "poyraz",
+   "text": "Kasırga geliyor, tutunun!"
+  },
+  {
+   "id": "poyraz_kazan",
+   "voice": "poyraz",
+   "text": "Rüzgâra karşı durulmaz dostum."
+  },
+  {
+   "id": "miknatis_sec",
+   "voice": "miknatis",
+   "text": "Üstünde metal var mı? Çok yazık."
+  },
+  {
+   "id": "miknatis_ulti",
+   "voice": "miknatis",
+   "text": "Demir, emrimdedir!"
+  },
+  {
+   "id": "miknatis_kazan",
+   "voice": "miknatis",
+   "text": "Hurdaya çıktın."
+  },
+  {
+   "id": "sarmasik_sec",
+   "voice": "sarmasik",
+   "text": "Orman seni izliyor."
+  },
+  {
+   "id": "sarmasik_ulti",
+   "voice": "sarmasik",
+   "text": "Kökler, sarın onu!"
+  },
+  {
+   "id": "sarmasik_kazan",
+   "voice": "sarmasik",
+   "text": "Toprak seni de alır."
+  },
+  {
+   "id": "kuyu_sec",
+   "voice": "kuyu",
+   "text": "Her şey bana düşer."
+  },
+  {
+   "id": "kuyu_ulti",
+   "voice": "kuyu",
+   "text": "Karanlık, yut onu!"
+  },
+  {
+   "id": "kuyu_kazan",
+   "voice": "kuyu",
+   "text": "Dipsiz kuyudan çıkılmaz."
+  }
+ ]
+}
