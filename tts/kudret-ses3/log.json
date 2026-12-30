@@ -1,0 +1,86 @@
+[
+ {
+  "id": "poyraz_sec",
+  "voice": "poyraz",
+  "ok": true,
+  "sec": 33.7,
+  "dur": 5.16
+ },
+ {
+  "id": "poyraz_ulti",
+  "voice": "poyraz",
+  "ok": true,
+  "sec": 17.7,
+  "dur": 2.96
+ },
+ {
+  "id": "poyraz_kazan",
+  "voice": "poyraz",
+  "ok": true,
+  "sec": 18.8,
+  "dur": 3.28
+ },
+ {
+  "id": "miknatis_sec",
+  "voice": "miknatis",
+  "ok": true,
+  "sec": 17.4,
+  "dur": 2.92
+ },
+ {
+  "id": "miknatis_ulti",
+  "voice": "miknatis",
+  "ok": true,
+  "sec": 15.7,
+  "dur": 2.48
+ },
+ {
+  "id": "miknatis_kazan",
+  "voice": "miknatis",
+  "ok": true,
+  "sec": 12.7,
+  "dur": 1.52
+ },
+ {
+  "id": "sarmasik_sec",
+  "voice": "sarmasik",
+  "ok": true,
+  "sec": 21.9,
+  "dur": 4.12
+ },
+ {
+  "id": "sarmasik_ulti",
+  "voice": "sarmasik",
+  "ok": true,
+  "sec": 17.5,
+  "dur": 2.84
+ },
+ {
+  "id": "sarmasik_kazan",
+  "voice": "sarmasik",
+  "ok": true,
+  "sec": 17.0,
+  "dur": 2.76
+ },
+ {
+  "id": "kuyu_sec",
+  "voice": "kuyu",
+  "ok": true,
+  "sec": 19.0,
+  "dur": 3.6
+ },
+ {
+  "id": "kuyu_ulti",
+  "voice": "kuyu",
+  "ok": true,
+  "sec": 13.2,
+  "dur": 1.64
+ },
+ {
+  "id": "kuyu_kazan",
+  "voice": "kuyu",
+  "ok": true,
+  "sec": 14.4,
+  "dur": 2.08
+ }
+]
