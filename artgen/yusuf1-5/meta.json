@@ -1,0 +1,67 @@
+{
+ "name": "yusuf1-5",
+ "model": "SG161222/RealVisXL_V4.0",
+ "license": "CreativeML OpenRAIL-M (model); outputs ours",
+ "shots": [
+  {
+   "id": "banquet_shock",
+   "prompt": "ancient Egyptian noblewomen fully clothed in long linen dresses at a banquet, stunned, dropping fruit and knives, all looking toward a bright doorway, lamp light, photorealistic, cinematic, dramatic lighting, highly detailed, 35mm film, epic historical film still, ancient Near East, Bronze Age",
+   "seed": 9352,
+   "sec": 253.2
+  },
+  {
+   "id": "canaan_hills",
+   "prompt": "rolling green and golden hills of ancient Canaan with olive trees, shepherd tents and flocks of sheep, golden hour, wide landscape, tiny distant figures, photorealistic, cinematic, dramatic lighting, highly detailed, 35mm film, epic historical film still, ancient Near East, Bronze Age",
+   "seed": 9149,
+   "sec": 241.4
+  },
+  {
+   "id": "prison_cell",
+   "prompt": "a dark ancient stone prison cell with straw on the floor and a single beam of light from a small high window, empty, no people, photorealistic, cinematic, dramatic lighting, highly detailed, 35mm film, epic historical film still, ancient Near East, Bronze Age",
+   "seed": 9359,
+   "sec": 244.9
+  },
+  {
+   "id": "brother_reuben",
+   "prompt": "a bearded shepherd in an ancient robe standing alone at night near a stone well, looking back with worry, campfire light, Bronze Age, photorealistic, cinematic, dramatic lighting, highly detailed, 35mm film, epic historical film still, ancient Near East, Bronze Age",
+   "seed": 9198,
+   "sec": 243.1
+  },
+  {
+   "id": "messenger",
+   "prompt": "an ancient Egyptian royal messenger in white linen standing at the open door of a stone prison, bright light behind him, speaking, photorealistic, cinematic, dramatic lighting, highly detailed, 35mm film, epic historical film still, ancient Near East, Bronze Age",
+   "seed": 9450,
+   "sec": 244.7
+  },
+  {
+   "id": "banquet",
+   "prompt": "an ancient Egyptian banquet hall with low tables of fruit and citrus, small bronze knives, noblewomen fully clothed in long linen dresses seated on cushions, oil lamps, warm, photorealistic, cinematic, dramatic lighting, highly detailed, 35mm film, epic historical film still, ancient Near East, Bronze Age",
+   "seed": 9331,
+   "sec": 242.2
+  },
+  {
+   "id": "brothers_return",
+   "prompt": "a group of bearded shepherds in ancient robes walking toward tents at night carrying a small bundle, torchlight, sorrowful, seen from a distance, photorealistic, cinematic, dramatic lighting, highly detailed, 35mm film, epic historical film still, ancient Near East, Bronze Age",
+   "seed": 9212,
+   "sec": 243.8
+  },
+  {
+   "id": "women_court",
+   "prompt": "a group of ancient Egyptian noblewomen fully clothed in long linen dresses standing before a king on a throne in a grand palace hall, torchlight, solemn, photorealistic, cinematic, dramatic lighting, highly detailed, 35mm film, epic historical film still, ancient Near East, Bronze Age",
+   "seed": 9464,
+   "sec": 242.1
+  },
+  {
+   "id": "aziz_house",
+   "prompt": "the courtyard of a wealthy ancient Egyptian villa with painted columns, a lotus pool, palm trees and servants in white linen, bright sunlight, photorealistic, cinematic, dramatic lighting, highly detailed, 35mm film, epic historical film still, ancient Near East, Bronze Age",
+   "seed": 9261,
+   "sec": 244.1
+  },
+  {
+   "id": "brothers_journey",
+   "prompt": "ten bearded men with donkeys walking across a desert toward distant Egypt, seen from behind, long shadows, sunset, photorealistic, cinematic, dramatic lighting, highly detailed, 35mm film, epic historical film still, ancient Near East, Bronze Age",
+   "seed": 9513,
+   "sec": 245.5
+  }
+ ]
+}
