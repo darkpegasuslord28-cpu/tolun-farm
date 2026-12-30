@@ -1,0 +1,42 @@
+{
+ "name": "yusuf1-f1",
+ "model": "SG161222/RealVisXL_V4.0",
+ "style": "",
+ "negative": "text, letters, watermark, logo, cartoon, anime, illustration, painting, nude, naked, nsfw, breasts, nipples, genitals, cleavage, bare chest, shirtless, topless, revealing clothing, modern clothing, sunglasses, deformed, blurry, lowres, extra limbs, extra fingers, monkey face, ape face, skulls, face, visible face, eyes, portrait, looking at camera, close-up face",
+ "width": 1024,
+ "height": 576,
+ "steps": 6,
+ "cfg": 1.5,
+ "shots": [
+  {
+   "id": "father_tent",
+   "prompt": "an old man in ancient wool robes sitting alone at the entrance of a tent at night beside an oil lamp, seen from behind, face not visible, grief, stars above, photorealistic, cinematic, dramatic lighting, highly detailed, 35mm film, epic historical film still, ancient Near East, Bronze Age",
+   "seed": 9226
+  },
+  {
+   "id": "vizier_back",
+   "prompt": "a man in fine white linen and a broad gold collar standing on a palace balcony looking out over the Nile at sunset, seen from behind, face not visible, silhouette, photorealistic, cinematic, dramatic lighting, highly detailed, 35mm film, epic historical film still, ancient Near East, Bronze Age",
+   "seed": 9520
+  },
+  {
+   "id": "boy_stars",
+   "prompt": "a young boy in a simple ancient wool robe sitting on a hill at night looking up at a sky full of stars, seen from behind, face not visible, small silhouette, tents below, photorealistic, cinematic, dramatic lighting, highly detailed, 35mm film, epic historical film still, ancient Near East, Bronze Age",
+   "seed": 9156
+  },
+  {
+   "id": "brothers_leave",
+   "prompt": "a group of shepherds with staffs walking away across sunny hills with a flock of sheep, seen from behind, face not visible, one small boy walking among them, morning light, photorealistic, cinematic, dramatic lighting, highly detailed, 35mm film, epic historical film still, ancient Near East, Bronze Age",
+   "seed": 9205
+  },
+  {
+   "id": "hand_door",
+   "prompt": "close-up of a man's hand resting still on the edge of a half open heavy wooden prison door, bright light outside, the hand not pushing it, dramatic, photorealistic, cinematic, dramatic lighting, highly detailed, 35mm film, epic historical film still, ancient Near East, Bronze Age",
+   "seed": 9457
+  },
+  {
+   "id": "light_door",
+   "prompt": "a tall doorway filled with blinding golden light in an ancient Egyptian banquet hall, a man's dark silhouette standing in the glare, face not visible, women seated in the foreground seen from behind, photorealistic, cinematic, dramatic lighting, highly detailed, 35mm film, epic historical film still, ancient Near East, Bronze Age",
+   "seed": 9338
+  }
+ ]
+}
