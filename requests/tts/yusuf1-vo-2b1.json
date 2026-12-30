@@ -1,0 +1,137 @@
+{
+ "name": "yusuf1-vo",
+ "lang": "en",
+ "voices": {
+  "n": {
+   "ref": "url:https://raw.githubusercontent.com/darkpegasuslord28-cpu/tolun-farm/main/refs/docnar_en.wav"
+  }
+ },
+ "lines": [
+  {
+   "id": "8502f72455_3",
+   "voice": "n",
+   "text": "Joseph.",
+   "exag": 0.6,
+   "cfg": 0.5
+  },
+  {
+   "id": "798e4d4b5a_0",
+   "voice": "n",
+   "text": "He tells his father.",
+   "exag": 0.5,
+   "cfg": 0.3
+  },
+  {
+   "id": "490f3da99d_0",
+   "voice": "n",
+   "text": "Yusuf, and his brother, are more beloved to our father than we are.",
+   "exag": 0.7,
+   "cfg": 0.35
+  },
+  {
+   "id": "84c9864ccc_0",
+   "voice": "n",
+   "text": "Then, far from home, they lower him into the dark.",
+   "exag": 0.5,
+   "cfg": 0.3
+  },
+  {
+   "id": "cdf52d8342_0",
+   "voice": "n",
+   "text": "And they bring his shirt, with false blood on it.",
+   "exag": 0.4,
+   "cfg": 0.3
+  },
+  {
+   "id": "d9d0d2135d_1",
+   "voice": "n",
+   "text": "Good news!",
+   "exag": 0.95,
+   "cfg": 0.3
+  },
+  {
+   "id": "a8a23eddc3_1",
+   "voice": "n",
+   "text": "With their donkeys, their bright woven clothes, and their goods.",
+   "exag": 0.58,
+   "cfg": 0.45
+  },
+  {
+   "id": "6d0ba3ca63_0",
+   "voice": "n",
+   "text": "And that beauty becomes a danger.",
+   "exag": 0.5,
+   "cfg": 0.3
+  },
+  {
+   "id": "e3b61c7cda_0",
+   "voice": "n",
+   "text": "She accuses Yusuf at once.",
+   "exag": 0.85,
+   "cfg": 0.35
+  },
+  {
+   "id": "2723ea2779_0",
+   "voice": "n",
+   "text": "But in a palace, nothing stays secret.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "bf50a98a90_0",
+   "voice": "n",
+   "text": "His answer is one of the most quoted lines of the chapter.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "056922de09_0",
+   "voice": "n",
+   "text": "Before he answers, Yusuf talks to them about the one God of his fathers.",
+   "exag": 0.5,
+   "cfg": 0.3
+  },
+  {
+   "id": "0a0fe46764_0",
+   "voice": "n",
+   "text": "Then the most powerful man in Egypt has a dream.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "7dad2818e0_1",
+   "voice": "n",
+   "text": "Tomb paintings show officials counting herds, the wealth of the land, walking past in rows.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "26a214feed_0",
+   "voice": "n",
+   "text": "Years in a cell.",
+   "exag": 0.5,
+   "cfg": 0.3
+  },
+  {
+   "id": "253d87d2e0_2",
+   "voice": "n",
+   "text": "And he is of the truthful.",
+   "exag": 0.58,
+   "cfg": 0.45
+  },
+  {
+   "id": "06d5381e15_1",
+   "voice": "n",
+   "text": "The boy from the well now holds the bread of Egypt.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "293dd9dde6_0",
+   "voice": "n",
+   "text": "Where an old man still waits for a son he was told a wolf had eaten.",
+   "exag": 0.4,
+   "cfg": 0.3
+  }
+ ]
+}

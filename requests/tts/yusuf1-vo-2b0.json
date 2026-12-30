@@ -1,0 +1,144 @@
+{
+ "name": "yusuf1-vo",
+ "lang": "en",
+ "voices": {
+  "n": {
+   "ref": "url:https://raw.githubusercontent.com/darkpegasuslord28-cpu/tolun-farm/main/refs/docnar_en.wav"
+  }
+ },
+ "lines": [
+  {
+   "id": "1087487c1c_0",
+   "voice": "n",
+   "text": "And at the end of this story, a prison door swings open.",
+   "exag": 0.7,
+   "cfg": 0.35
+  },
+  {
+   "id": "a76c6d9f84_1",
+   "voice": "n",
+   "text": "A family of shepherds.",
+   "exag": 0.6,
+   "cfg": 0.5
+  },
+  {
+   "id": "43188362a7_0",
+   "voice": "n",
+   "text": "And Joseph does tell his brothers.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "f8ad9571cf_2",
+   "voice": "n",
+   "text": "Some travellers will pick him up.",
+   "exag": 0.5,
+   "cfg": 0.3
+  },
+  {
+   "id": "b9a65976ad_2",
+   "voice": "n",
+   "text": "While they do not realise who he is.",
+   "exag": 0.58,
+   "cfg": 0.45
+  },
+  {
+   "id": "97473caabe_2",
+   "voice": "n",
+   "text": "Sabrun jameel.",
+   "exag": 0.55,
+   "cfg": 0.3
+  },
+  {
+   "id": "ffa594e35a_1",
+   "voice": "n",
+   "text": "Twenty shekels of silver.",
+   "exag": 0.6,
+   "cfg": 0.5
+  },
+  {
+   "id": "b1bf98861d_0",
+   "voice": "n",
+   "text": "He tells his wife, make his stay comfortable.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "a654fa716e_0",
+   "voice": "n",
+   "text": "He refuses.",
+   "exag": 0.85,
+   "cfg": 0.35
+  },
+  {
+   "id": "298d3e15da_0",
+   "voice": "n",
+   "text": "It is torn from the back.",
+   "exag": 0.8,
+   "cfg": 0.3
+  },
+  {
+   "id": "c357e309f7_0",
+   "voice": "n",
+   "text": "When they see him, they are so overwhelmed that they cut their own hands.",
+   "exag": 0.58,
+   "cfg": 0.45
+  },
+  {
+   "id": "8ada0b6de9_1",
+   "voice": "n",
+   "text": "The first saw himself pressing grapes into wine.",
+   "exag": 0.5,
+   "cfg": 0.3
+  },
+  {
+   "id": "19471fb247_0",
+   "voice": "n",
+   "text": "And the man forgets.",
+   "exag": 0.95,
+   "cfg": 0.3
+  },
+  {
+   "id": "dca4c9071f_0",
+   "voice": "n",
+   "text": "His advisers have no answer.",
+   "exag": 0.6,
+   "cfg": 0.5
+  },
+  {
+   "id": "f56986ea2c_1",
+   "voice": "n",
+   "text": "And then, a year of rain, when people will press juice and oil again.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "4e8f08bd50_0",
+   "voice": "n",
+   "text": "He will not leave as a pardoned prisoner.",
+   "exag": 0.5,
+   "cfg": 0.3
+  },
+  {
+   "id": "fa4fd81146_1",
+   "voice": "n",
+   "text": "Pharaoh sets Joseph over all Egypt, puts his own signet ring on his hand, and gives him an Egyptian name.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "9df776513a_1",
+   "voice": "n",
+   "text": "The name came much later.",
+   "exag": 0.6,
+   "cfg": 0.5
+  },
+  {
+   "id": "659d3b6c9d_1",
+   "voice": "n",
+   "text": "One day, you will remind them of this.",
+   "exag": 0.58,
+   "cfg": 0.45
+  }
+ ]
+}
