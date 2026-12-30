@@ -1,0 +1,22 @@
+{
+ "name": "yusuf1-r3",
+ "model": "SG161222/RealVisXL_V4.0",
+ "style": "",
+ "negative": "text, letters, watermark, logo, cartoon, anime, illustration, painting, nude, naked, nsfw, breasts, nipples, genitals, cleavage, bare chest, shirtless, topless, revealing clothing, modern clothing, sunglasses, deformed, blurry, lowres, extra limbs, extra fingers, monkey face, ape face, skulls, lampshade, electric lamp, hanger, modern coins, shirtless, bare chest",
+ "width": 1024,
+ "height": 576,
+ "steps": 6,
+ "cfg": 1.5,
+ "shots": [
+  {
+   "id": "king_sleep",
+   "prompt": "an ancient Egyptian king asleep in a grand bed in a palace bedchamber at night, covered by a white linen sheet up to his chin, troubled expression, moonlight through painted columns, photorealistic, cinematic, 35mm film, epic historical film still",
+   "seed": 9911
+  },
+  {
+   "id": "king_sleep2",
+   "prompt": "an ancient Egyptian royal bedchamber at night, a gilded bed with white linen sheets, a gold crown resting on a table beside it, moonlight through painted columns, mysterious, no people, photorealistic, cinematic, 35mm film",
+   "seed": 9912
+  }
+ ]
+}
