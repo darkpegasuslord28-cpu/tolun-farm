@@ -135,7 +135,7 @@ const _d=yeniDugme;yeniDugme=function(e,h){_d(e,h);h('[data-bt]',()=>{GZ.gzs=G.o
 {const _o=olayAl;olayAl=function(m){if(!G)return;const b=m.i==ben;switch(m.n){
   case'sohsoz':ses('buyukcan',{v:.35});vurus(.2);if(b){orta({lad:'Laf sok!',avk:G.o?.h==ben?'Kendini savun!':'Suçla!',sic:'Sorgudasın',tkl:'Taklit et'}[m.k]||'Sıra sende',1.8);try{navigator.vibrate?.([60,40,60])}catch{}}return;
   case'sohoy':ses('can',{v:.6});return;
-  case'sohson':ses(m.v?'gong':'alkis',{v:.6,uz:2});orta(tmz(m.s),2.6);if(m.v&&b)SARS=.4;return;
+  case'sohson':ses(m.v?'gong':'alkis',{v:.6,uz:2});orta(tmzU2(m.s),2.6);if(m.v&&b)SARS=.4;return;
   case'dyon':yonDom(m);return;case'sts_':satas(m);return}_o(m)}}
 // ================= YÖNETİCİYE DOMATES
 EL.dyon=['🎯','Yönetici’ye domates'];
