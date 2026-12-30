@@ -1,0 +1,43 @@
+{
+ "name": "lastone-ep9",
+ "model": "Lykon/dreamshaper-8",
+ "license": "CreativeML OpenRAIL-M (model); outputs ours",
+ "shots": [
+  {
+   "id": "river1",
+   "prompt": "wide calm bengal river delta at golden morning, distant palm trees and rice fields on low banks, big luminous hazy sky, 19th century, empty landscape",
+   "seed": 9101,
+   "sec": 141.2
+  },
+  {
+   "id": "river2",
+   "prompt": "wide calm bengal river delta at golden morning, distant palm trees and rice fields on low banks, big luminous hazy sky, 19th century, empty landscape",
+   "seed": 9138,
+   "sec": 142.9
+  },
+  {
+   "id": "lane1",
+   "prompt": "empty indian village lane at blue dusk, old ochre plaster house walls, closed wooden doors, warm glow from one window, neem tree, calm",
+   "seed": 9201,
+   "sec": 139.5
+  },
+  {
+   "id": "lane2",
+   "prompt": "empty indian village lane at blue dusk, old ochre plaster house walls, closed wooden doors, warm glow from one window, neem tree, calm",
+   "seed": 9238,
+   "sec": 140.5
+  },
+  {
+   "id": "office1",
+   "prompt": "empty old colonial post office hall interior at night, tall arched windows, teal green walls, wooden pigeonhole shelves, warm hanging lamp light",
+   "seed": 9301,
+   "sec": 141.9
+  },
+  {
+   "id": "office2",
+   "prompt": "empty old colonial post office hall interior at night, tall arched windows, teal green walls, wooden pigeonhole shelves, warm hanging lamp light",
+   "seed": 9338,
+   "sec": 139.6
+  }
+ ]
+}
