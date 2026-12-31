@@ -1,0 +1,114 @@
+[
+ {
+  "id": "sabah",
+  "voice": "ana",
+  "ok": true,
+  "sec": 51.8,
+  "dur": 4.76
+ },
+ {
+  "id": "aksam",
+  "voice": "ana",
+  "ok": true,
+  "sec": 41.9,
+  "dur": 4.72
+ },
+ {
+  "id": "buyukler",
+  "voice": "ana",
+  "ok": true,
+  "sec": 46.1,
+  "dur": 5.28
+ },
+ {
+  "id": "calbaba",
+  "voice": "ana",
+  "ok": true,
+  "sec": 50.0,
+  "dur": 5.88
+ },
+ {
+  "id": "ictin",
+  "voice": "ana",
+  "ok": true,
+  "sec": 35.9,
+  "dur": 4.0
+ },
+ {
+  "id": "bekle",
+  "voice": "ana",
+  "ok": true,
+  "sec": 43.7,
+  "dur": 5.04
+ },
+ {
+  "id": "safak",
+  "voice": "ana",
+  "ok": true,
+  "sec": 36.5,
+  "dur": 4.0
+ },
+ {
+  "id": "bitti",
+  "voice": "ana",
+  "ok": true,
+  "sec": 38.4,
+  "dur": 4.28
+ },
+ {
+  "id": "sukara",
+  "voice": "ana",
+  "ok": true,
+  "sec": 28.9,
+  "dur": 2.96
+ },
+ {
+  "id": "davul",
+  "voice": "ana",
+  "ok": true,
+  "sec": 28.3,
+  "dur": 2.88
+ },
+ {
+  "id": "isiklar",
+  "voice": "ana",
+  "ok": true,
+  "sec": 39.8,
+  "dur": 4.48
+ },
+ {
+  "id": "kursun",
+  "voice": "ana",
+  "ok": true,
+  "sec": 27.2,
+  "dur": 2.72
+ },
+ {
+  "id": "atli1",
+  "voice": "ana",
+  "ok": true,
+  "sec": 31.6,
+  "dur": 3.36
+ },
+ {
+  "id": "atli2",
+  "voice": "dede",
+  "ok": true,
+  "sec": 43.8,
+  "dur": 3.6
+ },
+ {
+  "id": "kilit",
+  "voice": "ana",
+  "ok": true,
+  "sec": 42.9,
+  "dur": 3.76
+ },
+ {
+  "id": "susuz",
+  "voice": "ana",
+  "ok": true,
+  "sec": 44.6,
+  "dur": 4.08
+ }
+]
