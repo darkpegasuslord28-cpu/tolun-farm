@@ -1,0 +1,249 @@
+{
+ "name": "merer-vo",
+ "lang": "en",
+ "voices": {
+  "n": {
+   "ref": "url:https://raw.githubusercontent.com/darkpegasuslord28-cpu/tolun-farm/main/refs/docnar_en.wav"
+  }
+ },
+ "lines": [
+  {
+   "id": "52fcb2d0f1_0",
+   "voice": "n",
+   "text": "Akhet Khufu.",
+   "exag": 0.73,
+   "cfg": 0.45
+  },
+  {
+   "id": "0ae48a0fae_0",
+   "voice": "n",
+   "text": "They were found two hundred kilometres away, on the shore of the Red Sea.",
+   "exag": 0.7,
+   "cfg": 0.35
+  },
+  {
+   "id": "72afbd3fa0_1",
+   "voice": "n",
+   "text": "Told in his own words.",
+   "exag": 0.6,
+   "cfg": 0.5
+  },
+  {
+   "id": "5873a6f14d_1",
+   "voice": "n",
+   "text": "Twenty five to thirty of them.",
+   "exag": 0.5,
+   "cfg": 0.3
+  },
+  {
+   "id": "ae66ddaa32_0",
+   "voice": "n",
+   "text": "Many anchors carry hieroglyphs.",
+   "exag": 0.73,
+   "cfg": 0.45
+  },
+  {
+   "id": "d8ef14da62_1",
+   "voice": "n",
+   "text": "Their chisels and their saws were made of it.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "344d4c5b7f_0",
+   "voice": "n",
+   "text": "Merer.",
+   "exag": 0.95,
+   "cfg": 0.3
+  },
+  {
+   "id": "e1376b99b0_1",
+   "voice": "n",
+   "text": "Not a priest.",
+   "exag": 0.6,
+   "cfg": 0.5
+  },
+  {
+   "id": "1e4625a0ac_0",
+   "voice": "n",
+   "text": "And they had a boat.",
+   "exag": 0.73,
+   "cfg": 0.45
+  },
+  {
+   "id": "0cd2404d87_1",
+   "voice": "n",
+   "text": "You row.",
+   "exag": 0.6,
+   "cfg": 0.5
+  },
+  {
+   "id": "bf77907e19_0",
+   "voice": "n",
+   "text": "One researcher reading the diary concluded that Merer must have had a reputation for good timekeeping.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "46e7d81df3_0",
+   "voice": "n",
+   "text": "Tura.",
+   "exag": 0.6,
+   "cfg": 0.5
+  },
+  {
+   "id": "d39e7c36be_2",
+   "voice": "n",
+   "text": "The smooth white casing on the outside.",
+   "exag": 0.58,
+   "cfg": 0.45
+  },
+  {
+   "id": "6c08bdd089_2",
+   "voice": "n",
+   "text": "The pyramid stands eight metres shorter.",
+   "exag": 0.4,
+   "cfg": 0.3
+  },
+  {
+   "id": "f6d7b0acc3_2",
+   "voice": "n",
+   "text": "Spends the night at Tura South.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "3a2034e9f7_0",
+   "voice": "n",
+   "text": "His team works on the dykes.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "b32e75b410_0",
+   "voice": "n",
+   "text": "Day twenty six.",
+   "exag": 0.6,
+   "cfg": 0.5
+  },
+  {
+   "id": "2ecd314de7_2",
+   "voice": "n",
+   "text": "Spends the night at Akhet Khufu.",
+   "exag": 0.58,
+   "cfg": 0.45
+  },
+  {
+   "id": "9bdd4b626f_0",
+   "voice": "n",
+   "text": "Four days.",
+   "exag": 0.95,
+   "cfg": 0.3
+  },
+  {
+   "id": "b312b7ccbf_1",
+   "voice": "n",
+   "text": "From one team, with one boat.",
+   "exag": 0.58,
+   "cfg": 0.45
+  },
+  {
+   "id": "09c92fe56e_0",
+   "voice": "n",
+   "text": "In the papyrus he is called a nobleman, and overseer of Ro She Khufu.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "2c6e9f94fc_0",
+   "voice": "n",
+   "text": "His tomb also calls him vizier.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "382f310dd5_3",
+   "voice": "n",
+   "text": "An inspector.",
+   "exag": 0.6,
+   "cfg": 0.5
+  },
+  {
+   "id": "f601c99c02_1",
+   "voice": "n",
+   "text": "Day one.",
+   "exag": 0.6,
+   "cfg": 0.5
+  },
+  {
+   "id": "050a955a4f_1",
+   "voice": "n",
+   "text": "And several kinds of drink.",
+   "exag": 0.6,
+   "cfg": 0.5
+  },
+  {
+   "id": "d3737b2b88_0",
+   "voice": "n",
+   "text": "One of the Egyptologists who studied the papyri called them the Excel spreadsheets of the ancient world.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "03501e5da9_0",
+   "voice": "n",
+   "text": "And yet, something is missing.",
+   "exag": 0.6,
+   "cfg": 0.5
+  },
+  {
+   "id": "90d727f0c4_2",
+   "voice": "n",
+   "text": "We do not know.",
+   "exag": 0.6,
+   "cfg": 0.5
+  },
+  {
+   "id": "588bee4aa3_0",
+   "voice": "n",
+   "text": "Why?",
+   "exag": 0.95,
+   "cfg": 0.3
+  },
+  {
+   "id": "94aeff9bda_1",
+   "voice": "n",
+   "text": "The king died.",
+   "exag": 0.55,
+   "cfg": 0.3
+  },
+  {
+   "id": "6656d3b4b9_2",
+   "voice": "n",
+   "text": "The paperwork of a reign that had just ended.",
+   "exag": 0.4,
+   "cfg": 0.3
+  },
+  {
+   "id": "047a1fea32_1",
+   "voice": "n",
+   "text": "He slept in its shadow.",
+   "exag": 0.73,
+   "cfg": 0.45
+  },
+  {
+   "id": "7f7e736b76_0",
+   "voice": "n",
+   "text": "To Merer, it was just work.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "f870190af5_1",
+   "voice": "n",
+   "text": "Not far from the river he sailed.",
+   "exag": 0.45,
+   "cfg": 0.5
+  }
+ ]
+}
