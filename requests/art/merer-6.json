@@ -1,0 +1,47 @@
+{
+ "name": "merer-6",
+ "model": "SG161222/RealVisXL_V4.0",
+ "style": "",
+ "negative": "text, letters, watermark, logo, signature, cartoon, anime, illustration, painting, nude, naked, nsfw, breasts, nipples, genitals, cleavage, bare chest, shirtless, topless, revealing clothing, modern clothing, sunglasses, modern buildings, cars, power lines, electric lamp, deformed, blurry, lowres, extra limbs, extra fingers, monkey face, ape face, skulls, camels",
+ "width": 1024,
+ "height": 576,
+ "steps": 6,
+ "cfg": 1.5,
+ "shots": [
+  {
+   "id": "wadi_cliffs",
+   "prompt": "a barren desert valley with pale limestone hills opening onto the turquoise Red Sea coast, Egypt, morning light, wide landscape, no people, photorealistic, cinematic, dramatic lighting, highly detailed, 35mm film, epic historical film still, ancient Egypt, Old Kingdom",
+   "seed": 4105
+  },
+  {
+   "id": "copper_tools",
+   "prompt": "close-up of ancient Egyptian copper chisels and a copper saw lying on a block of white limestone, warm lamp light, metal glinting, photorealistic, cinematic, dramatic lighting, highly detailed, 35mm film, epic historical film still, ancient Egypt, Old Kingdom",
+   "seed": 4111
+  },
+  {
+   "id": "tura_white",
+   "prompt": "close-up of freshly cut fine white limestone blocks in an ancient quarry, chisel marks, bright sunlight, white dust, photorealistic, cinematic, dramatic lighting, highly detailed, 35mm film, epic historical film still, ancient Egypt, Old Kingdom",
+   "seed": 4117
+  },
+  {
+   "id": "nile_flood",
+   "prompt": "the river Nile in flood spreading wide over green fields, palm trees standing in the water, ancient Egypt, aerial view, dawn light, photorealistic, cinematic, dramatic lighting, highly detailed, 35mm film, epic historical film still, ancient Egypt, Old Kingdom",
+   "seed": 4123
+  },
+  {
+   "id": "harbour_giza",
+   "prompt": "a busy ancient Egyptian harbour with wooden boats unloading white limestone blocks onto a stone quay, scribes counting, workers wearing white linen short-sleeved tunics covering the chest, pyramid in the distance, photorealistic, cinematic, dramatic lighting, highly detailed, 35mm film, epic historical film still, ancient Egypt, Old Kingdom",
+   "seed": 4129
+  },
+  {
+   "id": "honey_cakes",
+   "prompt": "close-up of ancient Egyptian honey cakes, figs, dates and a clay jar of honey on a reed mat, warm light, still life, photorealistic, cinematic, dramatic lighting, highly detailed, 35mm film, epic historical film still, ancient Egypt, Old Kingdom",
+   "seed": 4135
+  },
+  {
+   "id": "nile_sunset",
+   "prompt": "the river Nile at sunset with a small wooden sailing boat silhouetted on the water, palm trees, the pyramids of Giza faintly visible on the horizon, peaceful, photorealistic, cinematic, dramatic lighting, highly detailed, 35mm film, epic historical film still, ancient Egypt, Old Kingdom",
+   "seed": 4141
+  }
+ ]
+}
