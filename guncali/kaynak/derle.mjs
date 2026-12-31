@@ -1,0 +1,7 @@
+import{build}from'esbuild';import fs from'fs';const[,,g='oyun',c='index.html']=process.argv;
+const dz=fs.readdirSync('v/soz').filter(f=>f.endsWith('.mp3'));fs.writeFileSync('k/sozler.js',dz.map((f,i)=>`import s${i} from'../v/soz/${f}';`).join('')+`export default{${dz.map((f,i)=>f.slice(0,-4)+':s'+i).join(',')}};`);
+const r=await build({entryPoints:[`k/${g}.js`],bundle:true,format:'esm',minify:true,write:false,loader:{'.jpg':'dataurl','.woff2':'dataurl','.mp3':'dataurl','.bin':'binary','.json':'json'},target:'es2022',legalComments:'none'});
+const j=r.outputFiles[0].text.replace(/<\/script/g,'<\\/script'),peer=fs.readFileSync('v/peerjs.txt','utf8').replace(/<\/script/g,'<\\/script').replace(/\/\/# sourceMappingURL.*/,'');
+const f=(n)=>'data:font/woff2;base64,'+fs.readFileSync('v/'+n).toString('base64'),ex='U+0100-02BA,U+1E00-1E9F,U+20A0-20C0',ff=[600,700].map(w=>`@font-face{font-family:Bc;font-weight:${w};src:url(${f(`c${w}-latin-ext.woff2`)})format("woff2");unicode-range:${ex}}@font-face{font-family:Bc;font-weight:${w};src:url(${f(`c${w}-latin.woff2`)})format("woff2")}`).join('');
+const h=g=='oyun'?fs.readFileSync('k/sayfa.html','utf8'):'<!DOCTYPE html><meta charset=utf-8><style>body{margin:0;overflow:hidden}</style>/*PEER*//*OYUN*/';
+fs.writeFileSync(c,h.replace('/*FONT*/',()=>ff).replace('/*PEER*/',()=>`<script>${peer}</script>`).replace('/*OYUN*/',()=>`<script type="module">${j}</script>`));console.log(c,(fs.statSync(c).size/1e6).toFixed(2)+' MB');
