@@ -1,0 +1,249 @@
+{
+ "name": "merer-vo",
+ "lang": "en",
+ "voices": {
+  "n": {
+   "ref": "url:https://raw.githubusercontent.com/darkpegasuslord28-cpu/tolun-farm/main/refs/docnar_en.wav"
+  }
+ },
+ "lines": [
+  {
+   "id": "bc37f9a1f7_1",
+   "voice": "n",
+   "text": "Inspector Merer casts off with his team from Tura South, loaded with stone, for Akhet Khufu.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "17f40bd12a_0",
+   "voice": "n",
+   "text": "But they were not found at the pyramid.",
+   "exag": 0.8,
+   "cfg": 0.3
+  },
+  {
+   "id": "72afbd3fa0_0",
+   "voice": "n",
+   "text": "This is the story of Merer, his team, and their boat.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "5873a6f14d_0",
+   "voice": "n",
+   "text": "In the limestone hills, they found a row of galleries, cut by hand.",
+   "exag": 0.5,
+   "cfg": 0.3
+  },
+  {
+   "id": "17199111d8_1",
+   "voice": "n",
+   "text": "And more than a hundred and twenty stone anchors.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "d8ef14da62_0",
+   "voice": "n",
+   "text": "And copper was the metal of the pyramid builders.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "ff09ccd8bb_2",
+   "voice": "n",
+   "text": "And one name kept coming back.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "e1376b99b0_0",
+   "voice": "n",
+   "text": "Not a king.",
+   "exag": 0.6,
+   "cfg": 0.5
+  },
+  {
+   "id": "e79f59d564_1",
+   "voice": "n",
+   "text": "One account says as many as two hundred.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "0cd2404d87_0",
+   "voice": "n",
+   "text": "Now imagine you are one of those men.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "1e4a6186bb_1",
+   "voice": "n",
+   "text": "His months had thirty days, and his weeks had ten.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "3a3dc5d2af_0",
+   "voice": "n",
+   "text": "Merer's work begins at a quarry.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "d39e7c36be_1",
+   "voice": "n",
+   "text": "It was used for its skin.",
+   "exag": 0.58,
+   "cfg": 0.45
+  },
+  {
+   "id": "6c08bdd089_1",
+   "voice": "n",
+   "text": "Stripped away over the centuries.",
+   "exag": 0.55,
+   "cfg": 0.3
+  },
+  {
+   "id": "f6d7b0acc3_1",
+   "voice": "n",
+   "text": "Merer spends the day with his team hauling stones in Tura South.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "84ba5e8503_1",
+   "voice": "n",
+   "text": "Merer's logs run through the flood season, from about July to November.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "d2838a6b11_0",
+   "voice": "n",
+   "text": "Here is the route, in Merer's own words.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "2ecd314de7_1",
+   "voice": "n",
+   "text": "Sets sail from She Khufu, toward Akhet Khufu, loaded with stone.",
+   "exag": 0.58,
+   "cfg": 0.45
+  },
+  {
+   "id": "9341c40b38_1",
+   "voice": "n",
+   "text": "Hauling stones in Tura South, again.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "b312b7ccbf_0",
+   "voice": "n",
+   "text": "Around two hundred blocks a month.",
+   "exag": 0.58,
+   "cfg": 0.45
+  },
+  {
+   "id": "05e778d9ec_0",
+   "voice": "n",
+   "text": "Merer had a boss.",
+   "exag": 0.6,
+   "cfg": 0.5
+  },
+  {
+   "id": "13b143aea4_1",
+   "voice": "n",
+   "text": "A painted limestone bust from his tomb at Giza is now in the Museum of Fine Arts, in Boston.",
+   "exag": 0.58,
+   "cfg": 0.45
+  },
+  {
+   "id": "382f310dd5_2",
+   "voice": "n",
+   "text": "His half brother.",
+   "exag": 0.6,
+   "cfg": 0.5
+  },
+  {
+   "id": "f601c99c02_0",
+   "voice": "n",
+   "text": "The diary tells us that too.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "050a955a4f_0",
+   "voice": "n",
+   "text": "Honey, cakes, fruit.",
+   "exag": 0.6,
+   "cfg": 0.5
+  },
+  {
+   "id": "2974efaad9_2",
+   "voice": "n",
+   "text": "Bread, and beer, and a day's stone delivered.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "67a9acf0cf_4",
+   "voice": "n",
+   "text": "Who slept where.",
+   "exag": 0.6,
+   "cfg": 0.5
+  },
+  {
+   "id": "90d727f0c4_1",
+   "voice": "n",
+   "text": "Perhaps Merer's crew was sent on to the harbour.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "d2c80f9856_1",
+   "voice": "n",
+   "text": "And in front of them, the archive went into the ground.",
+   "exag": 0.7,
+   "cfg": 0.35
+  },
+  {
+   "id": "94aeff9bda_0",
+   "voice": "n",
+   "text": "Tallet's theory is simple.",
+   "exag": 0.55,
+   "cfg": 0.3
+  },
+  {
+   "id": "6656d3b4b9_1",
+   "voice": "n",
+   "text": "Thrown in, between the sealing stones.",
+   "exag": 0.4,
+   "cfg": 0.3
+  },
+  {
+   "id": "047a1fea32_0",
+   "voice": "n",
+   "text": "Merer sailed to the Great Pyramid dozens of times.",
+   "exag": 0.58,
+   "cfg": 0.45
+  },
+  {
+   "id": "c919f4e9db_2",
+   "voice": "n",
+   "text": "Not how it felt to stand beneath it.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "f870190af5_0",
+   "voice": "n",
+   "text": "Parts of Merer's diary can be seen today at the Egyptian Museum in Cairo.",
+   "exag": 0.45,
+   "cfg": 0.5
+  }
+ ]
+}
