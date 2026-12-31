@@ -1,0 +1,47 @@
+{
+ "name": "merer-4",
+ "model": "SG161222/RealVisXL_V4.0",
+ "style": "",
+ "negative": "text, letters, watermark, logo, signature, cartoon, anime, illustration, painting, nude, naked, nsfw, breasts, nipples, genitals, cleavage, bare chest, shirtless, topless, revealing clothing, modern clothing, sunglasses, modern buildings, cars, power lines, electric lamp, deformed, blurry, lowres, extra limbs, extra fingers, monkey face, ape face, skulls, camels",
+ "width": 1024,
+ "height": 576,
+ "steps": 6,
+ "cfg": 1.5,
+ "shots": [
+  {
+   "id": "papyrus_sand",
+   "prompt": "crumpled fragments of ancient papyrus with faded black writing lying on orange desert sand, close-up, archaeological discovery, soft daylight, no people, photorealistic, cinematic, dramatic lighting, highly detailed, 35mm film, epic historical film still, ancient Egypt, Old Kingdom",
+   "seed": 4103
+  },
+  {
+   "id": "anchor_glyph",
+   "prompt": "close-up of an ancient stone anchor with a carved hole and a few small painted hieroglyphs on its surface, sand, sunlight, archaeological find, photorealistic, cinematic, dramatic lighting, highly detailed, 35mm film, epic historical film still, ancient Egypt, Old Kingdom",
+   "seed": 4109
+  },
+  {
+   "id": "scribe_boat",
+   "prompt": "an ancient Egyptian scribe sitting cross-legged on the deck of a boat writing on a papyrus sheet on his lap, white linen shirt and kilt, river behind, side view, photorealistic, cinematic, dramatic lighting, highly detailed, 35mm film, epic historical film still, ancient Egypt, Old Kingdom",
+   "seed": 4115
+  },
+  {
+   "id": "blocks_close",
+   "prompt": "close-up of a large white limestone block tied with thick ropes on a wooden boat deck, water glittering beside it, golden light, photorealistic, cinematic, dramatic lighting, highly detailed, 35mm film, epic historical film still, ancient Egypt, Old Kingdom",
+   "seed": 4121
+  },
+  {
+   "id": "boat_pyramid",
+   "prompt": "an ancient Egyptian cargo boat loaded with white stone blocks sailing across flood water toward the Great Pyramid in the distance, sunset, epic wide shot, photorealistic, cinematic, dramatic lighting, highly detailed, 35mm film, epic historical film still, ancient Egypt, Old Kingdom",
+   "seed": 4127
+  },
+  {
+   "id": "grain_sacks",
+   "prompt": "a row of rough woven sacks of grain stacked in an ancient Egyptian storeroom, a scribe's papyrus nearby, warm light from a doorway, no people, photorealistic, cinematic, dramatic lighting, highly detailed, 35mm film, epic historical film still, ancient Egypt, Old Kingdom",
+   "seed": 4133
+  },
+  {
+   "id": "harbour_empty",
+   "prompt": "an abandoned ancient stone jetty and empty rock-cut caves on a lonely Red Sea shore at dusk, no boats, no people, melancholy, wide, photorealistic, cinematic, dramatic lighting, highly detailed, 35mm film, epic historical film still, ancient Egypt, Old Kingdom",
+   "seed": 4139
+  }
+ ]
+}
