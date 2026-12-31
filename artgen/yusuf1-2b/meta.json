@@ -1,0 +1,67 @@
+{
+ "name": "yusuf1-2b",
+ "model": "SG161222/RealVisXL_V4.0",
+ "license": "CreativeML OpenRAIL-M (model); outputs ours",
+ "shots": [
+  {
+   "id": "well_light",
+   "prompt": "a soft heavenly beam of golden light falling down into a dark stone well, glowing dust, peaceful, no people, photorealistic, cinematic, dramatic lighting, highly detailed, 35mm film, epic historical film still, ancient Near East, Bronze Age",
+   "seed": 9642,
+   "sec": 184.9
+  },
+  {
+   "id": "grain_green",
+   "prompt": "seven glowing green ears of wheat beside seven dry withered ears, dreamlike close-up, golden light, dark background, photorealistic, cinematic, dramatic lighting, highly detailed, 35mm film, epic historical film still, ancient Near East, Bronze Age",
+   "seed": 9936,
+   "sec": 171.3
+  },
+  {
+   "id": "caravan_well",
+   "prompt": "a camel caravan of ancient traders resting beside a stone well in a rocky desert, a traveler lowering a leather bucket on a rope, golden hour, wide, photorealistic, cinematic, dramatic lighting, highly detailed, 35mm film, epic historical film still, ancient Near East, Bronze Age",
+   "seed": 9733,
+   "sec": 178.3
+  },
+  {
+   "id": "signet",
+   "prompt": "close-up of an ancient Egyptian gold signet ring with a carved scarab on a white linen cloth, warm light, photorealistic, cinematic, dramatic lighting, highly detailed, 35mm film, epic historical film still, ancient Near East, Bronze Age",
+   "seed": 9985,
+   "sec": 181.7
+  },
+  {
+   "id": "women_whisper",
+   "prompt": "a group of ancient Egyptian noblewomen fully clothed in long white linen dresses whispering together in a palace garden, gossip, sunlight, modest, photorealistic, cinematic, dramatic lighting, highly detailed, 35mm film, epic historical film still, ancient Near East, Bronze Age",
+   "seed": 9824,
+   "sec": 178.2
+  },
+  {
+   "id": "well_inside",
+   "prompt": "view from the bottom of a dark stone well looking straight up at a small circle of bright sky, rough stone walls, dramatic shaft of light, no people, photorealistic, cinematic, dramatic lighting, highly detailed, 35mm film, epic historical film still, ancient Near East, Bronze Age",
+   "seed": 9621,
+   "sec": 182.9
+  },
+  {
+   "id": "king_sleep",
+   "prompt": "an ancient Egyptian king sleeping restlessly in a palace bedchamber at night, moonlight through columns, troubled, photorealistic, cinematic, dramatic lighting, highly detailed, 35mm film, epic historical film still, ancient Near East, Bronze Age",
+   "seed": 9915,
+   "sec": 178.5
+  },
+  {
+   "id": "door_open",
+   "prompt": "a heavy wooden door opening in an ancient Egyptian palace, a dignified official in white linen and a gold collar standing in the doorway, lamp light, surprised, photorealistic, cinematic, dramatic lighting, highly detailed, 35mm film, epic historical film still, ancient Near East, Bronze Age",
+   "seed": 9796,
+   "sec": 182.3
+  },
+  {
+   "id": "well_empty",
+   "prompt": "the dry dusty bottom of an ancient stone well, cracked earth, no water, a single beam of light from above, no people, photorealistic, cinematic, dramatic lighting, highly detailed, 35mm film, epic historical film still, ancient Near East, Bronze Age",
+   "seed": 9635,
+   "sec": 182.4
+  },
+  {
+   "id": "knife_fruit",
+   "prompt": "close-up of a woman's hand holding a small bronze knife and a citrus fruit, a tiny cut on her finger, a drop of blood, ancient Egyptian banquet table, lamp light, photorealistic, cinematic, dramatic lighting, highly detailed, 35mm film, epic historical film still, ancient Near East, Bronze Age",
+   "seed": 9845,
+   "sec": 175.5
+  }
+ ]
+}
