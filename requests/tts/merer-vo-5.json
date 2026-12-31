@@ -1,0 +1,242 @@
+{
+ "name": "merer-vo",
+ "lang": "en",
+ "voices": {
+  "n": {
+   "ref": "url:https://raw.githubusercontent.com/darkpegasuslord28-cpu/tolun-farm/main/refs/docnar_en.wav"
+  }
+ },
+ "lines": [
+  {
+   "id": "52fcb2d0f1_2",
+   "voice": "n",
+   "text": "The Great Pyramid.",
+   "exag": 0.73,
+   "cfg": 0.45
+  },
+  {
+   "id": "900707bfa8_0",
+   "voice": "n",
+   "text": "Some of them were still tied with rope.",
+   "exag": 0.5,
+   "cfg": 0.3
+  },
+  {
+   "id": "970f3381a9_0",
+   "voice": "n",
+   "text": "Wadi al Jarf.",
+   "exag": 0.6,
+   "cfg": 0.5
+  },
+  {
+   "id": "f423e803df_0",
+   "voice": "n",
+   "text": "They were storerooms.",
+   "exag": 0.95,
+   "cfg": 0.3
+  },
+  {
+   "id": "bed62ecc27_0",
+   "voice": "n",
+   "text": "This is the oldest known artificial harbour in the world.",
+   "exag": 0.58,
+   "cfg": 0.45
+  },
+  {
+   "id": "e944f9fab5_0",
+   "voice": "n",
+   "text": "Within a month, more than a thousand.",
+   "exag": 0.8,
+   "cfg": 0.3
+  },
+  {
+   "id": "3cd015bc3c_1",
+   "voice": "n",
+   "text": "Pierre Tallet was more careful.",
+   "exag": 0.6,
+   "cfg": 0.5
+  },
+  {
+   "id": "e1376b99b0_3",
+   "voice": "n",
+   "text": "In Egyptian, a sehedj.",
+   "exag": 0.6,
+   "cfg": 0.5
+  },
+  {
+   "id": "1e4625a0ac_2",
+   "voice": "n",
+   "text": "The Uraeus of Khufu Is Its Prow.",
+   "exag": 0.58,
+   "cfg": 0.45
+  },
+  {
+   "id": "0cd2404d87_3",
+   "voice": "n",
+   "text": "You load stone.",
+   "exag": 0.6,
+   "cfg": 0.5
+  },
+  {
+   "id": "3d180363a1_1",
+   "voice": "n",
+   "text": "The twenty sixth year of King Khufu.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "e9bede3969_0",
+   "voice": "n",
+   "text": "Tura limestone was special.",
+   "exag": 0.73,
+   "cfg": 0.45
+  },
+  {
+   "id": "8db1d57cf6_1",
+   "voice": "n",
+   "text": "A mountain of polished white stone, a hundred and forty six metres high.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "ce52ac46bc_1",
+   "voice": "n",
+   "text": "Tura limestone, for the casing.",
+   "exag": 0.6,
+   "cfg": 0.5
+  },
+  {
+   "id": "2ac1f0d35c_0",
+   "voice": "n",
+   "text": "But how do you move a three tonne block to the other side of the Nile?",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "ecedced113_0",
+   "voice": "n",
+   "text": "And the high water carried the boats toward Giza.",
+   "exag": 0.58,
+   "cfg": 0.45
+  },
+  {
+   "id": "b32e75b410_2",
+   "voice": "n",
+   "text": "Spends the night at She Khufu.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "0c161b221d_1",
+   "voice": "n",
+   "text": "Casts off from Akhet Khufu in the morning.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "9bdd4b626f_2",
+   "voice": "n",
+   "text": "Then do it again.",
+   "exag": 0.95,
+   "cfg": 0.3
+  },
+  {
+   "id": "7dbdbdd7bf_0",
+   "voice": "n",
+   "text": "Remember that.",
+   "exag": 0.5,
+   "cfg": 0.3
+  },
+  {
+   "id": "46d543992f_0",
+   "voice": "n",
+   "text": "His name is Ankhhaf.",
+   "exag": 0.73,
+   "cfg": 0.45
+  },
+  {
+   "id": "77620efab1_0",
+   "voice": "n",
+   "text": "Tallet thinks the diary puts Ankhhaf in charge of building the pyramid, toward the end of the project.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "382f310dd5_5",
+   "voice": "n",
+   "text": "One boat.",
+   "exag": 0.6,
+   "cfg": 0.5
+  },
+  {
+   "id": "447a13c940_0",
+   "voice": "n",
+   "text": "He comes back with forty sacks of grain.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "c4471af118_1",
+   "voice": "n",
+   "text": "One gang that worked for Khufu's grandson was known as the drunkards of Menkaure.",
+   "exag": 0.58,
+   "cfg": 0.45
+  },
+  {
+   "id": "67a9acf0cf_1",
+   "voice": "n",
+   "text": "Days.",
+   "exag": 0.6,
+   "cfg": 0.5
+  },
+  {
+   "id": "3681155cb5_1",
+   "voice": "n",
+   "text": "To build something called a double djadja.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "346dd317b0_1",
+   "voice": "n",
+   "text": "It seems to have had a short life.",
+   "exag": 0.4,
+   "cfg": 0.3
+  },
+  {
+   "id": "89a360a00a_0",
+   "voice": "n",
+   "text": "Merer's logs belong to the end of Khufu's reign.",
+   "exag": 0.5,
+   "cfg": 0.3
+  },
+  {
+   "id": "14bb3fb2b8_1",
+   "voice": "n",
+   "text": "I think they just stopped everything, Tallet said, and closed up the galleries.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "a67fd5c582_1",
+   "voice": "n",
+   "text": "But Tallet and his colleague Mark Lehner find this one the most likely.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "888e9005aa_0",
+   "voice": "n",
+   "text": "And not once does he describe what it looked like.",
+   "exag": 0.8,
+   "cfg": 0.3
+  },
+  {
+   "id": "7f7e736b76_2",
+   "voice": "n",
+   "text": "Loaded with stone.",
+   "exag": 0.6,
+   "cfg": 0.5
+  }
+ ]
+}
