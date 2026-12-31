@@ -1,0 +1,55 @@
+{
+ "name": "yusuf1-r2",
+ "model": "SG161222/RealVisXL_V4.0",
+ "license": "CreativeML OpenRAIL-M (model); outputs ours",
+ "shots": [
+  {
+   "id": "grain_pour",
+   "prompt": "a stream of golden wheat grain pouring from a linen sack into a large clay storage jar, ancient Egyptian granary, dust glowing in a shaft of sunlight, close-up, photorealistic, cinematic, dramatic lighting, highly detailed, 35mm film, epic historical film still, ancient Near East, Bronze Age",
+   "seed": 9714,
+   "sec": 175.0
+  },
+  {
+   "id": "lady_accuse",
+   "prompt": "an ancient Egyptian noblewoman wearing a long white linen gown with long sleeves and a high closed neckline and a shawl over her shoulders, pointing accusingly, palace room with clay oil lamps, dramatic, fully covered, photorealistic, cinematic, dramatic lighting, highly detailed, 35mm film, epic historical film still, ancient Near East, Bronze Age",
+   "seed": 9740,
+   "sec": 173.8
+  },
+  {
+   "id": "torn_shirt",
+   "prompt": "the back of a white linen tunic laid flat on a dark wooden table, a long ragged vertical rip down the middle of the back, clay oil lamp beside it, ancient Egypt, no hanger, no people, close-up, photorealistic, cinematic, dramatic lighting, highly detailed, 35mm film, epic historical film still, ancient Near East, Bronze Age",
+   "seed": 9766,
+   "sec": 177.3
+  },
+  {
+   "id": "coins_palm",
+   "prompt": "a few small rough pieces of hacksilver, bent silver rings and irregular silver lumps, lying in a weathered open palm, close-up, harsh desert sunlight, photorealistic, cinematic, dramatic lighting, highly detailed, 35mm film, epic historical film still, ancient Near East, Bronze Age",
+   "seed": 9792,
+   "sec": 178.0
+  },
+  {
+   "id": "boy_stars",
+   "prompt": "an immense starry night sky over dark hills, a shepherd's tent glowing softly on a hilltop, a tiny black silhouette of a seated child far away on the ridge, wide landscape, no face visible, photorealistic, cinematic, dramatic lighting, highly detailed, 35mm film, epic historical film still, ancient Near East, Bronze Age",
+   "seed": 9818,
+   "sec": 175.8
+  },
+  {
+   "id": "granaries",
+   "prompt": "an ancient Egyptian courtyard of tall round domed mudbrick grain silos, huge heaps of golden grain, workers carrying baskets of grain, scribes with papyrus counting, bright sunlight, epic wide, photorealistic, cinematic, dramatic lighting, highly detailed, 35mm film, epic historical film still, ancient Near East, Bronze Age",
+   "seed": 9844,
+   "sec": 177.9
+  },
+  {
+   "id": "stars_dream",
+   "prompt": "a magical night sky over dark desert hills with eleven large brilliant stars in an arc, a full moon on one side and a radiant glowing sun on the other, surreal dream, majestic, no people, photorealistic, cinematic, dramatic lighting, highly detailed, 35mm film, epic historical film still, ancient Near East, Bronze Age",
+   "seed": 9870,
+   "sec": 174.8
+  },
+  {
+   "id": "banquet_shock",
+   "prompt": "ancient Egyptian noblewomen wearing long linen gowns with long sleeves at a banquet table, stunned, dropping fruit and small knives, all looking toward a bright doorway, clay oil lamps, fully clothed, modest, photorealistic, cinematic, dramatic lighting, highly detailed, 35mm film, epic historical film still, ancient Near East, Bronze Age",
+   "seed": 9896,
+   "sec": 173.0
+  }
+ ]
+}
