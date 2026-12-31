@@ -1,0 +1,43 @@
+{
+ "name": "lastone-ep8",
+ "model": "Lykon/dreamshaper-8",
+ "license": "CreativeML OpenRAIL-M (model); outputs ours",
+ "shots": [
+  {
+   "id": "ridge1",
+   "prompt": "misty hawaiian rainforest valley seen from a mountain ridge, green volcanic pali cliffs, ferns, soft golden morning light, low clouds, empty landscape",
+   "seed": 8101,
+   "sec": 213.4
+  },
+  {
+   "id": "ridge2",
+   "prompt": "misty hawaiian rainforest valley seen from a mountain ridge, green volcanic pali cliffs, ferns, soft golden morning light, low clouds, empty landscape",
+   "seed": 8138,
+   "sec": 223.9
+  },
+  {
+   "id": "canopy1",
+   "prompt": "looking into a dense hawaiian ohia rainforest at night turning to dawn, wet mossy trunks, deep blue green shadows, soft moon glow in the centre, drifting mist",
+   "seed": 8201,
+   "sec": 224.0
+  },
+  {
+   "id": "canopy2",
+   "prompt": "looking into a dense hawaiian ohia rainforest at night turning to dawn, wet mossy trunks, deep blue green shadows, soft moon glow in the centre, drifting mist",
+   "seed": 8238,
+   "sec": 231.6
+  },
+  {
+   "id": "lab1",
+   "prompt": "empty quiet laboratory room with soft pale mint walls, large window with rain and green trees outside, blurred shelves, calm soft daylight",
+   "seed": 8301,
+   "sec": 229.5
+  },
+  {
+   "id": "lab2",
+   "prompt": "empty quiet laboratory room with soft pale mint walls, large window with rain and green trees outside, blurred shelves, calm soft daylight",
+   "seed": 8338,
+   "sec": 223.7
+  }
+ ]
+}
