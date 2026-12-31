@@ -1,0 +1,145 @@
+{
+ "name": "guncali-b",
+ "lang": "tr",
+ "voices": {
+  "ana": {
+   "ref": "piper:tr_TR-fahrettin-medium",
+   "pitch": -3,
+   "exag": 0.45,
+   "cfg": 0.33
+  },
+  "cin": {
+   "ref": "piper:en_US-norman-medium",
+   "pitch": -5,
+   "exag": 0.7,
+   "cfg": 0.35
+  },
+  "gelin": {
+   "ref": "piper:en_GB-jenny_dioco-medium",
+   "pitch": -1,
+   "exag": 0.4,
+   "cfg": 0.33
+  },
+  "dede": {
+   "ref": "piper:en_US-norman-medium",
+   "pitch": -1.5,
+   "exag": 0.4,
+   "cfg": 0.3
+  },
+  "telsiz": {
+   "ref": "piper:tr_TR-fahrettin-medium",
+   "pitch": 0,
+   "exag": 0.6,
+   "cfg": 0.42
+  },
+  "koylu": {
+   "ref": "piper:tr_TR-dfki-medium",
+   "pitch": -1,
+   "exag": 0.8,
+   "cfg": 0.4
+  },
+  "kadin": {
+   "ref": "piper:en_US-kristin-medium",
+   "pitch": 0,
+   "exag": 0.8,
+   "cfg": 0.4
+  }
+ },
+ "lines": [
+  {
+   "id": "c1",
+   "voice": "cin",
+   "text": "Gel... Burası daha yakın."
+  },
+  {
+   "id": "c2",
+   "voice": "gelin",
+   "text": "Arkana bakma."
+  },
+  {
+   "id": "c3",
+   "voice": "cin",
+   "text": "Işığını kapat."
+  },
+  {
+   "id": "c4",
+   "voice": "gelin",
+   "text": "Su bizde."
+  },
+  {
+   "id": "c5",
+   "voice": "cin",
+   "text": "Niye geldin?"
+  },
+  {
+   "id": "c6",
+   "voice": "gelin",
+   "text": "Beni duyuyor musun?"
+  },
+  {
+   "id": "c7",
+   "voice": "cin",
+   "text": "Bu yol geri dönmez."
+  },
+  {
+   "id": "c8",
+   "voice": "gelin",
+   "text": "Düğünüme geldin mi?"
+  },
+  {
+   "id": "g0",
+   "voice": "telsiz",
+   "text": "Barikat temiz. Köye girin, sokak sokak ilerleyin."
+  },
+  {
+   "id": "g1",
+   "voice": "telsiz",
+   "text": "Köy bizde. Sıradaki hedef Günçalı Kaya. Verici tepede."
+  },
+  {
+   "id": "g2",
+   "voice": "telsiz",
+   "text": "Verici sustu. Çorak arazideki mühimmat deposuna geçin."
+  },
+  {
+   "id": "g3",
+   "voice": "telsiz",
+   "text": "Depo imha edildi. Baraja koşun! Üç patlayıcı var."
+  },
+  {
+   "id": "g4",
+   "voice": "telsiz",
+   "text": "Baraj kurtuldu. Ama güneş batıyor. Dikkatli olun."
+  },
+  {
+   "id": "baskin",
+   "voice": "telsiz",
+   "text": "Yeni bir düşman birliği geliyor!"
+  },
+  {
+   "id": "k1",
+   "voice": "koylu",
+   "text": "Kaçın! Silah atıyorlar!"
+  },
+  {
+   "id": "k2",
+   "voice": "kadin",
+   "text": "Eve girin, çabuk!"
+  },
+  {
+   "id": "k3",
+   "voice": "kadin",
+   "text": "Çocuklar, içeri!"
+  },
+  {
+   "id": "k4",
+   "voice": "koylu",
+   "text": "Kolay gelsin evlat, hoş geldin."
+  },
+  {
+   "id": "k5",
+   "voice": "kadin",
+   "text": "Hoş geldin yavrum. Akşama kalma buralarda."
+  }
+ ]
+}
