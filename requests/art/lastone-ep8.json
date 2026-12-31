@@ -1,0 +1,41 @@
+{
+ "name": "lastone-ep8",
+ "style": "hand painted theatre backdrop, gouache painting, layered silhouettes, soft light in the centre, atmospheric depth, miniature stage scenery",
+ "negative": "people, person, animal, bird, insect, snail, house, text, letters, sign, watermark, logo, signature, frame, border, blurry, lowres, cartoon, photo",
+ "width": 576,
+ "height": 1024,
+ "steps": 7,
+ "cfg": 1.6,
+ "shots": [
+  {
+   "id": "ridge1",
+   "prompt": "misty hawaiian rainforest valley seen from a mountain ridge, green volcanic pali cliffs, ferns, soft golden morning light, low clouds, empty landscape",
+   "seed": 8101
+  },
+  {
+   "id": "ridge2",
+   "prompt": "misty hawaiian rainforest valley seen from a mountain ridge, green volcanic pali cliffs, ferns, soft golden morning light, low clouds, empty landscape",
+   "seed": 8138
+  },
+  {
+   "id": "canopy1",
+   "prompt": "looking into a dense hawaiian ohia rainforest at night turning to dawn, wet mossy trunks, deep blue green shadows, soft moon glow in the centre, drifting mist",
+   "seed": 8201
+  },
+  {
+   "id": "canopy2",
+   "prompt": "looking into a dense hawaiian ohia rainforest at night turning to dawn, wet mossy trunks, deep blue green shadows, soft moon glow in the centre, drifting mist",
+   "seed": 8238
+  },
+  {
+   "id": "lab1",
+   "prompt": "empty quiet laboratory room with soft pale mint walls, large window with rain and green trees outside, blurred shelves, calm soft daylight",
+   "seed": 8301
+  },
+  {
+   "id": "lab2",
+   "prompt": "empty quiet laboratory room with soft pale mint walls, large window with rain and green trees outside, blurred shelves, calm soft daylight",
+   "seed": 8338
+  }
+ ]
+}
