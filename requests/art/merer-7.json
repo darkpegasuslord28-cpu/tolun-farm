@@ -1,0 +1,27 @@
+{
+ "name": "merer-7",
+ "model": "SG161222/RealVisXL_V4.0",
+ "style": "",
+ "negative": "text, letters, watermark, logo, signature, cartoon, anime, illustration, painting, nude, naked, nsfw, breasts, nipples, genitals, cleavage, bare chest, shirtless, topless, revealing clothing, modern clothing, sunglasses, modern buildings, cars, power lines, electric lamp, deformed, blurry, lowres, extra limbs, extra fingers, monkey face, ape face, skulls, camels",
+ "width": 1024,
+ "height": 576,
+ "steps": 6,
+ "cfg": 1.5,
+ "shots": [
+  {
+   "id": "pap_museum",
+   "prompt": "fragile fragments of ancient papyrus covered in black hieratic handwriting displayed flat under glass in a dark museum case, spotlight, close-up, no people, photorealistic, cinematic, dramatic lighting, highly detailed, 35mm film, epic historical film still, ancient Egypt, Old Kingdom",
+   "seed": 4300
+  },
+  {
+   "id": "pap_unroll",
+   "prompt": "a long unrolled ancient Egyptian papyrus sheet with neat columns of black hieratic handwriting and a few red ink headings, lying on a table, warm light, close-up, no people, photorealistic, cinematic, dramatic lighting, highly detailed, 35mm film, epic historical film still, ancient Egypt, Old Kingdom",
+   "seed": 4301
+  },
+  {
+   "id": "pap_columns",
+   "prompt": "extreme close-up of ancient Egyptian hieratic handwriting in neat vertical columns of black ink on brown papyrus fibres, a red ink line at the top, shallow depth of field, photorealistic, cinematic, dramatic lighting, highly detailed, 35mm film, epic historical film still, ancient Egypt, Old Kingdom",
+   "seed": 4302
+  }
+ ]
+}
