@@ -1,0 +1,249 @@
+{
+ "name": "merer-vo",
+ "lang": "en",
+ "voices": {
+  "n": {
+   "ref": "url:https://raw.githubusercontent.com/darkpegasuslord28-cpu/tolun-farm/main/refs/docnar_en.wav"
+  }
+ },
+ "lines": [
+  {
+   "id": "bc37f9a1f7_0",
+   "voice": "n",
+   "text": "Day twenty six.",
+   "exag": 0.6,
+   "cfg": 0.5
+  },
+  {
+   "id": "ca3ef10e0b_1",
+   "voice": "n",
+   "text": "And they were written by a man who worked on the Great Pyramid.",
+   "exag": 0.58,
+   "cfg": 0.45
+  },
+  {
+   "id": "c7ab4e8ed2_1",
+   "voice": "n",
+   "text": "The answer may be hidden in the last date Merer wrote down.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "0fffbd5d82_0",
+   "voice": "n",
+   "text": "In twenty eleven, a French and Egyptian team led by the Egyptologist Pierre Tallet began to dig here.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "17199111d8_0",
+   "voice": "n",
+   "text": "On the shore, a stone jetty more than a hundred and fifty metres long, still visible at low tide.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "0e7ebccdb1_0",
+   "voice": "n",
+   "text": "From here, boats crossed the Gulf of Suez to the Sinai, to the copper and turquoise mines.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "ff09ccd8bb_1",
+   "voice": "n",
+   "text": "Day by day records, more than five metres of text in all.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "33a6d70090_0",
+   "voice": "n",
+   "text": "So who was Merer?",
+   "exag": 0.6,
+   "cfg": 0.5
+  },
+  {
+   "id": "e79f59d564_0",
+   "voice": "n",
+   "text": "Under him, a team of about forty men.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "a1e1b3dedf_1",
+   "voice": "n",
+   "text": "Imagine it rising from the front of a Nile cargo boat.",
+   "exag": 0.58,
+   "cfg": 0.45
+  },
+  {
+   "id": "1e4a6186bb_0",
+   "voice": "n",
+   "text": "Merer counted time in half days.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "6ffd8cab32_1",
+   "voice": "n",
+   "text": "Cleopatra lived closer to our time than to Merer's.",
+   "exag": 0.58,
+   "cfg": 0.45
+  },
+  {
+   "id": "d39e7c36be_0",
+   "voice": "n",
+   "text": "It was not used for the inside of the pyramid.",
+   "exag": 0.58,
+   "cfg": 0.45
+  },
+  {
+   "id": "6c08bdd089_0",
+   "voice": "n",
+   "text": "Today, most of that white casing is gone.",
+   "exag": 0.4,
+   "cfg": 0.3
+  },
+  {
+   "id": "f6d7b0acc3_0",
+   "voice": "n",
+   "text": "Day twenty five, he writes.",
+   "exag": 0.6,
+   "cfg": 0.5
+  },
+  {
+   "id": "84ba5e8503_0",
+   "voice": "n",
+   "text": "Every summer the Nile rose and spread across the valley.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "ecedced113_2",
+   "voice": "n",
+   "text": "The Lake of Khufu.",
+   "exag": 0.73,
+   "cfg": 0.45
+  },
+  {
+   "id": "2ecd314de7_0",
+   "voice": "n",
+   "text": "Day twenty seven.",
+   "exag": 0.73,
+   "cfg": 0.45
+  },
+  {
+   "id": "9341c40b38_0",
+   "voice": "n",
+   "text": "Day twenty nine.",
+   "exag": 0.6,
+   "cfg": 0.5
+  },
+  {
+   "id": "538e5fbf93_1",
+   "voice": "n",
+   "text": "Perhaps thirty blocks.",
+   "exag": 0.6,
+   "cfg": 0.5
+  },
+  {
+   "id": "7dbdbdd7bf_2",
+   "voice": "n",
+   "text": "We will come back to it.",
+   "exag": 0.5,
+   "cfg": 0.3
+  },
+  {
+   "id": "13b143aea4_0",
+   "voice": "n",
+   "text": "We know his face.",
+   "exag": 0.73,
+   "cfg": 0.45
+  },
+  {
+   "id": "382f310dd5_1",
+   "voice": "n",
+   "text": "A king.",
+   "exag": 0.6,
+   "cfg": 0.5
+  },
+  {
+   "id": "d9dd39114b_0",
+   "voice": "n",
+   "text": "Who fed them?",
+   "exag": 0.6,
+   "cfg": 0.5
+  },
+  {
+   "id": "b478c156ee_1",
+   "voice": "n",
+   "text": "The records point to rations of bread, meat, poultry, fish, and beer.",
+   "exag": 0.58,
+   "cfg": 0.45
+  },
+  {
+   "id": "2974efaad9_1",
+   "voice": "n",
+   "text": "Fires on the riverbank.",
+   "exag": 0.6,
+   "cfg": 0.5
+  },
+  {
+   "id": "67a9acf0cf_3",
+   "voice": "n",
+   "text": "Who sailed where.",
+   "exag": 0.6,
+   "cfg": 0.5
+  },
+  {
+   "id": "90d727f0c4_0",
+   "voice": "n",
+   "text": "Then, somehow, the papyri ended up on the Red Sea coast.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "d2c80f9856_0",
+   "voice": "n",
+   "text": "The galleries were closed with great stone blocks.",
+   "exag": 0.7,
+   "cfg": 0.35
+  },
+  {
+   "id": "558d3ccca1_0",
+   "voice": "n",
+   "text": "After it, nothing.",
+   "exag": 0.95,
+   "cfg": 0.3
+  },
+  {
+   "id": "6656d3b4b9_0",
+   "voice": "n",
+   "text": "Some still tied with rope.",
+   "exag": 0.55,
+   "cfg": 0.3
+  },
+  {
+   "id": "e4a0afa860_1",
+   "voice": "n",
+   "text": "The strangest thing in the whole diary.",
+   "exag": 0.5,
+   "cfg": 0.3
+  },
+  {
+   "id": "c919f4e9db_1",
+   "voice": "n",
+   "text": "Not its colour.",
+   "exag": 0.6,
+   "cfg": 0.5
+  },
+  {
+   "id": "20a558d915_0",
+   "voice": "n",
+   "text": "Four and a half thousand years later, that ordinary line is the closest we have ever come to standing beside the men who built it.",
+   "exag": 0.58,
+   "cfg": 0.45
+  }
+ ]
+}
