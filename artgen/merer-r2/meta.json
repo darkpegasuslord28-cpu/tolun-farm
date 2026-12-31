@@ -1,0 +1,25 @@
+{
+ "name": "merer-r2",
+ "model": "SG161222/RealVisXL_V4.0",
+ "license": "CreativeML OpenRAIL-M (model); outputs ours",
+ "shots": [
+  {
+   "id": "papyrus_sand",
+   "prompt": "torn brown fragments of ancient papyrus with faint black ink marks half buried in orange desert sand beside a small archaeologist's brush, close-up, soft daylight, no people, no letters, photorealistic, cinematic, dramatic lighting, highly detailed, 35mm film, epic historical film still, ancient Egypt, Old Kingdom",
+   "seed": 5300,
+   "sec": 415.9
+  },
+  {
+   "id": "anchor_glyph",
+   "prompt": "close-up of an ancient flat trapezoid limestone slab with one round hole drilled through it, a few faint red ochre painted marks on its weathered surface, lying on sand, sunlight, archaeological artifact, photorealistic, cinematic, dramatic lighting, highly detailed, 35mm film, epic historical film still, ancient Egypt, Old Kingdom",
+   "seed": 5301,
+   "sec": 412.9
+  },
+  {
+   "id": "blocks_close",
+   "prompt": "close-up of a large smooth white limestone block bound with thick ropes on the wooden deck of a boat, river water glittering beside it, golden light, shallow depth of field, photorealistic, cinematic, dramatic lighting, highly detailed, 35mm film, epic historical film still, ancient Egypt, Old Kingdom",
+   "seed": 5302,
+   "sec": 417.1
+  }
+ ]
+}
