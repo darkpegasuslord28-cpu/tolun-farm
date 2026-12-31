@@ -1,0 +1,242 @@
+{
+ "name": "merer-vo",
+ "lang": "en",
+ "voices": {
+  "n": {
+   "ref": "url:https://raw.githubusercontent.com/darkpegasuslord28-cpu/tolun-farm/main/refs/docnar_en.wav"
+  }
+ },
+ "lines": [
+  {
+   "id": "52fcb2d0f1_1",
+   "voice": "n",
+   "text": "The Horizon of Khufu.",
+   "exag": 0.73,
+   "cfg": 0.45
+  },
+  {
+   "id": "0ae48a0fae_1",
+   "voice": "n",
+   "text": "Thrown into a pit, between the stones that sealed a row of caves.",
+   "exag": 0.7,
+   "cfg": 0.35
+  },
+  {
+   "id": "ada70ed929_0",
+   "voice": "n",
+   "text": "First, the place where it was found.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "5873a6f14d_2",
+   "voice": "n",
+   "text": "Some more than thirty metres deep.",
+   "exag": 0.5,
+   "cfg": 0.3
+  },
+  {
+   "id": "ae66ddaa32_1",
+   "voice": "n",
+   "text": "Probably the names of the boats they belonged to.",
+   "exag": 0.58,
+   "cfg": 0.45
+  },
+  {
+   "id": "c7bd116a99_0",
+   "voice": "n",
+   "text": "Then, on the twelfth of March, twenty thirteen, near the entrance to the galleries, the team found six fragments of papyrus.",
+   "exag": 0.5,
+   "cfg": 0.3
+  },
+  {
+   "id": "3cd015bc3c_0",
+   "voice": "n",
+   "text": "Zahi Hawass called it the greatest discovery in Egypt in the twenty first century.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "e1376b99b0_2",
+   "voice": "n",
+   "text": "He was an inspector.",
+   "exag": 0.6,
+   "cfg": 0.5
+  },
+  {
+   "id": "1e4625a0ac_1",
+   "voice": "n",
+   "text": "A boat with a name.",
+   "exag": 0.73,
+   "cfg": 0.45
+  },
+  {
+   "id": "0cd2404d87_2",
+   "voice": "n",
+   "text": "You haul ropes.",
+   "exag": 0.6,
+   "cfg": 0.5
+  },
+  {
+   "id": "3d180363a1_0",
+   "voice": "n",
+   "text": "And his logs cover at least four months, of one single year.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "46e7d81df3_1",
+   "voice": "n",
+   "text": "On the east bank of the Nile, across the river from the Giza plateau.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "8db1d57cf6_0",
+   "voice": "n",
+   "text": "Picture it new.",
+   "exag": 0.6,
+   "cfg": 0.5
+  },
+  {
+   "id": "ce52ac46bc_0",
+   "voice": "n",
+   "text": "Pierre Tallet thinks the stone in Merer's diary was exactly this.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "32cb707ff0_0",
+   "voice": "n",
+   "text": "Each block, by one estimate, weighed two to three tonnes.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "3a2034e9f7_1",
+   "voice": "n",
+   "text": "One entry speaks of lifting the piles of the dykes, as the water arrives.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "b32e75b410_1",
+   "voice": "n",
+   "text": "Casts off from Tura South, loaded with stone, for Akhet Khufu.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "0c161b221d_0",
+   "voice": "n",
+   "text": "Day twenty eight.",
+   "exag": 0.6,
+   "cfg": 0.5
+  },
+  {
+   "id": "9bdd4b626f_1",
+   "voice": "n",
+   "text": "One round trip.",
+   "exag": 0.95,
+   "cfg": 0.3
+  },
+  {
+   "id": "c550772fcd_0",
+   "voice": "n",
+   "text": "And Akhet Khufu, the pyramid, is named in the diary dozens of times.",
+   "exag": 0.58,
+   "cfg": 0.45
+  },
+  {
+   "id": "09c92fe56e_1",
+   "voice": "n",
+   "text": "The Entrance to the Lake of Khufu.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "2c6e9f94fc_1",
+   "voice": "n",
+   "text": "One of the most powerful men in Egypt.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "382f310dd5_4",
+   "voice": "n",
+   "text": "Forty men.",
+   "exag": 0.6,
+   "cfg": 0.5
+  },
+  {
+   "id": "f601c99c02_2",
+   "voice": "n",
+   "text": "The director of six, Idjeru, sails for Heliopolis in a transport boat, to bring us food.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "c4471af118_0",
+   "voice": "n",
+   "text": "Work gangs even had names.",
+   "exag": 0.73,
+   "cfg": 0.45
+  },
+  {
+   "id": "67a9acf0cf_0",
+   "voice": "n",
+   "text": "Months.",
+   "exag": 0.6,
+   "cfg": 0.5
+  },
+  {
+   "id": "3681155cb5_0",
+   "voice": "n",
+   "text": "When the flood went down, in December, the team was sent north, to the Delta.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "346dd317b0_0",
+   "voice": "n",
+   "text": "Then the harbour was abandoned.",
+   "exag": 0.55,
+   "cfg": 0.3
+  },
+  {
+   "id": "a78fa893a2_0",
+   "voice": "n",
+   "text": "Look at the date.",
+   "exag": 0.85,
+   "cfg": 0.35
+  },
+  {
+   "id": "14bb3fb2b8_0",
+   "voice": "n",
+   "text": "And with him, the whole project stopped.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "a67fd5c582_0",
+   "voice": "n",
+   "text": "Other explanations are possible.",
+   "exag": 0.6,
+   "cfg": 0.5
+  },
+  {
+   "id": "047a1fea32_2",
+   "voice": "n",
+   "text": "He delivered the stone of its shining skin.",
+   "exag": 0.58,
+   "cfg": 0.45
+  },
+  {
+   "id": "7f7e736b76_1",
+   "voice": "n",
+   "text": "Day twenty six.",
+   "exag": 0.6,
+   "cfg": 0.5
+  }
+ ]
+}
