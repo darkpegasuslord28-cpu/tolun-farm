@@ -1,0 +1,95 @@
+{
+ "name": "merer-sb",
+ "lang": "en",
+ "voices": {
+  "n": {
+   "ref": "url:https://raw.githubusercontent.com/darkpegasuslord28-cpu/tolun-farm/main/refs/docnar_en.wav"
+  }
+ },
+ "lines": [
+  {
+   "id": "fa50c78acf_0",
+   "voice": "n",
+   "text": "These caves were sealed on purpose.",
+   "exag": 0.8,
+   "cfg": 0.3
+  },
+  {
+   "id": "c1fa5166ce_0",
+   "voice": "n",
+   "text": "Wadi al Jarf, on Egypt's Red Sea coast.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "72279fb837_0",
+   "voice": "n",
+   "text": "Twenty five to thirty galleries, cut by hand into the limestone.",
+   "exag": 0.5,
+   "cfg": 0.3
+  },
+  {
+   "id": "72279fb837_1",
+   "voice": "n",
+   "text": "To store boats.",
+   "exag": 0.5,
+   "cfg": 0.3
+  },
+  {
+   "id": "5fa0b5d139_0",
+   "voice": "n",
+   "text": "On the shore, more than a hundred and twenty stone anchors.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "5fa0b5d139_1",
+   "voice": "n",
+   "text": "The oldest known artificial harbour in the world.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "aa091ef6b7_0",
+   "voice": "n",
+   "text": "So what did they seal in?",
+   "exag": 0.7,
+   "cfg": 0.35
+  },
+  {
+   "id": "b9033af8aa_0",
+   "voice": "n",
+   "text": "In twenty thirteen, between the sealing stones, archaeologists found papyrus.",
+   "exag": 0.5,
+   "cfg": 0.3
+  },
+  {
+   "id": "b9033af8aa_1",
+   "voice": "n",
+   "text": "Some still tied with rope.",
+   "exag": 0.5,
+   "cfg": 0.3
+  },
+  {
+   "id": "0efb4adf2a_0",
+   "voice": "n",
+   "text": "The work diary of a man who carried stone to the Great Pyramid.",
+   "exag": 0.58,
+   "cfg": 0.45
+  },
+  {
+   "id": "f0a7992a59_0",
+   "voice": "n",
+   "text": "The oldest inscribed papyri ever found in Egypt.",
+   "exag": 0.58,
+   "cfg": 0.45
+  },
+  {
+   "id": "a4e264beb1_0",
+   "voice": "n",
+   "text": "And the strangest part is something he never wrote down.",
+   "exag": 0.45,
+   "cfg": 0.5
+  }
+ ]
+}
