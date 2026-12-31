@@ -1,0 +1,47 @@
+{
+ "name": "merer-3",
+ "model": "SG161222/RealVisXL_V4.0",
+ "style": "",
+ "negative": "text, letters, watermark, logo, signature, cartoon, anime, illustration, painting, nude, naked, nsfw, breasts, nipples, genitals, cleavage, bare chest, shirtless, topless, revealing clothing, modern clothing, sunglasses, modern buildings, cars, power lines, electric lamp, deformed, blurry, lowres, extra limbs, extra fingers, monkey face, ape face, skulls, camels",
+ "width": 1024,
+ "height": 576,
+ "steps": 6,
+ "cfg": 1.5,
+ "shots": [
+  {
+   "id": "papyrus_rope",
+   "prompt": "a rolled ancient papyrus scroll tied with a thin old rope lying half buried in sand between two large rough limestone blocks, close-up, soft light, archaeological find, no people, photorealistic, cinematic, dramatic lighting, highly detailed, 35mm film, epic historical film still, ancient Egypt, Old Kingdom",
+   "seed": 4102
+  },
+  {
+   "id": "anchors",
+   "prompt": "many ancient rough stone anchors with a drilled hole lying on a sandy Red Sea shore beside a low stone jetty at low tide, turquoise water, morning light, no people, photorealistic, cinematic, dramatic lighting, highly detailed, 35mm film, epic historical film still, ancient Egypt, Old Kingdom",
+   "seed": 4108
+  },
+  {
+   "id": "crew_row",
+   "prompt": "ancient Egyptian boatmen wearing white linen short-sleeved tunics covering the chest pulling oars and ropes on a wooden cargo boat on the Nile, teamwork, sweat, golden light, cinematic, photorealistic, cinematic, dramatic lighting, highly detailed, 35mm film, epic historical film still, ancient Egypt, Old Kingdom",
+   "seed": 4114
+  },
+  {
+   "id": "blocks_boat",
+   "prompt": "large white limestone blocks loaded on the deck of an ancient Egyptian wooden cargo boat on the Nile, boatmen wearing white linen short-sleeved tunics covering the chest, sail, morning light, photorealistic, cinematic, dramatic lighting, highly detailed, 35mm film, epic historical film still, ancient Egypt, Old Kingdom",
+   "seed": 4120
+  },
+  {
+   "id": "lake_khufu",
+   "prompt": "a large artificial harbour basin at the edge of the desert with many wooden cargo boats loaded with white stone blocks, the unfinished Great Pyramid rising behind, ancient Egypt, golden hour, wide, photorealistic, cinematic, dramatic lighting, highly detailed, 35mm film, epic historical film still, ancient Egypt, Old Kingdom",
+   "seed": 4126
+  },
+  {
+   "id": "grain_boat",
+   "prompt": "an ancient Egyptian transport boat on the Nile loaded with sacks of grain, sailing past palm trees, morning light, wide, photorealistic, cinematic, dramatic lighting, highly detailed, 35mm film, epic historical film still, ancient Egypt, Old Kingdom",
+   "seed": 4132
+  },
+  {
+   "id": "desert_road",
+   "prompt": "a lonely desert valley road between pale limestone hills leading toward a distant blue sea, a small donkey caravan far away, harsh sun, Egypt, photorealistic, cinematic, dramatic lighting, highly detailed, 35mm film, epic historical film still, ancient Egypt, Old Kingdom",
+   "seed": 4138
+  }
+ ]
+}
