@@ -1,0 +1,47 @@
+{
+ "name": "merer-5",
+ "model": "SG161222/RealVisXL_V4.0",
+ "style": "",
+ "negative": "text, letters, watermark, logo, signature, cartoon, anime, illustration, painting, nude, naked, nsfw, breasts, nipples, genitals, cleavage, bare chest, shirtless, topless, revealing clothing, modern clothing, sunglasses, modern buildings, cars, power lines, electric lamp, deformed, blurry, lowres, extra limbs, extra fingers, monkey face, ape face, skulls, camels",
+ "width": 1024,
+ "height": 576,
+ "steps": 6,
+ "cfg": 1.5,
+ "shots": [
+  {
+   "id": "boat_nile",
+   "prompt": "an ancient Egyptian wooden cargo boat with a tall square sail on the wide river Nile, crewmen wearing white linen short-sleeved tunics covering the chest, palm trees on the bank, golden hour, wide shot, photorealistic, cinematic, dramatic lighting, highly detailed, 35mm film, epic historical film still, ancient Egypt, Old Kingdom",
+   "seed": 4104
+  },
+  {
+   "id": "harbour_boats",
+   "prompt": "ancient Egyptian wooden sailing boats moored at a stone jetty on the Red Sea coast, men wearing white linen short-sleeved tunics covering the chest carrying jars, desert mountains behind, turquoise water, morning, photorealistic, cinematic, dramatic lighting, highly detailed, 35mm film, epic historical film still, ancient Egypt, Old Kingdom",
+   "seed": 4110
+  },
+  {
+   "id": "tura_quarry",
+   "prompt": "an ancient limestone quarry in white cliffs on the east bank of the Nile, workers wearing white linen short-sleeved tunics covering the chest cutting large white blocks with copper chisels and wooden sledges, dust, bright sun, wide, photorealistic, cinematic, dramatic lighting, highly detailed, 35mm film, epic historical film still, ancient Egypt, Old Kingdom",
+   "seed": 4116
+  },
+  {
+   "id": "haul_stone",
+   "prompt": "ancient Egyptian workers wearing white linen short-sleeved tunics covering the chest hauling a large white limestone block on a wooden sledge with thick ropes at a quarry near the river, dust, bright sun, photorealistic, cinematic, dramatic lighting, highly detailed, 35mm film, epic historical film still, ancient Egypt, Old Kingdom",
+   "seed": 4122
+  },
+  {
+   "id": "boat_dawn",
+   "prompt": "an empty ancient Egyptian wooden cargo boat sailing upriver on the Nile at dawn with its square sail full, mist on the water, palm trees, photorealistic, cinematic, dramatic lighting, highly detailed, 35mm film, epic historical film still, ancient Egypt, Old Kingdom",
+   "seed": 4128
+  },
+  {
+   "id": "rations",
+   "prompt": "a wooden table with round loaves of ancient Egyptian bread, dried fish, roasted duck, onions and clay jars of beer, warm lamp light, still life, photorealistic, cinematic, dramatic lighting, highly detailed, 35mm film, epic historical film still, ancient Egypt, Old Kingdom",
+   "seed": 4134
+  },
+  {
+   "id": "king_tomb",
+   "prompt": "a dark ancient Egyptian burial chamber of red granite with a large empty granite sarcophagus lit by a single torch, no people, solemn, photorealistic, cinematic, dramatic lighting, highly detailed, 35mm film, epic historical film still, ancient Egypt, Old Kingdom",
+   "seed": 4140
+  }
+ ]
+}
