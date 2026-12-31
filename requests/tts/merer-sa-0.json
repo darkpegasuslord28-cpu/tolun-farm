@@ -1,0 +1,137 @@
+{
+ "name": "merer-sa",
+ "lang": "en",
+ "voices": {
+  "n": {
+   "ref": "url:https://raw.githubusercontent.com/darkpegasuslord28-cpu/tolun-farm/main/refs/docnar_en.wav"
+  }
+ },
+ "lines": [
+  {
+   "id": "11f30cc83d_0",
+   "voice": "n",
+   "text": "His boat had a name.",
+   "exag": 0.95,
+   "cfg": 0.3
+  },
+  {
+   "id": "986de4ab88_0",
+   "voice": "n",
+   "text": "Four and a half thousand years ago, an inspector named Merer led a team of about forty men on the Nile.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "86e3e89996_0",
+   "voice": "n",
+   "text": "Their cargo boat was called, The Uraeus of Khufu Is Its Prow.",
+   "exag": 0.58,
+   "cfg": 0.45
+  },
+  {
+   "id": "0956fccbdb_0",
+   "voice": "n",
+   "text": "And Merer wrote down every day of work.",
+   "exag": 0.5,
+   "cfg": 0.3
+  },
+  {
+   "id": "5308ccacf1_0",
+   "voice": "n",
+   "text": "Day twenty five.",
+   "exag": 0.6,
+   "cfg": 0.5
+  },
+  {
+   "id": "5308ccacf1_1",
+   "voice": "n",
+   "text": "Hauling stones at Tura South.",
+   "exag": 0.6,
+   "cfg": 0.5
+  },
+  {
+   "id": "ce0e541d93_0",
+   "voice": "n",
+   "text": "Day twenty six.",
+   "exag": 0.6,
+   "cfg": 0.5
+  },
+  {
+   "id": "ce0e541d93_1",
+   "voice": "n",
+   "text": "Loaded with stone, for Akhet Khufu.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "52fcb2d0f1_0",
+   "voice": "n",
+   "text": "Akhet Khufu.",
+   "exag": 0.73,
+   "cfg": 0.45
+  },
+  {
+   "id": "52fcb2d0f1_1",
+   "voice": "n",
+   "text": "The Horizon of Khufu.",
+   "exag": 0.73,
+   "cfg": 0.45
+  },
+  {
+   "id": "52fcb2d0f1_2",
+   "voice": "n",
+   "text": "The Great Pyramid.",
+   "exag": 0.73,
+   "cfg": 0.45
+  },
+  {
+   "id": "fcd8987d02_0",
+   "voice": "n",
+   "text": "White limestone for its shining outer casing.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "fcd8987d02_1",
+   "voice": "n",
+   "text": "Four days for one round trip.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "fcd8987d02_2",
+   "voice": "n",
+   "text": "Then again.",
+   "exag": 0.6,
+   "cfg": 0.5
+  },
+  {
+   "id": "25ec42b3c2_0",
+   "voice": "n",
+   "text": "His diary is the oldest inscribed papyrus ever found in Egypt.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "25ec42b3c2_1",
+   "voice": "n",
+   "text": "It turned up in twenty thirteen.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "924abd176c_0",
+   "voice": "n",
+   "text": "Not at the pyramid.",
+   "exag": 0.5,
+   "cfg": 0.3
+  },
+  {
+   "id": "924abd176c_1",
+   "voice": "n",
+   "text": "Two hundred kilometres away, buried by the sea.",
+   "exag": 0.5,
+   "cfg": 0.3
+  }
+ ]
+}
