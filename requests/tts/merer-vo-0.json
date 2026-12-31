@@ -1,0 +1,249 @@
+{
+ "name": "merer-vo",
+ "lang": "en",
+ "voices": {
+  "n": {
+   "ref": "url:https://raw.githubusercontent.com/darkpegasuslord28-cpu/tolun-farm/main/refs/docnar_en.wav"
+  }
+ },
+ "lines": [
+  {
+   "id": "d54ead4add_0",
+   "voice": "n",
+   "text": "Four and a half thousand years ago, a man kept a work diary.",
+   "exag": 0.5,
+   "cfg": 0.3
+  },
+  {
+   "id": "ca3ef10e0b_0",
+   "voice": "n",
+   "text": "These are the oldest inscribed papyri ever found in Egypt.",
+   "exag": 0.58,
+   "cfg": 0.45
+  },
+  {
+   "id": "c7ab4e8ed2_0",
+   "voice": "n",
+   "text": "Why would anyone bury the work diary of the Great Pyramid, at the edge of the desert, by the sea?",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "970f3381a9_1",
+   "voice": "n",
+   "text": "The Egyptian shore of the Red Sea, a hundred and nineteen kilometres south of Suez.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "f423e803df_1",
+   "voice": "n",
+   "text": "For boats.",
+   "exag": 0.95,
+   "cfg": 0.3
+  },
+  {
+   "id": "bed62ecc27_1",
+   "voice": "n",
+   "text": "Older than the next one by more than a thousand years.",
+   "exag": 0.58,
+   "cfg": 0.45
+  },
+  {
+   "id": "ff09ccd8bb_0",
+   "voice": "n",
+   "text": "Some were logbooks.",
+   "exag": 0.6,
+   "cfg": 0.5
+  },
+  {
+   "id": "3cd015bc3c_2",
+   "voice": "n",
+   "text": "The century, he said, is at the beginning.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "e1376b99b0_4",
+   "voice": "n",
+   "text": "A middle ranking official.",
+   "exag": 0.6,
+   "cfg": 0.5
+  },
+  {
+   "id": "a1e1b3dedf_0",
+   "voice": "n",
+   "text": "The uraeus is the rearing cobra worn on a pharaoh's brow.",
+   "exag": 0.58,
+   "cfg": 0.45
+  },
+  {
+   "id": "7e567d0d0c_0",
+   "voice": "n",
+   "text": "And every day, someone writes down exactly what you did.",
+   "exag": 0.5,
+   "cfg": 0.3
+  },
+  {
+   "id": "6ffd8cab32_0",
+   "voice": "n",
+   "text": "How far back is that?",
+   "exag": 0.73,
+   "cfg": 0.45
+  },
+  {
+   "id": "e9bede3969_1",
+   "voice": "n",
+   "text": "Fine grained, and very white.",
+   "exag": 0.73,
+   "cfg": 0.45
+  },
+  {
+   "id": "a7b800c951_0",
+   "voice": "n",
+   "text": "For more than three thousand seven hundred years, nothing built by humans was taller.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "519e9a69aa_0",
+   "voice": "n",
+   "text": "So when Merer writes, loaded with stone, he may be writing about the shining skin of the Great Pyramid.",
+   "exag": 0.58,
+   "cfg": 0.45
+  },
+  {
+   "id": "65eb3d3e3a_0",
+   "voice": "n",
+   "text": "You wait for the flood.",
+   "exag": 0.95,
+   "cfg": 0.3
+  },
+  {
+   "id": "ecedced113_1",
+   "voice": "n",
+   "text": "Into a great artificial basin.",
+   "exag": 0.73,
+   "cfg": 0.45
+  },
+  {
+   "id": "b32e75b410_3",
+   "voice": "n",
+   "text": "The Lake of Khufu.",
+   "exag": 0.6,
+   "cfg": 0.5
+  },
+  {
+   "id": "0c161b221d_2",
+   "voice": "n",
+   "text": "Sails upriver, toward Tura South.",
+   "exag": 0.6,
+   "cfg": 0.5
+  },
+  {
+   "id": "538e5fbf93_0",
+   "voice": "n",
+   "text": "About every ten days, two or three trips.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "7dbdbdd7bf_1",
+   "voice": "n",
+   "text": "Dozens of times.",
+   "exag": 0.5,
+   "cfg": 0.3
+  },
+  {
+   "id": "46d543992f_1",
+   "voice": "n",
+   "text": "Probably the king's own half brother.",
+   "exag": 0.58,
+   "cfg": 0.45
+  },
+  {
+   "id": "382f310dd5_0",
+   "voice": "n",
+   "text": "So here is the chain.",
+   "exag": 0.6,
+   "cfg": 0.5
+  },
+  {
+   "id": "382f310dd5_6",
+   "voice": "n",
+   "text": "And a block of white stone.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "b478c156ee_0",
+   "voice": "n",
+   "text": "These men were not slaves starving in the sun.",
+   "exag": 0.58,
+   "cfg": 0.45
+  },
+  {
+   "id": "2974efaad9_0",
+   "voice": "n",
+   "text": "Imagine the camp at night.",
+   "exag": 0.6,
+   "cfg": 0.5
+  },
+  {
+   "id": "67a9acf0cf_2",
+   "voice": "n",
+   "text": "Half days.",
+   "exag": 0.6,
+   "cfg": 0.5
+  },
+  {
+   "id": "3681155cb5_2",
+   "voice": "n",
+   "text": "Perhaps a double jetty.",
+   "exag": 0.6,
+   "cfg": 0.5
+  },
+  {
+   "id": "346dd317b0_2",
+   "voice": "n",
+   "text": "It was not used for long after Khufu's reign.",
+   "exag": 0.4,
+   "cfg": 0.3
+  },
+  {
+   "id": "89a360a00a_1",
+   "voice": "n",
+   "text": "And according to Pierre Tallet, the date on the papyri seems to be the last date we have for the reign of Khufu.",
+   "exag": 0.5,
+   "cfg": 0.3
+  },
+  {
+   "id": "14bb3fb2b8_2",
+   "voice": "n",
+   "text": "And as they were leaving, buried the archives.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "e4a0afa860_0",
+   "voice": "n",
+   "text": "And there is one more thing.",
+   "exag": 0.5,
+   "cfg": 0.3
+  },
+  {
+   "id": "c919f4e9db_0",
+   "voice": "n",
+   "text": "Not its size.",
+   "exag": 0.6,
+   "cfg": 0.5
+  },
+  {
+   "id": "7f7e736b76_3",
+   "voice": "n",
+   "text": "For Akhet Khufu.",
+   "exag": 0.6,
+   "cfg": 0.5
+  }
+ ]
+}
