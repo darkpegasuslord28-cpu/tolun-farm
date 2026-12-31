@@ -1,0 +1,47 @@
+{
+ "name": "merer-2",
+ "model": "SG161222/RealVisXL_V4.0",
+ "style": "",
+ "negative": "text, letters, watermark, logo, signature, cartoon, anime, illustration, painting, nude, naked, nsfw, breasts, nipples, genitals, cleavage, bare chest, shirtless, topless, revealing clothing, modern clothing, sunglasses, modern buildings, cars, power lines, electric lamp, deformed, blurry, lowres, extra limbs, extra fingers, monkey face, ape face, skulls, camels",
+ "width": 1024,
+ "height": 576,
+ "steps": 6,
+ "cfg": 1.5,
+ "shots": [
+  {
+   "id": "cave_seal",
+   "prompt": "the entrance of a rock-cut cave in a pale limestone desert cliff near the Red Sea, sealed with huge rough limestone blocks, golden hour, desert, sea visible in the distance, no people, photorealistic, cinematic, dramatic lighting, highly detailed, 35mm film, epic historical film still, ancient Egypt, Old Kingdom",
+   "seed": 4101
+  },
+  {
+   "id": "gallery_boat",
+   "prompt": "disassembled ancient wooden boat planks and coils of rope stored inside a long rock-cut limestone gallery, light from the entrance, dust, no people, photorealistic, cinematic, dramatic lighting, highly detailed, 35mm film, epic historical film still, ancient Egypt, Old Kingdom",
+   "seed": 4107
+  },
+  {
+   "id": "cobra_prow",
+   "prompt": "the carved wooden prow of an ancient Egyptian cargo boat decorated with a golden rearing cobra uraeus, sailing on the Nile, low angle, golden hour, photorealistic, cinematic, dramatic lighting, highly detailed, 35mm film, epic historical film still, ancient Egypt, Old Kingdom",
+   "seed": 4113
+  },
+  {
+   "id": "pyramid_white",
+   "prompt": "the Great Pyramid of Giza newly completed, covered in smooth gleaming white limestone casing, shining in the sun, the green Nile valley in the foreground, epic wide shot, ancient Egypt, photorealistic, cinematic, dramatic lighting, highly detailed, 35mm film, epic historical film still, ancient Egypt, Old Kingdom",
+   "seed": 4119
+  },
+  {
+   "id": "dyke_work",
+   "prompt": "ancient Egyptian workers wearing white linen short-sleeved tunics covering the chest pulling wooden posts out of an earthen dyke as river water flows through, Nile flood, morning, cinematic, photorealistic, cinematic, dramatic lighting, highly detailed, 35mm film, epic historical film still, ancient Egypt, Old Kingdom",
+   "seed": 4125
+  },
+  {
+   "id": "plateau_work",
+   "prompt": "the Giza plateau during construction, thousands of workers wearing white linen short-sleeved tunics covering the chest on ramps around the nearly finished Great Pyramid, white casing on its lower part, dust, golden hour, epic wide, photorealistic, cinematic, dramatic lighting, highly detailed, 35mm film, epic historical film still, ancient Egypt, Old Kingdom",
+   "seed": 4131
+  },
+  {
+   "id": "delta_jetty",
+   "prompt": "ancient Egyptian workers wearing white linen short-sleeved tunics covering the chest building a wooden jetty in a marshy river delta with papyrus reeds, boats nearby, misty morning, wide, photorealistic, cinematic, dramatic lighting, highly detailed, 35mm film, epic historical film still, ancient Egypt, Old Kingdom",
+   "seed": 4137
+  }
+ ]
+}
