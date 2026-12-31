@@ -1,0 +1,52 @@
+{
+ "name": "merer-r1",
+ "model": "SG161222/RealVisXL_V4.0",
+ "style": "",
+ "negative": "text, letters, watermark, logo, signature, cartoon, anime, illustration, painting, nude, naked, nsfw, breasts, nipples, genitals, cleavage, bare chest, shirtless, topless, revealing clothing, modern clothing, sunglasses, modern buildings, cars, power lines, electric lamp, deformed, blurry, lowres, extra limbs, extra fingers, monkey face, ape face, skulls, camels",
+ "width": 1024,
+ "height": 576,
+ "steps": 6,
+ "cfg": 1.5,
+ "shots": [
+  {
+   "id": "cobra_prow",
+   "prompt": "close-up of a carved golden rearing cobra figure mounted on the curved wooden bow of a simple ancient Egyptian river boat, the cobra's hood spread, river Nile behind, golden hour, low angle, photorealistic, cinematic, dramatic lighting, highly detailed, 35mm film, epic historical film still, ancient Egypt, Old Kingdom",
+   "seed": 5100
+  },
+  {
+   "id": "delta_jetty",
+   "prompt": "ancient Egyptian workers all wearing white linen short-sleeved tunics and kilts driving wooden posts into the mud to build a long wooden jetty in a marshy delta with tall papyrus reeds, misty morning, wide shot, no huts, photorealistic, cinematic, dramatic lighting, highly detailed, 35mm film, epic historical film still, ancient Egypt, Old Kingdom",
+   "seed": 5101
+  },
+  {
+   "id": "plateau_work",
+   "prompt": "workers all wearing white linen short-sleeved tunics and kilts hauling a large limestone block on a wooden sledge up a mud-brick ramp against the side of a half-built pyramid, ancient Egypt, dust, golden hour, epic wide shot, photorealistic, cinematic, dramatic lighting, highly detailed, 35mm film, epic historical film still, ancient Egypt, Old Kingdom",
+   "seed": 5102
+  },
+  {
+   "id": "pyramid_white",
+   "prompt": "a perfectly smooth pyramid with flat gleaming bright white polished limestone faces and no visible steps, shining like snow in the sun, ancient Egypt, green fields and the river in the foreground, epic wide shot, photorealistic, cinematic, dramatic lighting, highly detailed, 35mm film, epic historical film still, ancient Egypt, Old Kingdom",
+   "seed": 5103
+  },
+  {
+   "id": "anchors",
+   "prompt": "several heavy flat trapezoid-shaped limestone slabs each with one round hole drilled near the top, ancient stone boat anchors lying in shallow turquoise water near a sandy Red Sea shore, low tide, morning light, no people, photorealistic, cinematic, dramatic lighting, highly detailed, 35mm film, epic historical film still, ancient Egypt, Old Kingdom",
+   "seed": 5104
+  },
+  {
+   "id": "blocks_boat",
+   "prompt": "a wooden ancient Egyptian cargo boat on the Nile carrying three large white limestone blocks tied with ropes on its deck, square linen sail, boatmen at the oars, morning light, side view, photorealistic, cinematic, dramatic lighting, highly detailed, 35mm film, epic historical film still, ancient Egypt, Old Kingdom",
+   "seed": 5105
+  },
+  {
+   "id": "lake_khufu",
+   "prompt": "a wide artificial harbour basin full of water at the edge of the desert, many wooden cargo boats loaded with white stone blocks moored at a stone quay, a pyramid under construction in the distance, ancient Egypt, golden hour, wide, photorealistic, cinematic, dramatic lighting, highly detailed, 35mm film, epic historical film still, ancient Egypt, Old Kingdom",
+   "seed": 5106
+  },
+  {
+   "id": "desert_road",
+   "prompt": "a lonely sandy dirt track winding through a dry desert valley between pale limestone hills toward a distant blue sea, a few donkeys with packs far away, harsh sun, ancient Egypt, no road, no vehicles, photorealistic, cinematic, dramatic lighting, highly detailed, 35mm film, epic historical film still, ancient Egypt, Old Kingdom",
+   "seed": 5107
+  }
+ ]
+}
