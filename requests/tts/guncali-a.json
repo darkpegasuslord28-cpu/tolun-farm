@@ -1,0 +1,130 @@
+{
+ "name": "guncali-a",
+ "lang": "tr",
+ "voices": {
+  "ana": {
+   "ref": "piper:tr_TR-fahrettin-medium",
+   "pitch": -3,
+   "exag": 0.45,
+   "cfg": 0.33
+  },
+  "cin": {
+   "ref": "piper:en_US-norman-medium",
+   "pitch": -5,
+   "exag": 0.7,
+   "cfg": 0.35
+  },
+  "gelin": {
+   "ref": "piper:en_GB-jenny_dioco-medium",
+   "pitch": -1,
+   "exag": 0.4,
+   "cfg": 0.33
+  },
+  "dede": {
+   "ref": "piper:en_US-norman-medium",
+   "pitch": -1.5,
+   "exag": 0.4,
+   "cfg": 0.3
+  },
+  "telsiz": {
+   "ref": "piper:tr_TR-fahrettin-medium",
+   "pitch": 0,
+   "exag": 0.6,
+   "cfg": 0.42
+  },
+  "koylu": {
+   "ref": "piper:tr_TR-dfki-medium",
+   "pitch": -1,
+   "exag": 0.8,
+   "cfg": 0.4
+  },
+  "kadin": {
+   "ref": "piper:en_US-kristin-medium",
+   "pitch": 0,
+   "exag": 0.8,
+   "cfg": 0.4
+  }
+ },
+ "lines": [
+  {
+   "id": "sabah",
+   "voice": "ana",
+   "text": "Sabah... Günçalı. Köy yolunu izle. Barikat ileride."
+  },
+  {
+   "id": "aksam",
+   "voice": "ana",
+   "text": "Akşam oldu. Askerler siperlerini bırakıp kaçıyor. Bir şeyden korktular."
+  },
+  {
+   "id": "buyukler",
+   "voice": "ana",
+   "text": "Köyün büyükleri derdi ki: Karanlıkta su, yalnız Soğukpınar'dan içilir. Yol, Çalbaba'dan geçer."
+  },
+  {
+   "id": "calbaba",
+   "voice": "ana",
+   "text": "Çalbaba... Dilek Ağacı'nın dibine yaklaşamıyorlar. Soluklan. Asıl karanlık, pınara inen yolda."
+  },
+  {
+   "id": "ictin",
+   "voice": "ana",
+   "text": "Buz gibi. Soğukpınar'ın suyu içini açtı."
+  },
+  {
+   "id": "bekle",
+   "voice": "ana",
+   "text": "Sesler uzaklaşıyor. Horozlar ötene kadar, burada bekle."
+  },
+  {
+   "id": "safak",
+   "voice": "ana",
+   "text": "Şafak söktü. Geceyi atlattın."
+  },
+  {
+   "id": "bitti",
+   "voice": "ana",
+   "text": "Günçalı da, baraj da senin. Köy bu geceyi unutmayacak."
+  },
+  {
+   "id": "sukara",
+   "voice": "ana",
+   "text": "Su kapkara. İçilmez."
+  },
+  {
+   "id": "davul",
+   "voice": "ana",
+   "text": "Davul zurna birden sustu."
+  },
+  {
+   "id": "isiklar",
+   "voice": "ana",
+   "text": "Köyün bütün ışıkları, aynı anda söndü."
+  },
+  {
+   "id": "kursun",
+   "voice": "ana",
+   "text": "Kurşun işlemiyor. Işığı üstlerine tut!"
+  },
+  {
+   "id": "atli1",
+   "voice": "ana",
+   "text": "Sisin içinden, ak sakallı bir atlı geçti."
+  },
+  {
+   "id": "atli2",
+   "voice": "dede",
+   "text": "Sağlam ya da kırık, fark etmez evlat. Geldin ya."
+  },
+  {
+   "id": "kilit",
+   "voice": "ana",
+   "text": "Eski, paslı bir kilit. Üstünde Çalbaba yazıyor."
+  },
+  {
+   "id": "susuz",
+   "voice": "ana",
+   "text": "Boğazın kurudu. Soğukpınar'a ulaşman lazım."
+  }
+ ]
+}
