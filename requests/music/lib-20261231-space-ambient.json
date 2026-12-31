@@ -1,0 +1,29 @@
+{
+ "name": "lib-20261231-space-ambient",
+ "tracks": [
+  {
+   "id": "space-ambient_20261231_0",
+   "caption": "deep space ambient, slow evolving pads, shimmering bells, vast and calm, no drums, instrumental",
+   "duration": 60,
+   "bpm": 55,
+   "keyscale": "E major",
+   "seed": 7399810
+  },
+  {
+   "id": "space-ambient_20261231_1",
+   "caption": "deep space ambient, slow evolving pads, shimmering bells, vast and calm, no drums, instrumental",
+   "duration": 60,
+   "bpm": 55,
+   "keyscale": "E major",
+   "seed": 7399811
+  },
+  {
+   "id": "space-ambient_20261231_2",
+   "caption": "deep space ambient, slow evolving pads, shimmering bells, vast and calm, no drums, instrumental",
+   "duration": 60,
+   "bpm": 55,
+   "keyscale": "E major",
+   "seed": 7399812
+  }
+ ]
+}
