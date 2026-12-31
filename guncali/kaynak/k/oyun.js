@@ -130,6 +130,10 @@ async function davet(){const u=location.origin+location.pathname+'?oda='+O.kod;t
 async function mikDug(){if(!MIK.acik){await mikAc();if(MIK.hata)mesaj(MIK.hata,0,7)}else{MIK.sus^=1;mikGun()}mikGoster()}
 function mikGoster(){const a=MIK.acik&&!MIK.sus;$('#bM').textContent=a?'Mikrofon açık':'Mikrofonu aç';$('#bM').classList.toggle('on',!!a);$('#d_mik')?.classList.toggle('on',!!a)}
 export function tamEkran(){const e=document.documentElement;try{(e.requestFullscreen||e.webkitRequestFullscreen)?.call(e)?.then?.(()=>screen.orientation?.lock?.('landscape').catch(()=>{})).catch?.(()=>{})}catch{}}
+// izin penceresi ya da geri hareketi tam ekranı kapatırsa ilk dokunuşta geri açılır
+const TE=()=>document.fullscreenElement||document.webkitFullscreenElement||matchMedia('(display-mode:fullscreen),(display-mode:standalone)').matches||navigator.standalone,TV=()=>document.fullscreenEnabled||document.webkitFullscreenEnabled;
+if(DOK)addEventListener('pointerup',()=>{if(O.oyna&&!TE()&&TV()&&!document.querySelector('.pn.ac'))tamEkran()},true);
+$('#bF').onclick=()=>{if(TV())tamEkran();else $('#ag').textContent=/iPhone|iPad/.test(navigator.userAgent)?'iPhone: Paylaş düğmesi → Ana Ekrana Ekle, sonra oyunu oradan aç.':'Bu uygulama tam ekranı desteklemiyor. Sağ üstteki ⋮ → Chrome’da aç.'};
 // ---------------------------------------------------------------- HUD
 let sH='';function hudMer(){const s=SILAH[B.sil],h=`<div>${s.ad}</div><b>${B.mer[B.sil]}</b> <small>${B.yed[B.sil]||0}</small><div class="tus">G bomba ${B.bomba}  ·  H kit ${B.kit}</div>`;if(h!=sH)$('#mer').innerHTML=sH=h;if(DOK){$('#d_bom em').textContent=B.bomba;$('#d_kit em').textContent=B.kit}}
 let hT=0;const HUDY=[];function hud(dt,h){const yg=B.sil=='keskin'&&GO.ads>.86,kd=h.db&&GO.ads>.86,e=$('#durbun');e.style.display=yg||kd?'block':'none';e.className=kd?'k':'';const a=9+(SILAH[B.sil].sac*260+h.g*2.2+SEK*3)*(1-GO.ads*.7),n=$('#nis');n.style.opacity=GO.ads>.5||B.ol||B.yer||B.kos?0:1;[[0,-a-8],[0,a],[-a-8,0],[a,0]].forEach(([x,y],i)=>n.children[i].style.transform=`translate(${x}px,${y}px)`);
