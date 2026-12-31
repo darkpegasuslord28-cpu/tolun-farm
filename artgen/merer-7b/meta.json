@@ -1,0 +1,25 @@
+{
+ "name": "merer-7b",
+ "model": "SG161222/RealVisXL_V4.0",
+ "license": "CreativeML OpenRAIL-M (model); outputs ours",
+ "shots": [
+  {
+   "id": "pap_museum",
+   "prompt": "fragile fragments of ancient papyrus covered in black hieratic handwriting displayed flat under glass in a dark museum case, spotlight, close-up, no people, photorealistic, cinematic, dramatic lighting, highly detailed, 35mm film, epic historical film still, ancient Egypt, Old Kingdom",
+   "seed": 4300,
+   "sec": 377.8
+  },
+  {
+   "id": "pap_unroll",
+   "prompt": "a long unrolled ancient Egyptian papyrus sheet with neat columns of black hieratic handwriting and a few red ink headings, lying on a table, warm light, close-up, no people, photorealistic, cinematic, dramatic lighting, highly detailed, 35mm film, epic historical film still, ancient Egypt, Old Kingdom",
+   "seed": 4301,
+   "sec": 363.8
+  },
+  {
+   "id": "pap_columns",
+   "prompt": "extreme close-up of ancient Egyptian hieratic handwriting in neat vertical columns of black ink on brown papyrus fibres, a red ink line at the top, shallow depth of field, photorealistic, cinematic, dramatic lighting, highly detailed, 35mm film, epic historical film still, ancient Egypt, Old Kingdom",
+   "seed": 4302,
+   "sec": 369.4
+  }
+ ]
+}
