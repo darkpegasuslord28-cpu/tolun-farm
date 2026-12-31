@@ -1,0 +1,19 @@
+{
+ "name": "yusuf1-r3",
+ "model": "SG161222/RealVisXL_V4.0",
+ "license": "CreativeML OpenRAIL-M (model); outputs ours",
+ "shots": [
+  {
+   "id": "king_sleep",
+   "prompt": "an ancient Egyptian king asleep in a grand bed in a palace bedchamber at night, covered by a white linen sheet up to his chin, troubled expression, moonlight through painted columns, photorealistic, cinematic, 35mm film, epic historical film still",
+   "seed": 9911,
+   "sec": 346.5
+  },
+  {
+   "id": "king_sleep2",
+   "prompt": "an ancient Egyptian royal bedchamber at night, a gilded bed with white linen sheets, a gold crown resting on a table beside it, moonlight through painted columns, mysterious, no people, photorealistic, cinematic, 35mm film",
+   "seed": 9912,
+   "sec": 317.3
+  }
+ ]
+}
