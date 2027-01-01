@@ -1,0 +1,41 @@
+{
+ "name": "lastone-ep10",
+ "style": "hand painted theatre backdrop, gouache painting, layered silhouettes, soft light in the centre, atmospheric depth, miniature stage scenery",
+ "negative": "people, person, man, woman, crowd, animal, text, letters, sign, watermark, logo, signature, frame, border, blurry, lowres, cartoon, photo, airplane, aircraft, plane",
+ "width": 576,
+ "height": 1024,
+ "steps": 7,
+ "cfg": 1.6,
+ "shots": [
+  {
+   "id": "sky1",
+   "prompt": "high altitude sky above a vast sea of soft white clouds, deep blue stratosphere above, bright morning sunlight, empty sky",
+   "seed": 10100
+  },
+  {
+   "id": "sky2",
+   "prompt": "high altitude sky above a vast sea of soft white clouds, deep blue stratosphere above, bright morning sunlight, empty sky",
+   "seed": 10137
+  },
+  {
+   "id": "dusk1",
+   "prompt": "glowing orange sunset horizon above a sea of purple clouds seen from high altitude, violet and gold sky, calm, empty sky",
+   "seed": 10200
+  },
+  {
+   "id": "dusk2",
+   "prompt": "glowing orange sunset horizon above a sea of purple clouds seen from high altitude, violet and gold sky, calm, empty sky",
+   "seed": 10237
+  },
+  {
+   "id": "hangar1",
+   "prompt": "empty huge museum hangar interior, tall steel roof trusses, large bright windows, soft cream and teal light, polished floor",
+   "seed": 10300
+  },
+  {
+   "id": "hangar2",
+   "prompt": "empty huge museum hangar interior, tall steel roof trusses, large bright windows, soft cream and teal light, polished floor",
+   "seed": 10337
+  }
+ ]
+}
