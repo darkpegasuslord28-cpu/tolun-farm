@@ -32,10 +32,10 @@ const Oda={
   tekrar(){if(O.faz!='sonuc')return;if(O.ku&&!O.ku.bit)return this.kupaDevam();const s=O.ku?'kupa':O.o;O.faz='lobi';O.sec=s;this.basla()},
   lobi(){O.faz='lobi';O.g=null;O.ku=null;O.p=O.p.filter(p=>p.on&&!p.bot);for(const p of O.p)p.hz=p.i?0:1;this.yay()},
   // ---- katılan taraf
-  katil(kod,ad,a){O=null;BEN=-1;FARK=-1e15;let an=otu.al('an'+kod);if(!an){an=rastKod(20);otu.yaz('an'+kod,an)}const gel=()=>{FARK=-1e15;this.sz=saat();Ag.yolla({t:'gel',an,ad,a})};clearInterval(this.iv);
-    Ag.kur(kod,false,{acildi:gel,yok:()=>App.durum(T('sahipBekle')),hata:()=>App.durum(T('koptu')),koptu:()=>App.durum(T('koptu')),mesaj:m=>{this.sz=saat();
+  katil(kod,ad,a){O=null;BEN=-1;FARK=-1e15;let an=otu.al('an'+kod);if(!an){an=rastKod(20);otu.yaz('an'+kod,an)}const gel=()=>{FARK=-1e15;this.sz=saat();Ag.yolla({t:'gel',an,ad,a})};clearInterval(this.iv);let yk=0,ilk=saat();
+    Ag.kur(kod,false,{acildi:gel,yok:()=>{yk=1;App.durum(T('sahipBekle'));clearTimeout(this.yz);this.yz=setTimeout(()=>yk=0,9000)},hata:()=>App.durum(T('koptu')),koptu:()=>App.durum(T('koptu')),mesaj:m=>{this.sz=saat();
       if(m.t=='d'){if(!m.o||!Array.isArray(m.o.p))return;FARK=Math.max(FARK,m.o.z-saat());O=m.o;if(BEN>=0)App.durum('');App.guncelle()}else if(m.t=='nbz')FARK=Math.max(FARK,num(m.z,0,1e15)-saat());else if(m.t=='sen'){BEN=m.i;App.durum('');App.guncelle()}else if(m.t=='kim')gel();else if(m.t=='at'||m.t=='dolu'||m.t=='son'){this.birak();App.bitti(T(m.t=='at'?'atildin':m.t=='dolu'?'dolu':'kapandi'))}else App.mesaj(m)}});
-    this.iv=setInterval(()=>{Ag.yolla({t:'bip'});if(Ag.acik&&saat()-this.sz>8500)App.durum(T('sahipBekle'));if(Ag.acik&&BEN<0&&O==null)gel()},2500)},
+    ilk=saat();this.iv=setInterval(()=>{if(Ag.acik)ilk=saat();else if(!yk&&saat()-ilk>16000)App.durum(T('agYok'));Ag.yolla({t:'bip'});if(Ag.acik&&saat()-this.sz>8500)App.durum(T('sahipBekle'));if(Ag.acik&&BEN<0&&O==null)gel()},2500)},
   iste(m){if(evim())this.istek(0,m);else Ag.yolla(m)},
   birak(){clearInterval(this.iv);if(evim()){Ag.yolla({t:'son'});otu.yaz('ev',null)}else Ag.yolla({t:'cik'});const n=Ag.no;O=null;BEN=-1;setTimeout(()=>{if(Ag.no==n)Ag.kapat()},250)}};
 const yap=m=>Oda.iste({t:'is',m});
