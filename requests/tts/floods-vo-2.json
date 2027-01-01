@@ -1,0 +1,270 @@
+{
+ "name": "floods-vo",
+ "lang": "en",
+ "voices": {
+  "n": {
+   "ref": "url:https://raw.githubusercontent.com/darkpegasuslord28-cpu/tolun-farm/main/refs/docnar_en.wav"
+  }
+ },
+ "lines": [
+  {
+   "id": "4546a1b89f_1",
+   "voice": "n",
+   "text": "Water pours out, spreads across the land, and drowns them both.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "36c4fa426c_3",
+   "voice": "n",
+   "text": "What they found comes at the end of this story.",
+   "exag": 0.8,
+   "cfg": 0.3
+  },
+  {
+   "id": "457b397caa_3",
+   "voice": "n",
+   "text": "China.",
+   "exag": 0.6,
+   "cfg": 0.5
+  },
+  {
+   "id": "797be42ecc_1",
+   "voice": "n",
+   "text": "Is it something in the human mind?",
+   "exag": 0.5,
+   "cfg": 0.3
+  },
+  {
+   "id": "b19dd958a7_0",
+   "voice": "n",
+   "text": "In the Sumerian version, the flood hero is a king called Ziusudra.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "3d048b781b_1",
+   "voice": "n",
+   "text": "The kings before the flood, and the kings after it.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "2b07bf7e43_0",
+   "voice": "n",
+   "text": "He hadn't.",
+   "exag": 0.6,
+   "cfg": 0.5
+  },
+  {
+   "id": "4700237591_1",
+   "voice": "n",
+   "text": "But for the people of one small world between two rivers, it may have felt exactly like the end.",
+   "exag": 0.4,
+   "cfg": 0.3
+  },
+  {
+   "id": "2dc1e58303_0",
+   "voice": "n",
+   "text": "In later tellings, Manu keeps it in a jar.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "dc6747b5a6_1",
+   "voice": "n",
+   "text": "Build a ship, and on that day, tie it to my horn.",
+   "exag": 0.7,
+   "cfg": 0.35
+  },
+  {
+   "id": "c5eee0c5a1_1",
+   "voice": "n",
+   "text": "The first avatar of the god Vishnu.",
+   "exag": 0.58,
+   "cfg": 0.45
+  },
+  {
+   "id": "1168d44109_0",
+   "voice": "n",
+   "text": "But the Titan Prometheus warns his son, Deucalion.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "8c55be0e1e_0",
+   "voice": "n",
+   "text": "When the water falls, the chest touches ground on Mount Parnassus.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "47f63e2021_1",
+   "voice": "n",
+   "text": "Cover your head, and throw the bones of your mother behind your shoulder.",
+   "exag": 0.5,
+   "cfg": 0.3
+  },
+  {
+   "id": "c10e806644_0",
+   "voice": "n",
+   "text": "The poet Pindar wrote that the stones gave the people their name.",
+   "exag": 0.58,
+   "cfg": 0.45
+  },
+  {
+   "id": "54e168f6a5_0",
+   "voice": "n",
+   "text": "A man named Gun is chosen to stop it.",
+   "exag": 0.7,
+   "cfg": 0.35
+  },
+  {
+   "id": "37d7bdf63d_0",
+   "voice": "n",
+   "text": "Then his son takes over.",
+   "exag": 0.6,
+   "cfg": 0.5
+  },
+  {
+   "id": "e5e4c7127f_1",
+   "voice": "n",
+   "text": "Once, his wife is giving birth.",
+   "exag": 0.4,
+   "cfg": 0.3
+  },
+  {
+   "id": "f022f27213_1",
+   "voice": "n",
+   "text": "Then, in twenty sixteen, geologists published something in the journal Science.",
+   "exag": 0.5,
+   "cfg": 0.3
+  },
+  {
+   "id": "ccafb63bc3_0",
+   "voice": "n",
+   "text": "The water rose as high as thirty-eight metres above today's river.",
+   "exag": 0.7,
+   "cfg": 0.35
+  },
+  {
+   "id": "fc8380dc08_2",
+   "voice": "n",
+   "text": "Other scholars doubt the Xia dynasty even existed.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "b0669e051a_1",
+   "voice": "n",
+   "text": "His copy is how it survived.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "d20950f985_2",
+   "voice": "n",
+   "text": "But there is nothing in their hearts, and nothing in their minds.",
+   "exag": 0.7,
+   "cfg": 0.35
+  },
+  {
+   "id": "25e543bc9f_0",
+   "voice": "n",
+   "text": "The few wooden people left, the story says, became the monkeys of the forest.",
+   "exag": 0.58,
+   "cfg": 0.45
+  },
+  {
+   "id": "6a4fcabc25_0",
+   "voice": "n",
+   "text": "So why?",
+   "exag": 0.6,
+   "cfg": 0.5
+  },
+  {
+   "id": "71326b8d92_2",
+   "voice": "n",
+   "text": "And they explained them with a flood.",
+   "exag": 0.58,
+   "cfg": 0.45
+  },
+  {
+   "id": "b00f1eddf0_0",
+   "voice": "n",
+   "text": "Their idea: the Black Sea was once a lower freshwater lake.",
+   "exag": 0.7,
+   "cfg": 0.35
+  },
+  {
+   "id": "a8ef5a338c_0",
+   "voice": "n",
+   "text": "But these are all local floods.",
+   "exag": 0.5,
+   "cfg": 0.3
+  },
+  {
+   "id": "4762dc0c25_0",
+   "voice": "n",
+   "text": "Coastlines were far out.",
+   "exag": 0.6,
+   "cfg": 0.5
+  },
+  {
+   "id": "ec4f9e4544_0",
+   "voice": "n",
+   "text": "In one burst, about fourteen and a half thousand years ago, the sea rose between sixteen and twenty-five metres in about four or five centuries.",
+   "exag": 0.7,
+   "cfg": 0.35
+  },
+  {
+   "id": "4e43f3c945_0",
+   "voice": "n",
+   "text": "Its people fished and hunted there.",
+   "exag": 0.7,
+   "cfg": 0.35
+  },
+  {
+   "id": "913eccfd53_0",
+   "voice": "n",
+   "text": "Some researchers wonder whether that drowned valley lies somewhere behind the oldest Mesopotamian flood stories.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "728c8273d4_1",
+   "voice": "n",
+   "text": "All describe a time when the coast was further out, and the sea came in.",
+   "exag": 0.58,
+   "cfg": 0.45
+  },
+  {
+   "id": "d7f6621776_1",
+   "voice": "n",
+   "text": "How deep the water is at each place, and when it was last dry land.",
+   "exag": 0.5,
+   "cfg": 0.3
+  },
+  {
+   "id": "65e691c6fb_0",
+   "voice": "n",
+   "text": "Not everyone agrees.",
+   "exag": 0.6,
+   "cfg": 0.5
+  },
+  {
+   "id": "ed798aba1b_1",
+   "voice": "n",
+   "text": "There were thousands.",
+   "exag": 0.73,
+   "cfg": 0.45
+  },
+  {
+   "id": "61b0bc4039_1",
+   "voice": "n",
+   "text": "And people have always told stories about what they lost.",
+   "exag": 0.45,
+   "cfg": 0.5
+  }
+ ]
+}
