@@ -1,0 +1,42 @@
+{
+ "name": "floods-b3",
+ "model": "SG161222/RealVisXL_V4.0",
+ "style": "",
+ "negative": "text, letters, watermark, logo, cartoon, anime, illustration, painting, nude, naked, nsfw, breasts, nipples, genitals, cleavage, bare chest, shirtless, modern clothing, sunglasses, deformed, blurry, lowres, extra limbs, extra fingers, monkey face, ape face, skull, skeleton, corpse, dead body, blood",
+ "width": 1024,
+ "height": 576,
+ "steps": 6,
+ "cfg": 1.5,
+ "shots": [
+  {
+   "id": "clay_layer",
+   "prompt": "close-up of an excavation trench wall showing a thick layer of clean grey water-laid clay between layers full of broken pottery shards, a measuring stick, sunlight, photorealistic, cinematic, dramatic lighting, highly detailed, 35mm film, documentary film still",
+   "seed": 9670
+  },
+  {
+   "id": "yu_door",
+   "prompt": "a simple ancient Chinese wooden house with warm light in the doorway at night, a man in a straw cloak walking past on the muddy path, seen from behind, photorealistic, cinematic, dramatic lighting, highly detailed, 35mm film, documentary film still",
+   "seed": 9810
+  },
+  {
+   "id": "glacier_melt",
+   "prompt": "a melting ice sheet with rivers of meltwater pouring into the sea, huge icebergs breaking off, aerial, photorealistic, cinematic, dramatic lighting, highly detailed, 35mm film, documentary film still",
+   "seed": 9950
+  },
+  {
+   "id": "tablet_macro",
+   "prompt": "extreme macro close-up of cuneiform wedge-shaped writing on a broken baked clay tablet, warm lamp light, shallow depth of field, photorealistic, cinematic, dramatic lighting, highly detailed, 35mm film, documentary film still",
+   "seed": 9649
+  },
+  {
+   "id": "dike_breaks",
+   "prompt": "an earth dam bursting, muddy flood water pouring through the breach, ancient China, dramatic, rain, photorealistic, cinematic, dramatic lighting, highly detailed, 35mm film, documentary film still",
+   "seed": 9789
+  },
+  {
+   "id": "strait_ancient",
+   "prompt": "a narrow strait between green wooded hills with a lake on one side and the sea on the other, no buildings, ancient landscape, aerial, photorealistic, cinematic, dramatic lighting, highly detailed, 35mm film, documentary film still",
+   "seed": 9929
+  }
+ ]
+}

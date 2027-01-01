@@ -1,0 +1,42 @@
+{
+ "name": "floods-b4",
+ "model": "SG161222/RealVisXL_V4.0",
+ "style": "",
+ "negative": "text, letters, watermark, logo, cartoon, anime, illustration, painting, nude, naked, nsfw, breasts, nipples, genitals, cleavage, bare chest, shirtless, modern clothing, sunglasses, deformed, blurry, lowres, extra limbs, extra fingers, monkey face, ape face, skull, skeleton, corpse, dead body, blood",
+ "width": 1024,
+ "height": 576,
+ "steps": 6,
+ "cfg": 1.5,
+ "shots": [
+  {
+   "id": "fish_jar",
+   "prompt": "a small golden fish swimming in a round clay water pot, oil lamp light, ancient Indian courtyard, close-up, photorealistic, cinematic, dramatic lighting, highly detailed, 35mm film, documentary film still",
+   "seed": 9705
+  },
+  {
+   "id": "noodle_bowl",
+   "prompt": "an ancient brown clay bowl overturned on dark earth with thin yellow noodles inside, archaeological find, close-up, soft light, photorealistic, cinematic, dramatic lighting, highly detailed, 35mm film, documentary film still",
+   "seed": 9845
+  },
+  {
+   "id": "gulf_plain",
+   "prompt": "a vast fertile river valley with palm groves, marshes and winding rivers under a warm sky, where the Persian Gulf is today, aerial, golden light, photorealistic, cinematic, dramatic lighting, highly detailed, 35mm film, documentary film still",
+   "seed": 9985
+  },
+  {
+   "id": "euphrates_flood",
+   "prompt": "an ancient mudbrick town beside a great river in flood, brown water spreading over fields and around the houses, palm trees half submerged, aerial view, overcast, photorealistic, cinematic, dramatic lighting, highly detailed, 35mm film, documentary film still",
+   "seed": 9684
+  },
+  {
+   "id": "landslide_dam",
+   "prompt": "a gigantic landslide of rock and earth blocking a river in a deep mountain gorge, a lake forming behind it, dust in the air, aerial view, photorealistic, cinematic, dramatic lighting, highly detailed, 35mm film, documentary film still",
+   "seed": 9824
+  },
+  {
+   "id": "doggerland_life",
+   "prompt": "mesolithic hunter-gatherers in hide clothing fishing from a dugout canoe in a vast green wetland, reeds, birds, misty morning, seen from a distance, photorealistic, cinematic, dramatic lighting, highly detailed, 35mm film, documentary film still",
+   "seed": 9964
+  }
+ ]
+}
