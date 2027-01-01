@@ -1,0 +1,144 @@
+{
+ "name": "floods-sb",
+ "lang": "en",
+ "voices": {
+  "n": {
+   "ref": "url:https://raw.githubusercontent.com/darkpegasuslord28-cpu/tolun-farm/main/refs/docnar_en.wav"
+  }
+ },
+ "lines": [
+  {
+   "id": "f4ff317c3b_0",
+   "voice": "n",
+   "text": "A fish saved the world.",
+   "exag": 0.95,
+   "cfg": 0.3
+  },
+  {
+   "id": "83c85f3863_0",
+   "voice": "n",
+   "text": "An ancient Indian king, Manu, is offering water in his cupped hands.",
+   "exag": 0.5,
+   "cfg": 0.3
+  },
+  {
+   "id": "9ee0305ff0_0",
+   "voice": "n",
+   "text": "A tiny fish is in his palms.",
+   "exag": 0.58,
+   "cfg": 0.45
+  },
+  {
+   "id": "9ee0305ff0_1",
+   "voice": "n",
+   "text": "Protect me, it says, and I will save you.",
+   "exag": 0.58,
+   "cfg": 0.45
+  },
+  {
+   "id": "2c309de65a_0",
+   "voice": "n",
+   "text": "He keeps it in a jar.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "2c309de65a_1",
+   "voice": "n",
+   "text": "It outgrows the jar.",
+   "exag": 0.6,
+   "cfg": 0.5
+  },
+  {
+   "id": "2c309de65a_2",
+   "voice": "n",
+   "text": "Then a pond.",
+   "exag": 0.6,
+   "cfg": 0.5
+  },
+  {
+   "id": "2c309de65a_3",
+   "voice": "n",
+   "text": "Then the ocean.",
+   "exag": 0.6,
+   "cfg": 0.5
+  },
+  {
+   "id": "51b7e80179_0",
+   "voice": "n",
+   "text": "Then it warns him.",
+   "exag": 0.85,
+   "cfg": 0.35
+  },
+  {
+   "id": "51b7e80179_1",
+   "voice": "n",
+   "text": "A flood is coming.",
+   "exag": 0.85,
+   "cfg": 0.35
+  },
+  {
+   "id": "51b7e80179_2",
+   "voice": "n",
+   "text": "Build a ship.",
+   "exag": 0.85,
+   "cfg": 0.35
+  },
+  {
+   "id": "774edd18b0_0",
+   "voice": "n",
+   "text": "The waters rise.",
+   "exag": 0.85,
+   "cfg": 0.35
+  },
+  {
+   "id": "774edd18b0_1",
+   "voice": "n",
+   "text": "Manu ties his ship to the fish's horn, and it pulls him to the northern mountains.",
+   "exag": 0.7,
+   "cfg": 0.35
+  },
+  {
+   "id": "1c596e2d1e_0",
+   "voice": "n",
+   "text": "That fish is Matsya.",
+   "exag": 0.73,
+   "cfg": 0.45
+  },
+  {
+   "id": "1c596e2d1e_1",
+   "voice": "n",
+   "text": "The first avatar of the god Vishnu.",
+   "exag": 0.58,
+   "cfg": 0.45
+  },
+  {
+   "id": "f5097a9068_0",
+   "voice": "n",
+   "text": "And India is not alone.",
+   "exag": 0.73,
+   "cfg": 0.45
+  },
+  {
+   "id": "f5097a9068_1",
+   "voice": "n",
+   "text": "Greece, China, the Maya.",
+   "exag": 0.73,
+   "cfg": 0.45
+  },
+  {
+   "id": "f5097a9068_2",
+   "voice": "n",
+   "text": "They all tell of a great flood.",
+   "exag": 0.58,
+   "cfg": 0.45
+  },
+  {
+   "id": "f5097a9068_3",
+   "voice": "n",
+   "text": "Why?",
+   "exag": 0.73,
+   "cfg": 0.45
+  }
+ ]
+}
