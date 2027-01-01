@@ -1,3 +1,3 @@
-const K=['giris','tek','grup','oyun'],al=async a=>{try{const r=await fetch('https://abacus.jasoncameron.dev/get/tolunonline/'+a);return r.status==404?0:r.ok?(await r.json()).value:'?'}catch{return'?'}};
+const K=['giris','tek','grup','oyun','tren'],al=async a=>{try{const r=await fetch('https://abacus.jasoncameron.dev/get/tolunonline/'+a);return r.status==404?0:r.ok?(await r.json()).value:'?'}catch{return'?'}};
 (async()=>{const t=document.getElementById('t'),sat=async(ad,ek,c)=>{const r=t.insertRow();r.className=c||'';r.insertCell().textContent=ad;for(const k of K)r.insertCell().textContent=await al(k+ek)};
   await sat('Toplam','','t');for(let g=0;g<7;g++){const d=new Date(Date.now()+108e5-g*864e5),z=d.toISOString().slice(0,10);if(z<'2027-01-01')break;await sat(z.slice(8)+'.'+z.slice(5,7),'-'+z.replace(/-/g,''))}})();

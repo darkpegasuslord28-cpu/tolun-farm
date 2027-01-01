@@ -19,3 +19,8 @@ Tarayıcıda, indirmeden ve üyeliksiz arkadaş oyunları. Adres: /tolun-farm/on
 
 ## Yayından önce
 3 sekme `?net=bc` ile oda, üç oyun, kupa, yenileme, çıkarma; 360 genişlik, yatay telefon, masaüstü; altı dil; konsolda hata yok.
+
+## Gece Treni (gece-treni/)
+motor.js çizim ve karakterler, tren.js vagonlar/ışık/manzara, kural.js kurallar (yalnız oda sahibi çalıştırır), ekran.js arayüz, ag.js ağ+mikrofon, ses.js ses. Roller herkese yayılan G içinde YOKTUR, yalnız sahibine `oz` ile gider; böyle kalmalı.
+Denge ölçümü: test/gece_denge.py 60 geceyi hızla oynatır; yolcu ve köstebek kazançları %40-60 arasında kalmalı.
+Karakterler Microsoft Rocketbox (MIT), modeller Poly Haven (CC0), kayıtlar BigSoundBank (CC0), yazı tipleri OFL.
