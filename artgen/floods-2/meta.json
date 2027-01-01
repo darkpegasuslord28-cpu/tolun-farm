@@ -1,0 +1,85 @@
+{
+ "name": "floods-2",
+ "model": "SG161222/RealVisXL_V4.0",
+ "license": "CreativeML OpenRAIL-M (model); outputs ours",
+ "shots": [
+  {
+   "id": "waterbag",
+   "prompt": "an old animal-skin water bag lying torn on red rocks, water pouring out and spreading across dry ground toward the horizon, low golden sun, close-up, photorealistic, cinematic, dramatic lighting, highly detailed, 35mm film, documentary film still",
+   "seed": 9107,
+   "sec": 166.7
+  },
+  {
+   "id": "mesopotamia_marsh",
+   "prompt": "reed marshes of southern Iraq at dawn, a traditional reed boat on still water, a mudbrick village and palms in the distance, mist, photorealistic, cinematic, dramatic lighting, highly detailed, 35mm film, documentary film still",
+   "seed": 9142,
+   "sec": 160.4
+  },
+  {
+   "id": "mound_desert",
+   "prompt": "a large earth mound of ancient ruins in a flat desert plain in southern Iraq, lonely, golden hour, wide, photorealistic, cinematic, dramatic lighting, highly detailed, 35mm film, documentary film still",
+   "seed": 9177,
+   "sec": 160.2
+  },
+  {
+   "id": "giant_fish",
+   "prompt": "an enormous golden fish with a single long horn on its head rising from a stormy dark ocean, giant waves, lightning, mythical, epic, photorealistic, cinematic, dramatic lighting, highly detailed, 35mm film, documentary film still",
+   "seed": 9212,
+   "sec": 160.8
+  },
+  {
+   "id": "parnassus",
+   "prompt": "a rocky Greek mountain peak emerging above flood water, a wooden chest resting on the wet rocks, clouds parting, sunlight, photorealistic, cinematic, dramatic lighting, highly detailed, 35mm film, documentary film still",
+   "seed": 9247,
+   "sec": 158.9
+  },
+  {
+   "id": "gun_dikes",
+   "prompt": "ancient Chinese workers in straw hats and hemp clothes building a tall earth embankment against a rising flood in heavy rain, baskets of soil, photorealistic, cinematic, dramatic lighting, highly detailed, 35mm film, documentary film still",
+   "seed": 9282,
+   "sec": 160.1
+  },
+  {
+   "id": "jishi_gorge",
+   "prompt": "a narrow steep red rock gorge with the Yellow River flowing through it, Qinghai, China, dramatic light, wide, photorealistic, cinematic, dramatic lighting, highly detailed, 35mm film, documentary film still",
+   "seed": 9317,
+   "sec": 161.8
+  },
+  {
+   "id": "maya_highlands",
+   "prompt": "misty green highlands of Guatemala with volcanoes in the distance, pine forests, a small colonial town church, early morning, photorealistic, cinematic, dramatic lighting, highly detailed, 35mm film, documentary film still",
+   "seed": 9352,
+   "sec": 161.6
+  },
+  {
+   "id": "monkeys_canopy",
+   "prompt": "spider monkeys in the canopy of a misty Central American rainforest, sunlight rays, photorealistic, cinematic, dramatic lighting, highly detailed, 35mm film, documentary film still",
+   "seed": 9387,
+   "sec": 160.7
+  },
+  {
+   "id": "river_floodplain",
+   "prompt": "a wide river flooding its floodplain around ancient farm fields and small villages, aerial view, golden light, photorealistic, cinematic, dramatic lighting, highly detailed, 35mm film, documentary film still",
+   "seed": 9422,
+   "sec": 161.5
+  },
+  {
+   "id": "sea_creeping",
+   "prompt": "waves creeping into a coastal forest, drowned dead trees standing in sea water, grey morning, photorealistic, cinematic, dramatic lighting, highly detailed, 35mm film, documentary film still",
+   "seed": 9457,
+   "sec": 162.0
+  },
+  {
+   "id": "campfire_coast",
+   "prompt": "a small campfire on a coastal dune at night under the Milky Way, the sea beyond, distant seated figures as dark silhouettes, photorealistic, cinematic, dramatic lighting, highly detailed, 35mm film, documentary film still",
+   "seed": 9492,
+   "sec": 163.1
+  },
+  {
+   "id": "sea_wall",
+   "prompt": "waves crashing against a modern concrete sea wall in the Netherlands, grey stormy sky, photorealistic, cinematic, dramatic lighting, highly detailed, 35mm film, documentary film still",
+   "seed": 9527,
+   "sec": 162.9
+  }
+ ]
+}
