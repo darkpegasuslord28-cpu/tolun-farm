@@ -1,0 +1,72 @@
+{
+ "name": "floods-5",
+ "model": "SG161222/RealVisXL_V4.0",
+ "style": "",
+ "negative": "text, letters, watermark, logo, cartoon, anime, illustration, painting, nude, naked, nsfw, breasts, nipples, genitals, cleavage, bare chest, shirtless, modern clothing, sunglasses, deformed, blurry, lowres, extra limbs, extra fingers, monkey face, ape face, skull, skeleton, corpse, dead body, blood",
+ "width": 1024,
+ "height": 576,
+ "steps": 6,
+ "cfg": 1.5,
+ "shots": [
+  {
+   "id": "flood_storm_ancient",
+   "prompt": "a small ancient wooden boat in a violent storm on a vast flood, giant waves, lightning, black clouds, epic, photorealistic, cinematic, dramatic lighting, highly detailed, 35mm film, documentary film still",
+   "seed": 9128
+  },
+  {
+   "id": "woolley_pit",
+   "prompt": "a 1929 archaeologist in a pith helmet and khaki shirt standing at the bottom of a very deep narrow excavation shaft in Iraq, layered earth walls, ladder, sunlight from above, photorealistic, cinematic, dramatic lighting, highly detailed, 35mm film, documentary film still",
+   "seed": 9163
+  },
+  {
+   "id": "fish_hands",
+   "prompt": "close-up of two cupped hands holding clear water with a tiny silver fish swimming inside, river and dawn light behind, macro, photorealistic, cinematic, dramatic lighting, highly detailed, 35mm film, documentary film still",
+   "seed": 9198
+  },
+  {
+   "id": "greek_storm",
+   "prompt": "lightning striking over the mountains and sea of ancient Greece, dark storm clouds, a small temple on a hill, dramatic, photorealistic, cinematic, dramatic lighting, highly detailed, 35mm film, documentary film still",
+   "seed": 9233
+  },
+  {
+   "id": "throw_stones",
+   "prompt": "an ancient Greek man and woman in long robes with veiled heads walking down a mountain slope, tossing stones over their shoulders, seen from behind, misty dawn, photorealistic, cinematic, dramatic lighting, highly detailed, 35mm film, documentary film still",
+   "seed": 9268
+  },
+  {
+   "id": "yu_channels",
+   "prompt": "hundreds of ancient Chinese workers digging a wide channel to drain a flooded valley, a leader in a straw hat working among them, mud, water flowing away, epic wide, photorealistic, cinematic, dramatic lighting, highly detailed, 35mm film, documentary film still",
+   "seed": 9303
+  },
+  {
+   "id": "flood_valley",
+   "prompt": "a huge muddy flood filling a wide river valley in ancient China, villages swept away in the distance, aerial view, photorealistic, cinematic, dramatic lighting, highly detailed, 35mm film, documentary film still",
+   "seed": 9338
+  },
+  {
+   "id": "resin_rain",
+   "prompt": "dark sticky rain pouring onto thatched Maya huts at night, black sky, flood water in the village, ominous, photorealistic, cinematic, dramatic lighting, highly detailed, 35mm film, documentary film still",
+   "seed": 9373
+  },
+  {
+   "id": "fossil_shells",
+   "prompt": "fossil seashells embedded in limestone rock high on a mountainside, macro close-up, sunlight, photorealistic, cinematic, dramatic lighting, highly detailed, 35mm film, documentary film still",
+   "seed": 9408
+  },
+  {
+   "id": "iceage_coast",
+   "prompt": "an ice age coastal plain with grassland, rivers and pine forest far out where the sea is today, a small group of hunter-gatherers in furs walking, seen from a distance, golden light, photorealistic, cinematic, dramatic lighting, highly detailed, 35mm film, documentary film still",
+   "seed": 9443
+  },
+  {
+   "id": "north_sea_grey",
+   "prompt": "an empty grey North Sea under a stormy sky, waves, no land in sight, photorealistic, cinematic, dramatic lighting, highly detailed, 35mm film, documentary film still",
+   "seed": 9478
+  },
+  {
+   "id": "seafloor_underwater",
+   "prompt": "underwater view of a sandy seafloor with ancient drowned tree stumps and boulders, blue light, sun rays from the surface, photorealistic, cinematic, dramatic lighting, highly detailed, 35mm film, documentary film still",
+   "seed": 9513
+  }
+ ]
+}

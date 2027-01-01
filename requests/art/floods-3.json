@@ -1,0 +1,72 @@
+{
+ "name": "floods-3",
+ "model": "SG161222/RealVisXL_V4.0",
+ "style": "",
+ "negative": "text, letters, watermark, logo, cartoon, anime, illustration, painting, nude, naked, nsfw, breasts, nipples, genitals, cleavage, bare chest, shirtless, modern clothing, sunglasses, deformed, blurry, lowres, extra limbs, extra fingers, monkey face, ape face, skull, skeleton, corpse, dead body, blood",
+ "width": 1024,
+ "height": 576,
+ "steps": 6,
+ "cfg": 1.5,
+ "shots": [
+  {
+   "id": "rocks_underwater",
+   "prompt": "large rounded boulders lying under clear shallow sea water, seen half above and half below the surface, sunlight rays, split view, photorealistic, cinematic, dramatic lighting, highly detailed, 35mm film, documentary film still",
+   "seed": 9114
+  },
+  {
+   "id": "tablet_macro",
+   "prompt": "extreme macro close-up of cuneiform wedge-shaped writing on a broken baked clay tablet, warm lamp light, shallow depth of field, photorealistic, cinematic, dramatic lighting, highly detailed, 35mm film, documentary film still",
+   "seed": 9149
+  },
+  {
+   "id": "euphrates_flood",
+   "prompt": "an ancient mudbrick town beside a great river in flood, brown water spreading over fields and around the houses, palm trees half submerged, aerial view, overcast, photorealistic, cinematic, dramatic lighting, highly detailed, 35mm film, documentary film still",
+   "seed": 9184
+  },
+  {
+   "id": "boat_horn",
+   "prompt": "a small ancient wooden ship being towed by a thick rope tied to the horn of a gigantic golden fish through huge storm waves, mythical, epic wide, photorealistic, cinematic, dramatic lighting, highly detailed, 35mm film, documentary film still",
+   "seed": 9219
+  },
+  {
+   "id": "oracle_temple",
+   "prompt": "a ruined ancient Greek temple on a mountainside at night, moonlight, mist, an old man and a woman in long robes standing before it, seen from behind, photorealistic, cinematic, dramatic lighting, highly detailed, 35mm film, documentary film still",
+   "seed": 9254
+  },
+  {
+   "id": "dike_breaks",
+   "prompt": "an earth dam bursting, muddy flood water pouring through the breach, ancient China, dramatic, rain, photorealistic, cinematic, dramatic lighting, highly detailed, 35mm film, documentary film still",
+   "seed": 9289
+  },
+  {
+   "id": "landslide_dam",
+   "prompt": "a gigantic landslide of rock and earth blocking a river in a deep mountain gorge, a lake forming behind it, dust in the air, aerial view, photorealistic, cinematic, dramatic lighting, highly detailed, 35mm film, documentary film still",
+   "seed": 9324
+  },
+  {
+   "id": "mud_figure",
+   "prompt": "a small human figure made of wet mud melting and dissolving in the rain into a puddle, night, close-up, photorealistic, cinematic, dramatic lighting, highly detailed, 35mm film, documentary film still",
+   "seed": 9359
+  },
+  {
+   "id": "maize_field",
+   "prompt": "a golden maize field in the Guatemalan highlands at sunset, ripe corn cobs, volcanoes behind, photorealistic, cinematic, dramatic lighting, highly detailed, 35mm film, documentary film still",
+   "seed": 9394
+  },
+  {
+   "id": "strait_ancient",
+   "prompt": "a narrow strait between green wooded hills with a lake on one side and the sea on the other, no buildings, ancient landscape, aerial, photorealistic, cinematic, dramatic lighting, highly detailed, 35mm film, documentary film still",
+   "seed": 9429
+  },
+  {
+   "id": "doggerland_life",
+   "prompt": "mesolithic hunter-gatherers in hide clothing fishing from a dugout canoe in a vast green wetland, reeds, birds, misty morning, seen from a distance, photorealistic, cinematic, dramatic lighting, highly detailed, 35mm film, documentary film still",
+   "seed": 9464
+  },
+  {
+   "id": "kangaroo_plain",
+   "prompt": "kangaroos grazing on a wide grassy plain at dusk, gum trees, golden light, Australia, photorealistic, cinematic, dramatic lighting, highly detailed, 35mm film, documentary film still",
+   "seed": 9499
+  }
+ ]
+}
