@@ -1,0 +1,22 @@
+{
+ "name": "merer-r4",
+ "model": "SG161222/RealVisXL_V4.0",
+ "style": "",
+ "negative": "text, letters, watermark, logo, signature, cartoon, anime, illustration, painting, nude, naked, nsfw, breasts, nipples, genitals, cleavage, bare chest, shirtless, topless, revealing clothing, modern clothing, sunglasses, modern buildings, cars, power lines, electric lamp, deformed, blurry, lowres, extra limbs, extra fingers, monkey face, ape face, skulls, camels, stepped pyramid, steps, ruined, eroded, tourists",
+ "width": 1024,
+ "height": 576,
+ "steps": 6,
+ "cfg": 1.5,
+ "shots": [
+  {
+   "id": "pyramid_white",
+   "prompt": "a colossal pyramid covered in flawless smooth white polished limestone casing like white marble, perfectly flat triangular faces without any steps or visible blocks, a golden capstone at the tip, gleaming in the sun, palm trees and the green Nile valley in front, epic wide shot, photorealistic, cinematic, highly detailed, 35mm film, epic historical film still, ancient Egypt",
+   "seed": 5700
+  },
+  {
+   "id": "pyramid_white2",
+   "prompt": "an ancient Egyptian pyramid freshly completed, its faces perfectly smooth and brilliant white like snow, glowing in sunset light, tiny boats on the flooded river in the foreground, epic wide shot, photorealistic, cinematic, highly detailed, 35mm film, epic historical film still, ancient Egypt",
+   "seed": 5701
+  }
+ ]
+}
