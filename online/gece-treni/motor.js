@@ -1,9 +1,9 @@
 // Gece Treni: çizim. Işıklar odasının duvarını aşmaz, ay ışığı pencereden düşer, dışarısı gerçekten akar.
 const V3=(x,y,z)=>new THREE.Vector3(x,y,z),TEX={},M={},KN=1.42,TV=2.42;
-const U={uT:{value:0},uYol:{value:0},uHiz:{value:1},uAy:{value:1},uIst:{value:0},uSis:{value:0},
+const U={uT:{value:0},uYol:{value:0},uHiz:{value:1},uAy:{value:1},uIst:{value:0},uSis:{value:0},uTun:{value:0},
  uLp:{value:Array.from({length:8},()=>V3(0,-50,0))},uLc:{value:Array.from({length:8},()=>V3(0,0,0))},uLa:{value:Array.from({length:8},()=>V3())},uLb:{value:Array.from({length:8},()=>V3())},uAr:{value:Array.from({length:7},()=>V3(0,0,0))}};
 const ORTAK=`
-uniform sampler2D map,nrm;uniform float uT,uYol,uAy,uSis,uRf,uIsik;uniform vec3 uRenk,uLp[8],uLc[8],uLa[8],uLb[8],uAr[7];
+uniform sampler2D map,nrm;uniform float uT,uYol,uAy,uSis,uRf,uIsik,uTun;uniform vec3 uRenk,uLp[8],uLc[8],uLa[8],uLb[8],uAr[7];
 varying vec3 vP,vN;varying vec2 vU;
 vec3 bump(vec3 n,vec3 t){vec3 a=dFdx(vP),b=dFdy(vP);vec2 c=dFdx(vU),d=dFdy(vU);vec3 p=cross(b,n),q=cross(n,a);vec3 T=p*c.x+q*d.x,B=p*c.y+q*d.y;float m=inversesqrt(max(max(dot(T,T),dot(B,B)),1e-12));return normalize(T*m*t.x-B*m*t.y+n*t.z);}
 float ggx(vec3 n,vec3 v,vec3 l,float r){vec3 h=normalize(v+l);float a=r*r,d=max(dot(n,h),0.);d=d*d*(a*a-1.)+1.;return a*a/(3.14*d*d+1e-4)*max(dot(n,l),0.)*.25/(max(dot(l,h),.1)+.05);}
@@ -30,7 +30,7 @@ for(int i=0;i<8;i++){vec3 d=uLp[i]-vP;float l2=dot(d,d);vec3 s=vec3(.28,.05,.04)
  c+=uLc[i]*w*(alb*(max(dot(n,l),0.)*.86+.14)+min(ggx(n,v,l,r),6.)*.30);}
 float am=0.;for(int i=0;i<7;i++)am+=uAr[i].z*smoothstep(uAr[i].x-.1,uAr[i].x+.1,vP.x)*(1.-smoothstep(uAr[i].y-.1,uAr[i].y+.1,vP.x));
 c+=alb*am*vec3(1.,.80,.58)*(.62+.38*n.y);c+=alb*vec3(.010,.016,.030)*(1.+uAy);
-float ay=ayDus(vP,n)*uAy;c+=ay*vec3(.50,.68,1.)*(alb*1.5+ggx(n,v,vec3(.28,.55,.787),r)*.25);
+float ay=ayDus(vP,n)*uAy*(1.-uTun);c+=ay*vec3(.50,.68,1.)*(alb*1.5+ggx(n,v,vec3(.28,.55,.787),r)*.25);
 float dx=max(0.,1.42-abs(vP.z)),dy=max(0.,min(vP.y,2.45-vP.y));float ao=(1.-.45*exp(-dx*7.)*(1.-abs(ng.z)))*(1.-.5*exp(-dy*6.)*(1.-abs(ng.y)));
 if(vP.x>22.6&&vP.x<37.)ao*=1.-.4*exp(-abs(vP.z-.435)*9.)*(1.-abs(ng.z));c*=ao;
 c+=alb*uIsik;float d=length(cameraPosition-vP);c=mix(c,vec3(.10,.10,.11),uSis*(1.-exp(-d*.55)));

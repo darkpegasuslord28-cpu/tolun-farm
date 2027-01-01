@@ -7,7 +7,7 @@
 - "Bugün bunu oynayalım" dedirten az sayıda derin oyun. Her oyunun üstünde uzun çalışılır.
 - Mikrofon yalnız linkle girilen arkadaş odasında, herkes isteyince açar. Flörtlü içerik yalnız 18+ bölümünde.
 - SEÇİLEN OYUN: GECE TRENİ (Oğulcan 1 Ocak 18:10'da onayladı). İlk sürüm yayında: online/gece-treni/. Başka oyuna geçme.
-- Gece Treni sıradaki adımlar: 1) gerçek arkadaş denemesinden gelen sorunlar 2) durakta peron sahnesi ve durağa özel olay (her durak farklı) 3) yeni gizli işler ve roller 4) ikinci tren bölümü: çatı/kömür vagonu 5) altı dil. Her adımda test/gece_testi.py çalıştırılır.
+- Gece Treni sıradaki adımlar: 1) gerçek arkadaş denemesinden gelen sorunlar (ses onarımı 1 Ocak akşamı eklendi, telefonda doğrulanmadı) 2) durakta peron sahnesi ve durağa özel olay (her durak farklı) 3) yeni gizli işler ve roller 4) ikinci tren bölümü: çatı/kömür vagonu 5) altı dil. Her adımda test/gece_testi.py çalıştırılır.
 Adaylar: Gece Treni (gerilim, gizli rol), Saçma Mahkeme yeni hâli (komik, sesli ikna), Ses Hırsızı (korku, ses değişimi), Issız Ada (sohbet, ittifak).
 Şimdiki üç kısa oyun ilk büyük oyun çıkınca "ısınma" bölümüne iner.
 
@@ -22,6 +22,7 @@ Adaylar: Gece Treni (gerilim, gizli rol), Saçma Mahkeme yeni hâli (komik, sesl
 - Ekran görüntüsünden otomatik test dosyası
 
 ## Yapılanlar
+- 1 Oca akşam: ses onarımı, 14 sefer işi (3 küçük oyun + taşıma), yolcuların iş bitirerek kazanması, uzaktan kumanda, 3 köstebek türü, Dedektif/Bekçi/Gazeteci/Kaçak yolcu, tünel/fırtına/bilet kontrolü.
 - 1 Oca: Gece Treni ilk sürüm, tam ekran düğmesi, ana sayfada büyük tanıtım.
 - 1 Oca: gece bölümü yenilendi, Son Mum yabancılara uygun hâle geldi, yeni kapak.
 - 1 Oca: toplam sayaç (test/sayac.html). Denerken adrese ?say=0 ekle ki sayılmasın.

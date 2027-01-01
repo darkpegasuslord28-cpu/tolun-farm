@@ -1,0 +1,16 @@
+// Gece Treni: küçük işler. Üç çeşit: zamanlama, sıra, basınç. Oynarken etrafını görmeye devam edersin
+const Mini={ac:null,
+ basla(h){const tip=h.mini,e=document.createElement('div');e.id='mini';e.innerHTML=`<b>${h.n}</b><div class="mo"></div><button class="mx" aria-label="Bırak">×</button>`;$('#hud').append(e);$('.mx',e).onclick=()=>this.kapat();const o=$('.mo',e);this.ac={h,tip,e,t:0};const a=this.ac;ses('dugme',{v:.2,kuru:1});
+  if(tip=='zaman'){a.n=0;a.p=0;a.y=1;a.hd=rs2(.2,.7);o.innerHTML='<div class="zm"><u></u><i></i></div><div class="nk"></div><button class="an mb">Dur</button>';$('.mb',o).onpointerdown=v=>{v.preventDefault();if(a.ky>0)return;if(a.p>=a.hd&&a.p<=a.hd+.17){a.n++;ses('kapan2',{v:.35,hiz:1.3,kuru:1});if(a.n>=3)return this.tamam();a.hd=rs2(.08,.75)}else{a.ky=.5;ses('vur',{v:.3,kuru:1})}this.ciz()}}
+  else if(tip=='sira'){a.L=Array.from({length:4},()=>Math.random()*4|0);a.k=0;o.innerHTML='<div class="lm">'+[0,1,2,3].map(i=>`<button data-l="${i}"></button>`).join('')+'</div><p class="my">İzle</p>';a.g=-.7;for(const b of o.querySelectorAll('[data-l]'))b.onpointerdown=v=>{v.preventDefault();if(a.g<a.L.length*.62)return;const i=+b.dataset.l;this.yak(b);if(i==a.L[a.k]){if(++a.k>=a.L.length)this.tamam()}else{a.k=0;a.g=-.5;ses('vur',{v:.3,kuru:1});$('.my',o).textContent='Yanlış, yeniden izle'}}}
+  else{a.v=.1;a.s=0;a.hd=rs2(.45,.7);o.innerHTML='<div class="zm"><u></u><i></i></div><div class="dl"><i></i></div><button class="an mb">Basılı tut</button>';const b=$('.mb',o);b.onpointerdown=v=>{v.preventDefault();a.bas=1;try{b.setPointerCapture(v.pointerId)}catch{}};b.onpointerup=b.onpointercancel=()=>a.bas=0}
+  this.ciz()},
+ yak(b){b.classList.add('y');ses('dugme',{v:.35,hiz:.8+b.dataset.l*.25,kuru:1});setTimeout(()=>b.classList.remove('y'),330)},
+ ciz(){const a=this.ac;if(!a)return;const u=$('.zm u',a.e);if(u){u.style.left=a.hd*100+'%';u.style.width='17%'}const n=$('.nk',a.e);if(n)n.textContent='●'.repeat(a.n)+'○'.repeat(3-a.n)},
+ kare(dt){const a=this.ac;if(!a)return;a.t+=dt;if(a.tip=='zaman'){if(a.ky>0){a.ky-=dt;a.e.classList.toggle('kt',a.ky>0);return}a.p+=a.y*dt*(.62+a.n*.16);if(a.p>1){a.p=1;a.y=-1}if(a.p<0){a.p=0;a.y=1}$('.zm i',a.e).style.left=a.p*100+'%'}
+  else if(a.tip=='sira'){const o=a.g;a.g+=dt;for(let i=0;i<a.L.length;i++)if(o<i*.62&&a.g>=i*.62)this.yak(a.e.querySelector(`[data-l="${a.L[i]}"]`));if(o<a.L.length*.62&&a.g>=a.L.length*.62)$('.my',a.e).textContent='Aynı sırayla dokun'}
+  else{a.v=clamp(a.v+(a.bas?.62:-.48)*dt,0,1);const i=a.v>=a.hd&&a.v<=a.hd+.17;a.s=clamp(a.s+(i?dt/2.2:-dt*.5),0,1);$('.zm i',a.e).style.left=a.v*100+'%';$('.dl i',a.e).style.width=a.s*100+'%';if(a.s>=1)this.tamam()}},
+ tamam(){const h=this.ac.h;this.kapat();iste({f:'is',...h.d});ses('can',{v:.14,kuru:1});try{navigator.vibrate?.(40)}catch{}},
+ kapat(){this.ac?.e.remove();this.ac=null}};
+addEventListener('keydown',e=>{const a=Mini.ac;if(!a||e.repeat)return;if(e.code=='Space'||e.code=='KeyE')$('.mb',a.e)?.dispatchEvent(new PointerEvent('pointerdown',{pointerId:1}));if(/^Digit[1-4]$/.test(e.code))a.e.querySelector(`[data-l="${e.code[5]-1}"]`)?.dispatchEvent(new PointerEvent('pointerdown',{}));if(e.code=='Escape')Mini.kapat()});
+addEventListener('keyup',e=>{if((e.code=='Space'||e.code=='KeyE')&&Mini.ac)Mini.ac.bas=0});
