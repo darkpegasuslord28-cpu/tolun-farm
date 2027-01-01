@@ -1,19 +1,14 @@
 # TolunOnline yol planı
-Ölçü: tanımadığımız insanlar kendi odalarını kuruyor mu. Az ama çok iyi oyun; her hafta en fazla 1 yeni oyun.
-
-## Oğulcan'ın istekleri (1 Ocak 2027)
-- Zamanla birbirinden farklı çok oyun. Kimi yalnız eğlence, kimi sohbet odaklı.
-- Dil öğrenme ve kelime kapışması.
-- Kapak resmine bakan oyunun tarzını hemen anlasın; her oyunun kısa açıklaması olsun.
-- İleride: oyun başvuruları, güvenlik, günlük takip, gelir.
-
-## Sıradaki oyunlar (sırayla, biri bitmeden öbürüne geçme)
-1. Kelime Kapışması: resim çıkar, seçilen dildeki doğru kelimeyi ilk bulan alır. Herkes kendi dilinden öğrenir. Kapak: iki karakter arasında tek kelime balonu.
-2. Kim Daha? (sohbet): "Kim telefonunu daha çok kaybeder?" Herkes gizlice kişi seçer, sonuç açılınca konuşulur. Kapak: birbirini gösteren karakterler.
-3. Beni Ne Kadar Tanıyorsun? (sohbet): bir kişi cevaplar, ötekiler tahmin eder.
-4. Mahalle Karıştı: canlı sahnede birlikte koşturma (yeni görsel dünya ister).
-Sohbet oyunlarında site içi yazışma yok: soruyu oyun sorar, arkadaşlar yan yana ya da aramada konuşur.
-Kategori üçten fazla olunca "Sohbet" ve "Öğren" filtreleri eklenir.
+## YENİ YÖN (Oğulcan, 1 Ocak 2027 17:48) — önceki oyun listesinin yerine geçer
+- Kısa kısa art arda oyun İSTEMİYOR. Mikrofonla konuşulan, sosyal etkileşimi yüksek, arkadaşların birlikte 2-3 saat geçireceği oyunlar.
+- Her oyun ayrı bir evren: girince atmosfer değişsin (korku, komik, gerilim, sohbet). Hepsi aynı gibi durmasın.
+- Örnek verdiği his: Among Us, Goose Goose Duck, Son Mum. Bilindik fikirler değiştirilebilir ama bizimki özgün olur (ad, karakter, harita, görünüm kopyalanmaz).
+- Oyuncuların adı oyunun içinde geçsin. İkna işini oyuncular sesleriyle yapsın, hazır kart seçmesinler (Saçma Mahkeme böyle yenilenecek).
+- "Bugün bunu oynayalım" dedirten az sayıda derin oyun. Her oyunun üstünde uzun çalışılır.
+- Mikrofon yalnız linkle girilen arkadaş odasında, herkes isteyince açar. Flörtlü içerik yalnız 18+ bölümünde.
+- Hangi oyunun önce yapılacağını Oğulcan seçecek. SEÇMEDEN YENİ OYUNA BAŞLAMA.
+Adaylar: Gece Treni (gerilim, gizli rol), Saçma Mahkeme yeni hâli (komik, sesli ikna), Ses Hırsızı (korku, ses değişimi), Issız Ada (sohbet, ittifak).
+Şimdiki üç kısa oyun ilk büyük oyun çıkınca "ısınma" bölümüne iner.
 
 ## Eksikler
 - Gerçek telefonlarla deneme ve hız ölçümü (test/baglanti.html cihazın bağlantısını gösterir; bulut tarayıcıda WebRTC kapalı, orada hep OLMADI yazar)
