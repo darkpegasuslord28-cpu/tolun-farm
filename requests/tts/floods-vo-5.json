@@ -1,0 +1,270 @@
+{
+ "name": "floods-vo",
+ "lang": "en",
+ "voices": {
+  "n": {
+   "ref": "url:https://raw.githubusercontent.com/darkpegasuslord28-cpu/tolun-farm/main/refs/docnar_en.wav"
+  }
+ },
+ "lines": [
+  {
+   "id": "36c4fa426c_0",
+   "voice": "n",
+   "text": "A myth.",
+   "exag": 0.95,
+   "cfg": 0.3
+  },
+  {
+   "id": "457b397caa_0",
+   "voice": "n",
+   "text": "Mesopotamia.",
+   "exag": 0.6,
+   "cfg": 0.5
+  },
+  {
+   "id": "457b397caa_6",
+   "voice": "n",
+   "text": "Peoples who never met, separated by oceans, tell of the same thing.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "68ce2a7bb0_0",
+   "voice": "n",
+   "text": "Mesopotamia.",
+   "exag": 0.6,
+   "cfg": 0.5
+  },
+  {
+   "id": "ddea908911_0",
+   "voice": "n",
+   "text": "A god warns one man.",
+   "exag": 0.85,
+   "cfg": 0.35
+  },
+  {
+   "id": "f7bc657127_1",
+   "voice": "n",
+   "text": "Almost four metres of it.",
+   "exag": 0.73,
+   "cfg": 0.45
+  },
+  {
+   "id": "c69efd7f46_1",
+   "voice": "n",
+   "text": "Shuruppak, the city of the flood hero himself.",
+   "exag": 0.7,
+   "cfg": 0.35
+  },
+  {
+   "id": "57b1ef48b0_0",
+   "voice": "n",
+   "text": "A king named Manu is offering water in his cupped hands, when he finds a tiny fish in his palms.",
+   "exag": 0.5,
+   "cfg": 0.3
+  },
+  {
+   "id": "2dc1e58303_3",
+   "voice": "n",
+   "text": "Then a river.",
+   "exag": 0.6,
+   "cfg": 0.5
+  },
+  {
+   "id": "1d225bedd5_0",
+   "voice": "n",
+   "text": "Many read those mountains as the Himalayas.",
+   "exag": 0.58,
+   "cfg": 0.45
+  },
+  {
+   "id": "ec474d656d_2",
+   "voice": "n",
+   "text": "In India, a small act of kindness saves the world.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "77680e2133_0",
+   "voice": "n",
+   "text": "Deucalion and his wife Pyrrha float inside it for nine days and nights.",
+   "exag": 0.5,
+   "cfg": 0.3
+  },
+  {
+   "id": "782c7f1cd7_0",
+   "voice": "n",
+   "text": "They are alone.",
+   "exag": 0.5,
+   "cfg": 0.3
+  },
+  {
+   "id": "13aab83be3_2",
+   "voice": "n",
+   "text": "Her bones are stones.",
+   "exag": 0.73,
+   "cfg": 0.45
+  },
+  {
+   "id": "6821e790d6_1",
+   "voice": "n",
+   "text": "Here, nobody is being punished.",
+   "exag": 0.6,
+   "cfg": 0.5
+  },
+  {
+   "id": "e54bd069f9_1",
+   "voice": "n",
+   "text": "For nine years.",
+   "exag": 0.85,
+   "cfg": 0.35
+  },
+  {
+   "id": "37d7bdf63d_3",
+   "voice": "n",
+   "text": "Instead of walls, he digs channels, and lets the water go to the sea.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "f1037dee11_0",
+   "voice": "n",
+   "text": "The flood is tamed.",
+   "exag": 0.6,
+   "cfg": 0.5
+  },
+  {
+   "id": "846d6317b1_1",
+   "voice": "n",
+   "text": "For six to nine months, a lake grew behind it.",
+   "exag": 0.7,
+   "cfg": 0.35
+  },
+  {
+   "id": "13ad1f663b_1",
+   "voice": "n",
+   "text": "It's also famous for the oldest intact noodles ever found.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "922255e643_0",
+   "voice": "n",
+   "text": "The Popol Vuh.",
+   "exag": 0.6,
+   "cfg": 0.5
+  },
+  {
+   "id": "24eecdd9df_2",
+   "voice": "n",
+   "text": "But the mud body can't hold together, and dissolves into the water.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "87045bf9db_1",
+   "voice": "n",
+   "text": "And resin rains from the sky.",
+   "exag": 0.7,
+   "cfg": 0.35
+  },
+  {
+   "id": "980326c941_0",
+   "voice": "n",
+   "text": "Five peoples.",
+   "exag": 0.5,
+   "cfg": 0.3
+  },
+  {
+   "id": "87a4781069_0",
+   "voice": "n",
+   "text": "He concluded that water must once have covered the land.",
+   "exag": 0.58,
+   "cfg": 0.45
+  },
+  {
+   "id": "98ee5ff403_2",
+   "voice": "n",
+   "text": "And great rivers flood.",
+   "exag": 0.6,
+   "cfg": 0.5
+  },
+  {
+   "id": "3e50ff5f0f_0",
+   "voice": "n",
+   "text": "Later studies disagree.",
+   "exag": 0.6,
+   "cfg": 0.5
+  },
+  {
+   "id": "757972fe58_0",
+   "voice": "n",
+   "text": "To understand Australia, go back twenty thousand years.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "4762dc0c25_3",
+   "voice": "n",
+   "text": "And people.",
+   "exag": 0.6,
+   "cfg": 0.5
+  },
+  {
+   "id": "df78ef8af1_0",
+   "voice": "n",
+   "text": "In Europe, it swallowed a whole country.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "7ed4309aad_0",
+   "voice": "n",
+   "text": "By about seven thousand years ago, the land between Britain and Europe was gone.",
+   "exag": 0.4,
+   "cfg": 0.3
+  },
+  {
+   "id": "f54cead2bb_1",
+   "voice": "n",
+   "text": "And to the two brothers, and their bag of water.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "e3de84d1f0_2",
+   "voice": "n",
+   "text": "Until the sea broke in.",
+   "exag": 0.6,
+   "cfg": 0.5
+  },
+  {
+   "id": "c177b14932_0",
+   "voice": "n",
+   "text": "If they are right, these stories were passed from parent to child for several hundred generations.",
+   "exag": 0.58,
+   "cfg": 0.45
+  },
+  {
+   "id": "65e691c6fb_3",
+   "voice": "n",
+   "text": "Another said it can never be proved or disproved.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "86a4cc0491_2",
+   "voice": "n",
+   "text": "Waves from the sea.",
+   "exag": 0.6,
+   "cfg": 0.5
+  },
+  {
+   "id": "d184577f41_0",
+   "voice": "n",
+   "text": "Somewhere, someone is already telling the story of the next flood.",
+   "exag": 0.58,
+   "cfg": 0.45
+  }
+ ]
+}
