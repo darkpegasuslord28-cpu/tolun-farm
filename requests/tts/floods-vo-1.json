@@ -1,0 +1,270 @@
+{
+ "name": "floods-vo",
+ "lang": "en",
+ "voices": {
+  "n": {
+   "ref": "url:https://raw.githubusercontent.com/darkpegasuslord28-cpu/tolun-farm/main/refs/docnar_en.wav"
+  }
+ },
+ "lines": [
+  {
+   "id": "4546a1b89f_0",
+   "voice": "n",
+   "text": "The bag is torn open.",
+   "exag": 0.6,
+   "cfg": 0.5
+  },
+  {
+   "id": "36c4fa426c_2",
+   "voice": "n",
+   "text": "Scientists went and checked.",
+   "exag": 0.95,
+   "cfg": 0.3
+  },
+  {
+   "id": "457b397caa_2",
+   "voice": "n",
+   "text": "Greece.",
+   "exag": 0.6,
+   "cfg": 0.5
+  },
+  {
+   "id": "797be42ecc_0",
+   "voice": "n",
+   "text": "Did they copy each other?",
+   "exag": 0.5,
+   "cfg": 0.3
+  },
+  {
+   "id": "68ce2a7bb0_2",
+   "voice": "n",
+   "text": "The Tigris and the Euphrates gave it life, and sometimes, they took it away.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "3d048b781b_0",
+   "voice": "n",
+   "text": "Even an ancient list of kings divides history in two.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "fe92861b34_0",
+   "voice": "n",
+   "text": "Woolley believed he had found the Flood itself.",
+   "exag": 0.8,
+   "cfg": 0.3
+  },
+  {
+   "id": "4700237591_0",
+   "voice": "n",
+   "text": "Not the whole world.",
+   "exag": 0.55,
+   "cfg": 0.3
+  },
+  {
+   "id": "3c1c1aea0d_1",
+   "voice": "n",
+   "text": "Protect me from the big fish, it says, and I will save you.",
+   "exag": 0.58,
+   "cfg": 0.45
+  },
+  {
+   "id": "dc6747b5a6_0",
+   "voice": "n",
+   "text": "Then it tells him a flood is coming.",
+   "exag": 0.7,
+   "cfg": 0.35
+  },
+  {
+   "id": "c5eee0c5a1_0",
+   "voice": "n",
+   "text": "Later, the fish becomes Matsya.",
+   "exag": 0.73,
+   "cfg": 0.45
+  },
+  {
+   "id": "32115b4d26_0",
+   "voice": "n",
+   "text": "The king of the gods decides to wipe out the men of the Bronze Age.",
+   "exag": 0.7,
+   "cfg": 0.35
+  },
+  {
+   "id": "77680e2133_2",
+   "voice": "n",
+   "text": "Just two people.",
+   "exag": 0.5,
+   "cfg": 0.3
+  },
+  {
+   "id": "47f63e2021_0",
+   "voice": "n",
+   "text": "The answer is strange.",
+   "exag": 0.5,
+   "cfg": 0.3
+  },
+  {
+   "id": "b4d9453d0d_1",
+   "voice": "n",
+   "text": "And the stones become people.",
+   "exag": 0.73,
+   "cfg": 0.45
+  },
+  {
+   "id": "5becca6af1_1",
+   "voice": "n",
+   "text": "Year after year, the rivers drown the fields.",
+   "exag": 0.4,
+   "cfg": 0.3
+  },
+  {
+   "id": "32aa78e81e_0",
+   "voice": "n",
+   "text": "Gun's story ends on Feather Mountain, where, in most versions, he is put to death.",
+   "exag": 0.4,
+   "cfg": 0.3
+  },
+  {
+   "id": "e5e4c7127f_0",
+   "voice": "n",
+   "text": "Three times he passes the door of his own home.",
+   "exag": 0.4,
+   "cfg": 0.3
+  },
+  {
+   "id": "f022f27213_0",
+   "voice": "n",
+   "text": "For a long time, historians treated it as pure legend.",
+   "exag": 0.5,
+   "cfg": 0.3
+  },
+  {
+   "id": "4340040885_0",
+   "voice": "n",
+   "text": "Then the dam broke.",
+   "exag": 0.95,
+   "cfg": 0.3
+  },
+  {
+   "id": "fc8380dc08_1",
+   "voice": "n",
+   "text": "The team thinks so.",
+   "exag": 0.6,
+   "cfg": 0.5
+  },
+  {
+   "id": "b0669e051a_0",
+   "voice": "n",
+   "text": "Around seventeen oh one, a Spanish priest, Francisco Xim\u00e9nez, copied it in the town of Chichicastenango.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "d20950f985_1",
+   "voice": "n",
+   "text": "The wooden people walk and multiply.",
+   "exag": 0.7,
+   "cfg": 0.35
+  },
+  {
+   "id": "572367ebd9_1",
+   "voice": "n",
+   "text": "Even the stones of their hearths fly at their heads.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "980326c941_2",
+   "voice": "n",
+   "text": "And water, in every one of them.",
+   "exag": 0.5,
+   "cfg": 0.3
+  },
+  {
+   "id": "71326b8d92_1",
+   "voice": "n",
+   "text": "Shells and fish in the mountains.",
+   "exag": 0.58,
+   "cfg": 0.45
+  },
+  {
+   "id": "41413e82de_1",
+   "voice": "n",
+   "text": "In nineteen ninety-seven, two geologists, William Ryan and Walter Pitman, proposed the Black Sea deluge.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "3e50ff5f0f_2",
+   "voice": "n",
+   "text": "If it happened at all, it was much smaller.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "93b2a39f5a_0",
+   "voice": "n",
+   "text": "So much water was locked up in ice sheets that the sea was about one hundred and twenty metres lower than today.",
+   "exag": 0.58,
+   "cfg": 0.45
+  },
+  {
+   "id": "1d09fa5e11_1",
+   "voice": "n",
+   "text": "And the sea came in.",
+   "exag": 0.85,
+   "cfg": 0.35
+  },
+  {
+   "id": "df78ef8af1_2",
+   "voice": "n",
+   "text": "A land of wetlands and hills that once joined Britain to the continent.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "0147749b11_1",
+   "voice": "n",
+   "text": "The rising sea filled it, until it reached today's level around eight thousand years ago.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "728c8273d4_0",
+   "voice": "n",
+   "text": "Twenty-one stories, from twenty-one places.",
+   "exag": 0.73,
+   "cfg": 0.45
+  },
+  {
+   "id": "d7f6621776_0",
+   "voice": "n",
+   "text": "Then the researchers compared each story with the seafloor.",
+   "exag": 0.5,
+   "cfg": 0.3
+  },
+  {
+   "id": "c177b14932_2",
+   "voice": "n",
+   "text": "Older than the pyramids.",
+   "exag": 0.73,
+   "cfg": 0.45
+  },
+  {
+   "id": "ed798aba1b_0",
+   "voice": "n",
+   "text": "Maybe so many myths have a great flood because there was never one flood.",
+   "exag": 0.58,
+   "cfg": 0.45
+  },
+  {
+   "id": "61b0bc4039_0",
+   "voice": "n",
+   "text": "Because people have always lived by the water.",
+   "exag": 0.45,
+   "cfg": 0.5
+  }
+ ]
+}
