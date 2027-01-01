@@ -1,0 +1,130 @@
+{
+ "name": "floods-sa",
+ "lang": "en",
+ "voices": {
+  "n": {
+   "ref": "url:https://raw.githubusercontent.com/darkpegasuslord28-cpu/tolun-farm/main/refs/docnar_en.wav"
+  }
+ },
+ "lines": [
+  {
+   "id": "43e9e6524f_0",
+   "voice": "n",
+   "text": "He never went home.",
+   "exag": 0.95,
+   "cfg": 0.3
+  },
+  {
+   "id": "8feb4f3197_0",
+   "voice": "n",
+   "text": "For thirteen years, a man named Yu fought a flood that had drowned ancient China.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "2ba362d7ff_0",
+   "voice": "n",
+   "text": "His father had built walls, and failed.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "2ba362d7ff_1",
+   "voice": "n",
+   "text": "Yu dug channels instead, and let the water go to the sea.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "3b256165ce_0",
+   "voice": "n",
+   "text": "Three times he walked past his own front door.",
+   "exag": 0.4,
+   "cfg": 0.3
+  },
+  {
+   "id": "3b256165ce_1",
+   "voice": "n",
+   "text": "Once, his wife was giving birth.",
+   "exag": 0.4,
+   "cfg": 0.3
+  },
+  {
+   "id": "3b256165ce_2",
+   "voice": "n",
+   "text": "He never went in.",
+   "exag": 0.55,
+   "cfg": 0.3
+  },
+  {
+   "id": "ea436d768e_0",
+   "voice": "n",
+   "text": "For centuries, it was just a legend.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "ea436d768e_1",
+   "voice": "n",
+   "text": "Then, in twenty sixteen, geologists looked at the Yellow River.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "e209e27f28_0",
+   "voice": "n",
+   "text": "Around nineteen twenty BC, a landslide dammed the river.",
+   "exag": 0.7,
+   "cfg": 0.35
+  },
+  {
+   "id": "e209e27f28_1",
+   "voice": "n",
+   "text": "A lake of up to seventeen cubic kilometres grew behind it.",
+   "exag": 0.7,
+   "cfg": 0.35
+  },
+  {
+   "id": "ecc0d31240_0",
+   "voice": "n",
+   "text": "Then it burst.",
+   "exag": 0.85,
+   "cfg": 0.35
+  },
+  {
+   "id": "ecc0d31240_1",
+   "voice": "n",
+   "text": "One of the largest freshwater floods on Earth in the last ten thousand years.",
+   "exag": 0.7,
+   "cfg": 0.35
+  },
+  {
+   "id": "8fc31c7341_0",
+   "voice": "n",
+   "text": "Was it Yu's flood?",
+   "exag": 0.6,
+   "cfg": 0.5
+  },
+  {
+   "id": "8fc31c7341_1",
+   "voice": "n",
+   "text": "Scholars still argue.",
+   "exag": 0.6,
+   "cfg": 0.5
+  },
+  {
+   "id": "c8b74ca4f5_0",
+   "voice": "n",
+   "text": "And China is only one of many peoples who remember a great flood.",
+   "exag": 0.58,
+   "cfg": 0.45
+  },
+  {
+   "id": "c8b74ca4f5_1",
+   "voice": "n",
+   "text": "Why so many?",
+   "exag": 0.73,
+   "cfg": 0.45
+  }
+ ]
+}
