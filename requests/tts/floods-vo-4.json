@@ -1,0 +1,270 @@
+{
+ "name": "floods-vo",
+ "lang": "en",
+ "voices": {
+  "n": {
+   "ref": "url:https://raw.githubusercontent.com/darkpegasuslord28-cpu/tolun-farm/main/refs/docnar_en.wav"
+  }
+ },
+ "lines": [
+  {
+   "id": "d033d135ca_1",
+   "voice": "n",
+   "text": "The rocks where the bag was hidden are under the sea now.",
+   "exag": 0.5,
+   "cfg": 0.3
+  },
+  {
+   "id": "e6cb8ac2d9_1",
+   "voice": "n",
+   "text": "Not even close.",
+   "exag": 0.85,
+   "cfg": 0.35
+  },
+  {
+   "id": "457b397caa_5",
+   "voice": "n",
+   "text": "Australia.",
+   "exag": 0.6,
+   "cfg": 0.5
+  },
+  {
+   "id": "40adab0078_0",
+   "voice": "n",
+   "text": "The oldest written floods come from the land between two rivers.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "34792b7745_0",
+   "voice": "n",
+   "text": "In the Akkadian poem of Atrahasis, from around the seventeenth century BC, the gods send a flood because humans have become too many, and too noisy.",
+   "exag": 0.7,
+   "cfg": 0.35
+  },
+  {
+   "id": "f7bc657127_0",
+   "voice": "n",
+   "text": "Below layers full of pottery, he hit clean, water-laid mud.",
+   "exag": 0.58,
+   "cfg": 0.45
+  },
+  {
+   "id": "c69efd7f46_0",
+   "voice": "n",
+   "text": "But one of them stands out.",
+   "exag": 0.7,
+   "cfg": 0.35
+  },
+  {
+   "id": "f53c50b8f5_0",
+   "voice": "n",
+   "text": "The oldest version is in an ancient Sanskrit text, the Shatapatha Brahmana.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "2dc1e58303_2",
+   "voice": "n",
+   "text": "Then a pond.",
+   "exag": 0.6,
+   "cfg": 0.5
+  },
+  {
+   "id": "308a3bb05f_1",
+   "voice": "n",
+   "text": "Manu ties his ship to the horn of the giant fish, and it pulls him through the storm to the northern mountains.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "ec474d656d_1",
+   "voice": "n",
+   "text": "In Mesopotamia, a god betrays his fellow gods.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "1168d44109_2",
+   "voice": "n",
+   "text": "Fill it with food.",
+   "exag": 0.6,
+   "cfg": 0.5
+  },
+  {
+   "id": "8c55be0e1e_2",
+   "voice": "n",
+   "text": "The ancient writers disagree.",
+   "exag": 0.6,
+   "cfg": 0.5
+  },
+  {
+   "id": "13aab83be3_1",
+   "voice": "n",
+   "text": "Their mother is the Earth.",
+   "exag": 0.73,
+   "cfg": 0.45
+  },
+  {
+   "id": "6821e790d6_0",
+   "voice": "n",
+   "text": "China's great flood is different again.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "e54bd069f9_0",
+   "voice": "n",
+   "text": "With it, he builds dikes and dams.",
+   "exag": 0.7,
+   "cfg": 0.35
+  },
+  {
+   "id": "37d7bdf63d_2",
+   "voice": "n",
+   "text": "And Yu does the opposite.",
+   "exag": 0.6,
+   "cfg": 0.5
+  },
+  {
+   "id": "e5e4c7127f_3",
+   "voice": "n",
+   "text": "He never goes in.",
+   "exag": 0.55,
+   "cfg": 0.3
+  },
+  {
+   "id": "846d6317b1_0",
+   "voice": "n",
+   "text": "The landslide dammed the river.",
+   "exag": 0.85,
+   "cfg": 0.35
+  },
+  {
+   "id": "13ad1f663b_0",
+   "voice": "n",
+   "text": "The same earthquake destroyed a village nearby, Lajia.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "ab1834d1af_0",
+   "voice": "n",
+   "text": "Across the Pacific, in the highlands of Guatemala, the K'iche' Maya wrote down their own story of creation.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "24eecdd9df_1",
+   "voice": "n",
+   "text": "First from mud.",
+   "exag": 0.6,
+   "cfg": 0.5
+  },
+  {
+   "id": "87045bf9db_0",
+   "voice": "n",
+   "text": "So the god Hurricane sends a flood.",
+   "exag": 0.7,
+   "cfg": 0.35
+  },
+  {
+   "id": "53fa6122e7_1",
+   "voice": "n",
+   "text": "They make humans from maize.",
+   "exag": 0.6,
+   "cfg": 0.5
+  },
+  {
+   "id": "859b45b5bf_0",
+   "voice": "n",
+   "text": "The philosopher Xenophanes found fossils of sea creatures far from the sea, in the rock.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "98ee5ff403_1",
+   "voice": "n",
+   "text": "The first farms and cities grew beside great rivers.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "126e603c49_0",
+   "voice": "n",
+   "text": "They thought the water rose fifty to sixty metres, and drowned about seventy thousand square kilometres.",
+   "exag": 0.7,
+   "cfg": 0.35
+  },
+  {
+   "id": "a8ef5a338c_2",
+   "voice": "n",
+   "text": "They can't explain Australia.",
+   "exag": 0.5,
+   "cfg": 0.3
+  },
+  {
+   "id": "4762dc0c25_2",
+   "voice": "n",
+   "text": "Grassland, rivers, forests.",
+   "exag": 0.6,
+   "cfg": 0.5
+  },
+  {
+   "id": "89be82e57f_1",
+   "voice": "n",
+   "text": "Fast enough for a grandmother to remember where the beach used to be.",
+   "exag": 0.58,
+   "cfg": 0.45
+  },
+  {
+   "id": "6d1c6c7fbc_0",
+   "voice": "n",
+   "text": "In Scotland, the tsunami left its sand up to twenty-nine kilometres inland.",
+   "exag": 0.7,
+   "cfg": 0.35
+  },
+  {
+   "id": "f54cead2bb_0",
+   "voice": "n",
+   "text": "Which brings us back to Australia.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "e3de84d1f0_1",
+   "voice": "n",
+   "text": "A place to hunt kangaroos.",
+   "exag": 0.6,
+   "cfg": 0.5
+  },
+  {
+   "id": "89d68eea24_0",
+   "voice": "n",
+   "text": "The coastlines in the stories match shores that drowned between about seventy-two hundred and thirteen thousand years ago.",
+   "exag": 0.58,
+   "cfg": 0.45
+  },
+  {
+   "id": "65e691c6fb_2",
+   "voice": "n",
+   "text": "One archaeologist called the idea fantastical.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "86a4cc0491_1",
+   "voice": "n",
+   "text": "Lakes that burst.",
+   "exag": 0.6,
+   "cfg": 0.5
+  },
+  {
+   "id": "705a45c601_1",
+   "voice": "n",
+   "text": "On the coast of the Netherlands, about three millimetres every year.",
+   "exag": 0.5,
+   "cfg": 0.3
+  }
+ ]
+}
