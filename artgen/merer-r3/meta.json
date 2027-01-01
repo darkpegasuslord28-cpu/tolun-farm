@@ -1,0 +1,43 @@
+{
+ "name": "merer-r3",
+ "model": "SG161222/RealVisXL_V4.0",
+ "license": "CreativeML OpenRAIL-M (model); outputs ours",
+ "shots": [
+  {
+   "id": "scribe_lamp",
+   "prompt": "close-up of a hand holding a thin reed brush dipped in black ink, writing small hieratic signs on a sheet of brown papyrus, a small clay oil lamp flame beside it, warm light, no pencil, no pen, no face, photorealistic, cinematic, dramatic lighting, highly detailed, 35mm film, epic historical film still, ancient Egypt, Old Kingdom",
+   "seed": 5500,
+   "sec": 415.5
+  },
+  {
+   "id": "merer_back",
+   "prompt": "a bald ancient Egyptian official wearing a white linen kilt and a white linen shawl draped over his shoulders, holding a rolled papyrus, standing on the deck of a wooden cargo boat on the Nile, seen from behind, golden light, photorealistic, cinematic, dramatic lighting, highly detailed, 35mm film, epic historical film still, ancient Egypt, Old Kingdom",
+   "seed": 5501,
+   "sec": 407.4
+  },
+  {
+   "id": "casing_new",
+   "prompt": "close-up of the base of a brand new pyramid with perfectly smooth flat polished white limestone faces reflecting bright sunlight, tight seams between casing blocks, ancient Egyptian workers in white kilts tiny at the bottom for scale, clear blue sky, photorealistic, cinematic, dramatic lighting, highly detailed, 35mm film, epic historical film still, ancient Egypt, Old Kingdom",
+   "seed": 5502,
+   "sec": 408.9
+  },
+  {
+   "id": "flood_fields",
+   "prompt": "the Nile river in flood covering green fields with brown water, palm trees and small mud-brick villages on raised mounds standing above the water, ancient Egypt, aerial view, golden light, photorealistic, cinematic, dramatic lighting, highly detailed, 35mm film, epic historical film still, ancient Egypt, Old Kingdom",
+   "seed": 5503,
+   "sec": 410.2
+  },
+  {
+   "id": "ankhhaf_court",
+   "prompt": "a powerful ancient Egyptian vizier with a shaved head, a broad colourful beaded collar and a white linen kilt and robe, seated on a carved wooden chair reading a papyrus scroll, scribes kneeling nearby, columned hall, lamp light, photorealistic, cinematic, dramatic lighting, highly detailed, 35mm film, epic historical film still, ancient Egypt, Old Kingdom",
+   "seed": 5504,
+   "sec": 408.5
+  },
+  {
+   "id": "camp_night",
+   "prompt": "an ancient Egyptian workers' camp at night on the bank of the Nile, men all wearing white linen tunics sitting around small campfires eating bread, wooden boats moored behind, starry sky, warm firelight, fully clothed, photorealistic, cinematic, dramatic lighting, highly detailed, 35mm film, epic historical film still, ancient Egypt, Old Kingdom",
+   "seed": 5505,
+   "sec": 410.7
+  }
+ ]
+}
