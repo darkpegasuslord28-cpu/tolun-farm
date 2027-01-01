@@ -16,9 +16,11 @@ Sohbet oyunlarında site içi yazışma yok: soruyu oyun sorar, arkadaşlar yan 
 Kategori üçten fazla olunca "Sohbet" ve "Öğren" filtreleri eklenir.
 
 ## Eksikler
-- Gerçek telefonlarla deneme ve hız ölçümü
-- Kapalı ağlar için aktarma sunucusu (TURN), anonim ziyaret sayacı, alan adı
+- Gerçek telefonlarla deneme ve hız ölçümü (test/baglanti.html cihazın bağlantısını gösterir; bulut tarayıcıda WebRTC kapalı, orada hep OLMADI yazar)
+- Kapalı ağlar için kendi aktarma sunucumuz: Oğulcan Cloudflare hesabı açınca
+- Alan adı: Oğulcan alacak
 - Ekran görüntüsünden otomatik test dosyası
 
 ## Yapılanlar
+- 1 Oca: toplam sayaç (test/sayac.html). Denerken adrese ?say=0 ekle ki sayılmasın.
 - 1 Oca: Son Saniye, Saçma Mahkeme, Kâğıt Uçak, Günün uçuşu, Grup Kupası, 6 dil, ilk girişte dil menüsü.
