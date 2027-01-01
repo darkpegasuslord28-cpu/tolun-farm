@@ -1,261 +1,261 @@
 [
  {
-  "id": "36c4fa426c_0",
+  "id": "d033d135ca_1",
   "voice": "n",
   "ok": true,
-  "sec": 32.9,
-  "dur": 0.92
+  "sec": 57.6,
+  "dur": 3.28
  },
  {
-  "id": "457b397caa_0",
+  "id": "e6cb8ac2d9_1",
   "voice": "n",
   "ok": true,
-  "sec": 27.6,
-  "dur": 1.68
+  "sec": 29.8,
+  "dur": 1.44
  },
  {
-  "id": "457b397caa_6",
+  "id": "457b397caa_5",
   "voice": "n",
   "ok": true,
-  "sec": 53.8,
-  "dur": 4.8
+  "sec": 41.8,
+  "dur": 2.92
  },
  {
-  "id": "68ce2a7bb0_0",
+  "id": "40adab0078_0",
   "voice": "n",
   "ok": true,
-  "sec": 28.0,
-  "dur": 1.68
- },
- {
-  "id": "ddea908911_0",
-  "voice": "n",
-  "ok": true,
-  "sec": 30.4,
-  "dur": 1.96
- },
- {
-  "id": "f7bc657127_1",
-  "voice": "n",
-  "ok": true,
-  "sec": 30.1,
-  "dur": 1.88
- },
- {
-  "id": "c69efd7f46_1",
-  "voice": "n",
-  "ok": true,
-  "sec": 47.9,
-  "dur": 3.96
- },
- {
-  "id": "57b1ef48b0_0",
-  "voice": "n",
-  "ok": true,
-  "sec": 75.5,
-  "dur": 6.76
- },
- {
-  "id": "2dc1e58303_3",
-  "voice": "n",
-  "ok": true,
-  "sec": 34.4,
-  "dur": 2.32
- },
- {
-  "id": "1d225bedd5_0",
-  "voice": "n",
-  "ok": true,
-  "sec": 42.1,
-  "dur": 3.2
- },
- {
-  "id": "ec474d656d_2",
-  "voice": "n",
-  "ok": true,
-  "sec": 43.3,
-  "dur": 3.52
- },
- {
-  "id": "77680e2133_0",
-  "voice": "n",
-  "ok": true,
-  "sec": 49.0,
+  "sec": 53.0,
   "dur": 4.16
  },
  {
-  "id": "782c7f1cd7_0",
+  "id": "34792b7745_0",
   "voice": "n",
   "ok": true,
-  "sec": 22.7,
-  "dur": 1.04
+  "sec": 105.0,
+  "dur": 10.08
  },
  {
-  "id": "13aab83be3_2",
-  "voice": "n",
-  "ok": true,
-  "sec": 31.3,
-  "dur": 2.12
- },
- {
-  "id": "6821e790d6_1",
-  "voice": "n",
-  "ok": true,
-  "sec": 43.1,
-  "dur": 3.6
- },
- {
-  "id": "e54bd069f9_1",
-  "voice": "n",
-  "ok": true,
-  "sec": 33.0,
-  "dur": 2.28
- },
- {
-  "id": "37d7bdf63d_3",
-  "voice": "n",
-  "ok": true,
-  "sec": 54.4,
-  "dur": 4.52
- },
- {
-  "id": "f1037dee11_0",
-  "voice": "n",
-  "ok": true,
-  "sec": 28.3,
-  "dur": 1.56
- },
- {
-  "id": "846d6317b1_1",
-  "voice": "n",
-  "ok": true,
-  "sec": 47.0,
-  "dur": 3.64
- },
- {
-  "id": "13ad1f663b_1",
-  "voice": "n",
-  "ok": true,
-  "sec": 45.7,
-  "dur": 3.6
- },
- {
-  "id": "922255e643_0",
-  "voice": "n",
-  "ok": true,
-  "sec": 24.9,
-  "dur": 1.28
- },
- {
-  "id": "24eecdd9df_2",
-  "voice": "n",
-  "ok": true,
-  "sec": 48.4,
-  "dur": 4.24
- },
- {
-  "id": "87045bf9db_1",
-  "voice": "n",
-  "ok": true,
-  "sec": 31.0,
-  "dur": 2.12
- },
- {
-  "id": "980326c941_0",
-  "voice": "n",
-  "ok": true,
-  "sec": 31.9,
-  "dur": 2.24
- },
- {
-  "id": "87a4781069_0",
-  "voice": "n",
-  "ok": true,
-  "sec": 42.8,
-  "dur": 3.6
- },
- {
-  "id": "98ee5ff403_2",
-  "voice": "n",
-  "ok": true,
-  "sec": 31.2,
-  "dur": 2.16
- },
- {
-  "id": "3e50ff5f0f_0",
-  "voice": "n",
-  "ok": true,
-  "sec": 43.8,
-  "dur": 3.56
- },
- {
-  "id": "757972fe58_0",
-  "voice": "n",
-  "ok": true,
-  "sec": 46.8,
-  "dur": 3.92
- },
- {
-  "id": "4762dc0c25_3",
-  "voice": "n",
-  "ok": true,
-  "sec": 31.5,
-  "dur": 2.16
- },
- {
-  "id": "df78ef8af1_0",
-  "voice": "n",
-  "ok": true,
-  "sec": 36.4,
-  "dur": 2.6
- },
- {
-  "id": "7ed4309aad_0",
-  "voice": "n",
-  "ok": true,
-  "sec": 57.4,
-  "dur": 4.8
- },
- {
-  "id": "f54cead2bb_1",
-  "voice": "n",
-  "ok": true,
-  "sec": 56.2,
-  "dur": 4.88
- },
- {
-  "id": "e3de84d1f0_2",
-  "voice": "n",
-  "ok": true,
-  "sec": 31.9,
-  "dur": 2.16
- },
- {
-  "id": "c177b14932_0",
-  "voice": "n",
-  "ok": true,
-  "sec": 59.4,
-  "dur": 5.28
- },
- {
-  "id": "65e691c6fb_3",
-  "voice": "n",
-  "ok": true,
-  "sec": 43.0,
-  "dur": 3.4
- },
- {
-  "id": "86a4cc0491_2",
-  "voice": "n",
-  "ok": true,
-  "sec": 36.4,
-  "dur": 2.68
- },
- {
-  "id": "d184577f41_0",
+  "id": "f7bc657127_0",
   "voice": "n",
   "ok": true,
   "sec": 53.2,
-  "dur": 4.64
+  "dur": 4.2
+ },
+ {
+  "id": "c69efd7f46_0",
+  "voice": "n",
+  "ok": true,
+  "sec": 31.3,
+  "dur": 1.68
+ },
+ {
+  "id": "f53c50b8f5_0",
+  "voice": "n",
+  "ok": true,
+  "sec": 60.3,
+  "dur": 5.08
+ },
+ {
+  "id": "2dc1e58303_2",
+  "voice": "n",
+  "ok": true,
+  "sec": 30.7,
+  "dur": 1.6
+ },
+ {
+  "id": "308a3bb05f_1",
+  "voice": "n",
+  "ok": true,
+  "sec": 65.0,
+  "dur": 5.56
+ },
+ {
+  "id": "ec474d656d_1",
+  "voice": "n",
+  "ok": true,
+  "sec": 53.6,
+  "dur": 4.04
+ },
+ {
+  "id": "1168d44109_2",
+  "voice": "n",
+  "ok": true,
+  "sec": 32.2,
+  "dur": 1.64
+ },
+ {
+  "id": "8c55be0e1e_2",
+  "voice": "n",
+  "ok": true,
+  "sec": 39.7,
+  "dur": 2.52
+ },
+ {
+  "id": "13aab83be3_1",
+  "voice": "n",
+  "ok": true,
+  "sec": 36.1,
+  "dur": 2.12
+ },
+ {
+  "id": "6821e790d6_0",
+  "voice": "n",
+  "ok": true,
+  "sec": 40.7,
+  "dur": 2.6
+ },
+ {
+  "id": "e54bd069f9_0",
+  "voice": "n",
+  "ok": true,
+  "sec": 38.7,
+  "dur": 2.4
+ },
+ {
+  "id": "37d7bdf63d_2",
+  "voice": "n",
+  "ok": true,
+  "sec": 55.5,
+  "dur": 4.32
+ },
+ {
+  "id": "e5e4c7127f_3",
+  "voice": "n",
+  "ok": true,
+  "sec": 32.1,
+  "dur": 1.68
+ },
+ {
+  "id": "846d6317b1_0",
+  "voice": "n",
+  "ok": true,
+  "sec": 47.6,
+  "dur": 3.48
+ },
+ {
+  "id": "13ad1f663b_0",
+  "voice": "n",
+  "ok": true,
+  "sec": 55.0,
+  "dur": 4.28
+ },
+ {
+  "id": "ab1834d1af_0",
+  "voice": "n",
+  "ok": true,
+  "sec": 68.9,
+  "dur": 5.96
+ },
+ {
+  "id": "24eecdd9df_1",
+  "voice": "n",
+  "ok": true,
+  "sec": 45.1,
+  "dur": 3.24
+ },
+ {
+  "id": "87045bf9db_0",
+  "voice": "n",
+  "ok": true,
+  "sec": 38.8,
+  "dur": 2.44
+ },
+ {
+  "id": "53fa6122e7_1",
+  "voice": "n",
+  "ok": true,
+  "sec": 34.7,
+  "dur": 1.96
+ },
+ {
+  "id": "859b45b5bf_0",
+  "voice": "n",
+  "ok": true,
+  "sec": 62.1,
+  "dur": 5.2
+ },
+ {
+  "id": "98ee5ff403_1",
+  "voice": "n",
+  "ok": true,
+  "sec": 49.6,
+  "dur": 3.72
+ },
+ {
+  "id": "126e603c49_0",
+  "voice": "n",
+  "ok": true,
+  "sec": 78.6,
+  "dur": 7.16
+ },
+ {
+  "id": "a8ef5a338c_2",
+  "voice": "n",
+  "ok": true,
+  "sec": 44.9,
+  "dur": 3.28
+ },
+ {
+  "id": "4762dc0c25_2",
+  "voice": "n",
+  "ok": true,
+  "sec": 41.5,
+  "dur": 2.76
+ },
+ {
+  "id": "89be82e57f_1",
+  "voice": "n",
+  "ok": true,
+  "sec": 50.9,
+  "dur": 3.92
+ },
+ {
+  "id": "6d1c6c7fbc_0",
+  "voice": "n",
+  "ok": true,
+  "sec": 62.4,
+  "dur": 5.2
+ },
+ {
+  "id": "f54cead2bb_0",
+  "voice": "n",
+  "ok": true,
+  "sec": 36.7,
+  "dur": 2.2
+ },
+ {
+  "id": "e3de84d1f0_1",
+  "voice": "n",
+  "ok": true,
+  "sec": 46.6,
+  "dur": 3.44
+ },
+ {
+  "id": "89d68eea24_0",
+  "voice": "n",
+  "ok": true,
+  "sec": 74.3,
+  "dur": 6.68
+ },
+ {
+  "id": "65e691c6fb_2",
+  "voice": "n",
+  "ok": true,
+  "sec": 47.0,
+  "dur": 3.48
+ },
+ {
+  "id": "86a4cc0491_1",
+  "voice": "n",
+  "ok": true,
+  "sec": 30.4,
+  "dur": 1.48
+ },
+ {
+  "id": "705a45c601_1",
+  "voice": "n",
+  "ok": true,
+  "sec": 60.0,
+  "dur": 5.08
  }
 ]
