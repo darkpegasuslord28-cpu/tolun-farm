@@ -1,0 +1,270 @@
+{
+ "name": "floods-vo",
+ "lang": "en",
+ "voices": {
+  "n": {
+   "ref": "url:https://raw.githubusercontent.com/darkpegasuslord28-cpu/tolun-farm/main/refs/docnar_en.wav"
+  }
+ },
+ "lines": [
+  {
+   "id": "a2bf0a8dde_0",
+   "voice": "n",
+   "text": "On the south coast of Australia, the Bidjandjara people tell a story about two brothers and a bag of water.",
+   "exag": 0.5,
+   "cfg": 0.3
+  },
+  {
+   "id": "36c4fa426c_1",
+   "voice": "n",
+   "text": "Or a memory?",
+   "exag": 0.95,
+   "cfg": 0.3
+  },
+  {
+   "id": "457b397caa_1",
+   "voice": "n",
+   "text": "India.",
+   "exag": 0.6,
+   "cfg": 0.5
+  },
+  {
+   "id": "457b397caa_7",
+   "voice": "n",
+   "text": "A great flood.",
+   "exag": 0.6,
+   "cfg": 0.5
+  },
+  {
+   "id": "68ce2a7bb0_1",
+   "voice": "n",
+   "text": "Today's Iraq.",
+   "exag": 0.6,
+   "cfg": 0.5
+  },
+  {
+   "id": "ddea908911_1",
+   "voice": "n",
+   "text": "He builds a boat, saves his family and the animals, and the rest of the world is washed away.",
+   "exag": 0.7,
+   "cfg": 0.35
+  },
+  {
+   "id": "f7bc657127_2",
+   "voice": "n",
+   "text": "And no sign of people.",
+   "exag": 0.73,
+   "cfg": 0.45
+  },
+  {
+   "id": "c69efd7f46_2",
+   "voice": "n",
+   "text": "Around five thousand years ago, a river flood buried it in mud.",
+   "exag": 0.7,
+   "cfg": 0.35
+  },
+  {
+   "id": "3c1c1aea0d_0",
+   "voice": "n",
+   "text": "The fish speaks.",
+   "exag": 0.73,
+   "cfg": 0.45
+  },
+  {
+   "id": "2dc1e58303_4",
+   "voice": "n",
+   "text": "Finally, the ocean.",
+   "exag": 0.6,
+   "cfg": 0.5
+  },
+  {
+   "id": "1d225bedd5_1",
+   "voice": "n",
+   "text": "Manu survives, and becomes the father of a new humanity.",
+   "exag": 0.58,
+   "cfg": 0.45
+  },
+  {
+   "id": "5cf8eb4347_0",
+   "voice": "n",
+   "text": "In Greece, the flood is a punishment from Zeus.",
+   "exag": 0.7,
+   "cfg": 0.35
+  },
+  {
+   "id": "77680e2133_1",
+   "voice": "n",
+   "text": "No animals in this version.",
+   "exag": 0.5,
+   "cfg": 0.3
+  },
+  {
+   "id": "782c7f1cd7_1",
+   "voice": "n",
+   "text": "So they ask an oracle how to bring humanity back.",
+   "exag": 0.5,
+   "cfg": 0.3
+  },
+  {
+   "id": "b4d9453d0d_0",
+   "voice": "n",
+   "text": "They throw stones over their shoulders, without looking back.",
+   "exag": 0.58,
+   "cfg": 0.45
+  },
+  {
+   "id": "5becca6af1_0",
+   "voice": "n",
+   "text": "The waters simply rise, and stay.",
+   "exag": 0.4,
+   "cfg": 0.3
+  },
+  {
+   "id": "e54bd069f9_2",
+   "voice": "n",
+   "text": "And the flood still wins.",
+   "exag": 0.85,
+   "cfg": 0.35
+  },
+  {
+   "id": "40ea19c717_0",
+   "voice": "n",
+   "text": "He works beside the common workers for thirteen years, digging mud out of the riverbeds.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "f1037dee11_1",
+   "voice": "n",
+   "text": "And Yu, the legend says, founds China's first dynasty, the Xia.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "846d6317b1_2",
+   "voice": "n",
+   "text": "Up to seventeen cubic kilometres of water.",
+   "exag": 0.7,
+   "cfg": 0.35
+  },
+  {
+   "id": "fc8380dc08_0",
+   "voice": "n",
+   "text": "Could this be Yu's flood?",
+   "exag": 0.6,
+   "cfg": 0.5
+  },
+  {
+   "id": "922255e643_1",
+   "voice": "n",
+   "text": "Passed on by mouth for generations, and written down around fifteen fifty.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "d20950f985_0",
+   "voice": "n",
+   "text": "Then from wood.",
+   "exag": 0.85,
+   "cfg": 0.35
+  },
+  {
+   "id": "572367ebd9_0",
+   "voice": "n",
+   "text": "Their animals break into their houses.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "980326c941_1",
+   "voice": "n",
+   "text": "Five very different stories.",
+   "exag": 0.5,
+   "cfg": 0.3
+  },
+  {
+   "id": "71326b8d92_0",
+   "voice": "n",
+   "text": "The historian Adrienne Mayor suggests ancient people everywhere saw the same clues.",
+   "exag": 0.58,
+   "cfg": 0.45
+  },
+  {
+   "id": "41413e82de_0",
+   "voice": "n",
+   "text": "A third answer made headlines.",
+   "exag": 0.6,
+   "cfg": 0.5
+  },
+  {
+   "id": "3e50ff5f0f_1",
+   "voice": "n",
+   "text": "One in two thousand nine found a rise of only five to ten metres.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "757972fe58_1",
+   "voice": "n",
+   "text": "To the peak of the last ice age.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "1d09fa5e11_0",
+   "voice": "n",
+   "text": "Then the ice began to melt.",
+   "exag": 0.7,
+   "cfg": 0.35
+  },
+  {
+   "id": "df78ef8af1_1",
+   "voice": "n",
+   "text": "Doggerland.",
+   "exag": 0.6,
+   "cfg": 0.5
+  },
+  {
+   "id": "0147749b11_0",
+   "voice": "n",
+   "text": "And in the Middle East, the Persian Gulf was once a huge fertile lowland.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "c3e690351d_0",
+   "voice": "n",
+   "text": "In twenty fifteen, a geographer, Patrick Nunn, and a linguist, Nicholas Reid, collected Aboriginal stories from around the Australian coast.",
+   "exag": 0.5,
+   "cfg": 0.3
+  },
+  {
+   "id": "46e1d36238_0",
+   "voice": "n",
+   "text": "In Gippsland, a story says the land crumbled, and the water rushed in.",
+   "exag": 0.7,
+   "cfg": 0.35
+  },
+  {
+   "id": "c177b14932_1",
+   "voice": "n",
+   "text": "Older than writing.",
+   "exag": 0.73,
+   "cfg": 0.45
+  },
+  {
+   "id": "e298af3c28_0",
+   "voice": "n",
+   "text": "But think about what it would mean.",
+   "exag": 0.5,
+   "cfg": 0.3
+  },
+  {
+   "id": "86a4cc0491_3",
+   "voice": "n",
+   "text": "And a whole ocean, rising a hundred and twenty metres, over the places where people lived.",
+   "exag": 0.45,
+   "cfg": 0.5
+  }
+ ]
+}
