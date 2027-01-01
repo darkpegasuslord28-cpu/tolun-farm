@@ -1,0 +1,270 @@
+{
+ "name": "floods-vo",
+ "lang": "en",
+ "voices": {
+  "n": {
+   "ref": "url:https://raw.githubusercontent.com/darkpegasuslord28-cpu/tolun-farm/main/refs/docnar_en.wav"
+  }
+ },
+ "lines": [
+  {
+   "id": "d033d135ca_0",
+   "voice": "n",
+   "text": "And that water, the story says, became the sea.",
+   "exag": 0.5,
+   "cfg": 0.3
+  },
+  {
+   "id": "e6cb8ac2d9_0",
+   "voice": "n",
+   "text": "Because this is not the only story like it.",
+   "exag": 0.7,
+   "cfg": 0.35
+  },
+  {
+   "id": "457b397caa_4",
+   "voice": "n",
+   "text": "The Maya.",
+   "exag": 0.6,
+   "cfg": 0.5
+  },
+  {
+   "id": "797be42ecc_2",
+   "voice": "n",
+   "text": "Or did something really happen?",
+   "exag": 0.5,
+   "cfg": 0.3
+  },
+  {
+   "id": "b19dd958a7_1",
+   "voice": "n",
+   "text": "The tablet that tells it was found at Nippur, and written down some thirty-six centuries ago.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "2083e3ec81_0",
+   "voice": "n",
+   "text": "So in nineteen twenty-nine, at the city of Ur, the archaeologist Leonard Woolley dug a deep shaft into the ground.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "2b07bf7e43_1",
+   "voice": "n",
+   "text": "Later scholars showed his mud was too old, and other cities had flood layers from different times.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "f2102c670d_0",
+   "voice": "n",
+   "text": "Three thousand kilometres to the east, India tells the story very differently.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "2dc1e58303_1",
+   "voice": "n",
+   "text": "It outgrows the jar.",
+   "exag": 0.6,
+   "cfg": 0.5
+  },
+  {
+   "id": "308a3bb05f_0",
+   "voice": "n",
+   "text": "The waters rise.",
+   "exag": 0.6,
+   "cfg": 0.5
+  },
+  {
+   "id": "ec474d656d_0",
+   "voice": "n",
+   "text": "Notice the difference.",
+   "exag": 0.6,
+   "cfg": 0.5
+  },
+  {
+   "id": "1168d44109_1",
+   "voice": "n",
+   "text": "Build a chest, he says.",
+   "exag": 0.6,
+   "cfg": 0.5
+  },
+  {
+   "id": "8c55be0e1e_1",
+   "voice": "n",
+   "text": "Or Etna, or Athos.",
+   "exag": 0.6,
+   "cfg": 0.5
+  },
+  {
+   "id": "13aab83be3_0",
+   "voice": "n",
+   "text": "Then they understand.",
+   "exag": 0.73,
+   "cfg": 0.45
+  },
+  {
+   "id": "c10e806644_1",
+   "voice": "n",
+   "text": "A new race, made from the mountains themselves.",
+   "exag": 0.58,
+   "cfg": 0.45
+  },
+  {
+   "id": "54e168f6a5_1",
+   "voice": "n",
+   "text": "He steals a magic soil from heaven, called xirang, that keeps growing by itself.",
+   "exag": 0.7,
+   "cfg": 0.35
+  },
+  {
+   "id": "37d7bdf63d_1",
+   "voice": "n",
+   "text": "Yu.",
+   "exag": 0.6,
+   "cfg": 0.5
+  },
+  {
+   "id": "e5e4c7127f_2",
+   "voice": "n",
+   "text": "Once, his son calls out to him.",
+   "exag": 0.4,
+   "cfg": 0.3
+  },
+  {
+   "id": "8552fddb7d_0",
+   "voice": "n",
+   "text": "Around nineteen twenty BC, an earthquake brought down a mountainside into the Yellow River, at the Jishi Gorge.",
+   "exag": 0.7,
+   "cfg": 0.35
+  },
+  {
+   "id": "ccafb63bc3_1",
+   "voice": "n",
+   "text": "One of the largest freshwater floods on Earth in the last ten thousand years.",
+   "exag": 0.7,
+   "cfg": 0.35
+  },
+  {
+   "id": "fc8380dc08_3",
+   "voice": "n",
+   "text": "The debate is still open.",
+   "exag": 0.6,
+   "cfg": 0.5
+  },
+  {
+   "id": "24eecdd9df_0",
+   "voice": "n",
+   "text": "In it, the gods try to make humans more than once.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "d20950f985_3",
+   "voice": "n",
+   "text": "They forget who made them.",
+   "exag": 0.85,
+   "cfg": 0.35
+  },
+  {
+   "id": "53fa6122e7_0",
+   "voice": "n",
+   "text": "Only later do the gods get it right.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "6a4fcabc25_1",
+   "voice": "n",
+   "text": "The first person we know of who asked, lived in Greece about twenty-five centuries ago.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "98ee5ff403_0",
+   "voice": "n",
+   "text": "A second answer is simpler.",
+   "exag": 0.6,
+   "cfg": 0.5
+  },
+  {
+   "id": "b00f1eddf0_1",
+   "voice": "n",
+   "text": "Then the Mediterranean broke through at the Bosphorus, with the force of two hundred Niagara Falls.",
+   "exag": 0.7,
+   "cfg": 0.35
+  },
+  {
+   "id": "a8ef5a338c_1",
+   "voice": "n",
+   "text": "One river, one lake, one valley.",
+   "exag": 0.5,
+   "cfg": 0.3
+  },
+  {
+   "id": "4762dc0c25_1",
+   "voice": "n",
+   "text": "Much of today's seafloor was dry land.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "89be82e57f_0",
+   "voice": "n",
+   "text": "At times, it climbed about a metre every century.",
+   "exag": 0.58,
+   "cfg": 0.45
+  },
+  {
+   "id": "4e43f3c945_1",
+   "voice": "n",
+   "text": "Then, around sixty-two hundred BC, an underwater landslide off Norway, the Storegga Slide, sent tsunamis across the North Atlantic.",
+   "exag": 0.7,
+   "cfg": 0.35
+  },
+  {
+   "id": "913eccfd53_1",
+   "voice": "n",
+   "text": "It remains a theory.",
+   "exag": 0.6,
+   "cfg": 0.5
+  },
+  {
+   "id": "e3de84d1f0_0",
+   "voice": "n",
+   "text": "At Port Phillip Bay, where Melbourne stands today, people remembered the bay as dry land.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "68ed0f85bf_0",
+   "voice": "n",
+   "text": "The answer.",
+   "exag": 0.95,
+   "cfg": 0.3
+  },
+  {
+   "id": "65e691c6fb_1",
+   "voice": "n",
+   "text": "Most scholars think oral stories last a few centuries at most.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "86a4cc0491_0",
+   "voice": "n",
+   "text": "Rivers that broke their banks.",
+   "exag": 0.6,
+   "cfg": 0.5
+  },
+  {
+   "id": "705a45c601_0",
+   "voice": "n",
+   "text": "And the sea is rising again.",
+   "exag": 0.5,
+   "cfg": 0.3
+  }
+ ]
+}
