@@ -1,0 +1,39 @@
+{
+ "name": "floods-vo2",
+ "lang": "en",
+ "voices": {
+  "n": {
+   "ref": "url:https://raw.githubusercontent.com/darkpegasuslord28-cpu/tolun-farm/main/refs/docnar_en.wav"
+  }
+ },
+ "lines": [
+  {
+   "id": "0038fe5c6a_1",
+   "voice": "n",
+   "text": "Scientists went and checked, and what they found comes at the end of this story.",
+   "exag": 0.8,
+   "cfg": 0.3
+  },
+  {
+   "id": "a94260074c_0",
+   "voice": "n",
+   "text": "As the waters rise, Manu ties his ship to the horn of the giant fish, and it pulls him through the storm, toward the northern mountains.",
+   "exag": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "id": "8dc24e1b6e_0",
+   "voice": "n",
+   "text": "So much water was locked up in the ice sheets, that the sea stood about a hundred and twenty metres lower than it does today.",
+   "exag": 0.58,
+   "cfg": 0.45
+  },
+  {
+   "id": "aa38d29c95_0",
+   "voice": "n",
+   "text": "But stop for a moment, and think about what that would mean.",
+   "exag": 0.5,
+   "cfg": 0.3
+  }
+ ]
+}
