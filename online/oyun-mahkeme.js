@@ -1,0 +1,25 @@
+// Saçma Mahkeme: kartlar numarayla gider, herkes kendi dilinde okur
+OYUN.court={enAz:4,ev:{
+  bas(){const g=O.g;this.kt=karistir(SAVUNMA.map((_,i)=>i));this.el={};g.pu={};for(const p of O.p){g.pu[p.i]=0;this.el[p.i]=[]}this.su=karistir(SUCLAR.map((_,i)=>i));this.sn=karistir(O.p.map(p=>p.i));g.tp=Math.min(6,Math.max(4,O.p.length));g.r=0;this.tur()},
+  cek(){if(!this.kt.length){const e=new Set(Object.values(this.el).flat());this.kt=karistir(SAVUNMA.map((_,i)=>i).filter(i=>!e.has(i)))}return this.kt.pop()},
+  ver(i){const e=this.el[i]||=[];while(e.length<4){const k=this.cek();if(k===undefined)break;e.push(k)}Oda.ozel(i,{el:e,r:O.g.r})},
+  tur(){const g=O.g;g.r++;if(g.r>g.tp){Oda.bitir(g.pu);return}g.f='sec';g.su=this.su.pop();let n=0;do{g.kim=this.sn[(g.r-1+n)%this.sn.length]}while(!varMi(oyuncu(g.kim))&&++n<9);if(!oyuncu(g.kim))g.kim=O.p[0].i;g.h=[];g.k=null;this.se={};this.oy={};g.bt=saat()+32000;this.bz={};for(const p of O.p)if(p.bot)this.bz[p.i]=saat()+4000+Math.random()*7000;Oda.yay();for(const p of O.p)if(!p.bot)this.ver(p.i);else{const e=this.el[p.i]||=[];while(e.length<4)e.push(this.cek())}},
+  ist(i,m){const g=O.g;if(g.f=='sec'&&this.se[i]===undefined){const e=this.el[i]||[],k=m.k|0;if(!e.includes(k))return;this.se[i]=k;this.el[i]=e.filter(x=>x!=k);g.h.push(i);Oda.yay()}
+    else if(g.f=='oy'&&this.oy[i]===undefined){const n=m.n|0;if(!g.k[n]||this.sh[n]==i)return;this.oy[i]=n;g.h.push(i);Oda.yay()}},
+  dondu(i,yolla){if(O.g.f=='sec'&&this.se[i]===undefined)setTimeout(()=>O?.faz=='oyun'&&O.o=='court'&&this.ver(i),50)},
+  tik(){const g=O.g,z=saat();for(const i in this.bz)if(z>this.bz[i]&&!g.h.includes(+i)){if(g.f=='sec')this.ist(+i,{k:this.el[i][0]});else if(g.f=='oy'){const L=this.sh.map((s,n)=>n).filter(n=>this.sh[n]!=+i);this.ist(+i,{n:L[Math.random()*L.length|0]})}}
+    const hep=O.p.every(p=>!varMi(p)||g.h.includes(p.i));if(g.f=='sec'&&(hep||z>g.bt)){for(const p of O.p)if(varMi(p)&&this.se[p.i]===undefined&&this.el[p.i]?.length)this.se[p.i]=this.el[p.i].shift();this.sh=karistir(Object.keys(this.se).map(Number).filter(oyuncu));g.k=this.sh.map(i=>this.se[i]);g.f='oy';g.h=[];g.bt=z+26000;for(const i in this.bz)this.bz[i]=z+4000+Math.random()*8000;for(const p of O.p){const n=this.sh.indexOf(p.i);if(n>=0)Oda.ozel(p.i,{kn:n,r:g.r})}Oda.yay()}
+    else if(g.f=='oy'&&(hep||z>g.bt)){g.oy=this.sh.map(()=>[]);for(const i in this.oy)g.oy[this.oy[i]].push(+i);const s=g.oy.map(L=>L.reduce((t,i)=>t+(i==g.kim?2:1),0)),m=Math.max(0,...s);g.sh=this.sh;g.s=s;g.en=m?s.map((x,n)=>x==m?n:-1).filter(n=>n>=0):[];s.forEach((x,n)=>{g.pu[this.sh[n]]=(g.pu[this.sh[n]]||0)+x*100+(m&&x==m?50:0)});g.f='sonuc';g.bt=z+7500;Oda.yay()}
+    else if(g.f=='sonuc'&&z>g.bt)this.tur()}},
+ goster:{
+  kur(el){this.el=el;this.r=0;this.e=null;this.kn=-1;this.sec=-1;this.an='';el.className='mh'},kapat(){},
+  mesaj(x){if(x.el){this.e=x.el;this.er=x.r}if(x.kn!==undefined)this.kn=x.kn;this.an='';if(O?.g)this.guncelle(O.g)},
+  guncelle(g){if(g.r!=this.r){this.r=g.r;this.sec=-1;this.kn=-1}const yp=g.h.includes(BEN),an=[g.r,g.f,yp,this.sec,this.kn,(this.er==g.r&&this.e||[]).join(),Dil.k].join('|'),hz=$('.mhH',this.el);
+    if(hz)hz.innerHTML=this.say(g);if(an==this.an)return;const yeni=this.f!=g.f+g.r;this.f=g.f+g.r;this.an=an;const p=oyuncu(g.kim),D=Dil.k,S=i=>esc(SAVUNMA[i]?.[D]);
+    let o='';if(g.f=='sec')o=yp?`<p class="mhB">${T('secildi')}</p>${this.sec>=0?`<div class="kt s">${S(this.sec)}</div>`:''}`:`<h3>${T('savunSec')}</h3><div class="ktl">${(this.er==g.r&&this.e||[]).map(k=>`<button class="kt" data-k="${k}">${S(k)}</button>`).join('')}</div>`;
+    else if(g.f=='oy')o=`<h3>${yp?T('oyVerildi'):T('oyla')}</h3>${g.kim==BEN&&!yp?`<p class="mhB">${T('cift')}</p>`:''}<div class="ktl">${g.k.map((k,n)=>`<button class="kt ${this.sec==1000+n?'s':''}" data-n="${n}" ${yp||n==this.kn?'disabled':''}>${S(k)}${n==this.kn?`<i>${T('seninki')}</i>`:''}</button>`).join('')}</div>`;
+    else o=`<h3>${g.en.length?T('beraat'):T('sonuc')}</h3><div class="ktl">${g.k.map((k,n)=>[k,n]).sort((a,b)=>g.s[b[1]]-g.s[a[1]]).map(([k,n])=>`<div class="kt ${g.en.includes(n)?'en':'az'}">${S(k)}<div class="kb">${karakter(oyuncu(g.sh[n])?.a??0)}<b>${esc(adi(g.sh[n]))}</b><span>${g.oy[n].map(i=>karakter(oyuncu(i)?.a??0)).join('')}</span><strong>+${g.s[n]*100+(g.en.includes(n)?50:0)}</strong></div></div>`).join('')}</div>`;
+    this.el.innerHTML=`<div class="mhU ${yeni?'yn':''}"><div class="sn2">${karakter(p?.a??0)}<small>${T('suclama')}</small></div><div class="sc"><small>${T('tur')} ${g.r}/${g.tp}</small><p>${esc(SUCLAR[g.su]?.[D]).replaceAll('{}',`<b>${esc(p?.ad)}</b>`)}</p></div></div><div class="mhO ${yeni?'yn':''}">${o}</div><div class="mhH">${this.say(g)}</div>`;
+    if(yeni)Ses.c(g.f=='sonuc'?'iyi':g.f=='sec'?'basla':'gel');
+    this.el.querySelectorAll('[data-k]').forEach(b=>b.onclick=()=>{this.sec=+b.dataset.k;Ses.c('tik');yap({k:this.sec})});this.el.querySelectorAll('[data-n]').forEach(b=>b.onclick=()=>{this.sec=1000+ +b.dataset.n;Ses.c('tik');yap({n:+b.dataset.n})})},
+  say(g){return O.p.map(p=>`<span class="${g.h.includes(p.i)||g.f=='sonuc'?'ok':''} ${p.on||p.bot?'':'yok'}">${karakter(p.a)}</span>`).join('')}}};
