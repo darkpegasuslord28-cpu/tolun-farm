@@ -1,0 +1,43 @@
+{
+ "name": "lastone-ep10",
+ "model": "Lykon/dreamshaper-8",
+ "license": "CreativeML OpenRAIL-M (model); outputs ours",
+ "shots": [
+  {
+   "id": "sky1",
+   "prompt": "high altitude sky above a vast sea of soft white clouds, deep blue stratosphere above, bright morning sunlight, empty sky",
+   "seed": 10100,
+   "sec": 125.7
+  },
+  {
+   "id": "sky2",
+   "prompt": "high altitude sky above a vast sea of soft white clouds, deep blue stratosphere above, bright morning sunlight, empty sky",
+   "seed": 10137,
+   "sec": 125.1
+  },
+  {
+   "id": "dusk1",
+   "prompt": "glowing orange sunset horizon above a sea of purple clouds seen from high altitude, violet and gold sky, calm, empty sky",
+   "seed": 10200,
+   "sec": 125.6
+  },
+  {
+   "id": "dusk2",
+   "prompt": "glowing orange sunset horizon above a sea of purple clouds seen from high altitude, violet and gold sky, calm, empty sky",
+   "seed": 10237,
+   "sec": 124.8
+  },
+  {
+   "id": "hangar1",
+   "prompt": "empty huge museum hangar interior, tall steel roof trusses, large bright windows, soft cream and teal light, polished floor",
+   "seed": 10300,
+   "sec": 123.9
+  },
+  {
+   "id": "hangar2",
+   "prompt": "empty huge museum hangar interior, tall steel roof trusses, large bright windows, soft cream and teal light, polished floor",
+   "seed": 10337,
+   "sec": 123.8
+  }
+ ]
+}
