@@ -1,0 +1,25 @@
+{
+ "name": "floods-sb3",
+ "lang": "en",
+ "voices": {
+  "n": {
+   "ref": "url:https://raw.githubusercontent.com/darkpegasuslord28-cpu/tolun-farm/main/refs/docnar_en.wav"
+  }
+ },
+ "lines": [
+  {
+   "id": "3f68a38a09_0",
+   "voice": "n",
+   "text": "An ancient Indian king named Manu is offering water from his cupped hands.",
+   "exag": 0.5,
+   "cfg": 0.3
+  },
+  {
+   "id": "40c86fef49_0",
+   "voice": "n",
+   "text": "Then it warns him that a great flood is coming, and tells him to build a ship.",
+   "exag": 0.7,
+   "cfg": 0.35
+  }
+ ]
+}
