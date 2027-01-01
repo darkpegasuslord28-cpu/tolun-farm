@@ -42,7 +42,9 @@ function isikYak(i){for(const b of document.querySelectorAll(`[data-is="${i}"]`)
 const REPV=r=>!!REP[r],LAFD={durt:['s_durt1','s_durt2','s_durt3','s_durt4','s_durt5'],otur:['s_otur1','s_otur2','s_otur3'],dans:['s_dans1'],dansla:['s_dans3','s_dans4','s_dy1','s_dy2'],muzik:['s_muzik1','s_muzik2','s_muzik3','s_muzik4'],yavas:['s_yavas1','s_yavas2','s_yavas3','s_yavas4','s_l16'],kotu:['s_kotu1','s_kotu2','s_kotu3','s_kotu4','s_kotu5','s_kotu6','s_k1','s_k2','s_k3','s_k4','s_k5'],iyi:['s_iyi1','s_iyi2','s_iyi3','s_g1','s_g2'],seri:['s_seri1','s_seri2'],sus:['s_sus1','s_sus2'],
   laf:['s_laf1','s_laf2','s_laf3','s_laf4','s_laf5','s_laf6','s_laf7','s_laf8','s_laf9','s_laf10','s_laf11','s_laf12','s_arama','s_kaz','s_yer','s_gel','s_dogum','s_opucuk','s_l1','s_l2','s_l3','s_l4','s_l5','s_l6','s_l7','s_l8','s_l9','s_l10','s_l11','s_l12','s_l13','s_l14','s_l15','s_l17','s_l18','s_b2','s_b3','s_dukkan','s_uclu'],can:['s_can2','s_can3','s_can4'],ogul:['s_ogul2','s_ogul3','s_ogul4'],yaren:['s_yaren2','s_yaren3','s_yaren4']};
 const LFD=dep.al('lfd',{}),lafCek=k=>{const d=LFD;let L=(d[k]||[]).filter(REPV);if(!L.length)L=d[k]=karis(LAFD[k].filter(REPV));const r=L.pop();d[k]=L;dep.yaz('lfd',d);return r||''};
-const adK=ad=>{const a=String(ad||'').toLocaleLowerCase('tr').replace(/ğ/g,'g').replace(/ı/g,'i');return a.includes('ogulcan')?'ogul':a.includes('yaren')?'yaren':/(^|[^a-zçöşü])can([^a-zçöşü]|$)/.test(a)?'can':''};
+// Arkadaş grubuna özel sözler: yalnız oyunu yayından önce oynamış cihazda oda kurulunca açık
+if(dep.al('dost',null)===null)dep.yaz('dost',dep.al('y18',0)?1:0);
+const adK=ad=>{if(!dep.al('dost',0))return'';const a=String(ad||'').toLocaleLowerCase('tr').replace(/ğ/g,'g').replace(/ı/g,'i');return a.includes('ogulcan')?'ogul':a.includes('yaren')?'yaren':/(^|[^a-zçöşü])can([^a-zçöşü]|$)/.test(a)?'can':''};
 const isimli=()=>G.p.map((p,i)=>[i,insan(i)?adK(p.ad):'']).filter(q=>q[1]);
 const SARKI={dans:'Mezardan Kalktım',mum:'Mumum Söndü',durt:'Dürt Dürt',korsan:'Çizme Tuttum',halay:'Hayalet Halayı',evsahibi:'Ev Sahibi',can:'Can’a Gelsin',ogulcan:'Oğulcan Kaptan',yaren:'Yaren’in Türküsü'},SARKIV=[];
 const YAYIN=[

@@ -1,0 +1,1 @@
+const y=document.getElementById('yas'),i=document.getElementById('ic'),ac=()=>{y.hidden=true;i.hidden=false};try{if(localStorage['to-y18'])ac()}catch{}document.getElementById('evet').onclick=()=>{try{localStorage['to-y18']=1}catch{}ac();scrollTo(0,0)};

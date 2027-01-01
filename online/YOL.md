@@ -10,6 +10,10 @@
 Adaylar: Gece Treni (gerilim, gizli rol), Saçma Mahkeme yeni hâli (komik, sesli ikna), Ses Hırsızı (korku, ses değişimi), Issız Ada (sohbet, ittifak).
 Şimdiki üç kısa oyun ilk büyük oyun çıkınca "ısınma" bölümüne iner.
 
+## Gece bölümü (18+, gece/)
+- Son Mum baş oyun (Oğulcan 1 Ocak'ta sitede yayınlanmasını istedi), yanında Son Sığınak ve Elini Bırakma. Her birinin kendi kapağı ve harf karakteri var.
+- Son Mum'da Can/Yaren/Oğulcan'a özel sözler yalnız eski arkadaş cihazlarında açık ('dost' kaydı).
+
 ## Eksikler
 - Gerçek telefonlarla deneme ve hız ölçümü (test/baglanti.html cihazın bağlantısını gösterir; bulut tarayıcıda WebRTC kapalı, orada hep OLMADI yazar)
 - Kapalı ağlar için kendi aktarma sunucumuz: Oğulcan Cloudflare hesabı açınca
@@ -17,5 +21,6 @@ Adaylar: Gece Treni (gerilim, gizli rol), Saçma Mahkeme yeni hâli (komik, sesl
 - Ekran görüntüsünden otomatik test dosyası
 
 ## Yapılanlar
+- 1 Oca: gece bölümü yenilendi, Son Mum yabancılara uygun hâle geldi, yeni kapak.
 - 1 Oca: toplam sayaç (test/sayac.html). Denerken adrese ?say=0 ekle ki sayılmasın.
 - 1 Oca: Son Saniye, Saçma Mahkeme, Kâğıt Uçak, Günün uçuşu, Grup Kupası, 6 dil, ilk girişte dil menüsü.
