@@ -6,7 +6,7 @@ uniform sampler2D map,nrm;uniform float uT,uRf,uIsik,uLo[8];uniform vec3 uRenk,u
 varying vec3 vP,vN;varying vec2 vU;
 vec3 bump(vec3 n,vec3 t){vec3 a=dFdx(vP),b=dFdy(vP);vec2 c=dFdx(vU),d=dFdy(vU);vec3 p=cross(b,n),q=cross(n,a);vec3 T=p*c.x+q*d.x,B=p*c.y+q*d.y;float m=inversesqrt(max(max(dot(T,T),dot(B,B)),1e-12));return normalize(T*m*t.x-B*m*t.y+n*t.z);}
 float ggx(vec3 n,vec3 v,vec3 l,float r){vec3 h=normalize(v+l);float a=r*r,d=max(dot(n,h),0.);d=d*d*(a*a-1.)+1.;return a*a/(3.14*d*d+1e-4)*max(dot(n,l),0.)*.25/(max(dot(l,h),.1)+.05);}
-float odaN(vec3 p){return p.x<-.06?(p.z<2.34?2.:1.):p.x>9.06&&p.z<6.06?3.:0.;}
+float odaN(vec3 p){return p.x<-.06?(p.z<2.34?2.:1.):p.z>6.06&&p.x<9.06?0.:p.x>14.31?5.:p.x>9.06?3.:0.;}
 void main(){vec4 A=texture2D(map,vU);
 #ifdef DELIK
 if(A.a<.45)discard;
@@ -30,7 +30,7 @@ vec3 alb=pow(A.rgb,vec3(2.2))*uRenk,v=normalize(cameraPosition-vP),c=vec3(0.);
 float od=odaN(vP+ng*.02);float xa=od<.5?0.:od<2.5?-5.2:9.12,xb=od<.5?9.:od<2.5?-.12:14.2,za=od==1.?2.4:0.;for(int i=0;i<8;i++){vec3 d=uLp[i]-vP;float l2=dot(d,d);if(dot(uLc[i],uLc[i])<1e-5)continue;vec3 l=d*inversesqrt(l2);float w=1.25/(.55+l2);if(abs(uLo[i]-od)>.5)w*=.05;
  c+=uLc[i]*w*(alb*(max(dot(n,l),0.)*.84+.16)+min(ggx(n,v,l,r),6.)*.28);}
 c+=alb*(uGuA+uAmb)*(.72+.28*n.y);
-const vec3 L=vec3(-.33,.42,.845);float ay=max(dot(n,L),0.);if(vP.z<6.02){vec3 q=vP+L*((6.-vP.z)/L.z);float m=mod(q.x,1.5);ay*=smoothstep(.03,.07,m)*(1.-smoothstep(1.43,1.47,m))*(1.-smoothstep(2.5,2.6,q.y))*step(xa,q.x)*step(q.x,xb)*(od==2.?0.:1.);}
+const vec3 L=vec3(-.33,.42,.845);float ay=max(dot(n,L),0.);if(vP.z<6.02){vec3 q=vP+L*((6.-vP.z)/L.z);float m=mod(q.x,1.5);ay*=smoothstep(.03,.07,m)*(1.-smoothstep(1.43,1.47,m))*(1.-smoothstep(2.5,2.6,q.y))*step(xa,q.x)*step(q.x,xb)*(od==2.||od==5.?0.:1.);}
 c+=ay*uGuR*(alb*1.3+ggx(n,v,L,r)*.22);
 if(vP.z<6.05&&vP.y<2.9){float dx=max(0.,min(vP.x-xa,xb-vP.x)),dz=max(0.,vP.z-za),dy=max(0.,min(vP.y,2.8-vP.y));c*=(1.-.34*exp(-dx*4.)*(1.-abs(ng.x)))*(1.-.34*exp(-dz*4.)*(1.-abs(ng.z)))*(1.-.36*exp(-dy*4.)*(1.-abs(ng.y)));}
 c+=alb*uIsik;c*=1.5;c=clamp((c*(2.51*c+.03))/(c*(2.43*c+.59)+.14),0.,1.);gl_FragColor=vec4(pow(c,vec3(1./2.2)),1.);}`;
