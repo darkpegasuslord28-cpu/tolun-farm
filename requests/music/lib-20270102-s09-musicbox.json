@@ -1,0 +1,29 @@
+{
+ "name": "lib-20270102-s09-musicbox",
+ "tracks": [
+  {
+   "id": "s09-musicbox_20270102_0",
+   "caption": "haunted detuned music box, slow, warped tape wobble, eerie empty room reverb, lonely, instrumental",
+   "duration": 60,
+   "bpm": 60,
+   "keyscale": "A minor",
+   "seed": 7399830
+  },
+  {
+   "id": "s09-musicbox_20270102_1",
+   "caption": "haunted detuned music box, slow, warped tape wobble, eerie empty room reverb, lonely, instrumental",
+   "duration": 60,
+   "bpm": 60,
+   "keyscale": "A minor",
+   "seed": 7399831
+  },
+  {
+   "id": "s09-musicbox_20270102_2",
+   "caption": "haunted detuned music box, slow, warped tape wobble, eerie empty room reverb, lonely, instrumental",
+   "duration": 60,
+   "bpm": 60,
+   "keyscale": "A minor",
+   "seed": 7399832
+  }
+ ]
+}

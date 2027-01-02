@@ -1,0 +1,29 @@
+{
+ "name": "lib-20270102-s09-dread",
+ "tracks": [
+  {
+   "id": "s09-dread_20270102_0",
+   "caption": "dark horror ambient, deep sub bass drone, slow dissonant strings, distant metallic scrapes, unsettling, no melody, instrumental",
+   "duration": 60,
+   "bpm": 40,
+   "keyscale": "C minor",
+   "seed": 7399830
+  },
+  {
+   "id": "s09-dread_20270102_1",
+   "caption": "dark horror ambient, deep sub bass drone, slow dissonant strings, distant metallic scrapes, unsettling, no melody, instrumental",
+   "duration": 60,
+   "bpm": 40,
+   "keyscale": "C minor",
+   "seed": 7399831
+  },
+  {
+   "id": "s09-dread_20270102_2",
+   "caption": "dark horror ambient, deep sub bass drone, slow dissonant strings, distant metallic scrapes, unsettling, no melody, instrumental",
+   "duration": 60,
+   "bpm": 40,
+   "keyscale": "C minor",
+   "seed": 7399832
+  }
+ ]
+}
