@@ -1,8 +1,8 @@
 // Evimiz: çizim çekirdeği. Ay ışığı cam duvardan düşer.
 const V3=(x,y,z)=>new THREE.Vector3(x,y,z),TEX={},M={},KN=1.42,TV=2.42;
-const U={uT:{value:0},uAmb:{value:V3()},uLp:{value:Array.from({length:8},()=>V3(0,-50,0))},uLc:{value:Array.from({length:8},()=>V3())},uLo:{value:Array(8).fill(0)}};
+const U={uT:{value:0},uAmb:{value:V3()},uGuR:{value:V3(.20,.29,.48)},uGuA:{value:V3(.030,.036,.062)},uLp:{value:Array.from({length:8},()=>V3(0,-50,0))},uLc:{value:Array.from({length:8},()=>V3())},uLo:{value:Array(8).fill(0)}};
 const ORTAK=`
-uniform sampler2D map,nrm;uniform float uT,uRf,uIsik,uLo[8];uniform vec3 uRenk,uLp[8],uLc[8],uAmb;uniform vec4 uKiy,uSac;
+uniform sampler2D map,nrm;uniform float uT,uRf,uIsik,uLo[8];uniform vec3 uRenk,uLp[8],uLc[8],uAmb,uGuR,uGuA;uniform vec4 uKiy,uSac;
 varying vec3 vP,vN;varying vec2 vU;
 vec3 bump(vec3 n,vec3 t){vec3 a=dFdx(vP),b=dFdy(vP);vec2 c=dFdx(vU),d=dFdy(vU);vec3 p=cross(b,n),q=cross(n,a);vec3 T=p*c.x+q*d.x,B=p*c.y+q*d.y;float m=inversesqrt(max(max(dot(T,T),dot(B,B)),1e-12));return normalize(T*m*t.x-B*m*t.y+n*t.z);}
 float ggx(vec3 n,vec3 v,vec3 l,float r){vec3 h=normalize(v+l);float a=r*r,d=max(dot(n,h),0.);d=d*d*(a*a-1.)+1.;return a*a/(3.14*d*d+1e-4)*max(dot(n,l),0.)*.25/(max(dot(l,h),.1)+.05);}
@@ -29,9 +29,9 @@ else if(uSac.w>.5&&(vU.x<.5||(vU.y<.3&&lu<.34)))A.rgb=mix(A.rgb,uSac.rgb*(.3+lu*
 vec3 alb=pow(A.rgb,vec3(2.2))*uRenk,v=normalize(cameraPosition-vP),c=vec3(0.);
 float od=odaN(vP+ng*.02);float xa=od<.5?0.:od<2.5?-5.2:9.12,xb=od<.5?9.:od<2.5?-.12:14.2,za=od==1.?2.4:0.;for(int i=0;i<8;i++){vec3 d=uLp[i]-vP;float l2=dot(d,d);if(dot(uLc[i],uLc[i])<1e-5)continue;vec3 l=d*inversesqrt(l2);float w=1.25/(.55+l2);if(abs(uLo[i]-od)>.5)w*=.05;
  c+=uLc[i]*w*(alb*(max(dot(n,l),0.)*.84+.16)+min(ggx(n,v,l,r),6.)*.28);}
-c+=alb*(vec3(.030,.036,.062)+uAmb)*(.72+.28*n.y);
+c+=alb*(uGuA+uAmb)*(.72+.28*n.y);
 const vec3 L=vec3(-.33,.42,.845);float ay=max(dot(n,L),0.);if(vP.z<6.02){vec3 q=vP+L*((6.-vP.z)/L.z);float m=mod(q.x,1.5);ay*=smoothstep(.03,.07,m)*(1.-smoothstep(1.43,1.47,m))*(1.-smoothstep(2.5,2.6,q.y))*step(xa,q.x)*step(q.x,xb)*(od==2.?0.:1.);}
-c+=ay*vec3(.20,.29,.48)*(alb*1.3+ggx(n,v,L,r)*.22);
+c+=ay*uGuR*(alb*1.3+ggx(n,v,L,r)*.22);
 if(vP.z<6.05&&vP.y<2.9){float dx=max(0.,min(vP.x-xa,xb-vP.x)),dz=max(0.,vP.z-za),dy=max(0.,min(vP.y,2.8-vP.y));c*=(1.-.34*exp(-dx*4.)*(1.-abs(ng.x)))*(1.-.34*exp(-dz*4.)*(1.-abs(ng.z)))*(1.-.36*exp(-dy*4.)*(1.-abs(ng.y)));}
 c+=alb*uIsik;c*=1.5;c=clamp((c*(2.51*c+.03))/(c*(2.43*c+.59)+.14),0.,1.);gl_FragColor=vec4(pow(c,vec3(1./2.2)),1.);}`;
 const VS_V=`varying vec3 vP,vN;varying vec2 vU;void main(){vec4 p=modelMatrix*vec4(position,1.);vP=p.xyz;vN=normalize(mat3(modelMatrix)*normal);vU=uv;gl_Position=projectionMatrix*viewMatrix*p;}`;
@@ -49,7 +49,7 @@ const KG={};async function karYukle(id){if(KG[id])return KG[id];return KG[id]=(a
   geo.setAttribute('position',new THREE.BufferAttribute(P,3));geo.setAttribute('normal',new THREE.BufferAttribute(N,3));geo.setAttribute('uv',new THREE.BufferAttribute(T,2));geo.setAttribute('kb',new THREE.BufferAttribute(B,4));geo.setAttribute('kw',new THREE.BufferAttribute(W,4,true));geo.setIndex(new THREE.BufferAttribute(new Uint16Array(b.slice(n*22)),1));
   return{geo,rest:j.rest.map(r=>({q:new THREE.Quaternion(r[0],r[1],r[2],r[3]).invert(),p:V3(r[4],r[5],r[6])}))}})()}
 const _q=new THREE.Quaternion(),_q2=new THREE.Quaternion(),_v=V3(),_m=new THREE.Matrix4(),_e=new THREE.Euler();
-class Kisi{constructor(id){this.id=id;this.kiy={value:new THREE.Vector4()};this.sac={value:new THREE.Vector4()};this.g=new THREE.Group();this.K=Array.from({length:23},()=>new THREE.Matrix4());this.D=Array.from({length:23},()=>new THREE.Quaternion());this.P=Array.from({length:23},()=>V3());this.t=0;this.an='bosta';this.ek={};this.boy=null;this.hazir=karYukle(id).then(k=>{this.k=k;this.is={value:V3(.3,.3,.3)};this.mt=mat('kar/'+id,{duz:1,delik:1,tek:1,vs:VS_K,kisi:1,u:{K:{value:this.K},uIs:this.is,uKiy:this.kiy,uSac:this.sac}});this.ms=new THREE.Mesh(k.geo,this.mt);this.ms.frustumCulled=false;this.g.add(this.ms);
+class Kisi{constructor(id){this.id=id;this.kiy={value:new THREE.Vector4(0,0,0,0)};this.sac={value:new THREE.Vector4(0,0,0,0)};this.g=new THREE.Group();this.K=Array.from({length:23},()=>new THREE.Matrix4());this.D=Array.from({length:23},()=>new THREE.Quaternion());this.P=Array.from({length:23},()=>V3());this.t=0;this.an='bosta';this.ek={};this.boy=null;this.hazir=karYukle(id).then(k=>{this.k=k;this.is={value:V3(.3,.3,.3)};this.mt=mat('kar/'+id,{duz:1,delik:1,tek:1,vs:VS_K,kisi:1,u:{K:{value:this.K},uIs:this.is,uKiy:this.kiy,uSac:this.sac}});this.ms=new THREE.Mesh(k.geo,this.mt);this.ms.frustumCulled=false;this.g.add(this.ms);
     this.dm=new THREE.ShaderMaterial({uniforms:{K:{value:this.K}},vertexShader:'attribute vec4 kb,kw;uniform mat4 K[23];void main(){mat4 m=K[int(kb.x+.5)]*kw.x+K[int(kb.y+.5)]*kw.y+K[int(kb.z+.5)]*kw.z+K[int(kb.w+.5)]*kw.w;gl_Position=projectionMatrix*modelViewMatrix*(m*vec4(position,1.));}',fragmentShader:'void main(){gl_FragColor=vec4(1.);}',colorWrite:false,side:THREE.DoubleSide});this.guncelle(0)});SAHNE.add(this.g)}
   oyna(a,hiz=1){if(a!=this.an){this.once={an:this.an,t:this.t,w:1};this.an=a;this.t=0}this.hiz=hiz}
   kare(an,t){const c=HAR.c[an],f=(t*15)%c.n,i=f|0;return[c,i,(i+1)%c.n,f-i]}
