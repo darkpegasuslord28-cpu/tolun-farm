@@ -22,6 +22,7 @@ Adaylar: Gece Treni (gerilim, gizli rol), Saçma Mahkeme yeni hâli (komik, sesl
 - Ekran görüntüsünden otomatik test dosyası
 
 ## Yapılanlar
+- 2 Oca: Tek Kart (tek-kart/) Oğulcan istedi: Uno kurallı, 2-6 kişi, mikrofonlu, botlu. Gerçek telefonda denenmedi.
 - 2 Oca: Gece Treni durakları. Karaçam: bekçi tren yanaşırken kimin nerede olduğunu söyler. Kuzgun Geçidi: 3+ kişiyle üç fısıltı turu (15 sn, yalnız eşini duyarsın; 2 kişide hat görevlisi telsiz sayısını söyler). Akdere: sefer defteri kimin kaç iş bitirdiğini okur. Her durağın kendi görünümü ve sesi var. Denge: 60 gecede yolcu %57, köstebek %43. Gerçek telefonda denenmedi.
 - 1 Oca akşam: ses onarımı, 14 sefer işi (3 küçük oyun + taşıma), yolcuların iş bitirerek kazanması, uzaktan kumanda, 3 köstebek türü, Dedektif/Bekçi/Gazeteci/Kaçak yolcu, tünel/fırtına/bilet kontrolü.
 - 1 Oca: Gece Treni ilk sürüm, tam ekran düğmesi, ana sayfada büyük tanıtım.

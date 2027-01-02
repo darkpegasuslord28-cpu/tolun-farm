@@ -25,3 +25,9 @@ motor.js çizim ve karakterler, tren.js vagonlar/ışık/manzara, kural.js kural
 Denge ölçümü: test/gece_denge.py 60 geceyi hızla oynatır; yolcu ve köstebek kazançları %40-60 arasında kalmalı.
 Karakterler Microsoft Rocketbox (MIT), modeller Poly Haven (CC0), kayıtlar BigSoundBank (CC0), yazı tipleri OFL.
 Durak olayı G.dol içindedir (Ev.durakOlay yazar, herkese açık bilgi; rol sızdırmaz). Durak görünümleri tren.js duraklar(), sesleri ses.js durakSes(). gece-treni/index.html içindeki ?v= de her değişiklikte artar.
+
+## Tek Kart (tek-kart/)
+Uno kurallı kart oyunu; ad ve kart tasarımı bize ait (UNO adı, logosu, oval kart yüzü kullanılmaz). kural.js kurallar (yalnız oda sahibi çalıştırır), sahne.js 3B masa ve kartlar, ekran.js arayüz, ag.js + ses.js Gece Treni ile aynı altyapı.
+Eller G içinde YOKTUR, yalnız sahibine `el` ile gider; böyle kalmalı. Her yayında yay() olay listesi (ev) gönderir, ekran önce olayları oynatır sonra durumu uygular.
+Testler: node test/tekkart_kural.js (1200 maç + kural denetimi), test/tekkart_gor.py (ekran testlerinin ortak parçası). index.html içindeki ?v= her değişiklikte artar.
+Karakterler Microsoft Rocketbox (MIT), modeller ve dokular Poly Haven (CC0), kayıtlar BigSoundBank (CC0), müzik ACE-Step (Tolun Farm), yazı tipleri Abril Fatface ve Onest (OFL).
