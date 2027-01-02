@@ -1,0 +1,15 @@
+{
+ "id": "sahil_diskotopu",
+ "title": "Disko Topu",
+ "bpm": 122,
+ "keyscale": "G minor",
+ "caption": "Turkish nu-disco dance-pop, bright layered female vocal group, glittering synths, funky bass, string hits, four-on-the-floor, euphoric chorus, mirror ball nightclub on the beach, clear Turkish diction, every word intelligible, vocals upfront, wide polished mix",
+ "lyrics": "[Intro - synth arpeggio]\n\n[Verse 1]\nBin parça ayna, bin parça ışık\nbiri bana düştü, öbürü karışık\nsen o parıltının tam ortasında\nadını bilmiyorum, kaldım orada\n\n[Pre-Chorus]\nDönüyor dönüyor\nbaşım da dönüyor\n\n[Chorus]\nDisko topu gibi dön\nyansın bütün gökyüzü\ndisko topu gibi dön\nparlasın gecenin yüzü\n\n[Verse 2]\nYıldızlar kıskansın, yerimiz belli\nritim kalbimizde, adımlar deli\nkim nereden gelmiş, hiç sorma boş ver\nburada herkes birbirine benzer\n\n[Chorus]\nDisko topu gibi dön\nyansın bütün gökyüzü\ndisko topu gibi dön\nparlasın gecenin yüzü\n\n[Instrumental Break - synth solo]\n\n[Chorus]\nDisko topu gibi dön\nyansın bütün gökyüzü\ndisko topu gibi dön\nparlasın gecenin yüzü",
+ "duration": 130,
+ "steps": 24,
+ "lang": "tr",
+ "seed": 7305,
+ "gen_seconds": 532,
+ "model": "ACE-Step 1.5 turbo (MIT)",
+ "credit": "Music generated with ACE-Step 1.5 (MIT License)"
+}
