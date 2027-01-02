@@ -1,0 +1,15 @@
+{
+ "id": "sahil_kabaktadi",
+ "title": "Kabak Tadı",
+ "bpm": 104,
+ "keyscale": "E minor",
+ "caption": "funny Turkish party rap, charismatic deep male rapper, bouncy 808 bass, darbuka loop, zurna sample hook, crowd shouts, comedic swagger, catchy sung chorus, clear Turkish diction, every word intelligible, vocals upfront, wide polished mix",
+ "lyrics": "[Intro - crowd]\nHey, hey\n\n[Verse 1]\nKafam kabak ama fikrim taze\ngirdim sahile, açıldı perde\nayakkabım parlak, cüzdanım boş\nşoföre dedim ki yürüyelim hoş\ntost bana baktı, ben ona baktım\nikimiz de yanmışız, el sıktık kalktık\n\n[Chorus]\nKabak tadı vermez bu gece\nsalla omzunu, hece hece\nkabak tadı vermez bu gece\nbir daha, bir daha, yüksek sesle\n\n[Verse 2]\nBalık suya küsmüş, pistte kalıyor\nçay demini almış, hava atıyor\nsimit dedi ki ortam çok güzel\ndedim ortan boş ama kalbin özel\nsaat kaç oldu, bana ne bundan\ngüneş izin alsın çıkmadan\n\n[Chorus]\nKabak tadı vermez bu gece\nsalla omzunu, hece hece\nkabak tadı vermez bu gece\nbir daha, bir daha, yüksek sesle\n\n[Outro]\nHey, hey",
+ "duration": 130,
+ "steps": 24,
+ "lang": "tr",
+ "seed": 7303,
+ "gen_seconds": 858,
+ "model": "ACE-Step 1.5 turbo (MIT)",
+ "credit": "Music generated with ACE-Step 1.5 (MIT License)"
+}
