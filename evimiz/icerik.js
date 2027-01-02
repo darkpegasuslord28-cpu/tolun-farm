@@ -51,6 +51,34 @@ Naz yap. Ben gönlünü almaya çalışacağım, kolay pes etme.
 Rolleri değiştirelim: bir dakika beni taklit et.
 Beni evde karşılıyorsun. Kapı açıldı, ilk cümlen?
 Şu an içinden geçeni sansürlemeden tek cümleyle söyle.`)},
+yorgan:{ad:'Yorgan altı sohbeti',k:L(`
+Işık kapalı, yüzümü görmüyorsun. Şu an nasıl baktığımı tarif et.
+Uyumadan önce son cümlen bana ne olsun?
+Yorganı kim çalıyor? Kendini savun.
+Başını omzuma koydun. Kulağına ne fısıldamamı istersin?
+Beni uyandırmanın en tatlı yolu ne? Adım adım anlat.
+Uyku tutmadı. Beni uyutmak için mi uğraşırsın, uyanık tutmak için mi?
+Sabah gözünü açtın, yanındayım. İlk ne yaparsın?
+Rüyanda beni gördün. Neresini anlatmaya utanırsın?
+Soğuk ayaklarımı sana değdirdim. Tepkin?
+Bu gece tek bir şey isteyebilirsin. Fısılda.
+Beş dakika daha yatmak için bana ne teklif edersin?
+En güzel uykun hangi gündü, yanında kim vardı?
+Sarılınca elini nereye koyarsın? Dürüst ol.
+Horluyor muyum? Nazikçe söyle.`)},
+kelepce:{ad:'Kelepçeli kartlar',k:L(`
+Anahtar bende. Seni çözmem için beni ikna et.
+Kaçamazsın artık. Benden sakladığın tatlı bir şeyi söyle.
+Kelepçe çözülmeden kahve yapacağız. Kim ne yapıyor, anlat.
+Polis geldi, kelepçeli bulunduk. Açıklamayı sen yap.
+Ellerimiz bağlı. Burnun kaşındı, benden nasıl rica edersin?
+Bir saat böyleyiz. İlk on dakikayı nasıl geçiririz?
+Suçun beni kendine âşık etmek. Savunmanı yap.
+Cezanı ben seçiyorum. Önce pazarlık etmeyi dene.
+Anahtarı yuttum desem ilk tepkin ne olur?
+Seni hangi suçtan tutuklardım sence? Tahmin et.
+Tek elle bana iltifat edeceksin. Elinle anlat, ben tahmin edeyim.
+Kelepçeyi çözsem kaçar mısın, kalır mısın? Neden?`)},
 bahane:{ad:'Kaçma bahanesi',rol:1,k:L(`
 “Annem arıyor, hemen kaçmam lazım!” Kapıya yöneldin. O seni ikna etsin.
 “Ocakta yemek unuttum!” Ocağın yok ki. Yalanını büyüt, o yakalasın.
@@ -229,6 +257,14 @@ Yakaladın. Kulağına tek cümle söyle, sonra bırak.`),KACTI=L(`
 Kaçmayı başardı. Geri gelmesi için ona yalvar.
 Yakalayamadın. Geri dönmesi için bir söz ver.
 Kurtuldu ama özledi. Neden döndüğünü anlatsın.`);
+const GECE=L(`
+Işıklar kapandı. Gerisi sadece sizin.
+Perde indi. Anlatıcı da odadan çıktı.
+Burası karanlık. Birbirinizi sesinizden bulun.`),SABAH=L(`
+Bir süre sonra… Yorganın tamamı bir tarafta.
+Bir süre sonra… İkiniz de ben uyumadım diyorsunuz.
+Bir süre sonra… Saçlar dağılmış, yüzler gülüyor.`);
+const HFZ=['🌙','🌹','🍓','🎧','☕','🐈','🕯️','💌','🍒'];
 const FAL=L(`
 Fincanda iki kuş var, biri naz yapıyor. Kim olduğu belli.
 Üç vakte kadar bir sarılma görünüyor. Uzunca.
