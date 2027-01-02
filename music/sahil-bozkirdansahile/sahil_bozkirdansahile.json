@@ -1,0 +1,15 @@
+{
+ "id": "sahil_bozkirdansahile",
+ "title": "Bozkırdan Sahile",
+ "bpm": 128,
+ "keyscale": "D major",
+ "caption": "joyful Central Anatolian folk dance pop, expressive male baritone, fast baglama riffs, wooden spoons, davul, modern kick and bass, hand claps, seaside celebration, call and response, clear Turkish diction, every word intelligible, vocals upfront, wide polished mix",
+ "lyrics": "[Intro - bağlama]\n\n[Verse 1]\nBindim otobüse, sabah erkenden\nbozkırın tozunu silkeledim ben\ndenizi görünce şaşırdı sazım\ndedi burada da çalınır gözüm\n\n[Chorus]\nHoppa hoppa bozkırdan sahile\ntuz değdi bağlamanın teline\nhoppa hoppa vur ayağı yere\nkum da oynasın bizimle\n\n[Verse 2]\nTeyzem getirmiş bir tencere dolma\ndedi aç karnına meydana çıkma\nyedik içtik güldük, kalktık ayağa\nmartı bile geldi halkanın ucuna\n\n[Chorus]\nHoppa hoppa bozkırdan sahile\ntuz değdi bağlamanın teline\nhoppa hoppa vur ayağı yere\nkum da oynasın bizimle\n\n[Instrumental Solo - bağlama]\n\n[Chorus]\nHoppa hoppa bozkırdan sahile\ntuz değdi bağlamanın teline\nhoppa hoppa vur ayağı yere\nkum da oynasın bizimle",
+ "duration": 130,
+ "steps": 24,
+ "lang": "tr",
+ "seed": 7306,
+ "gen_seconds": 537,
+ "model": "ACE-Step 1.5 turbo (MIT)",
+ "credit": "Music generated with ACE-Step 1.5 (MIT License)"
+}
