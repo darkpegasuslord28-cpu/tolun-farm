@@ -58,7 +58,7 @@ class Kisi{constructor(id){this.id=id;this.kiy={value:new THREE.Vector4()};this.
       const pp=HAR.p[b],P=this.P[b];if(pp<0)P.set(B[pt]/8000,B[pt+1]/8000*R[0].p.y/.895,B[pt+2]/8000);else{_v.copy(R[b].p).sub(R[pp].p);const u=this.uz&&this.uz[HAR.k[b]];if(u)_v.multiplyScalar(u);P.copy(_v.applyQuaternion(this.D[pp])).add(this.P[pp])}
       const m=this.K[b].makeRotationFromQuaternion(D);const u=this.kal&&this.kal[HAR.k[b]];if(u)m.scale(_v.set(...u));_v.copy(R[b].p).applyMatrix4(m);m.setPosition(P.x-_v.x,P.y-_v.y,P.z-_v.z)}}}
 // ---------- kurulum
-let KALITE=1,DON=false,GEN=1,YUK=1;
+let KALITE=1,GEN=1,YUK=1;
 function motorKur(cv){R=new THREE.WebGLRenderer({canvas:cv,antialias:false,powerPreference:'high-performance'});R.outputColorSpace=THREE.LinearSRGBColorSpace;THREE.ColorManagement.enabled=false;R.autoClear=false;SAHNE=new THREE.Scene();SAHNE.background=new THREE.Color(0);KAM=new THREE.PerspectiveCamera(66,1.8,.05,900);KAM.rotation.order='YXZ';
   const px=(r,g,b)=>{const t=new THREE.DataTexture(new Uint8Array([r,g,b,255]),1,1);t.needsUpdate=true;return t};BEYAZ=px(255,255,255);DUZN=px(128,128,190);
   PK=new THREE.OrthographicCamera(-1,1,1,-1,0,1);POST=new THREE.Mesh(new THREE.PlaneGeometry(2,2),new THREE.ShaderMaterial({uniforms:{t:{value:null},uT:U.uT,uKor:{value:0},uKar:{value:0},uBoz:{value:0},uFlas:{value:0},uSogu:{value:0},uRen:{value:V3(1,1,1)},uAs:{value:1.8}},depthTest:false,depthWrite:false,vertexShader:'varying vec2 v;void main(){v=uv;gl_Position=vec4(position.xy,0.,1.);}',fragmentShader:`uniform sampler2D t;uniform float uT,uKor,uKar,uBoz,uFlas,uSogu,uAs;uniform vec3 uRen;varying vec2 v;float h(vec2 p){return fract(sin(dot(p,vec2(12.9898,78.233)))*43758.5453);}
@@ -66,6 +66,9 @@ void main(){vec2 c=v-.5;float r=dot(c,c);vec2 u=v+c*r*(.05+uKor*.10);u.x+=uBoz*(
  vec3 b=vec3(0.);for(int i=0;i<8;i++){float an=float(i)*.785+.3;vec2 o=vec2(cos(an),sin(an)*uAs)*(.008+.010*mod(float(i),2.));vec3 s=texture2D(t,u+o).rgb;b+=max(s-.55,0.);}k+=b*.24;
  float g=dot(k,vec3(.3,.59,.11));k=mix(k,vec3(g)*vec3(.62,.82,1.05),uSogu*.8);k*=uRen;float n=h(v*vec2(913.,517.)+fract(uT*7.3));k+=(n-.5)*(.022)*(1.2-g);k*=1.-smoothstep(.12,.62,r)*(.75+uKor*.5);k=mix(k,vec3(.92,.95,1.),uFlas);k*=1.-uKar;gl_FragColor=vec4(k,1.);}`}));
   boyut()}
-function boyut(){const w=innerWidth,h=innerHeight;if(!R)return;const dpr=Math.min(devicePixelRatio||1,2),olc=Math.min(1,1100*KALITE/Math.max(w,h)/dpr*(h>w?1.25:1.2));R.setPixelRatio(dpr);R.setSize(w,h,false);const W=Math.round(w*dpr*olc),Q=Math.round(h*dpr*olc);RT?.dispose();RT=new THREE.WebGLRenderTarget(W,Q,{samples:KALITE>.7?4:0});POST.material.uniforms.t.value=RT.texture;POST.material.uniforms.uAs.value=w/h;KAM.aspect=w/h;KAM.fov=h>w?78:62;KAM.updateProjectionMatrix()}
+// telefon dik tutulsa da ev yatay oynanır: sahne 90 derece çevrilir
+let DON=false;const EN=()=>DON?innerHeight:innerWidth,BOY=()=>DON?innerWidth:innerHeight,YX=e=>DON?[e.clientY,innerWidth-e.clientX]:[e.clientX,e.clientY];
+function yon(){const ev=typeof YER_!='undefined'&&YER_=='ev',k=document.documentElement;DON=ev&&(matchMedia('(pointer:coarse)').matches||!!window.DOKUN)&&innerHeight>innerWidth;const w=EN(),h=BOY(),s=$('#sah').style;k.classList.toggle('don',DON);k.classList.toggle('yat',w>h&&h<620);k.style.setProperty('--h',h+'px');s.width=w+'px';s.height=h+'px'}
+function boyut(){yon();const w=EN(),h=BOY();if(!R)return;const dpr=Math.min(devicePixelRatio||1,2),olc=Math.min(1,1100*KALITE/Math.max(w,h)/dpr*(h>w?1.25:1.2));R.setPixelRatio(dpr);R.setSize(w,h,false);const W=Math.round(w*dpr*olc),Q=Math.round(h*dpr*olc);RT?.dispose();RT=new THREE.WebGLRenderTarget(W,Q,{samples:KALITE>.7?4:0});POST.material.uniforms.t.value=RT.texture;POST.material.uniforms.uAs.value=w/h;KAM.aspect=w/h;KAM.fov=h>w?78:w/h>1.9?56:62;KAM.updateProjectionMatrix()}
 addEventListener('resize',()=>setTimeout(boyut,60));
 function ciz(){R.setRenderTarget(RT);R.clear();R.render(SAHNE,KAM);R.setRenderTarget(null);R.render(POST,PK)}
