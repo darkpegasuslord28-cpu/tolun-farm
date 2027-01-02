@@ -1,0 +1,18 @@
+{
+ "name": "evimiz-sarki1",
+ "lang": "tr",
+ "tracks": [
+  {
+   "id": "sevgilim",
+   "title": "Sevgilim",
+   "caption": "romantic modern Turkish pop ballad, warm tender male baritone vocal, piano, soft acoustic guitar, lush strings, heartfelt, clear Turkish diction, studio quality",
+   "bpm": 78,
+   "keyscale": "D major",
+   "lyrics": "[Verse 1 - male vocal, warm and close]\nBoş bir evdi burası, sen gelmeden önce\nIşığı sen yaktın tek bir gülüşünle\n\n[Chorus - male vocal, soaring, emotional]\nSevgilim, adın dilimde şarkı\nSevgilim, kalbimin en güzel yanı\nDeniz uyur, yıldız bakar\nBen sana bakarım sabaha kadar\n\n[Verse 2 - male vocal, soft]\nPencerede ay var, omzumda saçların\nHiç bitmesin isterim bu tatlı masalın\n\n[Chorus - male vocal, soaring, emotional]\nSevgilim, adın dilimde şarkı\nSevgilim, kalbimin en güzel yanı\n\n[Outro - soft piano]",
+   "duration": 92,
+   "steps": 14,
+   "lang": "tr",
+   "seed": 11
+  }
+ ]
+}

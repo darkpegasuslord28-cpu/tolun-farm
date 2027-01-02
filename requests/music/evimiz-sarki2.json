@@ -1,0 +1,18 @@
+{
+ "name": "evimiz-sarki2",
+ "lang": "tr",
+ "tracks": [
+  {
+   "id": "borc",
+   "title": "Bir Öpücük Borcun Var",
+   "caption": "flirty upbeat Turkish pop, playful sweet female vocal, darbuka, plucked strings, bouncy bass, claps, summer evening, catchy, clear Turkish diction, studio quality",
+   "bpm": 104,
+   "keyscale": "A minor",
+   "lyrics": "[Verse 1 - female vocal, playful]\nKapıyı çaldım, naz yaptın biraz\nGözlerin diyor ki gel, dilin diyor ki az\n\n[Chorus - female vocal, catchy, joyful]\nHaydi aşkım, gel yanıma\nHaydi aşkım, bak canıma\nBir öpücük borcun var bana\nFaizi de var, unutma sakın ha\n\n[Verse 2 - female vocal, teasing]\nYastığı kaptın, yorganı da al\nKalbimi çaldın ya, sen bende kal\n\n[Chorus - female vocal, catchy, joyful]\nHaydi aşkım, gel yanıma\nHaydi aşkım, bak canıma\n\n[Outro - claps and darbuka]",
+   "duration": 88,
+   "steps": 14,
+   "lang": "tr",
+   "seed": 12
+  }
+ ]
+}
