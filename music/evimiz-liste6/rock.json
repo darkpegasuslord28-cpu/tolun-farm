@@ -1,0 +1,15 @@
+{
+ "id": "rock",
+ "title": "Sana Doğru Koşuyorum",
+ "caption": "Turkish soft rock anthem, passionate raspy male vocal, electric guitars, live drums, big chorus, clear Turkish diction, studio quality",
+ "bpm": 132,
+ "keyscale": "E major",
+ "lyrics": "[Verse 1 - male vocal, raspy, building]\nDüştüm kalktım, yoruldum bu yollarda\nAma hep bir ışık vardı uzakta\n\n[Chorus - male vocal, anthemic, powerful]\nSana doğru koşuyorum, tutma beni\nRüzgâr da duysun bu deli sesimi\nSana doğru koşuyorum, nefesim kalmasa da\nBir adım bile dönmem, sen varsın sonunda\n\n[Verse 2 - male vocal, raspy, building]\nHerkes vazgeç derken sen gel dedin bana\nBir kelime yetti işte yeniden doğmaya\n\n[Chorus - male vocal, anthemic, powerful]\nSana doğru koşuyorum, tutma beni\nRüzgâr da duysun bu deli sesimi\n\n[Outro - guitar]",
+ "duration": 96,
+ "steps": 14,
+ "lang": "tr",
+ "seed": 41,
+ "gen_seconds": 327,
+ "model": "ACE-Step 1.5 turbo (MIT)",
+ "credit": "Music generated with ACE-Step 1.5 (MIT License)"
+}

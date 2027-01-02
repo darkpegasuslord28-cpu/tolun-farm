@@ -1,0 +1,15 @@
+{
+ "id": "swing",
+ "title": "Salonda Dans",
+ "caption": "charming Turkish swing jazz, smooth crooner male vocal, upright bass, brushed drums, muted trumpet, piano, vintage romance, clear Turkish diction",
+ "bpm": 126,
+ "keyscale": "B flat major",
+ "lyrics": "[Verse 1 - male vocal, crooner, smooth]\nHalıyı kenara çektik, terliklerle dans\nBir sağa bir sola, verdik geceye şans\n\n[Chorus - male vocal, swinging, charming]\nDön bir daha dön, kollarıma dön\nBütün dünya kaysın, sen bana dön\nDön bir daha dön, plak da dönsün\nAlt komşu kızarsa o da gelsin görsün\n\n[Verse 2 - male vocal, crooner, smooth]\nAdımları şaşırdık, güldük durduk yere\nSen benim en güzel yanlışımsın böyle\n\n[Chorus - male vocal, swinging, charming]\nDön bir daha dön, kollarıma dön\nBütün dünya kaysın, sen bana dön\n\n[Outro - muted trumpet]",
+ "duration": 96,
+ "steps": 14,
+ "lang": "tr",
+ "seed": 42,
+ "gen_seconds": 324,
+ "model": "ACE-Step 1.5 turbo (MIT)",
+ "credit": "Music generated with ACE-Step 1.5 (MIT License)"
+}
