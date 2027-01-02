@@ -1,0 +1,15 @@
+{
+ "id": "sahil_esbul_b",
+ "title": "Eş Bul",
+ "bpm": 118,
+ "keyscale": "D minor",
+ "caption": "playful Turkish roman havası inspired dance-pop, cheeky warm female vocal, clarinet hook, darbuka, tight kick and claps, bouncy bass, call and response group shouts, funny wedding party energy, clear Turkish diction, every word intelligible, vocals upfront",
+ "lyrics": "[Intro]\nEller havaya\n\n[Verse 1]\nHoş geldin sefa geldin, geç şöyle öne\nayakkabın sıkıysa çıkar at denize\nyanındaki kim bilmem, tanışırsınız\niki şarkı sonra dost olursunuz\n\n[Chorus]\nEş bul eş bul, dön bir kere\nsağa sola, sonra yere\neş bul eş bul, tut elinden\nbu ritim çıkmaz içinden\n\n[Verse 2]\nBulaşık kalsın bu gece, dert yarına\npatron arıyor bakma, at kenara\nay bile eğildi, bizi izliyor\ndeniz kenarı bu gece sallanıyor\n\n[Chorus]\nEş bul eş bul, dön bir kere\nsağa sola, sonra yere\neş bul eş bul, tut elinden\nbu ritim çıkmaz içinden\n\n[Instrumental Solo - clarinet]\n\n[Chorus]\nEş bul eş bul, dön bir kere\nsağa sola, sonra yere\neş bul eş bul, tut elinden\nbu ritim çıkmaz içinden",
+ "duration": 130,
+ "steps": 24,
+ "lang": "tr",
+ "seed": 7202,
+ "gen_seconds": 823,
+ "model": "ACE-Step 1.5 turbo (MIT)",
+ "credit": "Music generated with ACE-Step 1.5 (MIT License)"
+}
