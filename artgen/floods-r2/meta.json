@@ -1,0 +1,43 @@
+{
+ "name": "floods-r2",
+ "model": "SG161222/RealVisXL_V4.0",
+ "license": "CreativeML OpenRAIL-M (model); outputs ours",
+ "shots": [
+  {
+   "id": "euphrates_flood",
+   "prompt": "an ancient Sumerian town of mudbrick houses and a ziggurat beside a great river in flood, brown water covering the date palm groves and reed fields, 3000 BC, overcast, wide view, photorealistic, cinematic, dramatic lighting, highly detailed, 35mm film, documentary film still",
+   "seed": 9701,
+   "sec": 386.2
+  },
+  {
+   "id": "river_floodplain",
+   "prompt": "a wide wild river overflowing onto its floodplain around a few ancient reed huts and small irrigated plots, Bronze Age, golden light, aerial view, photorealistic, cinematic, dramatic lighting, highly detailed, 35mm film, documentary film still",
+   "seed": 9702,
+   "sec": 363.6
+  },
+  {
+   "id": "strait_ancient",
+   "prompt": "a narrow wild strait between steep forested hills, untouched prehistoric landscape with no buildings, no fields and no roads, a calm lake on one side, aerial view, misty light, photorealistic, cinematic, dramatic lighting, highly detailed, 35mm film, documentary film still",
+   "seed": 9703,
+   "sec": 372.3
+  },
+  {
+   "id": "mud_figure",
+   "prompt": "a small crude human figurine sculpted from wet clay standing on a flat stone, melting and dissolving in heavy rain, mud running off it, dark background, macro close-up, photorealistic, cinematic, dramatic lighting, highly detailed, 35mm film, documentary film still",
+   "seed": 9704,
+   "sec": 370.0
+  },
+  {
+   "id": "boat_horn",
+   "prompt": "a small ancient Indian wooden boat with a thick rope stretched taut to the single horn of a gigantic golden fish swimming ahead through stormy waves, mythical, epic, wide, photorealistic, cinematic, dramatic lighting, highly detailed, 35mm film, documentary film still",
+   "seed": 9705,
+   "sec": 378.2
+  },
+  {
+   "id": "tablet_macro",
+   "prompt": "extreme macro close-up of a broken baked clay tablet covered in rows of tiny wedge-shaped cuneiform signs, warm museum light, shallow depth of field, photorealistic, cinematic, dramatic lighting, highly detailed, 35mm film, documentary film still",
+   "seed": 9706,
+   "sec": 378.9
+  }
+ ]
+}
