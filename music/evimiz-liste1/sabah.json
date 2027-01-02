@@ -1,0 +1,15 @@
+{
+ "id": "sabah",
+ "title": "Sabah Kahvesi",
+ "caption": "warm acoustic Turkish pop, gentle female vocal, nylon guitar, soft shaker, cosy morning mood, clear Turkish diction, studio quality",
+ "bpm": 92,
+ "keyscale": "G major",
+ "lyrics": "[Verse 1 - female vocal, soft]\nMutfakta iki fincan, biri senin biri benim\nUykulu gözlerinle daha çok sevdim seni\n\n[Chorus - female vocal, bright and warm]\nGünaydın de bana, güneş sonra doğsun\nKahvem soğusa da olur, yeter ki yanımda ol\nGünaydın de bana, acelesi yok dünyanın\nBir pazar sabahı gibi uzasın bu hayat\n\n[Verse 2 - female vocal, soft]\nÇoraplar tek tek kayıp, kazağım yine sende\nVallahi geri istemem, çok yakışmış üstüne\n\n[Chorus - female vocal, bright and warm]\nGünaydın de bana, güneş sonra doğsun\nKahvem soğusa da olur, yeter ki yanımda ol\n\n[Outro - soft guitar]",
+ "duration": 96,
+ "steps": 14,
+ "lang": "tr",
+ "seed": 31,
+ "gen_seconds": 604,
+ "model": "ACE-Step 1.5 turbo (MIT)",
+ "credit": "Music generated with ACE-Step 1.5 (MIT License)"
+}

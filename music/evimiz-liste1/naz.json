@@ -1,0 +1,15 @@
+{
+ "id": "naz",
+ "title": "Naz Yapma",
+ "caption": "playful upbeat Turkish pop, charismatic male vocal, darbuka, claps, funky bass, flirty and catchy, clear Turkish diction, studio quality",
+ "bpm": 108,
+ "keyscale": "A minor",
+ "lyrics": "[Verse 1 - male vocal, playful]\nMesajı gördün ama cevap yazmadın yine\nİki mavi tık attın, oturdum bekledim öyle\n\n[Chorus - male vocal, catchy, energetic]\nNaz yapma bana, kalbim dayanmaz\nBir gülüver şöyle, başka şey lazım olmaz\nNaz yapma bana, hadi gel yanıma\nBu gece dans ederiz mutfağın ortasında\n\n[Verse 2 - male vocal, playful]\nKüstüm dedin ya hani, dudağın gülüyordu\nBen o oyunu bilirim, kalbin beni soruyordu\n\n[Chorus - male vocal, catchy, energetic]\nNaz yapma bana, kalbim dayanmaz\nBir gülüver şöyle, başka şey lazım olmaz\n\n[Outro - darbuka break]",
+ "duration": 96,
+ "steps": 14,
+ "lang": "tr",
+ "seed": 32,
+ "gen_seconds": 611,
+ "model": "ACE-Step 1.5 turbo (MIT)",
+ "credit": "Music generated with ACE-Step 1.5 (MIT License)"
+}
