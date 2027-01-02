@@ -1,0 +1,30 @@
+{
+ "name": "evimiz-liste4",
+ "lang": "tr",
+ "tracks": [
+  {
+   "id": "yaz",
+   "title": "Yaz Bitmesin",
+   "caption": "sunny summer Turkish dance pop, tropical house beat, bright female vocal, marimba, ukulele, beach mood, clear Turkish diction, studio quality",
+   "bpm": 112,
+   "keyscale": "F major",
+   "lyrics": "[Verse 1 - female vocal, sunny]\nAyağımda kum var, saçımda tuz\nDondurman eridi, bana kaldı buz\n\n[Chorus - female vocal, uplifting, catchy]\nYaz bitmesin, biz bitmeyelim\nDalgalar saysın, öpüşüp gidelim\nYaz bitmesin, güneş batmasın\nBir şarkı daha çal, kimse kalkmasın\n\n[Verse 2 - female vocal, sunny]\nHavlumu çaldın, koştun denize\nYakalarsam eğer vay haline\n\n[Chorus - female vocal, uplifting, catchy]\nYaz bitmesin, biz bitmeyelim\nDalgalar saysın, öpüşüp gidelim\n\n[Outro - marimba]",
+   "duration": 96,
+   "steps": 14,
+   "lang": "tr",
+   "seed": 37
+  },
+  {
+   "id": "duet",
+   "title": "Sen Söyle Ben Söyleyeyim",
+   "caption": "romantic Turkish duet, male and female vocals alternating and harmonising, acoustic guitar, strings, tender and sweet, clear Turkish diction, studio quality",
+   "bpm": 86,
+   "keyscale": "C major",
+   "lyrics": "[Verse 1 - male vocal, tender]\nİlk kim sevdi diye tartışırız hep\n\n[Verse 1 - female vocal, tender]\nTabii ki ben sevdim, sen sonra fark ettin\n\n[Chorus - male and female duet, harmonies]\nSen söyle ben söyleyeyim, bu şarkı ikimizin\nBir elin elimde, öbürü kalbimde\nSen söyle ben söyleyeyim, sesimiz karışsın\nYıllar geçse de bu ev hep böyle kalsın\n\n[Verse 2 - female vocal, playful]\nHorluyorsun desem küsersin şimdi\n\n[Verse 2 - male vocal, playful]\nSen de uykunda konuşuyorsun, adım çıktı dilinden\n\n[Chorus - male and female duet, harmonies]\nSen söyle ben söyleyeyim, bu şarkı ikimizin\nBir elin elimde, öbürü kalbimde\n\n[Outro - soft humming]",
+   "duration": 96,
+   "steps": 14,
+   "lang": "tr",
+   "seed": 38
+  }
+ ]
+}

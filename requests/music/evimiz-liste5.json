@@ -1,0 +1,30 @@
+{
+ "name": "evimiz-liste5",
+ "lang": "tr",
+ "tracks": [
+  {
+   "id": "masa",
+   "title": "Masada İki Kişi",
+   "caption": "modern Turkish fasil song, warm mature male vocal, kanun, clarinet, violin, slow darbuka, tavern romance, clear Turkish diction, studio quality",
+   "bpm": 80,
+   "keyscale": "A minor",
+   "lyrics": "[Verse 1 - male vocal, warm, heartfelt]\nMasada iki kişi, deniz karşımızda\nKlarnet bir ah çekti, sen vardın ahında\n\n[Chorus - male vocal, passionate]\nGözlerin iki kandil, yaktı gönlümü\nBen böyle bir sevdayı görmedim ömrümde\nGözlerin iki kandil, sönmesin gece\nAdını fısıldarım her bir hecede\n\n[Verse 2 - male vocal, warm, heartfelt]\nGarson bile anladı, hesabı geç getirdi\nBöyle bakan insanı kim kaldırır ki şimdi\n\n[Chorus - male vocal, passionate]\nGözlerin iki kandil, yaktı gönlümü\nBen böyle bir sevdayı görmedim ömrümde\n\n[Outro - clarinet solo]",
+   "duration": 104,
+   "steps": 14,
+   "lang": "tr",
+   "seed": 39
+  },
+  {
+   "id": "film",
+   "title": "Filmin Sonu",
+   "caption": "dreamy Turkish synthwave pop, airy female vocal, analog synth pads, steady retro drums, cinematic night drive, clear Turkish diction, studio quality",
+   "bpm": 100,
+   "keyscale": "B minor",
+   "lyrics": "[Verse 1 - female vocal, airy]\nFilm bitti çoktan, yazılar akıyor\nBaşım omzunda ya, kalkasım gelmiyor\n\n[Chorus - female vocal, dreamy, wide]\nIşıkları yakma, böyle kalalım\nBu sahneyi başa alıp tekrar yaşayalım\nIşıkları yakma, perde bizim olsun\nSon diye bir kelime bu evde olmasın\n\n[Verse 2 - female vocal, airy]\nMısırın yarısı yerde, eline değdi elim\nHâlâ ilk günkü gibi hızlanıyor kalbim\n\n[Chorus - female vocal, dreamy, wide]\nIşıkları yakma, böyle kalalım\nBu sahneyi başa alıp tekrar yaşayalım\n\n[Outro - synth pads]",
+   "duration": 96,
+   "steps": 14,
+   "lang": "tr",
+   "seed": 40
+  }
+ ]
+}
