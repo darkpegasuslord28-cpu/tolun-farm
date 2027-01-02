@@ -1,0 +1,49 @@
+{
+ "name": "floods-b1",
+ "model": "SG161222/RealVisXL_V4.0",
+ "license": "CreativeML OpenRAIL-M (model); outputs ours",
+ "shots": [
+  {
+   "id": "aus_coast_dawn",
+   "prompt": "a wild empty south Australian coastline at dawn, low limestone cliffs, calm turquoise sea, dunes with spinifex grass, no people, wide, photorealistic, cinematic, dramatic lighting, highly detailed, 35mm film, documentary film still",
+   "seed": 9600,
+   "sec": 333.4
+  },
+  {
+   "id": "chest_sea",
+   "prompt": "a large closed wooden chest with bronze fittings floating alone on an endless grey stormy sea, rain, desolate, photorealistic, cinematic, dramatic lighting, highly detailed, 35mm film, documentary film still",
+   "seed": 9740,
+   "sec": 320.0
+  },
+  {
+   "id": "hearth_stones",
+   "prompt": "three hearth stones around a dying fire in a dark Maya hut, rain pouring outside the doorway, ominous, photorealistic, cinematic, dramatic lighting, highly detailed, 35mm film, documentary film still",
+   "seed": 9880,
+   "sec": 321.9
+  },
+  {
+   "id": "child_beach",
+   "prompt": "a child standing at the edge of the sea on an empty beach at sunset, seen from behind, waves at her feet, photorealistic, cinematic, dramatic lighting, highly detailed, 35mm film, documentary film still",
+   "seed": 10020,
+   "sec": 322.2
+  },
+  {
+   "id": "boat_horn",
+   "prompt": "a small ancient wooden ship being towed by a thick rope tied to the horn of a gigantic golden fish through huge storm waves, mythical, epic wide, photorealistic, cinematic, dramatic lighting, highly detailed, 35mm film, documentary film still",
+   "seed": 9719,
+   "sec": 324.7
+  },
+  {
+   "id": "mud_figure",
+   "prompt": "a small human figure made of wet mud melting and dissolving in the rain into a puddle, night, close-up, photorealistic, cinematic, dramatic lighting, highly detailed, 35mm film, documentary film still",
+   "seed": 9859,
+   "sec": 329.0
+  },
+  {
+   "id": "kangaroo_plain",
+   "prompt": "kangaroos grazing on a wide grassy plain at dusk, gum trees, golden light, Australia, photorealistic, cinematic, dramatic lighting, highly detailed, 35mm film, documentary film still",
+   "seed": 9999,
+   "sec": 325.5
+  }
+ ]
+}
