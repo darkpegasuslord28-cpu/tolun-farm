@@ -1,0 +1,30 @@
+{
+ "name": "sahil-pistegel",
+ "lang": "tr",
+ "tracks": [
+  {
+   "id": "sahil_pistegel_a",
+   "title": "Piste Gel",
+   "bpm": 124,
+   "keyscale": "A minor",
+   "caption": "Turkish summer beach dance-pop, cheerful inviting male vocal with female crowd answering, punchy four-on-the-floor kick, darbuka and handclaps, bright plucked synth hook, rolling bass, big shout-along chorus, seaside party, clear Turkish diction, every word intelligible, vocals upfront",
+   "lyrics": "[Intro - crowd claps]\nHop hop, haydi gel\n\n[Verse 1]\nDalga vurdu kıyıya, kum sıcak hâlâ\nkim varsa kenarda, gelsin ortaya\nadını yaz bana, çağırayım seni\nbu pistte yerin var, bekletme beni\n\n[Pre-Chorus]\nBir adım, iki adım\nduymayan kalmasın\n\n[Chorus]\nGel gel gel, piste gel\nutanma sakın, elini ver\ngel gel gel, piste gel\nsahil bu gece bizi bekler\n\n[Verse 2]\nKimi balık kafalı, kimi bir simit\nherkes çok yakışıklı, bu nasıl iş\nayağına basarsam gül geç ne olur\nbu gece dans eden eşini bulur\n\n[Chorus]\nGel gel gel, piste gel\nutanma sakın, elini ver\ngel gel gel, piste gel\nsahil bu gece bizi bekler\n\n[Instrumental Break - darbuka and synth hook]\n\n[Chorus]\nGel gel gel, piste gel\nutanma sakın, elini ver\ngel gel gel, piste gel\nsahil bu gece bizi bekler\n\n[Outro]\nHop hop, haydi gel",
+   "duration": 130,
+   "steps": 24,
+   "lang": "tr",
+   "seed": 7101
+  },
+  {
+   "id": "sahil_pistegel_b",
+   "title": "Piste Gel",
+   "bpm": 124,
+   "keyscale": "A minor",
+   "caption": "Turkish summer beach dance-pop, cheerful inviting male vocal with female crowd answering, punchy four-on-the-floor kick, darbuka and handclaps, bright plucked synth hook, rolling bass, big shout-along chorus, seaside party, clear Turkish diction, every word intelligible, vocals upfront",
+   "lyrics": "[Intro - crowd claps]\nHop hop, haydi gel\n\n[Verse 1]\nDalga vurdu kıyıya, kum sıcak hâlâ\nkim varsa kenarda, gelsin ortaya\nadını yaz bana, çağırayım seni\nbu pistte yerin var, bekletme beni\n\n[Pre-Chorus]\nBir adım, iki adım\nduymayan kalmasın\n\n[Chorus]\nGel gel gel, piste gel\nutanma sakın, elini ver\ngel gel gel, piste gel\nsahil bu gece bizi bekler\n\n[Verse 2]\nKimi balık kafalı, kimi bir simit\nherkes çok yakışıklı, bu nasıl iş\nayağına basarsam gül geç ne olur\nbu gece dans eden eşini bulur\n\n[Chorus]\nGel gel gel, piste gel\nutanma sakın, elini ver\ngel gel gel, piste gel\nsahil bu gece bizi bekler\n\n[Instrumental Break - darbuka and synth hook]\n\n[Chorus]\nGel gel gel, piste gel\nutanma sakın, elini ver\ngel gel gel, piste gel\nsahil bu gece bizi bekler\n\n[Outro]\nHop hop, haydi gel",
+   "duration": 130,
+   "steps": 24,
+   "lang": "tr",
+   "seed": 7102
+  }
+ ]
+}
