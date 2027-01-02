@@ -1,0 +1,43 @@
+{
+ "name": "lastone-ep11",
+ "model": "Lykon/dreamshaper-8",
+ "license": "CreativeML OpenRAIL-M (model); outputs ours",
+ "shots": [
+  {
+   "id": "day1",
+   "prompt": "endless flat sahara desert with low pale golden dunes on the horizon, huge clear turquoise sky, hot morning light, totally empty",
+   "seed": 11100,
+   "sec": 245.2
+  },
+  {
+   "id": "day2",
+   "prompt": "endless flat sahara desert with low pale golden dunes on the horizon, huge clear turquoise sky, hot morning light, totally empty",
+   "seed": 11137,
+   "sec": 244.7
+  },
+  {
+   "id": "eve1",
+   "prompt": "endless sahara dunes at sunset, coral pink and apricot sky, violet dune shadows, totally empty desert",
+   "seed": 11200,
+   "sec": 245.6
+  },
+  {
+   "id": "eve2",
+   "prompt": "endless sahara dunes at sunset, coral pink and apricot sky, violet dune shadows, totally empty desert",
+   "seed": 11237,
+   "sec": 246.1
+  },
+  {
+   "id": "mus1",
+   "prompt": "empty garden courtyard with plain ochre mud plaster wall and soft morning light, blue sky above, warm earth ground, no plants",
+   "seed": 11300,
+   "sec": 244.9
+  },
+  {
+   "id": "mus2",
+   "prompt": "empty garden courtyard with plain ochre mud plaster wall and soft morning light, blue sky above, warm earth ground, no plants",
+   "seed": 11337,
+   "sec": 244.7
+  }
+ ]
+}
