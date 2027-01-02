@@ -24,3 +24,4 @@ Tarayıcıda, indirmeden ve üyeliksiz arkadaş oyunları. Adres: /tolun-farm/on
 motor.js çizim ve karakterler, tren.js vagonlar/ışık/manzara, kural.js kurallar (yalnız oda sahibi çalıştırır), ekran.js arayüz, ag.js ağ+mikrofon, ses.js ses. Roller herkese yayılan G içinde YOKTUR, yalnız sahibine `oz` ile gider; böyle kalmalı.
 Denge ölçümü: test/gece_denge.py 60 geceyi hızla oynatır; yolcu ve köstebek kazançları %40-60 arasında kalmalı.
 Karakterler Microsoft Rocketbox (MIT), modeller Poly Haven (CC0), kayıtlar BigSoundBank (CC0), yazı tipleri OFL.
+Durak olayı G.dol içindedir (Ev.durakOlay yazar, herkese açık bilgi; rol sızdırmaz). Durak görünümleri tren.js duraklar(), sesleri ses.js durakSes(). gece-treni/index.html içindeki ?v= de her değişiklikte artar.

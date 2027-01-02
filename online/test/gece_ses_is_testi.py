@@ -1,5 +1,6 @@
 # 9001'de yerel PeerJS sunucusu ister (npm peer)
 # online klasöründe: python3 -m http.server 8160
+# ayrıca bağlantı sunucusu: npm i peer; node_modules/.bin/peerjs --host 127.0.0.1 --port 9001 --path /
 import os;os.makedirs('/tmp/o',exist_ok=True)
 from playwright.sync_api import sync_playwright
 import sys
@@ -56,5 +57,8 @@ with sync_playwright() as p:
     h.evaluate("iste({f:'incele',j:1})");h.wait_for_timeout(300);print(h.evaluate("$('#alt').textContent"))
     h.evaluate("G.sis=null;G.ol={k:'tunel',z:saat()+20000};Ev.yay()");h.wait_for_timeout(3000);tasi(h,0,10,0,2.3);cek(h,'/tmp/o/y5.png')
     h.evaluate("G.ol=null;G.foto=['Yemekli vagon, durağa 92 saniye kala: Taylan (elleri yağlı).'];G.gelmeyen=['Taylan'];Ev.durak()");h.wait_for_timeout(5200);cek(h,'/tmp/o/y6.png')
+    # fısıltı turu: eşin sesi açık, ötekilerin sesi kısık
+    for ad_,r in(('eşi','[[[0,1]]]'),('tek','[[[0,-1],[1,-1]]]')):
+        h.evaluate("G.dol={k:'fisilti',b:'Fırtına',s:'',z:saat(),sn:15,r:"+r+"};Ev.yay()");h.wait_for_timeout(2500);print('fısıltı',ad_,h.evaluate("Object.values(Mik.KS).map(q=>[+q.g.gain.value.toFixed(2),Math.round(q.f.frequency.value)])"),k.evaluate("Object.values(Mik.KS).map(q=>+q.g.gain.value.toFixed(2))"))
     h.click('#bA');h.wait_for_timeout(300);cek(h,'/tmp/o/y7.png');print('bitti',h.evaluate(D),k.evaluate(D),er[:6])
 kolaj([f'/tmp/o/y{i}.png' for i in range(8)],'/tmp/o/y.jpg',800,378)
