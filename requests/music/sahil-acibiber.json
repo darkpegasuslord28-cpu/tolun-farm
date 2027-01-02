@@ -1,0 +1,18 @@
+{
+ "name": "sahil-acibiber",
+ "lang": "tr",
+ "tracks": [
+  {
+   "id": "sahil_acibiber",
+   "title": "Acı Biber",
+   "bpm": 132,
+   "keyscale": "D minor",
+   "caption": "fiery Turkish oyun havasi dance, energetic raspy male vocal, clarinet and zurna riffs, darbuka and davul, hand claps, synth bass, wild wedding climax, group shouts, clear Turkish diction, every word intelligible, vocals upfront, wide polished mix",
+   "lyrics": "[Intro - clarinet]\nAman aman\n\n[Verse 1]\nBir lokma aldım, gözümden yaş geldi\nbir baktım karşıda, dünya bana güldü\nkaşı gözü oynar, omzu durmuyor\nyandım diyorum da su yetmiyor\n\n[Chorus]\nAcı biber, acı biber\nyaktı beni, oynar gider\nacı biber, acı biber\nbir dönüşü bin can eder\n\n[Verse 2]\nDavulcu yoruldu, ben yorulmadım\nyere mendil attım, hiç kaldırmadım\nhalam dedi oğlum biraz otur\ndedim halacığım müzik duruyor mu\n\n[Chorus]\nAcı biber, acı biber\nyaktı beni, oynar gider\nacı biber, acı biber\nbir dönüşü bin can eder\n\n[Instrumental Solo - clarinet and darbuka]\n\n[Chorus]\nAcı biber, acı biber\nyaktı beni, oynar gider\nacı biber, acı biber\nbir dönüşü bin can eder",
+   "duration": 130,
+   "steps": 24,
+   "lang": "tr",
+   "seed": 7304
+  }
+ ]
+}

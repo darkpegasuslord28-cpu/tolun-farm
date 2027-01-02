@@ -1,0 +1,18 @@
+{
+ "name": "sahil-limonata",
+ "lang": "tr",
+ "tracks": [
+  {
+   "id": "sahil_limonata",
+   "title": "Limonata",
+   "bpm": 120,
+   "keyscale": "F major",
+   "caption": "sunny Turkish disco-pop, warm flirty female vocal, funky guitar, slap bass, strings stabs, four-on-the-floor, claps, beach bar party, big singalong chorus, clear Turkish diction, every word intelligible, vocals upfront, wide polished mix",
+   "lyrics": "[Intro]\n\n[Verse 1]\nBardakta iki buz, üstünde nane\ngüneş battı ama biz hâlâ yerinde\ngarson dedi abla kapatıyoruz\ndedim otur sen de, biz başlıyoruz\n\n[Pre-Chorus]\nEkşi günüm vardı\ndöktüm denize\n\n[Chorus]\nLimonata, limonata\ntatlı gelsin her lokmada\nlimonata, limonata\nbir yudum al, gel yanıma\n\n[Verse 2]\nTerlikler bir yanda, dertler bir yanda\nşemsiye de dans ediyor rüzgârda\nadını sordum, söyledi dalga\nsesini duymadım, el salla bana\n\n[Chorus]\nLimonata, limonata\ntatlı gelsin her lokmada\nlimonata, limonata\nbir yudum al, gel yanıma\n\n[Instrumental Break - funky guitar]\n\n[Chorus]\nLimonata, limonata\ntatlı gelsin her lokmada\nlimonata, limonata\nbir yudum al, gel yanıma",
+   "duration": 130,
+   "steps": 24,
+   "lang": "tr",
+   "seed": 7301
+  }
+ ]
+}
