@@ -1,0 +1,43 @@
+{
+ "name": "floods-b2",
+ "model": "SG161222/RealVisXL_V4.0",
+ "license": "CreativeML OpenRAIL-M (model); outputs ours",
+ "shots": [
+  {
+   "id": "flood_calm",
+   "prompt": "an endless calm flat sea after a great flood under a grey sky, the tops of drowned trees sticking out of the water, desolate, photorealistic, cinematic, dramatic lighting, highly detailed, 35mm film, documentary film still",
+   "seed": 9635,
+   "sec": 257.2
+  },
+  {
+   "id": "yellow_river_flood",
+   "prompt": "an ancient Chinese landscape flooded by a muddy yellow river, thatched villages and fields under brown water, rain, wide, photorealistic, cinematic, dramatic lighting, highly detailed, 35mm film, documentary film still",
+   "seed": 9775,
+   "sec": 240.5
+  },
+  {
+   "id": "fossil_fish",
+   "prompt": "a fossil fish preserved in a slab of stone, detailed skeleton impression, museum lighting, photorealistic, cinematic, dramatic lighting, highly detailed, 35mm film, documentary film still",
+   "seed": 9915,
+   "sec": 245.3
+  },
+  {
+   "id": "rocks_underwater",
+   "prompt": "large rounded boulders lying under clear shallow sea water, seen half above and half below the surface, sunlight rays, split view, photorealistic, cinematic, dramatic lighting, highly detailed, 35mm film, documentary film still",
+   "seed": 9614,
+   "sec": 246.9
+  },
+  {
+   "id": "oracle_temple",
+   "prompt": "a ruined ancient Greek temple on a mountainside at night, moonlight, mist, an old man and a woman in long robes standing before it, seen from behind, photorealistic, cinematic, dramatic lighting, highly detailed, 35mm film, documentary film still",
+   "seed": 9754,
+   "sec": 244.0
+  },
+  {
+   "id": "maize_field",
+   "prompt": "a golden maize field in the Guatemalan highlands at sunset, ripe corn cobs, volcanoes behind, photorealistic, cinematic, dramatic lighting, highly detailed, 35mm film, documentary film still",
+   "seed": 9894,
+   "sec": 244.9
+  }
+ ]
+}
