@@ -1,0 +1,15 @@
+{
+ "id": "ikimiz",
+ "title": "İkimizin Evi",
+ "caption": "intimate Turkish love duet, warm male voice and soft breathy female voice, acoustic guitar, cello, gentle waves, cozy fireplace mood, tender, clear Turkish diction, studio quality",
+ "bpm": 72,
+ "keyscale": "G major",
+ "lyrics": "[Verse 1 - male vocal, soft]\nBir koltuk aldık, bir de mum yaktık\nDört duvarı seninle yuva yaptık\n\n[Verse 2 - female vocal, breathy]\nBir fincan çay, yarısı sende\nGönlüm takılı kaldı gülüşünde\n\n[Chorus - both voices together, harmonies]\nSen ve ben, bu ev bizim\nHer köşesinde bir kahkaha, bir izim\nKapat ışığı, dinle denizi\nKimse bulamaz burada ikimizi\n\n[Chorus - both voices together, harmonies]\nSen ve ben, bu ev bizim\n\n[Outro - humming together]",
+ "duration": 92,
+ "steps": 14,
+ "lang": "tr",
+ "seed": 13,
+ "gen_seconds": 355,
+ "model": "ACE-Step 1.5 turbo (MIT)",
+ "credit": "Music generated with ACE-Step 1.5 (MIT License)"
+}
