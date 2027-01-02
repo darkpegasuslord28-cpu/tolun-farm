@@ -1,0 +1,15 @@
+{
+ "id": "yaz",
+ "title": "Yaz Bitmesin",
+ "caption": "sunny summer Turkish dance pop, tropical house beat, bright female vocal, marimba, ukulele, beach mood, clear Turkish diction, studio quality",
+ "bpm": 112,
+ "keyscale": "F major",
+ "lyrics": "[Verse 1 - female vocal, sunny]\nAyağımda kum var, saçımda tuz\nDondurman eridi, bana kaldı buz\n\n[Chorus - female vocal, uplifting, catchy]\nYaz bitmesin, biz bitmeyelim\nDalgalar saysın, öpüşüp gidelim\nYaz bitmesin, güneş batmasın\nBir şarkı daha çal, kimse kalkmasın\n\n[Verse 2 - female vocal, sunny]\nHavlumu çaldın, koştun denize\nYakalarsam eğer vay haline\n\n[Chorus - female vocal, uplifting, catchy]\nYaz bitmesin, biz bitmeyelim\nDalgalar saysın, öpüşüp gidelim\n\n[Outro - marimba]",
+ "duration": 96,
+ "steps": 14,
+ "lang": "tr",
+ "seed": 37,
+ "gen_seconds": 500,
+ "model": "ACE-Step 1.5 turbo (MIT)",
+ "credit": "Music generated with ACE-Step 1.5 (MIT License)"
+}

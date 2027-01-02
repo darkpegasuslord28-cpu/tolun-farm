@@ -1,0 +1,15 @@
+{
+ "id": "duet",
+ "title": "Sen Söyle Ben Söyleyeyim",
+ "caption": "romantic Turkish duet, male and female vocals alternating and harmonising, acoustic guitar, strings, tender and sweet, clear Turkish diction, studio quality",
+ "bpm": 86,
+ "keyscale": "C major",
+ "lyrics": "[Verse 1 - male vocal, tender]\nİlk kim sevdi diye tartışırız hep\n\n[Verse 1 - female vocal, tender]\nTabii ki ben sevdim, sen sonra fark ettin\n\n[Chorus - male and female duet, harmonies]\nSen söyle ben söyleyeyim, bu şarkı ikimizin\nBir elin elimde, öbürü kalbimde\nSen söyle ben söyleyeyim, sesimiz karışsın\nYıllar geçse de bu ev hep böyle kalsın\n\n[Verse 2 - female vocal, playful]\nHorluyorsun desem küsersin şimdi\n\n[Verse 2 - male vocal, playful]\nSen de uykunda konuşuyorsun, adım çıktı dilinden\n\n[Chorus - male and female duet, harmonies]\nSen söyle ben söyleyeyim, bu şarkı ikimizin\nBir elin elimde, öbürü kalbimde\n\n[Outro - soft humming]",
+ "duration": 96,
+ "steps": 14,
+ "lang": "tr",
+ "seed": 38,
+ "gen_seconds": 498,
+ "model": "ACE-Step 1.5 turbo (MIT)",
+ "credit": "Music generated with ACE-Step 1.5 (MIT License)"
+}
