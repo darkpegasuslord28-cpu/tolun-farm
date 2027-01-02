@@ -1,0 +1,85 @@
+{
+ "name": "floods-1",
+ "model": "SG161222/RealVisXL_V4.0",
+ "license": "CreativeML OpenRAIL-M (model); outputs ours",
+ "shots": [
+  {
+   "id": "aus_coast_dawn",
+   "prompt": "a wild empty south Australian coastline at dawn, low limestone cliffs, calm turquoise sea, dunes with spinifex grass, no people, wide, photorealistic, cinematic, dramatic lighting, highly detailed, 35mm film, documentary film still",
+   "seed": 9100,
+   "sec": 381.9
+  },
+  {
+   "id": "flood_calm",
+   "prompt": "an endless calm flat sea after a great flood under a grey sky, the tops of drowned trees sticking out of the water, desolate, photorealistic, cinematic, dramatic lighting, highly detailed, 35mm film, documentary film still",
+   "seed": 9135,
+   "sec": 362.2
+  },
+  {
+   "id": "clay_layer",
+   "prompt": "close-up of an excavation trench wall showing a thick layer of clean grey water-laid clay between layers full of broken pottery shards, a measuring stick, sunlight, photorealistic, cinematic, dramatic lighting, highly detailed, 35mm film, documentary film still",
+   "seed": 9170,
+   "sec": 369.1
+  },
+  {
+   "id": "fish_jar",
+   "prompt": "a small golden fish swimming in a round clay water pot, oil lamp light, ancient Indian courtyard, close-up, photorealistic, cinematic, dramatic lighting, highly detailed, 35mm film, documentary film still",
+   "seed": 9205,
+   "sec": 371.4
+  },
+  {
+   "id": "chest_sea",
+   "prompt": "a large closed wooden chest with bronze fittings floating alone on an endless grey stormy sea, rain, desolate, photorealistic, cinematic, dramatic lighting, highly detailed, 35mm film, documentary film still",
+   "seed": 9240,
+   "sec": 367.3
+  },
+  {
+   "id": "yellow_river_flood",
+   "prompt": "an ancient Chinese landscape flooded by a muddy yellow river, thatched villages and fields under brown water, rain, wide, photorealistic, cinematic, dramatic lighting, highly detailed, 35mm film, documentary film still",
+   "seed": 9275,
+   "sec": 367.0
+  },
+  {
+   "id": "yu_door",
+   "prompt": "a simple ancient Chinese wooden house with warm light in the doorway at night, a man in a straw cloak walking past on the muddy path, seen from behind, photorealistic, cinematic, dramatic lighting, highly detailed, 35mm film, documentary film still",
+   "seed": 9310,
+   "sec": 365.2
+  },
+  {
+   "id": "noodle_bowl",
+   "prompt": "an ancient brown clay bowl overturned on dark earth with thin yellow noodles inside, archaeological find, close-up, soft light, photorealistic, cinematic, dramatic lighting, highly detailed, 35mm film, documentary film still",
+   "seed": 9345,
+   "sec": 368.7
+  },
+  {
+   "id": "hearth_stones",
+   "prompt": "three hearth stones around a dying fire in a dark Maya hut, rain pouring outside the doorway, ominous, photorealistic, cinematic, dramatic lighting, highly detailed, 35mm film, documentary film still",
+   "seed": 9380,
+   "sec": 369.1
+  },
+  {
+   "id": "fossil_fish",
+   "prompt": "a fossil fish preserved in a slab of stone, detailed skeleton impression, museum lighting, photorealistic, cinematic, dramatic lighting, highly detailed, 35mm film, documentary film still",
+   "seed": 9415,
+   "sec": 366.3
+  },
+  {
+   "id": "glacier_melt",
+   "prompt": "a melting ice sheet with rivers of meltwater pouring into the sea, huge icebergs breaking off, aerial, photorealistic, cinematic, dramatic lighting, highly detailed, 35mm film, documentary film still",
+   "seed": 9450,
+   "sec": 370.2
+  },
+  {
+   "id": "gulf_plain",
+   "prompt": "a vast fertile river valley with palm groves, marshes and winding rivers under a warm sky, where the Persian Gulf is today, aerial, golden light, photorealistic, cinematic, dramatic lighting, highly detailed, 35mm film, documentary film still",
+   "seed": 9485,
+   "sec": 371.9
+  },
+  {
+   "id": "child_beach",
+   "prompt": "a child standing at the edge of the sea on an empty beach at sunset, seen from behind, waves at her feet, photorealistic, cinematic, dramatic lighting, highly detailed, 35mm film, documentary film still",
+   "seed": 9520,
+   "sec": 366.0
+  }
+ ]
+}
