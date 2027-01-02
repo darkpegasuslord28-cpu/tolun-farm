@@ -1,0 +1,31 @@
+{
+ "name": "floods-r1",
+ "model": "SG161222/RealVisXL_V4.0",
+ "license": "CreativeML OpenRAIL-M (model); outputs ours",
+ "shots": [
+  {
+   "id": "giant_fish",
+   "prompt": "a colossal mythical golden fish with one long straight narwhal-like horn on its forehead, its huge head rising out of a dark stormy ocean beside a tiny wooden boat, giant waves, lightning, epic scale, photorealistic, cinematic, dramatic lighting, highly detailed, 35mm film, documentary film still",
+   "seed": 9601,
+   "sec": 410.6
+  },
+  {
+   "id": "giant_fish_b",
+   "prompt": "a gigantic golden fish with a single spiral horn on its head swimming through huge storm waves, seen from above the water, mythical, epic, photorealistic, cinematic, dramatic lighting, highly detailed, 35mm film, documentary film still",
+   "seed": 9602,
+   "sec": 395.3
+  },
+  {
+   "id": "manu_river",
+   "prompt": "an ancient Indian king wearing a white cotton shawl covering his shoulders and chest and a white dhoti, standing knee deep in a sacred river at dawn, holding water in his cupped hands, temples in mist, seen from the side, photorealistic, cinematic, dramatic lighting, highly detailed, 35mm film, documentary film still",
+   "seed": 9603,
+   "sec": 398.9
+  },
+  {
+   "id": "sea_rushing_land",
+   "prompt": "sea waves flooding inland across a dry grassy plain, foaming water pouring between bushes and trees, the old shoreline far behind, evening light, aerial view, photorealistic, cinematic, dramatic lighting, highly detailed, 35mm film, documentary film still",
+   "seed": 9604,
+   "sec": 397.9
+  }
+ ]
+}
