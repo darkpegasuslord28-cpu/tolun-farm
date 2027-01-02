@@ -1,0 +1,15 @@
+{
+ "id": "doksan",
+ "title": "Kasete Çektim",
+ "caption": "nineties style Turkish pop, bright synths, drum machine, catchy male vocal, nostalgic and joyful, clear Turkish diction, studio quality",
+ "bpm": 118,
+ "keyscale": "C major",
+ "lyrics": "[Verse 1 - male vocal, cheerful]\nBir kaset doldurdum sana, iki yüzü de aşk\nKalemle geri sardım, sıkıştı yine baştan\n\n[Chorus - male vocal, catchy, joyful]\nBas düğmeye bas, çalsın bizim şarkı\nKomşular da duysun, kapansın her kapı\nBas düğmeye bas, döne döne söyle\nBen sana vuruldum hem de ilk nefeste\n\n[Verse 2 - male vocal, cheerful]\nMahallede herkes bilir, adımı sana yazdılar\nDuvara bir kalp çizdim, yağmurlar da silmediler\n\n[Chorus - male vocal, catchy, joyful]\nBas düğmeye bas, çalsın bizim şarkı\nKomşular da duysun, kapansın her kapı\n\n[Outro - synth melody]",
+ "duration": 96,
+ "steps": 14,
+ "lang": "tr",
+ "seed": 34,
+ "gen_seconds": 501,
+ "model": "ACE-Step 1.5 turbo (MIT)",
+ "credit": "Music generated with ACE-Step 1.5 (MIT License)"
+}

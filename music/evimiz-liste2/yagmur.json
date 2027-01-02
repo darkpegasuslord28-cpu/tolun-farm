@@ -1,0 +1,15 @@
+{
+ "id": "yagmur",
+ "title": "Yağmurda İkimiz",
+ "caption": "emotional Turkish power ballad, expressive female vocal, piano, electric guitar swell, cinematic strings, clear Turkish diction, studio quality",
+ "bpm": 74,
+ "keyscale": "E minor",
+ "lyrics": "[Verse 1 - female vocal, intimate]\nŞemsiyeyi unuttuk, sırılsıklam olduk\nBir saçak altında dünyayı durdurduk\n\n[Chorus - female vocal, powerful, soaring]\nYağsın yağmur, yağsın üstümüze\nEllerin sıcak ya, kış gelmez bize\nYağsın yağmur, silinsin yollar\nSenin olduğun yer benim evim sayılır\n\n[Verse 2 - female vocal, intimate]\nOmzuma bıraktığın ceket hâlâ sen kokar\nBazı akşamlar insanı ömür boyu ısıtır\n\n[Chorus - female vocal, powerful, soaring]\nYağsın yağmur, yağsın üstümüze\nEllerin sıcak ya, kış gelmez bize\n\n[Outro - piano]",
+ "duration": 104,
+ "steps": 14,
+ "lang": "tr",
+ "seed": 33,
+ "gen_seconds": 536,
+ "model": "ACE-Step 1.5 turbo (MIT)",
+ "credit": "Music generated with ACE-Step 1.5 (MIT License)"
+}
