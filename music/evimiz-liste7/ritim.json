@@ -1,0 +1,15 @@
+{
+ "id": "ritim",
+ "title": "Ritim Bizim",
+ "caption": "sensual Turkish reggaeton pop, confident female vocal, dembow beat, warm bass, latin guitar, flirty night dance, clear Turkish diction, studio quality",
+ "bpm": 96,
+ "keyscale": "G minor",
+ "lyrics": "[Verse 1 - female vocal, confident, flirty]\nIşık loş, müzik yavaş, bakışın kaçak\nBir adım at bana, gerisi kolay\n\n[Chorus - female vocal, rhythmic, catchy]\nRitim bizim, gece bizim\nKalbin hızlandıysa sebebi benim\nRitim bizim, yaklaş biraz\nKaçarım ama yakalarsan kalırım bu yaz\n\n[Verse 2 - female vocal, confident, flirty]\nElini ver, dur, hemen değil\nÖnce bir şaka yap, güldür beni\n\n[Chorus - female vocal, rhythmic, catchy]\nRitim bizim, gece bizim\nKalbin hızlandıysa sebebi benim\n\n[Outro - latin guitar]",
+ "duration": 96,
+ "steps": 14,
+ "lang": "tr",
+ "seed": 44,
+ "gen_seconds": 591,
+ "model": "ACE-Step 1.5 turbo (MIT)",
+ "credit": "Music generated with ACE-Step 1.5 (MIT License)"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "ninni",
+ "title": "İyi Geceler Aşkım",
+ "caption": "very soft Turkish lullaby love song, whispering female vocal, music box, warm piano, calm, sleepy, intimate, clear Turkish diction, studio quality",
+ "bpm": 66,
+ "keyscale": "D major",
+ "lyrics": "[Verse 1 - female vocal, whispering, soft]\nKapat gözlerini, gün yoruldu artık\nDertleri kapının önüne bıraktık\n\n[Chorus - female vocal, tender lullaby]\nİyi geceler aşkım, rüyanda buluşalım\nBir bulutun üstünde elele uyuyalım\nİyi geceler aşkım, yarın yine bizim\nİlk sen gel aklıma gözümü açar açmaz\n\n[Verse 2 - female vocal, whispering, soft]\nAy bekçimiz olsun, yıldızlar yorgan\nNefesin en güzel ninni bana\n\n[Chorus - female vocal, tender lullaby]\nİyi geceler aşkım, rüyanda buluşalım\nBir bulutun üstünde elele uyuyalım\n\n[Outro - music box]",
+ "duration": 104,
+ "steps": 14,
+ "lang": "tr",
+ "seed": 43,
+ "gen_seconds": 644,
+ "model": "ACE-Step 1.5 turbo (MIT)",
+ "credit": "Music generated with ACE-Step 1.5 (MIT License)"
+}
