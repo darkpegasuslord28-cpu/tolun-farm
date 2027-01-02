@@ -1,0 +1,15 @@
+{
+ "id": "uzayli",
+ "title": "Uzaylılar Bile Kıskandı",
+ "caption": "fun Turkish disco funk, male and female vocals together, groovy slap bass, retro spacey synthesizers, handclaps, party, humorous, danceable, clear Turkish diction, studio quality",
+ "bpm": 116,
+ "keyscale": "E minor",
+ "lyrics": "[Intro - spacey synth]\n\n[Verse 1 - male vocal, groovy]\nGökten bir ışık indi denize\nUzaylılar geldi bizim eve\n\n[Verse 2 - female vocal, sassy]\nDediler ki nedir bu sevda\nBöylesi yok bizim uzayda\n\n[Chorus - both voices, party]\nUzaylılar bile kıskandı bizi\nYıldızlara yazdılar ismimizi\nHop sağa, hop sola, dans et denizde\nGalaksinin aşkı bizim evde\n\n[Chorus - both voices, party]\nUzaylılar bile kıskandı bizi\nYıldızlara yazdılar ismimizi\n\n[Outro - synth solo]",
+ "duration": 86,
+ "steps": 14,
+ "lang": "tr",
+ "seed": 14,
+ "gen_seconds": 538,
+ "model": "ACE-Step 1.5 turbo (MIT)",
+ "credit": "Music generated with ACE-Step 1.5 (MIT License)"
+}
