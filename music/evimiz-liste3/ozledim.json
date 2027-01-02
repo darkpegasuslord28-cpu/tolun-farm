@@ -1,0 +1,15 @@
+{
+ "id": "ozledim",
+ "title": "Özledim Dedim",
+ "caption": "melancholic modern Turkish R&B, smooth male vocal, electric piano, deep soft bass, late night mood, clear Turkish diction, studio quality",
+ "bpm": 82,
+ "keyscale": "F minor",
+ "lyrics": "[Verse 1 - male vocal, smooth, close]\nSaat gece üç, şehir sustu\nTelefonun ışığı yüzüme vurdu\n\n[Chorus - male vocal, emotional, smooth]\nÖzledim dedim, sesim titredi\nSen de sustun ama nefesin söyledi\nÖzledim dedim, yollar uzun olsun\nBen sana gelirim, yeter ki kapın dursun\n\n[Verse 2 - male vocal, smooth, close]\nYastığın öbür ucu hâlâ seni bekler\nUyku tutmaz beni sen iyi geceler demeden\n\n[Chorus - male vocal, emotional, smooth]\nÖzledim dedim, sesim titredi\nSen de sustun ama nefesin söyledi\n\n[Outro - electric piano]",
+ "duration": 96,
+ "steps": 14,
+ "lang": "tr",
+ "seed": 36,
+ "gen_seconds": 578,
+ "model": "ACE-Step 1.5 turbo (MIT)",
+ "credit": "Music generated with ACE-Step 1.5 (MIT License)"
+}

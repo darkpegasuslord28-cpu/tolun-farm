@@ -1,0 +1,15 @@
+{
+ "id": "halay",
+ "title": "Kol Kola",
+ "caption": "energetic Turkish halay wedding dance, davul and zurna, modern pop production, strong male lead vocal with group shouts, joyful, clear Turkish diction",
+ "bpm": 124,
+ "keyscale": "D minor",
+ "lyrics": "[Intro - davul zurna]\n\n[Verse 1 - male vocal, strong and joyful]\nDavul vurdu kapıya, kalktı bütün mahalle\nSen mendili salla da ben düşerim peşine\n\n[Chorus - male vocal with group, festive]\nKol kola gel yanıma, hey, dizler yere\nBu sevda bizi götürür ta Tokat’a kadar yine\nKol kola gel yanıma, hey, dönsün başımız\nBir halayda başladı bizim bütün aşkımız\n\n[Verse 2 - male vocal, strong and joyful]\nAyağıma bastın ya, hiç acımadı inan\nSen gülünce unuttum, bastığın o an\n\n[Chorus - male vocal with group, festive]\nKol kola gel yanıma, hey, dizler yere\nBu sevda bizi götürür ta Tokat’a kadar yine\n\n[Outro - davul zurna]",
+ "duration": 96,
+ "steps": 14,
+ "lang": "tr",
+ "seed": 35,
+ "gen_seconds": 584,
+ "model": "ACE-Step 1.5 turbo (MIT)",
+ "credit": "Music generated with ACE-Step 1.5 (MIT License)"
+}
