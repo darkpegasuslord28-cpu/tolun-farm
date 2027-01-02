@@ -1,0 +1,15 @@
+{
+ "id": "masa",
+ "title": "Masada İki Kişi",
+ "caption": "modern Turkish fasil song, warm mature male vocal, kanun, clarinet, violin, slow darbuka, tavern romance, clear Turkish diction, studio quality",
+ "bpm": 80,
+ "keyscale": "A minor",
+ "lyrics": "[Verse 1 - male vocal, warm, heartfelt]\nMasada iki kişi, deniz karşımızda\nKlarnet bir ah çekti, sen vardın ahında\n\n[Chorus - male vocal, passionate]\nGözlerin iki kandil, yaktı gönlümü\nBen böyle bir sevdayı görmedim ömrümde\nGözlerin iki kandil, sönmesin gece\nAdını fısıldarım her bir hecede\n\n[Verse 2 - male vocal, warm, heartfelt]\nGarson bile anladı, hesabı geç getirdi\nBöyle bakan insanı kim kaldırır ki şimdi\n\n[Chorus - male vocal, passionate]\nGözlerin iki kandil, yaktı gönlümü\nBen böyle bir sevdayı görmedim ömrümde\n\n[Outro - clarinet solo]",
+ "duration": 104,
+ "steps": 14,
+ "lang": "tr",
+ "seed": 39,
+ "gen_seconds": 422,
+ "model": "ACE-Step 1.5 turbo (MIT)",
+ "credit": "Music generated with ACE-Step 1.5 (MIT License)"
+}

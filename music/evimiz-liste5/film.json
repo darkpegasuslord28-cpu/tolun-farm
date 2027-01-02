@@ -1,0 +1,15 @@
+{
+ "id": "film",
+ "title": "Filmin Sonu",
+ "caption": "dreamy Turkish synthwave pop, airy female vocal, analog synth pads, steady retro drums, cinematic night drive, clear Turkish diction, studio quality",
+ "bpm": 100,
+ "keyscale": "B minor",
+ "lyrics": "[Verse 1 - female vocal, airy]\nFilm bitti çoktan, yazılar akıyor\nBaşım omzunda ya, kalkasım gelmiyor\n\n[Chorus - female vocal, dreamy, wide]\nIşıkları yakma, böyle kalalım\nBu sahneyi başa alıp tekrar yaşayalım\nIşıkları yakma, perde bizim olsun\nSon diye bir kelime bu evde olmasın\n\n[Verse 2 - female vocal, airy]\nMısırın yarısı yerde, eline değdi elim\nHâlâ ilk günkü gibi hızlanıyor kalbim\n\n[Chorus - female vocal, dreamy, wide]\nIşıkları yakma, böyle kalalım\nBu sahneyi başa alıp tekrar yaşayalım\n\n[Outro - synth pads]",
+ "duration": 96,
+ "steps": 14,
+ "lang": "tr",
+ "seed": 40,
+ "gen_seconds": 385,
+ "model": "ACE-Step 1.5 turbo (MIT)",
+ "credit": "Music generated with ACE-Step 1.5 (MIT License)"
+}
